@@ -54,6 +54,8 @@ export const Icon = {
       <path d="M5 11a7 7 0 0 0 14 0M12 18v3" />
     </>,
   ),
+  /** Circular arrow: reset / start over */
+  reset: svg(<path d="M4 12a8 8 0 0 1 14-5l-2-2M20 12a8 8 0 0 1-14 5l2 2" />),
 };
 
 export function Check({ on, onClick, children }: { on: boolean; onClick: () => void; children: ReactNode }) {

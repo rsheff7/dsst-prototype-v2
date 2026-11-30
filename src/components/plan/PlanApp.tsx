@@ -277,6 +277,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
   const { st, update, reset } = usePlanState(im.code);
   const [sheet, setSheet] = useState<string | null>(null);
   const [toast, setToast] = useState<string | null>(null);
+  const [confirmReset, setConfirmReset] = useState(false);
 
   const cruxId = premo.crux;
   const actIm = (id: string) => im.activities.find((a) => a.id === id);
@@ -1596,24 +1597,32 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
               );
             })}
           </div>
-          <button
-            type="button"
-            className={s.btn}
-            disabled={!st.started && levels.length === 0}
-            onClick={() => {
-              if (!st.started) update({ started: Date.now() });
-              go(st.started ? st.step : 0);
-            }}
-          >
-            {Icon.play}
-            {st.started ? `Resume: ${STEPS[st.step].name}` : 'Start planning'}
-          </button>
+          <div className={p.btnSplit}>
+            <button
+              type="button"
+              className={cx(s.btn, s.pri, p.btnSplitMain)}
+              disabled={!st.started && levels.length === 0}
+              onClick={() => {
+                if (!st.started) update({ started: Date.now() });
+                go(st.started ? st.step : 0);
+              }}
+            >
+              {Icon.play}
+              {st.started ? `Resume: ${STEPS[st.step].name}` : 'Start planning'}
+            </button>
+            <button
+              type="button"
+              className={p.resetIcon}
+              aria-label="Start over"
+              title="Start over"
+              onClick={() => setConfirmReset(true)}
+            >
+              {Icon.reset}
+            </button>
+          </div>
         </section>
 
           <footer className={s.foot}>
-          <button type="button" onClick={reset}>
-            Start over
-          </button>
           <ImCredit />
         </footer>
       </main>
@@ -1805,6 +1814,26 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
                 {levelChip(l)}
               </button>
             ))}
+          </div>
+        </Sheet>
+      )}
+      {confirmReset && (
+        <Sheet onClose={() => setConfirmReset(false)}>
+          <SheetTop eyebrow="Start over" onClose={() => setConfirmReset(false)} />
+          <p className={p.confirmMsg}>
+            This clears all your answers and step completion for this lesson. You’ll start from scratch.
+          </p>
+          <div className={p.confirmBtns}>
+            <button type="button" className={cx(s.btn, p.confirmCancel)} onClick={() => setConfirmReset(false)}>
+              Keep working
+            </button>
+            <button
+              type="button"
+              className={cx(s.btn, p.confirmDestructive)}
+              onClick={() => { reset(); setConfirmReset(false); }}
+            >
+              Yes, clear
+            </button>
           </div>
         </Sheet>
       )}
