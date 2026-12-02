@@ -322,4 +322,6 @@ export interface U3Lesson {
   schemaVersion: number;
   im: ImLesson;
   premo: PremoLesson;
+  /** R10: IM's image addresses by alt text (content/u3/images/6.3.<n>.json). */
+  images?: Record<string, string>;
 }

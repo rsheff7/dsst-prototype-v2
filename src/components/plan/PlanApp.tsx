@@ -24,7 +24,7 @@ import type { ProficiencyBand, WidaLevel } from '@/lib/eld/types';
 import { bandForLevel } from '@/lib/eld/types';
 import { LEVELS, TIER_WORDS, forTier, levelName, tierOf } from '@/lib/prep/levelTiers';
 import { findRoutine, routineTitle } from '@/lib/u3/routines';
-import { IMLines, MathText, type TableFill } from '@/components/u3/MathText';
+import { ImagesCtx, IMLines, MathText, type TableFill } from '@/components/u3/MathText';
 import U3ActivityNotes, { U3RoutineNotes } from '@/components/u3/U3ActivityNotes';
 import { ImCredit } from '@/components/u3/U3Notice';
 import { Check, Icon, Sheet, SheetTop, cx } from '@/components/prep/parts';
@@ -475,7 +475,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
         </div>
         <details className={s.more}>
           <summary>The crux task</summary>
-          <IMLines lines={crux.task.filter((l) => !/^\[image:|Attribution:/.test(l))} />
+          <IMLines lines={crux.task} />
         </details>
         <textarea
           id="plan-clo"
@@ -664,7 +664,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
         ? {
             label: 'Do the math',
             // Photos show only as alt text and credit here; IM's notes keep them.
-            see: <IMLines lines={a.task.filter((l) => !/^\[image:|Attribution:/.test(l))} fill={fill(`task:${a.id}`, a.response, !!st.said[`math:${a.id}`])} />,
+            see: <IMLines lines={a.task} fill={fill(`task:${a.id}`, a.response, !!st.said[`math:${a.id}`])} />,
             seeAs: 'task',
             prompt: 'Solve it the way a strong student would. Then say where you think students will get stuck.',
             criteria: ['Solved the task myself', 'Named one place students will get stuck', 'Know what I’ll listen for while they work'],
@@ -1137,13 +1137,13 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
               </div>
             )}
             <div className={s.flat}>
-              <IMLines lines={a.task.filter((l) => !/^\[image:|Attribution:/.test(l))} fill={fill(`task:${a.id}`, a.response, done)} />
+              <IMLines lines={a.task} fill={fill(`task:${a.id}`, a.response, done)} />
             </div>
           </>
         ) : c.kind === 'rounds' && !show ? (
           // Three Reads reads the problem, so the problem is on the card.
           <div className={s.flat}>
-            <IMLines lines={a.task.filter((l) => !/^\[image:|Attribution:/.test(l))} />
+            <IMLines lines={a.task} />
           </div>
         ) : (
           show && (
@@ -1842,6 +1842,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
   );
 
   return (
+    <ImagesCtx.Provider value={lesson.images ?? {}}>
     <Ctx.Provider value={{ st, toggle, setSheet, premo, plan, levels }}>
     <div className={cx(s.app, p.root)}>
       {st.view === 'home' && home}
@@ -1907,5 +1908,6 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
       )}
     </div>
     </Ctx.Provider>
+    </ImagesCtx.Provider>
   );
 }

@@ -40,6 +40,43 @@ import premo14 from '../../../content/u3/premo/6.3.14.json';
 import premo15 from '../../../content/u3/premo/6.3.15.json';
 import premo16 from '../../../content/u3/premo/6.3.16.json';
 import premo17 from '../../../content/u3/premo/6.3.17.json';
+import img1 from '../../../content/u3/images/6.3.1.json';
+import img2 from '../../../content/u3/images/6.3.2.json';
+import img3 from '../../../content/u3/images/6.3.3.json';
+import img4 from '../../../content/u3/images/6.3.4.json';
+import img5 from '../../../content/u3/images/6.3.5.json';
+import img6 from '../../../content/u3/images/6.3.6.json';
+import img7 from '../../../content/u3/images/6.3.7.json';
+import img8 from '../../../content/u3/images/6.3.8.json';
+import img9 from '../../../content/u3/images/6.3.9.json';
+import img10 from '../../../content/u3/images/6.3.10.json';
+import img11 from '../../../content/u3/images/6.3.11.json';
+import img12 from '../../../content/u3/images/6.3.12.json';
+import img13 from '../../../content/u3/images/6.3.13.json';
+import img14 from '../../../content/u3/images/6.3.14.json';
+import img15 from '../../../content/u3/images/6.3.15.json';
+import img16 from '../../../content/u3/images/6.3.16.json';
+import img17 from '../../../content/u3/images/6.3.17.json';
+
+const IMAGES: Record<string, Record<string, string>> = {
+  '6.3.1': img1,
+  '6.3.2': img2,
+  '6.3.3': img3,
+  '6.3.4': img4,
+  '6.3.5': img5,
+  '6.3.6': img6,
+  '6.3.7': img7,
+  '6.3.8': img8,
+  '6.3.9': img9,
+  '6.3.10': img10,
+  '6.3.11': img11,
+  '6.3.12': img12,
+  '6.3.13': img13,
+  '6.3.14': img14,
+  '6.3.15': img15,
+  '6.3.16': img16,
+  '6.3.17': img17,
+};
 
 export const UNIT = unitJson as unknown as Unit;
 export const ROUTINES = (routinesJson as unknown as { routines: Routine[] }).routines;
@@ -87,5 +124,5 @@ const PREMO: Record<string, PremoLesson> = {
 export const BUILT = UNIT.built.filter((c) => IM[c] && PREMO[c]);
 
 export function getLesson(code: string): U3Lesson | null {
-  return IM[code] && PREMO[code] ? { schemaVersion: 1, im: IM[code], premo: PREMO[code] } : null;
+  return IM[code] && PREMO[code] ? { schemaVersion: 1, im: IM[code], premo: PREMO[code], images: IMAGES[code] } : null;
 }

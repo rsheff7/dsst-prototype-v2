@@ -48,3 +48,11 @@
 .pilot { text-align: center; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; padding: 4px; background: var(--color-demand-medium-bg); color: var(--color-adapt); }
 .credit { font-size: 12px; color: var(--color-ink-muted); text-align: center; margin: 0; }
 .credit a { color: inherit; }
+
+/* R10: IM's images in tasks, with IM's credit under them and the long description folded. */
+.figure { margin: 4px 0; display: grid; gap: 4px; }
+.figure img { max-width: 100%; height: auto; border-radius: 8px; background: var(--color-card); }
+.figure figcaption { font-size: 12px; color: var(--color-ink-muted); }
+.imgDesc { font-size: 13px; color: var(--color-ink-muted); }
+.imgDesc summary { cursor: pointer; font-weight: 600; }
+@media print { .figure img { max-height: 3in; } }

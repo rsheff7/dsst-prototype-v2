@@ -1,5 +1,6 @@
 'use client';
 
+import { createContext, useContext, useState } from 'react';
 import type { ReactNode } from 'react';
 import s from './u3.module.css';
 import corrections from '../../../content/u3/corrections.json';
@@ -142,6 +143,44 @@ const headerKey = (row: string[]) => row.map((c) => c.trim().toLowerCase()).filt
 
 
 
+/**
+ * R10: IM's images, by alt text, for the lesson on screen (content/u3/images/6.3.<n>.json, from
+ * scripts/u3-images.mjs). Shown from IM's own servers; the alt text and IM's credit stay with each.
+ */
+export const ImagesCtx = createContext<Record<string, string>>({});
+const normAlt = (s: string) => s.replace(/\s+/g, ' ').trim();
+function ImFigure({ text }: { text: string }) {
+  const images = useContext(ImagesCtx);
+  const [failed, setFailed] = useState(false);
+  const m = /^\[image:\s*([\s\S]*?)\]\s*([\s\S]*)$/.exec(text);
+  const alt = normAlt(m?.[1] ?? text.replace(/^\[image:\s*|\]$/g, ''));
+  const src = Object.entries(images).find(([k]) => normAlt(k) === alt)?.[1];
+  const credit = m?.[2]?.trim();
+  if (!src || failed)
+    return (
+      <p className={s.image}>
+        <MathText>{alt}</MathText>
+        {credit && (
+          <>
+            {' '}
+            <MathText>{credit}</MathText>
+          </>
+        )}
+      </p>
+    );
+  return (
+    <figure className={s.figure}>
+      {/* eslint-disable-next-line @next/next/no-img-element -- IM's own image host; no optimization proxy for third-party images */}
+      <img src={src} alt={alt.replace(/\\\(|\\\)/g, '')} loading="lazy" onError={() => setFailed(true)} />
+      {credit && (
+        <figcaption>
+          <MathText>{credit}</MathText>
+        </figcaption>
+      )}
+    </figure>
+  );
+}
+
 export function IMLines({ lines, className, fill }: { lines: string[] | null | undefined; className?: string; fill?: TableFill }) {
   if (!lines?.length) return null;
   // The answer key for each of this run's tables: IM's completed table with the same header and rows.
@@ -150,7 +189,7 @@ export function IMLines({ lines, className, fill }: { lines: string[] | null | u
   let key: string[][] | null = null;
   let tableNo = 0;
   const blocks: (
-    | { kind: 'p'; text: string; note: string | null }
+    | { kind: 'p'; text: string; note: string | null; desc?: boolean }
     | { kind: 'ul'; items: string[] }
     | { kind: 't'; rows: string[][]; notes: string[] }
   )[] = [];
@@ -175,7 +214,11 @@ export function IMLines({ lines, className, fill }: { lines: string[] | null | u
       if (listing && !/^\[image:/.test(text) && text.split(/\s+/).length <= 30 && !noteFor(l)) {
         if (last.kind === 'ul') last.items.push(text);
         else blocks.push({ kind: 'ul', items: [text] });
-      } else blocks.push({ kind: 'p', text, note: noteFor(l) });
+      } else {
+        const prev = blocks[blocks.length - 1];
+        const desc = /^Description:/.test(l.trim()) && prev?.kind === 'p' && /^\[image:/.test(prev.text);
+        blocks.push({ kind: 'p', text, note: noteFor(l), desc });
+      }
     }
   }
   return (
@@ -192,9 +235,15 @@ export function IMLines({ lines, className, fill }: { lines: string[] | null | u
         ) : b.kind === 'p' ? (
           <div key={i} className={s.lines}>
           {/^\[image:/.test(b.text) ? (
-            <p key={i} className={s.image}>
-              <MathText>{b.text.replace(/^\[image:\s*|\]$/g, '')}</MathText>
-            </p>
+            <ImFigure text={b.text} />
+          ) : b.desc ? (
+            // IM's long description sits under a shown image as its alt; folded so it isn't read twice.
+            <details className={s.imgDesc}>
+              <summary>Image description</summary>
+              <p>
+                <MathText>{b.text}</MathText>
+              </p>
+            </details>
           ) : b.text.split(/\s+/).length > LONG ? (
             pairs(sentences(b.text)).map((x, j) => (
               <p key={j}>
