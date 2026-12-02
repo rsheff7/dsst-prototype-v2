@@ -60,6 +60,10 @@ interface PlanState {
   flags: Record<string, boolean>;
   /** What the teacher wrote into blank table cells. */
   cells: Record<string, string>;
+  /** R2: what the teacher will say, typed on the Three Reads and release cards, by card id. */
+  scripts: Record<string, string>;
+  /** R3: the teacher's predictions on the first rehearsal card, before the tool's show. */
+  predict: { strategy: string; misconception: string; done: '' | 'submitted' | 'skipped' };
 }
 
 const fresh = (): PlanState => ({
@@ -78,6 +82,8 @@ const fresh = (): PlanState => ({
   said: {},
   ticks: {},
   flags: {},
+  scripts: {},
+  predict: { strategy: '', misconception: '', done: '' },
   cells: {},
 });
 
@@ -1162,6 +1168,44 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
             </div>
           )
         )}
+        {isFirst && (
+          <div className={cx(s.stack, s.flat)} style={{ gap: 6 }}>
+            <span className={s.lab}>Predict first</span>
+            <label htmlFor="predict-strategy" className={s.small}>
+              One way a student might solve it
+            </label>
+            <textarea id="predict-strategy" value={st.predict.strategy} placeholder="A strategy you expect…" onChange={(e) => update((x) => ({ predict: { ...x.predict, strategy: e.target.value } }))} />
+            <label htmlFor="predict-misconception" className={s.small}>
+              One misconception you expect
+            </label>
+            <textarea id="predict-misconception" value={st.predict.misconception} placeholder="Where a student might go wrong…" onChange={(e) => update((x) => ({ predict: { ...x.predict, misconception: e.target.value } }))} />
+            {gate ? (
+              <div className={s.row}>
+                <button type="button" className={cx(s.btn, s.sm)} onClick={() => update((x) => ({ predict: { ...x.predict, done: 'submitted' } }))}>
+                  Save, then show the tool’s
+                </button>
+                <button type="button" className={cx(s.btn, s.sm, s.ghost)} onClick={() => update((x) => ({ predict: { ...x.predict, done: 'skipped' } }))}>
+                  Skip
+                </button>
+              </div>
+            ) : (
+              <span className={cx(s.muted, s.small)}>{st.predict.done === 'skipped' ? 'Skipped.' : 'Saved to your planning record.'} The tool’s strategies and misconceptions show once you’ve solved it.</span>
+            )}
+          </div>
+        )}
+        {(c.kind === 'rounds' || c.kind === 'release') && (
+          <div className={s.stack} style={{ gap: 4 }}>
+            <label htmlFor={`script-${c.id}`} className={s.lab}>
+              Your script
+            </label>
+            <textarea
+              id={`script-${c.id}`}
+              value={st.scripts[c.id] ?? ''}
+              placeholder={c.kind === 'rounds' ? 'Type what you’ll say for each read…' : 'Type how you’ll send students to work…'}
+              onChange={(e) => update((x) => ({ scripts: { ...x.scripts, [c.id]: e.target.value } }))}
+            />
+          </div>
+        )}
         {c.kind === 'release' && (
           <div className={s.stack} style={{ gap: 4 }}>
             <span className={s.lab}>Language supports · posted for the class</span>
@@ -1208,7 +1252,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
           </div>
         )}
 
-        {done && (
+        {done && !gate && (
           <div className={cx(s.stack, s.reveal)}>
             {!inRounds && (
               <>
@@ -1425,6 +1469,13 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
       ...BANDS.filter((b) => !levels.length || levels.some((l) => bandForLevel(l) === b)).map((b) => `Supports, ${BAND_LEVELS[b]}: ${[...(plan.crux.release.byBand[b].supports ?? [plan.crux.release.byBand[b].frame]), ...(plan.crux.release.byBand[b].bank?.length ? [`word bank: ${plan.crux.release.byBand[b].bank!.join(', ')}`] : [])].join(' / ')}`),
       `Exemplar: ${q(plan.clo.exemplar)}`,
       `My sentence: ${st.clo || '(not written)'}`,
+      ``,
+      `## Predictions (before the tool's)`,
+      st.predict.done === 'skipped' && !st.predict.strategy && !st.predict.misconception ? '(skipped)' : `Strategy: ${st.predict.strategy || '(none)'}`,
+      ...(st.predict.done === 'skipped' && !st.predict.strategy && !st.predict.misconception ? [] : [`Misconception: ${st.predict.misconception || '(none)'}`]),
+      ``,
+      `## My scripts`,
+      ...((plan.rehearsal ?? []).filter((c) => st.scripts[c.id]?.trim()).map((c) => `${c.name}: ${st.scripts[c.id].trim()}`).concat(Object.values(st.scripts).some((v) => v.trim()) ? [] : ['(none typed)'])),
       ``,
       `## Cool-down, as a student`,
       ...coolCells(),
