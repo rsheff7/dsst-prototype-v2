@@ -89,13 +89,13 @@ const fresh = (): PlanState => ({
 });
 
 const STEPS = [
-  { key: 'goal', name: 'Understand the end goal', short: 'Goal', min: 4 },
-  { key: 'clo', name: 'The language objective', short: 'Language', min: 5 },
-  { key: 'cool', name: 'Do the cool-down', short: 'Cool-down', min: 5 },
+  { key: 'goal', name: 'Understand the end goal', short: 'Goal', min: 2 },
+  { key: 'clo', name: 'The language objective', short: 'Language', min: 3 },
+  { key: 'cool', name: 'Do the cool-down', short: 'Cool-down', min: 3 },
   { key: 'choose', name: 'Choose what to rehearse', short: 'Choose', min: 1 },
   { key: 'rehearse', name: 'Rehearse', short: 'Rehearse', min: 10 },
-  { key: 'synth', name: 'Lesson synthesis', short: 'Synthesis', min: 3 },
-  { key: 'carry', name: 'Carry it', short: 'Carry', min: 2 },
+  { key: 'synth', name: 'Lesson synthesis', short: 'Synthesis', min: 1 },
+  { key: 'carry', name: 'Carry it', short: 'Carry', min: 1 },
 ] as const;
 /** Each activity added beyond the crux adds about this much rehearsal. */
 const PER_EXTRA = 4;
@@ -103,14 +103,15 @@ const PER_EXTRA = 4;
 /** A move is every card but Do the task; Three Reads and the by-level card count as one. */
 const isMove = (c: RehearsalCard) => c.kind !== 'math';
 /**
- * An estimate of minutes for Rehearse: about 3 to solve each task, and about 1.5 for each
+ * An estimate of minutes for Rehearse: about 2 to solve each task, and about 1 for each
  * thing said aloud (each round of Three Reads, each WIDA band on a by-level card). Not a
  * limit: Robert removed the time budget (2026-11-03) until real teachers are timed.
+ * Robert set the whole prep to read about 23 min for the crux alone (2026-12-01).
  */
 const rehearseMinutes = (cs: RehearsalCard[], bandsPicked: number) =>
   Math.round(
     cs.reduce(
-      (n, c) => n + (c.kind === 'math' ? 3 : 1.5 * (c.kind === 'rounds' ? (c.rounds?.length ?? 1) : c.kind === 'levels' ? bandsPicked : 1)),
+      (n, c) => n + (c.kind === 'math' ? 2 : 1 * (c.kind === 'rounds' ? (c.rounds?.length ?? 1) : c.kind === 'levels' ? bandsPicked : 1)),
       0,
     ),
   );
