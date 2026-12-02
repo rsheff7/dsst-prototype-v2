@@ -1039,6 +1039,9 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
     const checks = skipped?.checks ?? c.checks;
     const n = roundsOf(c);
     const sec = sectionOfCard(c, a.slot, m?.kind);
+    // R3: the first card asks for a prediction; the tool's strategies and misconceptions wait for it.
+    const isFirst = deck[0]?.id === c.id;
+    const gate = isFirst && !st.predict.done;
     const inRounds = c.kind === 'rounds' || c.kind === 'levels';
     const current = Array.from({ length: n }, (_, r) => r).find((r) => !roundDone(c, r)) ?? n;
     const done = current >= n;
@@ -1636,6 +1639,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
       const i = deckIndex();
       const c = deck[i];
       const r = Array.from({ length: roundsOf(c) }, (_, x) => x).find((x) => !roundDone(c, x));
+      if (i === 0 && !st.predict.done) return btn('Save my predictions', () => update((x) => ({ predict: { ...x.predict, done: 'submitted' } })));
       if (r !== undefined) return btn(c.kind === 'math' ? 'I solved it' : 'I said it', () => toggle('said', roundKey(c, r)));
       if (i < deck.length - 1)
         return btn('Next card →', () => {
