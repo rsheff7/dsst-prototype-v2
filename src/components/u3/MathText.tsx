@@ -152,10 +152,12 @@ const normAlt = (s: string) => s.replace(/\s+/g, ' ').trim();
 function ImFigure({ text }: { text: string }) {
   const images = useContext(ImagesCtx);
   const [failed, setFailed] = useState(false);
-  const m = /^\[image:\s*([\s\S]*?)\]\s*([\s\S]*)$/.exec(text);
-  const alt = normAlt(m?.[1] ?? text.replace(/^\[image:\s*|\]$/g, ''));
-  const src = Object.entries(images).find(([k]) => normAlt(k) === alt)?.[1];
-  const credit = m?.[2]?.trim();
+  // "[image#2: X]" is IM's second figure with alt text X (scripts/u3-extract.mjs numbers them).
+  const m = /^\[image(?:#(\d+))?:\s*([\s\S]*?)\]\s*([\s\S]*)$/.exec(text);
+  const alt = normAlt(m?.[2] ?? text.replace(/^\[image(?:#\d+)?:\s*|\]$/g, ''));
+  const key = alt + (m?.[1] ? `#${m[1]}` : '');
+  const src = Object.entries(images).find(([k]) => normAlt(k) === key)?.[1];
+  const credit = m?.[3]?.trim();
   if (!src || failed)
     return (
       <p className={s.image}>
@@ -206,17 +208,19 @@ export function IMLines({ lines, className, fill }: { lines: string[] | null | u
     } else {
       let text = tidy(l.replace(/\s*\[image: Expand image\]/g, ''));
       // IM sometimes ends a paragraph with an image caption that the next line repeats in full.
-      const inline = /\s*\[image: ([^\]]*)\]$/.exec(text);
-      if (inline && !text.startsWith('[image:') && clean[i + 1]?.includes(inline[1])) text = text.slice(0, inline.index);
+      const inline = /\s*\[image(?:#\d+)?: ([^\]]*)\]$/.exec(text);
+      if (inline && !/^\[image(#\d+)?:/.test(text) && clean[i + 1]?.includes(inline[1])) text = text.slice(0, inline.index);
       const last = blocks[blocks.length - 1];
       // Short lines after a line that ends in a colon are IM's list items.
       const listing = last && ((last.kind === 'p' && /:$/.test(last.text)) || last.kind === 'ul');
-      if (listing && !/^\[image:/.test(text) && text.split(/\s+/).length <= 30 && !noteFor(l)) {
+      if (listing && !/^\[image(#\d+)?:/.test(text) && text.split(/\s+/).length <= 30 && !noteFor(l)) {
         if (last.kind === 'ul') last.items.push(text);
         else blocks.push({ kind: 'ul', items: [text] });
       } else {
         const prev = blocks[blocks.length - 1];
-        const desc = /^Description:/.test(l.trim()) && prev?.kind === 'p' && /^\[image:/.test(prev.text);
+        const desc = /^Description:/.test(l.trim()) && prev?.kind === 'p' && /^\[image(#\d+)?:/.test(prev.text);
+        // A figure IM repeats as its full-size copy shows once.
+        if (/^\[image(#\d+)?:/.test(text) && blocks.slice(-2).some((b) => b.kind === 'p' && b.text === text)) continue;
         blocks.push({ kind: 'p', text, note: noteFor(l), desc });
       }
     }
@@ -234,7 +238,7 @@ export function IMLines({ lines, className, fill }: { lines: string[] | null | u
           </ul>
         ) : b.kind === 'p' ? (
           <div key={i} className={s.lines}>
-          {/^\[image:/.test(b.text) ? (
+          {/^\[image(#\d+)?:/.test(b.text) ? (
             <ImFigure text={b.text} />
           ) : b.desc ? (
             // IM's long description sits under a shown image as its alt; folded so it isn't read twice.

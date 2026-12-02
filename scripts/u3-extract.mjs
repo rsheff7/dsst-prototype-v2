@@ -26,7 +26,25 @@ const TG = path.resolve('content/u3/tg');
 const OUT = path.resolve('content/u3/im');
 const lessons = process.argv.slice(2).length ? process.argv.slice(2) : ['5', '6', '7', '8', '9'];
 
-const read = (f) => fs.readFileSync(path.join(SRC, f), 'utf8').split('\n').map((l) => l.trim());
+/**
+ * R10: number IM's figures so two images with the same alt text stay apart. IM prints each
+ * figure as "[image: X] [image: Expand image]" then a full-size copy "[image: X]"; the copy
+ * gets the same name and is dropped below. The nth figure with alt X becomes "[image#n: X]"
+ * (n ≥ 2), matching scripts/u3-images.mjs, which numbers the page's <img> tags the same way.
+ */
+const numberFigures = (text) => {
+  const seen = {};
+  let last = null; // { alt, name, expanded }
+  return text.replace(/\[image: ([^\]]*)\]/g, (tok, alt) => {
+    if (alt === 'Expand image') { if (last) last.expanded = true; return tok; }
+    if (last && last.expanded && last.alt === alt) { const name = last.name; last = null; return name; }
+    seen[alt] = (seen[alt] ?? 0) + 1;
+    const name = seen[alt] > 1 ? `[image#${seen[alt]}: ${alt}]` : tok;
+    last = { alt, name, expanded: false };
+    return name;
+  });
+};
+const read = (f) => numberFigures(fs.readFileSync(path.join(SRC, f), 'utf8')).split('\n').map((l) => l.trim());
 const isHead = (l) => l.startsWith('## ');
 const head = (l) => l.replace(/^##\s*/, '').trim();
 const GATED = /Teachers with a valid work email address/;
@@ -35,7 +53,8 @@ const content = (lines) => {
   const out = [];
   for (const l of lines) {
     if (!l || l === '|' || GATED.test(l)) continue;
-    if (/^\[image:/.test(l) && out[out.length - 1] === l) continue;
+    // IM's full-size copy of a figure, right after it or after its description.
+    if (/^\[image(#\d+)?:/.test(l) && out.slice(-2).some((o) => o.replace(/\s*\[image: Expand image\]$/, '') === l)) continue;
     out.push(l);
   }
   return out;

@@ -79,7 +79,8 @@ for (const f of imFiles) {
     for (const e of a.ell) if (!findRoutine(e.routine)) err(`${at} ${a.id}`, `support routine not in catalog: ${e.routine}`);
   }
   if (!l.coolDown.task) warn(at, 'no cool-down task');
-  for (const s of verbatim) if (!inSources(src, s)) err(at, `not in the sources: "${norm(s).slice(0, 70)}…"`);
+  // "[image#2: …]" numbers IM's repeated figures (u3-extract.mjs); the sources keep "[image: …]".
+  for (const s of verbatim) if (!inSources(src, s.replace(/\[image#\d+:/g, '[image:'))) err(at, `not in the sources: "${norm(s).slice(0, 70)}…"`);
 }
 
 // ---------------------------------------------------------------------------

@@ -25,11 +25,21 @@ for (const n of lessons) {
     const res = await fetch(`${BASE}/${n}/${page}.html`, { headers: { 'User-Agent': 'Mozilla/5.0' } });
     if (!res.ok) continue;
     const html = await res.text();
+    // Number figures as u3-extract.mjs does: a full-size copy after "Expand image" is the same
+    // figure; the nth figure with the same alt text is keyed "alt#n" (n ≥ 2).
+    const seen = {};
+    let last = null;
     for (const m of html.matchAll(/<img\b[^>]*>/g)) {
-      const alt = /\balt="([^"]*)"/.exec(m[0])?.[1];
+      const rawAlt = /\balt="([^"]*)"/.exec(m[0])?.[1];
       const src = /\bsrc="([^"]*)"/.exec(m[0])?.[1];
-      if (!alt || !src || !/^https:\/\/cms-assets\.illustrativemathematics\.org\//.test(src)) continue;
-      const key = decode(alt).replace(/\\\\/g, '\\').trim();
+      if (rawAlt == null) continue;
+      const alt = decode(rawAlt);
+      if (alt === 'Expand image') { if (last) last.expanded = true; continue; }
+      if (last && last.expanded && last.alt === alt) { last = null; continue; }
+      seen[alt] = (seen[alt] ?? 0) + 1;
+      last = { alt, expanded: false };
+      if (!src || !/^https:\/\/cms-assets\.illustrativemathematics\.org\//.test(src)) continue;
+      const key = alt.replace(/\\\\/g, '\\').trim() + (seen[alt] > 1 ? `#${seen[alt]}` : '');
       if (!map[key]) map[key] = src;
     }
   }
