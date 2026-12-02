@@ -157,3 +157,16 @@
 .confirmBtns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .confirmCancel { background: transparent; border-color: var(--color-line); color: var(--color-ink); }
 .confirmDestructive { background: #c0392b; border-color: #c0392b; color: #fff; }
+
+/* R11: section colors (tokens in globals.css, map in src/lib/sections.ts). */
+.sec { display: inline-flex; align-items: center; width: fit-content; font-size: 12px; font-weight: 700; letter-spacing: 0.02em; padding: 3px 9px; border-radius: 999px; color: var(--st); background: var(--sb); border: 1px solid var(--sbo); }
+.secCard { border-left: 4px solid var(--sbo); }
+.secLab { color: var(--st); }
+.sec_warmup { --st: var(--sec-warmup-text); --sb: var(--sec-warmup-bg); --sbo: var(--sec-warmup-border); }
+.sec_launch { --st: var(--sec-launch-text); --sb: var(--sec-launch-bg); --sbo: var(--sec-launch-border); }
+.sec_work { --st: var(--sec-work-text); --sb: var(--sec-work-bg); --sbo: var(--sec-work-border); }
+.sec_activitySynthesis { --st: var(--sec-activitySynthesis-text); --sb: var(--sec-activitySynthesis-bg); --sbo: var(--sec-activitySynthesis-border); }
+.sec_lessonSynthesis { --st: var(--sec-lessonSynthesis-text); --sb: var(--sec-lessonSynthesis-bg); --sbo: var(--sec-lessonSynthesis-border); }
+.sec_coolDown { --st: var(--sec-coolDown-text); --sb: var(--sec-coolDown-bg); --sbo: var(--sec-coolDown-border); }
+.sec_language { --st: var(--sec-language-text); --sb: var(--sec-language-bg); --sbo: var(--sec-language-border); }
+@media print { .sec { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }

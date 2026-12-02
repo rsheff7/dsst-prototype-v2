@@ -1,6 +1,15 @@
 @import "tailwindcss";
 
 :root {
+  /* R11 section colors (src/lib/sections.ts). Text on its own tint and on white meets WCAG AA. */
+  --sec-warmup-text: #44505C;     --sec-warmup-bg: #EEF1F4;     --sec-warmup-border: #8C99A6;
+  --sec-launch-text: #1C4A82;     --sec-launch-bg: #E7EFFA;     --sec-launch-border: #4F82C8;
+  --sec-work-text: #0E5A56;       --sec-work-bg: #E2F3F1;       --sec-work-border: #2E9B92;
+  --sec-activitySynthesis-text: #5A2B8C; --sec-activitySynthesis-bg: #F0E9FA; --sec-activitySynthesis-border: #9566CF;
+  --sec-lessonSynthesis-text: #6E4300;   --sec-lessonSynthesis-bg: #FCF0DA;   --sec-lessonSynthesis-border: #D19A2E;
+  --sec-coolDown-text: #3A5934;   --sec-coolDown-bg: #E8F1E4;   --sec-coolDown-border: #6F9B66;
+  --sec-language-text: #8A1E4E;   --sec-language-bg: #FBE7EF;   --sec-language-border: #CF5E8F;
+
   /* Surfaces — warm cream-white, slightly different from Premo's */
   --color-surface: #F4F2EC;
   --color-card: #FFFFFF;

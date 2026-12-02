@@ -63,6 +63,22 @@ All sizes assume mobile viewport (375–430px wide).
 | `--color-surface` | Page background | App canvas |
 | `--color-surface-sunk` | Recessed surface | Pills, flat containers |
 
+### Section colors (R11)
+
+One color per section type, everywhere it appears: step headers, rehearsal cards (4px left rule plus a section tag), activity slot tags, the in-class card and the printed record. Map: `src/lib/sections.ts`. Tokens: `--sec-<key>-text / -bg / -border` in `src/app/globals.css`. Contrast check: `node scripts/check-contrast.mjs` (WCAG AA, text on tint and on white).
+
+| Section | Key | Text | Tint |
+|---|---|---|---|
+| Warm-up | `warmup` | #44505C | #EEF1F4 |
+| Launch (Three Reads) | `launch` | #1C4A82 | #E7EFFA |
+| Work time (release, student moments) | `work` | #0E5A56 | #E2F3F1 |
+| Activity synthesis | `activitySynthesis` | #5A2B8C | #F0E9FA |
+| Lesson synthesis | `lessonSynthesis` | #6E4300 | #FCF0DA |
+| Cool-down | `coolDown` | #3A5934 | #E8F1E4 |
+| Language (objective, supports, levels) | `language` | #8A1E4E | #FBE7EF |
+
+Crux stays `--color-crux-accent`: it marks which activity, not a part of the lesson. Section colors are categorical: never use them for emphasis.
+
 ### Color rules
 
 - **Ink** = the reader should attend to this.

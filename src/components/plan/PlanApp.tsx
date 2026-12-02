@@ -25,6 +25,7 @@ import { bandForLevel } from '@/lib/eld/types';
 import { LEVELS, TIER_WORDS, forTier, levelName, tierOf } from '@/lib/prep/levelTiers';
 import { findRoutine, routineTitle } from '@/lib/u3/routines';
 import { ImagesCtx, IMLines, MathText, type TableFill } from '@/components/u3/MathText';
+import { SECTIONS, sectionOfCard, sectionOfSlot, sectionOfStep, type Section } from '@/lib/sections';
 import U3ActivityNotes, { U3RoutineNotes } from '@/components/u3/U3ActivityNotes';
 import { ImCredit } from '@/components/u3/U3Notice';
 import { Check, Icon, Sheet, SheetTop, cx } from '@/components/prep/parts';
@@ -243,6 +244,12 @@ function Frames() {
     );
   }
 
+/** R11: a section's label in its one color (src/lib/sections.ts). */
+function SecTag({ sec }: { sec: Section | null }) {
+  return sec ? <span className={cx(p.sec, p[`sec_${sec}`])}>{SECTIONS[sec]}</span> : null;
+}
+const secCls = (sec: Section | null) => (sec ? cx(p.secCard, p[`sec_${sec}`]) : undefined);
+
 const BANDS = ['emerging', 'developing', 'expanding'] as const;
 const BAND_LEVELS: Record<ProficiencyBand, string> = { emerging: 'Levels 1–2', developing: 'Levels 3–4', expanding: 'Levels 5–6' };
 
@@ -395,7 +402,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
               <div className={p.actBlock}>
                 <div className={p.actInfo}>
                   <span className={p.actTitle}>{a.id} · {a.title}</span>
-                  <span className={cx(s.pill, a.id === cruxId && s.pillCrux)}>{a.id === cruxId ? 'Crux' : SLOT[a.slot]}</span>
+                  {a.id === cruxId ? <span className={cx(s.pill, s.pillCrux)}>Crux</span> : sectionOfSlot(a.slot) ? <SecTag sec={sectionOfSlot(a.slot)} /> : <span className={s.pill}>{SLOT[a.slot]}</span>}
                 </div>
                 {premo.watchFor[a.id] && (
                   <p className={s.tlWatch}>
@@ -880,8 +887,9 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
                 };
     const said = !!st.said[c.id];
     const lang = c.kind === 'launch' || c.kind === 'release' || c.kind === 'synthesis' || m?.kind === 'language';
+    const sec = sectionOfCard({ kind: c.kind === 'launch' ? 'rounds' : c.kind === 'moment' ? 'moment' : c.kind }, a.slot, m?.kind);
     return (
-      <article className={cx(s.scard, isCrux && s.scardCrux)}>
+      <article className={cx(s.scard, isCrux && s.scardCrux, secCls(sec))}>
         <div className={s.row}>
           <span className={s.pill}>
             {a.id} {a.title}
@@ -1024,6 +1032,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
     const say = skipped?.say ?? c.say;
     const checks = skipped?.checks ?? c.checks;
     const n = roundsOf(c);
+    const sec = sectionOfCard(c, a.slot, m?.kind);
     const inRounds = c.kind === 'rounds' || c.kind === 'levels';
     const current = Array.from({ length: n }, (_, r) => r).find((r) => !roundDone(c, r)) ?? n;
     const done = current >= n;
@@ -1087,7 +1096,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
     };
 
     return (
-      <article className={cx(s.scard, isCrux && s.scardCrux)}>
+      <article className={cx(s.scard, isCrux && s.scardCrux, secCls(sec))}>
         {/* One persistent live region, so screen readers hear each change on the card. */}
         <span className={p.srOnly} aria-live="polite">
           {done
@@ -1102,6 +1111,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
             <span className={s.pill}>
               {a.id} {a.title}
             </span>
+            <SecTag sec={sec} />
             {isCrux && <Term term="Crux" className={s.pillCrux} />}
             {c.routine && <RoutineChip name={c.routine} />}
             {c.language && <Term term="Language" className={s.pillMll} />}
@@ -1709,6 +1719,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
         <main className={s.main}>
           <header className={s.stephead}>
             <span className={s.eyebrow}>Step {i + 1} · About {minutes(x.key, x.min)} min</span>
+            <SecTag sec={sectionOfStep(x.key)} />
             <h2>{x.name}</h2>
           </header>
           {STEP_VIEWS[i]()}
@@ -1742,7 +1753,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
           </p>
         </section>
         <div className={s.mv}>
-          <span className={s.lab}>Launch · Three Reads</span>
+          <span className={cx(s.lab, p.secLab, p.sec_launch)}>Launch · Three Reads</span>
           {plan.crux.threeReads.map((r, i) => (
             <span key={i} className={s.mvDo}>
               {i + 1}. <MathText>{q(r.say)}</MathText>
@@ -1762,7 +1773,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
           ) : null;
         })()}
         <div className={s.mv}>
-          <span className={s.lab}>Release</span>
+          <span className={cx(s.lab, p.secLab, p.sec_work)}>Release · Work time</span>
           <span className={s.mvDo}>
             <MathText>{q(plan.crux.release.say)}</MathText>
           </span>
@@ -1772,7 +1783,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
         </div>
         <Frames />
         <div className={s.mv}>
-          <span className={s.lab}>Synthesis · {routineTitle(plan.crux.synthesis.routine)}</span>
+          <span className={cx(s.lab, p.secLab, p.sec_activitySynthesis)}>Activity synthesis · {routineTitle(plan.crux.synthesis.routine)}</span>
           {/* What the teacher rehearsed on the synthesis card, when there is one. */}
           <span className={s.mvDo}>
             <MathText>{q(plan.crux.synthesis.prompt)}</MathText>
