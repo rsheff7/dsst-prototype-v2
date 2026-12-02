@@ -225,7 +225,7 @@ function Frames() {
           const x = plan.crux.release.byBand?.[r.band] ?? premo.cruxLanguage.byBand[r.band];
           return (
             <div key={r.key} className={s.pc}>
-              <span className={s.lv}>{r.label}</span>
+              <span className={cx(s.lv, p.secLab, p.sec_language)}>{r.label}</span>
               {(x.frame || ('supports' in x && x.supports?.length)) && (
                 <>
                   {r.tier && <span className={cx(s.muted, s.small)}>{TIER_WORDS[r.tier].frame}:</span>}
@@ -301,7 +301,7 @@ function BoardCLO({ plan, levels, big }: { plan: PlanLesson; levels?: WidaLevel[
       <span className={s.lab}>Language supports</span>
       {bands.map((b) => (
         <div key={b} className={s.stack} style={{ gap: 4 }}>
-          <span className={s.lv}>{BAND_LEVELS[b]}</span>
+          <span className={cx(s.lv, p.secLab, p.sec_language)}>{BAND_LEVELS[b]}</span>
           <SupportList x={plan.crux.release.byBand[b]} big={big?.frame} />
         </div>
       ))}
@@ -960,11 +960,11 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
     const picked = (['emerging', 'developing', 'expanding'] as const).filter((b) => levels.some((l) => bandForLevel(l) === b));
     return picked.length ? picked : ['emerging', 'developing', 'expanding'];
   };
-  const BAND_LEVELS: Record<ProficiencyBand, string> = { emerging: '1–2', developing: '3–4', expanding: '5–6' };
+  const BAND_NUMS: Record<ProficiencyBand, string> = { emerging: '1–2', developing: '3–4', expanding: '5–6' };
   /** "WIDA level 4" for the levels picked in a band, or the band's range when none are. */
   const bandName = (b: ProficiencyBand) => {
     const ls = levels.filter((l) => bandForLevel(l) === b);
-    return ls.length ? `WIDA level ${ls.join(' and ')}` : `WIDA levels ${BAND_LEVELS[b]}`;
+    return ls.length ? `WIDA level ${ls.join(' and ')}` : `WIDA levels ${BAND_NUMS[b]}`;
   };
   /** How many short rounds a card has (1 for most). */
   const roundsOf = (c: RehearsalCard) => (c.kind === 'rounds' ? (c.rounds?.length ?? 1) : c.kind === 'levels' ? bandsToRehearse().length : 1);
@@ -1215,7 +1215,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
             <span className={s.lab}>Language supports · posted for the class</span>
             {(levels.length ? BANDS.filter((b) => levels.some((l) => bandForLevel(l) === b)) : BANDS).map((b) => (
               <div key={b} className={s.stack} style={{ gap: 4 }}>
-                <span className={s.lv}>{BAND_LEVELS[b]}</span>
+                <span className={cx(s.lv, p.secLab, p.sec_language)}>{BAND_LEVELS[b]}</span>
                 <SupportList x={plan.crux.release.byBand[b]} />
               </div>
             ))}
@@ -2054,7 +2054,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
         <Sheet onClose={() => setSheet(null)}>
           <SheetTop eyebrow="Class ELD profile" onClose={() => setSheet(null)} />
           <p className={cx(s.muted, s.small, p.sheetBody)}>
-            The WIDA levels of the multilingual learners in this class. Supports are written for Levels 1–2, 3–4 and 5–6; at Levels 2, 4 and 6 the frame is held back and students take one extra step.
+            The WIDA levels of the multilingual learners in this class. Supports are written for Levels 1–2, 3–4 and 5–6. Within each pair, the higher level gets less help and a stretch.
           </p>
           <div className={s.chips}>
             {LEVELS.map((l) => (
