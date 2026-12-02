@@ -251,6 +251,25 @@ function Frames() {
     );
   }
 
+/**
+ * A board line with its math words in bold rather than quotation marks (Elena, Dec 1): on a
+ * student-facing board, quotation marks read as quoted speech. “per,” → **per**,
+ */
+function BoardLine({ text }: { text: string }) {
+  const parts = text.split(/“([^”]+?)([.,]?)”/g);
+  return (
+    <>
+      {parts.map((x, i) =>
+        i % 3 === 1 ? (
+          <b key={i}>{x}</b>
+        ) : (
+          <span key={i}>{x}</span>
+        ),
+      )}
+    </>
+  );
+}
+
 /** R11: a section's label in its one color (src/lib/sections.ts). */
 function SecTag({ sec }: { sec: Section | null }) {
   return sec ? <span className={cx(p.sec, p[`sec_${sec}`])}>{SECTIONS[sec]}</span> : null;
@@ -292,11 +311,11 @@ function BoardCLO({ plan, levels, big }: { plan: PlanLesson; levels?: WidaLevel[
     <div className={s.stack}>
       <p className={cx(s.goal, big?.line)} style={{ margin: 0 }}>
         <span className={s.lab}>Content </span>
-        {plan.clo.board.content}
+        <BoardLine text={plan.clo.board.content} />
       </p>
       <p className={cx(s.goal, big?.line)} style={{ margin: 0 }}>
         <span className={s.lab}>Language </span>
-        {plan.clo.board.language}
+        <BoardLine text={plan.clo.board.language} />
       </p>
       <span className={s.lab}>Language supports</span>
       {bands.map((b) => (
@@ -1471,10 +1490,10 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
         <div className={cx(p.prBlock, p.secCard, p.sec_language)}>
           <h2 className={cx(p.secLab, p.sec_language)}>Language objective</h2>
           <p>
-            <b>Content:</b> {plan.clo.board.content}
+            <b>Content:</b> <BoardLine text={plan.clo.board.content} />
           </p>
           <p>
-            <b>Language:</b> {plan.clo.board.language}
+            <b>Language:</b> <BoardLine text={plan.clo.board.language} />
           </p>
           <p>
             <b>Function:</b> {(plan.clo.functions ?? [plan.clo.function]).join(' + ')} · <b>Math words:</b> {plan.clo.precise.join(', ')}
@@ -1616,10 +1635,10 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
         <div className={p.poster}>
           <span className={s.eyebrow}>Lesson {im.code} · Language objective</span>
           <p className={p.posterBig}>
-            <b>Content:</b> {plan.clo.board.content}
+            <b>Content:</b> <BoardLine text={plan.clo.board.content} />
           </p>
           <p className={p.posterBig}>
-            <b>Language:</b> {plan.clo.board.language}
+            <b>Language:</b> <BoardLine text={plan.clo.board.language} />
           </p>
           {(levels.length ? BANDS.filter((b) => levels.some((l) => bandForLevel(l) === b)) : BANDS).map((b) => (
             <div key={b} className={s.stack} style={{ gap: 4 }}>
@@ -1925,9 +1944,9 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
           </span>
           <span className={s.eyebrow}>Language objective</span>
           <p className={s.nowSay} style={{ fontSize: 19 }}>
-            {plan.clo.board.content}
+            <BoardLine text={plan.clo.board.content} />
             <br />
-            {plan.clo.board.language}
+            <BoardLine text={plan.clo.board.language} />
           </p>
         </section>
         <div className={s.mv}>
