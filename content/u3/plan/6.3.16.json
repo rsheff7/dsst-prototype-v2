@@ -20,17 +20,32 @@
   "Non-crux activities carry no language supports (D7).",
   "2026-11-15: persona review fixes. New clo.form (the steps are blanks, and the reason adds 1 ___ is ___%), so it no longer answers question 5. Exemplar, posted, release, m5 and check sounds follow it. Band frames rewritten: emerging keeps both steps and the 1-minute reason; developing and expanding add a clause. Nonverbal moves are student actions; expanding no longer assumes a double number line. Three Reads shows IM’s lines word for word. Release show no longer repeats Today’s frame. m5 has one say line. “IM:” dropped before Three Reads and Collect and Display. goingOn for m1 and m2, release say, beforeClass reworded.",
   "2026-11-15: round-2 review fixes: the reason sentence now finishes (“and ___ of them is ___%”) in the form, band frames and every model sentence; the board quotes “multiply by 100”; correct-but-informal ideas moved from misconceptions to barriers; beforeClass[2] reworded.",
-  "2026-11-15: round-3 review fixes: the reason is now the quotient as a part of the whole, per 100 (form, exemplar, developing and expanding frames in plan and Premo, posted, release, m5 and check sounds). The 1-minute row stays in the synthesis, IM’s place for it; the emerging frame keeps its 1-minute reason. Math cards 16.1–16.3 have empty show (it repeated IM’s task)."
+  "2026-11-15: round-3 review fixes: the reason is now the quotient as a part of the whole, per 100 (form, exemplar, developing and expanding frames in plan and Premo, posted, release, m5 and check sounds). The 1-minute row stays in the synthesis, IM’s place for it; the emerging frame keeps its 1-minute reason. Math cards 16.1–16.3 have empty show (it repeated IM’s task).",
+  "2026-12-01: R5 rebuilt to DSST’s language spec (docs/language-spec.md): clo.form deleted; functions Generalize + Justify/support, demand, mortar and a noticing prompt added; the board language line names the action and no longer implies a sentence; each band now has portable supports (no minutes, no 20, no names; the steps stay blanks so supports don’t answer question 5) and a portable stretch, the same generalize-and-justify function at every band; Levels 5–6 get a mortar bank; Premo frames and stretches mirror the plan; posted sentence shows the Levels 3–4 supports in use; “Today’s frame” lines now point to the supports for each level. IM’s phrase (“___ minutes is ___% of 20 minutes”) stays posted at release as IM’s own support."
  ],
  "story": "Lesson 16 ends the percentages section. Students build one rule for what percentage one number is of another, for any numbers: divide, then multiply by 100.",
  "previous": "In Lesson 15 students found A% of B efficiently. Today both numbers are known, and they find the percentage.",
  "clo": {
   "imGoal": "Generalize a process for finding the percentage that C is of B and justify (orally) why this can be abstracted as $\\frac{C}{B} \\boldcdot 100$.",
   "function": "justify",
-  "form": "To find what percentage ___ is of ___, I ___, then ___. That works because the quotient, ___, is how much of the whole it is, and a percentage is that amount per 100: ___%.",
+  "functions": [
+   "Generalize",
+   "Justify/support"
+  ],
+  "demand": "State a rule for finding what percentage one number is of another, and justify why dividing, then multiplying by 100, works for any two numbers.",
+  "mortar": [
+   "for any",
+   "in general",
+   "because",
+   "which means",
+   "is the same as",
+   "so",
+   "per"
+  ],
+  "noticing": "Compare “15 minutes is 75% of 20 minutes” with “For any part and whole, divide, then multiply by 100.” What does “for any” let the second statement do?",
   "board": {
    "content": "We will find what percentage one number is of another, for any two numbers.",
-   "language": "We will justify, out loud, a rule for finding a “percentage,” using “divide” and “multiply by 100.”"
+   "language": "We will generalize, out loud, how to find any “percentage” and justify why we “divide,” then “multiply by 100.”"
   },
   "mode": "out loud",
   "precise": [
@@ -47,7 +62,7 @@
   "exemplar": "To find what percentage 15 is of 20, I divide 15 by 20, then multiply by 100. That works because the quotient, 0.75, is how much of the whole it is, and a percentage is that amount per 100: 75%.",
   "lookFor": "The jet fuel answer is 65%, and it shows the steps: 130,000 ÷ 200,000 = 0.65, then multiply by 100. An equivalent fraction (\\(\\frac{130}{200} = \\frac{65}{100}\\)) or 1% = 2,000 liters also counts.",
   "posted": {
-   "sentence": "To find what percentage 14 pages is of 40 pages, I divide 14 by 40, then multiply by 100. That works because the quotient, 0.35, is how much of the whole it is, and a percentage is that amount per 100: 35%."
+   "sentence": "In general, to find what percentage 14 pages is of 40 pages, I divide 14 by 40, then multiply by 100. The quotient, 0.35, tells how much of the whole it is, which means 35 per 100: 35%."
   }
  },
  "activities": [
@@ -175,23 +190,42 @@
    "successCriteria": "Say each time as a percentage “of 20 minutes.” Then name the divide and multiply steps, and say why they work.",
    "say": "Say the percentage and what it is of. Then say your steps and why.",
    "talkMoments": [
-    "After questions 1–3, partners take turns saying one time with Today’s frame.",
+    "After questions 1–3, partners take turns saying one time with the supports for their level.",
     "After question 5, each partner says what they noticed; the other says it back in their own words."
    ],
    "byBand": {
     "emerging": {
-     "frame": "___ minutes is ___% of 20 minutes. I ___, then ___. 1 minute is ___%.",
-     "stretch": "They say the same for a second time in the table.",
+     "supports": [
+      "To find what percentage ___ is of ___, I ___, then ___.",
+      "___ is ___% of ___ because ___."
+     ],
+     "frame": "To find what percentage ___ is of ___, I ___, then ___.",
+     "stretch": "For any two numbers, I ___, then ___, because ___.",
      "nonverbal": "They point to a time, then its percentage, then to Diego’s 20 minutes and 100 in the table."
     },
     "developing": {
-     "frame": "To find what percentage ___ is of ___, I ___, then ___. That works because the quotient, ___, is how much of the whole it is, and a percentage is that amount per 100: ___%. It is more (or less) than 100% because ___.",
-     "stretch": "They say why Lin’s percentage is more than 100.",
+     "supports": [
+      "In general, to find what percentage ___ is of ___, I ___, then ___.",
+      "The quotient tells ___, which means ___."
+     ],
+     "frame": "In general, to find what percentage ___ is of ___, I ___, then ___.",
+     "stretch": "For any part and whole, ___ works because the quotient is ___, and a percentage is ___ per 100.",
      "nonverbal": "They draw an arrow from the decimal to the percentage in one row, and write the step on the arrow."
     },
     "expanding": {
-     "frame": "To find what percentage ___ is of ___, I ___, then ___. That works because the quotient, ___, is how much of the whole it is, and a percentage is that amount per 100: ___%. Another way to see it is ___.",
-     "stretch": "They say the rule for any whole, not only 20 minutes.",
+     "supports": [
+      "For any part and whole, ___ because ___; therefore, ___."
+     ],
+     "bank": [
+      "in general",
+      "for any",
+      "is the same as",
+      "which means",
+      "therefore",
+      "per"
+     ],
+     "frame": "For any part and whole, ___ because ___; therefore, ___.",
+     "stretch": "Whether the part is less or more than the whole, ___ still works because ___.",
      "nonverbal": "They write the two steps as arrows across one row, then point to Diego’s row to show why."
     }
    }
@@ -370,12 +404,12 @@
    ],
    "notes": [
     "Success criteria: Say each time as a percentage “of 20 minutes.” Then name the divide and multiply steps, and say why they work.",
-    "When partners talk: after questions 1–3, partners take turns saying one time with Today’s frame.",
+    "When partners talk: after questions 1–3, partners take turns saying one time with the supports for their level.",
     "Then: after question 5, each partner says what they noticed; the other says it back in their own words."
    ],
    "checks": [
     "Named what every answer needs: the percentage “of” what, the steps, and why",
-    "Pointed to Today’s frame and IM’s phrase on the board",
+    "Pointed to the supports for each level and IM’s phrase on the board",
     "Told them when they’ll say it to a partner"
    ],
    "sounds": "To find what percentage 15 minutes is of 20 minutes, I divide 15 by 20, then multiply by 100. That works because the quotient, 0.75, is how much of the whole it is, and a percentage is that amount per 100: 75%.",
@@ -455,7 +489,7 @@
    "aim": "The student names both steps and says why they give a percentage.",
    "checks": [
     "Asked every level the same question: what step, and why",
-    "Gave their level’s frame or way in without words",
+    "Gave their level’s supports or way in without words",
     "Didn’t say the rule for them"
    ],
    "goingOn": "They have seen the pattern, which is what the table is for. They haven’t yet said what moving the decimal does, or why it gives a percentage.",
@@ -584,7 +618,7 @@
  "beforeClass": [
   "Work the jump rope table and the restaurant questions yourself, including Lin’s 24 minutes and 84 people.",
   "For Three Reads in 16.2: display the jump rope story and questions 1–3. Keep the table and question 5 covered until after the third read.",
-  "For the release: post Today’s frame and IM’s phrase, “___ minutes is ___% of 20 minutes.” Have the frames for your students’ levels ready.",
+  "For the release: post Today’s frame and IM’s phrase, “___ minutes is ___% of 20 minutes.” Have the supports for your students’ levels ready.",
   "Clear board space beside the table, and have a marker and IM’s 1-minute row (1 minute, 5%) ready to add."
  ],
  "cuts": [

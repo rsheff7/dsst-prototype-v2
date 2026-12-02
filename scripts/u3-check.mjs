@@ -208,16 +208,39 @@ for (const f of planFiles) {
     continue;
   }
   if (!im.goals.some((g) => g.text === pl.clo?.imGoal)) err(at, 'clo.imGoal is not one of IM’s goals, word for word');
-  for (const k of ['function', 'form', 'mode', 'exemplar', 'lookFor']) if (!pl.clo?.[k]) err(at, `clo.${k} is missing`);
+  for (const k of ['function', 'demand', 'mode', 'exemplar', 'lookFor']) if (!pl.clo?.[k]) err(at, `clo.${k} is missing`);
+  // DSST's language spec (docs/language-spec.md, Caroline Walsh, 2026-11-20). §5 taxonomy; §15 one or two functions.
+  const FUNCTIONS = ['Describe', 'Explain', 'Compare/contrast', 'Justify/support', 'Generalize', 'Sequence', 'Condition/covariation', 'Interpret', 'Connect/represent', 'Conjecture/predict', 'Interact/critique'];
+  if (!(pl.clo?.functions?.length >= 1 && pl.clo.functions.length <= 2)) err(at, 'clo.functions names one or two functions (spec §15)');
+  for (const f of pl.clo?.functions ?? []) if (!FUNCTIONS.includes(f)) err(at, `clo.functions: “${f}” isn’t in the spec’s taxonomy (${FUNCTIONS.join(', ')})`);
+  if (!pl.clo?.mortar?.length) err(at, 'clo.mortar lists the connecting (mortar) language (spec §6)');
+  if (/___/.test(pl.clo?.board?.language ?? '')) err(at, 'clo.board.language prescribes a sentence; the objective names what students do with language (spec §10)');
+  if (pl.clo?.form) err(at, 'clo.form is retired by the language spec (§10): move it into the band supports');
+  {
+    // Supports by band (spec §2, §7, §11): 1–4 portable supports, the first mirrored in `frame`.
+    const names = new Set([...flat(im).join(' ').matchAll(/\b([A-Z][a-z]{2,})(?:’s|'s| says| said| thinks| wrote| writes)\b/g)].map((m) => m[1]));
+    for (const [b, v] of Object.entries(pl.crux?.release?.byBand ?? {})) {
+      const sup = v.supports ?? [];
+      if (sup.length < 1 || sup.length > 4) err(at, `release ${b}: 1–4 supports (spec §19: too many supports)`);
+      if (sup[0] !== v.frame) err(at, `release ${b}: frame must equal supports[0]`);
+      for (const s of [...sup, v.stretch].filter(Boolean)) {
+        // Portable: no task numbers or names (§2, §3). Numbers inside a math term (per 1, 100%, 1%) are fine.
+        if (/\d/.test(s.replace(/\b(?:rate )?per 1(?:00)?\b|\bfor 1\b|\b(?:1|100)%|\b(?:multiply|divide) by 100\b|\b1 (?:unit|whole)\b/g, ''))) err(at, `release ${b}: “${s.slice(0, 40)}” has a task number; supports are portable (spec §2)`);
+        for (const n of names) if (new RegExp(`\\b${n}\\b`).test(s)) err(at, `release ${b}: “${s.slice(0, 40)}” names ${n}; supports are portable (spec §2)`);
+      }
+    }
+  }
   if (!pl.clo?.precise?.length) err(at, 'clo.precise needs at least one term');
   // Vocabulary in use (R2.3): the exemplar says every term the CLO marks as precise.
   const low = (s) => (s ?? '').toLowerCase().replace(/[’']/g, "'");
   // Each precise term is in the frame or the model sentence (Robert, 2026-11-15: relaxed from the model
   // sentence alone, which pushed "percentage" off the list). The board quotes only precise terms.
-  for (const term of pl.clo?.precise ?? []) if (!low(`${pl.clo?.form} ${pl.clo?.exemplar}`).includes(low(term))) err(at, `neither clo.form nor clo.exemplar uses the precise term “${term}”`);
+  // Math words are used: each precise term appears in a support or in the exemplar.
+  { const sup = Object.values(pl.crux?.release?.byBand ?? {}).flatMap((v) => [...(v.supports ?? []), v.stretch ?? '', ...(v.bank ?? [])]).join(' ');
+    for (const term of pl.clo?.precise ?? []) if (!low(`${sup} ${pl.clo?.exemplar}`).includes(low(term))) err(at, `no support and not the exemplar uses the math word “${term}”`); }
   for (const m of (pl.clo?.board?.language ?? '').matchAll(/“([^”]+?)[.,]?”/g)) if (!(pl.clo?.precise ?? []).some((t) => low(t) === low(m[1]))) err(at, `clo.board.language quotes “${m[1]}”, which isn’t a precise term`);
   // New lessons: the Premo layer's level frames (used by the phone prep) match the plan's. 6.3.5–6.3.9's differ by design.
-  if (!['6.3.5', '6.3.6', '6.3.7', '6.3.8', '6.3.9'].includes(code)) for (const [b, v] of Object.entries(pl.crux?.release?.byBand ?? {})) if (pr.cruxLanguage?.byBand?.[b] && pr.cruxLanguage.byBand[b].frame !== v.frame) err(at, `premo cruxLanguage.byBand.${b}.frame differs from the plan’s release frame`);
+  for (const [b, v] of Object.entries(pl.crux?.release?.byBand ?? {})) if (pr.cruxLanguage?.byBand?.[b] && pr.cruxLanguage.byBand[b].frame !== v.frame) err(at, `premo cruxLanguage.byBand.${b}.frame differs from the plan’s release frame`);
   // The board version (Robert, 2026-11-03): two lines for students and visitors.
   for (const k of ['content', 'language']) {
     const v = pl.clo?.board?.[k] ?? '';
@@ -230,7 +253,6 @@ for (const f of planFiles) {
   if (pl.clo?.board && !low(pl.clo.board.language).includes(low(pl.clo.mode))) err(at, 'clo.board.language must say the mode');
   const imMode = /orally and in writing/.test(pl.clo?.imGoal ?? '') ? 'out loud and in writing' : /\(orally\)/.test(pl.clo?.imGoal ?? '') ? 'out loud' : /in writing/.test(pl.clo?.imGoal ?? '') ? 'in writing' : null;
   if (imMode && pl.clo?.mode !== imMode) err(at, `clo.mode should be “${imMode}”, from IM’s goal`);
-  if (/\b(Card|Store) ___/.test(pl.clo?.form ?? '')) err(at, 'clo.form names the task; the board frame must not');
   if (!pl.clo?.posted?.sentence) err(at, 'clo.posted.sentence is missing');
   else {
     if (pl.clo.posted.sentence === pl.clo.exemplar) err(at, 'clo.posted.sentence repeats the crux exemplar; post a parallel example');
@@ -400,8 +422,6 @@ for (const f of planFiles) {
     seen.add(c.id);
   }
   // Frames have blanks (Priya, round 4).
-  if (pl.clo?.form && !/___/.test(pl.clo.form)) err(at, 'clo.form has no blanks');
-  for (const [b, v] of Object.entries(pl.crux?.release?.byBand ?? {})) if (v.frame && !/___/.test(v.frame)) err(at, `release frame ${b} has no blanks`);
   // Every Premo sentence is 25 words or fewer, wherever it sits (Robert's rule). IM's words (show, imGoal,
   // threeReads text) and long quotations are exempt; reviewNotes are for reviewers, not teachers.
   {
@@ -432,7 +452,7 @@ for (const f of planFiles) {
       }
       return new RegExp(out.replace(/ is\(\?:\\s\?\\\(\?are\\\)\?\)\?/, ' (?:is|are)').replace('(?:\\s?\\(?or divide\\)?)?', '').replace(/multiply/g, '(?:multiply|divide)').replace('more(?:\\s?\\(?or less\\)?)?', '(?:more|less)').replace('larger(?:\\s?\\(?or smaller\\)?)?', '(?:larger|smaller)') + '$', 's');
     };
-    if (pl.clo?.form) {
+    if (false) {
       const re = formRe(pl.clo.form);
       const rc = (pl.rehearsal ?? []).find((c) => c.kind === 'release' && c.activityId === pr.crux);
       for (const [k, s] of [['clo.exemplar', pl.clo.exemplar], ['clo.posted.sentence', pl.clo.posted?.sentence], ['lessonSynthesis.check.sounds', pl.lessonSynthesis?.check?.sounds], [`card ${rc?.id}.sounds`, rc?.sounds]])

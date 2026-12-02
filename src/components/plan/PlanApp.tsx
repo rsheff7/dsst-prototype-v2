@@ -218,12 +218,10 @@ function Frames() {
           return (
             <div key={r.key} className={s.pc}>
               <span className={s.lv}>{r.label}</span>
-              {x.frame && (
+              {(x.frame || ('supports' in x && x.supports?.length)) && (
                 <>
                   {r.tier && <span className={cx(s.muted, s.small)}>{TIER_WORDS[r.tier].frame}:</span>}
-                  <span className={s.frame}>
-                    <MathText>{x.frame}</MathText>
-                  </span>
+                  <SupportList x={x} />
                 </>
               )}
               {r.tier !== 'lower' && x.stretch && (
@@ -245,22 +243,54 @@ function Frames() {
     );
   }
 
-/** The CLO as it goes on the board: Content, Language, then the frame as part of the objective. */
-function BoardCLO({ plan }: { plan: PlanLesson }) {
+const BANDS = ['emerging', 'developing', 'expanding'] as const;
+const BAND_LEVELS: Record<ProficiencyBand, string> = { emerging: 'Levels 1–2', developing: 'Levels 3–4', expanding: 'Levels 5–6' };
+
+/**
+ * A band's language supports (DSST language spec, docs/language-spec.md §2, §11): portable patterns,
+ * the entry support first, and a word bank of connecting language where the band has one.
+ */
+function SupportList({ x, big }: { x: { supports?: string[]; frame?: string; bank?: string[] }; big?: string }) {
+  const sup = x.supports?.length ? x.supports : x.frame ? [x.frame] : [];
+  return (
+    <>
+      {sup.map((f, i) => (
+        <span key={i} className={cx(s.frame, big)}>
+          <MathText>{f}</MathText>
+        </span>
+      ))}
+      {x.bank && x.bank.length > 0 && (
+        <span className={cx(s.small, big)}>
+          <b>Word bank:</b> {x.bank.join(' · ')}
+        </span>
+      )}
+    </>
+  );
+}
+
+/**
+ * The CLO as it goes on the board (spec §10): Content and Language lines, no sentence prescribed.
+ * The supports sit under it, labeled by level (R6), for the levels picked or all three bands.
+ */
+function BoardCLO({ plan, levels, big }: { plan: PlanLesson; levels?: WidaLevel[]; big?: { line: string; frame: string } }) {
+  const bands = levels?.length ? BANDS.filter((b) => levels.some((l) => bandForLevel(l) === b)) : [...BANDS];
   return (
     <div className={s.stack}>
-      <p className={s.goal} style={{ margin: 0 }}>
+      <p className={cx(s.goal, big?.line)} style={{ margin: 0 }}>
         <span className={s.lab}>Content </span>
         {plan.clo.board.content}
       </p>
-      <p className={s.goal} style={{ margin: 0 }}>
+      <p className={cx(s.goal, big?.line)} style={{ margin: 0 }}>
         <span className={s.lab}>Language </span>
         {plan.clo.board.language}
       </p>
-      <span className={s.lab}>Say it like this</span>
-      <span className={s.frame}>
-        <MathText>{plan.clo.form}</MathText>
-      </span>
+      <span className={s.lab}>Language supports</span>
+      {bands.map((b) => (
+        <div key={b} className={s.stack} style={{ gap: 4 }}>
+          <span className={s.lv}>{BAND_LEVELS[b]}</span>
+          <SupportList x={plan.crux.release.byBand[b]} big={big?.frame} />
+        </div>
+      ))}
     </div>
   );
 }
@@ -388,14 +418,28 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
     <div className={s.stackLg}>
       <section className={cx(s.card, s.stack)}>
         <span className={s.eyebrow}>Content language objective</span>
-        <BoardCLO plan={plan} />
+        <BoardCLO plan={plan} levels={levels} />
         <dl className={s.kv}>
+          {plan.clo.demand && (
+            <>
+              <dt>Students must communicate</dt>
+              <dd>
+                <MathText>{plan.clo.demand}</MathText>
+              </dd>
+            </>
+          )}
           <dt>Function</dt>
-          <dd>{plan.clo.function.replace(/^./, (x) => x.toUpperCase())}</dd>
+          <dd>{plan.clo.functions?.length ? plan.clo.functions.join(' + ') : plan.clo.function.replace(/^./, (x) => x.toUpperCase())}</dd>
           <dt>Mode</dt>
           <dd>{plan.clo.mode.replace(/^./, (x) => x.toUpperCase())}</dd>
-          <dt>Precise words</dt>
+          <dt>Math words (success criteria)</dt>
           <dd>{listOf(plan.clo.precise)}</dd>
+          {plan.clo.mortar?.length > 0 && (
+            <>
+              <dt>Connecting words</dt>
+              <dd>{listOf(plan.clo.mortar)}</dd>
+            </>
+          )}
           {plan.clo.informal.length > 0 && (
             <>
               <dt>Everyday words, fine today</dt>
@@ -403,6 +447,14 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
             </>
           )}
         </dl>
+        {plan.clo.noticing && (
+          <details className={s.more}>
+            <summary>A noticing prompt</summary>
+            <p className={s.small}>
+              <MathText>{plan.clo.noticing}</MathText>
+            </p>
+          </details>
+        )}
         <span className={cx(s.muted, s.small)}>
           From IM’s goal: <MathText>{plan.clo.imGoal}</MathText>
           {plan.clo.progressionNote && <> {plan.clo.progressionNote}</>}
@@ -443,7 +495,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
           <h3>Does yours…</h3>
           <div className={s.checks}>
             <Check on={!!st.ticks['clo#form']} onClick={() => toggle('ticks', 'clo#form')}>
-              Follow the form
+              Show the relationship, not just the answer
             </Check>
             <Check on={!!st.ticks['clo#terms']} onClick={() => toggle('ticks', 'clo#terms')}>
               Use {quotedList(plan.clo.precise)} precisely
@@ -1009,10 +1061,14 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
               {/* Every level hears the card's one question when it has one (Jordan, round 2). */}
               <MathText>{q(c.say?.[0] ?? m.byBand[b].say)}</MathText>
             </b>
-            <span className={cx(s.muted, s.small)}>{tier ? TIER_WORDS[tier].frame : 'Their frame'}:</span>
-            <span className={s.frame}>
-              <MathText>{frame}</MathText>
-            </span>
+            <span className={cx(s.muted, s.small)}>{tier ? TIER_WORDS[tier].frame : 'Their supports'}:</span>
+            {c.levelFrames?.[b] ? (
+              <span className={s.frame}>
+                <MathText>{frame}</MathText>
+              </span>
+            ) : (
+              <SupportList x={f} />
+            )}
             {tier !== 'lower' && !c.levelFrames?.[b] && f.stretch && (
               <span className={s.small}>
                 <b>At Level {stretchLevel(b)}, also:</b> <MathText>{f.stretch}</MathText>
@@ -1098,10 +1154,13 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
         )}
         {c.kind === 'release' && (
           <div className={s.stack} style={{ gap: 4 }}>
-            <span className={s.lab}>Today’s frame · posted for the class</span>
-            <span className={s.frame}>
-              <MathText>{plan.clo.form}</MathText>
-            </span>
+            <span className={s.lab}>Language supports · posted for the class</span>
+            {(levels.length ? BANDS.filter((b) => levels.some((l) => bandForLevel(l) === b)) : BANDS).map((b) => (
+              <div key={b} className={s.stack} style={{ gap: 4 }}>
+                <span className={s.lv}>{BAND_LEVELS[b]}</span>
+                <SupportList x={plan.crux.release.byBand[b]} />
+              </div>
+            ))}
           </div>
         )}
         {c.student && (
@@ -1351,7 +1410,9 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
       `## Language objective`,
       `Content: ${plan.clo.board.content}`,
       `Language: ${plan.clo.board.language}`,
-      `Say it like this: ${plan.clo.form}`,
+      `Function: ${(plan.clo.functions ?? [plan.clo.function]).join(' + ')}`,
+      `Math words: ${plan.clo.precise.join(', ')}`,
+      ...BANDS.filter((b) => !levels.length || levels.some((l) => bandForLevel(l) === b)).map((b) => `Supports, ${BAND_LEVELS[b]}: ${[...(plan.crux.release.byBand[b].supports ?? [plan.crux.release.byBand[b].frame]), ...(plan.crux.release.byBand[b].bank?.length ? [`word bank: ${plan.crux.release.byBand[b].bank!.join(', ')}`] : [])].join(' / ')}`),
       `Exemplar: ${q(plan.clo.exemplar)}`,
       `My sentence: ${st.clo || '(not written)'}`,
       ``,
@@ -1391,10 +1452,12 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
           <p className={p.posterBig}>
             <b>Language:</b> {plan.clo.board.language}
           </p>
-          <span className={s.lab}>Say it like this</span>
-          <span className={cx(s.frame, p.posterFrame)}>
-            <MathText>{plan.clo.form}</MathText>
-          </span>
+          {(levels.length ? BANDS.filter((b) => levels.some((l) => bandForLevel(l) === b)) : BANDS).map((b) => (
+            <div key={b} className={s.stack} style={{ gap: 4 }}>
+              <span className={s.lab}>Language supports · {BAND_LEVELS[b]}</span>
+              <SupportList x={plan.crux.release.byBand[b]} big={p.posterFrame} />
+            </div>
+          ))}
           <span className={s.lab}>It sounds like</span>
           <p className={p.posterFrame}>
             <MathText>{q(plan.clo.posted.sentence)}</MathText>

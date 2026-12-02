@@ -16,17 +16,22 @@
   "Non-crux activities carry no language supports (D7).",
   "2026-11-15: persona review fixes. New CLO form (Elena 4, Dana 2): every blank holds a different quantity, and no “is worth.” Exemplar, posted sentence, release, m7, synthesis and check sounds follow it. Exemplar keeps “The percentage is a rate per 100.” so it says every precise term. Precise “% of a dollar” is now “% of,” to match the board. Band frames: emerging is the form in three short sentences; developing adds “more (or less) than 100% because ___”; expanding uses one coin’s percent and “Another way.” New emerging and developing nonverbal moves (Elena 5). Flawed explanation moved out of synthesis step 1 into the card’s show. “IM:” dropped from the Three Reads why. m7 gets its one say line. Long sentences split. One spelling: “half dollar.”",
   "2026-11-15: round-2 review fixes: the exemplar’s bolted-on “The percentage is a rate per 100.” moved into clo.form as the reason (“A percentage is a rate per 100, so it is ___% of a dollar”), so the form carries “percentage” and “rate per 100”; every model sentence follows it. Release say is the success criteria; talk moment 2 is round 1 after the flawed explanation; synthesis steps 1–2 merged; cut shares two pairs; “percentage” replaces “the percent” as a noun; colons after “asks”; long lines split.",
-  "2026-11-15: round-3 fixes. Robert’s decision: the form keeps “A percentage is a rate per 100” as fixed words. It is IM’s definition and the lesson’s language goal, so it is an exception to the rule that the reason goes in a blank. The developing frame now carries it too (Dana), matching Premo; Premo stretches equal the plan’s. The Three Reads card no longer says the launch is done; m4 adds what to share if short; “percentage” replaces “percent” as a noun in the m4 card, synthesis prompt, listener question and quick check."
+  "2026-11-15: round-3 fixes. Robert’s decision: the form keeps “A percentage is a rate per 100” as fixed words. It is IM’s definition and the lesson’s language goal, so it is an exception to the rule that the reason goes in a blank. The developing frame now carries it too (Dana), matching Premo; Premo stretches equal the plan’s. The Three Reads card no longer says the launch is done; m4 adds what to share if short; “percentage” replaces “percent” as a noun in the m4 card, synthesis prompt, listener question and quick check.",
+  "2026-12-01: R5 rebuilt to DSST's language spec (docs/language-spec.md): functions Interpret + Explain (IM’s goal is to comprehend “percentage” as a rate per 100; target 2 asks students to explain it); demand and mortar added; board language no longer names a sentence and says “what percentage of a dollar an amount is”; clo.form deleted. Band supports are portable patterns (no coins, cents or dollars): Levels 1–2 “___ is ___% of ___ because it is ___ per 100,” Levels 3–4 keep IM’s definition “A percentage is a rate per 100, so ___,” Levels 5–6 a mortar bank plus one structure; every stretch stays on explaining a rate per 100, including past 100%. Posted sentence shows the Levels 1–2 support in use. Teacher lines that quoted Today’s frame now point to the supports for each level; Premo frames and stretches mirror the plan."
  ],
  "story": "Lesson 10 opens the percentages section. Using coins and a dollar, students learn that a percentage is a rate per 100. They also meet the double number line that Lesson 11 builds on.",
  "previous": "In Lesson 9 students used unit rates, rates per 1, to judge deals; today a rate per 100 gets its name: percentage.",
  "clo": {
   "imGoal": "Comprehend the word “percentage” (in written and spoken language) and the symbol “%” (in written language) to mean a rate per 100.",
   "function": "explain",
-  "form": "The value of ___ is ___ cents, and a dollar is 100 cents. A percentage is a rate per 100, so it is ___% of a dollar.",
+  "functions": [
+   "Interpret",
+   "Explain"
+  ],
+  "demand": "Explain what percentage of a dollar some coins are worth, comparing their value with 100 cents as a rate per 100.",
   "board": {
    "content": "We will use coins to learn what a percentage of a dollar means.",
-   "language": "We will explain, out loud and in writing, what a “percentage” means, using “rate per 100” and “% of.”"
+   "language": "We will explain, out loud and in writing, what “percentage” of a dollar an amount is, using “rate per 100.”"
   },
   "mode": "out loud and in writing",
   "precise": [
@@ -34,15 +39,25 @@
    "rate per 100",
    "% of"
   ],
+  "mortar": [
+   "for every",
+   "per",
+   "so",
+   "because",
+   "which means",
+   "more than",
+   "times as much as"
+  ],
   "informal": [
    "cents",
    "out of 100",
    "more than a dollar"
   ],
+  "noticing": "Compare “6 quarters is 150 cents” with “6 quarters is 150% of a dollar.” What do the % symbol and “of a dollar” make visible?",
   "exemplar": "The value of 6 quarters is 150 cents, and a dollar is 100 cents. A percentage is a rate per 100, so it is 150% of a dollar.",
   "lookFor": "The 8 dimes answer has the % symbol and a reason per 100 cents. For example, 80 cents per 100 cents is 80%, or a dime is 10%, so 8 dimes is 80%. The 130% answer names coins worth 130 cents, such as 13 dimes, not “130 cents.”",
   "posted": {
-   "sentence": "The value of 7 nickels is 35 cents, and a dollar is 100 cents. A percentage is a rate per 100, so it is 35% of a dollar."
+   "sentence": "The value of 7 nickels is 35% of a dollar because it is 35 cents per 100 cents."
   }
  },
  "activities": [
@@ -166,23 +181,42 @@
    "successCriteria": "In your answers to the last two questions, write the % symbol and say “of a dollar.” Say how the cents compare with 100 cents.",
    "say": "Write the % symbol and “of a dollar.” Say how the cents compare with 100 cents.",
    "talkMoments": [
-    "After quiet think time, partners take turns saying one answer to the last two questions. They use Today’s frame: “The value of ___ is ___ cents, and a dollar is 100 cents. A percentage is a rate per 100, so it is ___% of a dollar.”",
+    "After quiet think time, partners take turns saying one answer to the last two questions, using the supports for their level.",
     "After the flawed explanation, partners read their stronger 6 quarters sentence to each other: that is round 1."
    ],
    "byBand": {
     "emerging": {
-     "frame": "The value of ___ is ___ cents. A dollar is 100 cents. So it is ___% of a dollar.",
-     "stretch": "They say the whole sentence aloud, with “of a dollar.”",
+     "supports": [
+      "___ is ___% of ___ because it is ___ per 100.",
+      "___ is more than ___, so it is more than 100% of ___."
+     ],
+     "frame": "___ is ___% of ___ because it is ___ per 100.",
+     "stretch": "Since one ___ is ___% of ___, ___ of them is ___% of ___.",
      "nonverbal": "They shade 100-cent bars, starting a second bar when the coins pass a dollar."
     },
     "developing": {
-     "frame": "The value of ___ is ___ cents, and a dollar is 100 cents. A percentage is a rate per 100, so it is ___% of a dollar. It is more (or less) than 100% because ___.",
-     "stretch": "They check it another way: one coin’s percentage of a dollar, times the number of coins.",
+     "supports": [
+      "A percentage is a rate per 100, so ___ is ___% of ___.",
+      "If one ___ is ___% of ___, then ___ of them is ___% of ___."
+     ],
+     "frame": "A percentage is a rate per 100, so ___ is ___% of ___.",
+     "stretch": "___ is ___% of ___, which means it is more (or less) than the whole by ___%.",
      "nonverbal": "They mark the quarter bar six times along the dollar bar and point to where it passes 100 cents."
     },
     "expanding": {
-     "frame": "One ___ is ___% of a dollar, so ___ of them is ___% of a dollar. Another way: ___.",
-     "stretch": "They say why a percentage can be more than 100%.",
+     "supports": [
+      "Because a percentage is a rate per 100, ___ is ___% of ___; this means ___."
+     ],
+     "bank": [
+      "per",
+      "for every",
+      "so",
+      "which means",
+      "more than",
+      "times as much as"
+     ],
+     "frame": "Because a percentage is a rate per 100, ___ is ___% of ___; this means ___.",
+     "stretch": "___ can be more than 100% of ___ because ___.",
      "nonverbal": "They sketch the quarter and dollar bars, then extend the quarter bar past the dollar for 6 quarters."
     }
    }
@@ -213,7 +247,7 @@
  },
  "beforeClass": [
   "For Three Reads in 10.2: display the task with the last two questions covered until the third read.",
-  "For the release: have the frames for your students’ levels ready to post or hand out.",
+  "For the release: have the supports for your students’ levels ready to post or hand out.",
   "For Stronger and Clearer: write IM’s flawed “50%” explanation on chart paper, covered until pairs have answered 6 quarters.",
   "Know the answers: 1, 5, 10, 25, 50, 100 cents; 60% and 150%; $0.75, $1.50 and 125% in 10.3."
  ],
@@ -374,11 +408,11 @@
    "notes": [
     "Success criteria: In your answers to the last two questions, write the % symbol and say “of a dollar.” Say how the cents compare with 100 cents.",
     "When partners talk: after quiet think time, partners take turns saying one answer to the last two questions.",
-    "They use Today’s frame: “The value of ___ is ___ cents, and a dollar is 100 cents. A percentage is a rate per 100, so it is ___% of a dollar.”"
+    "They use the supports for their level."
    ],
    "checks": [
     "Named what every answer needs: the % symbol, “of a dollar,” and per 100 cents",
-    "Pointed to Today’s frame on the board",
+    "Pointed to the supports for each level on the board",
     "Told them when they’ll say it to a partner"
    ],
    "sounds": "The value of 6 quarters is 150 cents, and a dollar is 100 cents. A percentage is a rate per 100, so it is 150% of a dollar.",
@@ -470,7 +504,7 @@
    "aim": "The student says the percentage with its symbol and “of a dollar.”",
    "checks": [
     "Asked every level the same question: what the 150 is, and of what",
-    "Gave their level’s frame or a way to show it without words",
+    "Gave their level’s supports or a way to show it without words",
     "Didn’t say the percentage sentence for them"
    ],
    "ifNot": "Point to the dollar bar. How many cents is that?",

@@ -14,17 +14,22 @@
   "Non-crux activities carry no language supports (D7).",
   "2026-11-15: persona review fixes. New CLO form and exemplar (see above); precise adds “tick mark,” singular, because the checker needs the exemplar to say every precise term and the frame says “each tick mark.” The exemplar opens with “Andre’s puppy is 30% of its adult weight.” so it says “% of”; the rest matches the form exactly. Band frames: emerging is the form in short sentences; developing adds “because ___”; expanding doesn’t assume a double number line and adds “Another way.” Release, synthesis, m8 and check sounds follow the form. Board language per Dana. “quiet work time” is now “quiet think time” (IM’s own 11.1 launch says “work”). Read 2 listens for Jada’s puppy only. IM’s “What about 110% of 50?” added to pointTo. m8 gets one say line. “IM:” dropped from the Three Reads why. Long sentences split.",
   "2026-11-15: round-2 review fixes: clo.form now ends “So ___% of the ___ is ___,” so it says “% of” as the board promises; the exemplar is the form only (the “Andre’s puppy…” lead is gone), and every frame and model sentence follows it. The partner talk before the written explanation and the optional Round 2 are deleted, so Round 1 is the first partner talk. IM’s synthesis line and questions added to pointTo. Nonverbal moves fit a line or a table. Math cards show only the double number lines. Long lines split; colons after “asks” and “say.”",
-  "2026-11-15: round-3 fixes. New form (Elena): “On the double number line, ___ is 100%, and ___ is ___% of it. Each tick mark is ___% and ___, so ___% is ___.” It fits the cool-down: the large bottle is 100%, the medium bottle is 70% of it, each tick mark is 10% and 50 ml, so 70% is 350 ml. Every model sentence follows it, checked: Andre 9 ÷ 3 = 3, 3 × 10 = 30; Jada 9 × 5 = 45; posted 28 ÷ 7 = 4, 4 × 10 = 40; check 120 ÷ 3 = 40, 40 × 5 = 200. When finding 100%, the “___%” blank repeats the given 100 (allowed: a given value). Band frames follow; Premo’s match. Read 1 listens for one puppy; pointTo lead cut; synthesis note names one round with IM’s prompts; “percentage” replaces “percent” as a noun; “IM:” dropped before paraphrase (synth:11.3, m11)."
+  "2026-11-15: round-3 fixes. New form (Elena): “On the double number line, ___ is 100%, and ___ is ___% of it. Each tick mark is ___% and ___, so ___% is ___.” It fits the cool-down: the large bottle is 100%, the medium bottle is 70% of it, each tick mark is 10% and 50 ml, so 70% is 350 ml. Every model sentence follows it, checked: Andre 9 ÷ 3 = 3, 3 × 10 = 30; Jada 9 × 5 = 45; posted 28 ÷ 7 = 4, 4 × 10 = 40; check 120 ÷ 3 = 40, 40 × 5 = 200. When finding 100%, the “___%” blank repeats the given 100 (allowed: a given value). Band frames follow; Premo’s match. Read 1 listens for one puppy; pointTo lead cut; synthesis note names one round with IM’s prompts; “percentage” replaces “percent” as a noun; “IM:” dropped before paraphrase (synth:11.3, m11).",
+  "2026-12-01: R5 rebuilt to DSST's language spec (docs/language-spec.md): functions Explain + Sequence (IM’s goal 2 asks students to explain how to use a double number line or table; the reasoning is ordered steps to 100%); demand and mortar added; board language names the steps from a known percentage to 100% and no longer quotes “% of” as a sentence; clo.form deleted. Band supports are portable patterns (no puppies, pounds or Andre): Levels 1–2 “First, ___% is ___. Next, ___% is ___. So ___% is ___,” Levels 3–4 “___% corresponds to ___, so each tick mark is ___,” Levels 5–6 a mortar bank plus one structure. The old Levels 5–6 stretch (table versus line, which is quicker) moved off a comparison and onto explaining why the steps generalize. Posted sentence shows the Levels 3–4 sequence support in use. Teacher lines that quoted Today’s frame now point to the supports for each level; Premo frames and stretches mirror the plan."
  ],
  "story": "Lesson 11 is the second lesson on percentages. Students find percentages of numbers other than 100 or 1, and find 100% from another percentage. Lesson 12 adds tape diagrams.",
  "previous": "In Lesson 10 students found percentages of 100 cents and of 1 dollar on a double number line. Today 100% lines up with any amount: $40, 8 miles, a puppy’s adult weight.",
  "clo": {
   "imGoal": "Explain (orally) how to use a double number line diagram or table to solve problems such as A% of B is ? and A% of ? is C.",
   "function": "explain",
-  "form": "On the double number line, ___ is 100%, and ___ is ___% of it. Each tick mark is ___% and ___, so ___% is ___.",
+  "functions": [
+   "Explain",
+   "Sequence"
+  ],
+  "demand": "Explain the steps on a double number line or table from a known percentage to 100%, saying what 100% stands for.",
   "board": {
    "content": "We will use a double number line or a table to solve problems about percentages.",
-   "language": "We will explain, out loud, how we used the “double number line,” naming what 100% is and using “% of.”"
+   "language": "We will explain, out loud, each step from a known percentage to 100% on a “double number line” or table."
   },
   "mode": "out loud",
   "precise": [
@@ -33,15 +38,25 @@
    "double number line",
    "tick mark"
   ],
+  "mortar": [
+   "first",
+   "next",
+   "so",
+   "because",
+   "for every",
+   "corresponds to",
+   "which means"
+  ],
   "informal": [
    "the whole thing",
    "jumps",
    "count up by"
   ],
+  "noticing": "Compare “It’s 45” with “45 pounds is 100%, the puppy’s adult weight.” What does naming what 100% stands for make visible?",
   "exemplar": "On the double number line, the adult weight is 100%, and 9 pounds is 30% of it. Each tick mark is 10% and 3 pounds, so 100% is 30 pounds.",
   "lookFor": "The juice answer says the large bottle, 500 ml, is 100%. It finds 70% of it: 10% is 50 ml, so 70% is 7 × 50 = 350 ml. A double number line or a table both count.",
   "posted": {
-   "sentence": "On the double number line, the full height is 100%, and 28 inches is 70% of it. Each tick mark is 10% and 4 inches, so 100% is 40 inches."
+   "sentence": "First, 70% is 28 inches. Next, 10% is 4 inches, because 28 ÷ 7 = 4. So 100% of the full height is 40 inches."
   }
  },
  "activities": [
@@ -173,22 +188,41 @@
    "successCriteria": "In your puppy explanation, say what 100% stands for, and say each step on the double number line or table.",
    "say": "Say what 100% is, then each step to it.",
    "talkMoments": [
-    "In the Stronger and Clearer round, each student reads their puppy explanation using Today’s frame: “On the double number line, ___ is 100%, and ___ is ___% of it. Each tick mark is ___% and ___, so ___% is ___.”"
+    "In the Stronger and Clearer round, each student reads their puppy explanation, using the supports for their level."
    ],
    "byBand": {
     "emerging": {
-     "frame": "On the double number line, ___ is 100%. ___ is ___% of it. Each tick mark is ___% and ___. So ___% is ___.",
-     "stretch": "They say the whole sentence aloud, naming what 100% stands for.",
+     "supports": [
+      "First, ___% is ___. Next, ___% is ___. So ___% is ___.",
+      "100% is ___, because ___ is the whole."
+     ],
+     "frame": "First, ___% is ___. Next, ___% is ___. So ___% is ___.",
+     "stretch": "Each tick mark is ___% and ___, so ___ tick marks make ___% and ___.",
      "nonverbal": "On their line or table, they circle 100%, write the weight beside it, and mark the equal steps that get there."
     },
     "developing": {
-     "frame": "On the double number line, ___ is 100%, and ___ is ___% of it. Each tick mark is ___% and ___, because ___. So ___% is ___.",
-     "stretch": "They say why a smaller step helps for Andre’s puppy.",
+     "supports": [
+      "On the double number line, ___% corresponds to ___, so each tick mark is ___% and ___.",
+      "First, ___. Next, ___, because ___. So ___% of ___ is ___."
+     ],
+     "frame": "On the double number line, ___% corresponds to ___, so each tick mark is ___% and ___.",
+     "stretch": "Since ___% of ___ is ___, ___% of it is ___, because ___.",
      "nonverbal": "They tap each step from 0% to 100%, along a line or down a table, then point to the weight at 100%."
     },
     "expanding": {
-     "frame": "___ is 100%, and ___ is ___% of it. I found ___% first, because ___. So ___% is ___. Another way: ___.",
-     "stretch": "They show the same steps in a table and say which is quicker for 30%.",
+     "supports": [
+      "Because ___% corresponds to ___, I ___, which means ___% of ___ is ___."
+     ],
+     "bank": [
+      "first",
+      "next",
+      "for every",
+      "corresponds to",
+      "which means",
+      "therefore"
+     ],
+     "frame": "Because ___% corresponds to ___, I ___, which means ___% of ___ is ___.",
+     "stretch": "To get from ___% to 100%, I ___ because ___; the same steps would work for ___.",
      "nonverbal": "On a line or a 2-row table, they draw arrows from the known percentage to 100%."
     }
    }
@@ -220,7 +254,7 @@
  },
  "beforeClass": [
   "For Three Reads in 11.3: display Jada’s puppy with its double number line, Andre’s covered until the third read.",
-  "For the release: have the frames for your students’ levels ready to post or hand out.",
+  "For the release: have the supports for your students’ levels ready to post or hand out.",
   "For Stronger and Clearer: post IM’s feedback prompts, “Can you explain how…?” and “You should expand on…”, and plan where partners meet.",
   "Know the answers: $40, $20, $60; 8, 6 and 10 miles; 45 and 30 pounds; 350 ml on the cool-down."
  ],
@@ -479,11 +513,11 @@
    ],
    "notes": [
     "Success criteria: In your puppy explanation, say what 100% stands for, and say each step on the double number line or table.",
-    "When partners talk: in the Stronger and Clearer round, each student reads their explanation using Today’s frame."
+    "When partners talk: in the Stronger and Clearer round, each student reads their explanation, using the supports for their level."
    ],
    "checks": [
     "Named what every explanation needs: what 100% is, and each step",
-    "Pointed to Today’s frame on the board",
+    "Pointed to the supports for each level on the board",
     "Told them when they’ll read it to a partner"
    ],
    "sounds": "On the double number line, the adult weight is 100%, and 9 pounds is 20% of it. Each tick mark is 20% and 9 pounds, so 100% is 45 pounds.",
@@ -575,7 +609,7 @@
    "aim": "The student says what 100% stands for and how they reached it.",
    "checks": [
     "Asked every level the same question: what 45 is, and why at 100%",
-    "Gave their level’s frame or a way to show it without words",
+    "Gave their level’s supports or a way to show it without words",
     "Didn’t say the sentence for them"
    ],
    "ifNot": "Point to 45. What percentage is under it?",

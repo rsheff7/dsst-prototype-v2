@@ -50,12 +50,12 @@ export const forTier = (text: string, tier: Tier) => (tier === 'higher' ? text.r
 
 export const TIER_WORDS: Record<Tier, { frame: string; nonverbal: string; partner: string }> = {
   lower: {
-    frame: 'Give this frame before they speak',
+    frame: 'Give these supports before they speak',
     nonverbal: 'Without words, first',
     partner: 'Rehearse with a partner before sharing with the class.',
   },
   higher: {
-    frame: 'Hold this frame back; offer it if they stall',
+    frame: 'Hold these supports back; offer them if they stall',
     nonverbal: 'If they stall, without words',
     partner: 'Ready to share with the class without rehearsing first.',
   },

@@ -56,8 +56,17 @@ export interface PlanCrux {
     byBand: Record<
       ProficiencyBand,
       {
-        /** Keeps the lesson's comparison or reason at every level; fewer words, never less math. */
+        /**
+         * The band's language supports (docs/language-spec.md §2, §7, §11): 1–4 portable patterns,
+         * phrases or structures, the entry support first. Portable means no task numbers, names or
+         * items: the pattern still works when the lesson's nouns change. Same function at every band.
+         */
+        supports: string[];
+        /** Optional bank of connecting (mortar) words for the band, usually Levels 5–6 (§11, §14). */
+        bank?: string[];
+        /** The first support, kept for older views (the phone prep). Always equals `supports[0]`. */
         frame: string;
+        /** The productive stretch for the band's higher level (§7): one structure, still portable. */
         stretch: string;
         /** A way in without words for this task (point, gesture, show on the table). */
         nonverbal: string;
@@ -147,18 +156,27 @@ export interface PlanLesson {
   clo: {
     /** IM's learning goal the CLO starts from, verbatim. */
     imGoal: Verbatim;
-    /** The language use: explain, justify, compare… */
+    /** The language use, in the lesson's own goal: explain, justify, compare… */
     function: string;
-    /** The sentence construction students produce. */
-    form: string;
+    /** One or two primary functions, named from the spec's taxonomy (docs/language-spec.md §5, §15). */
+    functions: string[];
+    /** The central communication demand: what students must communicate (§4, §15 field 2). */
+    demand: string;
+    /** Portable connecting language (mortar, §6) that carries the demand. Math words are `precise`. */
+    mortar: string[];
+    /** Optional teacher-facing noticing prompt (§14). */
+    noticing?: string;
+    /** Retired by the language spec (§10: the objective doesn't prescribe a sentence). Kept only for old data. */
+    form?: string;
     /**
      * The CLO as it goes on the board, for students and visitors: two lines, "We will…",
-     * 20 words or fewer each, no task numbers. The form ("Say it like this") is part of it.
+     * 20 words or fewer each, no task numbers. The language line names what students do with
+     * language and never contains a sentence frame (§10); supports sit under it, by level.
      */
     board: { content: string; language: string };
     /** IM's mode, in students' words: "out loud", or "out loud and in writing". */
     mode: string;
-    /** Terms that must be precise, and words that can stay informal today. */
+    /** Math words (brick, §6): the success criteria. And words that can stay informal today. */
     precise: string[];
     informal: string[];
     /** What a strong student sentence sounds like at the crux. */

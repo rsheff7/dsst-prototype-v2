@@ -29,17 +29,33 @@
   "2026-11-03: Elena round 4. IM’s launch and read-3 support fit together: read 3 reveals three questions with nobody solving; quiet think time stays on the first two (release and m5 unchanged). The Kiran brainstorm moved to a talk moment after the first-two checkpoint, as checking a claim. m4 developing nonverbal shows what 3.4 measures.",
   "2026-11-03: CLO restructured (Robert, with Elena’s review): a two-line board version (Content, Language; “We will…”, 20 words or fewer, no task numbers), “Say it like this” frame as part of the objective, and four scripted moments for using it. The “Students will…” statement and posted.goal are gone; the board version is the one CLO.",
   "2026-11-03: Elena: the old frame (“The speed is ___ per ___”) couldn’t express the crux’s combined speeds. New form, exemplar and posted sentence work for one speed or two (the distance changes each hour).",
-  "2026-11-03: Robert removed “Use it in class” from the objective page."
+  "2026-11-03: Robert removed “Use it in class” from the objective page.",
+  "2026-12-01: R5 rebuilt to DSST’s language spec (docs/language-spec.md): functions Explain + Condition/covariation (the crux is how the distance apart changes each hour, and why, then using that rate); clo.form deleted; board language names the relationship, not a sentence; each band now has portable supports (no Kiran, Clare, miles or hours numbers) and a portable stretch, Levels 5–6 a mortar bank; Premo frames and stretches mirror the plan; produceToday lists every precise term. m13 drops its own level frames and uses the band supports; m4 keeps its own (it is the Three Reads “what does this number measure” moment, an Interpret job), rewritten with “represents.” Teacher lines say “supports,” not Today’s frame."
  ],
  "story": "Lesson 8 is the fourth of five rates lessons. Students use speed and pace on longer problems: two friends walking toward each other, then two cousins moving apart. Lesson 9 solves rate problems more broadly.",
  "previous": "In Lesson 7 students used one unit rate to go across a table of equivalent ratios. Today that unit rate is a speed or a pace.",
  "clo": {
   "imGoal": "Calculate unit rates that represent speed or pace, use them to determine unknown distances or elapsed times, and explain (orally) the solution method.",
   "function": "explain",
-  "form": "Each ___, the distance changes by ___, because the speed is ___ per ___. So I multiply (or divide) ___ by ___ to find the ___.",
+  "functions": [
+   "Explain",
+   "Condition/covariation"
+  ],
+  "demand": "Explain how the two speeds change the distance apart by the same amount each hour, and use that rate to find an unknown time.",
+  "mortar": [
+   "each",
+   "for every",
+   "changes by",
+   "because",
+   "so",
+   "together",
+   "if … then",
+   "which means"
+  ],
+  "noticing": "Compare “Kiran walks 3 miles per hour and Clare walks 3.4” with “Each hour, the distance apart shrinks by 6.4 miles.” What does “each hour” make visible that the first sentence doesn’t?",
   "board": {
    "content": "We will use a speed to find an unknown distance or time.",
-   "language": "We will explain, out loud, how we used the speed, using “speed” and “miles per hour.”"
+   "language": "We will explain, out loud, how the distance apart changes each hour, and use “speed” to find unknown times."
   },
   "mode": "out loud",
   "precise": [
@@ -54,9 +70,9 @@
    "the gap"
   ],
   "exemplar": "Each hour, the distance apart changes by 6.4 miles, because the speeds are 3 and 3.4 miles per hour. So I divide 24 by 6.4 to find the time: 3.75 hours.",
-  "lookFor": "The penguin explanation uses the form: names a rate with “per” (\\(\\frac{5}{3}\\) feet per second, or 0.6 seconds per foot). It says what it multiplies: 45 × \\(\\frac{5}{3}\\) = 75 feet, 45 × 0.6 = 27 seconds.",
+  "lookFor": "The penguin explanation names a rate with “per” (\\(\\frac{5}{3}\\) feet per second, or 0.6 seconds per foot). It says what it multiplies: 45 × \\(\\frac{5}{3}\\) = 75 feet, 45 × 0.6 = 27 seconds.",
   "posted": {
-   "sentence": "Each hour, the distance changes by 60 miles, because the speed is 60 miles per hour. So I divide 150 by 60 to find the time: 2.5 hours."
+   "sentence": "For every hour, the distance changes by 60 miles because the speed is 60 miles per hour. So I divide 150 by 60 to find the time: 2.5 hours."
   },
   "progressionNote": "IM’s unit overview lists “interpret” for this lesson (situations with constant speed). The objective follows the lesson’s own goal: “explain.”"
  },
@@ -180,24 +196,43 @@
    "successCriteria": "When you explain, name each speed with “per,” miles per hour, and say how you used it.",
    "say": "Name each speed with “per,” and say how you used it.",
    "talkMoments": [
-    "After quiet think time, partners take turns saying the 1-hour row in their level’s frame.",
+    "After quiet think time, partners take turns explaining the 1-hour row with the supports for their level.",
     "After the class sees a solution to the first two questions, groups brainstorm how to check Kiran’s claim.",
     "Before the meeting time, groups say how much closer the friends get each hour, and why."
    ],
    "byBand": {
     "emerging": {
-     "frame": "Kiran: ___ miles per hour. Clare: ___ miles per hour. After 1 hour they are ___ miles apart because ___.",
-     "stretch": "They say how much closer the friends get each hour, and why.",
+     "supports": [
+      "Each ___, the ___ changes by ___.",
+      "It changes by ___ because the speed is ___ per ___."
+     ],
+     "frame": "Each ___, the ___ changes by ___.",
+     "stretch": "Each ___, the ___ changes by ___, so I divide ___ by ___ to find ___.",
      "nonverbal": "Point to each number in the story, then to the friend it belongs to."
     },
     "developing": {
-     "frame": "Kiran’s speed is ___ miles per hour and Clare’s is ___ miles per hour. After 1 hour they are ___ miles apart because ___.",
-     "stretch": "They fill in the 2-hour row and say what changed from the 1-hour row.",
+     "supports": [
+      "For every ___, the ___ changes by ___ because ___.",
+      "So I multiply / divide ___ by ___ to find the ___."
+     ],
+     "frame": "For every ___, the ___ changes by ___ because ___.",
+     "stretch": "Together, the speeds change the ___ by ___ for every ___, so ___.",
      "nonverbal": "Walk two fingers toward each other on the trail sketch, one step per hour."
     },
     "expanding": {
-     "frame": "Kiran walks ___ per hour and Clare ___, so after 1 hour ___.",
-     "stretch": "They use their sentence to judge Kiran’s idea: is the meeting time right? The place?",
+     "supports": [
+      "Because the ___ changes by ___ every ___, I can ___ to find ___."
+     ],
+     "bank": [
+      "per",
+      "for every",
+      "together",
+      "so",
+      "which means",
+      "as … passes"
+     ],
+     "frame": "Because the ___ changes by ___ every ___, I can ___ to find ___.",
+     "stretch": "If the ___ changed by ___ each ___ instead, then ___, which means ___.",
      "nonverbal": "Point to each number in the story, then tap the unit that goes with it."
     }
    }
@@ -373,7 +408,7 @@
    "aim": "The student says what 3.4 measures, whose it is, and its unit.",
    "checks": [
     "Kept the same question at every level: what can be counted or measured",
-    "Gave their level’s frame or a way to show it without words",
+    "Gave their level’s supports or a way to show it without words",
     "Didn’t tell them what the number means"
    ],
    "ifNot": "Point to the person in the story beside 3.4. What does that person do?",
@@ -381,8 +416,8 @@
    "goingOn": "They found a quantity in the story. Next they say what it measures, whose it is, and its unit.",
    "levelFrames": {
     "emerging": "___ is ___’s ___. Its unit is ___.",
-    "developing": "___ is ___’s ___, in ___.",
-    "expanding": "___ is ___’s ___, in ___, so each ___, ___."
+    "developing": "___ represents ___’s ___, in ___.",
+    "expanding": "___ represents ___’s ___ in ___, which means each ___, ___."
    },
    "levelNonverbal": {
     "developing": "Point to the number, then to the person it belongs to, then circle its unit. Then trace one hour’s walk on the trail sketch.",
@@ -405,12 +440,12 @@
    ],
    "notes": [
     "Success criteria: When you explain, name each speed with “per,” miles per hour, and say how you used it.",
-    "When partners talk: after quiet think time, partners take turns saying the 1-hour row in their level’s frame.",
+    "When partners talk: after quiet think time, partners take turns explaining the 1-hour row with the supports for their level.",
     "Then: after the class sees a solution to the first two questions, groups brainstorm how to check Kiran’s claim."
    ],
    "checks": [
     "Named what every explanation needs: each speed with “per,” and how it was used",
-    "Gave each level its frame for the 1-hour row",
+    "Gave each level its supports for the 1-hour row",
     "Told them when they’ll say the 1-hour row to a partner"
    ],
    "sounds": "Each hour, the distance apart changes by 6.4 miles, because the speeds are 3 and 3.4 miles per hour. So I divide 24 by 6.4 to find the time: 3.75 hours.",
@@ -465,17 +500,12 @@
    "aim": "The student says what they divided, by what, and what it finds.",
    "checks": [
     "Asked the same question at every level: what they divided, by what, and why",
-    "Gave their level’s frame or a way to show it without words",
+    "Gave their level’s supports or a way to show it without words",
     "Didn’t say the sentence for them"
    ],
    "goingOn": "They found the meeting time with the right division. Next they say what each number is and what the answer finds.",
    "ifNot": "Point to the 24. What does it measure?",
-   "sounds": "The distance apart decreases by 6.4 miles each hour, so I divide 24 by 6.4 to find the time: 3.75 hours.",
-   "levelFrames": {
-    "emerging": "I divide ___ by ___. It finds the ___ because ___.",
-    "developing": "I divide ___ by ___ to find the ___, because each hour ___.",
-    "expanding": "___, so I divide ___ by ___ to find the ___."
-   }
+   "sounds": "The distance apart decreases by 6.4 miles each hour, so I divide 24 by 6.4 to find the time: 3.75 hours."
   },
   {
    "id": "synth:8.2",
@@ -586,7 +616,7 @@
  "beforeClass": [
   "For the launch: look up a rail trail near school to tell students about.",
   "For Three Reads in 8.2: display the Kiran and Clare story with its questions covered until the third read.",
-  "For the release: have the frames for your students’ levels ready, and a blank four-column table (hours, Kiran, Clare, distance apart).",
+  "For the release: have the supports for your students’ levels ready, and a blank four-column table (hours, Kiran, Clare, distance apart).",
   "For Collect and Display: board space beside a blank distance-apart table. Decide which group explains questions 3, 4 and 5.",
   "Know the numbers: 17.6, 11.2, 4.8; 11:45 a.m.; 6.2."
  ],

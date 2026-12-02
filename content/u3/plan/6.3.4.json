@@ -19,17 +19,33 @@
   "Teacher lines now write \\(\\frac{5}{8}\\), as the crux does. Students’ spoken words (“80 times five-eighths”) are left as said.",
   "2026-11-15: persona review fixes.",
   "2026-11-15: round-2 review fixes: the form now ends with the answer and a larger-or-smaller reason, and every model sentence follows it; developing and expanding end with “Another way”; the synthesis prompt asks what the rate means; m7, m5 and the synthesis at minutes 8, 9 and 13, with a new 4.2 cut; “80 times five-eighths” moved to barriers.",
-  "2026-11-15: round-3 fixes: model answers now carry units (50 miles per hour, 4 yards, 5 feet); IM’s table and rate-per-1 questions added to the lesson synthesis; Premo’s double number line pattern is “build”, not “almost”; the quick check is now centimeters to meters (“than an inch” can’t follow the form’s “than a ___”)."
+  "2026-11-15: round-3 fixes: model answers now carry units (50 miles per hour, 4 yards, 5 feet); IM’s table and rate-per-1 questions added to the lesson synthesis; Premo’s double number line pattern is “build”, not “almost”; the quick check is now centimeters to meters (“than an inch” can’t follow the form’s “than a ___”).",
+  "2026-12-01: R5 rebuilt to DSST’s language spec (docs/language-spec.md): clo.form deleted; clo.functions (Explain, Interpret: IM’s synthesis asks what \\(\\frac{5}{8}\\) means here and why multiply), demand, mortar and a noticing prompt added; the board language line names the action without a sentence. Release supports by band are portable patterns (no km, miles or task numbers; the old one-long-frame-per-band with “I get ___” and “Another way” is gone), with Levels 5–6 getting a mortar bank and one structure. Stretches are portable. Posted example now shows the Levels 1–2 supports in use. Teacher lines that said “Today’s frame”/“frames for their levels” now say “the supports for each level.” Premo cruxLanguage frame/stretch mirror the plan."
  ],
  "story": "Lesson 4 closes the unit-conversion section. Students turn “smaller unit, more of them” into exact conversions, using equivalent ratios and a rate per 1. Rates begin in Lesson 5.",
  "previous": "In Lesson 3 students saw that a smaller unit takes more to measure the same thing. Today they find exactly how many more, with a rate per 1.",
  "clo": {
   "imGoal": "Explain (orally) how to use a “rate per 1” to solve problems involving unit conversion.",
   "function": "explain",
-  "form": "There is (are) ___ ___ per ___. To convert ___ to ___, I multiply (or divide) by ___. I get ___, which makes sense because a ___ is larger (or smaller) than a ___.",
+  "functions": [
+   "Explain",
+   "Interpret"
+  ],
+  "demand": "Interpret what a rate per 1 means in context and explain why multiplying or dividing by it converts one unit to the other.",
+  "mortar": [
+   "means",
+   "in this context",
+   "for every",
+   "so",
+   "because",
+   "which makes sense because",
+   "whereas",
+   "therefore"
+  ],
+  "noticing": "Compare “I did 80 times five-eighths” with “There is five-eighths of a mile per kilometer, so I multiply.” What does “per” make visible that the first leaves out?",
   "board": {
    "content": "We will convert measurements from one unit to another using equivalent ratios.",
-   "language": "We will explain, out loud, how to “convert” units by finding how many there are “per” unit."
+   "language": "We will explain, out loud, what a rate “per” unit means and why it lets us “convert” units."
   },
   "mode": "out loud",
   "precise": [
@@ -46,7 +62,7 @@
   "exemplar": "There is \\(\\frac{5}{8}\\) mile per kilometer. To convert 80 kilometers per hour to miles per hour, I multiply by \\(\\frac{5}{8}\\). I get 50 miles per hour, which makes sense because a mile is larger than a kilometer.",
   "lookFor": "The bucket answer is about 7.6 liters (\\(\\frac{38}{5}\\)). The explanation names how many liters there are per gallon, \\(\\frac{19}{5}\\) or 3.8. It multiplies by it, or shows it in a table as IM’s answer does.",
   "posted": {
-   "sentence": "There are 3 feet per yard. To convert 12 feet to yards, I divide by 3. I get 4 yards, which makes sense because a yard is larger than a foot."
+   "sentence": "There are 3 feet per yard, so I divide by 3 to convert 12 feet to yards: 4 yards. This makes sense because a yard is larger than a foot."
   }
  },
  "activities": [
@@ -181,22 +197,41 @@
    "say": "Say how many there are per unit, with units. Say multiply or divide, and why your answer makes sense.",
    "talkMoments": [
     "At the pause after question 1, partners check each other’s two rates, saying each with “There is (are) ___ ___ per ___.”",
-    "After question 2, each student tells a partner how they converted, with the frame for their level, before the discussion."
+    "After question 2, each student tells a partner how they converted, with the supports for their level, before the discussion."
    ],
    "byBand": {
     "emerging": {
-     "frame": "There is (are) ___ ___ per ___. I start in ___ and end in ___. I multiply (or divide) by ___. I get ___, which makes sense because a ___ is larger (or smaller) than a ___.",
-     "stretch": "They say another way to convert, such as with a double number line.",
+     "supports": [
+      "There is (are) ___ ___ per ___, so I multiply (or divide) by ___.",
+      "This makes sense because a ___ is larger (or smaller) than a ___."
+     ],
+     "frame": "There is (are) ___ ___ per ___, so I multiply (or divide) by ___.",
+     "stretch": "___ means there are ___ ___ for every ___, so I multiply (or divide) by it because ___.",
      "nonverbal": "They point to the 1 in their work, whatever they used. Then they point to the amount of the other unit that goes with it."
     },
     "developing": {
-     "frame": "There is (are) ___ ___ per ___. To convert ___ to ___, I multiply (or divide) by ___. I get ___, which makes sense because a ___ is larger (or smaller) than a ___. Another way: ___.",
-     "stretch": "They say the other rate too, with units, and when it would be easier to use.",
+     "supports": [
+      "In this context, ___ per ___ means ___.",
+      "To convert ___ to ___, I ___ by ___ because ___."
+     ],
+     "frame": "In this context, ___ per ___ means ___.",
+     "stretch": "Since there are ___ per ___, I ___ by ___ to convert, which makes sense because ___.",
      "nonverbal": "They draw an arrow from the unit they start in to the unit they end in, and write the operation and rate on it."
     },
     "expanding": {
-     "frame": "There is (are) ___ ___ per ___. To convert ___ to ___, I multiply (or divide) by ___. I get ___, which makes sense because ___. Another way: ___.",
-     "stretch": "They convert the other way too, and say why both show she was speeding.",
+     "supports": [
+      "Because there are ___ per ___, converting ___ to ___ means ___."
+     ],
+     "bank": [
+      "per",
+      "for every",
+      "in this context",
+      "therefore",
+      "which makes sense because",
+      "whereas"
+     ],
+     "frame": "Because there are ___ per ___, converting ___ to ___ means ___.",
+     "stretch": "Whereas one rate tells ___ per ___, the other tells ___ per ___; either one converts because ___.",
      "nonverbal": "They mark 80 kilometers in their own work, a line or a table, and write its miles beside it."
     }
    }
@@ -342,11 +377,11 @@
    "notes": [
     "Success criteria: When you explain, say how many of one unit there are per one of the other, with units. Say whether you multiply or divide by it, and why your answer makes sense.",
     "When partners talk: at the pause after question 1, partners check each other’s two rates, saying each with “There is (are) ___ ___ per ___.”",
-    "Then: after question 2, each student tells a partner how they converted, with the frame for their level, before the discussion."
+    "Then: after question 2, each student tells a partner how they converted, with the supports for their level, before the discussion."
    ],
    "checks": [
     "Named what every explanation needs: how many per unit, the units, the operation, why it makes sense",
-    "Pointed to Today’s frame and the frames for their levels",
+    "Pointed to the supports for each level",
     "Told them when they’ll say it to a partner"
    ],
    "sounds": "There is \\(\\frac{5}{8}\\) mile per kilometer. To convert 80 kilometers per hour to miles per hour, I multiply by \\(\\frac{5}{8}\\). I get 50 miles per hour, which makes sense because a mile is larger than a kilometer.",
@@ -389,14 +424,14 @@
    "where": "About 8 minutes into Activity 4.2. Students are telling a partner how they converted.",
    "show": [
     "Their work: 80 × \\(\\frac{5}{8}\\) = 50. 75 − 50 = 25. Yes, speeding.",
-    "Today’s frame on the board, and the frames for your students’ levels."
+    "The supports for each level, on the board."
    ],
    "student": "A student says: “I did 80 times five-eighths. It’s 50.”",
    "ask": "What do you say to this student?",
    "aim": "The student says what the rate means, with units, and why they multiplied.",
    "checks": [
     "Asked every level the same question: what the rate means, and why multiply",
-    "Gave their level’s frame or the way in without words",
+    "Gave their level’s supports or the way in without words",
     "Didn’t say the sentence for them"
    ],
    "ifNot": "\\(\\frac{5}{8}\\) of a mile for each what?",
@@ -584,7 +619,7 @@
  },
  "beforeClass": [
   "For Three Reads in 4.2: display the “Maximum 80” sign and the story, with the questions covered until after the third read.",
-  "For the release: have the frames for your students’ levels ready to post or hand out.",
+  "For the release: have the supports for your students’ levels ready to post or hand out.",
   "For Collect and Display (MLR 2): clear board space with room for a double number line, kilometers over miles; start writing as students work.",
   "For 4.4 if taught: four-function calculators."
  ],

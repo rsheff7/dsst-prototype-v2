@@ -14,17 +14,32 @@
   "The checker reports one error for this lesson, in the Premo layer: the extractor misses 13.2’s MLR1 support because of a typo in IM’s text. See the build report.",
   "2026-11-15: persona review fixes. Form reworded (“So for ___, I ___.”) so the percentage isn’t copied into a second blank; models, posted sentence and check sounds match it exactly. Emerging frame ends “I ___.” so any method fits; developing adds “Another way,” and no band nonverbal assumes a double number line. m3’s goingOn no longer writes “25% = \\(\\frac14\\).” Three Reads read 1 listen-for, the mental-math step in the launch, m8’s question, m7 shown as IM’s flawed example, and the synthesis card’s say now includes the crux prompt. m6 has one say line for every level.",
   "2026-11-15: round-2 review fixes: the form now ends “which gives ___,” so every model sentence states the answer (exemplar 18 hours, posted 7 pages, check 9 apples, synthesis “\\(\\frac34\\) of the number”; “or multiply by \\(\\frac34\\)” dropped as past the frame); band frames follow; the extra partner share before the rounds deleted, so Round 1 is the first partner talk (m6 at minute 8 in Round 1, the synthesis card moved to minute 7 and before m6); m3 renamed; “not knowing where to start” moved to barriers; IM’s feedback starter quoted without Premo’s “?”.",
-  "2026-11-15: round-3 review fixes: emerging frame keeps “of that number”; synthesis sounds end “which gives the same as multiplying by \\(\\frac{3}{4}\\)” (crux, synth:13.2, m6); “IM:” dropped before paraphrase (synth:13.2 why, 13.3 monitor)."
+  "2026-11-15: round-3 review fixes: emerging frame keeps “of that number”; synthesis sounds end “which gives the same as multiplying by \\(\\frac{3}{4}\\)” (crux, synth:13.2, m6); “IM:” dropped before paraphrase (synth:13.2 why, 13.3 monitor).",
+  "2026-12-01: R5 rebuilt to DSST’s language spec: functions Explain + Generalize (IM goals 1 and 2); demand and mortar added; noticing prompt added; board language line no longer quotes “multiply by” and adds “any number”; clo.form deleted; each band now has 1–2 portable supports (no task numbers) and a structured stretch, Levels 5–6 a mortar bank; posted sentence shows the Levels 1–2 entry support; “Today’s frame” lines now point to the supports for each level; Premo frames and stretches mirror the plan."
  ],
  "story": "Lesson 13 sits in the middle of the percentages section. It names the benchmark percentages, 10%, 25%, 50% and 75%, as fractions of a number, which Lesson 14 uses to solve percentage problems.",
  "previous": "In Lesson 12 students used tape diagrams to see a percentage as equal parts of 100%. Today they name those parts as fractions and use them to find percentages in their heads.",
  "clo": {
   "imGoal": "Explain (orally and in writing) how to solve problems involving the percentages 10%, 25%, 50%, and 75% by reasoning about the fractions $\\frac{1}{10}$, $\\frac14$, $\\frac12$, and $\\frac34$.",
   "function": "explain",
-  "form": "___% of a number is ___ of that number. So for ___, I ___, which gives ___.",
+  "functions": [
+   "Explain",
+   "Generalize"
+  ],
+  "demand": "Explain how to find 10%, 25%, 50% or 75% of a quantity as a fraction of that quantity, and generalize the steps.",
+  "mortar": [
+   "is the same as",
+   "so",
+   "because",
+   "first … then",
+   "which means",
+   "for any",
+   "in general"
+  ],
+  "noticing": "Compare “I divided 24 by 4, then multiplied by 3” with “75% of a number is \\(\\frac{3}{4}\\) of that number, so I divide by 4 and multiply by 3.” What does “of that number” make visible?",
   "board": {
    "content": "We will find common percentages of any number by thinking of them as fractions.",
-   "language": "We will explain, out loud and in writing, how to find a percentage, using “of that number” and “multiply by.”"
+   "language": "We will explain, out loud and in writing, why each percentage of any number is a fraction “of that number.”"
   },
   "mode": "out loud and in writing",
   "precise": [
@@ -41,7 +56,7 @@
   "exemplar": "75% of a number is \\(\\frac{3}{4}\\) of that number. So for a 24-hour day, I divide by 4 and multiply by 3, which gives 18 hours.",
   "lookFor": "Students answer 30, 6 and 45 minutes, each with the fraction of an hour as the reason: \\(\\frac{1}{2}\\), \\(\\frac{1}{10}\\), \\(\\frac{3}{4}\\). Any method is fine, as in IM’s response. They may divide by 2 or 10, divide by 4 and multiply by 3, or multiply by the fraction.",
   "posted": {
-   "sentence": "10% of a number is \\(\\frac{1}{10}\\) of that number. So for 70 pages, I divide by 10, which gives 7 pages."
+   "sentence": "10% of a number is \\(\\frac{1}{10}\\) of that number, so I divide 70 pages by 10, which gives 7 pages."
   }
  },
  "activities": [
@@ -199,18 +214,37 @@
    ],
    "byBand": {
     "emerging": {
-     "frame": "___% of a number is ___ of that number. I ___. That gives ___.",
-     "stretch": "They check one answer a second way: divide first, then multiply.",
-     "nonverbal": "They shade the matching part of a tape, then point to the fraction in their frame."
+     "supports": [
+      "___% of a number is ___ of that number, so I ___.",
+      "To find ___% of any number, I first ___, then ___."
+     ],
+     "frame": "___% of a number is ___ of that number, so I ___.",
+     "stretch": "To find ___% of any number, I ___ because ___% of a number is ___ of that number.",
+     "nonverbal": "They shade the matching part of a tape, then point to the fraction in their support."
     },
     "developing": {
-     "frame": "___% of a number is ___ of that number. So for ___, I ___, which gives ___. Another way: I ___.",
-     "stretch": "They say how 10% helps find 30% or 70% of a number.",
+     "supports": [
+      "___% of a number is the same as ___ of that number, which means ___.",
+      "First I divide by ___, then I multiply by ___, so ___."
+     ],
+     "frame": "___% of a number is the same as ___ of that number, which means ___.",
+     "stretch": "In general, ___% of any number is ___ of that number, so ___; this works because ___.",
      "nonverbal": "They draw the number as a bar, split it into equal parts for the fraction, and shade the percentage."
     },
     "expanding": {
-     "frame": "___% of a number is ___ of that number. So for ___, I ___, which gives ___. This works for any number because ___.",
-     "stretch": "They explain why 75% is three 25% parts, on a tape or double number line.",
+     "supports": [
+      "Whether the number is ___ or ___, ___% of it is ___ of that number, so ___."
+     ],
+     "bank": [
+      "is the same as",
+      "which means",
+      "in general",
+      "for any",
+      "therefore",
+      "because"
+     ],
+     "frame": "Whether the number is ___ or ___, ___% of it is ___ of that number, so ___.",
+     "stretch": "Instead of ___, I can ___, because both find ___ of that number.",
      "nonverbal": "On a tape or a double number line, they mark 25%, 50% and 75% of the number."
     }
    }
@@ -242,7 +276,7 @@
  },
  "beforeClass": [
   "For Three Reads in 13.2: display the first set and its diagram, with the questions covered until the third read.",
-  "For the release: have the frames for your students’ levels ready to post or hand out.",
+  "For the release: have the supports for your students’ levels ready to post or hand out.",
   "For Stronger and Clearer: post the two feedback starters, “Can you explain how…” and “You should expand on…”",
   "Have mini whiteboards or sticky notes ready, as IM suggests, for the mental math.",
   "Know the answers: 5, 1,000, 12; 200, 1, 2.4; 18, 1,500, 7.5."
@@ -411,11 +445,11 @@
    "notes": [
     "Success criteria: In each rule, name the fraction, say “of that number,” and say what you divide or multiply by.",
     "When partners talk: in the Stronger and Clearer rounds, each partner asks one question about the fraction in the rule.",
-    "They use Today’s frame: “___% of a number is ___ of that number. So for ___, I ___, which gives ___.”"
+    "They use the supports for their level, such as: “___% of a number is ___ of that number, so I ___.”"
    ],
    "checks": [
     "Named what every rule needs: the fraction and the step",
-    "Pointed to Today’s frame on the board",
+    "Pointed to the supports for each level on the board",
     "Told them when they’ll read their rule to a partner"
    ],
    "sounds": "75% of a number is \\(\\frac{3}{4}\\) of that number. So for a 24-hour day, I divide by 4 and multiply by 3, which gives 18 hours.",
@@ -531,7 +565,7 @@
    "aim": "The student names the fraction as the reason for the steps.",
    "checks": [
     "Asked every level for the fraction and the steps",
-    "Gave their level’s frame or nonverbal move",
+    "Gave their level’s support or nonverbal move",
     "Didn’t say the sentence for them"
    ],
    "ifNot": "If you shade 3 of 4 equal parts of a tape, what percentage is shaded?",

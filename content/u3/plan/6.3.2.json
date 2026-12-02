@@ -14,17 +14,32 @@
   "Non-crux activities carry no language supports (D7).",
   "2026-11-15: persona review fixes. Synthesis sounds now justify the bread with the box of 96 crayons (IM puts both under 1 pound); peanut butter was in the mismatch too. That sentence keeps “, not 1 kilogram” beyond the frame, because it answers the mismatch. Release talk moments restore IM’s new-group questions. Board line and precise terms aligned: precise is now “closest to” and “about the same” (both in the frame), and the board line quotes only those. Choice marks now “more (or less).” Emerging frame keeps the comparison with the other unit; developing and expanding frames add an open clause. m6 has one say line. Long sentences split. Each band in Premo’s cruxLanguage now has a way in on the third read.",
   "2026-11-15: round-2 review fixes: new-group questions quoted from IM word for word; 2.3 cut now skips the rewrite if short; posted sentence is the bottle cap against a thumb tip; synthesis sounds end where the form ends (no “not 1 kilogram”); colons after “asks”; “It’s small. Ounce” moved to barriers; Premo frames now equal the plan’s.",
-  "2026-11-15: round-3 review fixes: Premo stretches now match the plan’s for every band; Premo produceToday carries both precise terms (“closest to,” “about the same”); board content line and other Premo lists drop the Oxford comma (house style). imGoal stays verbatim."
+  "2026-11-15: round-3 review fixes: Premo stretches now match the plan’s for every band; Premo produceToday carries both precise terms (“closest to,” “about the same”); board content line and other Premo lists drop the Oxford comma (house style). imGoal stays verbatim.",
+  "2026-12-01: R5 rebuilt to DSST’s language spec: functions Explain + Compare/contrast; demand, mortar and a noticing prompt added; clo.form deleted; board line names the action and mode with no sentence; each band now has portable supports (“___ is closest to ___ because it is about the same ___ as ___” works for units, estimates and benchmarks) plus a stretch, Levels 5–6 a mortar bank; posted sentence uses the Levels 3–4 support; “Today’s frame” lines now point to the supports for each level; Premo frame and stretch mirror the plan. Precise terms kept as they were."
  ],
  "story": "Lesson 2 is optional. It gives every standard unit a size students can picture, using everyday objects. Lessons 3 and 4 then use ratios to convert between units.",
  "previous": "In Lesson 1 students estimated a tree’s height and found minutes per window. Today they anchor how big each unit of length, volume and weight or mass is.",
  "clo": {
   "imGoal": "Identify which unit is closest to the length, volume, weight, or mass of a given object, and explain (orally) the reasoning.",
   "function": "explain",
-  "form": "The ___ is closest to 1 ___. It is about the same ___ as a ___, and 1 ___ is more (or less) than that.",
+  "functions": [
+   "Explain",
+   "Compare/contrast"
+  ],
+  "demand": "Explain why a unit is closest to an object’s size, comparing it with a familiar object and a nearby unit.",
+  "mortar": [
+   "about the same as",
+   "more than",
+   "less than",
+   "between",
+   "because",
+   "so",
+   "instead of"
+  ],
+  "noticing": "Compare “A mouse is small, so ounce” with “A mouse is about the same weight as a slice of bread.” What does “about the same … as” make visible?",
   "board": {
    "content": "We will match everyday objects to the closest unit of length, volume, weight or mass.",
-   "language": "We will explain, out loud, which unit is “closest to” an object, naming an object “about the same” size."
+   "language": "We will explain, out loud, which unit is “closest to” an object, comparing it with something “about the same.”"
   },
   "mode": "out loud",
   "precise": [
@@ -40,7 +55,7 @@
   "exemplar": "The jar of peanut butter is closest to 1 pound. It is about the same weight as a loaf of bread, and 1 kilogram is more than that.",
   "lookFor": "Each cool-down answer picks the right unit and says which unit is bigger. Yards are longer than feet, gallons bigger than cups, kilograms heavier than pounds. It ties that to the picture, as IM does: Elena’s house is farther, her tank larger, her brother bigger.",
   "posted": {
-   "sentence": "The bottle cap is closest to 1 inch. It is about the same length as a thumb tip, and 1 centimeter is less than that."
+   "sentence": "A bottle cap is closest to 1 inch because it is about the same length as the tip of a thumb."
   }
  },
  "activities": [
@@ -159,23 +174,41 @@
    "successCriteria": "When you place a card, say the closest unit and compare it with an object you know.",
    "say": "Say the closest unit, and compare it with something you know.",
    "talkMoments": [
-    "While matching, take turns: one card each. Say why with Today’s frame.",
+    "While matching, take turns: one card each. Say why with the supports for your level.",
     "In the new groups, use IM’s questions: “Did your original groups match the objects to the same units?” “Which objects did your groups match differently?” “Which objects or units were the easiest to match? Why?” “Which objects or units were the hardest to match? Why?”"
    ],
    "byBand": {
     "emerging": {
-     "frame": "The ___ is closest to 1 ___. It is about as heavy (or long, or big) as a ___. 1 ___ is more (or less) than that.",
-     "stretch": "They say the attribute word: “about the same weight as.”",
+     "supports": [
+      "___ is closest to ___. It is about the same ___ as ___.",
+      "___ is more than ___. ___ is less than ___."
+     ],
+     "frame": "___ is closest to ___. It is about the same ___ as ___.",
+     "stretch": "___ is closest to ___ because it is about the same ___ as ___.",
      "nonverbal": "They place the picture card under its unit, then point to a real object on display that is about the same."
     },
     "developing": {
-     "frame": "The ___ is closest to 1 ___. It is about the same ___ as a ___, and 1 ___ is more (or less) than that. I know because ___.",
-     "stretch": "They name a second object that fits the same unit.",
+     "supports": [
+      "___ is closest to ___ because it is about the same ___ as ___.",
+      "___ is more than ___ but less than ___, so ___."
+     ],
+     "frame": "___ is closest to ___ because it is about the same ___ as ___.",
+     "stretch": "___ is closest to ___, not ___, because ___ is much more (or less) than ___.",
      "nonverbal": "They hold a real object, lift a book or bottle to compare, then point to the unit card."
     },
     "expanding": {
-     "frame": "The ___ is closest to 1 ___, not 1 ___, because ___. Another way to check: ___.",
-     "stretch": "They say why another group’s different match is less close.",
+     "supports": [
+      "Although ___ could seem right, ___ is closer because ___."
+     ],
+     "bank": [
+      "about the same as",
+      "between",
+      "instead of",
+      "much more than",
+      "therefore"
+     ],
+     "frame": "Although ___ could seem right, ___ is closer because ___.",
+     "stretch": "___ falls between ___ and ___, but it is closer to ___ because ___.",
      "nonverbal": "They line up three picture cards from smallest to largest under the units."
     }
    }
@@ -210,7 +243,7 @@
   "For 2.3: real objects from the cards on display, above all a quart-sized bottle.",
   "For 2.2: scissors, string spools, and one ruler, yardstick and meter stick.",
   "For Three Reads in 2.3: display the task statement, with the matching steps covered until the third read.",
-  "For the release: have the frames for your students’ levels ready to post or hand out.",
+  "For the release: have the supports for your students’ levels ready to post or hand out.",
   "For Stronger and Clearer: the mismatch ready to show (bread and peanut butter under 1 kilogram)."
  ],
  "cuts": [
@@ -421,11 +454,11 @@
    "notes": [
     "Success criteria: When you place a card, say the closest unit and compare it with an object you know.",
     "When groups match: take turns, one card each.",
-    "They use Today’s frame: “The ___ is closest to 1 ___. It is about the same ___ as a ___, and 1 ___ is more (or less) than that.”"
+    "They use the supports for their level, posted by level."
    ],
    "checks": [
     "Named what every match needs: the closest unit and a comparison",
-    "Pointed to Today’s frame on the board",
+    "Pointed to the supports for each level on the board",
     "Told groups to take turns, one card each"
    ],
    "sounds": "The jar of peanut butter is closest to 1 pound. It is about the same weight as a loaf of bread, and 1 kilogram is more than that.",
@@ -497,7 +530,7 @@
    "show": [
     "Unit cards: 1 ounce, 1 pound, 1 kilogram.",
     "The card in their hand: a mouse.",
-    "Today’s frame is on the board."
+    "The supports for each level are on the board."
    ],
    "student": "A student places the mouse card under 1 ounce and says: “It’s small. Ounce.”",
    "ask": "What do you say to this student?",
@@ -507,7 +540,7 @@
    "sounds": "The mouse is closest to 1 ounce. It is about the same weight as a slice of bread, and 1 pound is more than that.",
    "checks": [
     "Asked every level the same question: why that unit is closest",
-    "Gave their level’s frame or way in without words",
+    "Gave their level’s supports or way in without words",
     "Didn’t say the comparison for them"
    ],
    "say": [

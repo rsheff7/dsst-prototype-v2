@@ -17,17 +17,33 @@
   "2026-11-15: persona review fixes. clo.form now evaluates (“more useful than … because the question asks …”) for every band; exemplar, posted, release, m7, synthesis and lesson-synthesis sounds follow it. Three Reads shows both sentences from Read 1. m3 now uses IM’s question (90 and 300 windows); 5 windows gave 6 ÷ 5, not even. m7 has one say line. Synthesis note on why five-sixths is wrong. Avoid lines are gerunds. Developing nonverbal no longer assumes a table. Each band in Premo’s cruxLanguage now has a way in on the third read.",
   "2026-11-15: lesson-synthesis check: 12 pages in 18 seconds is 1.5 seconds per page, or \\(\\frac{2}{3}\\) page per second. Posted: 2 minutes per lap, or \\(\\frac{1}{2}\\) lap per minute.",
   "2026-11-15: round-2 review fixes: new emerging frame, used by plan and Premo alike; m3 aim and check reworded, Premo m3 say marked Premo’s; synthesis error note gives 12.5 minutes; m7 ifNot is now the 15 ÷ 18 question (the checker allows one question; the which-is-minutes prompt moved to the emerging nonverbal) and emerging nonverbal no longer names the units; 1.2 show emptied; m1 colons; “It’s 1.2” moved to barriers.",
-  "2026-11-15: round-3 review fixes: second release talk moment deleted (it repeated synthesis step 3); IM’s two lesson-synthesis questions added to pointTo; m3 opens by affirming the division and adds the 1-window follow-up; synthesis error note shortened; m7 ifNot left unquoted (the checker needs ifNot to end in “?”, so “…tell you?”” fails); Premo stretches match the plan, produceToday adds “per”, Premo m4 is student-thinking. Answers to IM’s synthesis questions: 10,000 windows take 12,000 minutes; 100,000 take 120,000; the climber is at 345, 310.5 and 303.6 meters."
+  "2026-11-15: round-3 review fixes: second release talk moment deleted (it repeated synthesis step 3); IM’s two lesson-synthesis questions added to pointTo; m3 opens by affirming the division and adds the 1-window follow-up; synthesis error note shortened; m7 ifNot left unquoted (the checker needs ifNot to end in “?”, so “…tell you?”” fails); Premo stretches match the plan, produceToday adds “per”, Premo m4 is student-thinking. Answers to IM’s synthesis questions: 10,000 windows take 12,000 minutes; 100,000 take 120,000; the climber is at 345, 310.5 and 303.6 meters.",
+  "2026-12-01: R5 rebuilt to DSST’s language spec: functions Compare/contrast + Justify/support (IM’s “evaluate”); demand, mortar and a noticing prompt added; clo.form deleted; board line names the action and mode with no sentence; each band now has portable supports (no windows, numbers or “how long”) plus a stretch, Levels 5–6 a mortar bank; posted sentence uses the Levels 3–4 support; “Today’s frame” lines now point to the supports for each level; Premo frame and stretch mirror the plan."
  ],
  "story": "Lesson 1 opens the unit. Students meet a problem where finding how much for 1, the time for 1 window, is the way through. Lessons 2–4 turn to units of measurement; the rates section picks this idea up again in Lesson 5.",
  "previous": "In Unit 2 students used tables and double number lines for equivalent ratios. They learned that “at this rate” signals equivalent ratios. Today they find how much for 1.",
  "clo": {
   "imGoal": "Evaluate (orally) the usefulness of calculating a rate per 1 when solving problems involving unfamiliar rates.",
   "function": "evaluate",
-  "form": "At this rate, it is ___ ___ per ___. That is more useful than ___ ___ per ___, because the question asks ___.",
+  "functions": [
+   "Compare/contrast",
+   "Justify/support"
+  ],
+  "demand": "Compare the two numbers for 1 (minutes per window, windows per minute) and justify which one answers the question asked.",
+  "mortar": [
+   "tells",
+   "more useful than",
+   "whereas",
+   "both",
+   "because",
+   "so",
+   "which means",
+   "depends on"
+  ],
+  "noticing": "Compare “1.2 minutes per window” with “\\(\\frac{5}{6}\\) window per minute.” Both are right. What does the word after “per” tell you about which question each one answers?",
   "board": {
    "content": "We will find how much for 1 and use it to solve problems that happen at the same rate.",
-   "language": "We will evaluate, out loud, which amount for 1 helps answer the question, using “per” and “at this rate.”"
+   "language": "We will evaluate, out loud, which number for 1 answers the question, using “per” and “at this rate.”"
   },
   "mode": "out loud",
   "precise": [
@@ -42,7 +58,7 @@
   "exemplar": "At this rate, it is 1.2 minutes per window. That is more useful than \\(\\frac{5}{6}\\) window per minute, because the question asks how long.",
   "lookFor": "The elevator explanation names a number for 1 with “per”: 33 feet per second (330 ÷ 10). It says why that number fits “how far,” and how it was used: 33 × 11 = 363 feet, or 330 + 33 = 363 feet. IM accepts both.",
   "posted": {
-   "sentence": "At this rate, it is 2 minutes per lap. That is more useful than \\(\\frac{1}{2}\\) lap per minute, because the question asks how long."
+   "sentence": "At this rate, 2 minutes per lap is more useful than \\(\\frac{1}{2}\\) lap per minute, because the question asks how long."
   },
   "progressionNote": "IM’s unit overview lists “interpret” for this lesson (a context in which a unit rate is helpful). The objective follows the lesson’s own goal: “evaluate.”"
  },
@@ -169,22 +185,40 @@
    "successCriteria": "Say what your number for 1 means, using “per,” and why it helps answer how long.",
    "say": "Say what your number means, with “per,” and why it helps.",
    "talkMoments": [
-    "After quiet think time, partners take turns saying their number for 1 with Today’s frame."
+    "After quiet think time, partners take turns saying their number for 1 with the supports for their level."
    ],
    "byBand": {
     "emerging": {
-     "frame": "___ ___ per ___ helps more than ___ ___ per ___. The question asks ___.",
-     "stretch": "They add what they do with it: “I multiply it by the windows.”",
+     "supports": [
+      "___ per ___ is more useful because the question asks ___.",
+      "___ per ___ tells ___. ___ per ___ tells ___."
+     ],
+     "frame": "___ per ___ is more useful because the question asks ___.",
+     "stretch": "___ per ___ is more useful than ___ per ___, because the question asks ___.",
      "nonverbal": "They circle their number for 1, write its two units beside it, and point to “how long” in the question."
     },
     "developing": {
-     "frame": "At this rate, it is ___ ___ per ___. That is more useful than ___ ___ per ___, because the question asks ___. So I ___ it by ___.",
-     "stretch": "They say what the other number for 1 would tell.",
+     "supports": [
+      "At this rate, ___ per ___ is more useful than ___ per ___, because ___.",
+      "Whereas ___ per ___ tells ___, ___ per ___ tells ___."
+     ],
+     "frame": "At this rate, ___ per ___ is more useful than ___ per ___, because ___.",
+     "stretch": "Both ___ per ___ and ___ per ___ are correct, but ___ fits because the question asks ___.",
      "nonverbal": "They point to their number for 1, then to where they used it for all the windows."
     },
     "expanding": {
-     "frame": "At this rate, ___ ___ per ___ is more useful than ___ ___ per ___, because ___. Another way to see it: ___.",
-     "stretch": "They check that the answer makes sense against the 15 and the 18.",
+     "supports": [
+      "Although both are correct, ___ per ___ is more useful here because ___."
+     ],
+     "bank": [
+      "at this rate",
+      "whereas",
+      "which means",
+      "depends on",
+      "therefore"
+     ],
+     "frame": "Although both are correct, ___ per ___ is more useful here because ___.",
+     "stretch": "___ per ___ answers ___, whereas ___ per ___ answers ___; the question decides which helps.",
      "nonverbal": "They write both numbers for 1 with units, then circle the one that answers “how long.”"
     }
    }
@@ -218,7 +252,7 @@
   "For IM’s launch: have a photo and a map of the Burj Khalifa ready to display.",
   "Have the number of windows, 24,348, in your notes. Share it only after several students ask.",
   "For Three Reads in 1.2: display both sentences of the task.",
-  "For the release: have the frames for your students’ levels ready to post or hand out.",
+  "For the release: have the supports for your students’ levels ready to post or hand out.",
   "For Collect and Display: clear board space and have IM’s error ready to show, \\(\\frac{5}{6}\\) minutes per window.",
   "Four-function calculators, if you use them. IM suggests them so students focus on reasoning."
  ],
@@ -372,11 +406,11 @@
    "notes": [
     "Success criteria: Say what your number for 1 means, using “per,” and why it helps answer how long.",
     "When partners talk: after quiet think time, partners take turns saying their number for 1.",
-    "They use Today’s frame: “At this rate, it is ___ ___ per ___. That is more useful than ___ ___ per ___, because the question asks ___.”"
+    "They use the supports for their level, posted by level."
    ],
    "checks": [
     "Named what every sentence needs: the number for 1, with “per,” and why it helps",
-    "Pointed to Today’s frame on the board",
+    "Pointed to the supports for each level on the board",
     "Told them when they’ll say it to a partner"
    ],
    "sounds": "At this rate, it is 1.2 minutes per window. That is more useful than \\(\\frac{5}{6}\\) window per minute, because the question asks how long.",
@@ -449,7 +483,7 @@
     "Their page:",
     "18 ÷ 15 = 1.2",
     "24,348 × 1.2 = 29,217.6",
-    "Today’s frame is on the board."
+    "The supports for each level are on the board."
    ],
    "student": "A student points at 1.2 and says: “It’s 1.2. Then I times it.”",
    "ask": "What do you say to this student?",
@@ -459,7 +493,7 @@
    "sounds": "At this rate, it is 1.2 minutes per window. That is more useful than \\(\\frac{5}{6}\\) window per minute, because the question asks how long.",
    "checks": [
     "Asked every level the same question: what it means, and why it helps",
-    "Gave their level’s frame or way in without words",
+    "Gave their level’s supports or way in without words",
     "Didn’t say the units for them"
    ],
    "say": [

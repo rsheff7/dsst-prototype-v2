@@ -16,17 +16,33 @@
   "2026-11-15: persona review fixes. Robert’s decisions: the lesson runs over two days (story, beforeClass, every card’s where, the 17.2 cut), and math:17.2 now shows Premo’s description of IM’s floor plan, read from Teacher Guide printed page 275 (PDF 277), with every wall worked in the notes. New clo.form (Elena): “I need ___ quarts, because ___ quarts cover ___ square feet…”. Precise “per” became “cover,” since the form no longer says “per”; the board line matches. Exemplar, posted, release, m7, synthesis and check sounds follow the form. Look-for is now 17.3’s first question, in writing (24%). Synthesis card say and sounds match crux.synthesis. IM’s full cost ranges restored. Band frames: emerging keeps every step; developing and expanding add a clause. Nonverbal moves are student actions. The lesson synthesis check now has two coats and a brush, so it fits the form: 2 × 250 = 500; 4 quarts cover 480, 5 cover 600; 5 × $12 + $10 = $70. Posted: 5 × 90 = 450 ≥ 400; 5 × $8 = $40, plus $15 = $55.",
   "Look-for: it checks goal 1’s percentage half (17.3’s 24%), not the objective. The objective’s frame is about the cost, which the closing discussion hears but doesn’t record per student.",
   "2026-11-15: round-2 review fixes: two days made real (Day 1 keeps IM’s 15 minutes on the area; Day 2 cards count from the release; Day split on the launch and release lines and the cut). New form names the rate (1 quart covers 87.5) and the other supplies (“so with ___”). Posted sentence fixed: 6 quarts cover 525 ≥ 500; 6 × $8 = $48, plus a $15 brush, $63. Synthesis sounds cut to one total. Three Reads shows IM’s six list lines. Day 2 board repost added. Checker note: “Start of Day 2” isn’t a where form the checker knows.",
-  "2026-11-15: round-3 review fixes: posted sentence uses 1 quart per 90 square feet, so 87.5 isn’t given away (6 × 90 = 540 ≥ 500; 5 × 90 = 450 < 500; 6 × $8 = $48, plus $15 = $63). Two-night prep line in beforeClass[0] and the 17.2 cut; its card numbers are for a crux-only night (17.2’s seven cards), and shift if 17.1 is added. Day 1 debrief added to the launch card. m3 and m5 say lines now make the moves their checks praise; m5 shows the student’s line once. m7 sounds follow the expanding frame ($87.60; another way, 7 quarts, $96.30). Synthesis sounds: “Yes, if each one buys enough paint for 600 square feet,” plus one total. 17.1’s “price the paint now” removed from misconceptions (IM’s sequencing)."
+  "2026-11-15: round-3 review fixes: posted sentence uses 1 quart per 90 square feet, so 87.5 isn’t given away (6 × 90 = 540 ≥ 500; 5 × 90 = 450 < 500; 6 × $8 = $48, plus $15 = $63). Two-night prep line in beforeClass[0] and the 17.2 cut; its card numbers are for a crux-only night (17.2’s seven cards), and shift if 17.1 is added. Day 1 debrief added to the launch card. m3 and m5 say lines now make the moves their checks praise; m5 shows the student’s line once. m7 sounds follow the expanding frame ($87.60; another way, 7 quarts, $96.30). Synthesis sounds: “Yes, if each one buys enough paint for 600 square feet,” plus one total. 17.1’s “price the paint now” removed from misconceptions (IM’s sequencing).",
+  "2026-12-01: R5 rebuilt to DSST’s language spec (docs/language-spec.md): clo.form deleted; functions Explain + Sequence, demand, mortar and a noticing prompt added; the board language line names explaining the steps in order from square feet to total cost; each band now has portable supports (no quarts, coats, prices or numbers) and a portable stretch, the same explain-the-steps function at every band, with Levels 3–6 stretching to why two totals can both be correct; Levels 5–6 get a mortar bank; Premo frames and stretches mirror the plan; posted sentence shows the Levels 3–4 supports in use with new numbers (1 quart per 90 square feet); “Today’s frame” lines now point to the supports for each level."
  ],
  "story": "Lesson 17 puts the unit to work, over two days. Students plan a painting job: wall area, paint from a rate, cost with a coupon, and time with percentages. Day 1 is the warm-up and the wall area, ending when the class agrees on 300 square feet. Day 2 opens at the release: paint, cost, the coupon and the discussion, then 17.3.",
  "previous": "In Lesson 16 students found what percentage one number is of another; today they use that, and unit rates, in one project.",
  "clo": {
   "imGoal": "Apply rates and percentages to calculate how long it will take and how much it will cost to complete a painting project, and explain (orally) the reasoning.",
   "function": "explain",
-  "form": "I need ___ quarts, because 1 quart covers ___ square feet, and two coats is ___ square feet. Buying ___ costs $___, so with ___, the total cost is $___.",
+  "functions": [
+   "Explain",
+   "Sequence"
+  ],
+  "demand": "Explain, step by step, how a rate turns the wall area into paint and then total cost. Explain why different totals can all be correct.",
+  "mortar": [
+   "first",
+   "next",
+   "since",
+   "for every",
+   "so",
+   "which means",
+   "depends on",
+   "therefore"
+  ],
+  "noticing": "Compare “The total cost is $87.60” with “Since 1 quart covers 87.5 square feet, I need 7 quarts, so the total cost is $87.60.” What do “since” and “so” show a listener?",
   "board": {
    "content": "We will use rates and percentages to find what a painting project costs.",
-   "language": "We will explain, out loud, how we found the cost, using “square feet,” “cover” and “total cost.”"
+   "language": "We will explain, out loud and in order, how a rate takes us from “square feet” to “total cost.”"
   },
   "mode": "out loud",
   "precise": [
@@ -43,7 +59,7 @@
   "exemplar": "I need 7 quarts, because 1 quart covers 87.5 square feet, and two coats is 600 square feet. Buying 1 gallon and 3 quarts costs $67.60, so with the $20 kit, the total cost is $87.60.",
   "lookFor": "Each student’s written answer to 17.3’s first question: the friend is not quite right. The east wall is 72 of 300 square feet, so \\(\\frac{72}{300} \\boldcdot 100 = 24\\%\\), not 25%. Finding 1% first (3 square feet) also counts.",
   "posted": {
-   "sentence": "I need 6 quarts, because 1 quart covers 90 square feet, and two coats is 500 square feet. Buying 6 quarts costs $48, so with a $15 brush, the total cost is $63."
+   "sentence": "First, I found 500 square feet for two coats. Next, since there are 90 square feet for every quart, I needed 6 quarts. So the total cost is $48 for paint plus a $15 brush: $63."
   },
   "progressionNote": "IM’s unit overview lists “interpret” and “justify” for this lesson. The objective follows the lesson’s own goal: “explain.”"
  },
@@ -172,23 +188,42 @@
    "successCriteria": "Name the paint you need and the square feet it covers for two coats, the containers you buy, and the total cost.",
    "say": "Yesterday we agreed on 300 square feet. Say how much paint you need, using the rate. Then say how you got your total cost.",
    "talkMoments": [
-    "Before the coupon question, partners take turns explaining their total cost with Today’s frame.",
+    "Before the coupon question, partners take turns explaining their total cost with the supports for their level.",
     "In the closing discussion, students who chose different containers each explain their total."
    ],
    "byBand": {
     "emerging": {
-     "frame": "I need ___ quarts. 1 quart covers ___ square feet. Two coats is ___ square feet. Buying ___ costs $___. With ___, the total cost is $___.",
-     "stretch": "They say why they need more paint than one coat.",
+     "supports": [
+      "First, I found ___. Next, I ___. So the total cost is ___.",
+      "For every ___, I need ___, so for ___, I need ___."
+     ],
+     "frame": "First, I found ___. Next, I ___. So the total cost is ___.",
+     "stretch": "First, ___. Next, ___ because ___. So ___.",
      "nonverbal": "They point to the area, then the ad’s rate, then the containers they chose, in order."
     },
     "developing": {
-     "frame": "I need ___ quarts, because 1 quart covers ___ square feet, and two coats is ___ square feet. Buying ___ costs $___, so with ___, the total cost is $___. I chose those containers because ___.",
-     "stretch": "They say why a different total can also be right.",
+     "supports": [
+      "First, I found ___. Next, since there are ___ for every ___, I needed ___.",
+      "The total cost depends on ___, so ___."
+     ],
+     "frame": "First, I found ___. Next, since there are ___ for every ___, I needed ___.",
+     "stretch": "Both totals can be correct because each one ___, whereas ___.",
      "nonverbal": "They draw arrows from the area to the quarts to the cost, and label each arrow with its unit."
     },
     "expanding": {
-     "frame": "I need ___ quarts, because 1 quart covers ___ square feet, and two coats is ___ square feet. Buying ___ costs $___, so with ___, the total cost is $___. Another way to buy it is ___, which costs $___.",
-     "stretch": "They explain how the coupon changes which containers to buy.",
+     "supports": [
+      "After finding ___, I used the rate ___ to find ___; therefore, ___."
+     ],
+     "bank": [
+      "initially",
+      "after",
+      "since",
+      "depends on",
+      "which means",
+      "therefore"
+     ],
+     "frame": "After finding ___, I used the rate ___ to find ___; therefore, ___.",
+     "stretch": "Although ___ and ___ give different totals, both are correct because ___; the difference depends on ___.",
      "nonverbal": "They write the chain area, paint, cost, with a unit on each step, before they speak."
     }
    }
@@ -388,12 +423,12 @@
    ],
    "notes": [
     "Success criteria: Name the paint you need and the square feet it covers for two coats, the containers you buy, and the total cost.",
-    "When partners talk: before the coupon question, partners take turns explaining their total cost with Today’s frame.",
+    "When partners talk: before the coupon question, partners take turns explaining their total cost with the supports for their level.",
     "Then: in the closing discussion, students who chose different containers each explain their total."
    ],
    "checks": [
     "Named what every explanation needs: the paint with the rate, the containers, the total cost",
-    "Pointed to Today’s frame on the board",
+    "Pointed to the supports for each level on the board",
     "Told them when they’ll explain it to a partner"
    ],
    "sounds": "I need 7 quarts, because 1 quart covers 87.5 square feet, and two coats is 600 square feet. Buying 1 gallon and 3 quarts costs $67.60, so with the $20 kit, the total cost is $87.60.",
@@ -441,7 +476,7 @@
    "aim": "The student explains what each total bought, so both can be right.",
    "checks": [
     "Asked every level the same question: whether both can be right",
-    "Gave their level’s frame or way in without words",
+    "Gave their level’s supports or way in without words",
     "Didn’t explain the other total for them"
    ],
    "goingOn": "Their own total is right, and they compared it with another. They haven’t yet said what each student bought, which is why both can be right.",

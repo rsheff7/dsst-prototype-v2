@@ -22,23 +22,36 @@
   "2026-11-03: round-3 fixes. crux.synthesis prompt and sounds now match the synth:5.3 card; read 3 says “How might we solve it?”; talk moment uses Today’s frame (CLO form); long sentences split (previous, CLO statement and look-for, 5.3 strategy, check sounds, beforeClass chart); “way in” and “What must every explanation include?” reworded; pointTo says IM’s list (IM: “display a list”). “IM’s order” kept: IM’s 5.3 synthesis has representations first, then division. m9 has no levelFrames (it uses the release frames), so no levelNonverbal added.",
   "2026-11-03: CLO restructured (Robert, with Elena’s review): a two-line board version (Content, Language; “We will…”, 20 words or fewer, no task numbers), “Say it like this” frame as part of the objective, and four scripted moments for using it. The “Students will…” statement and posted.goal are gone; the board version is the one CLO.",
   "2026-11-03: Robert removed “Use it in class” from the objective page.",
-  "2026-11-03: Robert: frames had a blank for a store name, but IM’s four ads have no names. Every frame now names the ad itself (“___ for $___”): Today’s sentence, all three level frames, the Levels 1–2 stretch and the posted sentence. The lesson synthesis check keeps its named stores, since its question names them."
+  "2026-11-03: Robert: frames had a blank for a store name, but IM’s four ads have no names. Every frame now names the ad itself (“___ for $___”): Today’s sentence, all three level frames, the Levels 1–2 stretch and the posted sentence. The lesson synthesis check keeps its named stores, since its question names them.",
+  "2026-12-01: R5 rebuilt to DSST’s language spec (docs/language-spec.md): clo.form deleted; clo.functions (Compare/contrast, Justify/support), demand, mortar and a noticing prompt added; board language line rewritten (“deal or speed”, no sentence). Precise is now “unit price” and “per” (“price per can” dropped: it is the task’s instance of “per”). Release supports follow the lead designer’s worked example, except the Levels 1–2 entry is “The unit price at ___ is $___ per ___.” (the example’s “___ costs $___ per ___.” has too few words for the checker’s emerging-frame rule). No ad names (“___ for $___”) or 28-oz items in supports or stretches. lookFor no longer cites the CLO’s form. Posted muffin example now shows a support in use. Teacher lines that quoted Today’s frame now point to the supports for each level. Premo cruxLanguage frame/stretch mirror the plan; produceToday adds “per.”"
  ],
  "story": "Lesson 5 opens the rates section. Students compare speeds and prices by finding how much for 1 of the same unit. The same rate per 1 means equivalent ratios.",
  "previous": "In earlier lessons students found and used rates per 1, most recently to convert units in Lesson 4. Today they use rates per 1 to compare speeds and prices.",
  "clo": {
   "imGoal": "Justify (orally and in writing) comparisons of speeds or prices.",
   "function": "justify",
-  "form": "___ for $___ is the best deal because its unit price is $___ per ___, less than $___ per ___ at ___ for $___.",
+  "functions": [
+   "Compare/contrast",
+   "Justify/support"
+  ],
+  "demand": "Compare two rates and justify which is better, using the amount for 1.",
+  "mortar": [
+   "for every",
+   "less than",
+   "so",
+   "because",
+   "whereas",
+   "which means"
+  ],
+  "noticing": "Compare “8 cans cost $6” with “Each can costs $0.75.” What does “each” or “per” make visible?",
   "board": {
    "content": "We will compare prices and speeds by finding how much for 1.",
-   "language": "We will justify, out loud and in writing, which is the best deal, using “unit price” and “per.”"
+   "language": "We will justify which deal or speed is better, out loud and in writing, using “unit price” and “per.”"
   },
   "mode": "out loud and in writing",
   "precise": [
    "unit price",
-   "per",
-   "price per can"
+   "per"
   ],
   "informal": [
    "cheapest",
@@ -46,9 +59,9 @@
    "how much for 1"
   ],
   "exemplar": "8 for $6 is the best deal. Its unit price, or price per can, is 6 ÷ 8 = $0.75, less than $0.80, $1.00 and $1.50 at the other stores.",
-  "lookFor": "The answer uses the CLO’s form. It names each price per bottle with “per”: $1.69, and $5 ÷ 4 = $1.25. It says which is less, and by how much: $0.44.",
+  "lookFor": "It names each price per bottle with “per”: $1.69, and $5 ÷ 4 = $1.25. It says which is less, and by how much: $0.44.",
   "posted": {
-   "sentence": "5 for $6 is the best deal because its unit price is $1.20 per muffin (6 ÷ 5), less than $1.50 per muffin at 2 for $3."
+   "sentence": "5 for $6 is the better deal because it costs less per muffin: $1.20, whereas 2 for $3 costs $1.50 per muffin."
   }
  },
  "activities": [
@@ -166,23 +179,41 @@
    "successCriteria": "In your explanation, name the price per can at the best store and at one other store, and say which is less.",
    "say": "Name the price per can, and compare it with another store.",
    "talkMoments": [
-    "After quiet think time, partners take turns saying their best store. They use Today’s frame: “___ for $___ is the best deal because its unit price is $___ per ___, less than $___ per ___ at ___ for $___.”",
+    "After quiet think time, partners take turns saying their best store, with the supports for their level.",
     "Before the 28-oz question, partners tell each other what to compare when the cans aren’t the same size."
    ],
    "byBand": {
     "emerging": {
-     "frame": "___ for $___: $___ per can. ___ for $___: $___ per can. $___ is less, so ___ for $___ is the best deal.",
-     "stretch": "They join it into one sentence with “because”: “___ for $___ is the best deal because…”",
+     "supports": [
+      "The unit price at ___ is $___ per ___.",
+      "___ is less than ___, so ___ is the better deal."
+     ],
+     "frame": "The unit price at ___ is $___ per ___.",
+     "stretch": "___ is the better deal because ___ costs less per ___.",
      "nonverbal": "They write each ad’s price in its “1 can: $___” box, then circle the smallest box."
     },
     "developing": {
-     "frame": "The best deal is ___ for $___ because its unit price is $___ per can, less than $___ per can at ___ for $___.",
-     "stretch": "They add how they found it: “I divided the price by the cans: ___ ÷ ___.”",
+     "supports": [
+      "For every ___, ___ costs $___.",
+      "Whereas ___ costs ___ per ___, ___ costs ___ per ___."
+     ],
+     "frame": "For every ___, ___ costs $___.",
+     "stretch": "___ is the better deal because, for every ___, it costs ___ less.",
      "nonverbal": "They point from the best ad’s 1-can row to another ad’s, and tap the smaller price."
     },
     "expanding": {
-     "frame": "___ for $___ has the lowest unit price because ___, while ___.",
-     "stretch": "They explain why per can stops working for the 28-oz can, and compare per ounce instead.",
+     "supports": [
+      "Although ___ costs more in total, it is the better deal because ___."
+     ],
+     "bank": [
+      "per",
+      "for every",
+      "whereas",
+      "which means",
+      "therefore"
+     ],
+     "frame": "Although ___ costs more in total, it is the better deal because ___.",
+     "stretch": "___ is the better choice; even though ___, the unit price shows ___.",
      "nonverbal": "They hold the 15-oz and 28-oz ads side by side and point to the ounces."
     }
    }
@@ -215,7 +246,7 @@
  },
  "beforeClass": [
   "For Three Reads in 5.3: display the four bean ads with the questions covered until the third read.",
-  "For the release: have the frames for your students’ levels ready to post or hand out.",
+  "For the release: have the supports for your students’ levels ready to post or hand out.",
   "For Stronger and Clearer Each Time (MLR 1): plan partners for two rounds, and draw an empty “1 can: $___” box under each ad.",
   "Lesson synthesis chart: “rate as given” and “rate per 1,” runners and ads. Rates per 1: 140, 210, 140 meters per minute; $0.75, $1.00, $1.50, $0.80 per can."
  ],
@@ -438,12 +469,11 @@
    ],
    "notes": [
     "Success criteria: In your explanation, name the price per can at the best store and at one other store, and say which is less.",
-    "When partners talk: after quiet think time, partners take turns saying their best store.",
-    "They use Today’s frame: “___ for $___ is the best deal because its unit price is $___ per ___, less than $___ per ___ at ___ for $___.”"
+    "When partners talk: after quiet think time, partners take turns saying their best store, with the supports for their level."
    ],
    "checks": [
     "Named what every explanation needs: the price per can at two stores",
-    "Pointed to Today’s frame on the board",
+    "Pointed to the supports for each level on the board",
     "Told them when they’ll say it to a partner"
    ],
    "sounds": "8 for $6 is the best deal. Its unit price, or price per can, is 6 ÷ 8 = $0.75, less than $0.80, $1.00 and $1.50 at the other stores.",
@@ -494,7 +524,7 @@
    "aim": "The student names the price per can and compares it with another store.",
    "checks": [
     "Kept the same question at every level: which store, and how they know",
-    "Gave their level’s frame or nonverbal, not the same help for all",
+    "Gave their level’s supports or nonverbal, not the same help for all",
     "Didn’t write the price or the sentence for them"
    ],
    "ifNot": "Point to the 8 and the $6. What does 1 can cost?",

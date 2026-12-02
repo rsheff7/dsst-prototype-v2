@@ -18,17 +18,32 @@
   "Non-crux activities carry no language supports (D7).",
   "2026-11-15: persona review fixes. Frames: emerging keeps the fraction step; developing and expanding add a “because ___” clause, expanding also “another way”; the form now says “so it is ___% of ___” so the part isn’t copied twice. Nonverbal moves no longer assume one representation. The exemplar and model sentences match the form exactly (the extra “The percentage off is 25%.” is gone). “Percentage” moved to informal, since the board quotes only precise terms. The m6 levels card has one say line. “Info Gap” is one spelling.",
   "2026-11-15: round-2 review fixes: “percentage” is back on the precise list, carried by the form (“so as a percentage, it is ___% of ___”) and quoted on the board; the emerging frame ends “So it is ___%.”; the lesson-synthesis check is now $9 off $30 (30%), not the posted answer’s 20%; the synthesis prompt asks “Why or why not?” and is the synthesis card’s only say line; 14.3’s card shows IM’s full Problem Card text; “It’s 25” moved from misconceptions to barriers.",
-  "2026-11-15: round-3 review fixes: emerging frame ends “So it is ___% of it.” (plan and Premo); Premo stretches equal the plan’s and produceToday adds “100%”; IM’s three lesson-synthesis questions are quoted in pointTo; m7 moves to about 6 minutes; the 14.2 cut takes overflow from 14.3’s second card set; the 14.1 and 14.2 task cards no longer repeat IM’s task; “IM:” now leads only exact quotes; synthesis and m10 checks match what the model says; “percent off” became “a percentage off.”"
+  "2026-11-15: round-3 review fixes: emerging frame ends “So it is ___% of it.” (plan and Premo); Premo stretches equal the plan’s and produceToday adds “100%”; IM’s three lesson-synthesis questions are quoted in pointTo; m7 moves to about 6 minutes; the 14.2 cut takes overflow from 14.3’s second card set; the 14.1 and 14.2 task cards no longer repeat IM’s task; “IM:” now leads only exact quotes; synthesis and m10 checks match what the model says; “percent off” became “a percentage off.”",
+  "2026-12-01: R5 rebuilt to DSST’s language spec: functions Explain + Connect/represent (IM goal 1 and IM’s Compare and Connect move); demand and mortar added; noticing prompt added; board language line reworded; clo.form deleted; each band now has 1–2 portable supports (no task numbers) and a structured stretch, Levels 5–6 a mortar bank; posted sentence shows the Levels 1–2 entry support in use; “Today’s frame” lines now point to the supports for each level; Premo frames and stretches mirror the plan, and produceToday lists “% of” exactly as clo.precise does."
  ],
  "story": "Lesson 14 is late in the percentages section. Diagrams are no longer given: students choose a tape diagram, double number line or table, and find a percentage itself for the first time.",
  "previous": "In Lessons 12 and 13 students used tape diagrams and benchmark percentages. Today they pick their own diagram. They also ask what percentage one amount is of another.",
  "clo": {
   "imGoal": "Choose and create a tape diagram, double number line diagram, or table to solve problems involving percentages and explain (orally) the solution method.",
   "function": "explain",
-  "form": "In my ___, ___ lines up with 100%. ___ is ___ of ___, so as a percentage, it is ___% of ___.",
+  "functions": [
+   "Explain",
+   "Connect/represent"
+  ],
+  "demand": "Explain how a chosen tape diagram, double number line or table shows which amount is 100%, and connect that to the part and its percentage.",
+  "mortar": [
+   "lines up with",
+   "corresponds to",
+   "represents",
+   "so",
+   "because",
+   "which means",
+   "whereas"
+  ],
+  "noticing": "Compare “It’s 25, right there” with “$24 lines up with 100%, so $6 is 25% of $24.” What does naming the 100% make visible?",
   "board": {
    "content": "We will choose a diagram or table to solve percentage problems, starting from the whole amount.",
-   "language": "We will explain, out loud, how our diagram or table shows “100%” and finds a “percentage” with “% of.”"
+   "language": "We will explain, out loud, how our diagram or table shows “100%” and finds a “percentage” of an amount."
   },
   "mode": "out loud",
   "precise": [
@@ -45,7 +60,7 @@
   "exemplar": "In my double number line, $24 lines up with 100%. $6 is \\(\\frac{1}{4}\\) of $24, so as a percentage, it is 25% of $24.",
   "lookFor": "The explanation names 20 minutes as 100% and finds 80% of it: 16 minutes. It may use 10% steps (2 minutes, then 8 × 2), a table, or \\(\\frac{8}{10}\\) of 20.",
   "posted": {
-   "sentence": "In my table, $50 lines up with 100%. $10 is \\(\\frac{1}{5}\\) of $50, so as a percentage, it is 20% of $50."
+   "sentence": "In my table, $50 lines up with 100%, so $10 is 20% of $50."
   }
  },
  "activities": [
@@ -170,23 +185,42 @@
    "successCriteria": "Say what lines up with 100% first. Then name your answer with “% of.”",
    "say": "Start with what lines up with 100%. Then use “% of.”",
    "talkMoments": [
-    "After quiet think time, partners take turns explaining one question each with Today’s frame.",
+    "After quiet think time, partners take turns explaining one question each, using the supports for their level.",
     "When partners compare, each says what lines up with 100% in their diagram for Clare."
    ],
    "byBand": {
     "emerging": {
-     "frame": "___ is 100%. ___ is ___ of it. So it is ___% of it.",
-     "stretch": "They say what kind of diagram they used and point to 100% on it.",
+     "supports": [
+      "In my ___, ___ lines up with 100%, so ___ is ___% of ___.",
+      "___ is ___% of ___ because ___."
+     ],
+     "frame": "In my ___, ___ lines up with 100%, so ___ is ___% of ___.",
+     "stretch": "___ is ___% of ___ because, in my ___, ___ lines up with 100%.",
      "nonverbal": "They circle the 100% value on their diagram, then circle the pair that answers the question."
     },
     "developing": {
-     "frame": "___ lines up with 100%. ___ is ___ of ___, because ___. So as a percentage, it is ___% of ___.",
-     "stretch": "They add how they split the whole: into 10 parts, or into 4 parts.",
+     "supports": [
+      "___ corresponds to 100%, so ___ corresponds to ___%.",
+      "Each of the ___ equal parts represents ___%, which means ___."
+     ],
+     "frame": "___ corresponds to 100%, so ___ corresponds to ___%.",
+     "stretch": "The ___ in my ___ corresponds to ___ in the ___, which means ___.",
      "nonverbal": "On whatever they drew, they mark the 100% value and the equal parts, then point to the answer."
     },
     "expanding": {
-     "frame": "In my ___, ___ lines up with 100%. ___ is ___ of ___, because ___. So as a percentage, it is ___% of ___. Another way to see it: ___.",
-     "stretch": "They check the answer a second way, such as a table against a diagram.",
+     "supports": [
+      "Since ___ represents 100%, ___ represents ___% of ___, which means ___."
+     ],
+     "bank": [
+      "corresponds to",
+      "represents",
+      "since",
+      "whereas",
+      "which means",
+      "therefore"
+     ],
+     "frame": "Since ___ represents 100%, ___ represents ___% of ___, which means ___.",
+     "stretch": "Whereas ___ shows the whole as ___, ___ shows it as ___; both find ___% of ___.",
      "nonverbal": "On whatever they drew, they mark the equal parts and tap each one as they count up the percentage."
     }
    }
@@ -332,12 +366,12 @@
    ],
    "notes": [
     "Success criteria: Say what lines up with 100% first. Then name your answer with “% of.”",
-    "When partners talk: after quiet think time, partners take turns explaining one question each with Today’s frame.",
+    "When partners talk: after quiet think time, partners take turns explaining one question each, using the supports for their level.",
     "Then: when partners compare, each says what lines up with 100% in their diagram for Clare."
    ],
    "checks": [
     "Named what every explanation starts with: the 100% value",
-    "Pointed to Today’s frame on the board",
+    "Pointed to the supports for each level on the board",
     "Told them when they’ll explain to a partner"
    ],
    "sounds": "In my double number line, $24 lines up with 100%. $6 is \\(\\frac{1}{4}\\) of $24, so as a percentage, it is 25% of $24.",
@@ -388,7 +422,7 @@
    "aim": "The student says what is 100%, then says $6 as a percentage of $24.",
    "checks": [
     "Asked every level the same question: what lines up with 100%, and what lines up with $6",
-    "Gave their level’s frame or nonverbal way in",
+    "Gave their level’s support or nonverbal way in",
     "Didn’t say the sentence for them"
    ],
    "ifNot": "Put a finger on 100%. Which dollar amount is above it?",
@@ -551,14 +585,14 @@
   ],
   "pointTo": "Point to the 14.2 board: Han’s diagram with $15 at 100%, Clare’s with $24 at 100%, and the words beside them. If you taught 14.3, point to its tables too. Then ask IM’s questions: “What is 20% of a 400 liter tank?” “20% of a full tank is 80 liters. How many liters are in a full tank?” “80 liters is what percentage of a 400 liter tank?”",
   "check": {
-   "question": "A $30 game is on sale, and you save $9. What percentage off is the sale? Say it with Today’s frame.",
+   "question": "A $30 game is on sale, and you save $9. What percentage off is the sale? Say it, using the supports for their level.",
    "sounds": "In my table, $30 lines up with 100%. $9 is \\(\\frac{3}{10}\\) of $30, so as a percentage, it is 30% of $30."
   }
  },
  "beforeClass": [
   "For the launch: have a few coupons to display, some taking dollars off and some taking a percentage off.",
   "For Three Reads in 14.2: display the task.",
-  "For the release: have the frames for your students’ levels ready to post or hand out.",
+  "For the release: have the supports for your students’ levels ready to post or hand out.",
   "For Collect and Display (MLR 2): clear board space to draw students’ diagrams side by side, and have a marker ready.",
   "For 14.3: copy and cut the Info Gap: Music Devices cards (1 copy for every 4 students), and plan a one-minute demo with a student."
  ],

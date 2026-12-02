@@ -25,21 +25,38 @@
   "2026-11-03: round-3 fixes.",
   "2026-11-03: Elena round 4. m7 nonverbals are now student actions (the teacher no longer points to the unit). Three Reads why quotes IM exactly. synth:6.2 credits IM’s MLR3 placement. IM’s flawed explanation stays whole (31 words); the checker exempts word-for-word quotes.",
   "2026-11-03: CLO restructured (Robert, with Elena’s review): a two-line board version (Content, Language; “We will…”, 20 words or fewer, no task numbers), “Say it like this” frame as part of the objective, and four scripted moments for using it. The “Students will…” statement and posted.goal are gone; the board version is the one CLO.",
-  "2026-11-03: Robert removed “Use it in class” from the objective page."
+  "2026-11-03: Robert removed “Use it in class” from the objective page.",
+  "2026-12-01: R5 rebuilt to DSST’s language spec (docs/language-spec.md): clo.form deleted; clo.functions (Interpret, Explain: IM’s goals pair interpreting both unit rates with explaining the choice, and the unit overview lists “interpret”), demand, mortar and a noticing prompt added; board language line rewritten without a sentence. “unit rate” added to precise (IM goal 3; now a support word and in Premo’s produceToday). Release supports are portable patterns with no names (“___’s rate”), cups or oats; Levels 5–6 get a mortar bank and one structure. m7 levelFrames removed (they named Priya and Han and the task numbers), so the card uses the band supports; its levelNonverbal stays. Talk moments, release notes and checks now point to the supports for each level, not Today’s frame. Posted flour example shows the Levels 3–4 support in use. Premo cruxLanguage frame/stretch mirror the plan."
  ],
  "story": "Lesson 6 shows that every ratio has a unit rate (rate per 1) for each quantity, and the question decides which to use. Lesson 7’s tables lean on both.",
  "previous": "In Lesson 5 students compared speeds and prices by finding a rate per 1. Today they find that each ratio has two rates per 1, one for each quantity.",
  "clo": {
   "imGoal": "Choose which unit rate to use to solve a given problem and explain the choice (orally and in writing).",
   "function": "explain",
-  "form": "I used ___’s rate, ___ ___ per ___, because I know the ___: ___ × ___ = ___.",
+  "functions": [
+   "Interpret",
+   "Explain"
+  ],
+  "demand": "Interpret what each unit rate means, with both units, and explain why the rate that starts from the known quantity solves the problem.",
+  "mortar": [
+   "means",
+   "for every",
+   "since",
+   "so",
+   "because",
+   "whereas",
+   "which means",
+   "therefore"
+  ],
+  "noticing": "Compare “I used 2.5” with “I used 2.5 cups of water per cup of oats because I know the oats.” What do “per” and “because I know” make visible?",
   "board": {
    "content": "We will find both unit rates and choose the one that solves the problem.",
-   "language": "We will explain, out loud and in writing, why we chose that rate, using “per” and both units."
+   "language": "We will explain, out loud and in writing, which “unit rate” to use and why, naming both units with “per.”"
   },
   "mode": "out loud and in writing",
   "precise": [
    "per",
+   "unit rate",
    "cups of water per cup of oats",
    "cups of oats per cup of water"
   ],
@@ -51,7 +68,7 @@
   "exemplar": "For Lin, I used 2.5 cups of water per cup of oats because I know the oats: 12.5 cups. For Diego, I used 0.4 cups of oats per cup of water because I know the water: 4 cups.",
   "lookFor": "The explanation names each number with “per” and both units: $3 per pound of grapes and \\(\\frac{1}{3}\\) pound of grapes per dollar. It says what each one tells you.",
   "posted": {
-   "sentence": "I used the second recipe’s rate, 3 cups of flour per cup of sugar, because I know the sugar: 4 × 3 = 12 cups of flour."
+   "sentence": "Since I know the sugar, I use the unit rate 3 cups of flour per cup of sugar: 4 × 3 = 12 cups of flour."
   },
   "progressionNote": "IM’s unit overview lists “interpret” for this lesson (unit rates in different contexts). The objective follows the lesson’s own goal: “explain.”"
  },
@@ -186,23 +203,42 @@
    "successCriteria": "In your explanation, name each rate with “per” and both units, and say why you chose the rate you used.",
    "say": "Name each rate with ‘per,’ and say why you chose it.",
    "talkMoments": [
-    "After quiet think time, partners take turns: “Priya’s 0.4 means ___ per ___.” Then the same for Han’s 2.5.",
-    "Before the last question, partners tell each other which rate they used for Lin, which for Diego, and why."
+    "After quiet think time, partners take turns saying what each rate in the task means, with “per” and both units.",
+    "Before the last question, partners tell each other which rate they used for Lin, which for Diego, and why, with the supports for their level."
    ],
    "byBand": {
     "emerging": {
-     "frame": "I know the ___, so I use ___ cups of ___ per cup of ___.",
-     "stretch": "They name the other rate too: “Priya’s 0.4 is cups of oats per cup of water.”",
+     "supports": [
+      "The unit rate is ___ ___ per ___.",
+      "I know the ___, so I use ___ per ___."
+     ],
+     "frame": "The unit rate is ___ ___ per ___.",
+     "stretch": "I use ___ per ___ because I know the ___ and need the ___.",
      "nonverbal": "Point to the row with 1 cup of oats, then to the 2.5 beside it."
     },
     "developing": {
-     "frame": "I used ___’s rate, ___ cups of ___ per cup of ___, because I know the ___.",
-     "stretch": "They add the multiplication: “5 × 2.5 = 12.5 cups of water.”",
+     "supports": [
+      "___ per ___ means that for every ___, there are ___.",
+      "Since I know the ___, I use the unit rate ___ per ___."
+     ],
+     "frame": "___ per ___ means that for every ___, there are ___.",
+     "stretch": "I chose ___ per ___ because it starts from the ___ I know, whereas ___ per ___ does not.",
      "nonverbal": "Point to what the question gives, then to the table row that starts from it."
     },
     "expanding": {
-     "frame": "For ___, I used ___’s rate, ___ ___ per ___, because I know the ___: ___ × ___ = ___.",
-     "stretch": "They say why the other rate takes more steps for this question.",
+     "supports": [
+      "Since ___, the unit rate ___ per ___ is more useful because ___."
+     ],
+     "bank": [
+      "per",
+      "for every",
+      "since",
+      "whereas",
+      "which means",
+      "therefore"
+     ],
+     "frame": "Since ___, the unit rate ___ per ___ is more useful because ___.",
+     "stretch": "Either unit rate works, but ___ per ___ is more efficient because ___, whereas the other ___.",
      "nonverbal": "Trace on the table from the 1 cup of oats row down to Lin’s 5 cups."
     }
    }
@@ -237,7 +273,7 @@
  },
  "beforeClass": [
   "For Three Reads: display the recipe, Priya’s and Han’s claims and the question “Who is correct?” Cover Lin’s and Diego’s questions. Explain oatmeal: oats cooked in boiling water.",
-  "For the release: draw the oatmeal table (water to oats: 15 to 6, then 1 to ___, then ___ to 1). Have your students’ frames ready to post.",
+  "For the release: draw the oatmeal table (water to oats: 15 to 6, then 1 to ___, then ___ to 1). Have the supports for your students’ levels ready to post.",
   "For Stronger and Clearer Each Time (MLR 1): write IM’s flawed explanation on chart paper, plan two partner rounds, and post the listener questions.",
   "For 6.3: add “unit rate” to the word display. Know the answers: 0.8 and 1.25; \\(1\\frac{2}{3}\\) and 0.6; $4 and \\(\\frac{1}{4}\\); 28 ounces, 1.8 weeks, $4,000."
  ],
@@ -410,16 +446,16 @@
    ],
    "notes": [
     "Success criteria: In your explanation, name each rate with “per” and both units, and say why you chose the rate you used.",
-    "When partners talk: after quiet think time, partners take turns saying what Priya’s 0.4 means. Then the same for Han’s 2.5.",
-    "Then: before the last question, partners use Today’s frame to tell each other which rate they used for Lin and for Diego."
+    "When partners talk: after quiet think time, partners take turns saying what each rate means, with “per” and both units.",
+    "Then: before the last question, partners use the supports for their level to tell each other which rate they used for Lin and for Diego."
    ],
    "checks": [
     "Named what every explanation needs: each rate with “per,” both units, the reason",
-    "Pointed to Today’s frame on the board",
+    "Pointed to the supports for each level on the board",
     "Told them when they’ll say it to a partner"
    ],
    "sounds": "For Lin, I used Han’s rate, 2.5 cups of water per cup of oats. I know the oats: 5 × 2.5 = 12.5 cups. For Diego, I used Priya’s rate, because I know the water.",
-   "why": "Naming the language before work starts means students practice it while they solve. Today the reason, “because I know the ___,” is the hard part."
+   "why": "Naming the language before work starts means students practice it while they solve. Today the reason for choosing a rate is the hard part."
   },
   {
    "id": "m4",
@@ -550,14 +586,9 @@
    "sounds": "Priya’s 0.4 is cups of oats per cup of water. Han’s 2.5 is cups of water per cup of oats.",
    "checks": [
     "Kept one question at every level: what each number means",
-    "Gave the frame for the student’s level, and a way to show it without words",
+    "Gave the supports for the student’s level, and a way to show it without words",
     "Didn’t say what the numbers mean for them"
    ],
-   "levelFrames": {
-    "emerging": "The 0.4 is cups of ___ per cup of ___. The 2.5 is cups of ___ per cup of ___.",
-    "developing": "Priya’s 0.4 means ___ ___ per ___. Han’s 2.5 means ___ ___ per ___.",
-    "expanding": "Priya’s 0.4 means ___, and Han’s 2.5 means ___. The explanation is wrong because ___."
-   },
    "levelNonverbal": {
     "developing": "They put a finger on 0.4, then on the 1 in its row, and tap that column’s heading.",
     "expanding": "They tap the 1 in each row and its column heading, then hold up the matching rate."

@@ -20,14 +20,30 @@
   "“I agree/disagree because …” is kept with the slash where it is quoted as IM’s posted frame (IM’s words). Premo’s own lines use “I agree (or disagree) because …”.",
   "2026-11-15: persona review fixes.",
   "2026-11-15: round-2 review fixes: release at about minute 5, stations about 3½ minutes each with a new cut; IM’s quart and gallon questions in the lesson synthesis; posted and synthesis sentences now only the form filled in; “Feet is more” moved from misconceptions to barriers.",
-  "2026-11-15: round-3 fixes: station talk is now one student records while another says which unit took more and why, and the others ask “How do you know?” (release talk moment, release note, check, Premo m3); Station 5 teaspoons “only partly full”; “same quantity” in produceToday."
+  "2026-11-15: round-3 fixes: station talk is now one student records while another says which unit took more and why, and the others ask “How do you know?” (release talk moment, release note, check, Premo m3); Station 5 teaspoons “only partly full”; “same quantity” in produceToday.",
+  "2026-12-01: R5 rebuilt to DSST’s language spec: functions Generalize + Explain; demand, mortar and a noticing prompt added; clo.form deleted; each band now has portable supports with no station numbers (one to explain a single result, one to state the general rule) plus a stretch, Levels 5–6 a mortar bank; posted sentence (was feet and yards, labeled Station 3) now uses the Levels 1–2 supports; frame-for-their-level lines now point to the supports for each level; Premo frame and stretch mirror the plan. Board line already met §10 and is kept."
  ],
  "story": "Lesson 3 is hands-on measuring. Students find that a smaller unit takes more to measure the same thing. Lesson 4 turns that into conversions with ratios.",
  "previous": "In Lesson 2 students matched everyday objects to units like inches and grams. Today they measure the same things in two units and compare the counts.",
  "clo": {
   "imGoal": "Generalize (orally and in writing) that it takes more of a smaller unit or fewer of a larger unit to measure the same quantity.",
   "function": "generalize",
-  "form": "It took more ___ than ___ because a ___ is smaller than a ___. Station ___ showed the same. It takes more of a ___ unit and fewer of a ___ unit to measure the same quantity.",
+  "functions": [
+   "Generalize",
+   "Explain"
+  ],
+  "demand": "Explain why one unit took more than another, then state one rule: a smaller unit takes more, a larger unit fewer.",
+  "mortar": [
+   "because",
+   "so",
+   "in general",
+   "for any",
+   "whenever",
+   "the smaller …, the more …",
+   "for example",
+   "times as many"
+  ],
+  "noticing": "Compare “At Station 2, it took more feet” with “In general, a smaller unit takes more to measure the same quantity.” What do “in general” and “unit” change?",
   "board": {
    "content": "We will measure the same things in two units and see how unit size changes the count.",
    "language": "We will generalize, out loud and in writing, how a “smaller unit” and a “larger unit” change the count."
@@ -48,7 +64,7 @@
   "exemplar": "It took more feet than meters because a foot is smaller than a meter. Station 1 showed the same. It takes more of a smaller unit and fewer of a larger unit to measure the same quantity.",
   "lookFor": "Each cool-down answer puts the smaller number with the larger unit. IM: 38 kilograms, 84 pounds; 6 ounces, 170 grams; 180 gallons, 680 liters; 29 cubic meters, 1024 cubic feet. Each reason names which unit is larger or smaller.",
   "posted": {
-   "sentence": "It took more feet than yards because a foot is smaller than a yard. Station 3 showed the same. It takes more of a smaller unit and fewer of a larger unit to measure the same quantity."
+   "sentence": "It took more cups than quarts because a cup is smaller than a quart. In general, a smaller unit takes more to measure the same quantity."
   },
   "progressionNote": "IM’s unit overview lists “explain” for this lesson. The objective follows the lesson’s own goal: “generalize.”"
  },
@@ -137,22 +153,41 @@
    "say": "Say which unit took more and which is smaller. Then say the rule.",
    "talkMoments": [
     "At each station, while one student records, another says which unit took more and why. The others ask: “How do you know?”",
-    "At the summary questions, each student says one answer aloud with the frame for their level before the group writes it."
+    "At the summary questions, each student says one answer aloud with the supports for their level before the group writes it."
    ],
    "byBand": {
     "emerging": {
-     "frame": "It took more ___ because a ___ is smaller. Station ___ showed the same. Smaller unit, ___ of them. Larger unit, ___ of them.",
-     "stretch": "They say the rule as one sentence, with “smaller unit” and “larger unit.”",
+     "supports": [
+      "It took more ___ than ___ because a ___ is smaller than a ___.",
+      "In general, a ___ unit takes ___ to measure the same quantity."
+     ],
+     "frame": "It took more ___ than ___ because a ___ is smaller than a ___.",
+     "stretch": "It took more ___ than ___ because ___. This happens every time: ___.",
      "nonverbal": "They hold the two units side by side and point to the smaller one. Then they point to the bigger count in two station tables."
     },
     "developing": {
-     "frame": "It took more ___ than ___ because a ___ is smaller than a ___. At Station ___, it took more ___ because ___. A smaller unit takes ___, and a larger unit takes ___.",
-     "stretch": "They predict the next station’s result from the rule before measuring, then check it.",
+     "supports": [
+      "Whenever the unit is ___, it takes ___ of them, because ___.",
+      "The ___ the unit, the ___ of them it takes."
+     ],
+     "frame": "Whenever the unit is ___, it takes ___ of them, because ___.",
+     "stretch": "For any quantity, ___ because ___. For example, ___.",
      "nonverbal": "They circle the bigger count in two station tables and draw an arrow from each to the unit that made it."
     },
     "expanding": {
-     "frame": "It took more ___ than ___ because ___. Station ___ showed the same, because ___. So it takes ___ of a smaller unit and ___ of a larger unit. Another way to see it: ___.",
-     "stretch": "They say about how many times as many of the smaller unit it took, not just more.",
+     "supports": [
+      "In general, ___, because ___. This held for ___ and also for ___."
+     ],
+     "bank": [
+      "in general",
+      "for any",
+      "whenever",
+      "whereas",
+      "therefore",
+      "times as many"
+     ],
+     "frame": "In general, ___, because ___. This held for ___ and also for ___.",
+     "stretch": "A ___ is about ___ times as large as a ___, so it takes about ___ times as many.",
      "nonverbal": "They sketch the same length split into each unit, any way they choose, and label each count."
     }
    }
@@ -324,11 +359,11 @@
    "notes": [
     "Success criteria: In every why answer, say which unit took more, which unit is smaller, and the rule for both.",
     "At each station, while one student records, another says which unit took more and why. The others ask: “How do you know?”",
-    "Then: at the summary questions, each student says one answer aloud with the frame for their level before the group writes it."
+    "Then: at the summary questions, each student says one answer aloud with the supports for their level before the group writes it."
    ],
    "checks": [
     "Named what every why answer needs: which took more, which is smaller, the rule",
-    "Pointed to the frames for their levels and the posted question frames",
+    "Pointed to the supports for their levels and IM’s posted question frames",
     "Told them one student records while another says which unit took more and why"
    ],
    "sounds": "It took more feet than meters because a foot is smaller than a meter. Station 1 showed the same. It takes more of a smaller unit and fewer of a larger unit to measure the same quantity.",
@@ -408,7 +443,7 @@
    "aim": "The student says which unit is smaller and why it took more of them.",
    "checks": [
     "Asked every level the same question: which took more, and why",
-    "Gave their level’s frame or the way in without words",
+    "Gave their level’s supports or the way in without words",
     "Didn’t say the reason for them"
    ],
    "ifNot": "Which is longer, one foot or one meter?",
@@ -473,7 +508,7 @@
  "beforeClass": [
   "Set up the five stations from IM’s preparation list. Include the assembled 2 by 2 by 4 inch box, and something about 20 feet long for Station 2.",
   "For Three Reads in 3.2: write the feet-and-meters question on the board, and practice a level teaspoon with a straightedge.",
-  "For the release: post IM’s frames at each station, and have the frames for your students’ levels ready.",
+  "For the release: post IM’s frames at each station, and have the supports for your students’ levels ready.",
   "For Collect and Display (MLR 2): clear board space with a column for each station; start writing as groups answer."
  ],
  "cuts": [

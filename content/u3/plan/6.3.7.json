@@ -26,17 +26,33 @@
   "2026-11-03: rehearsal revised after persona review 2 (moves rule, Three Reads, frames, wording). Three Reads round aims no longer state answers; read 3 is now a strategy brainstorm (crux.threeReads[2], launch checks and runIt updated). Release note and crux talk moment now use clo.form’s frame, split in two. synth:7.3 now shows Pair B’s words and the math-word list before the question; new Aim; Sounds like models the 1-hour-row-to-× 6 connection; strategy names unified (1-hour row, row to row, across by 6) in checks, runIt and crux steps. m4 has an asset-framed What’s going on and its own ifSkipped checks. m9 has a new What’s going on and a fuller Where. New aims for m5, m6 and math:7.3; m2 renamed “Wait out early hands”; m8 check “Didn’t name a favorite.” Student lines start “A student…”; “hours” for “h”; Where lines use a period form; long lines split. 7.3 cut now gives IM’s 10 minutes. NEW: Pair B’s board words (“Row to row: we added rows we knew.”), the read-3 strategy list, and the m4 and m9 What’s going on lines are Premo’s, for review.",
   "2026-11-03: round-3 fixes.",
   "2026-11-03: CLO restructured (Robert, with Elena’s review): a two-line board version (Content, Language; “We will…”, 20 words or fewer, no task numbers), “Say it like this” frame as part of the objective, and four scripted moments for using it. The “Students will…” statement and posted.goal are gone; the board version is the one CLO.",
-  "2026-11-03: Robert removed “Use it in class” from the objective page."
+  "2026-11-03: Robert removed “Use it in class” from the objective page.",
+  "2026-12-01: R5 rebuilt to DSST’s language spec (docs/language-spec.md): functions Explain + Generalize (IM goals 1 and 3: explain the method; the unit rate is the factor between columns); clo.form deleted; board language names the relationship, not a sentence; each band now has portable supports (no bracelets, hours or 6) and a portable stretch, Levels 5–6 a mortar bank; the Premo frames and stretches mirror the plan, and produceToday lists every precise term. Talk moments, release card and by-level card say “the supports for their level,” not Today’s frame. Exemplar unchanged; posted sentence now shows the Levels 3–4 supports in use."
  ],
  "story": "Lesson 7 sits midway through the rates section. It shows that equivalent ratios share one unit rate. The unit rate takes you across a table, and students lean on it for speed and deals in Lessons 8 and 9.",
  "previous": "In Lesson 6 students found two unit rates for each ratio, \\(\\frac{a}{b}\\) and \\(\\frac{b}{a}\\). Today they see those rates stay the same for every equivalent ratio.",
  "clo": {
   "imGoal": "Apply reasoning about unit rates to complete a table of equivalent ratios, and explain (orally and in writing) the solution method.",
   "function": "explain",
-  "form": "To get ___ from ___, I multiply (or divide) by the unit rate, ___ ___ per ___.",
+  "functions": [
+   "Explain",
+   "Generalize"
+  ],
+  "demand": "Explain how the unit rate takes you from one column to the other: multiply by it one way, divide by it the other way.",
+  "mortar": [
+   "to find … from …",
+   "for every",
+   "because",
+   "so",
+   "the other way",
+   "in every row",
+   "whereas",
+   "which means"
+  ],
+  "noticing": "Compare “You just do 6” with “To find bracelets from hours, multiply by 6 bracelets per hour; to go back, divide by 6.” What do “from,” “per” and “back” make visible?",
   "board": {
    "content": "We will use the unit rate to fill in a table of equivalent ratios.",
-   "language": "We will explain, out loud and in writing, when to multiply or divide by the unit rate, using “per.”"
+   "language": "We will explain, out loud and in writing, how multiplying or dividing by the “unit rate” connects a table’s columns."
   },
   "mode": "out loud and in writing",
   "precise": [
@@ -50,9 +66,9 @@
    "back"
   ],
   "exemplar": "To get bracelets, I multiply by the unit rate, 6 bracelets per hour: 7 × 6 = 42. To get hours, I divide by 6: 66 ÷ 6 = 11.",
-  "lookFor": "The cheetah explanation is in the CLO’s form: it names the unit rate with “per” (30 meters per second). It says multiply by or divide by it: 25 × 30 = 750, 270 ÷ 30 = 9.",
+  "lookFor": "The cheetah explanation names the unit rate with “per” (30 meters per second). It says multiply by or divide by it: 25 × 30 = 750, 270 ÷ 30 = 9.",
   "posted": {
-   "sentence": "To get pages from minutes, I multiply by the unit rate, 4 pages per minute: 8 × 4 = 32. To get minutes, I divide by 4: 36 ÷ 4 = 9."
+   "sentence": "For every minute, there are 4 pages, so I multiply the minutes by 4: 8 × 4 = 32. To go the other way, I divide by 4, the unit rate in pages per minute: 36 ÷ 4 = 9."
   },
   "progressionNote": "IM’s unit overview lists “justify” for this lesson. The objective follows the lesson’s own goal: “explain.”"
  },
@@ -211,23 +227,42 @@
    "successCriteria": "In your strategy sentence, name the unit rate with “per” and say whether you multiply or divide by it.",
    "say": "Name the unit rate, and say multiply or divide by it.",
    "talkMoments": [
-    "After quiet think time, partners take turns saying one row. They use Today’s frame: “To get ___ from ___, I multiply (or divide) by the unit rate, ___ ___ per ___.”",
+    "After quiet think time, partners take turns saying how they got one row, using the supports for their level.",
     "Before the burrito table, partners tell each other which way they go across and which way back."
    ],
    "byBand": {
     "emerging": {
-     "frame": "Hours to bracelets: I ___ by ___ per ___. Bracelets to hours: I ___ by ___.",
-     "stretch": "They name the rate: “6 bracelets per hour is the unit rate.”",
+     "supports": [
+      "To find ___ from ___, I multiply by ___.",
+      "To find ___ from ___, I divide by ___."
+     ],
+     "frame": "To find ___ from ___, I multiply by ___.",
+     "stretch": "I multiply by ___ because the unit rate is ___ per ___.",
      "nonverbal": "Draw an arrow each way between the hours and bracelets columns; they write the operation and the 6 on each arrow."
     },
     "developing": {
-     "frame": "To get bracelets from hours, I ___ by the unit rate, ___ per ___. To get hours from bracelets, I ___ by ___.",
-     "stretch": "They check one row both ways: “7 × 6 = 42, and 42 ÷ 6 = 7.”",
+     "supports": [
+      "For every ___, there are ___, so I multiply ___ by ___.",
+      "To go the other way, I divide by ___ because ___."
+     ],
+     "frame": "For every ___, there are ___, so I multiply ___ by ___.",
+     "stretch": "In every row, ___ times the unit rate equals ___, so to go back I ___.",
      "nonverbal": "They point to the 6 in a row, then trace hours to bracelets and back, showing × or ÷ with their hands."
     },
     "expanding": {
-     "frame": "To get ___ from ___, I ___ by the unit rate, ___ ___ per ___. To go back, I ___ by it.",
-     "stretch": "They compare their way with a partner’s: across by 6, or row to row, and say why both work.",
+     "supports": [
+      "Multiplying by the unit rate takes ___ to ___, whereas dividing by it ___."
+     ],
+     "bank": [
+      "per",
+      "for every",
+      "whereas",
+      "in every row",
+      "which means",
+      "the reverse"
+     ],
+     "frame": "Multiplying by the unit rate takes ___ to ___, whereas dividing by it ___.",
+     "stretch": "In general, any ___ times the unit rate gives ___, which means ___.",
      "nonverbal": "They point to the 1-hour row, then the 6 column, to show where the unit rate is."
     }
    }
@@ -257,7 +292,7 @@
  },
  "beforeClass": [
   "For Three Reads in 7.3: display the task with the questions covered until the third read.",
-  "For the release: have the frames for your students’ levels ready to post or hand out.",
+  "For the release: have the supports for your students’ levels ready to post or hand out.",
   "For Collect and Display: clear board space beside the bracelet table and have a marker ready.",
   "For the class discussion: know the answers: 12, 30, 42 bracelets; 11 and \\(16\\frac{2}{3}\\) hours; 2 and 4 burritos; $35 and $70."
  ],
@@ -471,12 +506,12 @@
    ],
    "notes": [
     "Success criteria: In your strategy sentence, name the unit rate with “per” and say whether you multiply or divide by it.",
-    "When partners talk: after quiet think time, partners take turns saying one row.",
-    "They use Today’s frame: “To get ___ from ___, I multiply (or divide) by the unit rate, ___ ___ per ___.”"
+    "When partners talk: after quiet think time, partners take turns saying how they got one row.",
+    "They use the supports for their level, posted by level on the board."
    ],
    "checks": [
     "Named what every sentence needs: the unit rate, “per,” multiply or divide",
-    "Pointed to Today’s frame on the board",
+    "Pointed to the supports for each level on the board",
     "Told them when they’ll say it to a partner"
    ],
    "type": "send",
@@ -559,7 +594,7 @@
    "aim": "The student says both directions and names the unit rate.",
    "checks": [
     "Asked the same question at every level: across and back",
-    "Gave their level’s frame or nonverbal move",
+    "Gave their level’s supports or nonverbal move",
     "Didn’t say the sentence for them"
    ],
    "type": "language",

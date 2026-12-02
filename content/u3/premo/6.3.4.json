@@ -10,7 +10,8 @@
   "IM’s 4.1 English-learner support (MLR 8) is on one line with its design principle in the source, so the extractor left it in 4.1’s synthesis text instead of the supports. Reported as an extractor issue; nothing here depends on it.",
   "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person.",
   "2026-11-15: persona review fixes.",
-  "2026-11-15: round-2 review fixes: band frames now match the plan’s (answer and a larger-or-smaller reason; developing and expanding end with “Another way”), with new stretches."
+  "2026-11-15: round-2 review fixes: band frames now match the plan’s (answer and a larger-or-smaller reason; developing and expanding end with “Another way”), with new stretches.",
+  "2026-12-01: R5 rebuilt to DSST’s language spec (docs/language-spec.md): cruxLanguage.byBand frame and stretch now mirror the plan’s release supports (portable patterns); m7 say/move lines refer to the supports for each level, not “the frame.”"
  ],
  "crux": "4.2",
  "cruxWhy": "4.2 is where students first find two rates per 1 between units, kilometers per mile and miles per kilometer, and use one to convert. IM’s goal 2, explaining how to use a “rate per 1,” is met in its closing discussion. IM’s language support for the activity, Compare and Connect (MLR 7), sits there too.",
@@ -143,12 +144,12 @@
    "byBand": {
     "emerging": {
      "say": "Point to the \\(\\frac{5}{8}\\). What is it?",
-     "move": "They point to \\(\\frac{5}{8}\\) in their work and to the 1 kilometer it goes with, then say or write it with their frame. They can work it out first in any language they share with a partner.",
+     "move": "They point to \\(\\frac{5}{8}\\) in their work and to the 1 kilometer it goes with, then say or write it with their level’s supports. They can work it out first in any language they share with a partner.",
      "nonverbal": "They point to 1 kilometer in their work, a line or a table, then to the \\(\\frac{5}{8}\\) mile that goes with it."
     },
     "developing": {
-     "say": "What does \\(\\frac{5}{8}\\) mean here? Use the frame.",
-     "move": "With the frame for their level, they tell a partner, then the class. They can work it out first in any language they share with a partner.",
+     "say": "What does \\(\\frac{5}{8}\\) mean here? Use your supports.",
+     "move": "With the supports for their level, they tell a partner, then the class. They can work it out first in any language they share with a partner.",
      "nonverbal": "They draw an arrow from kilometers to miles and write the operation and rate on it."
     },
     "expanding": {
@@ -322,24 +323,24 @@
   "byBand": {
    "emerging": {
     "entry": "On the third read, they point to the quantities in order: 75 miles per hour, the 80 limit, then 8 kilometers and 5 miles. As ways are compared, they point to where \\(\\frac{5}{8}\\) or \\(\\frac{8}{5}\\) appears in two ways. They can work it out first in any language they share with a partner.",
-    "frame": "There is (are) ___ ___ per ___. I start in ___ and end in ___. I multiply (or divide) by ___. I get ___, which makes sense because a ___ is larger (or smaller) than a ___.",
+    "frame": "There is (are) ___ ___ per ___, so I multiply (or divide) by ___.",
     "does": "They can find a matching pair on a double number line, like 8 kilometers and 5 miles.",
     "reaching": "Naming how many of one unit there are per one of the other, and the operation that uses it.",
-    "stretch": "They say another way to convert, such as with a double number line."
+    "stretch": "___ means there are ___ ___ for every ___, so I multiply (or divide) by it because ___."
    },
    "developing": {
     "entry": "On the third read, they suggest putting both speeds in one unit. In the discussion, they tell a partner what one rate means, then say whether a classmate used the same rate. They can work it out first in any language they share with a partner.",
-    "frame": "There is (are) ___ ___ per ___. To convert ___ to ___, I multiply (or divide) by ___. I get ___, which makes sense because a ___ is larger (or smaller) than a ___. Another way: ___.",
+    "frame": "In this context, ___ per ___ means ___.",
     "does": "They can say the steps they took: “80 times five-eighths.”",
     "reaching": "Saying what the rate means and why that operation converts.",
-    "stretch": "They say the other rate too, with units, and when it would be easier to use."
+    "stretch": "Since there are ___ per ___, I ___ by ___ to convert, which makes sense because ___."
    },
    "expanding": {
     "entry": "On the third read, they suggest two ways to compare the speeds. In the discussion, they compare their way with a classmate’s: which rate each used, and why both reach the same decision. They can work it out first in any language they share with a partner.",
-    "frame": "There is (are) ___ ___ per ___. To convert ___ to ___, I multiply (or divide) by ___. I get ___, which makes sense because ___. Another way: ___.",
+    "frame": "Because there are ___ per ___, converting ___ to ___ means ___.",
     "does": "They can convert and explain their own steps.",
     "reaching": "Comparing two ways and saying how the double number line shows the rate per 1.",
-    "stretch": "They convert the other way too, and say why both show she was speeding."
+    "stretch": "Whereas one rate tells ___ per ___, the other tells ___ per ___; either one converts because ___."
    }
   }
  },
