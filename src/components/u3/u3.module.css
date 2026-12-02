@@ -11,7 +11,9 @@
 .table th, .table td { border: 1px solid var(--color-line); padding: 6px 10px; text-align: center; }
 .table th { background: var(--color-surface-sunk); font-weight: 600; }
 .table td.fillCell { padding: 2px; background: var(--color-card); }
-.fillInput { width: 100%; min-width: 3.5em; min-height: 36px; border: 1.5px dashed var(--color-line); border-radius: 6px; background: transparent; font: inherit; text-align: center; color: var(--color-ink); }
+/* 16px keeps iOS from zooming the page when a cell gets focus. */
+.table td.fillCell input { font-size: 16px; }
+.fillInput { width: 100%; min-width: 4.5em; min-height: 36px; border: 1.5px dashed var(--color-line); border-radius: 6px; background: transparent; font: inherit; text-align: center; color: var(--color-ink); }
 .mark_right .fillInput { border-style: solid; border-color: var(--color-demand-low-text); background: var(--color-demand-low-bg); }
 .mark_wrong .fillInput { border-style: solid; border-color: var(--color-crux-accent); background: var(--color-crux-bg); }
 .mark_compare .fillInput { border-style: solid; }
@@ -58,13 +60,15 @@
 @media print { .figure img { max-height: 3in; } }
 /* A wide diagram (double number line, tape) stays legible on a phone: it scrolls sideways at a
    readable width instead of shrinking its labels to a few pixels. A tap opens it full size. */
-.figScroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.figScroll { overflow-x: auto; -webkit-overflow-scrolling: touch; background: linear-gradient(to right, var(--color-card) 30%, transparent), linear-gradient(to left, var(--color-card) 30%, transparent) right, radial-gradient(farthest-side at 0 50%, rgba(0,0,0,.18), transparent), radial-gradient(farthest-side at 100% 50%, rgba(0,0,0,.18), transparent) right; background-repeat: no-repeat; background-size: 32px 100%, 32px 100%, 10px 100%, 10px 100%; background-attachment: local, local, scroll, scroll; }
 .figScroll img { cursor: zoom-in; display: block; }
 @media (max-width: 640px) { .figWide img { max-width: none; width: 640px; } }
 .figHint { font-style: italic; }
+/* "Scroll sideways, or tap…" only where it scrolls; elsewhere just "Tap to enlarge." */
+.figHintPhone { display: none; }
+@media (max-width: 640px) { .figHintPhone { display: inline; } .figHintRest { text-transform: lowercase; } }
 .zoom { position: fixed; inset: 0; z-index: 1000; background: rgba(0, 0, 0, 0.85); overflow: auto; padding: 56px 8px 16px; }
-.zoom img { display: block; margin: 0 auto; width: auto; max-width: none; height: auto; background: #fff; border-radius: 8px; cursor: zoom-out; }
-@media (min-width: 1440px) { .zoom img { width: auto; max-width: 100%; } }
+.zoom img { display: block; margin: 0 auto; width: auto; max-width: max(100%, 1000px); height: auto; background: #fff; border-radius: 8px; cursor: zoom-out; }
 .zoomClose { position: fixed; top: 8px; right: 8px; z-index: 1; background: #fff; color: #111; border: 0; border-radius: 999px; padding: 8px 14px; font-weight: 700; }
 @media print { .figHint, .zoom { display: none; } .figWide img { width: auto; max-width: 100%; } }
 /* Table text wraps only between words, and numbers like "0%" never split. */
