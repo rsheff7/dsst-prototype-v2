@@ -1,6 +1,6 @@
 import s from './u3.module.css';
 
-import { APP_VERSION, RELEASE_DATE } from '@/lib/version';
+import { APP_VERSION, RELEASE_DATE, RELEASE_LABEL } from '@/lib/version';
 
 // The live site (production) shows its version and date; previews also say they're a draft.
 const PREVIEW = process.env.NEXT_PUBLIC_VERCEL_ENV !== 'production';
@@ -21,6 +21,8 @@ export function ImCredit() {
       Adapted from{' '}
       <a href="https://im.kendallhunt.com/MS/teachers/1/3/index.html">IM 6–8 Math</a>,{' '}
       <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+      <br />
+      Version: {RELEASE_LABEL}
     </p>
   );
 }

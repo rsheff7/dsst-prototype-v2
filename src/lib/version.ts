@@ -1,6 +1,8 @@
 /**
- * The version DSST sees in the app's top bar, so feedback ties to a build
- * (weekly release protocol, 2026-11-15). Bump both with each Monday release.
+ * The version DSST sees in the app's top bar and footer, so feedback ties to a build
+ * (weekly release protocol, 2026-11-15). Bump all three with each release.
  */
-export const APP_VERSION = 'v1.1.0';
-export const RELEASE_DATE = 'Nov 15';
+export const APP_VERSION = 'v1.2.0';
+export const RELEASE_DATE = 'Dec 3';
+/** The footer and printed record: "Version: Dec 3, 2026". */
+export const RELEASE_LABEL = 'Dec 3, 2026';
