@@ -932,7 +932,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
           </span>
           <span className={s.pill}>{spec.label}</span>
           {isCrux && <span className={cx(s.pill, s.pillCrux)}>Crux</span>}
-          {lang && <span className={cx(s.pill, s.pillMll)}>Language</span>}
+          {lang && <span className={cx(s.pill, p.langPill)}>Language</span>}
           {spec.routine && <RoutineChip name={spec.routine} />}
         </div>
         <div className={s.stack} style={{ gap: 8 }}>
@@ -1154,7 +1154,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
             {!(sec === 'language' && c.language) && <SecTag sec={sec} />}
             {isCrux && <Term term="Crux" className={s.pillCrux} />}
             {c.routine && <RoutineChip name={c.routine} />}
-            {c.language && <Term term="Language" className={s.pillMll} />}
+            {c.language && <Term term="Language" className={p.langPill} />}
           </div>
           {Object.keys(GLOSSARY)
             .filter((t) => st.shown[`gl:${t}`] && ((t === 'Crux' && isCrux) || (t === 'Language' && c.language)))
@@ -1489,6 +1489,11 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
     { look: `Students say the language objective at least once in the ${routineTitle(plan.crux.synthesis.routine)} synthesis`, sounds: synthCard?.sounds ?? plan.crux.synthesis.sounds },
   ];
   /** R7: the planning record as a printable page (one page where it fits); shown only when printing it. */
+  /** Cards marked as hard, for the printed and copied records alike. */
+  const flaggedCards = () =>
+    plan.rehearsal
+      ? deck.filter((c) => st.flags[c.id]).map((c) => `${c.activityId} ${c.name}`)
+      : cards.filter((c) => st.flags[c.id]).map((c) => `${c.activityId} ${c.momentId ? moment(c.momentId)?.see : CARD_LABEL[c.kind]}`);
   const printRecord = () => {
     const bandsPicked = BANDS.filter((b) => !levels.length || levels.some((l) => bandForLevel(l) === b));
     return (
@@ -1519,6 +1524,9 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
               </p>
             );
           })}
+          <p>
+            <b>Exemplar:</b> <MathText>{q(plan.clo.exemplar)}</MathText>
+          </p>
           <p>
             <b>My first try at a strong sentence:</b> {st.clo || '(not written)'}
           </p>
@@ -1579,7 +1587,24 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
         </div>
         <div className={cx(p.prBlock, p.secCard, p.sec_coolDown)}>
           <h2 className={cx(p.secLab, p.sec_coolDown)}>Cool-down, as a student</h2>
+          {coolCells().map((x, i) => (
+            <p key={i}>
+              <MathText>{x}</MathText>
+            </p>
+          ))}
           <p>{st.cool || '(no reasoning written)'}</p>
+        </div>
+        <div className={p.prBlock}>
+          <h2>Marked as hard</h2>
+          {flaggedCards().length ? (
+            <ul>
+              {flaggedCards().map((x, i) => (
+                <li key={i}>{x}</li>
+              ))}
+            </ul>
+          ) : (
+            <p>None</p>
+          )}
         </div>
         {plan.beforeClass.length > 0 && (
           <div className={p.prBlock}>
@@ -1605,9 +1630,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
     );
   };
   const record = () => {
-    const flagged = plan.rehearsal
-      ? deck.filter((c) => st.flags[c.id]).map((c) => `- ${c.activityId} ${c.name}`)
-      : cards.filter((c) => st.flags[c.id]).map((c) => `- ${c.activityId} ${c.momentId ? moment(c.momentId)?.see : CARD_LABEL[c.kind]}`);
+    const flagged = flaggedCards().map((x) => `- ${x}`);
     return [
       `Lesson ${im.code} ${im.title}: planning record`,
       `${today()} · Grade 6 · Unit 3 · Activities rehearsed: ${chosen.join(', ')} · ${levelsLine(levels)} · Version: ${VERSION_FULL}`,

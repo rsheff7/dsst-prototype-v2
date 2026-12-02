@@ -50,7 +50,13 @@
   /* R7: the planning record, when "Print" on the last step asks for it. */
   :global(html[data-print='record']) .root .printRecord { display: block; visibility: visible; position: absolute; top: 0; left: 0; right: 0; }
   :global(html[data-print='record']) .root .printRecord :global(*) { visibility: visible; }
+  /* Hidden content still takes up pages; take everything but the printed part out of the layout. */
+  :global(html:not([data-print='record'])) .root :global(*):not(:has(.poster)):not(.poster):not(.poster :global(*)) { display: none; }
+  :global(html[data-print='record']) .root :global(*):not(:has(.printRecord)):not(.printRecord):not(.printRecord :global(*)) { display: none; }
 }
+
+/* The Language term on rehearsal cards, in the Language section's colors (R11). */
+.langPill { background: var(--sec-language-bg); color: var(--sec-language-text); }
 
 /* R7: the printable planning record (hidden on screen). One page where it fits. */
 .printRecord { display: none; font-size: 10.5pt; line-height: 1.35; color: #111; }

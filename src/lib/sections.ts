@@ -27,11 +27,13 @@ export const sectionOfStep = (key: string): Section | null =>
 /** A rehearsal card's section: what part of the lesson the moment happens in. */
 export function sectionOfCard(c: Pick<RehearsalCard, 'kind'> & { name?: string }, slot?: string, momentKind?: string): Section | null {
   // "Choose who shares first" is decided as the discussion opens: the activity synthesis.
-  if (c.kind === 'moment' && /^Choose (who|which|whose)\b.*\bfirst$/.test(c.name ?? '')) return 'activitySynthesis';
+  if (c.kind === 'moment' && momentKind !== 'language' && slot && sectionOfSlot(slot)) return sectionOfSlot(slot);
+  if (c.kind === 'moment' && (momentKind === 'which-work-first' || /^Choose (who|which|whose)\b.*\bfirst$/.test(c.name ?? ''))) return 'activitySynthesis';
   if (c.kind === 'rounds') return 'launch';
   if (c.kind === 'release') return 'work';
   if (c.kind === 'levels' || momentKind === 'language') return 'language';
   if (c.kind === 'synthesis') return 'activitySynthesis';
   if (c.kind === 'math') return slot ? sectionOfSlot(slot) : null;
-  return 'work';
+  // A moment in a warm-up or cool-down happens there, not in work time.
+  return (slot && sectionOfSlot(slot)) || 'work';
 }
