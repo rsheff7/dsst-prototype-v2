@@ -28,6 +28,7 @@ import { ImagesCtx, IMLines, MathText, type TableFill } from '@/components/u3/Ma
 import { SECTIONS, sectionOfCard, sectionOfSlot, sectionOfStep, type Section } from '@/lib/sections';
 import U3ActivityNotes, { U3RoutineNotes } from '@/components/u3/U3ActivityNotes';
 import { ImCredit } from '@/components/u3/U3Notice';
+import { RELEASE_LABEL } from '@/lib/version';
 import { Check, Icon, Sheet, SheetTop, cx } from '@/components/prep/parts';
 import s from '@/components/prep/prep.module.css';
 import p from './plan.module.css';
@@ -1452,10 +1453,114 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
   const LOOK_FORS = [
     { look: 'The language objective is said, and the teacher knows what it sounds like', sounds: plan.clo.exemplar },
     { look: `Three Reads launches ${cruxId}: situation, quantities, then the question`, sounds: plan.crux.threeReads[0]?.say ?? '' },
-    { look: 'The frame is in use at release, with the language named', sounds: plan.crux.release.successCriteria },
+    { look: 'The language supports are in use at release, with the language named', sounds: plan.crux.release.successCriteria },
     { look: 'The teacher listens for students’ language, not only their answers', sounds: plan.crux.release.talkMoments[0] ?? '' },
     { look: `Students say the language objective at least once in the ${routineTitle(plan.crux.synthesis.routine)} synthesis`, sounds: synthCard?.sounds ?? plan.crux.synthesis.sounds },
   ];
+  /** R7: the planning record as a printable page (one page where it fits); shown only when printing it. */
+  const printRecord = () => {
+    const bandsPicked = BANDS.filter((b) => !levels.length || levels.some((l) => bandForLevel(l) === b));
+    return (
+      <section className={p.printRecord} aria-hidden="true">
+        <h1>
+          Lesson {im.code} {im.title}: planning record
+        </h1>
+        <p className={p.prMeta}>
+          {new Date().toLocaleDateString('en-US')} · Grade 6 · Unit 3 · WIDA levels: {levels.length ? levels.join(', ') : 'not set'} · Version: {RELEASE_LABEL}
+        </p>
+        <div className={cx(p.prBlock, p.secCard, p.sec_language)}>
+          <h2 className={cx(p.secLab, p.sec_language)}>Language objective</h2>
+          <p>
+            <b>Content:</b> {plan.clo.board.content}
+          </p>
+          <p>
+            <b>Language:</b> {plan.clo.board.language}
+          </p>
+          <p>
+            <b>Function:</b> {(plan.clo.functions ?? [plan.clo.function]).join(' + ')} · <b>Math words:</b> {plan.clo.precise.join(', ')}
+            {plan.clo.mortar?.length ? <> · <b>Connecting words:</b> {plan.clo.mortar.join(', ')}</> : null}
+          </p>
+          {bandsPicked.map((b) => {
+            const x = plan.crux.release.byBand[b];
+            return (
+              <p key={b}>
+                <b>{BAND_LEVELS[b]}:</b> <MathText>{[...(x.supports ?? [x.frame]), ...(x.bank?.length ? [`Word bank: ${x.bank.join(', ')}`] : [])].join('  ·  ')}</MathText>
+              </p>
+            );
+          })}
+          <p>
+            <b>My strong sentence:</b> {st.clo || '(not written)'}
+          </p>
+        </div>
+        <div className={p.prBlock}>
+          <h2>Activities</h2>
+          <ul>
+            {im.activities
+              .filter((a) => chosen.includes(a.id))
+              .map((a) => (
+                <li key={a.id}>
+                  {a.id} {a.title} · {a.minutes} min{a.id === cruxId ? ' · Crux' : ''}
+                </li>
+              ))}
+          </ul>
+        </div>
+        <div className={p.prBlock}>
+          <h2>My predictions</h2>
+          {st.predict.done === 'skipped' && !st.predict.strategy && !st.predict.misconception ? (
+            <p>(skipped)</p>
+          ) : (
+            <>
+              <p>
+                <b>Strategy:</b> {st.predict.strategy || '(none)'}
+              </p>
+              <p>
+                <b>Misconception:</b> {st.predict.misconception || '(none)'}
+              </p>
+            </>
+          )}
+        </div>
+        <div className={cx(p.prBlock, p.secCard, p.sec_launch)}>
+          <h2>My scripts</h2>
+          {(plan.rehearsal ?? []).filter((c) => st.scripts[c.id]?.trim()).length ? (
+            (plan.rehearsal ?? [])
+              .filter((c) => st.scripts[c.id]?.trim())
+              .map((c) => (
+                <p key={c.id}>
+                  <b>{c.name}:</b> {st.scripts[c.id].trim()}
+                </p>
+              ))
+          ) : (
+            <p>(none typed)</p>
+          )}
+        </div>
+        <div className={cx(p.prBlock, p.secCard, p.sec_lessonSynthesis)}>
+          <h2 className={cx(p.secLab, p.sec_lessonSynthesis)}>Lesson synthesis</h2>
+          <ul>
+            {plan.lessonSynthesis.ideas.map((x, i) => (
+              <li key={i}>
+                <MathText>{x}</MathText>
+              </li>
+            ))}
+          </ul>
+          <p>
+            <b>Quick check:</b> <MathText>{q(plan.lessonSynthesis.check.question)}</MathText>
+          </p>
+        </div>
+        <div className={cx(p.prBlock, p.secCard, p.sec_coolDown)}>
+          <h2 className={cx(p.secLab, p.sec_coolDown)}>Cool-down, as a student</h2>
+          <p>{st.cool || '(no reasoning written)'}</p>
+        </div>
+        <div className={p.prBlock}>
+          <h2>Coach look-fors</h2>
+          <ul>
+            {LOOK_FORS.map((x, i) => (
+              <li key={i}>{x.look}</li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    );
+  };
   const record = () => {
     const flagged = plan.rehearsal
       ? deck.filter((c) => st.flags[c.id]).map((c) => `- ${c.activityId} ${c.name}`)
@@ -1527,7 +1632,14 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
             <MathText>{q(plan.clo.posted.sentence)}</MathText>
           </p>
         </div>
-        <button type="button" className={cx(s.btn, s.sm)} onClick={() => window.print()}>
+        <button
+          type="button"
+          className={cx(s.btn, s.sm)}
+          onClick={() => {
+            delete document.documentElement.dataset.print;
+            window.print();
+          }}
+        >
           Print it
         </button>
       </section>
@@ -1571,6 +1683,17 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
             }}
           >
             Copy
+          </button>
+          <button
+            type="button"
+            className={s.btn}
+            onClick={() => {
+              document.documentElement.dataset.print = 'record';
+              window.addEventListener('afterprint', () => delete document.documentElement.dataset.print, { once: true });
+              window.print();
+            }}
+          >
+            Print
           </button>
           <button
             type="button"
@@ -1911,6 +2034,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
     <ImagesCtx.Provider value={lesson.images ?? {}}>
     <Ctx.Provider value={{ st, toggle, setSheet, premo, plan, levels }}>
     <div className={cx(s.app, p.root)}>
+      {printRecord()}
       {st.view === 'home' && home}
       {st.view === 'step' && stepView()}
       {st.view === 'incl' && inClass}

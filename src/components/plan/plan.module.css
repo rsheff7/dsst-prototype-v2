@@ -42,11 +42,25 @@
 .root { min-height: 100%; }
 @media print {
   .root :global(*) { visibility: hidden; }
-  .root .poster, .root .poster :global(*) { visibility: visible; }
-  .root .poster { position: absolute; top: 0; left: 0; right: 0; border: 0; padding: 0; font-size: 22px; background: none; }
+  /* The language objective poster (the default print). */
+  :global(html:not([data-print='record'])) .root .poster, :global(html:not([data-print='record'])) .root .poster :global(*) { visibility: visible; }
+  :global(html:not([data-print='record'])) .root .poster { position: absolute; top: 0; left: 0; right: 0; border: 0; padding: 0; font-size: 22px; background: none; }
   .posterBig { font-size: 36px; }
   .posterFrame { font-size: 26px; }
+  /* R7: the planning record, when "Print" on the last step asks for it. */
+  :global(html[data-print='record']) .root .printRecord { display: block; visibility: visible; position: absolute; top: 0; left: 0; right: 0; }
+  :global(html[data-print='record']) .root .printRecord :global(*) { visibility: visible; }
 }
+
+/* R7: the printable planning record (hidden on screen). One page where it fits. */
+.printRecord { display: none; font-size: 10.5pt; line-height: 1.35; color: #111; }
+.printRecord h1 { font-size: 15pt; margin: 0 0 2pt; }
+.printRecord h2 { font-size: 11pt; margin: 0 0 3pt; text-transform: uppercase; letter-spacing: 0.04em; }
+.printRecord p, .printRecord ul { margin: 0 0 3pt; }
+.printRecord ul { padding-left: 16pt; }
+.prMeta { color: #444; font-size: 9pt; margin-bottom: 8pt !important; }
+.prBlock { padding: 4pt 0 4pt 8pt; margin-bottom: 6pt; break-inside: avoid; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+@page { margin: 0.5in; }
 
 .srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .root h4 { margin: 0; }
