@@ -1952,11 +1952,20 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
   const stepView = () => {
     const i = st.step;
     const x = STEPS[i];
+    // In Rehearse, Back steps through the cards before it leaves the step.
+    const card = x.key === 'rehearse' && plan.rehearsal && deck.length ? deckIndex() : 0;
+    const back = () => {
+      if (card > 0) {
+        update({ ai: card - 1, cardId: deck[card - 1].id });
+        window.scrollTo(0, 0);
+      } else if (i === 0) update({ view: 'home' });
+      else go(i - 1);
+    };
     return (
       <>
         <div className={s.bar}>
-          <button type="button" className={s.backBtn} onClick={() => (i === 0 ? update({ view: 'home' }) : go(i - 1))}>
-            {Icon.back} {i === 0 ? 'Back to overview' : `Back to step ${i}`}
+          <button type="button" className={s.backBtn} onClick={back}>
+            {Icon.back} {card > 0 ? `Back to card ${card}` : i === 0 ? 'Back to overview' : `Back to step ${i}`}
           </button>
           <span />
           <button type="button" className={s.iconbtn} aria-label="Home" onClick={() => update({ view: 'home' })}>

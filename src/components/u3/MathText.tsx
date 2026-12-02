@@ -2,6 +2,7 @@
 
 import { createContext, useContext, useState } from 'react';
 import type { ReactNode } from 'react';
+import { createPortal } from 'react-dom';
 import s from './u3.module.css';
 import corrections from '../../../content/u3/corrections.json';
 import { markCell } from '@/lib/u3/marks';
@@ -152,12 +153,17 @@ const normAlt = (s: string) => s.replace(/\s+/g, ' ').trim();
 function ImFigure({ text }: { text: string }) {
   const images = useContext(ImagesCtx);
   const [failed, setFailed] = useState(false);
+  // A wide diagram (a double number line, a tape) keeps readable labels on a phone: it scrolls
+  // sideways at a fixed width, and a tap opens it full size.
+  const [wide, setWide] = useState(false);
+  const [big, setBig] = useState(false);
   // "[image#2: X]" is IM's second figure with alt text X (scripts/u3-extract.mjs numbers them).
   const m = /^\[image(?:#(\d+))?:\s*([\s\S]*?)\]\s*([\s\S]*)$/.exec(text);
   const alt = normAlt(m?.[2] ?? text.replace(/^\[image(?:#\d+)?:\s*|\]$/g, ''));
   const key = alt + (m?.[1] ? `#${m[1]}` : '');
   const src = Object.entries(images).find(([k]) => normAlt(k) === key)?.[1];
   const credit = m?.[3]?.trim();
+  const plainAlt = alt.replace(/\\\(|\\\)/g, '');
   if (!src || failed)
     return (
       <p className={s.image}>
@@ -172,13 +178,40 @@ function ImFigure({ text }: { text: string }) {
     );
   return (
     <figure className={s.figure}>
-      {/* eslint-disable-next-line @next/next/no-img-element -- IM's own image host; no optimization proxy for third-party images */}
-      <img src={src} alt={alt.replace(/\\\(|\\\)/g, '')} loading="lazy" onError={() => setFailed(true)} />
-      {credit && (
-        <figcaption>
-          <MathText>{credit}</MathText>
-        </figcaption>
-      )}
+      <div className={cx2(s.figScroll, wide && s.figWide)}>
+        {/* eslint-disable-next-line @next/next/no-img-element -- IM's own image host; a tap opens it full size */}
+        <img
+          src={src}
+          alt={plainAlt}
+          loading="lazy"
+          role="button"
+          tabIndex={0}
+          onClick={() => setBig(true)}
+          onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && setBig(true)}
+          onError={() => setFailed(true)}
+          onLoad={(e) => setWide(e.currentTarget.naturalWidth / e.currentTarget.naturalHeight >= 2.4)}
+        />
+      </div>
+      <figcaption>
+        <span className={s.figHint}>{wide ? 'Scroll sideways, or tap to enlarge.' : 'Tap to enlarge.'}</span>
+        {credit && (
+          <>
+            {' '}
+            <MathText>{credit}</MathText>
+          </>
+        )}
+      </figcaption>
+      {big &&
+        createPortal(
+          <div className={s.zoom} role="dialog" aria-modal="true" aria-label="Enlarged image" onClick={() => setBig(false)} onKeyDown={(e) => e.key === 'Escape' && setBig(false)}>
+            <button type="button" className={s.zoomClose} onClick={() => setBig(false)} autoFocus>
+              Close
+            </button>
+            {/* eslint-disable-next-line @next/next/no-img-element -- as above */}
+            <img src={src} alt={plainAlt} onClick={(e) => e.stopPropagation()} />
+          </div>,
+          document.body,
+        )}
     </figure>
   );
 }
