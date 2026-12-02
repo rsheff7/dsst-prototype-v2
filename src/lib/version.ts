@@ -6,3 +6,5 @@ export const APP_VERSION = 'v1.2.0';
 export const RELEASE_DATE = 'Dec 3';
 /** The footer and printed record: "Version: Dec 3, 2026". */
 export const RELEASE_LABEL = 'Dec 3, 2026';
+/** Top bar and printed record: "v1.2.0 · Dec 3, 2026". */
+export const VERSION_FULL = `${APP_VERSION} · ${RELEASE_LABEL}`;

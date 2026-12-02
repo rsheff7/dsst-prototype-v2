@@ -25,7 +25,9 @@ export const sectionOfStep = (key: string): Section | null =>
   key === 'clo' ? 'language' : key === 'cool' ? 'coolDown' : key === 'synth' ? 'lessonSynthesis' : null;
 
 /** A rehearsal card's section: what part of the lesson the moment happens in. */
-export function sectionOfCard(c: Pick<RehearsalCard, 'kind'>, slot?: string, momentKind?: string): Section | null {
+export function sectionOfCard(c: Pick<RehearsalCard, 'kind'> & { name?: string }, slot?: string, momentKind?: string): Section | null {
+  // "Choose who shares first" is decided as the discussion opens: the activity synthesis.
+  if (c.kind === 'moment' && /^Choose (who|which|whose)\b.*\bfirst$/.test(c.name ?? '')) return 'activitySynthesis';
   if (c.kind === 'rounds') return 'launch';
   if (c.kind === 'release') return 'work';
   if (c.kind === 'levels' || momentKind === 'language') return 'language';

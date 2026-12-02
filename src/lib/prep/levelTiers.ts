@@ -42,8 +42,8 @@ export function bandsForLevels(levels: readonly WidaLevel[]): ProficiencyBand[] 
 }
 
 // The house home-language sentence (every Premo layer uses this exact form).
-const HOME_FIRST = 'They can work it out first in any language they share with a partner.';
-const HOME_FALLBACK = 'They share in English, and can switch to a language they share with a partner if they get stuck.';
+export const HOME_FIRST = 'They can work it out first in any language they share with a partner.';
+export const HOME_FALLBACK = 'They share in English, and can switch to a language they share with a partner if they get stuck.';
 
 /** A band's text, with the home-language line set for the tier. */
 export const forTier = (text: string, tier: Tier) => (tier === 'higher' ? text.replaceAll(HOME_FIRST, HOME_FALLBACK) : text);
@@ -51,12 +51,12 @@ export const forTier = (text: string, tier: Tier) => (tier === 'higher' ? text.r
 export const TIER_WORDS: Record<Tier, { frame: string; nonverbal: string; partner: string }> = {
   lower: {
     frame: 'Give these supports before they speak',
-    nonverbal: 'Without words, first',
-    partner: 'Rehearse with a partner before sharing with the class.',
+    nonverbal: 'Without words (offer first)',
+    partner: 'They rehearse with a partner before sharing with the class.',
   },
   higher: {
     frame: 'Hold these supports back; offer them if they stall',
-    nonverbal: 'If they stall, without words',
-    partner: 'Ready to share with the class without rehearsing first.',
+    nonverbal: 'Without words (if they stall)',
+    partner: 'They share with the class without rehearsing first.',
   },
 };
