@@ -17,7 +17,8 @@
   "Revised 2026-10-24: routine centred; copy edit. Added m12, a rehearsed run-routine moment for Three Reads (MLR 6) at the 8.2 launch (say line, a three-step run sheet, one step per read; IM gives no minutes for the reads, so none are listed; evidence is IM’s “without solving it for students” sentence). The third step follows the launch (first two questions), as noted above. m3, the Three Reads breakdown (“Students start calculating on the first read.”), is now rehearsed. Un-rehearsed m10 (Group Presentations) and m6 (time reading), criteria dropped, to keep six rehearsed: m1 and m2 upstream, m12, m3, m4 and m5 at the crux. m4 stays as the level-specific support during the second read; m12 is the teacher running all three. predict.tell now says the sixth moment (m5). inClass.momentIds now m12, m4, m5. cruxLanguage.byBand: added does and reaching; entries rewritten as one short sentence per read. Routines named with MLR numbers on first mention (cruxWhy, m2, m3, m4, m10, m12, cuts); beforeClass items labelled with the routine they serve. Copy edits: “30-minute question”; cruxWhy parallel fixed; rates as “per” (miles per minute, minutes per mile, miles per hour); times as “8 a.m.”, “10:30 a.m.”, “11:45 a.m.”; “0.75 hours” throughout m6; 12/75 written as \\(\\frac{12}{75}\\) in m1; “mathematics” → “math”; one home-language sentence in m4 and cruxLanguage; “English learners” → “multilingual learners” in cruxWhy. Numbers rechecked: 12/75 = 0.16; 24 − 3 − 3.4 = 17.6; 24 ÷ 6.4 = 3.75 hours = 3 hours 45 minutes, so 11:45 a.m.; 24 ÷ 2.5 = 9.6, 9.6 − 3.4 = 6.2.",
   "Revised 2026-10-24: added cruxLanguage.byBand.*.stretch, the extra step for the higher level in each band (Levels 2, 4, 6), under the level-tier rule in src/lib/prep/levelTiers.ts.",
   "2026-11-03: added m13 (language, not rehearsed in Premo’s six): a student who has 24 ÷ 6.4 = 3.75 says the CLO sentence, “I divide 24 by 6.4 to find the time.” NEW, Premo’s: the see, means, by-level moves and checks; the plan uses it as a language card at the crux in place of m3.",
-  "2026-12-01: R5 rebuilt to DSST’s language spec (docs/language-spec.md): functions Explain + Condition/covariation (the crux is how the distance apart changes each hour, and why, then using that rate); clo.form deleted; board language names the relationship, not a sentence; each band now has portable supports (no Kiran, Clare, miles or hours numbers) and a portable stretch, Levels 5–6 a mortar bank; Premo frames and stretches mirror the plan; produceToday lists every precise term. m13 drops its own level frames and uses the band supports; m4 keeps its own (it is the Three Reads “what does this number measure” moment, an Interpret job), rewritten with “represents.” Teacher lines say “supports,” not Today’s frame."
+  "2026-12-01: R5 rebuilt to DSST’s language spec (docs/language-spec.md): functions Explain + Condition/covariation (the crux is how the distance apart changes each hour, and why, then using that rate); clo.form deleted; board language names the relationship, not a sentence; each band now has portable supports (no Kiran, Clare, miles or hours numbers) and a portable stretch, Levels 5–6 a mortar bank; Premo frames and stretches mirror the plan; produceToday lists every precise term. m13 drops its own level frames and uses the band supports; m4 keeps its own (it is the Three Reads “what does this number measure” moment, an Interpret job), rewritten with “represents.” Teacher lines say “supports,” not Today’s frame.",
+  "2026-12-01: Dec 4 persona fixes: rehearsal check on level supports uses the one wording “Gave their level’s supports or a way in without words”."
  ],
  "crux": "8.2",
  "cruxWhy": "8.2 is where both of IM’s goals are met: students use speeds to find unknown distances and times, and interpret a written story of two friends moving at constant speeds by making a table. IM gives it 30 minutes, supports multilingual learners with Three Reads (MLR 6), in which the class reads the story three times, and has each group explain a problem to the class. 8.1 warms up the speed and pace ideas; 8.3 is optional practice.",
@@ -148,7 +149,7 @@
    "rehearse": true,
    "criteria": [
     "Kept the same question at every level: what can be counted or measured",
-    "Gave their level’s supports or a way to show it without words",
+    "Gave their level’s supports or a way in without words",
     "Didn’t tell them what the number means"
    ]
   },
@@ -272,7 +273,7 @@
    "rehearse": false,
    "criteria": [
     "Asked the same question at every level: what they divided, by what, and why",
-    "Gave their level’s supports or a way to show it without words",
+    "Gave their level’s supports or a way in without words",
     "Didn’t say the sentence for them"
    ]
   }
