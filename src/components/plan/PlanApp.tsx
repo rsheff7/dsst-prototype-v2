@@ -1704,6 +1704,10 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
         <p className={cx(s.muted, s.small)}>
           In students’ words, with an example that isn’t tomorrow’s answer. Print it, or put it on the board.
         </p>
+        <p className={s.small}>
+          <b>The level labels are for you, not your students.</b> Leave them off when you post the board, so no one is
+          marked by level in front of the class. If you print it, cover them.
+        </p>
         <div className={p.poster}>
           <span className={s.eyebrow}>Lesson {im.code} · Language objective</span>
           <p className={p.posterBig}>
