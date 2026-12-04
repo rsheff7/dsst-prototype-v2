@@ -35,7 +35,7 @@ import p from './plan.module.css';
 
 type View = 'home' | 'step' | 'incl';
 
-/** Bump when the saved shape changes; older saved plans start fresh rather than misfile. */
+/** Bump when the saved shape changes, and add a step to `upgrade` so saved plans carry over. */
 const STATE_VERSION = 3;
 
 interface PlanState {
@@ -154,15 +154,37 @@ const HOME: Record<'lower' | 'higher', string> = { lower: HOME_FIRST, higher: HO
 const levelChip = (l: WidaLevel) => `Level ${levelName(l).replace(/^\d+ · /, `${l} · `)}`;
 
 /** Browser storage for one lesson's plan. Missing storage just means no resume. */
+/**
+ * A plan saved by an earlier version, brought up to this one so teachers keep their work.
+ * v2 (v1.1.0, live from Nov 16) had no explicit step completion, scripts or predictions:
+ * the steps before the saved one count as done, and a teacher already rehearsing isn't sent
+ * back to predict first. Anything older, or unreadable, starts fresh.
+ */
+function upgrade(saved: Record<string, unknown> | null): PlanState | null {
+  if (!saved || typeof saved !== 'object') return null;
+  if (saved.v === STATE_VERSION) return { ...fresh(), ...(saved as Partial<PlanState>) };
+  if (saved.v === 2) {
+    const step = typeof saved.step === 'number' ? saved.step : 0;
+    const said = (saved.said ?? {}) as Record<string, boolean>;
+    const rehearsing = step >= 4 || Object.values(said).some(Boolean);
+    return {
+      ...fresh(),
+      ...(saved as Partial<PlanState>),
+      v: STATE_VERSION,
+      completed: Array.from({ length: Math.max(0, step) }, (_, i) => i),
+      scripts: {},
+      predict: { strategy: '', misconception: '', done: rehearsing ? 'skipped' : '' },
+    };
+  }
+  return null;
+}
+
 function usePlanState(key: string) {
   const storageKey = `dsst-plan:${key}`;
   const [st, setSt] = useState<PlanState>(() => {
     try {
-      const saved = JSON.parse(localStorage.getItem(storageKey) ?? 'null');
-      if (saved?.v === STATE_VERSION) {
-        const x = { ...fresh(), ...saved };
-        return { ...x, step: Math.min(Math.max(0, x.step), STEPS.length - 1) };
-      }
+      const x = upgrade(JSON.parse(localStorage.getItem(storageKey) ?? 'null'));
+      if (x) return { ...x, step: Math.min(Math.max(0, x.step), STEPS.length - 1) };
     } catch {
       /* no storage */
     }
