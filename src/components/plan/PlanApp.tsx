@@ -249,12 +249,12 @@ function Frames() {
 function BoardCLO({ plan }: { plan: PlanLesson }) {
   return (
     <div className={s.stack}>
-      <p className={s.goal} style={{ margin: 0 }}>
-        <span className={s.lab}>Content </span>
+      <p className={p.goalSans} style={{ margin: 0 }}>
+        <span className={s.lab}>Content goal</span>
         {plan.clo.board.content}
       </p>
-      <p className={s.goal} style={{ margin: 0 }}>
-        <span className={s.lab}>Language </span>
+      <p className={p.goalSans} style={{ margin: 0 }}>
+        <span className={s.lab}>Language goal</span>
         {plan.clo.board.language}
       </p>
       <span className={s.lab}>Say it like this</span>
@@ -379,81 +379,77 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
             </li>
           ))}
         </ol>
-        
+
       </section>
+      <p className={cx(s.muted, s.small)}>
+        You&rsquo;ve got the shape of the lesson. Next step shifts focus to the language.
+      </p>
     </div>
   );
 
   const stepClo = () => (
     <div className={s.stackLg}>
-      <section className={cx(s.card, s.stack)}>
-        <span className={s.eyebrow}>Content language objective</span>
+      <section className={cx(p.contentBlock, s.stack)}>
+        <p className={p.goalSans}>
+          This is where you pin the language your students need to talk about the math.
+        </p>
+        <p className={p.supporting}>
+          The content goal says what they&rsquo;re doing. The language goal says how they&rsquo;ll say it out loud or in writing.
+        </p>
+      </section>
+<section className={cx(s.stack, s.ref)}>
         <BoardCLO plan={plan} />
-        <dl className={s.kv}>
-          <dt>Function</dt>
-          <dd>{plan.clo.function.replace(/^./, (x) => x.toUpperCase())}</dd>
-          <dt>Mode</dt>
-          <dd>{plan.clo.mode.replace(/^./, (x) => x.toUpperCase())}</dd>
-          <dt>Precise words</dt>
-          <dd>{listOf(plan.clo.precise)}</dd>
-          {plan.clo.informal.length > 0 && (
-            <>
-              <dt>Everyday words, fine today</dt>
-              <dd>{listOf(plan.clo.informal)}</dd>
-            </>
-          )}
-        </dl>
         <span className={cx(s.muted, s.small)}>
-          From IM’s goal: <MathText>{plan.clo.imGoal}</MathText>
+          From IM&rsquo;s goal: <MathText>{plan.clo.imGoal}</MathText>
           {plan.clo.progressionNote && <> {plan.clo.progressionNote}</>}
         </span>
       </section>
-      <div className={s.stack}>
+      <p className={cx(s.muted, s.supporting)}>You've seen the goal and the frame. Now write your own version in your students&rsquo; language.</p>
+<section className={cx(s.card, s.stack)}>
+        {/* The crux was on the last page; bring its identity and IM's notes back without leaving this one. */}
+        <div className={s.row}>
+          <span className={p.actTitle}>Activity {crux.id} · {crux.title}</span>
+          <span className={cx(s.pill, s.pillCrux)}>Crux</span>
+        </div>
+        <button type="button" className={p.actLink} onClick={() => setSheet(`act:${cruxId}`)}>
+          View IM's notes
+        </button>
         <label htmlFor="plan-clo" className={s.prompt} style={{ fontSize: 20 }}>
           At the crux, what does a strong student sentence sound like?
         </label>
-        {/* The crux was on the last page; bring its task and IM's notes back without leaving this one. */}
-        <div className={s.row}>
-          <span className={cx(s.pill, s.pillCrux)}>
-            {crux.id} {crux.title}
-          </span>
-          <button type="button" className={cx(s.pill, s.pillBtn)} onClick={() => setSheet(`act:${cruxId}`)}>
-            IM’s notes ⓘ
-          </button>
-        </div>
-        <details className={s.more}>
-          <summary>The crux task</summary>
-          <IMLines lines={crux.task.filter((l) => !/^\[image:|Attribution:/.test(l))} />
-        </details>
-        <textarea
+        <button type="button" className={p.actLink} onClick={() => setSheet('crux-task')}>
+          View the crux task
+        </button>
+<textarea
           id="plan-clo"
           value={st.clo}
           placeholder="Write it the way a strong student would say it…"
           onChange={(e) => update({ clo: e.target.value })}
         />
-      </div>
-      {st.shown.clo && (
-        <section className={cx(s.stack, s.reveal)}>
-          <div className={s.flat}>
+        <h3>Does yours…</h3>
+        <div className={s.checks}>
+          <Check on={!!st.ticks['clo#form']} onClick={() => toggle('ticks', 'clo#form')}>
+            Follow the form
+          </Check>
+          <Check on={!!st.ticks['clo#terms']} onClick={() => toggle('ticks', 'clo#terms')}>
+            Use {quotedList(plan.clo.precise)} precisely
+          </Check>
+          <Check on={!!st.ticks['clo#nums']} onClick={() => toggle('ticks', 'clo#nums')}>
+            Say it with the task's own numbers
+          </Check>
+        </div>
+        <button type="button" className={p.actLink} onClick={() => toggle('shown', 'clo')}>
+          {st.shown.clo ? 'Hide the strong sentence example' : 'Show a strong sentence example'}
+        </button>
+        {st.shown.clo && (
+          <div className={cx(s.stack, s.reveal)}>
             <span className={s.lab}>A strong sentence</span>
             <p className={p.say}>
               <MathText>{q(plan.clo.exemplar)}</MathText>
             </p>
           </div>
-          <h3>Does yours…</h3>
-          <div className={s.checks}>
-            <Check on={!!st.ticks['clo#form']} onClick={() => toggle('ticks', 'clo#form')}>
-              Follow the form
-            </Check>
-            <Check on={!!st.ticks['clo#terms']} onClick={() => toggle('ticks', 'clo#terms')}>
-              Use {quotedList(plan.clo.precise)} precisely
-            </Check>
-            <Check on={!!st.ticks['clo#nums']} onClick={() => toggle('ticks', 'clo#nums')}>
-              Say it with the task’s own numbers
-            </Check>
-          </div>
-        </section>
-      )}
+        )}
+      </section>
     </div>
   );
 
@@ -1505,8 +1501,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
         {label}
       </button>
     );
-    // Nothing is locked (R3.4): writing first is the point, but a teacher can look first.
-    if (k === 'clo' && !st.shown.clo) return btn(st.clo.trim() ? 'Compare with a strong sentence' : 'Show a strong sentence', () => toggle('shown', 'clo'));
+    // In-step reveal actions are secondary buttons rendered inline; the pinned CTA is always the step transition.
     if (k === 'cool' && !st.shown.cool) return btn(st.cool.trim() || filled('cool') ? 'Check my answer' : 'Show IM’s answer', () => toggle('shown', 'cool'));
     if (k === 'rehearse' && plan.rehearsal && deck.length) {
       const i = deckIndex();
@@ -1636,7 +1631,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
       <>
         <div className={s.bar}>
           <button type="button" className={s.backBtn} onClick={() => (i === 0 ? update({ view: 'home' }) : go(i - 1))}>
-            {Icon.back} Back to {im.code} Planning overview
+            {Icon.back} {i === 0 ? `${im.code} Planning overview` : `Step ${i}`}
           </button>
           <span />
           <button type="button" className={s.iconbtn} aria-label="Home" onClick={() => update({ view: 'home' })}>
@@ -1794,6 +1789,12 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
         <Sheet onClose={() => setSheet(null)}>
           <SheetTop eyebrow="IM routine" onClose={() => setSheet(null)} />
           <U3RoutineNotes r={sheetRoutine} />
+        </Sheet>
+      )}
+      {sheet === 'crux-task' && crux && (
+        <Sheet onClose={() => setSheet(null)}>
+          <SheetTop eyebrow={`${crux.id} · ${crux.title}`} onClose={() => setSheet(null)} />
+          <IMLines lines={crux.task.filter((l) => !/^\[image:|Attribution:/.test(l))} />
         </Sheet>
       )}
       {sheet === 'wida' && (
