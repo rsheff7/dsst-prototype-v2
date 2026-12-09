@@ -81,13 +81,13 @@ const fresh = (): PlanState => ({
 });
 
 const STEPS = [
-  { key: 'goal', name: 'Understand the end goal', short: 'Goal', min: 4 },
-  { key: 'clo', name: 'The language objective', short: 'Language', min: 5 },
-  { key: 'cool', name: 'Do the cool-down', short: 'Cool-down', min: 5 },
-  { key: 'choose', name: 'Choose activities', short: 'Choose', min: 1 },
-  { key: 'rehearse', name: 'Rehearse', short: 'Rehearse', min: 10 },
-  { key: 'synth', name: 'Lesson synthesis', short: 'Synthesis', min: 3 },
-  { key: 'carry', name: 'Carry it', short: 'Carry', min: 2 },
+  { key: 'goal', name: 'Understand the end goal', short: 'Goal', min: 4, blurb: 'What will students be able to do by the end? This shapes every other decision.' },
+  { key: 'clo', name: 'The language objective', short: 'Language', min: 5, blurb: 'Pin the language your students need to talk about the math. The content goal says what they’re doing; the language goal says how they’ll say it.' },
+  { key: 'cool', name: 'Do the cool-down', short: 'Cool-down', min: 5, blurb: 'Students close the lesson by stating one key idea in the new language. Write the prompt they’ll respond to in the final minutes.' },
+  { key: 'choose', name: 'Choose activities', short: 'Choose', min: 1, blurb: 'Pick the activities that build toward the goal. The crux is the one you’ll rehearse hardest.' },
+  { key: 'rehearse', name: 'Rehearse', short: 'Rehearse', min: 10, blurb: 'Work through each activity as if you were the student. Note where confusion might arise.' },
+  { key: 'synth', name: 'Lesson synthesis', short: 'Synthesis', min: 3, blurb: 'Step back. Does the whole lesson flow? Adjust the shape if needed.' },
+  { key: 'carry', name: 'Carry it', short: 'Carry', min: 2, blurb: 'What carries forward into the next lesson? Name it so tomorrow has a thread.' },
 ] as const;
 /** Each activity added beyond the crux adds about this much rehearsal. */
 const PER_EXTRA = 4;
@@ -257,7 +257,6 @@ function BoardCLO({ plan }: { plan: PlanLesson }) {
         <span className={s.lab}>Language goal</span>
         {plan.clo.board.language}
       </p>
-      <span className={s.lab}>Say it like this</span>
       <span className={s.frame}>
         <MathText>{plan.clo.form}</MathText>
       </span>
@@ -456,16 +455,16 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
   const stepCool = () => (
     <div className={s.stackLg}>
       {(im.coolDown.task ?? []).length ? (
-        <section className={cx(s.card, s.stack)}>
+        <section className={cx(s.stack, s.ref)}>
           <span className={s.eyebrow}>Cool-down · {im.coolDown.title}</span>
           <IMLines lines={im.coolDown.task} fill={fill('cool', im.coolDown.response, !!st.shown.cool)} />
-          <p className={cx(s.muted, s.small)}>
+          <p className={cx(s.muted, s.supporting)}>
             {(im.coolDown.task ?? []).some((l) => l.includes('|')) ? 'Fill in the table or diagram, write your reasoning, then say it out loud.' : 'Write your answer and reasoning, then say it out loud.'}
           </p>
         </section>
       ) : (
         // A project lesson (6.3.17) has no cool-down in IM: check the end goal against the lesson's closing check instead.
-        <section className={cx(s.card, s.stack)}>
+        <section className={cx(s.stack, s.ref)}>
           <span className={s.eyebrow}>No cool-down in IM for this lesson</span>
           <p>Instead, write what a strong student would say at the lesson’s closing check. What to look for:</p>
           <p className={s.say}>
@@ -477,13 +476,13 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
         Your answer, as a strong student
       </label>
       <textarea id="plan-cool" value={st.cool} placeholder="Your reasoning…" onChange={(e) => update({ cool: e.target.value })} />
+      <button type="button" className={p.actLink} onClick={() => toggle('shown', 'cool')}>
+        {st.shown.cool ? 'Hide IM’s answer' : (st.cool.trim() || filled('cool') ? 'Check my answer' : 'Show IM’s answer')}
+      </button>
       {st.shown.cool && (
-        <section className={cx(s.stack, s.reveal)}>
+        <section className={cx(s.stack, s.ref)}>
           {(im.coolDown.response ?? []).length > 0 && (
-            <div className={s.flat}>
-              <span className={s.lab}>IM’s response</span>
-              <IMLines lines={im.coolDown.response} />
-            </div>
+            <IMLines lines={im.coolDown.response} />
           )}
           <h3>Would your answer show these?</h3>
           <div className={s.checks}>
@@ -1387,7 +1386,6 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
           <p className={p.posterBig}>
             <b>Language:</b> {plan.clo.board.language}
           </p>
-          <span className={s.lab}>Say it like this</span>
           <span className={cx(s.frame, p.posterFrame)}>
             <MathText>{plan.clo.form}</MathText>
           </span>
@@ -1502,7 +1500,6 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
       </button>
     );
     // In-step reveal actions are secondary buttons rendered inline; the pinned CTA is always the step transition.
-    if (k === 'cool' && !st.shown.cool) return btn(st.cool.trim() || filled('cool') ? 'Check my answer' : 'Show IM’s answer', () => toggle('shown', 'cool'));
     if (k === 'rehearse' && plan.rehearsal && deck.length) {
       const i = deckIndex();
       const c = deck[i];
@@ -1642,6 +1639,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
           <header className={s.stephead}>
             <span className={s.eyebrow}>Step {i + 1} · About {minutes(x.key, x.min)} min</span>
             <h2>{x.name}</h2>
+            {x.blurb && <p className={s.desc}>{x.blurb}</p>}
           </header>
           {STEP_VIEWS[i]()}
         </main>

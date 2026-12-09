@@ -60,7 +60,7 @@
 .stackLg { display: grid; gap: 20px; }
 .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .between { justify-content: space-between; }
-.lab { font-size: 11.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); display: block; margin-bottom: 2px; }
+.lab { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); display: block; margin-bottom: 2px; }
 
 /* App bar */
 .bar { position: sticky; top: 0; z-index: 5; background: var(--paper); display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 6px; padding-block: calc(10px + env(safe-area-inset-top, 0px)) 8px; }
@@ -130,6 +130,7 @@
 .stepNum { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.4px; color: var(--muted); }
 .stephead .row { gap: 6px; }
 .stephead p { color: var(--muted); font-size: 15px; max-width: 60ch; }
+.desc { color: var(--muted); font-size: 15px; line-height: 1.5; max-width: 55ch; margin: 4px 0 0; }
 
 /* Orient */
 .goal { font-family: var(--display); font-size: 21px; line-height: 1.35; }
