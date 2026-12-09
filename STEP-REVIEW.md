@@ -54,6 +54,26 @@
 
 **Observations:**
 
+1. **Back button label is wrong.** Says "Back to 6.3.2 Planning overview" but navigates to Step 1. Label should reflect actual destination.
+
+2. **"Content Language Objective" card label — nomenclature unclear to non-teachers.** Is this standard? A first-time user may not parse it without explanation.
+
+3. **Sub-labels "Content" and "Language" are ambiguous.** "Content" — what content? "Language" — what language? The relationship between the two isn't self-evident.
+
+4. **"Say it like this" template text is hard to read.** Dashes for blanks, no visual differentiation (weight, color, size) between fill-in slots and fixed text. Reads like terminal output.
+
+5. **Four-row pseudo-table (Function / Mode / Precise words / Everyday words) has no table formatting and no purpose signal.** No explanation of why these rows exist or what to do with them.
+
+6. **"From IM's goal" paragraph sits at the bottom of the card.** Should anchor at the top — purpose before artifact.
+
+7. **"At the crux…" section is visually disconnected from the CLO card.** The crux was a tiny chip two screens ago; now it gets a full section. Two pills below (red activity pill + "IM's notes") have unexplained relationship and styling differences.
+
+8. **"The crux task" input asks me to perform work on the crux before I've engaged with it.** Only prior exposure was a chip in Step 1. Sequencing feels premature.
+
+9. **Primary CTA replaced by "Show a strong sentence."** In-step actions should be secondary buttons near their relevant content. The step-transition CTA should be consistent and primary across all steps.
+
+10. **Scrolling behavior differs from other steps.** CTA pinned at bottom, content scrolls. Other steps scroll the whole page. Inconsistent.
+
 **Decisions / actions:**
 
 ---

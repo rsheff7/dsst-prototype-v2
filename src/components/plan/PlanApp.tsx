@@ -16,26 +16,24 @@
  * It reads the lesson's IM and Premo layers and its plan file; the reviewed prep
  * (/u3/<code>) is a separate view and reads none of the plan.
  */
-import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import Link from 'next/link';
 import type { ImActivity, Moment, U3Lesson } from '@/lib/u3/types';
 import type { PlanActivity, PlanLesson, RehearsalCard } from '@/lib/u3/planTypes';
 import type { ProficiencyBand, WidaLevel } from '@/lib/eld/types';
 import { bandForLevel } from '@/lib/eld/types';
-import { HOME_FALLBACK, HOME_FIRST, LEVELS, TIER_WORDS, forTier, levelName, tierOf } from '@/lib/prep/levelTiers';
+import { LEVELS, TIER_WORDS, forTier, levelName, tierOf } from '@/lib/prep/levelTiers';
 import { findRoutine, routineTitle } from '@/lib/u3/routines';
-import { ImagesCtx, IMLines, MathText, type TableFill } from '@/components/u3/MathText';
-import { SECTIONS, sectionOfCard, sectionOfSlot, sectionOfStep, type Section } from '@/lib/sections';
+import { IMLines, MathText, type TableFill } from '@/components/u3/MathText';
 import U3ActivityNotes, { U3RoutineNotes } from '@/components/u3/U3ActivityNotes';
 import { ImCredit } from '@/components/u3/U3Notice';
-import { VERSION_FULL } from '@/lib/version';
 import { Check, Icon, Sheet, SheetTop, cx } from '@/components/prep/parts';
 import s from '@/components/prep/prep.module.css';
 import p from './plan.module.css';
 
 type View = 'home' | 'step' | 'incl';
 
-/** Bump when the saved shape changes, and add a step to `upgrade` so saved plans carry over. */
+/** Bump when the saved shape changes; older saved plans start fresh rather than misfile. */
 const STATE_VERSION = 3;
 
 interface PlanState {
@@ -61,10 +59,6 @@ interface PlanState {
   flags: Record<string, boolean>;
   /** What the teacher wrote into blank table cells. */
   cells: Record<string, string>;
-  /** R2: what the teacher will say, typed on the Three Reads and release cards, by card id. */
-  scripts: Record<string, string>;
-  /** R3: the teacher's predictions on the first rehearsal card, before the tool's show. */
-  predict: { strategy: string; misconception: string; done: '' | 'submitted' | 'skipped' };
 }
 
 const fresh = (): PlanState => ({
@@ -83,19 +77,17 @@ const fresh = (): PlanState => ({
   said: {},
   ticks: {},
   flags: {},
-  scripts: {},
-  predict: { strategy: '', misconception: '', done: '' },
   cells: {},
 });
 
 const STEPS = [
-  { key: 'goal', name: 'Understand the end goal', short: 'Goal', min: 2 },
-  { key: 'clo', name: 'The language objective', short: 'Language', min: 3 },
-  { key: 'cool', name: 'Do the cool-down', short: 'Cool-down', min: 3 },
-  { key: 'choose', name: 'Choose what to rehearse', short: 'Choose', min: 1 },
+  { key: 'goal', name: 'Understand the end goal', short: 'Goal', min: 4 },
+  { key: 'clo', name: 'The language objective', short: 'Language', min: 5 },
+  { key: 'cool', name: 'Do the cool-down', short: 'Cool-down', min: 5 },
+  { key: 'choose', name: 'Choose activities', short: 'Choose', min: 1 },
   { key: 'rehearse', name: 'Rehearse', short: 'Rehearse', min: 10 },
-  { key: 'synth', name: 'Lesson synthesis', short: 'Synthesis', min: 1 },
-  { key: 'carry', name: 'Carry it', short: 'Carry', min: 1 },
+  { key: 'synth', name: 'Lesson synthesis', short: 'Synthesis', min: 3 },
+  { key: 'carry', name: 'Carry it', short: 'Carry', min: 2 },
 ] as const;
 /** Each activity added beyond the crux adds about this much rehearsal. */
 const PER_EXTRA = 4;
@@ -103,15 +95,14 @@ const PER_EXTRA = 4;
 /** A move is every card but Do the task; Three Reads and the by-level card count as one. */
 const isMove = (c: RehearsalCard) => c.kind !== 'math';
 /**
- * An estimate of minutes for Rehearse: about 2 to solve each task, and about 1 for each
+ * An estimate of minutes for Rehearse: about 3 to solve each task, and about 1.5 for each
  * thing said aloud (each round of Three Reads, each WIDA band on a by-level card). Not a
  * limit: Robert removed the time budget (2026-11-03) until real teachers are timed.
- * Robert set the whole prep to read about 23 min for the crux alone (2026-12-01).
  */
 const rehearseMinutes = (cs: RehearsalCard[], bandsPicked: number) =>
   Math.round(
     cs.reduce(
-      (n, c) => n + (c.kind === 'math' ? 2 : 1 * (c.kind === 'rounds' ? (c.rounds?.length ?? 1) : c.kind === 'levels' ? bandsPicked : 1)),
+      (n, c) => n + (c.kind === 'math' ? 3 : 1.5 * (c.kind === 'rounds' ? (c.rounds?.length ?? 1) : c.kind === 'levels' ? bandsPicked : 1)),
       0,
     ),
   );
@@ -138,10 +129,6 @@ const SYNTH_CRITERIA: Record<PlanLesson['crux']['synthesis']['routine'], string[
 
 const SLOT = { 'warm-up': 'Warm-up', activity: 'Activity', optional: 'Optional', 'cool-down': 'Cool-down' } as const;
 
-/** Today as "Dec 4, 2026", as the version label writes dates. */
-const today = () => new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
-/** "WIDA level: 3" or "WIDA levels: 3, 4". */
-const levelsLine = (ls: readonly number[]) => (ls.length === 1 ? `WIDA level: ${ls[0]}` : `WIDA levels: ${ls.length ? ls.join(', ') : 'not set'}`);
 /** "a, b and c": no serial comma, as the lesson content writes lists. */
 const listOf = (xs: string[]) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`);
 /** A say-line in curly double quotes; quotes inside it become single, so they never double up. */
@@ -149,42 +136,23 @@ const q = (t: string) => `“${t.replace(/^[“"]|[”"]$/g, '').replace(/“/g,
 /** Quoted terms in a sentence, punctuation inside the closing quotes: “a,” “b” and “c”. */
 const quotedList = (xs: string[]) =>
   xs.length < 2 ? xs.map((x) => `“${x}”`).join('') : `${xs.slice(0, -1).map((x) => `“${x},”`).join(' ').replace(/,”$/, '”')} and “${xs[xs.length - 1]}”`;
-/** Home language, by tier: levelTiers' house sentences. */
-const HOME: Record<'lower' | 'higher', string> = { lower: HOME_FIRST, higher: HOME_FALLBACK };
+/** Home language, by tier (levelTiers' rule, in this view's words). */
+const HOME: Record<'lower' | 'higher', string> = {
+  lower: 'They can work it out first in any language they share with a partner.',
+  higher: 'They share in English, and can switch to a shared language if they get stuck.',
+};
 const levelChip = (l: WidaLevel) => `Level ${levelName(l).replace(/^\d+ · /, `${l} · `)}`;
 
 /** Browser storage for one lesson's plan. Missing storage just means no resume. */
-/**
- * A plan saved by an earlier version, brought up to this one so teachers keep their work.
- * v2 (v1.1.0, live from Nov 16) had no explicit step completion, scripts or predictions:
- * the steps before the saved one count as done, and a teacher already rehearsing isn't sent
- * back to predict first. Anything older, or unreadable, starts fresh.
- */
-function upgrade(saved: Record<string, unknown> | null): PlanState | null {
-  if (!saved || typeof saved !== 'object') return null;
-  if (saved.v === STATE_VERSION) return { ...fresh(), ...(saved as Partial<PlanState>) };
-  if (saved.v === 2) {
-    const step = typeof saved.step === 'number' ? saved.step : 0;
-    const said = (saved.said ?? {}) as Record<string, boolean>;
-    const rehearsing = step >= 4 || Object.values(said).some(Boolean);
-    return {
-      ...fresh(),
-      ...(saved as Partial<PlanState>),
-      v: STATE_VERSION,
-      completed: Array.from({ length: Math.max(0, step) }, (_, i) => i),
-      scripts: {},
-      predict: { strategy: '', misconception: '', done: rehearsing ? 'skipped' : '' },
-    };
-  }
-  return null;
-}
-
 function usePlanState(key: string) {
   const storageKey = `dsst-plan:${key}`;
   const [st, setSt] = useState<PlanState>(() => {
     try {
-      const x = upgrade(JSON.parse(localStorage.getItem(storageKey) ?? 'null'));
-      if (x) return { ...x, step: Math.min(Math.max(0, x.step), STEPS.length - 1) };
+      const saved = JSON.parse(localStorage.getItem(storageKey) ?? 'null');
+      if (saved?.v === STATE_VERSION) {
+        const x = { ...fresh(), ...saved };
+        return { ...x, step: Math.min(Math.max(0, x.step), STEPS.length - 1) };
+      }
     } catch {
       /* no storage */
     }
@@ -241,19 +209,21 @@ function Frames() {
   const { premo, plan, levels } = useContext(Ctx);
     const shownLevels = levels.length ? levels : null;
     const rows = shownLevels
-      ? shownLevels.map((l) => ({ key: `L${l}`, label: `Level ${l}`, band: bandForLevel(l), tier: tierOf(l) as 'lower' | 'higher' | null, level: l }))
-      : (['emerging', 'developing', 'expanding'] as const).map((b, i) => ({ key: b, label: `Levels ${i * 2 + 1}–${i * 2 + 2}`, band: b, tier: null, level: null }));
+      ? shownLevels.map((l) => ({ key: `L${l}`, label: `WIDA level ${l}`, band: bandForLevel(l), tier: tierOf(l) as 'lower' | 'higher' | null, level: l }))
+      : (['emerging', 'developing', 'expanding'] as const).map((b, i) => ({ key: b, label: `WIDA levels ${i * 2 + 1}–${i * 2 + 2}`, band: b, tier: null, level: null }));
     return (
       <div className={s.prof}>
         {rows.map((r) => {
           const x = plan.crux.release.byBand?.[r.band] ?? premo.cruxLanguage.byBand[r.band];
           return (
             <div key={r.key} className={s.pc}>
-              <span className={cx(s.lv, p.secLab, p.sec_language)}>{r.label}</span>
-              {(x.frame || ('supports' in x && x.supports?.length)) && (
+              <span className={s.lv}>{r.label}</span>
+              {x.frame && (
                 <>
                   {r.tier && <span className={cx(s.muted, s.small)}>{TIER_WORDS[r.tier].frame}:</span>}
-                  <SupportList x={x} />
+                  <span className={s.frame}>
+                    <MathText>{x.frame}</MathText>
+                  </span>
                 </>
               )}
               {r.tier !== 'lower' && x.stretch && (
@@ -275,79 +245,22 @@ function Frames() {
     );
   }
 
-/**
- * A board line with its math words in bold rather than quotation marks (Elena, Dec 1): on a
- * student-facing board, quotation marks read as quoted speech. “per,” → **per**,
- */
-function BoardLine({ text }: { text: string }) {
-  const parts = text.split(/“([^”]+?)([.,]?)”/g);
-  return (
-    <>
-      {parts.map((x, i) =>
-        i % 3 === 1 ? (
-          <b key={i}>{x}</b>
-        ) : (
-          <span key={i}>{x}</span>
-        ),
-      )}
-    </>
-  );
-}
-
-/** R11: a section's label in its one color (src/lib/sections.ts). */
-function SecTag({ sec }: { sec: Section | null }) {
-  return sec ? <span className={cx(p.sec, p[`sec_${sec}`])}>{SECTIONS[sec]}</span> : null;
-}
-const secCls = (sec: Section | null) => (sec ? cx(p.secCard, p[`sec_${sec}`]) : undefined);
-
-const BANDS = ['emerging', 'developing', 'expanding'] as const;
-const BAND_LEVELS: Record<ProficiencyBand, string> = { emerging: 'Levels 1–2', developing: 'Levels 3–4', expanding: 'Levels 5–6' };
-
-/**
- * A band's language supports (DSST language spec, docs/language-spec.md §2, §11): portable patterns,
- * the entry support first, and a word bank of connecting language where the band has one.
- */
-function SupportList({ x, big }: { x: { supports?: string[]; frame?: string; bank?: string[] }; big?: string }) {
-  const sup = x.supports?.length ? x.supports : x.frame ? [x.frame] : [];
-  return (
-    <>
-      {sup.map((f, i) => (
-        <span key={i} className={cx(s.frame, big)}>
-          <MathText>{f}</MathText>
-        </span>
-      ))}
-      {x.bank && x.bank.length > 0 && (
-        <span className={cx(s.small, big)}>
-          <b>Word bank:</b> {x.bank.join(' · ')}
-        </span>
-      )}
-    </>
-  );
-}
-
-/**
- * The CLO as it goes on the board (spec §10): Content and Language lines, no sentence prescribed.
- * The supports sit under it, labeled by level (R6), for the levels picked or all three bands.
- */
-function BoardCLO({ plan, levels, big }: { plan: PlanLesson; levels?: WidaLevel[]; big?: { line: string; frame: string } }) {
-  const bands = levels?.length ? BANDS.filter((b) => levels.some((l) => bandForLevel(l) === b)) : [...BANDS];
+/** The CLO as it goes on the board: Content, Language, then the frame as part of the objective. */
+function BoardCLO({ plan }: { plan: PlanLesson }) {
   return (
     <div className={s.stack}>
-      <p className={cx(s.goal, big?.line)} style={{ margin: 0 }}>
-        <span className={s.lab}>Content </span>
-        <BoardLine text={plan.clo.board.content} />
+      <p className={p.goalSans} style={{ margin: 0 }}>
+        <span className={s.lab}>Content goal</span>
+        {plan.clo.board.content}
       </p>
-      <p className={cx(s.goal, big?.line)} style={{ margin: 0 }}>
-        <span className={s.lab}>Language </span>
-        <BoardLine text={plan.clo.board.language} />
+      <p className={p.goalSans} style={{ margin: 0 }}>
+        <span className={s.lab}>Language goal</span>
+        {plan.clo.board.language}
       </p>
-      <span className={s.lab}>Language supports</span>
-      {bands.map((b) => (
-        <div key={b} className={s.stack} style={{ gap: 4 }}>
-          <span className={cx(s.lv, p.secLab, p.sec_language)}>{BAND_LEVELS[b]}</span>
-          <SupportList x={plan.crux.release.byBand[b]} big={big?.frame} />
-        </div>
-      ))}
+      <span className={s.lab}>Say it like this</span>
+      <span className={s.frame}>
+        <MathText>{plan.clo.form}</MathText>
+      </span>
     </div>
   );
 }
@@ -389,14 +302,6 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, []);
-  // A revealed answer opens below the fold on a phone: bring it into view when it opens.
-  const shownBefore = useRef({ clo: !!st.shown.clo, cool: !!st.shown.cool });
-  useEffect(() => {
-    for (const k of ['clo', 'cool'] as const) {
-      if (st.shown[k] && !shownBefore.current[k]) document.querySelector(`[data-reveal="${k}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      shownBefore.current[k] = !!st.shown[k];
-    }
-  }, [st.shown.clo, st.shown.cool]);
   useEffect(() => {
     if (!toast) return;
     const t = setTimeout(() => setToast(null), 2200);
@@ -451,16 +356,16 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
 <section className={p.arcSection}>
         <div className={p.arcHeader}>
           <span className={s.lab} style={{ fontSize: 14, color: 'inherit' }}>Activities</span>
-          <span className={p.arcSub}>This lesson has {im.activities.length} activities. Tap any for IM’s full notes. The crux is the one you’ll rehearse.</span>
+          <span className={p.arcSub}>This lesson has {im.activities.length} activities. Tap any for IM's full notes. The crux is the one you'll rehearse.</span>
         </div>
         <ol className={s.tl}>
           {im.activities.map((a) => (
             <li key={a.id} className={cx(a.id === cruxId && s.tlCrux)}>
-              <span className={s.tlTime}>{a.minutes} min</span>
+              <span className={s.tlTime}>{a.minutes}m</span>
               <div className={p.actBlock}>
                 <div className={p.actInfo}>
                   <span className={p.actTitle}>{a.id} · {a.title}</span>
-                  {a.id === cruxId ? <span className={cx(s.pill, s.pillCrux)}>Crux</span> : sectionOfSlot(a.slot) ? <SecTag sec={sectionOfSlot(a.slot)} /> : <span className={s.pill}>{SLOT[a.slot]}</span>}
+                  <span className={cx(s.pill, a.id === cruxId && s.pillCrux)}>{a.id === cruxId ? 'Crux' : SLOT[a.slot]}</span>
                 </div>
                 {premo.watchFor[a.id] && (
                   <p className={s.tlWatch}>
@@ -474,103 +379,77 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
             </li>
           ))}
         </ol>
-        
+
       </section>
+      <p className={cx(s.muted, s.small)}>
+        You&rsquo;ve got the shape of the lesson. Next step shifts focus to the language.
+      </p>
     </div>
   );
 
   const stepClo = () => (
     <div className={s.stackLg}>
-      <section className={cx(s.card, s.stack)}>
-        <span className={s.eyebrow}>Language objective</span>
-        <BoardCLO plan={plan} levels={levels} />
-        <dl className={s.kv}>
-          {plan.clo.demand && (
-            <>
-              <dt>Students must communicate</dt>
-              <dd>
-                <MathText>{plan.clo.demand}</MathText>
-              </dd>
-            </>
-          )}
-          <dt>Function</dt>
-          <dd>{plan.clo.functions?.length ? plan.clo.functions.join(' + ') : plan.clo.function.replace(/^./, (x) => x.toUpperCase())}</dd>
-          <dt>Mode</dt>
-          <dd>{plan.clo.mode.replace(/^./, (x) => x.toUpperCase())}</dd>
-          <dt>Math words (success criteria)</dt>
-          <dd>{listOf(plan.clo.precise)}</dd>
-          {plan.clo.mortar?.length > 0 && (
-            <>
-              <dt>Connecting words</dt>
-              <dd>{listOf(plan.clo.mortar)}</dd>
-            </>
-          )}
-          {plan.clo.informal.length > 0 && (
-            <>
-              <dt>Everyday words, fine today</dt>
-              <dd>{listOf(plan.clo.informal)}</dd>
-            </>
-          )}
-        </dl>
-        {plan.clo.noticing && (
-          <details className={s.more}>
-            <summary>A noticing prompt</summary>
-            <p className={s.small}>
-              <MathText>{plan.clo.noticing}</MathText>
-            </p>
-          </details>
-        )}
+      <section className={cx(p.contentBlock, s.stack)}>
+        <p className={p.goalSans}>
+          This is where you pin the language your students need to talk about the math.
+        </p>
+        <p className={p.supporting}>
+          The content goal says what they&rsquo;re doing. The language goal says how they&rsquo;ll say it out loud or in writing.
+        </p>
+      </section>
+<section className={cx(s.stack, s.ref)}>
+        <BoardCLO plan={plan} />
         <span className={cx(s.muted, s.small)}>
-          From IM’s goal: <MathText>{plan.clo.imGoal}</MathText>
+          From IM&rsquo;s goal: <MathText>{plan.clo.imGoal}</MathText>
           {plan.clo.progressionNote && <> {plan.clo.progressionNote}</>}
         </span>
       </section>
-      <div className={s.stack}>
+      <p className={cx(s.muted, s.supporting)}>You've seen the goal and the frame. Now write your own version in your students&rsquo; language.</p>
+<section className={cx(s.card, s.stack)}>
+        {/* The crux was on the last page; bring its identity and IM's notes back without leaving this one. */}
+        <div className={s.row}>
+          <span className={p.actTitle}>Activity {crux.id} · {crux.title}</span>
+          <span className={cx(s.pill, s.pillCrux)}>Crux</span>
+        </div>
+        <button type="button" className={p.actLink} onClick={() => setSheet(`act:${cruxId}`)}>
+          View IM's notes
+        </button>
         <label htmlFor="plan-clo" className={s.prompt} style={{ fontSize: 20 }}>
           At the crux, what does a strong student sentence sound like?
         </label>
-        {/* The crux was on the last page; bring its task and IM's notes back without leaving this one. */}
-        <div className={s.row}>
-          <span className={cx(s.pill, s.pillCrux)}>
-            {crux.id} {crux.title}
-          </span>
-          <button type="button" className={cx(s.pill, s.pillBtn)} onClick={() => setSheet(`act:${cruxId}`)}>
-            IM’s notes ⓘ
-          </button>
-        </div>
-        <details className={s.more}>
-          <summary>The crux task</summary>
-          <IMLines lines={crux.task} />
-        </details>
-        <textarea
+        <button type="button" className={p.actLink} onClick={() => setSheet('crux-task')}>
+          View the crux task
+        </button>
+<textarea
           id="plan-clo"
           value={st.clo}
           placeholder="Write it the way a strong student would say it…"
           onChange={(e) => update({ clo: e.target.value })}
         />
-      </div>
-      {st.shown.clo && (
-        <section className={cx(s.stack, s.reveal)} data-reveal="clo">
-          <div className={s.flat}>
+        <h3>Does yours…</h3>
+        <div className={s.checks}>
+          <Check on={!!st.ticks['clo#form']} onClick={() => toggle('ticks', 'clo#form')}>
+            Follow the form
+          </Check>
+          <Check on={!!st.ticks['clo#terms']} onClick={() => toggle('ticks', 'clo#terms')}>
+            Use {quotedList(plan.clo.precise)} precisely
+          </Check>
+          <Check on={!!st.ticks['clo#nums']} onClick={() => toggle('ticks', 'clo#nums')}>
+            Say it with the task's own numbers
+          </Check>
+        </div>
+        <button type="button" className={p.actLink} onClick={() => toggle('shown', 'clo')}>
+          {st.shown.clo ? 'Hide the strong sentence example' : 'Show a strong sentence example'}
+        </button>
+        {st.shown.clo && (
+          <div className={cx(s.stack, s.reveal)}>
             <span className={s.lab}>A strong sentence</span>
             <p className={p.say}>
               <MathText>{q(plan.clo.exemplar)}</MathText>
             </p>
           </div>
-          <h3>Does yours…</h3>
-          <div className={s.checks}>
-            <Check on={!!st.ticks['clo#form']} onClick={() => toggle('ticks', 'clo#form')}>
-              Show the relationship, not just the answer
-            </Check>
-            <Check on={!!st.ticks['clo#terms']} onClick={() => toggle('ticks', 'clo#terms')}>
-              Use {quotedList(plan.clo.precise)} precisely
-            </Check>
-            <Check on={!!st.ticks['clo#nums']} onClick={() => toggle('ticks', 'clo#nums')}>
-              Say it with the task’s own numbers
-            </Check>
-          </div>
-        </section>
-      )}
+        )}
+      </section>
     </div>
   );
 
@@ -599,7 +478,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
       </label>
       <textarea id="plan-cool" value={st.cool} placeholder="Your reasoning…" onChange={(e) => update({ cool: e.target.value })} />
       {st.shown.cool && (
-        <section className={cx(s.stack, s.reveal)} data-reveal="cool">
+        <section className={cx(s.stack, s.reveal)}>
           {(im.coolDown.response ?? []).length > 0 && (
             <div className={s.flat}>
               <span className={s.lab}>IM’s response</span>
@@ -621,7 +500,6 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
 
   const stepChoose = () => (
     <div className={s.stack}>
-      <p className={cx(s.muted, s.small)}>Pick what you’ll rehearse tonight. You still teach every activity in class.</p>
       {im.activities.map((a) => {
         const isCrux = a.id === cruxId;
         const on = isCrux || st.extra.includes(a.id);
@@ -730,7 +608,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
         ? {
             label: 'Do the math',
             // Photos show only as alt text and credit here; IM's notes keep them.
-            see: <IMLines lines={a.task} fill={fill(`task:${a.id}`, a.response, !!st.said[`math:${a.id}`])} />,
+            see: <IMLines lines={a.task.filter((l) => !/^\[image:|Attribution:/.test(l))} fill={fill(`task:${a.id}`, a.response, !!st.said[`math:${a.id}`])} />,
             seeAs: 'task',
             prompt: 'Solve it the way a strong student would. Then say where you think students will get stuck.',
             criteria: ['Solved the task myself', 'Named one place students will get stuck', 'Know what I’ll listen for while they work'],
@@ -820,7 +698,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
             }
           : c.kind === 'release'
             ? {
-                label: 'Release · Work time',
+                label: 'Release with a frame',
                 routine: 'MLR8: Discussion Supports',
                 see: 'Three Reads are done. Students are about to start work.',
                 prompt: 'Send them to work: say the language they must use, and give the frame (a sentence starter with blanks).',
@@ -836,7 +714,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
                         <b>Success criteria:</b> <MathText>{plan.crux.release.successCriteria}</MathText>
                       </span>
                     </div>
-                    <span className={s.lab}>Language supports · by level</span>
+                    <span className={s.lab}>The frame · by WIDA level</span>
                     <Frames />
                     <div className={s.flat}>
                       <span className={s.lab}>Talk practice</span>
@@ -897,7 +775,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
                       </div>
                       {m.byBand ? (
                         <>
-                          <span className={s.lab}>Respond · by level</span>
+                          <span className={s.lab}>Respond · by WIDA level</span>
                           <div className={s.prof}>
                             {(levels.length ? levels : ([1, 3, 5] as WidaLevel[])).map((l) => (
                               <div key={l} className={s.pc}>
@@ -946,16 +824,15 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
                 };
     const said = !!st.said[c.id];
     const lang = c.kind === 'launch' || c.kind === 'release' || c.kind === 'synthesis' || m?.kind === 'language';
-    const sec = sectionOfCard({ kind: c.kind === 'launch' ? 'rounds' : c.kind === 'moment' ? 'moment' : c.kind }, a.slot, m?.kind);
     return (
-      <article className={cx(s.scard, isCrux && s.scardCrux, secCls(sec))}>
+      <article className={cx(s.scard, isCrux && s.scardCrux)}>
         <div className={s.row}>
           <span className={s.pill}>
             {a.id} {a.title}
           </span>
           <span className={s.pill}>{spec.label}</span>
           {isCrux && <span className={cx(s.pill, s.pillCrux)}>Crux</span>}
-          {lang && <span className={cx(s.pill, p.langPill)}>Language</span>}
+          {lang && <span className={cx(s.pill, s.pillMll)}>Language</span>}
           {spec.routine && <RoutineChip name={spec.routine} />}
         </div>
         <div className={s.stack} style={{ gap: 8 }}>
@@ -1012,11 +889,11 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
     const picked = (['emerging', 'developing', 'expanding'] as const).filter((b) => levels.some((l) => bandForLevel(l) === b));
     return picked.length ? picked : ['emerging', 'developing', 'expanding'];
   };
-  const BAND_NUMS: Record<ProficiencyBand, string> = { emerging: '1–2', developing: '3–4', expanding: '5–6' };
+  const BAND_LEVELS: Record<ProficiencyBand, string> = { emerging: '1–2', developing: '3–4', expanding: '5–6' };
   /** "WIDA level 4" for the levels picked in a band, or the band's range when none are. */
   const bandName = (b: ProficiencyBand) => {
     const ls = levels.filter((l) => bandForLevel(l) === b);
-    return ls.length ? `${ls.length > 1 ? 'Levels' : 'Level'} ${ls.join(' and ')}` : `Levels ${BAND_NUMS[b]}`;
+    return ls.length ? `WIDA level ${ls.join(' and ')}` : `WIDA levels ${BAND_LEVELS[b]}`;
   };
   /** How many short rounds a card has (1 for most). */
   const roundsOf = (c: RehearsalCard) => (c.kind === 'rounds' ? (c.rounds?.length ?? 1) : c.kind === 'levels' ? bandsToRehearse().length : 1);
@@ -1091,10 +968,6 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
     const say = skipped?.say ?? c.say;
     const checks = skipped?.checks ?? c.checks;
     const n = roundsOf(c);
-    const sec = sectionOfCard(c, a.slot, m?.kind);
-    // R3: the first card asks for a prediction; the tool's strategies and misconceptions wait for it.
-    const isFirst = deck[0]?.id === c.id;
-    const gate = isFirst && !st.predict.done;
     const inRounds = c.kind === 'rounds' || c.kind === 'levels';
     const current = Array.from({ length: n }, (_, r) => r).find((r) => !roundDone(c, r)) ?? n;
     const done = current >= n;
@@ -1132,14 +1005,10 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
               {/* Every level hears the card's one question when it has one (Jordan, round 2). */}
               <MathText>{q(c.say?.[0] ?? m.byBand[b].say)}</MathText>
             </b>
-            <span className={cx(s.muted, s.small)}>{tier ? TIER_WORDS[tier].frame : 'Their supports'}:</span>
-            {c.levelFrames?.[b] ? (
-              <span className={s.frame}>
-                <MathText>{frame}</MathText>
-              </span>
-            ) : (
-              <SupportList x={f} />
-            )}
+            <span className={cx(s.muted, s.small)}>{tier ? TIER_WORDS[tier].frame : 'Their frame'}:</span>
+            <span className={s.frame}>
+              <MathText>{frame}</MathText>
+            </span>
             {tier !== 'lower' && !c.levelFrames?.[b] && f.stretch && (
               <span className={s.small}>
                 <b>At Level {stretchLevel(b)}, also:</b> <MathText>{f.stretch}</MathText>
@@ -1158,7 +1027,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
     };
 
     return (
-      <article className={cx(s.scard, isCrux && s.scardCrux, secCls(sec))}>
+      <article className={cx(s.scard, isCrux && s.scardCrux)}>
         {/* One persistent live region, so screen readers hear each change on the card. */}
         <span className={p.srOnly} aria-live="polite">
           {done
@@ -1173,11 +1042,9 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
             <span className={s.pill}>
               {a.id} {a.title}
             </span>
-            {/* The Language term below already names the section. */}
-            {!(sec === 'language' && c.language) && <SecTag sec={sec} />}
             {isCrux && <Term term="Crux" className={s.pillCrux} />}
             {c.routine && <RoutineChip name={c.routine} />}
-            {c.language && <Term term="Language" className={p.langPill} />}
+            {c.language && <Term term="Language" className={s.pillMll} />}
           </div>
           {Object.keys(GLOSSARY)
             .filter((t) => st.shown[`gl:${t}`] && ((t === 'Crux' && isCrux) || (t === 'Language' && c.language)))
@@ -1210,13 +1077,13 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
               </div>
             )}
             <div className={s.flat}>
-              <IMLines lines={a.task} fill={fill(`task:${a.id}`, a.response, done)} />
+              <IMLines lines={a.task.filter((l) => !/^\[image:|Attribution:/.test(l))} fill={fill(`task:${a.id}`, a.response, done)} />
             </div>
           </>
         ) : c.kind === 'rounds' && !show ? (
           // Three Reads reads the problem, so the problem is on the card.
           <div className={s.flat}>
-            <IMLines lines={a.task} />
+            <IMLines lines={a.task.filter((l) => !/^\[image:|Attribution:/.test(l))} />
           </div>
         ) : (
           show && (
@@ -1225,40 +1092,12 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
             </div>
           )
         )}
-        {isFirst && (
-          <div className={cx(s.stack, s.flat)} style={{ gap: 6 }}>
-            <span className={s.lab}>Predict first</span>
-            <label htmlFor="predict-strategy" className={s.small}>
-              One way a student might solve it
-            </label>
-            <textarea id="predict-strategy" value={st.predict.strategy} placeholder="A strategy you expect…" onChange={(e) => update((x) => ({ predict: { ...x.predict, strategy: e.target.value } }))} />
-            <label htmlFor="predict-misconception" className={s.small}>
-              One misconception you expect
-            </label>
-            <textarea id="predict-misconception" value={st.predict.misconception} placeholder="Where a student might go wrong…" onChange={(e) => update((x) => ({ predict: { ...x.predict, misconception: e.target.value } }))} />
-            {gate ? (
-              <div className={s.row}>
-                <button type="button" className={cx(s.btn, s.sm)} onClick={() => update((x) => ({ predict: { ...x.predict, done: 'submitted' } }))}>
-                  Save my predictions
-                </button>
-                <button type="button" className={cx(s.btn, s.sm, s.ghost)} onClick={() => update((x) => ({ predict: { ...x.predict, done: 'skipped' } }))}>
-                  Skip
-                </button>
-              </div>
-            ) : (
-              <span className={cx(s.muted, s.small)}>{st.predict.done === 'skipped' ? 'Skipped.' : 'Saved to your planning record.'} The tool’s strategies and misconceptions show once you’ve solved it.</span>
-            )}
-          </div>
-        )}
         {c.kind === 'release' && (
           <div className={s.stack} style={{ gap: 4 }}>
-            <span className={s.lab}>Language supports · posted for the class</span>
-            {(levels.length ? BANDS.filter((b) => levels.some((l) => bandForLevel(l) === b)) : BANDS).map((b) => (
-              <div key={b} className={s.stack} style={{ gap: 4 }}>
-                <span className={cx(s.lv, p.secLab, p.sec_language)}>{BAND_LEVELS[b]}</span>
-                <SupportList x={plan.crux.release.byBand[b]} />
-              </div>
-            ))}
+            <span className={s.lab}>Today’s frame · posted for the class</span>
+            <span className={s.frame}>
+              <MathText>{plan.clo.form}</MathText>
+            </span>
           </div>
         )}
         {c.student && (
@@ -1296,21 +1135,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
           </div>
         )}
 
-        {/* The script box sits under the question it answers. */}
-        {(c.kind === 'rounds' || c.kind === 'release') && (
-          <div className={s.stack} style={{ gap: 4 }}>
-            <label htmlFor={`script-${c.id}`} className={s.lab}>
-              Your script
-            </label>
-            <textarea
-              id={`script-${c.id}`}
-              value={st.scripts[c.id] ?? ''}
-              placeholder={c.kind === 'rounds' ? 'Type what you’ll say for each read…' : 'Type how you’ll send students to work…'}
-              onChange={(e) => update((x) => ({ scripts: { ...x.scripts, [c.id]: e.target.value } }))}
-            />
-          </div>
-        )}
-        {done && !gate && (
+        {done && (
           <div className={cx(s.stack, s.reveal)}>
             {!inRounds && (
               <>
@@ -1356,7 +1181,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
             )}
             {c.kind === 'release' && (
               <>
-                <h4 className={s.lab}>By level</h4>
+                <h4 className={s.lab}>By WIDA level</h4>
                 <Frames />
               </>
             )}
@@ -1491,7 +1316,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
     </div>
   );
 
-  const CARD_LABEL = { math: 'Do the math', launch: 'Launch (Three Reads)', release: 'Release · Work time', synthesis: 'Activity synthesis', moment: '' } as const;
+  const CARD_LABEL = { math: 'Do the math', launch: 'Launch (Three Reads)', release: 'Release with a frame', synthesis: 'Activity synthesis', moment: '' } as const;
   /** The cool-down cells the teacher filled, as "header (row n): value". */
   const coolCells = () => {
     const tables = (im.coolDown.task ?? []).filter((l) => l.includes('|'));
@@ -1507,187 +1332,37 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
   const LOOK_FORS = [
     { look: 'The language objective is said, and the teacher knows what it sounds like', sounds: plan.clo.exemplar },
     { look: `Three Reads launches ${cruxId}: situation, quantities, then the question`, sounds: plan.crux.threeReads[0]?.say ?? '' },
-    { look: 'The language supports are in use at release, with the language named', sounds: plan.crux.release.successCriteria },
+    { look: 'The frame is in use at release, with the language named', sounds: plan.crux.release.successCriteria },
     { look: 'The teacher listens for students’ language, not only their answers', sounds: plan.crux.release.talkMoments[0] ?? '' },
     { look: `Students say the language objective at least once in the ${routineTitle(plan.crux.synthesis.routine)} synthesis`, sounds: synthCard?.sounds ?? plan.crux.synthesis.sounds },
   ];
-  /** R7: the planning record as a printable page (one page where it fits); shown only when printing it. */
-  /** Cards marked as hard, for the printed and copied records alike. */
-  const flaggedCards = () =>
-    plan.rehearsal
-      ? deck.filter((c) => st.flags[c.id]).map((c) => `${c.activityId} ${c.name}`)
-      : cards.filter((c) => st.flags[c.id]).map((c) => `${c.activityId} ${c.momentId ? moment(c.momentId)?.see : CARD_LABEL[c.kind]}`);
-  const printRecord = () => {
-    const bandsPicked = BANDS.filter((b) => !levels.length || levels.some((l) => bandForLevel(l) === b));
-    return (
-      <section className={p.printRecord} aria-hidden="true">
-        <h1>
-          Lesson {im.code} {im.title}: planning record
-        </h1>
-        <p className={p.prMeta}>
-          {today()} · Grade 6 · Unit 3 · {levelsLine(levels)} · Version: {VERSION_FULL}
-        </p>
-        <div className={cx(p.prBlock, p.secCard, p.sec_language)}>
-          <h2 className={cx(p.secLab, p.sec_language)}>Language objective</h2>
-          <p>
-            <b>Content:</b> <BoardLine text={plan.clo.board.content} />
-          </p>
-          <p>
-            <b>Language:</b> <BoardLine text={plan.clo.board.language} />
-          </p>
-          <p>
-            <b>Function:</b> {(plan.clo.functions ?? [plan.clo.function]).join(' + ')} · <b>Math words:</b> {plan.clo.precise.join(', ')}
-            {plan.clo.mortar?.length ? <> · <b>Connecting words:</b> {plan.clo.mortar.join(', ')}</> : null}
-          </p>
-          {bandsPicked.map((b) => {
-            const x = plan.crux.release.byBand[b];
-            return (
-              <p key={b}>
-                <b>{BAND_LEVELS[b]}:</b> <MathText>{[...(x.supports ?? [x.frame]), ...(x.bank?.length ? [`Word bank: ${x.bank.join(' · ')}`] : [])].join(' · ')}</MathText>
-              </p>
-            );
-          })}
-          <p>
-            <b>Exemplar:</b> <MathText>{q(plan.clo.exemplar)}</MathText>
-          </p>
-          <p>
-            <b>My first try at a strong sentence:</b> {st.clo || '(not written)'}
-          </p>
-        </div>
-        <div className={p.prBlock}>
-          <h2>Activities</h2>
-          <ul>
-            {im.activities
-              .filter((a) => chosen.includes(a.id))
-              .map((a) => (
-                <li key={a.id}>
-                  {a.id} {a.title} · {a.minutes} min{a.id === cruxId ? ' · Crux' : ''}
-                </li>
-              ))}
-          </ul>
-        </div>
-        <div className={p.prBlock}>
-          <h2>My predictions</h2>
-          {st.predict.done === 'skipped' && !st.predict.strategy && !st.predict.misconception ? (
-            <p>I skipped predicting for this lesson.</p>
-          ) : (
-            <>
-              <p>
-                <b>Strategy:</b> {st.predict.strategy || '(none)'}
-              </p>
-              <p>
-                <b>Misconception:</b> {st.predict.misconception || '(none)'}
-              </p>
-            </>
-          )}
-        </div>
-        <div className={cx(p.prBlock, p.secCard, p.sec_launch)}>
-          <h2>My scripts</h2>
-          {(plan.rehearsal ?? []).filter((c) => st.scripts[c.id]?.trim()).length ? (
-            (plan.rehearsal ?? [])
-              .filter((c) => st.scripts[c.id]?.trim())
-              .map((c) => (
-                <p key={c.id}>
-                  <b>{c.name}:</b> {st.scripts[c.id].trim()}
-                </p>
-              ))
-          ) : (
-            <p>(none typed)</p>
-          )}
-        </div>
-        <div className={cx(p.prBlock, p.secCard, p.sec_lessonSynthesis)}>
-          <h2 className={cx(p.secLab, p.sec_lessonSynthesis)}>Lesson synthesis</h2>
-          <ul>
-            {plan.lessonSynthesis.ideas.map((x, i) => (
-              <li key={i}>
-                <MathText>{x}</MathText>
-              </li>
-            ))}
-          </ul>
-          <p>
-            <b>Quick check:</b> <MathText>{q(plan.lessonSynthesis.check.question)}</MathText>
-          </p>
-        </div>
-        <div className={cx(p.prBlock, p.secCard, p.sec_coolDown)}>
-          <h2 className={cx(p.secLab, p.sec_coolDown)}>Cool-down, as a student</h2>
-          {coolCells().map((x, i) => (
-            <p key={i}>
-              <MathText>{x}</MathText>
-            </p>
-          ))}
-          <p>{st.cool || '(no reasoning written)'}</p>
-        </div>
-        <div className={p.prBlock}>
-          <h2>Marked as hard</h2>
-          {flaggedCards().length ? (
-            <ul>
-              {flaggedCards().map((x, i) => (
-                <li key={i}>{x}</li>
-              ))}
-            </ul>
-          ) : (
-            <p>None</p>
-          )}
-        </div>
-        {plan.beforeClass.length > 0 && (
-          <div className={p.prBlock}>
-            <h2>Before class tomorrow</h2>
-            <ul>
-              {plan.beforeClass.map((t, i) => (
-                <li key={i}>
-                  <MathText>{t}</MathText>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
-        <div className={p.prBlock}>
-          <h2>Coach look-fors</h2>
-          <ul>
-            {LOOK_FORS.map((x, i) => (
-              <li key={i}>{x.look}</li>
-            ))}
-          </ul>
-        </div>
-      </section>
-    );
-  };
   const record = () => {
-    const flagged = flaggedCards().map((x) => `- ${x}`);
+    const flagged = plan.rehearsal
+      ? deck.filter((c) => st.flags[c.id]).map((c) => `- ${c.activityId} ${c.name}`)
+      : cards.filter((c) => st.flags[c.id]).map((c) => `- ${c.activityId} ${c.momentId ? moment(c.momentId)?.see : CARD_LABEL[c.kind]}`);
     return [
-      `Lesson ${im.code} ${im.title}: planning record`,
-      `${today()} · Grade 6 · Unit 3 · Activities rehearsed: ${chosen.join(', ')} · ${levelsLine(levels)} · Version: ${VERSION_FULL}`,
+      `# Lesson ${im.code} ${im.title}: planning record`,
+      `${new Date().toLocaleDateString('en-US')} · Grade 6 · Unit 3 · Activities rehearsed: ${chosen.join(', ')} · WIDA levels: ${levels.length ? levels.join(', ') : 'not set'}`,
       ``,
-      `LANGUAGE OBJECTIVE`,
+      `## Language objective`,
       `Content: ${plan.clo.board.content}`,
       `Language: ${plan.clo.board.language}`,
-      `Function: ${(plan.clo.functions ?? [plan.clo.function]).join(' + ')}`,
-      `Math words: ${plan.clo.precise.join(', ')}`,
-      ...(plan.clo.mortar?.length ? [`Connecting words: ${plan.clo.mortar.join(', ')}`] : []),
-      ...BANDS.filter((b) => !levels.length || levels.some((l) => bandForLevel(l) === b)).map((b) => `Supports, ${BAND_LEVELS[b]}: ${[...(plan.crux.release.byBand[b].supports ?? [plan.crux.release.byBand[b].frame]), ...(plan.crux.release.byBand[b].bank?.length ? [`Word bank: ${plan.crux.release.byBand[b].bank!.join(' · ')}`] : [])].join(' · ')}`),
+      `Say it like this: ${plan.clo.form}`,
       `Exemplar: ${q(plan.clo.exemplar)}`,
-      `My first try at a strong sentence: ${st.clo || '(not written)'}`,
+      `My sentence: ${st.clo || '(not written)'}`,
       ``,
-      `PREDICTIONS (BEFORE THE TOOL’S)`,
-      st.predict.done === 'skipped' && !st.predict.strategy && !st.predict.misconception ? 'I skipped predicting for this lesson.' : `Strategy: ${st.predict.strategy || '(none)'}`,
-      ...(st.predict.done === 'skipped' && !st.predict.strategy && !st.predict.misconception ? [] : [`Misconception: ${st.predict.misconception || '(none)'}`]),
-      ``,
-      `MY SCRIPTS`,
-      ...((plan.rehearsal ?? []).filter((c) => st.scripts[c.id]?.trim()).map((c) => `${c.name}: ${st.scripts[c.id].trim()}`).concat(Object.values(st.scripts).some((v) => v.trim()) ? [] : ['(none typed)'])),
-      ``,
-      `COOL-DOWN, AS A STUDENT`,
+      `## Cool-down, as a student`,
       ...coolCells(),
       st.cool || '(no reasoning written)',
       ``,
-      `LESSON SYNTHESIS`,
+      `## Lesson synthesis`,
       ...plan.lessonSynthesis.ideas.map((x) => `- ${x}`),
       `Quick check: ${q(plan.lessonSynthesis.check.question)}`,
       ``,
-      `MARKED AS HARD`,
+      `## Marked as hard`,
       ...(flagged.length ? flagged : ['- None']),
       ``,
-      ...(plan.beforeClass.length ? [`BEFORE CLASS TOMORROW`, ...plan.beforeClass.map((t) => `- ${t}`), ``] : []),
-      `COACH LOOK-FORS`,
+      `## Coach look-fors`,
       ...LOOK_FORS.map((x) => `- ${x.look}. Sounds like: ${q(x.sounds)}`),
     ]
       .join('\n')
@@ -1704,37 +1379,24 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
         <p className={cx(s.muted, s.small)}>
           In students’ words, with an example that isn’t tomorrow’s answer. Print it, or put it on the board.
         </p>
-        <p className={s.small}>
-          <b>The level labels are for you, not your students.</b> Leave them off when you post the board, so no one is
-          marked by level in front of the class. If you print it, cover them.
-        </p>
         <div className={p.poster}>
           <span className={s.eyebrow}>Lesson {im.code} · Language objective</span>
           <p className={p.posterBig}>
-            <b>Content:</b> <BoardLine text={plan.clo.board.content} />
+            <b>Content:</b> {plan.clo.board.content}
           </p>
           <p className={p.posterBig}>
-            <b>Language:</b> <BoardLine text={plan.clo.board.language} />
+            <b>Language:</b> {plan.clo.board.language}
           </p>
-          {(levels.length ? BANDS.filter((b) => levels.some((l) => bandForLevel(l) === b)) : BANDS).map((b) => (
-            <div key={b} className={s.stack} style={{ gap: 4 }}>
-              <span className={s.lab}>Language supports · {BAND_LEVELS[b]}</span>
-              <SupportList x={plan.crux.release.byBand[b]} big={p.posterFrame} />
-            </div>
-          ))}
+          <span className={s.lab}>Say it like this</span>
+          <span className={cx(s.frame, p.posterFrame)}>
+            <MathText>{plan.clo.form}</MathText>
+          </span>
           <span className={s.lab}>It sounds like</span>
           <p className={p.posterFrame}>
             <MathText>{q(plan.clo.posted.sentence)}</MathText>
           </p>
         </div>
-        <button
-          type="button"
-          className={cx(s.btn, s.sm)}
-          onClick={() => {
-            delete document.documentElement.dataset.print;
-            window.print();
-          }}
-        >
+        <button type="button" className={cx(s.btn, s.sm)} onClick={() => window.print()}>
           Print it
         </button>
       </section>
@@ -1778,17 +1440,6 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
             }}
           >
             Copy
-          </button>
-          <button
-            type="button"
-            className={s.btn}
-            onClick={() => {
-              document.documentElement.dataset.print = 'record';
-              window.addEventListener('afterprint', () => delete document.documentElement.dataset.print, { once: true });
-              window.print();
-            }}
-          >
-            Print
           </button>
           <button
             type="button"
@@ -1850,14 +1501,12 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
         {label}
       </button>
     );
-    // Nothing is locked (R3.4): writing first is the point, but a teacher can look first.
-    if (k === 'clo' && !st.shown.clo) return btn(st.clo.trim() ? 'Compare with a strong sentence' : 'Show a strong sentence', () => toggle('shown', 'clo'));
+    // In-step reveal actions are secondary buttons rendered inline; the pinned CTA is always the step transition.
     if (k === 'cool' && !st.shown.cool) return btn(st.cool.trim() || filled('cool') ? 'Check my answer' : 'Show IM’s answer', () => toggle('shown', 'cool'));
     if (k === 'rehearse' && plan.rehearsal && deck.length) {
       const i = deckIndex();
       const c = deck[i];
       const r = Array.from({ length: roundsOf(c) }, (_, x) => x).find((x) => !roundDone(c, x));
-      if (i === 0 && !st.predict.done) return btn('Save my predictions', () => update((x) => ({ predict: { ...x.predict, done: 'submitted' } })));
       if (r !== undefined) return btn(c.kind === 'math' ? 'I solved it' : 'I said it', () => toggle('said', roundKey(c, r)));
       if (i < deck.length - 1)
         return btn('Next card →', () => {
@@ -1937,7 +1586,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
                   <span className={p.num}>{i + 1}</span>
                   <span className={p.label}>{x.name}</span>
                   <span className={p.status}>
-                    {isDone ? '✓' : isCurrent ? '●' : `${minutes(x.key, x.min)} min`}
+                    {isDone ? '✓' : isCurrent ? '●' : `${minutes(x.key, x.min)}m`}
                   </span>
                 </button>
               );
@@ -1978,20 +1627,11 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
   const stepView = () => {
     const i = st.step;
     const x = STEPS[i];
-    // In Rehearse, Back steps through the cards before it leaves the step.
-    const card = x.key === 'rehearse' && plan.rehearsal && deck.length ? deckIndex() : 0;
-    const back = () => {
-      if (card > 0) {
-        update({ ai: card - 1, cardId: deck[card - 1].id });
-        window.scrollTo(0, 0);
-      } else if (i === 0) update({ view: 'home' });
-      else go(i - 1);
-    };
     return (
       <>
         <div className={s.bar}>
-          <button type="button" className={s.backBtn} onClick={back}>
-            {Icon.back} {card > 0 ? `Back to card ${card}` : i === 0 ? 'Back to overview' : `Back to step ${i}`}
+          <button type="button" className={s.backBtn} onClick={() => (i === 0 ? update({ view: 'home' }) : go(i - 1))}>
+            {Icon.back} {i === 0 ? `${im.code} Planning overview` : `Step ${i}`}
           </button>
           <span />
           <button type="button" className={s.iconbtn} aria-label="Home" onClick={() => update({ view: 'home' })}>
@@ -2001,7 +1641,6 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
         <main className={s.main}>
           <header className={s.stephead}>
             <span className={s.eyebrow}>Step {i + 1} · About {minutes(x.key, x.min)} min</span>
-            <SecTag sec={sectionOfStep(x.key)} />
             <h2>{x.name}</h2>
           </header>
           {STEP_VIEWS[i]()}
@@ -2029,13 +1668,13 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
           </span>
           <span className={s.eyebrow}>Language objective</span>
           <p className={s.nowSay} style={{ fontSize: 19 }}>
-            <BoardLine text={plan.clo.board.content} />
+            {plan.clo.board.content}
             <br />
-            <BoardLine text={plan.clo.board.language} />
+            {plan.clo.board.language}
           </p>
         </section>
         <div className={s.mv}>
-          <span className={cx(s.lab, p.secLab, p.sec_launch)}>Launch · Three Reads</span>
+          <span className={s.lab}>Launch · Three Reads</span>
           {plan.crux.threeReads.map((r, i) => (
             <span key={i} className={s.mvDo}>
               {i + 1}. <MathText>{q(r.say)}</MathText>
@@ -2055,7 +1694,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
           ) : null;
         })()}
         <div className={s.mv}>
-          <span className={cx(s.lab, p.secLab, p.sec_work)}>Release · Work time</span>
+          <span className={s.lab}>Release</span>
           <span className={s.mvDo}>
             <MathText>{q(plan.crux.release.say)}</MathText>
           </span>
@@ -2065,7 +1704,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
         </div>
         <Frames />
         <div className={s.mv}>
-          <span className={cx(s.lab, p.secLab, p.sec_activitySynthesis)}>Activity synthesis · {routineTitle(plan.crux.synthesis.routine)}</span>
+          <span className={s.lab}>Synthesis · {routineTitle(plan.crux.synthesis.routine)}</span>
           {/* What the teacher rehearsed on the synthesis card, when there is one. */}
           <span className={s.mvDo}>
             <MathText>{q(plan.crux.synthesis.prompt)}</MathText>
@@ -2135,16 +1774,14 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
   );
 
   return (
-    <ImagesCtx.Provider value={lesson.images ?? {}}>
     <Ctx.Provider value={{ st, toggle, setSheet, premo, plan, levels }}>
     <div className={cx(s.app, p.root)}>
-      {printRecord()}
       {st.view === 'home' && home}
       {st.view === 'step' && stepView()}
       {st.view === 'incl' && inClass}
       {sheetAct && (
         <Sheet onClose={() => setSheet(null)}>
-          <SheetTop eyebrow={`Activity ${sheetAct.id} · ${sheetAct.minutes} min`} onClose={() => setSheet(null)} />
+          <SheetTop eyebrow={`Lesson ${sheetAct.id} · ${sheetAct.minutes} min`} onClose={() => setSheet(null)} />
           <U3ActivityNotes a={sheetAct} heading={sheetAct.title} />
         </Sheet>
       )}
@@ -2154,11 +1791,17 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
           <U3RoutineNotes r={sheetRoutine} />
         </Sheet>
       )}
+      {sheet === 'crux-task' && crux && (
+        <Sheet onClose={() => setSheet(null)}>
+          <SheetTop eyebrow={`${crux.id} · ${crux.title}`} onClose={() => setSheet(null)} />
+          <IMLines lines={crux.task.filter((l) => !/^\[image:|Attribution:/.test(l))} />
+        </Sheet>
+      )}
       {sheet === 'wida' && (
         <Sheet onClose={() => setSheet(null)}>
-          <SheetTop eyebrow="Your class’s WIDA levels" onClose={() => setSheet(null)} />
+          <SheetTop eyebrow="Class ELD profile" onClose={() => setSheet(null)} />
           <p className={cx(s.muted, s.small, p.sheetBody)}>
-            Pick the WIDA levels of the multilingual learners in this class. Supports are written for Levels 1–2, 3–4 and 5–6. Within each pair, the higher level gets less help and a stretch.
+            The WIDA levels of the multilingual learners in this class. Supports are written for Levels 1–2, 3–4 and 5–6; at Levels 2, 4 and 6 the frame is held back and students take one extra step.
           </p>
           <div className={s.chips}>
             {LEVELS.map((l) => (
@@ -2173,16 +1816,13 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
               </button>
             ))}
           </div>
-          <button type="button" className={s.btn} onClick={() => setSheet(null)}>
-            Done
-          </button>
         </Sheet>
       )}
       {confirmReset && (
         <Sheet onClose={() => setConfirmReset(false)}>
           <SheetTop eyebrow="Start over" onClose={() => setConfirmReset(false)} />
           <p className={p.confirmMsg}>
-            This clears your answers and progress for this lesson. You can’t undo this.
+            This clears all your answers and step completion for this lesson. You’ll start from scratch.
           </p>
           <div className={p.confirmBtns}>
             <button type="button" className={cx(s.btn, p.confirmCancel)} onClick={() => setConfirmReset(false)}>
@@ -2193,7 +1833,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
               className={cx(s.btn, p.confirmDestructive)}
               onClick={() => { reset(); setConfirmReset(false); }}
             >
-              Yes, start over
+              Yes, clear
             </button>
           </div>
         </Sheet>
@@ -2205,6 +1845,5 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
       )}
     </div>
     </Ctx.Provider>
-    </ImagesCtx.Provider>
   );
 }
