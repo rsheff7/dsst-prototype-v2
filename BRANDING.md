@@ -38,7 +38,7 @@ These descend from the UI direction's Color Theory rule: **an accent must mean s
 
 - **One primary, shared by all tools.** All five tools use **Cerulean** for the *active* tab; inactive tabs are neutral gray. The current five-accent rainbow in `ToolNav.tsx` (`#00876C`, `#854F0B`, `#534AB7`, `#185FA5`, …) is off-brand and decorative — retire it. No unique hue per tab.
 - **Blue Chill** owns all hover / pressed / secondary states. It never competes with Cerulean; it is Cerulean's darker self.
-- **Twine does exactly one thing.** Reserve it for the **crux moment** — the point a lesson builds to (evidence collection). One loud warm beat per screen is the entire point of having a warm color. If you find yourself reaching for Twine for anything else, that something else doesn't deserve an accent.
+- **Twine — use sparingly.** It's the brand's sole warm tone, which is what gives it weight. Aim for one landing spot per screen where it hits hardest; more than that and it stops reading as a highlight and starts reading as noise. Not a hard cap — a taste check. DSST's own web presence is almost entirely blue/grey with no visible Twine usage, so this restraint is *our* design discipline, not a client mandate. When a future district sets their accent values, they are free to deploy it differently.
 - **Per-tool scannability** (if it ever becomes a real need) comes from *content* (math vs. language coding), not from nav chrome.
 
 ---

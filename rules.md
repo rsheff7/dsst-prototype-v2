@@ -17,3 +17,7 @@ This document outlines key UI, layout, and UX rules for AI coding agents working
 - **No Ad-Hoc Utility Styling Loops**: Do NOT write custom inline styles or ad-hoc Tailwind classes for structural elements (e.g., moment cards, padding, margins). This causes code clutter and layout bugs.
 - **Use Global CSS Utilities**: Reuse or define global component utility classes (like `.moment-card` and `.moment-card-content` in `globals.css`) for standard visual containers.
 - **Dynamic Styling Restriction**: Inline `style` properties are reserved strictly for data-driven dynamic attributes (like `style={{ borderLeftColor: frictionColor }}`). All layout, display, width, border width, and border style properties must be defined within CSS class rules.
+
+## 5. Git & Remote Transport Rules
+- **Remote Transport (SSH Only)**: The remote repository `origin` must strictly remain an SSH URL (`git@github.com:rsheff7/dsst-prototype-v2.git`). Never modify remote URLs with `git remote set-url` or attempt to convert SSH to HTTPS.
+- **Strict Post-Execution Verification**: Never assume or report that a remote git operation (push, fetch, merge) succeeded based on intention. Always run `git fetch origin && git status --short --branch` and inspect the command's exit code and output before reporting completion.

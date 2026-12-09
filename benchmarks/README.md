@@ -27,7 +27,7 @@ benchmarks/
    - `DSST_MODEL_PRESET=<preset>` — e.g., `gemini-flash`, `claude-opus` (defaults to `claude-sonnet` if unset)
    - `DSST_RUN_ID=<run-name>` — **always set this**. Tags every telemetry event so you can filter later. Use the same name as your run folder.
    - `DSST_TELEMETRY_ENABLED=true`
-   - `DSST_TELEMETRY_DIR=benchmarks/runs/<run-name>/telemetry.jsonl` (optional, defaults to shared log)
+   - `DSST_TELEMETRY_FILE=benchmarks/runs/<run-name>/telemetry.jsonl` (optional, full file path — directs this run's telemetry into the run folder instead of the shared log)
 
 2. Upload a test PDF from `fixtures/` to the app
 
