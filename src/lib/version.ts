@@ -6,7 +6,7 @@
  * the build number within that week. Bump the week each time you ship
  * (e.g. 2026.49 -> 2026.50); the trailing build increments within a week.
  */
-export const BUILD = '2026.49.1';
+export const BUILD = '2026.50.1';
 
 /** Human date for the CC BY credit line: "Version: Dec 9, 2026". */
 export const RELEASE_LABEL = 'Dec 9, 2026';
