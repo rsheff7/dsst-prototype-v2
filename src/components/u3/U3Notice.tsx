@@ -2,13 +2,9 @@ import s from './u3.module.css';
 
 import { RELEASE_LABEL, VERSION_FULL } from '@/lib/version';
 
-// The live site (production) shows its version and date; previews also say they're a draft.
-const PREVIEW = process.env.NEXT_PUBLIC_VERCEL_ENV !== 'production';
-
 export function PilotBanner() {
   return (
     <div className={s.pilot}>
-      {PREVIEW ? 'Pilot draft · ' : ''}
       {VERSION_FULL}
     </div>
   );

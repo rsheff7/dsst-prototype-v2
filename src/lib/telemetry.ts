@@ -1,5 +1,15 @@
-import * as fs from 'fs'
-import * as path from 'path'
+// Lazy-import Node builtins so the module is safe to import from client
+// bundles. They only load when telemetry actually writes on the server.
+let _fs: typeof import('fs') | null = null
+let _path: typeof import('path') | null = null
+
+function nodeFs(): { fs: NonNullable<typeof _fs>; path: NonNullable<typeof _path> } {
+  if (!_fs || !_path) {
+    _fs = require('fs') as NonNullable<typeof _fs>
+    _path = require('path') as NonNullable<typeof _path>
+  }
+  return { fs: _fs, path: _path }
+}
 
 // Telemetry event schema - all events must conform to this structure
 export interface TelemetryEvent {
@@ -25,9 +35,11 @@ class TelemetryLogger {
     // Otherwise fall back to the default global log at ~/Library/Logs/DSST/dsst_structured.jsonl
     const customFile = process.env.DSST_TELEMETRY_FILE
     if (customFile) {
+      const { path } = nodeFs()
       this.logFile = customFile.startsWith('/') ? customFile : path.join(process.cwd(), customFile)
       this.logDir = path.dirname(this.logFile)
     } else {
+      const { path } = nodeFs()
       this.logDir = path.join(process.env.HOME || '', 'Library', 'Logs', 'DSST')
       this.logFile = path.join(this.logDir, 'dsst_structured.jsonl')
     }
@@ -42,6 +54,7 @@ class TelemetryLogger {
     // against read-only filesystems (e.g. Vercel serverless functions).
     if (this.enabled) {
       try {
+        const { fs } = nodeFs()
         if (!fs.existsSync(this.logDir)) {
           fs.mkdirSync(this.logDir, { recursive: true })
         }
@@ -82,9 +95,8 @@ class TelemetryLogger {
   setRunConfig(config: Record<string, unknown> | null): void {
     this.currentConfig = config
   }
-
-  // Rotate log file if it exceeds max size
-  private rotateIfNeeded(): void {
+private rotateIfNeeded(): void {
+    const { fs } = nodeFs()
     if (!fs.existsSync(this.logFile)) return
 
     const stats = fs.statSync(this.logFile)
@@ -116,6 +128,7 @@ class TelemetryLogger {
           ...(this.currentRunId ? { run_id: this.currentRunId } : {}),
         }
       }
+      const { fs } = nodeFs()
       const line = JSON.stringify(enriched) + '\n'
       fs.appendFileSync(this.logFile, line, 'utf8')
     } catch (error) {
@@ -222,5 +235,13 @@ class TelemetryLogger {
   }
 }
 
-// Export singleton instance for use throughout the app
-export const telemetry = TelemetryLogger.getInstance()
+// Lazy singleton — avoids running Node-only code (path.join) at module load,
+// which breaks during client-side prerendering when webpack resolves this file.
+let _instance: TelemetryLogger | null = null
+export const telemetry: TelemetryLogger = new Proxy({} as TelemetryLogger, {
+  get(_target, prop) {
+    if (!_instance) _instance = TelemetryLogger.getInstance()
+    const val = Reflect.get(_instance, prop)
+    return typeof val === 'function' ? val.bind(_instance) : val
+  }
+})

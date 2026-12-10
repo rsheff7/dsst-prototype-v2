@@ -13,7 +13,8 @@
     "check:u3": "node scripts/u3-check.mjs && node --test --experimental-strip-types src/lib/u3/marks.test.ts",
     "check": "npm run check:eld && npm run check:mlr && npm run check:prep && npm run check:u3",
     "variance": "node benchmarks/variance/harness.mjs",
-    "pregenerate": "node scripts/pregenerate.mjs"
+    "pregenerate": "node scripts/pregenerate.mjs",
+    "release": "node scripts/release.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.97.1",

@@ -40,9 +40,28 @@ Changing either requires a server restart locally or a redeploy on Vercel. There
 
 The system prompt is always the frozen `PRODUCTION_SYSTEM_PROMPT` constant (Robert Voice profile). Profile selection happens at freeze time when regenerating `production-prompt.ts`. See `src/lib/prompts/profiles.ts` for available profiles and `ARCHITECTURE.md` § Prompt Architecture for details on how the five slots compose.
 
+## Releasing
+
+Versioning follows the Tesla firmware format: `year.week.build` (e.g. `2026.49.2`). The week is the ISO-8601 week number; the build counter increments within the same week and resets to 1 when the week changes.
+
+```bash
+npm run release
+```
+
+The script (`scripts/release.mjs`) performs the following steps:
+
+1. Verifies the working tree is clean (refuses to run otherwise).
+2. Computes the next version from the current date.
+3. Writes the new values to `src/lib/version.ts`.
+4. Runs `next build`.
+5. If the build fails, reverts `version.ts` and exits without committing.
+6. Commits, tags (`v{version}`), and pushes to `origin`.
+
+Commit your feature work before running the release script — it only touches `version.ts`.
+
 ## Telemetry
 
-Structured logging for the PDF inference pipeline. Disabled by default.
+Structured logging for the PDF inference pipeline. Disabled by default. Dev-time tool; writes to a local file.
 
 **Enable:** Set `DSST_TELEMETRY_ENABLED=true` in `.env.local` and restart the dev server.
 

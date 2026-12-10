@@ -84,7 +84,7 @@ const STEPS = [
   { key: 'goal', name: 'Understand the end goal', short: 'Goal', min: 4, blurb: 'What will students be able to do by the end? This shapes every other decision.' },
   { key: 'clo', name: 'The language objective', short: 'Language', min: 5, blurb: 'Pin the language your students need to talk about the math. The content goal says what they’re doing; the language goal says how they’ll say it.' },
   { key: 'cool', name: 'Do the cool-down', short: 'Cool-down', min: 5, blurb: 'Students close the lesson by stating one key idea in the new language. Write the prompt they’ll respond to in the final minutes.' },
-  { key: 'choose', name: 'Choose activities', short: 'Choose', min: 1, blurb: 'Pick the activities that build toward the goal. The crux is the one you’ll rehearse hardest.' },
+  { key: 'choose', name: 'Choose activities', short: 'Choose', min: 1, blurb: 'Pick the activities that build toward the goal. The crux is where the lesson lives or dies — you’ll rehearse it most.' },
   { key: 'rehearse', name: 'Rehearse', short: 'Rehearse', min: 10, blurb: 'Work through each activity as if you were the student. Note where confusion might arise.' },
   { key: 'synth', name: 'Lesson synthesis', short: 'Synthesis', min: 3, blurb: 'Step back. Does the whole lesson flow? Adjust the shape if needed.' },
   { key: 'carry', name: 'Carry it', short: 'Carry', min: 2, blurb: 'What carries forward into the next lesson? Name it so tomorrow has a thread.' },
@@ -472,10 +472,7 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
           </p>
         </section>
       )}
-      <label htmlFor="plan-cool" className={s.lab}>
-        Your answer, as a strong student
-      </label>
-      <textarea id="plan-cool" value={st.cool} placeholder="Your reasoning…" onChange={(e) => update({ cool: e.target.value })} />
+<textarea id="plan-cool" value={st.cool} placeholder="Type your reasoning as a strong student might…" onChange={(e) => update({ cool: e.target.value })} />
       <button type="button" className={p.actLink} onClick={() => toggle('shown', 'cool')}>
         {st.shown.cool ? 'Hide IM’s answer' : (st.cool.trim() || filled('cool') ? 'Check my answer' : 'Show IM’s answer')}
       </button>
@@ -503,38 +500,28 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
         const isCrux = a.id === cruxId;
         const on = isCrux || st.extra.includes(a.id);
         return (
-          <button
-            key={a.id}
-            type="button"
-            className={cx(s.toggle)}
-            aria-pressed={on}
-            aria-disabled={isCrux || undefined}
-            onClick={() => !isCrux && update((x) => ({ extra: x.extra.includes(a.id) ? x.extra.filter((y) => y !== a.id) : [...x.extra, a.id] }))}
-          >
+          <Check key={a.id} on={on} onClick={() => !isCrux && update((x) => ({ extra: x.extra.includes(a.id) ? x.extra.filter((y) => y !== a.id) : [...x.extra, a.id] }))}>
             <span className={s.stack} style={{ gap: 2 }}>
-              <b>
-                {a.id} · {a.title}
-              </b>
-              <span className={cx(s.muted, s.small)}>
-                {isCrux && a.slot === 'optional' ? 'Optional in IM (the whole lesson is)' : SLOT[a.slot]} · {a.minutes} min in class
-                {plan.rehearsal && (() => {
-                  const cs = plan.rehearsal.filter((c) => c.activityId === a.id);
-                  const mv = cs.filter(isMove).length;
-                  // What adding it changes, so the per-activity minutes add up to the total.
-                  const base = plan.rehearsal.filter((c) => chosen.includes(c.activityId) && c.activityId !== a.id);
-                  const add = rehearseMinutes([...base, ...cs], nBands) - rehearseMinutes(base, nBands);
-                  return ` · ${isCrux ? '' : '+'}${mv} ${mv === 1 ? 'move' : 'moves'}, ${isCrux ? '' : '+'}${isCrux ? rehearseMinutes(cs, nBands) : add} min to rehearse`;
-                })()}
-                {isCrux && (
-                  <>
-                    {' · '}
-                    <span className={p.required}>Crux · required</span>
-                  </>
-                )}
+              <span className={s.row} style={{ gap: 8 }}>
+                <b>{a.id} · {a.title}</b>
+                <span className={cx(s.pill, isCrux && s.pillCrux)}>{isCrux ? 'Crux' : SLOT[a.slot]}</span>
+                {isCrux && <span className={cx(s.pill, s.pillReq)}>Required</span>}
+                <span className={cx(s.muted, s.small)} style={{ marginLeft: 'auto' }}>{a.minutes} min in class</span>
               </span>
+              {plan.rehearsal && (
+                <span className={cx(s.muted, s.small)}>
+                  {(() => {
+                    const cs = plan.rehearsal.filter((c) => c.activityId === a.id);
+                    const mv = cs.filter(isMove).length;
+                    const base = plan.rehearsal.filter((c) => chosen.includes(c.activityId) && c.activityId !== a.id);
+                    const add = rehearseMinutes([...base, ...cs], nBands) - rehearseMinutes(base, nBands);
+                    const rm = isCrux ? rehearseMinutes(cs, nBands) : add;
+                    return `Involves ${mv} ${mv === 1 ? 'move' : 'moves'} and ${rm} ${rm === 1 ? 'minute' : 'minutes'} of rehearsal`;
+                  })()}
+                </span>
+              )}
             </span>
-            <span className={s.sw} aria-hidden="true" />
-          </button>
+          </Check>
         );
       })}
       <p className={cx(s.muted, s.small)}>
@@ -558,16 +545,14 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
 
   const cutsList = () =>
     plan.cuts.length > 0 && (
-      <details className={s.acc}>
-        <summary>
-          <b>If you run short</b>
-          <span className={cx(s.muted, s.small)}>What can go, and what each cut protects</span>
-        </summary>
-        <div className={s.accIn}>
+      <details className={s.more}>
+        <summary>If you run short</summary>
+        <div className={cx(s.stack, s.small)}>
+          <p className={cx(s.muted, s.small)}>Listed in cut priority — first goes first if time runs out.</p>
           <ul className={s.clean}>
             {plan.cuts.map((c, i) => (
               <li key={i}>
-                <b>{c.activityId} ·</b> <MathText>{c.note}</MathText>
+                <b>{c.activityId}</b> — <MathText>{c.note}</MathText>
               </li>
             ))}
           </ul>

@@ -1,10 +1,15 @@
 /**
- * The version DSST sees in the app's top bar and footer, so feedback ties to a build
- * (weekly release protocol, 2026-11-15). Bump all three with each release.
+ * Build label shown in the app's top bar and footer, so teacher feedback ties
+ * to a specific build (weekly release protocol, 2026-11-15).
+ *
+ * Named in Tesla firmware style: year.week.build — calendar year, ISO week, and
+ * the build number within that week. Bump the week each time you ship
+ * (e.g. 2026.49 -> 2026.50); the trailing build increments within a week.
  */
-export const APP_VERSION = 'v1.2.0';
-export const RELEASE_DATE = 'Dec 4';
-/** The footer and printed record: "Version: Dec 4, 2026". */
-export const RELEASE_LABEL = 'Dec 4, 2026';
-/** Top bar and printed record: "v1.2.0 · Dec 4, 2026". */
-export const VERSION_FULL = `${APP_VERSION} · ${RELEASE_LABEL}`;
+export const BUILD = '2026.49.1';
+
+/** Human date for the CC BY credit line: "Version: Dec 9, 2026". */
+export const RELEASE_LABEL = 'Dec 9, 2026';
+
+/** Top bar and printed record: "Version 2026.49.1". */
+export const VERSION_FULL = `Version ${BUILD}`;

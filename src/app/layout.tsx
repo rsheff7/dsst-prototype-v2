@@ -2,12 +2,9 @@ import type { Metadata } from 'next';
 import { DM_Sans, DM_Serif_Display } from 'next/font/google';
 import './globals.css';
 import { LessonProvider } from '@/lib/lessonContext';
-import { telemetry } from '@/lib/telemetry';
-
-// Log app startup when telemetry is enabled
-if (process.env.DSST_TELEMETRY_ENABLED === 'true') {
-  telemetry.logDebug('app_startup', { version: '2.4' });
-}
+// Telemetry startup logging is deferred to the API route that actually runs
+// the pipeline. Logging here would trigger Node-only code during client
+// prerendering and break the build.
 
 const dmSans = DM_Sans({
   variable: '--font-dm-sans',

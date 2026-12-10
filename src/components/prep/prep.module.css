@@ -99,6 +99,7 @@
 .flat { background: var(--sunk); border-radius: var(--r); padding: 14px 16px; }
 .pill { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; letter-spacing: 0.02em; padding: 3px 9px; border-radius: 999px; background: var(--sunk); color: var(--muted); white-space: normal; }
 .pillCrux { background: var(--crux-soft); color: var(--crux); }
+.pillReq { border: 1px solid var(--line); background: var(--surface); color: var(--muted); }
 .pillOk { background: var(--done-soft); color: var(--done); }
 .pillFlag { background: var(--flag-soft); color: var(--flag); }
 .pillAct { background: var(--act-soft); color: var(--act-ink); }
@@ -202,10 +203,13 @@
 .rigor { border: 2px solid var(--crux); border-radius: var(--r); padding: 14px 16px; background: var(--crux-soft); }
 .rigor .eyebrow { color: var(--crux); }
 .toggle { display: grid; grid-template-columns: 1fr 50px; gap: 12px; align-items: center; text-align: left; border: 1px solid var(--line); background: var(--surface); border-radius: 12px; padding: 12px 14px; font-size: 15px; width: 100%; }
-.sw { width: 46px; height: 28px; border-radius: 999px; background: var(--line); position: relative; transition: background 0.15s; }
-.sw::after { content: ''; position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; background: var(--surface); transition: left 0.15s; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2); }
-.toggle[aria-pressed='true'] .sw { background: var(--act); }
+/* Track + knob use global tokens directly (not the .app-scoped --line/--surface/--act), so the switch renders identically whether or not it sits inside a .app wrapper — e.g. Step 4 of the plan flow. */
+.sw { width: 46px; height: 28px; border-radius: 999px; background: var(--color-line-subtle); border: 1px solid var(--color-line); position: relative; transition: background 0.15s, border-color 0.15s; }
+.sw::after { content: ''; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: var(--color-card); transition: left 0.15s; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2); }
+.toggle[aria-pressed='true'] .sw { background: var(--color-accent); border-color: var(--color-accent); }
 .toggle[aria-pressed='true'] .sw::after { left: 21px; }
+/* Locked (required) row: no switch — the "Crux · required" label carries its state. Collapse the reserved switch column so the text spans full width. */
+.toggle[data-locked] { grid-template-columns: 1fr; }
 .locked { display: grid; gap: 8px; list-style: none; margin: 0; padding: 0; }
 .locked li { display: grid; grid-template-columns: 20px 1fr; gap: 10px; font-size: 15px; align-items: start; }
 .locked svg { width: 16px; height: 16px; stroke: var(--crux); fill: none; stroke-width: 2.2; margin-top: 3px; }
