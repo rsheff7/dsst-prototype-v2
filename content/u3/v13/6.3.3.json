@@ -149,10 +149,14 @@
         },
         {
           "error": "Station 2: measuring from the ruler’s end, not zero, or letting the ruler veer (IM).",
-          "bpq": "Before you measure: which unit will take more?"
+          "bpq": "Where is zero on your ruler? Start there."
         },
         {
-          "error": "Station 4: not switching the scale’s unit, or saying weight and mass can’t be compared (IM).",
+          "error": "Station 4: not switching the scale’s unit to the one the question asks for (IM).",
+          "bpq": "Which unit does the question ask for? Is the scale showing it?"
+        },
+        {
+          "error": "Station 4: saying weight and mass can’t be compared (IM).",
           "bpq": "Which unit is smaller? Which took more?"
         },
         {
@@ -188,8 +192,9 @@
       },
       "responses": [
         "Ask: “The question asks for cubes. How many cubes in one rod?” Have the student count again: 25 rods of 10 cubes is 250 cubic centimeters.",
-        "Show the group how to start at zero and measure along the edge (IM). Ask: “Before you measure: which unit will take more?” Then have them check their counts against that.",
-        "Show how to switch the scale’s unit for each object. If a student says weight and mass can’t be compared, say we mean weight on Earth’s surface (IM). Then ask: “Which unit is smaller? Which took more?”",
+        "Show the group how to start at zero and measure along the edge (IM). Ask: “Where is zero on your ruler? Start there.” Then have them check their counts against what they expected.",
+        "Show how to switch the scale’s unit for each object (IM). Then ask: “Which unit does the question ask for? Is the scale showing it?”",
+        "Say that here we mean weight on Earth’s surface (IM). Then ask: “Which unit is smaller? Which took more?”",
         "Ask: “Is your teaspoon level with the top?” Repeat the straightedge demonstration (IM), then have the group refill and recount.",
         "Ask: “Which unit is bigger? What does that tell you about the numbers?” If they stall: “In your table, how many milliliters did 4 teaspoons fill?” Let the group see 15 teaspoons is about 75 milliliters."
       ]

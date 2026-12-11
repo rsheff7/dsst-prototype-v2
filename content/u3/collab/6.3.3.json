@@ -8,7 +8,8 @@
   "3.2 pair 3 (heaped teaspoons) = m4, no pattern.",
   "3.2: Prep has no language pair, so m7 and pat7 (\"Feet is more\") and pat4 (\"20 is more than 6\") are under More.",
   "3.2 strategy 1 (the unit that took more is smaller) = pat5. pat6 (about 3 times as many feet) matches no strategy, so it is under More.",
-  "3.1 m2 and 3.2 m3, m6 and m10 are teacher moves and routine moments, so they are under More."
+  "3.1 m2 and 3.2 m3, m6 and m10 are teacher moves and routine moments, so they are under More.",
+  "2026-12-11 DRAFT (Elena, persona review of the match files): Prep’s Station 4 misconception is now two: pair 2 (not switching the scale’s unit) has no Premo moment; pair 3 (weight and mass) keeps m9. Later pairs moved down one."
  ],
  "activities": {
   "3.1": {
@@ -16,13 +17,22 @@
     {
      "pair": 0,
      "moment": "m1",
-     "pattern": 0
+     "pattern": 0,
+     "text": {
+      "pair": "More of the longer rods, because “more” ",
+      "moment": "A student says: “More blue rods. They’re",
+      "pattern": "“More blue rods. They’re bigger.”"
+     }
     }
    ],
    "strategies": [
     {
      "strategy": 0,
-     "pattern": 1
+     "pattern": 1,
+     "text": {
+      "strategy": "Picture it: the green rods are shorter, ",
+      "pattern": "“More green. They’re shorter, so you nee"
+     }
     }
    ],
    "more": {
@@ -37,33 +47,66 @@
     {
      "pair": 0,
      "moment": "m8",
-     "pattern": 2
+     "pattern": 2,
+     "text": {
+      "pair": "Station 1: counting the 10-cube rods ins",
+      "moment": "At Station 1, a group writes 25 cubic ce",
+      "pattern": "25 cubic centimeters for the box."
+     }
     },
     {
      "pair": 1,
      "moment": null,
-     "pattern": null
+     "pattern": null,
+     "text": {
+      "pair": "Station 2: measuring from the ruler’s en"
+     }
     },
     {
      "pair": 2,
-     "moment": "m9",
-     "pattern": null
+     "moment": null,
+     "pattern": null,
+     "text": {
+      "pair": "Station 4: not switching the scale’s uni"
+     }
     },
     {
      "pair": 3,
-     "moment": "m4",
-     "pattern": null
+     "moment": "m9",
+     "pattern": null,
+     "text": {
+      "pair": "Station 4: saying weight and mass can’t ",
+      "moment": "At Station 4, a student says you can’t c"
+     }
     },
     {
      "pair": 4,
+     "moment": "m4",
+     "pattern": null,
+     "text": {
+      "pair": "Station 5: heaped or half-full teaspoons",
+      "moment": "At Station 5, a group’s table reads 20 m"
+     }
+    },
+    {
+     "pair": 5,
      "moment": "m5",
-     "pattern": 3
+     "pattern": 3,
+     "text": {
+      "pair": "15 teaspoons → 3 milliliters: dividing b",
+      "moment": "For 15 teaspoons of salt, a group writes",
+      "pattern": "“3 milliliters” for 15 teaspoons."
+     }
     }
    ],
    "strategies": [
     {
      "strategy": 1,
-     "pattern": 5
+     "pattern": 5,
+     "text": {
+      "strategy": "Reason from the counts: the unit that to",
+      "pattern": "“More feet, because feet are smaller tha"
+     }
     }
    ],
    "more": {

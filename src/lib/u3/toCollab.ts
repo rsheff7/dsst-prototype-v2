@@ -236,7 +236,9 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
         const also = (hit?.also ?? []).map((n) => premo.patterns[n]).filter(Boolean).map((x) => t(`Also: “${x.says.replace(/^“|”$/g, '')}” ${x.why} ${x.shows}`));
         return {
           label: t(p.error),
-          type: pat ? PATTERN_TYPE[pat.type] : lang ? 'language-math' : 'misconception',
+          // Prep lists it as a misconception: never label it on track, even when the matched
+          // pattern is a correct but slow approach (e.g. drawing every tick mark).
+          type: pat ? (pat.type === 'build' || pat.type === 'stretch' ? 'partial' : PATTERN_TYPE[pat.type]) : lang ? 'language-math' : 'misconception',
           frequency: undefined as unknown as ThinkingPattern['frequency'],
           description: [pat ? why(pat) : t(mom?.means), ...also].filter(Boolean).join(' '),
           move: t(p.bpq),
@@ -248,7 +250,9 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
         const pat = patternOf(mt?.strategies.find((x) => x.strategy === i)?.pattern ?? null);
         return {
           label: t(s),
-          type: pat ? PATTERN_TYPE[pat.type] : 'on-track',
+          // Prep lists it as a strategy: on track, or an extension for a stretch pattern. An
+          // "almost" pattern beside it (IM's "less efficient" strategy) doesn't make it partial.
+          type: pat?.type === 'stretch' ? 'extension' : 'on-track',
           frequency: undefined as unknown as ThinkingPattern['frequency'],
           description: why(pat),
           move: '',
@@ -284,7 +288,7 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
       const mom = momentOf(hit?.moment ?? null);
       const lang = isLanguage(p.error) || pat?.type === 'language' || mom?.kind === 'language';
       return {
-        scenario_type: pat ? SCENARIO_OF_PATTERN[pat.type] : 'common-error',
+        scenario_type: pat ? (pat.type === 'build' || pat.type === 'stretch' ? 'partial-understanding' : SCENARIO_OF_PATTERN[pat.type]) : 'common-error',
         label: t(p.error),
         interpretation: t(mom?.means),
         is_mll: lang,

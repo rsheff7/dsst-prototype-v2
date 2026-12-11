@@ -8,7 +8,8 @@
   "1.2 pair 2 (dividing 24,348 by 1.2) has no moment or pattern.",
   "1.2 pat3 (5/6 window per minute, then stuck) is the same approach as strategy 2, but it is an 'almost' pattern, so it is under More, not matched to the strategy. Robert: match it to strategy 2 if you prefer.",
   "1.2 strategy 0 (minutes per window first) has no build pattern. Strategy 3 (about 20 days) = pat5.",
-  "1.3 pair 1 (final 15 minutes read as 15 hours or the first 15 minutes) = m11. m11 is a student asking what the phrase means, not a wrong reading, but its meaning names both switches (hours to minutes, start to end). Check this one."
+  "1.3 pair 1 (final 15 minutes read as 15 hours or the first 15 minutes) = m11. m11 is a student asking what the phrase means, not a wrong reading, but its meaning names both switches (hours to minutes, start to end). Check this one.",
+  "2026-12-11 DRAFT (Elena, persona review of the match files): 1.2 strategy 2 now linked to pattern 3: the same approach, and its “shows” line matches IM."
  ],
  "activities": {
   "1.1": {
@@ -16,18 +17,28 @@
     {
      "pair": 0,
      "moment": null,
-     "pattern": null
+     "pattern": null,
+     "text": {
+      "pair": "Picking a tiny unit, like inches, for so"
+     }
     },
     {
      "pair": 1,
      "moment": null,
-     "pattern": null
+     "pattern": null,
+     "text": {
+      "pair": "Thinking an estimate must be exact, so r"
+     }
     }
    ],
    "strategies": [
     {
      "strategy": 0,
-     "pattern": 0
+     "pattern": 0,
+     "text": {
+      "strategy": "Use the Statue of Liberty: about 300 fee",
+      "pattern": "“The Statue of Liberty is about 300 feet"
+     }
     }
    ],
    "more": {
@@ -42,32 +53,65 @@
     {
      "pair": 0,
      "moment": "m3",
-     "pattern": 1
+     "pattern": 1,
+     "text": {
+      "pair": "Stuck because 15 does not divide evenly ",
+      "moment": "A student writes 18 ÷ 15, then crosses i",
+      "pattern": "“15 doesn’t go into 18.”"
+     }
     },
     {
      "pair": 1,
      "moment": null,
-     "pattern": 4
+     "pattern": 4,
+     "text": {
+      "pair": "\\(\\frac{5}{6}\\) minutes per window inste",
+      "pattern": "“\\(\\frac{5}{6}\\) minutes per window,” so"
+     }
     },
     {
      "pair": 2,
      "moment": null,
-     "pattern": null
+     "pattern": null,
+     "text": {
+      "pair": "Dividing 24,348 by 1.2 instead of multip"
+     }
     },
     {
      "pair": 3,
      "moment": "m7",
-     "pattern": 6
+     "pattern": 6,
+     "text": {
+      "pair": "Language: “It’s 1.2,” with no units and ",
+      "moment": "A student points at 1.2 on their page: “",
+      "pattern": "“It’s 1.2. Then I times it.”"
+     }
     }
    ],
    "strategies": [
     {
      "strategy": 1,
-     "pattern": 2
+     "pattern": 2,
+     "text": {
+      "strategy": "Scale a table first (IM’s sample): 15 | ",
+      "pattern": "A table: 15 | 18, 15,000 | 18,000, 1 | 1"
+     }
+    },
+    {
+     "strategy": 2,
+     "pattern": 3,
+     "text": {
+      "strategy": "Windows per minute: 15 ÷ 18 = \\(\\frac{5}",
+      "pattern": "“\\(\\frac{5}{6}\\) of a window per minute."
+     }
     },
     {
      "strategy": 3,
-     "pattern": 5
+     "pattern": 5,
+     "text": {
+      "strategy": "Make sense of it: 29,217.6 minutes is ab",
+      "pattern": "“29,217.6 minutes is about 20 days, and "
+     }
     }
    ],
    "more": {
@@ -77,9 +121,7 @@
      "m8",
      "m9"
     ],
-    "patterns": [
-     3
-    ]
+    "patterns": []
    }
   },
   "1.3": {
@@ -87,12 +129,21 @@
     {
      "pair": 0,
      "moment": "m10",
-     "pattern": 7
+     "pattern": 7,
+     "text": {
+      "pair": "“34 r 2 meters” or “34.2 meters” for the",
+      "moment": "For the final 15 minutes, a student writ",
+      "pattern": "“34 r 2 meters” for the final 15 minutes"
+     }
     },
     {
      "pair": 1,
      "moment": "m11",
-     "pattern": null
+     "pattern": null,
+     "text": {
+      "pair": "Reading “final 15 minutes” as 15 hours.",
+      "moment": "A student stares at the third question: "
+     }
     }
    ],
    "strategies": [],

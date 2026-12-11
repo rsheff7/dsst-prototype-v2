@@ -7,7 +7,8 @@
   "2.3 pair 2 (weight and mass in separate piles) has no moment or pattern.",
   "2.3 m9 and pat6 (a liter is about a quart) match no pair or strategy, so they are under More.",
   "2.3 pat8 (a kilogram is about 2 pounds, through the objects) is close to strategy 2 (a kilogram is more than a pound) but goes further, so it is under More. Robert: match it to strategy 2 if you prefer.",
-  "2.3 m5, m7 and m8 are about running Take Turns and Clarify, Critique, Correct, so they are under More."
+  "2.3 m5, m7 and m8 are about running Take Turns and Clarify, Critique, Correct, so they are under More.",
+  "2026-12-11 DRAFT (Elena, persona review of the match files): 2.3 strategy 2 now linked to pattern 8: the same approach, and its “shows” line matches IM."
  ],
  "activities": {
   "2.1": {
@@ -15,18 +16,30 @@
     {
      "pair": 0,
      "moment": "m1",
-     "pattern": 1
+     "pattern": 1,
+     "text": {
+      "pair": "Giving a length, like “2 centimeters,” f",
+      "moment": "A student writes “2 centimeters” for the",
+      "pattern": "“2 centimeters.”"
+     }
     },
     {
      "pair": 1,
      "moment": null,
-     "pattern": null
+     "pattern": null,
+     "text": {
+      "pair": "Picking a much bigger unit, like a cup, "
+     }
     }
    ],
    "strategies": [
     {
      "strategy": 0,
-     "pattern": 0
+     "pattern": 0,
+     "text": {
+      "strategy": "Compare with a spoon: about 3 teaspoons,",
+      "pattern": "“About 3 teaspoons, so about 15 millilit"
+     }
     }
    ],
    "more": {
@@ -39,18 +52,30 @@
     {
      "pair": 0,
      "moment": "m2",
-     "pattern": 2
+     "pattern": 2,
+     "text": {
+      "pair": "“A meter is basically a yard” (IM: fine ",
+      "moment": "In the class discussion, a student says:",
+      "pattern": "“A meter is basically a yard.”"
+     }
     },
     {
      "pair": 1,
      "moment": null,
-     "pattern": null
+     "pattern": null,
+     "text": {
+      "pair": "Mixing up an inch and a centimeter."
+     }
     }
    ],
    "strategies": [
     {
      "strategy": 0,
-     "pattern": 3
+     "pattern": 3,
+     "text": {
+      "strategy": "Use a body benchmark: an inch is about a",
+      "pattern": "“An inch is like my thumb.”"
+     }
     }
    ],
    "more": {
@@ -63,25 +88,52 @@
     {
      "pair": 0,
      "moment": "m3",
-     "pattern": 4
+     "pattern": 4,
+     "text": {
+      "pair": "Sorting into customary and metric piles ",
+      "moment": "At the pause, a group shows two piles: “",
+      "pattern": "Two piles: customary units and metric un"
+     }
     },
     {
      "pair": 1,
      "moment": "m4",
-     "pattern": 5
+     "pattern": 5,
+     "text": {
+      "pair": "Putting pound objects, like the loaf of ",
+      "moment": "A group puts the loaf of bread, the jar ",
+      "pattern": "Loaf of bread, jar of peanut butter and "
+     }
     },
     {
      "pair": 2,
      "moment": null,
-     "pattern": null
+     "pattern": null,
+     "text": {
+      "pair": "Keeping weight and mass in separate pile"
+     }
     },
     {
      "pair": 3,
      "moment": "m6",
-     "pattern": 7
+     "pattern": 7,
+     "text": {
+      "pair": "Language: “It’s small. Ounce,” with no c",
+      "moment": "A student places the mouse card under 1 ",
+      "pattern": "“It’s small. Ounce.”"
+     }
     }
    ],
-   "strategies": [],
+   "strategies": [
+    {
+     "strategy": 2,
+     "pattern": 8,
+     "text": {
+      "strategy": "Compare the two close units: a kilogram ",
+      "pattern": "“The textbook is about 2 loaves of bread"
+     }
+    }
+   ],
    "more": {
     "moments": [
      "m5",
@@ -90,8 +142,7 @@
      "m8"
     ],
     "patterns": [
-     6,
-     8
+     6
     ]
    }
   }

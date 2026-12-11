@@ -24,10 +24,10 @@ import m17 from '../../../content/u3/collab/6.3.17.json';
 
 export interface CollabMatchActivity {
   /** Prep's 4B misconception (v13 pair index) → Premo moment id and pattern index (into premo.patterns). */
-  matches: { pair: number; moment: string | null; pattern: number | null; also?: number[] }[];
+  matches: { pair: number; moment: string | null; pattern: number | null; also?: number[]; text?: Record<string, string | string[]> }[];
   // `also`: further patterns that describe the same thinking (shown with it in Thinking).
   /** Prep's 4A strategy (v13 strategy index) → Premo pattern index. */
-  strategies: { strategy: number; pattern: number }[];
+  strategies: { strategy: number; pattern: number; text?: Record<string, string> }[];
   /** In the Premo layer but not in Prep: shown in Collab as "More to watch for". */
   more: { moments: string[]; patterns: number[] };
 }
@@ -35,6 +35,9 @@ export interface CollabMatchActivity {
 export interface CollabMatch {
   code: string;
   status: 'draft' | 'reviewed';
+  /** Who signed it off, and when. Required for 'reviewed'; `npm run check:release` refuses drafts. */
+  reviewedBy?: string;
+  reviewedOn?: string;
   reviewNotes: string[];
   activities: Record<string, CollabMatchActivity>;
 }

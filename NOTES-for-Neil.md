@@ -82,3 +82,7 @@ Two things I left for you, because they need a design call rather than a mapping
 
 1. **Categorical colors built on the old tool hues.** Moves' scenario types (On track, Productive insight, Routine breaking down…), Pathway's ▲ markers and Quick Read's "math" demand still use `--color-pathway`, `--color-moves` and `--color-adapt`. They carry meaning, so they aren't decoration, but they're the retired hues. They belong in the theming pass BRANDING.md describes.
 2. **Surface tiers.** DESIGN.md says a box must be tappable. Collab boxes a lot of read-only content (the "You might see this" and "What this usually means" cards in Moves, Adapt's purpose card, Thinking's pattern cards). Unboxing them is a layout change per tool, not a style swap.
+
+## Release gate for Collab match files (Dec 11, 2026)
+
+Priya recommended that the release refuse Collab match files no person has signed off. `npm run check:release` does that (it runs `npm run check`, then `collab-match-check.mjs --release`). I didn't add it to `scripts/release.mjs`, since that's yours. Today it fails on all 17 files, which are drafts. If you add it, release will stay blocked until Robert's reviewers sign off each lesson (`status: "reviewed"`, `reviewedBy`, `reviewedOn`).

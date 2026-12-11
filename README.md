@@ -42,7 +42,9 @@ It runs four checks:
 - `check:eld`: the language-support resolver.
 - `check:prep`: the Prep model.
 - `check:u3`: every line marked as IM's, checked word for word against IM's pages, plus the content standard.
-- `check:collab`: each Collab match file accounts for every Premo moment and pattern.
+- `check:collab`: each Collab match file accounts for every Premo moment and pattern, and each link still points at the text it was made for.
+
+Before merging to main, also run `npm run check:release`. It refuses any Collab match file that a person hasn't signed off (`status: "reviewed"`, `reviewedBy`, `reviewedOn`).
 
 ## Releasing
 

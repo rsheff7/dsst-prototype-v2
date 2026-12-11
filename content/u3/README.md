@@ -38,7 +38,10 @@ In the app, the same files feed three views:
 7. Write `plan/6.3.<n>.json` and `v13/authored/6.3.<n>.json`, then run
    `node --experimental-strip-types scripts/build-v13-content.ts 6.3.<n>`.
 8. Write `collab/6.3.<n>.json`, matching each Premo moment and pattern to Prep's lists or
-   marking it "More to watch for" (6.3.5 is the worked example).
+   marking it "More to watch for" (6.3.5 is the worked example). Then run
+   `node scripts/collab-match-check.mjs --stamp` to store the start of each linked text, so a
+   later change to Prep's lists or the Premo layer fails the check. A person signs it off with
+   `"status": "reviewed"`, `reviewedBy` and `reviewedOn`; `npm run check:release` refuses drafts.
 9. Add the lesson to `built` in `unit.json`, and import its files in `src/lib/u3/content.ts`,
    `planContent.ts`, `v13Content.ts` and `collabMatch.ts`. The imports are static, so a
    missing file fails the build.
