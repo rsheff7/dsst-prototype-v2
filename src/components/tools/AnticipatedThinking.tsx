@@ -170,18 +170,22 @@ export default function AnticipatedThinking({ lesson }: Props) {
                   {pattern.label}
                 </h3>
 
-                <p className="text-[0.875rem] text-ink-muted leading-relaxed">
-                  {pattern.description}
-                </p>
+                {pattern.description && (
+                  <p className="text-[0.875rem] text-ink-muted leading-relaxed">
+                    {pattern.description}
+                  </p>
+                )}
               </div>
 
-              {/* Move section — bg-surface tinted, always visible */}
-              <div className="border-t border-line-subtle bg-surface px-5 py-4">
-                <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2">
-                  What to do
-                </p>
-                <p className="text-[0.875rem] text-ink leading-relaxed">{pattern.move}</p>
-              </div>
+              {/* Move section — bg-surface tinted; strategies in authored lessons have none */}
+              {pattern.move && (
+                <div className="border-t border-line-subtle bg-surface px-5 py-4">
+                  <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2">
+                    What to do
+                  </p>
+                  <p className="text-[0.875rem] text-ink leading-relaxed">{pattern.move}</p>
+                </div>
+              )}
             </article>
           );
         })}

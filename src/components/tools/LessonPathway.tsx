@@ -7,6 +7,7 @@ import MlrChip from '@/components/shared/MlrChip';
 import { useLesson } from '@/lib/lessonContext';
 import { kluFromElsf, resolve } from '@/lib/eld';
 import EldProficiencyView from '@/components/shared/EldProficiencyView';
+import LevelSupports from '@/components/collab/LevelSupports';
 
 const ACCENT = 'var(--color-pathway)';
 const SYNTH_ACCENT = 'var(--color-synth-accent)';
@@ -104,7 +105,8 @@ function ActivityCard({
     (a) => a.activity_id === activity.id,
   );
   const eldResolved =
-    selectedWidaLevel !== null && elsfActivity
+    // Authored lessons carry their own by-level supports; the generic lens move isn't shown for them.
+    selectedWidaLevel !== null && elsfActivity && !lesson.level_supports
       ? resolve(
           kluFromElsf(elsfActivity.functional_language.language_functions),
           selectedWidaLevel,
@@ -288,7 +290,17 @@ function ActivityCard({
                 <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2.5">
                   Differentiation for this learner
                 </p>
-                <EldProficiencyView activityId={activity.id} lesson={lesson} compact />
+                {lesson.level_supports ? (
+                  activity.id === lesson.level_supports.activity_id ? (
+                    <LevelSupports data={lesson.level_supports} level={selectedWidaLevel} compact />
+                  ) : (
+                    <p className="text-[0.825rem] text-ink-muted">
+                      Premo Prep gives supports by level for the crux, Activity {lesson.level_supports.activity_id}. Open it to see them.
+                    </p>
+                  )
+                ) : (
+                  <EldProficiencyView activityId={activity.id} lesson={lesson} compact />
+                )}
               </div>
             )}
           </div>

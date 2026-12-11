@@ -3,12 +3,16 @@
 import { LessonData } from '@/lib/types';
 import ToolInfo from '@/components/shared/ToolInfo';
 import MlrChip from '@/components/shared/MlrChip';
+import LevelSupports from '@/components/collab/LevelSupports';
+import { useLesson } from '@/lib/lessonContext';
 
 interface Props {
   lesson: LessonData;
 }
 
 export default function AdaptationGuardrails({ lesson }: Props) {
+  const { selectedWidaLevel } = useLesson();
+  const crux = lesson.level_supports ? lesson.activities.find((a) => a.id === lesson.level_supports!.activity_id) : null;
   const g = lesson.adaptation_guardrails;
 
   return (
@@ -79,22 +83,34 @@ export default function AdaptationGuardrails({ lesson }: Props) {
       {/* Adapt is task-axis only. Learner-axis differentiation moved to the
           activity-level surfaces (Pathway, Moves) where the ELD Convergence
           layer resolves to a specific WIDA level. */}
-      <div
-        className="rounded-xl border px-5 py-4"
-        style={{ backgroundColor: 'var(--color-developing-bg)', borderColor: 'var(--color-developing-border)' }}
-      >
-        <p
-          className="text-[10px] font-semibold uppercase tracking-[0.1em] mb-2"
-          style={{ color: 'var(--color-developing-text)' }}
+      {lesson.level_supports ? (
+        <div
+          className="rounded-xl border px-5 py-4 space-y-3"
+          style={{ backgroundColor: 'var(--color-developing-bg)', borderColor: 'var(--color-developing-border)' }}
         >
-          Differentiation by language proficiency
-        </p>
-        <p className="text-[0.85rem] leading-relaxed" style={{ color: 'var(--color-developing-text)' }}>
-          Differentiation is now activity-specific and tied to a learner&apos;s WIDA
-          level. Select a WIDA level in the header, then open <strong>Pathway</strong>{' '}
-          or <strong>Moves</strong> to see the embedded move per activity.
-        </p>
-      </div>
+          <p className="text-[10px] font-semibold uppercase tracking-[0.1em]" style={{ color: 'var(--color-developing-text)' }}>
+            Language supports by level{crux ? ` · ${crux.id} ${crux.title}` : ''}
+          </p>
+          <LevelSupports data={lesson.level_supports} level={selectedWidaLevel} />
+        </div>
+      ) : (
+        <div
+          className="rounded-xl border px-5 py-4"
+          style={{ backgroundColor: 'var(--color-developing-bg)', borderColor: 'var(--color-developing-border)' }}
+        >
+          <p
+            className="text-[10px] font-semibold uppercase tracking-[0.1em] mb-2"
+            style={{ color: 'var(--color-developing-text)' }}
+          >
+            Differentiation by language proficiency
+          </p>
+          <p className="text-[0.85rem] leading-relaxed" style={{ color: 'var(--color-developing-text)' }}>
+            Differentiation is now activity-specific and tied to a learner&apos;s WIDA
+            level. Select a WIDA level in the header, then open <strong>Pathway</strong>{' '}
+            or <strong>Moves</strong> to see the embedded move per activity.
+          </p>
+        </div>
+      )}
 
       {/* Rigor check */}
       <div

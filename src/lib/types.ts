@@ -307,6 +307,21 @@ export interface LessonProvenance {
   served_from_cache: boolean;
 }
 
+/** One band's crux supports, as Premo Prep shows them (plan.crux.release.byBand). */
+export interface LevelSupportBand {
+  supports?: string[];
+  frame?: string;
+  bank?: string[];
+  stretch?: string;
+  nonverbal?: string;
+}
+
+/** Authored lessons only (Collab, Unit 3): the crux's by-level supports, shown by Prep's level-tier rule. */
+export interface LevelSupports {
+  activity_id: string;
+  bands: Record<'emerging' | 'developing' | 'expanding', LevelSupportBand>;
+}
+
 export interface LessonData {
   meta: LessonMeta;
   arc_statement: string;
@@ -322,6 +337,7 @@ export interface LessonData {
   wristband: Wristband;
   provenance?: LessonProvenance;
   selection?: LessonSelection;
+  level_supports?: LevelSupports;
 }
 
 export type ToolId = 'quickread' | 'pathway' | 'adapt' | 'thinking' | 'moves';

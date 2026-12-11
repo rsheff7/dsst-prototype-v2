@@ -8,6 +8,8 @@ import ToolInfo from '@/components/shared/ToolInfo';
 import MlrChip from '@/components/shared/MlrChip';
 import { activitySlot, activityHeading } from '@/lib/activityLabel';
 import EldProficiencyView from '@/components/shared/EldProficiencyView';
+import LevelSupports from '@/components/collab/LevelSupports';
+import { useLesson } from '@/lib/lessonContext';
 
 function activityLabel(activityId: string, activityTitle: string): string {
   const slot = activitySlot(activityTitle);
@@ -101,12 +103,14 @@ function MoveCard({ move }: { move: TeacherMove }) {
         </div>
       )}
 
-      <div className="rounded-xl border border-line bg-card px-5 py-4">
-        <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2">
-          Avoid
-        </p>
-        <p className="text-[0.875rem] text-ink-muted leading-[1.6]">{move.avoid}</p>
-      </div>
+      {move.avoid && (
+        <div className="rounded-xl border border-line bg-card px-5 py-4">
+          <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2">
+            Avoid
+          </p>
+          <p className="text-[0.875rem] text-ink-muted leading-[1.6]">{move.avoid}</p>
+        </div>
+      )}
     </div>
   );
 }
@@ -154,10 +158,12 @@ function ProficiencyColumn({
             </p>
           </div>
         )}
-        <div>
-          <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-1">Avoid</p>
-          <p className="text-[0.825rem] text-ink-muted leading-relaxed">{move.avoid}</p>
-        </div>
+        {move.avoid && (
+          <div>
+            <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-1">Avoid</p>
+            <p className="text-[0.825rem] text-ink-muted leading-relaxed">{move.avoid}</p>
+          </div>
+        )}
       </div>
     </div>
   );
@@ -218,6 +224,7 @@ function ScenarioCard({
 }
 
 export default function MoveWalkthrough({ lesson }: Props) {
+  const { selectedWidaLevel } = useLesson();
   // Flatten scenarios with activity context
   const scenarios = useMemo<FlatScenario[]>(() => {
     const flat: FlatScenario[] = [];
@@ -529,7 +536,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
                       </div>
 
                       <div className="pl-5">
-                        {!s.is_mll && s.flat_move && (
+                        {(!s.is_mll || lesson.level_supports) && s.flat_move && (
                           <>
                             <span className="text-[10px] font-semibold uppercase tracking-[0.1em]" style={{ color: ACCENT }}>
                               Move
@@ -542,7 +549,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
                             </span>
                           </>
                         )}
-                        {s.is_mll && (
+                        {s.is_mll && !lesson.level_supports && (
                           <div
                             className="rounded-md border px-2.5 py-1.5"
                             style={{ backgroundColor: 'var(--color-developing-bg)', borderColor: 'var(--color-developing-border)' }}
@@ -686,37 +693,39 @@ export default function MoveWalkthrough({ lesson }: Props) {
         </p>
       </div>
 
-      {/* Interpretation */}
-      <div className="mb-6">
-        <p
-          className="text-[10px] font-semibold uppercase tracking-[0.12em] mb-2"
-          style={{ color: ACCENT }}
-        >
-          What this usually means
-        </p>
-        <div
-          className="rounded-xl border-l-[3px] px-6 py-5"
-          style={{
-            borderColor: ACCENT,
-            borderLeftColor: ACCENT,
-            backgroundColor: 'var(--color-ontrack-bg)',
-            borderTopWidth: 1,
-            borderRightWidth: 1,
-            borderBottomWidth: 1,
-          }}
-        >
+      {/* Interpretation (authored lessons may have none) */}
+      {current.interpretation && (
+        <div className="mb-6">
           <p
-            className="text-[1.025rem] leading-[1.6]"
-            style={{ color: 'var(--color-ontrack-text)', fontFamily: 'var(--font-dm-serif), serif' }}
+            className="text-[10px] font-semibold uppercase tracking-[0.12em] mb-2"
+            style={{ color: ACCENT }}
           >
-            {current.interpretation}
+            What this usually means
           </p>
+          <div
+            className="rounded-xl border-l-[3px] px-6 py-5"
+            style={{
+              borderColor: ACCENT,
+              borderLeftColor: ACCENT,
+              backgroundColor: 'var(--color-ontrack-bg)',
+              borderTopWidth: 1,
+              borderRightWidth: 1,
+              borderBottomWidth: 1,
+            }}
+          >
+            <p
+              className="text-[1.025rem] leading-[1.6]"
+              style={{ color: 'var(--color-ontrack-text)', fontFamily: 'var(--font-dm-serif), serif' }}
+            >
+              {current.interpretation}
+            </p>
+          </div>
         </div>
-      </div>
+      )}
 
       {/* Move (flat or proficiency-branched) */}
       <div className="mb-6">
-        {!current.is_mll && current.flat_move && (
+        {(!current.is_mll || lesson.level_supports) && current.flat_move && (
           <>
             <p className="text-[10px] font-semibold uppercase tracking-[0.12em] mb-3" style={{ color: ACCENT }}>
               Recommended move
@@ -725,7 +734,17 @@ export default function MoveWalkthrough({ lesson }: Props) {
           </>
         )}
 
-        {current.is_mll && (
+        {/* Authored lessons: Prep's response above, and Prep's crux supports by level below. */}
+        {current.is_mll && lesson.level_supports && current.activity_id === lesson.level_supports.activity_id && (
+          <div className="mt-5">
+            <p className="text-[10px] font-semibold uppercase tracking-[0.12em] mb-3" style={{ color: MLL_ACCENT }}>
+              Language supports by level
+            </p>
+            <LevelSupports data={lesson.level_supports} level={selectedWidaLevel} compact />
+          </div>
+        )}
+
+        {current.is_mll && !lesson.level_supports && (
           <>
             <p
               className="text-[10px] font-semibold uppercase tracking-[0.12em] mb-2"

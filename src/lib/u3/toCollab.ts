@@ -181,6 +181,17 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
     synthesis_short: t(actV(a.id)?.stamp),
   }));
 
+  const levelBand = (b: 'emerging' | 'developing' | 'expanding') => {
+    const x = plan.crux.release.byBand[b] as { supports?: string[]; frame?: string; bank?: string[]; stretch?: string; nonverbal?: string };
+    return {
+      supports: x.supports ? ts(x.supports) : undefined,
+      frame: x.frame ? t(x.frame) : undefined,
+      bank: x.bank,
+      stretch: x.stretch ? t(x.stretch) : undefined,
+      nonverbal: x.nonverbal ? t(x.nonverbal) : undefined,
+    };
+  };
+
   const synthesis = v13?.lessonSynthesis.length ? v13.lessonSynthesis : im.lessonSynthesis;
 
   return {
@@ -202,6 +213,10 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
     elsf_inference: { activities: elsf },
     mlr_inference: { activities: mlrs },
     lesson_synthesis: { prompt: ts(synthesis).join(' '), builds_on: [] },
+    level_supports: {
+      activity_id: premo.crux,
+      bands: { emerging: levelBand('emerging'), developing: levelBand('developing'), expanding: levelBand('expanding') },
+    },
     wristband: {
       arc_one_line: t(plan.story),
       preflight: ts(premo.beforeClass),
