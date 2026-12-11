@@ -47,14 +47,16 @@
         "imResponse": [
           "100 m or 400 ft or anything reasonably close to those values. Sample reasoning: Based on the height of [some building whose height is known in relation to the Statue of Liberty], I think the Statue of Liberty is about 300 feet tall. From the picture, it looks like Hyperion would be about 400 feet tall."
         ],
-        "strongSentence": "Whereas about 300 feet per Statue of Liberty tells us the statue’s height, about 3.3 feet per meter tells us how to change units. At this rate, Hyperion, a bit taller than the statue, is about 400 feet, or about 120 meters.",
-        "path": "generated",
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "At this rate, ___ per ___ is more useful than ___ per ___, because ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
         "gate": {
           "imUsesFrame": false,
           "imUsesDemands": false,
-          "words": 42,
-          "frameOk": true,
-          "mathChecked": true
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
         }
       },
       "strategies": [
@@ -75,10 +77,10 @@
       "reads": {
         "r1": "A picture shows a person, a tree and the Statue of Liberty. We want to know how tall the tree, Hyperion, is.",
         "r2": "No numbers are given. We are asked for an estimate of Hyperion’s height, in a unit we choose.",
-        "r3": "Compare with something we know the height of, like the Statue of Liberty or a person. Count how many fit. Then choose feet or meters, and convert."
+        "r3": "Compare with something we know the height of, like the Statue of Liberty or a person. Count how many fit. Then choose feet, yards or meters, and say it in another unit of the same kind."
       },
       "monitor": {
-        "directionsCfs": "Give your estimate with a unit, and say what in the picture you used. Then say it in another unit: “About ___ feet is about ___ meters.”",
+        "directionsCfs": "Give your estimate with a unit, and say what in the picture you used. Then say it in another unit: “About ___ feet is about ___ yards.”",
         "grouping": "Pairs: 2 minutes of quiet think time, then 3 minutes to discuss estimates with a partner, using IM’s four questions on the board (IM).",
         "strategies": "Who uses the Statue of Liberty (about 300 feet). Who stacks the person up to the tree. Who picks feet, who picks meters, and who converts. Choose students with different strategies and units to share."
       },
@@ -151,7 +153,7 @@
       },
       "monitor": {
         "directionsCfs": "Say what your number means, with “per,” and why it helps: “At this rate, ___ per ___ is more useful than ___ per ___, because ___.”",
-        "grouping": "Whole class for IM’s launch: students share what they wonder about the Burj Khalifa. Then 3–5 minutes of quiet think time on their own (IM).",
+        "grouping": "Whole class for IM’s launch: students share what they wonder about the Burj Khalifa. Then 3–5 minutes of quiet think time on their own (IM). Hold the number of windows, 24,348, until students ask for it (IM).",
         "strategies": "Who finds minutes per window (18 ÷ 15 = 1.2). Who finds windows per minute (\\(\\frac{5}{6}\\)). Who scales a table: 15 | 18, 15,000 | 18,000, then 1 | 1.2. Ask each what their number means and how they plan to use it (IM). Note errors students catch themselves."
       },
       "synthesis": {
@@ -169,8 +171,8 @@
       "responses": [
         "Say: “Dividing is the right idea.” Ask: “At this rate, how long will it take the crew to finish 90 windows? 300 windows?” If they stall: “If 15 windows share 18 minutes equally, does each get more or less than 1 minute?”",
         "Ask: “Does 1 window take more or less than a minute? How do you know?” Let the student see 18 minutes is more than 15, so 1 window takes more than a minute: 1.2 minutes.",
-        "Ask: “How long for 30 windows? For 90?” Have the student see that more windows take more minutes, so they multiply: 24,348 × 1.2.",
-        "Ask: “What does 1.2 count? Why does it help?” Have the student say: “1.2 minutes per window, so I multiply by the windows.” If they have only 1.2, ask: “What would 15 ÷ 18 tell you?”"
+        "Ask: “How long for 30 windows? For 90?” Let the student find 36 and 108 minutes: more minutes than windows, because each window takes more than a minute. So 24,348 windows take more than 24,348 minutes: 24,348 × 1.2.",
+        "Ask: “1.2 what? Per what?” Have the student say: “1.2 minutes per window.” Then ask: “How does that help with all the windows?”"
       ]
     },
     "1.3": {
@@ -211,7 +213,7 @@
           "bpq": "The 2 left over: 2 what?"
         },
         {
-          "error": "Reading “final 15 minutes” as 15 hours, or as the first 15 minutes.",
+          "error": "Giving the climber’s height after \\(5\\frac{3}{4}\\) hours, 793.5 meters, instead of how far they climbed in the final 15 minutes, or reading it as 15 hours.",
           "bpq": "What part of an hour is 15 minutes?"
         }
       ],

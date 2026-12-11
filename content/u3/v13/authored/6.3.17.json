@@ -9,7 +9,8 @@
     "17.2 is open-ended (containers vary). Its strong sentence is a model for one sample case, 1 gallon and 3 quarts with the $20 kit ($87.60), the plan’s exemplar; $89.80 and $96.30 are also correct.",
     "17.1 pairs: the plan has 1 misconception and 3 back-pocket questions. “What protects the floor?” is used in the response; “What might this cost at a hardware store?” is in the synthesis prompts.",
     "17.2 has 4 misconceptions and 4 back-pocket questions, so the script pairs them in order; responses follow that order.",
-    "17.3 pairs: the plan has 3 misconceptions and 3 back-pocket questions, but in a different order (the script would pair drying time with “Are all four walls the same size?”). The pairs are authored here to match each error with its question, in the plan’s wording. A reviewer may want the plan’s order fixed instead."
+    "17.3 pairs: the plan has 3 misconceptions and 3 back-pocket questions, but in a different order (the script would pair drying time with “Are all four walls the same size?”). The pairs are authored here to match each error with its question, in the plan’s wording. A reviewer may want the plan’s order fixed instead.",
+    "Reviewed and revised 2026-12-10 (content review, Robert approved): 17.1 strong sentence no longer includes the $20 kit (IM gives it after the brainstorm); 17.1 directions put cost outside the frame; 17.2 strong sentence and stamp round about 6.9 quarts up to 7; 17.2 response 1 covers every surface the error skips, not only the small wall. North wall 76 sq ft is IM’s answer; the closet layout is image-only."
   ],
   "clo": {
     "content": "Students will apply rates and percentages to find how much paint a room needs, what the project costs and how long it takes, making simplifying assumptions and deciding what information they need.",
@@ -18,7 +19,7 @@
   "activities": {
     "17.1": {
       "stamp": "Painting a room takes more than paint: brushes, rollers, a drop cloth, painter’s tape and a ladder. Supplies cost money too. A painting kit is around $20, and it goes into the total cost.",
-      "strongSentence": "The total cost depends on the paint and the tools we need, so we list paint, paint brushes, paint rollers, drop cloths, painter’s tape, mixing sticks, a ladder and a paint can opener. A painting kit with brushes, rollers, a tray and a drop sheet costs around $20.",
+      "strongSentence": "The total cost depends on the paint and the tools we need, so we list paint, brushes, rollers, drop cloths, painter’s tape, mixing sticks, a ladder and a paint can opener, with a cost for each tool.",
       "mathChecked": true,
       "pairs": [
         { "error": "Listing only paint, because the job is unfamiliar.", "bpq": "What is the painter holding?" }
@@ -29,7 +30,7 @@
         "r3": "Think of someone painting, or watch a video: what is in their hands, on the floor and on the walls? Ask a group member who has painted."
       },
       "monitor": {
-        "directionsCfs": "List every tool you would need, not only paint. If you can, say what it might cost: “We need ___ because ___.”",
+        "directionsCfs": "List every tool you would need, not only paint: “We need ___ because ___.” If you can, add what it might cost.",
         "grouping": "Small groups: poll the class first, then put at least one student who has painted in each group, if possible. If few have painted, show a short video and ask students to notice the tools (IM).",
         "strategies": "Who lists tools beyond paint: brushes, rollers, drop cloths, tape, a ladder. Who adds a cost for each item. Record the class list, with costs where you can, and keep it up all lesson."
       },
@@ -49,8 +50,8 @@
       ]
     },
     "17.2": {
-      "stamp": "A rate turns wall area into paint, and paint into cost. Two coats on 300 square feet is 600 square feet. At 87.5 square feet per quart, that is 7 quarts. Different totals ($87.60, $89.80, $96.30) can all be correct, because each buys enough paint.",
-      "strongSentence": "First, I found 300 square feet, so two coats is 600 square feet. Next, since there are 87.5 square feet for every quart, I needed 7 quarts. Buying 1 gallon and 3 quarts costs $67.60, so with the $20 kit, the total cost is $87.60.",
+      "stamp": "A rate turns wall area into paint, and paint into cost. Two coats on 300 square feet is 600 square feet. At 87.5 square feet per quart, that is about 6.9 quarts, so we buy 7. Different totals ($87.60, $89.80, $96.30) can all be correct, because each buys enough paint.",
+      "strongSentence": "First, I found the walls are 300 square feet, so two coats is 600 square feet. Next, since there are 87.5 square feet for every quart, I needed 600 ÷ 87.5, about 6.9 quarts, so I bought 7. One gallon and 3 quarts is 7 quarts for $67.60, so with the $20 kit, the total cost is $87.60.",
       "mathChecked": true,
       "monitor": {
         "directionsCfs": "Say how much paint you need, using the rate. Then say how you got your total cost: “First, I found ___. Next, since there are ___ for every ___, I needed ___.”",
@@ -70,7 +71,7 @@
         ]
       },
       "responses": [
-        "Say: “Your four walls look right. Walk me around the room. Which surfaces get paint?” If not: “Put your finger on the closet. What sticks out beside it?” Let the student find the small wall, 36 square feet.",
+        "Ask: “Walk me around the room. Which surfaces get paint?” Then, for anything skipped: “What is above the door? Above and below the window? How many sides of the small wall by the closet get paint?” Let the student find each missing piece: 3 square feet above the door, or the small wall’s 36 square feet.",
         "Ask: “3 what, and 8 what?” Let the student change 3 yards to 9 feet first, then find 9 × 8 = 72 square feet for the east wall.",
         "Say: “You used the rate right for one coat. How many coats? How much wall does that make?” If not: “Read the question again. What does it say about coats?” Let the student find 600 square feet and 7 quarts.",
         "Ask: “Can both totals be right? What did each one buy?” If not: “How many quarts of paint does each total buy?” Let the student say each buys enough for 600 square feet, so both are correct."

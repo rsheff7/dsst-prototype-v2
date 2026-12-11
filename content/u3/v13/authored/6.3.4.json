@@ -5,7 +5,8 @@
     "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two: “In this context, ___ per ___ means ___.” and “To convert ___ to ___, I ___ by ___ because ___.” Strong sentences use frame 1, and frame 2 after it where it fits.",
     "Math checked by hand: cool-down 19 ÷ 5 = 3.8 liters per gallon, 2 × \\(\\frac{19}{5}\\) = \\(\\frac{38}{5}\\) = 7.6; 4.1 32 ÷ 4 = 8, 3 × 8 = 24, 32 ÷ 8 = 4, 3 × 4 = 12, 64 ÷ 8 × 3 = 24; 4.2 8 ÷ 5 = 1.6, 5 ÷ 8 = 0.625, 80 × \\(\\frac{5}{8}\\) = 50, 75 − 50 = 25, 75 × \\(\\frac{8}{5}\\) = 120, 120 − 80 = 40; 4.3 88 × \\(\\frac{10}{22}\\) = 880 ÷ 22 = 40, 33 × \\(\\frac{10}{22}\\) = 330 ÷ 22 = 15, \\(5\\frac{1}{2}\\) × \\(\\frac{10}{22}\\) = 55 ÷ 22 = \\(2\\frac{1}{2}\\), 25 × \\(\\frac{22}{10}\\) = 55; 4.4 \\(\\frac{1}{2}\\) × 16 = 8, \\(1\\frac{1}{4}\\) × 16 = 20, \\(2\\frac{3}{4}\\) × 16 = 44, 28 ÷ 16 = \\(1\\frac{3}{4}\\), 6 ÷ 16 = \\(\\frac{3}{8}\\).",
     "Doubt: the 4.1 Number Talk is not a rate task, so its strong sentence reads “\\(\\frac{1}{4}\\) of 32 is 8” as “8 per fourth” to use frame 1. A reviewer should check this sounds natural enough, or accept the fallback for the warm-up.",
-    "Pairs authored for every activity. 4.1: the plan’s third question (“Who thought about it a different way?”) is a discussion move, not a fix for an error, so it is dropped. 4.2: the plan’s two lists are the same length but not in matching order (the script would have paired the sign misreading with “Which is longer, a mile or a kilometer?”), so they are reordered; the sign misreading takes the say line from Premo moment m10, and “What does \\(\\frac{5}{8}\\) mean here?” moves to the synthesis prompts. 4.3: “How many kilograms in 1 pound?” is folded into the second response. 4.4: the second error (dividing by 16 for cups to tablespoons) is inferred from the plan’s second question; it is not named in IM or the plan."
+    "Pairs authored for every activity. 4.1: the plan’s third question (“Who thought about it a different way?”) is a discussion move, not a fix for an error, so it is dropped. 4.2: the plan’s two lists are the same length but not in matching order (the script would have paired the sign misreading with “Which is longer, a mile or a kilometer?”), so they are reordered; the sign misreading takes the say line from Premo moment m10, and “What does \\(\\frac{5}{8}\\) mean here?” moves to the synthesis prompts. 4.3: “How many kilograms in 1 pound?” is folded into the second response. 4.4: the second error (dividing by 16 for cups to tablespoons) is inferred from the plan’s second question; it is not named in IM or the plan.",
+    "Reviewed and revised 2026-12-10 (content review, Robert approved): 4.2 response 1 follows IM (tell the class if no one brings up kilometers); 4.2 stamp gives the unit (25 miles per hour); “round” → “around”; 4.1 strong sentence removed, so the Number Talk shows IM’s response (fallback); 4.3 strong sentence says why we multiply (we know the pounds) and shows Fido’s calculation."
   ],
   "clo": {
     "content": "Students will convert measurements from one unit to another with a double number line, a table or a rate per 1, and recognize that the pairs of measurements are equivalent ratios.",
@@ -19,8 +20,6 @@
   "activities": {
     "4.1": {
       "stamp": "Finding a fraction of a number is multiplying, and we can do it by dividing and multiplying: \\(\\frac{1}{4}\\) of 32 is 8, so \\(\\frac{3}{4}\\) of 32 is 24. One answer helps with the next: \\(\\frac{3}{8}\\) of 32 is half of that, 12, and \\(\\frac{3}{8}\\) of 64 is double, 24.",
-      "strongSentence": "In this context, 8 per fourth means each fourth of 32 is 8, so \\(\\frac{3}{4}\\) of 32 is 3 × 8 = 24. Each eighth of 32 is 4, so \\(\\frac{3}{8}\\) of 32 is 12, half of 24. \\(\\frac{3}{8}\\) of 64 is double that: 24.",
-      "mathChecked": true,
       "pairs": [
         { "error": "Dividing by the numerator: 32 ÷ 3 for \\(\\frac{3}{4}\\) of 32.", "bpq": "What is \\(\\frac{1}{4}\\) of 32? How does that help?" },
         { "error": "Working each problem from scratch, without using the one before.", "bpq": "What changed from the last problem?" }
@@ -53,7 +52,7 @@
       ]
     },
     "4.2": {
-      "stamp": "Measurements of the same thing in two units are equivalent ratios. 8 kilometers is about 5 miles, so 1 kilometer is \\(\\frac{5}{8}\\) mile and 1 mile is \\(\\frac{8}{5}\\) kilometers. 80 kilometers per hour is 50 miles per hour, so at 75 miles per hour she was speeding by about 25.",
+      "stamp": "Measurements of the same thing in two units are equivalent ratios. 8 kilometers is about 5 miles, so 1 kilometer is \\(\\frac{5}{8}\\) mile and 1 mile is \\(\\frac{8}{5}\\) kilometers. 80 kilometers per hour is 50 miles per hour, so at 75 miles per hour she was speeding by about 25 miles per hour.",
       "strongSentence": "In this context, \\(\\frac{5}{8}\\) mile per kilometer means each kilometer is about \\(\\frac{5}{8}\\) of a mile. To convert 80 kilometers per hour to miles per hour, I multiply by \\(\\frac{5}{8}\\) because each kilometer is \\(\\frac{5}{8}\\) mile: 50 miles per hour. At 75, she was speeding by about 25 miles per hour.",
       "mathChecked": true,
       "pairs": [
@@ -65,7 +64,7 @@
       "monitor": {
         "directionsCfs": "When you explain, say how many of one unit there are per one of the other, with units. Say whether you multiply or divide, and why your answer makes sense: “In this context, ___ per ___ means ___.”",
         "grouping": "Alone: 2 minutes of quiet work time, a pause after the first question to check both rates, then the second question. Whole-class discussion (IM).",
-        "strategies": "At the pause, check every student has both rates the right way round. In the second question, find one of each (IM): a double number line or table (8 to 5, … 80 to 50), 80 × \\(\\frac{5}{8}\\) = 50, and 75 × \\(\\frac{8}{5}\\) = 120. Share in that order."
+        "strategies": "At the pause, check every student has both rates the right way around. In the second question, find one of each (IM): a double number line or table (8 to 5, … 80 to 50), 80 × \\(\\frac{5}{8}\\) = 50, and 75 × \\(\\frac{8}{5}\\) = 120. Share in that order."
       },
       "synthesis": {
         "prompts": [
@@ -80,7 +79,7 @@
         ]
       },
       "responses": [
-        "Ask: “Where might you see this sign? What units might it use?” Let the class find that it may be in kilometers. Don’t tell them before anyone wonders.",
+        "Ask: “Where might you see this sign? What units might it use?” If no one says kilometers, tell the class this sign is from Canada or another country that uses the metric system more than we do (IM).",
         "Ask: “Which is longer, a mile or a kilometer? Does your answer fit?” Have the student check each rate and swap it themselves.",
         "Ask: “Can you write 5 ÷ 8 as a fraction?” Let the student write \\(\\frac{5}{8}\\) and say: “There is \\(\\frac{5}{8}\\) mile per kilometer.”",
         "Ask: “75 what? 80 what? Can you compare them yet?” Let the student put both speeds in one unit, then compare: 50 miles per hour is less than 75."
@@ -88,7 +87,7 @@
     },
     "4.3": {
       "stamp": "When the rate isn’t given per 1, we find it: 10 kilograms for every 22 pounds is \\(\\frac{10}{22}\\) kilogram per pound and \\(\\frac{22}{10}\\) pounds per kilogram. Keep the fraction and multiply: 88 pounds is 40 kilograms, and 25 kilograms is 55 pounds.",
-      "strongSentence": "In this context, \\(\\frac{10}{22}\\) kilogram per pound means each pound is \\(\\frac{10}{22}\\) of a kilogram. To convert pounds to kilograms, I multiply by \\(\\frac{10}{22}\\) because each pound is that much: Fido is 40, Spot 15 and Bella \\(2\\frac{1}{2}\\) kilograms. 25 kilograms is 25 × \\(\\frac{22}{10}\\) = 55 pounds.",
+      "strongSentence": "In this context, \\(\\frac{10}{22}\\) kilogram per pound means each pound is \\(\\frac{10}{22}\\) of a kilogram. To convert pounds to kilograms, I multiply by \\(\\frac{10}{22}\\) because I know the pounds: Fido is 88 × \\(\\frac{10}{22}\\) = 40 kilograms, Spot 15 and Bella \\(2\\frac{1}{2}\\). 25 kilograms is 25 × \\(\\frac{22}{10}\\) = 55 pounds.",
       "mathChecked": true,
       "pairs": [
         { "error": "Turning \\(\\frac{10}{22}\\) into a long decimal and stalling (IM).", "bpq": "Can you keep it as a fraction and multiply?" },

@@ -5,7 +5,8 @@
     "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two: “For every ___, the ___ changes by ___ because ___.” and “So I multiply (or divide) ___ by ___ to find the ___.” Every strong sentence uses frame 1. Frame 2 can’t pass the script’s check unless a sentence says “(or divide)” word for word, so where a sentence follows it, it says “So I multiply …” or “So I divide …”; a reviewer may want frame 2 reworded.",
     "Math checked by hand: cool-down 10 ÷ 6 = \\(\\frac{5}{3}\\), 45 × \\(\\frac{5}{3}\\) = 75, 6 ÷ 10 = 0.6, 45 × 0.6 = 27; 8.1 12 ÷ 75 = 0.16, 30 × 0.16 = 4.8, 75 ÷ 12 = 6.25, 8 × 6.25 = 50, 30 ÷ 6.25 = 4.8; 8.2 24 − 3 − 3.4 = 17.6, 17.6 − 6.4 = 11.2, 11.2 − 6.4 = 4.8, 24 ÷ 6.4 = 3.75 hours = 3 hours 45 minutes, 8:00 + 3:45 = 11:45 a.m., 8:00 to 10:30 = 2.5 hours, 24 ÷ 2.5 = 9.6, 9.6 − 3.4 = 6.2, 3.4 × 2.5 = 8.5, 24 − 8.5 = 15.5, 15.5 ÷ 2.5 = 6.2; 8.3 2 miles in 12 minutes = 10 miles per hour, 1 mile in 24 minutes = 2.5 miles per hour, 10 − 2.5 = 7.5, 15 ÷ 6 = 2.5, 15 ÷ 24 = \\(\\frac{5}{8}\\), 2.5 + \\(\\frac{5}{8}\\) = \\(3\\frac{1}{8}\\), 10 + 2.5 = 12.5, 5 ÷ 12.5 = 0.4 hours = 24 minutes.",
     "Doubt: frame 1 speaks of how a quantity “changes by” an amount “for every” unit. It fits the crux and 8.3 (distance apart) well; for the cool-down and 8.1 it reads as “the distance changes by \\(\\frac{5}{3}\\) feet for every second,” which is right but less natural than “the speed is \\(\\frac{5}{3}\\) feet per second.”",
-    "Pairs: 8.1 is authored (plan lists differ); “Can you find 4.8 another way?” is a discussion question, so it moves to the synthesis prompts. 8.2 is authored because the plan’s two lists are the same length but not in matching order (the script would have paired “3 hours 75 minutes” with “How much closer do they get each hour?”); reordered so each error gets the question that fixes it, all in the plan’s wording. 8.3 uses the plan’s pairs as they are (they line up)."
+    "Pairs: 8.1 is authored (plan lists differ); “Can you find 4.8 another way?” is a discussion question, so it moves to the synthesis prompts. 8.2 is authored because the plan’s two lists are the same length but not in matching order (the script would have paired “3 hours 75 minutes” with “How much closer do they get each hour?”); reordered so each error gets the question that fixes it, all in the plan’s wording. 8.3 uses the plan’s pairs as they are (they line up).",
+    "Reviewed and revised 2026-12-10 (content review): 8.1 pair 1 question and response drop “out of 100” (percentages start in Lesson 10) and simplify \\(\\frac{12}{75}\\) first; cool-down and 8.1 strong sentences say the distance “grows by”; plan frame 2 is now “So I ___ ___ by ___ to find the ___.” with a developing-band word bank (multiply, divide), so sentences that follow it pass the frame check."
   ],
   "clo": {
     "content": "Students will calculate speed and pace as unit rates and use them to find unknown distances and times, including when two people move toward or away from each other at constant speeds.",
@@ -13,16 +14,16 @@
   },
   "coolDown": {
     "type": null,
-    "strongSentence": "For every second, the distance changes by \\(\\frac{5}{3}\\) feet because 10 ÷ 6 = \\(\\frac{5}{3}\\) feet per second is the penguin’s speed. So I multiply 45 by \\(\\frac{5}{3}\\) to find the distance: 75 feet. Its pace is 6 ÷ 10 = 0.6 seconds per foot, so 45 feet takes 45 × 0.6 = 27 seconds.",
+    "strongSentence": "For every second, the distance grows by \\(\\frac{5}{3}\\) feet because 10 ÷ 6 = \\(\\frac{5}{3}\\) feet per second is the penguin’s speed. So I multiply 45 by \\(\\frac{5}{3}\\) to find the distance: 75 feet. Its pace is 6 ÷ 10 = 0.6 seconds per foot, so 45 feet takes 45 × 0.6 = 27 seconds.",
     "mathChecked": true
   },
   "activities": {
     "8.1": {
       "stamp": "A ratio of distance and time has two unit rates. 12 miles in 75 minutes is a speed of 0.16 miles per minute and a pace of 6.25 minutes per mile. Use either one: 30 minutes is 4.8 miles, and 8 miles is 50 minutes.",
-      "strongSentence": "For every minute, the distance changes by 0.16 miles because 12 ÷ 75 = 0.16 miles per minute is his speed. So I multiply 30 by 0.16 to find the distance: 4.8 miles. His pace is 75 ÷ 12 = 6.25 minutes per mile, so 8 miles takes 8 × 6.25 = 50 minutes.",
+      "strongSentence": "For every minute, the distance grows by 0.16 miles because 12 ÷ 75 = 0.16 miles per minute is his speed. So I multiply 30 by 0.16 to find the distance: 4.8 miles. His pace is 75 ÷ 12 = 6.25 minutes per mile, so 8 miles takes 8 × 6.25 = 50 minutes.",
       "mathChecked": true,
       "pairs": [
-        { "error": "Stopping at “12 ÷ 75” because it “doesn’t come out even.”", "bpq": "12 out of 75. What would that be out of 100?" },
+        { "error": "Stopping at “12 ÷ 75” because it “doesn’t come out even.”", "bpq": "Can you make \\(\\frac{12}{75}\\) simpler first?" },
         { "error": "Calling 6.25 a speed in miles per minute, when it is a pace: 6.25 minutes per mile.", "bpq": "Is your number miles per minute, or minutes per mile?" }
       ],
       "reads": {
@@ -48,7 +49,7 @@
         ]
       },
       "responses": [
-        "Ask: “12 out of 75. What would that be out of 100?” If they stall: “Can you make \\(\\frac{12}{75}\\) simpler first?” Let the student find 0.16, then multiply by 30.",
+        "Ask: “Can you make \\(\\frac{12}{75}\\) simpler first?” Let the student get \\(\\frac{4}{25}\\), then 0.16, then multiply by 30.",
         "Ask: “Is your number miles per minute, or minutes per mile?” Have the student label it, then say: “6.25 minutes per mile is his pace.”"
       ]
     },

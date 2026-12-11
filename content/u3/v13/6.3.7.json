@@ -53,12 +53,12 @@
           "20 miles per hour is the only one that sounds like we are used to talking about speeds or the only one that would be on a road sign in the United States.",
           "32 kilometers per hour is the only one using metric units of length and is not exactly the same speed as the other 3 (32 km = 19.8839 miles)."
         ],
-        "strongSentence": "5 miles in 15 minutes doesn’t belong: it is the only rate not written per 1. For every 15 minutes, there are 5 miles, so I multiply 5 by 4 to get 20 miles in an hour. That is the same speed as 20 miles per hour.",
+        "strongSentence": "5 miles in 15 minutes doesn’t belong: it is the only rate not written per 1. For every 15 minutes, there are 5 miles, so I multiply both by 4: 20 miles in 60 minutes, the same speed as 20 miles per hour.",
         "path": "generated",
         "gate": {
           "imUsesFrame": false,
           "imUsesDemands": true,
-          "words": 47,
+          "words": 43,
           "frameOk": true,
           "mathChecked": true
         }
@@ -84,7 +84,7 @@
         "r3": "Look at how each is written: per 1 or not, pace or speed, miles or kilometers. Or put each in miles per hour and compare."
       },
       "monitor": {
-        "directionsCfs": "Give a reason for each rate, not just one. Say what “per” means in it: “___ per ___ means ___ for every 1 ___.”",
+        "directionsCfs": "Give a reason for each rate, not just one. Say what “per” means in the rates that use it: “___ per ___ means ___ for every 1 ___.”",
         "grouping": "Groups of 2–4: 1 minute of quiet think time, then each student shares a reason in the group, and the group finds at least one reason for each rate (IM).",
         "strategies": "Who spots the rate not written per 1 (5 miles in 15 minutes). Who calls 3 minutes per mile a pace, not a speed. Who converts to compare: three rates are 20 miles per hour; 32 kilometers per hour is a little slower. Listen for “unit rate,” “speed” and “pace” (IM)."
       },
@@ -123,12 +123,12 @@
           "| Lin | \\(2 \\boldcdot b\\) | \\(2 \\boldcdot c\\) | \\(\\frac{c}{b}\\)",
           "4. If you have \\(b\\) items for \\(c\\) dollars, then the unit rate is \\(\\frac{c}{b}\\) dollars per burrito. If you have \\(2b\\) items for \\(2c\\) dollars, then the unit rate is \\(\\frac{2c}{2b}\\) dollars per burrito. But \\(\\frac{c}{b}\\) and \\(\\frac{2c}{2b}\\) are equivalent fractions, so Noah and Lin each paid $\\(\\frac{c}{b}\\) per burrito."
         ],
-        "strongSentence": "14 ÷ 2 = 7. For every burrito, there are 7 dollars, so I multiply the number of burritos by 7: 4 cost $28, 5 cost $35 and 10 cost $70. The unit price is $7 per burrito in every row. Lin pays \\(\\frac{2c}{2b}\\), which equals \\(\\frac{c}{b}\\), the same as Noah.",
+        "strongSentence": "For every 2 burritos, there are 14 dollars to pay, so I multiply 14 by 2 for 4 burritos ($28), by 2.5 for 5 ($35) and by 5 for 10 ($70). 14 ÷ 2 = 7, so every row has a unit price of $7 per burrito. Lin pays \\(\\frac{2c}{2b}\\), which equals \\(\\frac{c}{b}\\), the same as Noah.",
         "path": "generated",
         "gate": {
           "imUsesFrame": false,
           "imUsesDemands": true,
-          "words": 51,
+          "words": 57,
           "frameOk": true,
           "mathChecked": true
         }
@@ -238,7 +238,7 @@
       "synthesis": {
         "prompts": [
           "How did you get your first row?",
-          "How does the 1-hour row show the 6 we multiply by across?",
+          "In the 1-hour row, where do you see the 6? How does it help you go across the table?",
           "How do you get from hours to bracelets? How do you get back?",
           "Does your burrito table match the one from the last activity? Why?"
         ],
@@ -249,7 +249,7 @@
       },
       "responses": [
         "Ask: “4 bracelets left over. What part of an hour is that?” Let the student write \\(\\frac{4}{6}\\), then \\(\\frac{2}{3}\\): \\(16\\frac{2}{3}\\) hours.",
-        "Ask: “How do you get from hours to bracelets? And back?” Have the student check a row: 11 hours times 6 is 66 bracelets, so 66 bracelets is 66 ÷ 6 hours.",
+        "Ask: “How do you get from hours to bracelets? And back?” Have the student check a row they finished: 2 hours × 6 = 12 bracelets. Then ask: “So from 66 bracelets back to hours, do you multiply or divide by 6?”",
         "Ask: “Look back at the burrito table. What did the 7 do?” If they stall: “What does the 6 in each row tell you?” Let them fill the first bracelet row themselves."
       ]
     },

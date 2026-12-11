@@ -7,7 +7,8 @@
     "Cool-down: students choose the situation and unit. The strong sentence uses bottles and ounces (IM’s sample is a scoop in “units”); the numbers are IM’s.",
     "Doubt: IM says the 12.1 warm-up need not decide the question mark. The strong sentence models it anyway (75% of 80), framed with “if.” A reviewer may prefer the fallback for the warm-up, or keep it as the teacher’s answer only.",
     "Pairs authored for all four activities. 12.1 (plan: 2 errors, 3 questions) joins the bar-length and whole-bar questions for the 80% error. 12.2 (2 errors, 3 questions) drops “What does each 9 stand for?” (kept as a synthesis prompt). 12.3 and 12.4 have 3 and 3 in the plan but the questions don’t line up in order, so they are reordered: 12.3 Diego’s tape ↔ “Can Diego’s tape be longer…”, reversal ↔ “How many equal parts make Noah’s $5…”; 12.4 80% placement ↔ “What if you marked every 10%?”, 1.2 liters ↔ “80% of what?”, second part of the hike ↔ “What is 100% of his water?”.",
-    "12.4 is IM’s optional activity; it is authored like the others."
+    "12.4 is IM’s optional activity; it is authored like the others.",
+    "Reviewed and revised 2026-12-10 (content review): 12.3 stamp and strategies say 3 halves of $5, $2.50 each (not “of $2.50”); 12.2 r2 no longer gives the \\(\\frac{1}{5}\\) answer; 12.3 synthesis puts 250% with Noah and Elena, not Diego; 12.2 strong sentence reworded (no “5 parts are 100%”); 12.2 response 1 asks about the puppy now vs its adult weight; 12.1 strong sentence removed, so it shows IM’s notice-and-wonder response (fallback); 12.4 pair 2 says “IM’s MLR3 sample error.”"
   ],
   "clo": {
     "content": "Students will draw and interpret tape diagrams to solve percentage problems such as A% of B is ? and A% of ? is C, and to compare two amounts with a percentage and a fraction.",
@@ -21,8 +22,6 @@
   "activities": {
     "12.1": {
       "stamp": "A tape diagram can show a percentage as equal parts of a whole. The two bars are the same length, so both stand for 80, and the bottom bar is cut into 4 equal parts.",
-      "strongSentence": "The two bars are the same length, so the whole is 80. If the whole is 100%, then in the tape diagram, 100% is 4 equal parts of 20 each, so 3 parts are 75% of 80, or 60.",
-      "mathChecked": true,
       "pairs": [
         { "error": "Reading the 80 as 80%.", "bpq": "What do you notice about the lengths of the two bars? What could the whole bar stand for?" },
         { "error": "Going straight to the question mark and missing the equal pieces.", "bpq": "How many pieces is the bottom bar cut into? Are they equal?" }
@@ -55,7 +54,7 @@
     },
     "12.2": {
       "stamp": "In a tape diagram, the whole is 100%. The puppy’s 9 pounds is 1 of 5 equal parts, so it is 20%, or \\(\\frac{1}{5}\\), and the adult weight is 5 × 9 = 45 pounds. Compared with the 90-pound dog, the puppy is \\(\\frac{1}{10}\\), or 10%.",
-      "strongSentence": "In the tape diagram, 100% is 5 equal parts of 9 pounds each, so 5 parts are 100% of the adult weight: 45 pounds. The puppy is \\(\\frac{1}{5}\\) of it. The dog is 10 times the puppy, so the puppy’s 10% is the same as \\(\\frac{1}{10}\\) as much, because it is 1 of the dog’s 10 equal parts.",
+      "strongSentence": "In the tape diagram, 100% is 5 equal parts of 9 pounds each, so 1 part is 20% of the adult weight, 45 pounds: the puppy is \\(\\frac{1}{5}\\) of it. The puppy is 10% of the dog. 10% is the same as \\(\\frac{1}{10}\\) as much, because the puppy is 1 of the dog’s 10 equal parts.",
       "mathChecked": true,
       "pairs": [
         { "error": "Labeling the puppy 100% on the dog-and-puppy diagram, because it is named first.", "bpq": "Which tape is the whole when we compare the puppy to the dog?" },
@@ -63,7 +62,7 @@
       ],
       "reads": {
         "r1": "Jada has a puppy that will grow. Then we compare her puppy with her friend’s grown dog.",
-        "r2": "The puppy weighs 9 pounds, about 20% of its adult weight. The dog weighs 90 pounds. We are asked how the diagrams show 45 pounds and \\(\\frac{1}{5}\\), and to compare the puppy and dog with times, fractions and percentages.",
+        "r2": "The puppy weighs 9 pounds, about 20% of its adult weight. The dog weighs 90 pounds. We are asked how the diagram shows the 45-pound adult weight, what fraction of it the puppy is now, and to compare the puppy and dog with times, fractions and percentages.",
         "r3": "Count the parts of 9 in each tape: 5 parts for the adult weight, 10 parts for the dog. Read the fraction from the equal parts, then say it as a percentage."
       },
       "monitor": {
@@ -83,12 +82,12 @@
         ]
       },
       "responses": [
-        "Say: “We’re comparing the puppy to the dog. Which tape is the whole?” If they stall: “In the first diagram, which tape was 100%: the puppy or the grown dog?” Let the student move the 100% label to the dog’s tape.",
+        "Say: “We’re comparing the puppy to the dog. Which tape is the whole?” If they stall: “In the first diagram, was 100% the puppy now or its adult weight?” Let the student move the 100% label to the dog’s tape.",
         "Ask: “How many puppy-sized parts fit in the dog’s tape?” Have the student count 10, then say: “The puppy is \\(\\frac{1}{10}\\) of the dog, so it is 10% of the dog.”"
       ]
     },
     "12.3": {
-      "stamp": "To compare with a percentage, first name the whole: Noah’s $5 is 100%. Elena has 40% as much, 2 of 5 equal parts: $2, or \\(\\frac{2}{5}\\) as much. Diego has 150% as much, 3 halves of $2.50: $7.50, or \\(1\\frac{1}{2}\\) as much.",
+      "stamp": "To compare with a percentage, first name the whole: Noah’s $5 is 100%. Elena has 40% as much, 2 of 5 equal parts: $2, or \\(\\frac{2}{5}\\) as much. Diego has 150% as much, 3 halves of Noah’s $5, $2.50 each: $7.50, or \\(1\\frac{1}{2}\\) as much.",
       "strongSentence": "In the tape diagram, 100% is 5 equal parts of $1 each, so 2 parts are 40% of $5: Elena has $2, \\(\\frac{2}{5}\\) as much as Noah. 150% is the same as \\(1\\frac{1}{2}\\) as much, because Diego has 3 halves of Noah’s $5, $2.50 each: $7.50.",
       "mathChecked": true,
       "pairs": [
@@ -99,14 +98,15 @@
       "monitor": {
         "directionsCfs": "Name what is 100%. Then say the percentage and the fraction. You can start: “In the tape diagram, 100% is ___ equal parts of ___ each, so ___ parts are ___% of ___.”",
         "grouping": "Alone, then pairs: 3 minutes of quiet work time, then partner talk on question 1. Then 3 minutes of quiet think time on question 2, followed by a whole-class discussion (IM).",
-        "strategies": "Who splits Noah’s $5 into 5 parts of $1 (40% is 2 parts). Who uses 10 parts of 50 cents (40% is 4 parts). Who only calculates, 0.4 × 5 = 2. Show them in that order. For Diego, who draws a tape past Noah’s: 3 halves of $2.50."
+        "strategies": "Who splits Noah’s $5 into 5 parts of $1 (40% is 2 parts). Who uses 10 parts of 50 cents (40% is 4 parts). Who only calculates, 0.4 × 5 = 2. Show them in that order. For Diego, who draws a tape past Noah’s: 3 halves of $5, $2.50 each."
       },
       "synthesis": {
         "prompts": [
           "Where is Noah’s $5 on your tape? Why is it 100%?",
           "Where do you see 40% on this tape? Where do you see \\(\\frac{2}{5}\\)?",
+          "Noah has 250% as much as Elena. Where do you see that on their tapes?",
           "How does 0.4 × 5 = 2 show up on the tape?",
-          "Why is Diego’s tape longer than Noah’s? Where would 250% be?"
+          "Why is Diego’s tape longer than Noah’s?"
         ],
         "stamps": [
           "Noah’s $5 is 100%, in 5 equal parts of $1. Elena’s $2 is 2 parts: 40%, or \\(\\frac{2}{5}\\) as much.",
@@ -125,7 +125,7 @@
       "mathChecked": true,
       "pairs": [
         { "error": "Not fitting 80% between 50% and 100% on a double number line (IM).", "bpq": "What if you marked every 10%?" },
-        { "error": "Taking 80% of 1.5 liters to get 1.2, instead of 80% of all 3 liters (IM’s flawed answer).", "bpq": "80% of what?" },
+        { "error": "Taking 80% of 1.5 liters to get 1.2, instead of 80% of all 3 liters (IM’s MLR3 sample error).", "bpq": "80% of what?" },
         { "error": "Reading question 2 as the water drunk on the second part of the hike (IM).", "bpq": "What is 100% of his water?" }
       ],
       "reads": {

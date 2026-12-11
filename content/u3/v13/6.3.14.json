@@ -59,14 +59,16 @@
           "9.6. Possible strategies: \\(6 \\boldcdot 2 = 12\\) and \\(\\frac{8}{10} \\boldcdot 12 = 9.6\\) (or \\(6 \\boldcdot (0.8) = 4.8\\) and \\((4.8) \\boldcdot 2 = 9.6\\))",
           "10.8. Possible strategies: \\((4.5) \\boldcdot 4 = 18\\) and \\(\\frac{6}{10} \\boldcdot 18 = 10.8\\) (or \\((0.6) \\boldcdot 4 = 2.4\\) and \\((2.4) \\boldcdot (4.5) = 10.8\\))"
         ],
-        "strongSentence": "The product 6 · 2 = 12 corresponds to 100%, so 6 · (0.8) · 2, which is 0.8 of 12, corresponds to 80%: 80% of 12 is 9.6. Likewise, 4.5 · 4 = 18 corresponds to 100%, so 0.6 of 18 corresponds to 60%: 10.8.",
-        "path": "generated",
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "___ corresponds to 100%, so ___ corresponds to ___%.",
+        "reflection": "How could a student say this using today’s sentence frame?",
         "gate": {
           "imUsesFrame": false,
           "imUsesDemands": false,
-          "words": 46,
-          "frameOk": true,
-          "mathChecked": true
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
         }
       },
       "strategies": [
@@ -229,7 +231,7 @@
       ],
       "reads": {
         "r1": "A store sells music devices. Jada wants to buy one, and we work out what she can afford. Your partner has facts you need.",
-        "r2": "Device A is $15, B is $25 and C is $40. Jada has 60% of Device C’s price. On card 2, she has $24, which is 40% of Device D’s price. We are asked what she can afford, what percentage of Device B’s price she has, and what Device D costs.",
+        "r2": "A store sells Devices A, B and C. The problem card asks which device Jada can afford and what percentage of Device B’s price she has, but it gives no prices or amounts. Those are on the data card.",
         "r3": "Ask for one fact at a time and say why. Then use a double number line or table with the right price at 100%: 10% of $40 is $4; each dollar of $25 is 4%; 10% of Device D is $6."
       },
       "monitor": {
@@ -244,7 +246,7 @@
           "How could the same strategy solve the second problem? How could you solve it more quickly?"
         ],
         "stamps": [
-          "Jada has $24, 60% of $40. That is 96% of $25, so she can afford only Device A.",
+          "Jada has $24, 60% of $40, so she can afford only Device A ($15). $24 is 96% of Device B’s $25.",
           "If $24 is 40% of Device D’s price, then $6 is 10% and $60 is 100%."
         ]
       },
