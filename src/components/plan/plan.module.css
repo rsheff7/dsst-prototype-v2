@@ -67,8 +67,24 @@
 .printRecord h2 { font-size: 11pt; margin: 0 0 3pt; text-transform: uppercase; letter-spacing: 0.04em; }
 .printRecord p, .printRecord ul { margin: 0 0 3pt; }
 .printRecord ul { padding-left: 16pt; }
-.prMeta { color: #444; font-size: 9pt; margin-bottom: 8pt !important; }
+.prMeta { color: #444; font-size: 9pt; margin-bottom: 1pt !important; }
+.prMeta:last-of-type { margin-bottom: 8pt !important; }
 .prBlock { padding: 4pt 0 4pt 8pt; margin-bottom: 6pt; break-inside: avoid; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+/* The record on screen (Step 6 Preview), the same page as the print. */
+.recordScreen { display: block; font-size: 14px; line-height: 1.45; color: var(--color-ink); }
+.recordScreen h1 { font-size: 17px; margin: 0 0 4px; }
+.recordScreen h2 { font-size: 13px; margin: 0 0 4px; text-transform: uppercase; letter-spacing: 0.04em; }
+.recordScreen p { margin: 0 0 4px; overflow-wrap: anywhere; }
+.recordScreen .prBlock { margin-bottom: 10px; }
+.prCard { font-size: 1em; margin: 8pt 0 2pt; padding-top: 4pt; border-top: 1px solid #ccc; }
+.prPair { margin: 0 0 6pt; break-inside: avoid; }
+.prLabel { font-weight: 700; margin-bottom: 1pt !important; }
+.prPremo { color: #555; }
+.prSeen { color: #b04a1c; }
+.prEmpty { color: #777; font-style: italic; }
+.prTable { width: 100%; border-collapse: collapse; margin: 2pt 0 4pt; table-layout: fixed; }
+.prTable th, .prTable td { border: 1px solid #bbb; padding: 3pt 5pt; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.prTable th { font-size: 0.85em; background: #f1f1f1; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 @page { margin: 0.5in; }
 
 .srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
