@@ -10,6 +10,7 @@ import { activitySlot, activityHeading } from '@/lib/activityLabel';
 import EldProficiencyView from '@/components/shared/EldProficiencyView';
 import LevelSupports from '@/components/collab/LevelSupports';
 import { useLesson } from '@/lib/lessonContext';
+import { bandForLevel } from '@/lib/eld';
 
 function activityLabel(activityId: string, activityTitle: string): string {
   const slot = activitySlot(activityTitle);
@@ -34,6 +35,10 @@ const SCENARIO_TYPE_META: Record<ScenarioType, { label: string; color: string }>
   'on-track': { label: 'On track', color: 'var(--color-moves)' },
   'partial-understanding': { label: 'Partial understanding', color: 'var(--color-ink-muted)' },
   'productive-struggle': { label: 'Productive struggle', color: 'var(--color-adapt)' },
+  // Authored lessons (Collab): moments about running the routine.
+  'routine-breakdown': { label: 'Routine breaking down', color: 'var(--color-adapt)' },
+  'run-routine': { label: 'Running the routine', color: 'var(--color-pathway)' },
+  'which-work-first': { label: 'Who shares first', color: 'var(--color-pathway)' },
 };
 
 // Defensive lookup: if the model emitted a scenario_type that slipped past
@@ -194,6 +199,14 @@ function ScenarioCard({
         >
           {meta.label}
         </span>
+        {scenario.more && (
+          <span
+            className="text-[10px] font-bold uppercase tracking-[0.08em] px-2 py-0.5 rounded-full border border-line text-ink-muted"
+            title="In Premo's notes for this lesson, but not in Premo Prep"
+          >
+            More to watch for
+          </span>
+        )}
         {scenario.is_mll && (
           <span
             className="text-[10px] font-bold uppercase tracking-[0.08em] px-2 py-0.5 rounded-full"
@@ -514,6 +527,14 @@ export default function MoveWalkthrough({ lesson }: Props) {
                             >
                               {metaFor(s.scenario_type).label}
                             </span>
+                            {s.more && (
+                              <span
+                                className="inline-block text-[9px] font-bold uppercase tracking-[0.08em] px-1.5 py-0.5 rounded-full border border-line text-ink-muted"
+                                title="In Premo's notes for this lesson, but not in Premo Prep"
+                              >
+                                More to watch for
+                              </span>
+                            )}
                             {s.is_mll && (
                               <span
                                 className="inline-block text-[9px] font-bold uppercase tracking-[0.08em] px-1.5 py-0.5 rounded-full"
@@ -536,7 +557,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
                       </div>
 
                       <div className="pl-5">
-                        {(!s.is_mll || lesson.level_supports) && s.flat_move && (
+                        {(!s.is_mll || lesson.level_supports) && s.flat_move?.move && (
                           <>
                             <span className="text-[10px] font-semibold uppercase tracking-[0.1em]" style={{ color: ACCENT }}>
                               Move
@@ -657,6 +678,14 @@ export default function MoveWalkthrough({ lesson }: Props) {
         >
           {metaFor(current.scenario_type).label}
         </span>
+        {current.more && (
+          <span
+            className="text-[10px] font-bold uppercase tracking-[0.08em] px-2 py-0.5 rounded-full border border-line text-ink-muted"
+            title="In Premo's notes for this lesson, but not in Premo Prep"
+          >
+            More to watch for
+          </span>
+        )}
         {current.is_mll && (
           <span
             className="text-[10px] font-bold uppercase tracking-[0.08em] px-2 py-0.5 rounded-full"
@@ -725,13 +754,34 @@ export default function MoveWalkthrough({ lesson }: Props) {
 
       {/* Move (flat or proficiency-branched) */}
       <div className="mb-6">
-        {(!current.is_mll || lesson.level_supports) && current.flat_move && (
+        {(!current.is_mll || lesson.level_supports) && current.flat_move && (current.flat_move.move || current.flat_move.avoid) && (
           <>
             <p className="text-[10px] font-semibold uppercase tracking-[0.12em] mb-3" style={{ color: ACCENT }}>
               Recommended move
             </p>
             <MoveCard move={current.flat_move} />
           </>
+        )}
+
+        {/* Authored lessons: the moment's own moves by level, for the level picked in the header. */}
+        {lesson.level_supports && current.proficiency_moves && (
+          <div className="mt-5 space-y-3">
+            <p className="text-[10px] font-semibold uppercase tracking-[0.12em]" style={{ color: MLL_ACCENT }}>
+              {selectedWidaLevel ? `For a student at Level ${selectedWidaLevel}` : 'By level'}
+            </p>
+            {(['emerging', 'developing', 'expanding'] as const)
+              .filter((b) => !selectedWidaLevel || b === bandForLevel(selectedWidaLevel))
+              .map((b) => (
+                <div key={b}>
+                  {!selectedWidaLevel && (
+                    <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-1.5">
+                      {b === 'emerging' ? 'Levels 1–2' : b === 'developing' ? 'Levels 3–4' : 'Levels 5–6'}
+                    </p>
+                  )}
+                  <MoveCard move={current.proficiency_moves![b]} />
+                </div>
+              ))}
+          </div>
         )}
 
         {/* Authored lessons: Prep's response above, and Prep's crux supports by level below. */}

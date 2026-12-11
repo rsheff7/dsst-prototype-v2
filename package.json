@@ -11,7 +11,8 @@
     "check:mlr": "node --test --experimental-strip-types src/lib/mlrSelection.test.ts",
     "check:prep": "node --test --experimental-strip-types src/lib/prep/prepModel.test.ts",
     "check:u3": "node scripts/u3-check.mjs && node --test --experimental-strip-types src/lib/u3/marks.test.ts",
-    "check": "npm run check:eld && npm run check:mlr && npm run check:prep && npm run check:u3",
+    "check:collab": "node scripts/collab-match-check.mjs",
+    "check": "npm run check:eld && npm run check:mlr && npm run check:prep && npm run check:u3 && npm run check:collab",
     "variance": "node benchmarks/variance/harness.mjs",
     "pregenerate": "node scripts/pregenerate.mjs",
     "release": "node scripts/release.mjs"

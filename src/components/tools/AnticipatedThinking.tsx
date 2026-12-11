@@ -141,6 +141,14 @@ export default function AnticipatedThinking({ lesson }: Props) {
                     >
                       {styles.badge}
                     </span>
+                    {pattern.more && (
+                      <span
+                        className="rounded-full border border-line px-2 py-0.5 text-[10px] font-semibold text-ink-muted"
+                        title="In Premo's notes for this lesson, but not in Premo Prep"
+                      >
+                        More to watch for
+                      </span>
+                    )}
                     {pattern.is_mll_specific && (
                       <span
                         className="rounded-full px-2 py-0.5 text-[10px] font-semibold"

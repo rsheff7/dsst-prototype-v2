@@ -84,6 +84,8 @@ export interface ThinkingPattern {
   move: string;
   is_mll_specific: boolean;
   mlr?: MlrRef;
+  /** Authored lessons: in the Premo layer but not in Premo Prep ("More to watch for"). */
+  more?: boolean;
 }
 
 export interface SentenceFrame {
@@ -121,7 +123,11 @@ export type ScenarioType =
   | 'productive-insight'
   | 'on-track'
   | 'partial-understanding'
-  | 'productive-struggle';
+  | 'productive-struggle'
+  // Authored lessons (Collab): moments about running a routine rather than a student's thinking.
+  | 'routine-breakdown'
+  | 'run-routine'
+  | 'which-work-first';
 
 export interface DecisionScenario {
   scenario_type: ScenarioType;
@@ -133,6 +139,8 @@ export interface DecisionScenario {
   mll_framework_note: string | null;
   mlr?: MlrRef;
   proficiency_divergence_note?: string | null;
+  /** Authored lessons: in the Premo layer but not in Premo Prep ("More to watch for"). */
+  more?: boolean;
 }
 
 export interface DecisionGuideActivity {

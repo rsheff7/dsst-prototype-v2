@@ -22,6 +22,8 @@ import type { MlrNumber } from '@/lib/mlrs';
 import type { U3Lesson } from './types';
 import type { PlanLesson } from './planTypes';
 import type { V13Lesson } from './v13Types';
+import type { CollabMatch } from './collabMatch';
+import type { DecisionScenario, ScenarioType, TeacherMove } from '@/lib/types';
 
 /** IM's \( … \) math as plain text, since the tools render strings (MathText's rules). */
 export function plainMath(text: string): string {
@@ -54,7 +56,7 @@ const SLOT_FUNCTION: Record<string, string> = { 'warm-up': 'Warm-up', activity: 
 const groupingShort = (g?: string) => (g ? g.split(/[:.(]/)[0].trim() : '');
 const isLanguage = (s: string) => /^language\b/i.test(s.trim());
 
-export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | null): LessonData {
+export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | null, match: CollabMatch | null = null): LessonData {
   const { im, premo } = lesson;
   const [grade, unit, num] = im.code.split('.');
   const actPlan = (id: string) => plan.activities.find((a) => a.id === id);
@@ -98,46 +100,117 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
   });
   const totalMinutes = im.activities.reduce((n, a) => n + Number(a.minutes || 0), 0) + Number(v13?.coolDown.minutes ?? im.coolDown.minutes ?? 0);
 
-  const thinking: AnticipatedThinkingActivity[] = im.activities.map((a) => ({
-    activity_id: a.id,
-    patterns: [
-      ...pairs(a.id).map(
-        (p): ThinkingPattern => ({
+  // ---- Thinking and Moves: Prep's lists, with the matched Premo moments and patterns attached.
+  const momentOf = (id: string | null) => (id ? premo.moments.find((m) => m.id === id) ?? null : null);
+  const patternOf = (i: number | null) => (i === null ? null : premo.patterns[i] ?? null);
+  const PATTERN_TYPE: Record<string, ThinkingPattern['type']> = { error: 'misconception', almost: 'partial', build: 'on-track', stretch: 'extension', language: 'language-math' };
+  const SCENARIO_OF_PATTERN: Record<string, ScenarioType> = { error: 'common-error', almost: 'partial-understanding', language: 'common-error', build: 'on-track', stretch: 'productive-insight' };
+  const SCENARIO_OF_MOMENT: Record<string, ScenarioType> = {
+    'student-thinking': 'partial-understanding',
+    'im-misconception': 'common-error',
+    language: 'common-error',
+    'routine-breakdown': 'routine-breakdown',
+    'run-routine': 'run-routine',
+    'teacher-move': 'run-routine',
+    'which-work-first': 'which-work-first',
+  };
+  const why = (p: { why: string; shows: string } | null) => (p ? t(`${p.why} ${p.shows}`) : '');
+  const byBand = (m: ReturnType<typeof momentOf>): DecisionScenario['proficiency_moves'] => {
+    if (!m?.byBand) return null;
+    const one = (b: 'emerging' | 'developing' | 'expanding'): TeacherMove => {
+      const x = m.byBand![b];
+      return { move: t(x.move), say: x.say ? t(x.say) : null, nonverbal: x.nonverbal ? t(x.nonverbal) : null, avoid: t(m.dont) };
+    };
+    return { emerging: one('emerging'), developing: one('developing'), expanding: one('expanding') };
+  };
+  const mlrOfMoment = (m: ReturnType<typeof momentOf>) => (m?.routine ? mlrOf(m.routine) : undefined);
+
+  const thinking: AnticipatedThinkingActivity[] = im.activities.map((a) => {
+    const mt = match?.activities[a.id];
+    const ps = pairs(a.id);
+    const ss = strategies(a.id);
+    const patterns: ThinkingPattern[] = [
+      ...ps.map((p, i): ThinkingPattern => {
+        const hit = mt?.matches.find((x) => x.pair === i);
+        const pat = patternOf(hit?.pattern ?? null);
+        const mom = momentOf(hit?.moment ?? null);
+        const lang = isLanguage(p.error) || pat?.type === 'language';
+        return {
           label: t(p.error),
-          type: isLanguage(p.error) ? 'language-math' : 'misconception',
+          type: pat ? PATTERN_TYPE[pat.type] : lang ? 'language-math' : 'misconception',
           frequency: undefined as unknown as ThinkingPattern['frequency'],
-          description: '',
+          description: pat ? why(pat) : t(mom?.means),
           move: t(p.bpq),
-          is_mll_specific: isLanguage(p.error),
-        }),
-      ),
-      ...strategies(a.id).map(
-        (s): ThinkingPattern => ({
+          is_mll_specific: lang,
+          ...(lang && mlrOfMoment(mom) ? { mlr: mlrOfMoment(mom) } : {}),
+        };
+      }),
+      ...ss.map((s, i): ThinkingPattern => {
+        const pat = patternOf(mt?.strategies.find((x) => x.strategy === i)?.pattern ?? null);
+        return {
           label: t(s),
-          type: 'on-track',
+          type: pat ? PATTERN_TYPE[pat.type] : 'on-track',
           frequency: undefined as unknown as ThinkingPattern['frequency'],
-          description: '',
+          description: why(pat),
           move: '',
           is_mll_specific: false,
-        }),
-      ),
-    ],
-    sentence_frames: a.id === premo.crux ? ts(v13?.frames.length ? v13.frames : plan.crux.release.byBand.developing.supports ?? []).map((frame) => ({ frame })) : [],
-    questions_to_listen_for: [],
-  }));
+        };
+      }),
+      ...(mt?.more.patterns ?? []).map((n): ThinkingPattern => {
+        const pat = premo.patterns[n];
+        return {
+          label: t(pat.says),
+          type: PATTERN_TYPE[pat.type] ?? 'partial',
+          frequency: undefined as unknown as ThinkingPattern['frequency'],
+          description: why(pat),
+          move: '',
+          is_mll_specific: pat.type === 'language',
+          more: true,
+        };
+      }),
+    ];
+    return {
+      activity_id: a.id,
+      patterns,
+      sentence_frames: a.id === premo.crux ? ts(v13?.frames.length ? v13.frames : plan.crux.release.byBand.developing.supports ?? []).map((frame) => ({ frame })) : [],
+      questions_to_listen_for: [],
+    };
+  });
 
-  const moves: DecisionGuideActivity[] = im.activities.map((a) => ({
-    activity_id: a.id,
-    scenarios: pairs(a.id).map((p) => ({
-      scenario_type: 'common-error' as const,
-      label: t(p.error),
-      interpretation: '',
-      is_mll: isLanguage(p.error),
-      flat_move: { move: t(p.response ?? p.bpq), say: p.response ? t(p.bpq) : null, nonverbal: null, avoid: '' },
-      proficiency_moves: null,
-      mll_framework_note: null,
-    })),
-  }));
+  const moves: DecisionGuideActivity[] = im.activities.map((a) => {
+    const mt = match?.activities[a.id];
+    const matched: DecisionScenario[] = pairs(a.id).map((p, i) => {
+      const hit = mt?.matches.find((x) => x.pair === i);
+      const pat = patternOf(hit?.pattern ?? null);
+      const mom = momentOf(hit?.moment ?? null);
+      const lang = isLanguage(p.error) || pat?.type === 'language' || mom?.kind === 'language';
+      return {
+        scenario_type: pat ? SCENARIO_OF_PATTERN[pat.type] : 'common-error',
+        label: t(p.error),
+        interpretation: t(mom?.means),
+        is_mll: lang,
+        flat_move: { move: t(p.response ?? p.bpq), say: p.response ? t(p.bpq) : null, nonverbal: null, avoid: t(mom?.dont) },
+        proficiency_moves: byBand(mom),
+        mll_framework_note: null,
+        ...(mlrOfMoment(mom) ? { mlr: mlrOfMoment(mom) } : {}),
+      };
+    });
+    const extra: DecisionScenario[] = (mt?.more.moments ?? [])
+      .map((id) => momentOf(id))
+      .filter((m): m is NonNullable<typeof m> => !!m)
+      .map((m) => ({
+        scenario_type: SCENARIO_OF_MOMENT[m.kind] ?? 'partial-understanding',
+        label: t(m.see),
+        interpretation: t(m.means),
+        is_mll: m.kind === 'language',
+        flat_move: { move: m.say ? t(`Say: “${m.say}”`) : '', say: null, nonverbal: null, avoid: t(m.dont) },
+        proficiency_moves: byBand(m),
+        mll_framework_note: null,
+        ...(mlrOfMoment(m) ? { mlr: mlrOfMoment(m) } : {}),
+        more: true,
+      }));
+    return { activity_id: a.id, scenarios: [...matched, ...extra] };
+  });
 
   const mlrs: MlrInferenceActivity[] = im.activities.map((a) => ({
     activity_id: a.id,

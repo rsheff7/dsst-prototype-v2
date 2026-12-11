@@ -326,6 +326,9 @@ const SCENARIO_LABEL: Record<ScenarioType, string> = {
   'on-track': 'On track',
   'partial-understanding': 'Partial understanding',
   'productive-struggle': 'Productive struggle',
+  'routine-breakdown': 'Routine breaking down',
+  'run-routine': 'Running the routine',
+  'which-work-first': 'Who shares first',
 };
 
 // Rehearsal favours the moments most likely to derail the crux.

@@ -7,6 +7,7 @@ import { getLesson } from '@/lib/u3/content';
 import { getPlan } from '@/lib/u3/planContent';
 import { getV13 } from '@/lib/u3/v13Content';
 import { u3ToCollab } from '@/lib/u3/toCollab';
+import { getCollabMatch } from '@/lib/u3/collabMatch';
 import { useLesson } from '@/lib/lessonContext';
 import CollabTools from '@/components/collab/CollabTools';
 
@@ -17,7 +18,7 @@ export default function CollabLessonPage() {
   const data = useMemo(() => {
     const lesson = getLesson(code);
     const plan = getPlan(code);
-    return lesson && plan ? u3ToCollab(lesson, plan, getV13(code)) : null;
+    return lesson && plan ? u3ToCollab(lesson, plan, getV13(code), getCollabMatch(code)) : null;
   }, [code]);
   const { setLesson } = useLesson();
   const [mounted, setMounted] = useState(false);
