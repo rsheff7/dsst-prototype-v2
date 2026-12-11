@@ -19,7 +19,8 @@
   "Revised 2026-10-24: added cruxLanguage.byBand.*.stretch, the extra step for the higher level in each band (Levels 2, 4, 6), under the level-tier rule in src/lib/prep/levelTiers.ts.",
   "2026-12-01: R5 rebuilt to DSST’s language spec (docs/language-spec.md): cruxLanguage.byBand frame and stretch now mirror the plan’s release supports (portable patterns, replacing the Premo-only frames); produceToday adds “per”; developing entry and m9 move refer to the supports for their level.",
   "2026-12-01: Elena’s R5 review applied: byBand frames and stretches re-mirrored from the plan’s speed-friendly supports.",
-  "2026-12-01: Dec 4 persona fixes: either/or blanks now “(or ___)”; “there is (or are)”; m9 Levels 1–2 way in uses the same boxes as the release card."
+  "2026-12-01: Dec 4 persona fixes: either/or blanks now “(or ___)”; “there is (or are)”; m9 Levels 1–2 way in uses the same boxes as the release card.",
+  "2026-12-10 DRAFT for Robert (persona review of Collab, Elena): (1) every band now reaches IM’s 28-oz question in its entry and reaching lines; before, only Levels 5–6 did, which lowered the math for Levels 1–4. Supports and stretches still carry no 28-oz items (Dec 1 decision). (3) The “1 can: $___” box is no longer the setup for every student or the Levels 1–2 way in: IM gives “consider the price per one can” as the response to students who look only at cans or only at price, so the box is added then (reverses the Dec 4 persona fix). (4) Levels 3–4 frame “For every one ___, there is (or are) ___ ___.” replaced with “Each ___ costs (or covers) ___.”: the old frame reads most naturally as “for every one dollar, there are 1.33 cans,” the reversed rate m8 warns about; the new one still carries speeds (“each minute covers 140 meters”) (reverses Elena’s Dec 1 choice). Not reviewed by a person."
  ],
  "crux": "5.3",
  "cruxWhy": "5.3 is where the lesson’s goal of comparing by “how much for 1” becomes the whole task: four ads written four different ways, and the fair way to compare them is the price per can. IM’s notes for the class discussion at the end say its purpose is to help students see “that computing and comparing the price per 1 is an efficient way to compare rates in a unit price context,” and to highlight division, the efficient strategy the lesson narrative names. The cool-down is the same kind of shopping problem. 5.2 sets it up with speeds.",
@@ -193,7 +194,7 @@
     "emerging": {
      "say": "Which store is best? Show me how you know.",
      "move": "They point to the ad, write its price for one can under it, then point to the other ads to compare.",
-     "nonverbal": "Point to the empty “1 can: $___” box under each ad. They write the cost of 1 can in each box."
+     "nonverbal": "Draw a “1 can: $___” box under each ad they compared. They write the cost of 1 can in each box."
     },
     "developing": {
      "say": "Which store is best, and how do you know? Say its price per can.",
@@ -350,18 +351,18 @@
   ],
   "byBand": {
    "emerging": {
-    "entry": "Before writing, they label each ad with its price for one can, then write the best store and compare its price per can with another store’s. They can work it out first in any language they share with a partner.",
+    "entry": "Before writing, they show a partner what they will compare in each ad, in words or by pointing. Then they write the best deal, compare it with another, and say how the 28-oz can compares. They can work it out first in any language they share with a partner.",
     "frame": "The unit price (or speed) of ___ is ___ per ___.",
     "does": "They can pick the ad that looks cheapest and point to its price for one can.",
-    "reaching": "Naming the best store and its price per can in a short written sentence.",
+    "reaching": "Naming the best deal and its price per can, then saying whether the 28-oz can costs more for the same amount of beans.",
     "stretch": "___ is the better choice because ___ per ___ is less (or more) than ___ per ___."
    },
    "developing": {
-    "entry": "They write a first draft with the supports for their level, read it to each partner, and add one detail after each round. They can work it out first in any language they share with a partner.",
-    "frame": "For every one ___, there is (or are) ___ ___.",
+    "entry": "They write a first draft with the supports for their level, read it to each partner, and add one detail after each round. One detail says how the 28-oz can compares. They can work it out first in any language they share with a partner.",
+    "frame": "Each ___ costs (or covers) ___.",
     "does": "They can name the best store and say that it costs less.",
-    "reaching": "Saying price per can and comparing it with another store’s in one sentence.",
-    "stretch": "___ is the better choice because, for every one ___, there is (or are) ___ less (or more) ___."
+    "reaching": "Saying price per can and comparing it with another ad’s in one sentence, then saying what to compare for the 28-oz can.",
+    "stretch": "___ is the better choice because each ___ costs (or covers) ___ less (or more) than at ___."
    },
    "expanding": {
     "entry": "They write freely, then in each partner round ask for one missing detail: which unit, or which store it beats. They can work it out first in any language they share with a partner.",
@@ -404,7 +405,7 @@
   ]
  },
  "beforeClass": [
-  "Ads on the board for Stronger and Clearer Each Time (MLR 1): copy the four bean ads with an empty “1 can: $___” box under each.",
+  "Ads on the board for Stronger and Clearer Each Time (MLR 1): copy the four bean ads. Add “1 can: $___” boxes only if students compare cans or prices alone.",
   "Runners’ information for Co-Craft Questions (MLR 5), where pairs write questions in 5.2: have it ready to show without the questions.",
   "Chart for the class discussion at the end of 5.3: two columns, “rate as given” and “rate per 1,” with the runners and the ads."
  ]
