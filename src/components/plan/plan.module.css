@@ -293,3 +293,12 @@
 .ippEmpty { color: #888; font-style: italic; min-height: 2.6em; }
 .ippTagN { font-weight: 400; font-size: 11px; color: #666; text-align: right; }
 .ippTwo > div + div:not(.ippPremo) { border-left: 1px solid #e3e3e3; }
+/* Step 6 fold-out sections */
+.ippScreen { background: none; border: 0; padding: 0; display: grid; gap: 10px; }
+.ippScreen .ippHead { padding: 0 2px 2px; }
+.fold > summary { display: flex !important; align-items: center; justify-content: space-between; gap: 10px; }
+.fold > summary::after { content: ''; width: 8px; height: 8px; border-right: 2px solid #666; border-bottom: 2px solid #666; transform: rotate(45deg); margin-right: 4px; transition: transform .15s; flex: none; }
+.fold[open] > summary::after { transform: rotate(-135deg); }
+.foldTitle { font-weight: 600; font-size: 15px; }
+.foldIn { padding: 4px 12px 12px; display: grid; gap: 10px; }
+.foldIn > .ippCard:first-child { margin-top: 8px; }

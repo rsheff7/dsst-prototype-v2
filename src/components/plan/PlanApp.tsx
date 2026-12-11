@@ -1167,7 +1167,7 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
   type Block = Card | { kind: 'note'; label?: string; text: string; muted?: boolean };
   type Sec = { title: string; blocks: Block[] };
   const BPQ_COLS: [string, string] = ['Anticipated error/misconception', 'Back pocket question'];
-  const withPremo = !st.shown['rec:noPremo'];
+  const withPremo = true;
   const seenFirst = (...keys: string[]) => keys.some((key) => !!st.reveals[key] && !st.reveals[key].withInput);
   const keyLabel = (key: string) => {
     const step = STEPS.find((x) => x.key === key);
@@ -1412,7 +1412,16 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
     }
     return plain(L.join('\n'));
   };
-  /** The document as a page: printed, and shown on screen under Preview. */
+  /** A section that opens and closes, so Step 6 stays short. */
+  const fold = (title: string, body: ReactNode, key?: string) => (
+    <details key={key ?? title} className={cx(s.acc, p.fold)}>
+      <summary>
+        <span className={p.foldTitle}>{title}</span>
+      </summary>
+      <div className={p.foldIn}>{body}</div>
+    </details>
+  );
+  /** The document as a page: printed, and shown on screen as fold-out sections. */
   const recordBody = (screen: boolean) => {
     const table = (rows: [string, string][], premo?: boolean) => (
       <table className={cx(p.ippTable, premo && p.ippPremoText)}>
@@ -1462,10 +1471,8 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
             {!screen && <div>Teacher: ____________</div>}
           </div>
         </header>
-        {docSections().map((x) => (
-          <div key={x.title} className={p.ippSec}>
-            <h2>{x.title}</h2>
-            {x.blocks.map((b, j) =>
+        {docSections().map((x) => {
+          const inner = x.blocks.map((b, j) =>
               b.kind === 'note' ? (
                 b.label && !b.text ? (
                   <h3 key={j} className={p.ippSub}>
@@ -1520,9 +1527,16 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
                   )}
                 </div>
               ),
-            )}
-          </div>
-        ))}
+          );
+          return screen ? (
+            fold(x.title, inner, x.title)
+          ) : (
+            <div key={x.title} className={p.ippSec}>
+              <h2>{x.title}</h2>
+              {inner}
+            </div>
+          );
+        })}
       </section>
     );
   };
@@ -1531,8 +1545,7 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
   const stepRecord = () => (
     <div className={s.stackLg}>
       <section className={cx(s.card, s.stack)}>
-        <h3>Your intellectual prep</h3>
-        <p className={cx(s.muted, s.small)}>Your intellectual prep for this lesson: on each card, what it asks for, what you wrote, and Premo’s guidance. For your planning folder and your coach.</p>
+        <p className={s.small}>Share your plan with your coach, or keep a copy in your planning folder. Open any section below to check it first.</p>
         <div className={s.duo}>
           <button
             type="button"
@@ -1581,18 +1594,11 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
             Download
           </button>
         </div>
-        <Check on={withPremo} onClick={() => toggle('shown', 'rec:noPremo')}>
-          Include Premo’s versions
-        </Check>
-        <details className={s.acc}>
-          <summary>
-            <b>Preview</b>
-          </summary>
-          <div className={s.accIn}>{recordBody(true)}</div>
-        </details>
       </section>
-      <section className={s.stack}>
-        <h3>The language objective to post</h3>
+      {recordBody(true)}
+      {fold(
+        'The language objective to post',
+        <div className={s.stack}>
         <p className={s.small}>
           <b>The level labels are for you, not your students.</b> Leave them off when you post the board, so no one is marked by level in front of the class.
         </p>
@@ -1625,9 +1631,11 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
         >
           Print it
         </button>
-      </section>
-      <section className={cx(s.card, s.stack)}>
-        <h3>What your coach will look for</h3>
+        </div>,
+      )}
+      {fold(
+        'What your coach will look for',
+        <div className={s.stack}>
         <p className={cx(s.muted, s.small)}>Built from your own plan. Where you haven’t written something yet, Premo’s version stands in.</p>
         {checklist().map((i, j) =>
           i.kind !== 'note' ? null : i.label && !i.text ? (
@@ -1641,19 +1649,19 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
             </p>
           ),
         )}
-      </section>
-      {plan.beforeClass.length > 0 && (
-        <section className={cx(s.card, s.stack)}>
-          <h3>Before class tomorrow</h3>
+        </div>,
+      )}
+      {plan.beforeClass.length > 0 &&
+        fold(
+          'Before class tomorrow',
           <div className={s.checks}>
             {plan.beforeClass.map((t, i) => (
               <Check key={i} on={!!st.ticks[`bc#${i}`]} onClick={() => toggle('ticks', `bc#${i}`)}>
                 <MathText>{t}</MathText>
               </Check>
             ))}
-          </div>
-        </section>
-      )}
+          </div>,
+        )}
     </div>
   );
 
