@@ -810,7 +810,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
                     })()}
                   </p>
                   {(() => {
-                    // Prep's level-tier rule: a band's text, worded for the lowest level picked in it.
+                    // Prep’s level-tier rule: a band’s text, worded for the lowest level picked in it (R6, Robert, Dec 11).
                     const ls = selectedWidaLevels.filter((l) => bandForLevel(l) === b);
                     const mv = current.proficiency_moves![b];
                     if (!ls.length) return <MoveCard move={mv} />;

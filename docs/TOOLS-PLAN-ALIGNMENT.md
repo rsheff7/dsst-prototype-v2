@@ -49,7 +49,7 @@ I coached math teachers for years. The meeting that changes practice is the one 
 
 None of this is a content error in the usual sense. Each file was right when it was written. It's a structural problem: the same idea has more than one home.
 
-**With v1.3.0 as the anchor, each of these is settled by what v1.3.0 shows.** For the CLO, the misconceptions and the frames, it reads the v1.3.0 authored file first and falls back to the plan file (`PlanApp.tsx`: `v13?.clo … ?? plan.clo.board`, `premoPairs`, `framesBox`); the by-level supports come from `plan.crux.release.byBand`, and the goal, crux, rigor check and keep/cut lists from the Premo layer. So the one CLO is `v13.clo` (with "whereas"), the crux's misconceptions are the three in 4B, and the by-level supports are the plan file's, not the copy in `premo.cruxLanguage`. Collab adopts the same rule. The extra Premo-layer entries don't disappear: Collab shows them, tagged "More to watch for" (R5, decided Dec 11).
+**With v1.3.0 as the anchor, each of these is settled by what v1.3.0 shows.** For the CLO, the misconceptions and the frames, it reads the v1.3.0 authored file first and falls back to the plan file (`PlanApp.tsx`: `v13?.clo … ?? plan.clo.board`, `premoPairs`, `framesBox`); the by-level supports come from `plan.crux.release.byBand`, and the goal, crux, rigor check and keep/cut lists from the Premo layer. So the one CLO is `v13.clo` (with "whereas"), the crux's misconceptions are the three in 4B, and the by-level supports are the plan file's, not the copy in `premo.cruxLanguage`. Collab adopts the same rule. The extra Premo-layer entries don't disappear: Collab shows them, tagged "More to watch for" (R5, decided Dec 10).
 
 ---
 
@@ -210,6 +210,7 @@ DSST's pilot Phase 1 runs Jan 5 to Feb 17. Neil's Technical Design (§1.1 scope 
 - **R3** *Decided Dec 10:* the DSST app runs off IM's teacher-edition content, ingested and authored as Unit 3 was for Prep: one authored pipeline, the model as drafter only. No lesson comes in by direct upload, and the upload tools are removed (§7.2, point 6). Still open: IM's own text as the floor when a lesson isn't reviewed in time (§7.2, point 3).
 - **R4** The coach's shared-plan view: an overlay in Premo Collab (this plan), or the separate document in the D5 mockup?
 - **R5** *Decided Dec 10:* Collab shows the Premo layer's moments and patterns that Prep doesn't, tagged "More to watch for". Each lesson has a match file (`content/u3/collab/<code>.json`) linking Prep's misconceptions and strategies to the Premo moments and patterns; Prep's wording stays on screen, and `npm run check:collab` fails if a moment or pattern is left out. Robert also approved the labels for routine moments: Routine breaking down, Running the routine, Who shares first. 6.3.5 is matched (draft); the other 16 lessons are not.
+- **R6** *Decided Dec 11:* when a teacher picks both levels in a band (Levels 1 and 2, 3 and 4, or 5 and 6), the band takes the lower level's tier, as Prep does: full supports and the home-language line, without the higher level's stretch. Collab follows Prep's rule (`tierOf` the lowest level picked), so the two views show the same supports.
 
 **Neil (infrastructure)**
 - **N1** May adapters from the authored content feed Premo Collab in January, behind a switch, inside the scope fence?
