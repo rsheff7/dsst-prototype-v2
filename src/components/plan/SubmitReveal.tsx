@@ -64,8 +64,8 @@ export default function SubmitReveal({
   hasInput: boolean;
   revealed?: RevealRecord;
   onReveal: (withInput: boolean) => void;
-  /** Flush the plan to storage now. */
-  onSave: () => void;
+  /** Flush the plan to storage now. Resolves false when the browser wouldn't store it. */
+  onSave: () => Promise<boolean> | void;
   reveal: ReactNode;
   revealTitle?: string;
   submitLabel?: string;
@@ -76,9 +76,11 @@ export default function SubmitReveal({
   afterReveal?: ReactNode;
 }) {
   const [savedAt, setSavedAt] = useState<number | null>(null);
-  const save = () => {
-    onSave();
-    setSavedAt(Date.now());
+  const [notSaved, setNotSaved] = useState(false);
+  const save = async () => {
+    const ok = (await onSave()) !== false;
+    setNotSaved(!ok);
+    setSavedAt(ok ? Date.now() : null);
   };
   if (locked)
     return (
@@ -120,7 +122,8 @@ export default function SubmitReveal({
             <button type="button" className={cx(s.btn, s.sm)} onClick={save}>
               Save my work
             </button>
-            {savedAt && <span className={cx(s.muted, s.small)}>Saved</span>}
+            {savedAt && !notSaved && <span className={cx(s.muted, s.small)}>Saved</span>}
+            {notSaved && <span className={cx(s.small, p.notSaved)}>Not saved on this device</span>}
           </div>
           <section className={cx(s.stack, s.reveal, p.srReveal)} aria-live="polite">
             <span className={s.lab}>

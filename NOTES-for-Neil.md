@@ -80,3 +80,24 @@ I worked from the sections the build directions cite (§2.3 allowlist, §6.4 pla
 - `reveals` is a new top-level map, not in the design.
 - `usePrepState.ts` (coach side, `/u3`, `/prep`) still uses localStorage directly; this build left it alone.
 - The phone layout has no desktop breakpoint. I removed the one desktop media query from `plan.module.css`.
+
+## Persona review fixes (Jordan, Priya), Dec 10
+
+- **planStore**
+  - `normalize` now checks every field and every activity (`normalizeAct`). A bad field falls back to empty; the rest of the plan is kept.
+  - `load` parses v2 and v1 separately, so a corrupt v2 entry falls back to the v1.2.0 plan.
+  - New `canStore()` probe.
+- **Save failures are shown**
+  - `flush` returns the save result. When the browser refuses, a "Not saved on this device" warning appears: `.saveWarn` / `.notSaved` in `plan.module.css`, in `--color-adapt`, the caution role DESIGN.md gives `--color-flag`.
+  - `SubmitReveal`'s `onSave` may now return `Promise<boolean>`.
+- **Error page:** `src/app/plan/[code]/error.tsx` is the lesson route's error boundary, so a crash shows Try again / Back to lessons. Inline styles use the tokens.
+- **Record gating:** Premo's version of a card prints in the record, and fills the coach checklist, only once that card's reveal is recorded (`opened(...)` in PlanApp).
+- **Activities**
+  - The crux toggle is locked on (`aria-disabled`).
+  - `chosen` always includes the crux.
+  - An activity unchecked after the teacher wrote for it still prints, titled "not chosen in Step 4".
+- **Smaller fixes**
+  - 6.3.17 (no cool-down): the Step 3 answer prints as "3. The closing check".
+  - In-class card: the teacher's own 4B rows are marked "(yours)", and their 4D criteria are labeled.
+  - Step 5's label now reads "While you say them:".
+  - The 4F coach options now say what to practice.

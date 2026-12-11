@@ -103,59 +103,122 @@ export function migrateV1toV2(old: unknown, cruxId: string): PlanState | null {
   };
 }
 
-/** A v2 plan with any missing or malformed field filled from a fresh one, so old saves never crash the page. */
+/** Only the string values of an object, over the defaults: a null or a number never reaches a .trim(). */
+const strs = <T extends Record<string, string>>(base: T, x: unknown): T => {
+  const out = { ...base };
+  for (const [k, v] of Object.entries(rec<unknown>(x))) if (typeof v === 'string') (out as Record<string, string>)[k] = v;
+  return out;
+};
+const bools = (x: unknown): Record<string, boolean> =>
+  Object.fromEntries(Object.entries(rec<unknown>(x)).filter(([, v]) => typeof v === 'boolean')) as Record<string, boolean>;
+const strMap = (x: unknown): Record<string, string> =>
+  Object.fromEntries(Object.entries(rec<unknown>(x)).filter(([, v]) => typeof v === 'string')) as Record<string, string>;
+const objs = (x: unknown): Record<string, unknown>[] =>
+  Array.isArray(x) ? x.filter((y): y is Record<string, unknown> => !!y && typeof y === 'object' && !Array.isArray(y)) : [];
+
+/** One activity's work, every field checked: anything malformed falls back to the fresh value, the rest is kept. */
+function normalizeAct(raw: unknown): ActPlan {
+  const b = freshAct();
+  const a = rec<unknown>(raw);
+  const rows = objs(a.misconceptions).map((r) => ({ error: str(r.error), bpq: str(r.bpq) }));
+  return {
+    exemplar: str(a.exemplar),
+    strategies: str(a.strategies),
+    misconceptions: rows.length ? rows : b.misconceptions,
+    reads: strs(b.reads, a.reads),
+    launchScript: str(a.launchScript),
+    monitor: strs(b.monitor, a.monitor),
+    monitorScript: str(a.monitorScript),
+    synthesis: strs(b.synthesis, a.synthesis),
+    rehearsal: objs(a.rehearsal).map((r) => ({ errorRef: str(r.errorRef), response: str(r.response) })).filter((r) => r.errorRef),
+    done: Array.isArray(a.done) ? (a.done.filter((x) => typeof x === 'string') as ActPlan['done']) : [],
+  };
+}
+
+/** A v2 plan with any missing or malformed field filled from a fresh one, so old or damaged saves never crash the page. */
 export function normalize(raw: unknown, cruxId: string): PlanState | null {
-  if (!raw || typeof raw !== 'object') return null;
-  const r = raw as Partial<PlanState>;
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return null;
+  const r = raw as Record<string, unknown>;
   if (r.schemaVersion !== PLAN_SCHEMA_VERSION) return null;
   const f = freshPlan(cruxId);
-  const act = Object.fromEntries(
-    Object.entries(rec<Partial<ActPlan>>(r.act)).map(([id, a]) => {
-      const b = freshAct();
-      return [
-        id,
-        {
-          ...b,
-          ...a,
-          misconceptions: Array.isArray(a.misconceptions) && a.misconceptions.length ? a.misconceptions : b.misconceptions,
-          reads: { ...b.reads, ...rec<string>(a.reads) },
-          monitor: { ...b.monitor, ...rec<string>(a.monitor) },
-          synthesis: { ...b.synthesis, ...rec<string>(a.synthesis) },
-          rehearsal: Array.isArray(a.rehearsal) ? a.rehearsal : [],
-          done: Array.isArray(a.done) ? a.done : [],
-        } as ActPlan,
-      ];
-    }),
+  const act = Object.fromEntries(Object.entries(rec<unknown>(r.act)).map(([id, a]) => [id, normalizeAct(a)]));
+  if (cruxId && !act[cruxId]) act[cruxId] = freshAct();
+  const selected = Array.isArray(r.activitiesSelected) ? r.activitiesSelected.filter((x): x is string => typeof x === 'string') : [];
+  const legacy = rec<unknown>(r.legacy);
+  const reveals = Object.fromEntries(
+    Object.entries(rec<unknown>(r.reveals))
+      .filter(([, v]) => v && typeof v === 'object')
+      .map(([k, v]) => {
+        const x = v as Record<string, unknown>;
+        return [k, { revealedAt: str(x.revealedAt), withInput: x.withInput === true }];
+      }),
+  );
+  const coachFlags = Object.fromEntries(
+    Object.entries(rec<unknown>(r.coachFlags))
+      .filter(([, v]) => v && typeof v === 'object')
+      .map(([k, v]) => {
+        const x = v as Record<string, unknown>;
+        return [k, { on: x.on === true, note: str(x.note) }];
+      }),
   );
   return {
     ...f,
-    ...r,
     schemaVersion: PLAN_SCHEMA_VERSION,
+    view: r.view === 'home' || r.view === 'step' || r.view === 'incl' ? r.view : f.view,
     step: STEP_KEYS.includes(r.step as StepKey) ? (r.step as StepKey) : 'endGoal',
-    completion: Array.isArray(r.completion) ? r.completion : [],
-    activitiesSelected: Array.isArray(r.activitiesSelected) && r.activitiesSelected.length ? r.activitiesSelected : f.activitiesSelected,
-    clo: { ...f.clo, ...rec<string>(r.clo) },
-    coolDown: { ...f.coolDown, ...rec<string>(r.coolDown) },
-    cells: rec<string>(r.cells),
+    completion: Array.isArray(r.completion) ? (r.completion.filter((x) => typeof x === 'string') as CompletionKey[]) : [],
+    actCursor: typeof r.actCursor === 'string' ? r.actCursor : f.actCursor,
+    started: typeof r.started === 'number' ? r.started : f.started,
+    levels: Array.isArray(r.levels) ? (r.levels.filter((x) => typeof x === 'number') as WidaLevel[]) : [],
+    activitiesSelected: selected.length ? Array.from(new Set([...(cruxId ? [cruxId] : []), ...selected])) : f.activitiesSelected,
+    clo: strs(f.clo, r.clo),
+    coolDown: strs(f.coolDown, r.coolDown),
+    cells: strMap(r.cells),
     act,
-    reveals: rec(r.reveals),
-    firstTry: rec<string>(r.firstTry),
-    coachFlags: rec<{ on: boolean; note: string }>(r.coachFlags),
-    shown: rec<boolean>(r.shown),
-    ticks: rec<boolean>(r.ticks),
-    flags: rec<boolean>(r.flags),
-    said: rec<boolean>(r.said),
+    reveals,
+    firstTry: strMap(r.firstTry),
+    coachFlags,
+    shown: bools(r.shown),
+    ticks: bools(r.ticks),
+    flags: bools(r.flags),
+    said: bools(r.said),
+    ...(Object.keys(legacy).length
+      ? { legacy: { ...(typeof legacy.cruxSentence === 'string' ? { cruxSentence: legacy.cruxSentence } : {}), ...(Object.keys(strMap(legacy.scripts)).length ? { scripts: strMap(legacy.scripts) } : {}) } }
+      : {}),
   };
 }
+
+/** Parse stored JSON; a corrupt entry reads as nothing rather than throwing. */
+const parse = (text: string | null): unknown => {
+  if (!text) return null;
+  try {
+    return JSON.parse(text);
+  } catch {
+    return null;
+  }
+};
 
 /** The teacher's saved plan for a lesson, migrated to v2; null when there is none. */
 export async function load(lessonId: string, cruxId = ''): Promise<PlanState | null> {
   const ls = storage();
   if (!ls) return null;
+  let v2Text: string | null = null;
+  let v1Text: string | null = null;
   try {
-    const v2 = normalize(JSON.parse(ls.getItem(keyV2(lessonId)) ?? 'null'), cruxId);
+    v2Text = ls.getItem(keyV2(lessonId));
+    v1Text = ls.getItem(keyV1(lessonId));
+  } catch {
+    return null;
+  }
+  try {
+    const v2 = normalize(parse(v2Text), cruxId);
     if (v2) return v2;
-    return migrateV1toV2(JSON.parse(ls.getItem(keyV1(lessonId)) ?? 'null'), cruxId);
+  } catch {
+    /* fall through to the v1.2.0 plan */
+  }
+  try {
+    const v1 = migrateV1toV2(parse(v1Text), cruxId);
+    return v1 ? normalize(v1, cruxId) : null;
   } catch {
     return null;
   }
@@ -167,6 +230,19 @@ export async function save(lessonId: string, plan: PlanState): Promise<boolean> 
   if (!ls) return false;
   try {
     ls.setItem(keyV2(lessonId), JSON.stringify(plan));
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+/** Whether this browser will store plans at all (false in some private modes, or when storage is full). */
+export function canStore(): boolean {
+  const ls = storage();
+  if (!ls) return false;
+  try {
+    ls.setItem('dsst-plan:probe', '1');
+    ls.removeItem('dsst-plan:probe');
     return true;
   } catch {
     return false;
