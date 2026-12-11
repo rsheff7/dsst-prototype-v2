@@ -13,17 +13,17 @@ import MoveWalkthrough from '@/components/tools/MoveWalkthrough';
 import QuickRead from '@/components/tools/QuickRead';
 import { ImButton } from '@/components/collab/ImNotes';
 
-/** The five tools for one lesson: from an uploaded PDF (/lesson) or Unit 3's authored content (/collab/<code>). */
+/** The five tools for one lesson, from Unit 3's authored content (/collab/<code>). */
 export default function CollabTools({
   lesson,
   onSavePlan,
   back,
-  prepHref = '/prep',
+  prepHref,
 }: {
   lesson: LessonData;
   onSavePlan?: () => void;
   back?: { href: string; label: string };
-  prepHref?: string;
+  prepHref: string;
 }) {
   const [activeTool, setActiveTool] = useState<ToolId>('quickread');
   return (

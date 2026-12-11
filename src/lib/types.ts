@@ -1,6 +1,5 @@
 import { MlrNumber } from './mlrs';
 import { ELSFGuidelineNumber } from './elsf';
-import { LLMResponse } from './llm-client';
 
 export interface MlrRef {
   number: MlrNumber;
