@@ -29,8 +29,8 @@ function whyHereFor(lesson: LessonData, activityId: string, mlr: MlrRef): string
   return a?.mlrs.find((m) => m.number === mlr.number)?.why_here;
 }
 
-const ACCENT = 'var(--color-moves)';
-const MLL_ACCENT = 'var(--color-thinking)';
+const ACCENT = 'var(--color-brand-primary)';
+const MLL_ACCENT = 'var(--sec-language-text)';
 
 const SCENARIO_TYPE_META: Record<ScenarioType, { label: string; color: string }> = {
   'common-error': { label: 'Common error', color: 'var(--color-demand-high-text)' },
@@ -92,8 +92,8 @@ function MoveCard({ move }: { move: TeacherMove }) {
           Move
         </p>
         <p
-          className="text-[1.025rem] leading-[1.5]"
-          style={{ color: 'var(--color-ontrack-text)', fontFamily: 'var(--font-dm-serif), serif' }}
+          className="text-[16px] leading-[1.5]"
+          style={{ color: 'var(--color-ontrack-text)' }}
         >
           {move.move}
         </p>
@@ -104,7 +104,7 @@ function MoveCard({ move }: { move: TeacherMove }) {
           <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-2">
             You might say
           </p>
-          <p className="text-[0.875rem] text-ink leading-[1.6] italic">{move.say}</p>
+          <p className="text-[14px] text-ink leading-[1.6] italic">{move.say}</p>
         </div>
       )}
 
@@ -116,7 +116,7 @@ function MoveCard({ move }: { move: TeacherMove }) {
           <p className="text-[12px] font-bold uppercase tracking-[0.08em] mb-2" style={{ color: 'var(--color-entering-text)' }}>
             Without words
           </p>
-          <p className="text-[0.875rem] leading-[1.6]" style={{ color: 'var(--color-entering-text)' }}>
+          <p className="text-[14px] leading-[1.6]" style={{ color: 'var(--color-entering-text)' }}>
             {move.nonverbal}
           </p>
         </div>
@@ -127,7 +127,7 @@ function MoveCard({ move }: { move: TeacherMove }) {
           <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-2">
             Avoid
           </p>
-          <p className="text-[0.875rem] text-ink-muted leading-[1.6]">{move.avoid}</p>
+          <p className="text-[13.5px] text-ink-muted leading-[1.6]">{move.avoid}</p>
         </div>
       )}
     </div>
@@ -149,22 +149,22 @@ function ProficiencyColumn({
     <div className="rounded-xl border px-4 py-4" style={{ borderColor: color, backgroundColor: 'var(--color-card)' }}>
       <div className="flex items-center gap-2 mb-3 pb-2 border-b border-line-subtle">
         <span
-          className="h-7 w-7 rounded-full flex items-center justify-center text-[0.75rem] font-bold text-white shrink-0"
+          className="h-7 w-7 rounded-full flex items-center justify-center text-[12px] text-white shrink-0 font-bold"
           style={{ backgroundColor: color }}
         >
           {letter}
         </span>
-        <p className="text-[0.85rem] font-semibold text-ink">{label}</p>
+        <p className="text-[15px] text-ink font-bold">{label}</p>
       </div>
       <div className="space-y-3">
         <div>
           <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1">Move</p>
-          <p className="text-[0.825rem] text-ink leading-relaxed">{move.move}</p>
+          <p className="text-[14px] text-ink leading-relaxed">{move.move}</p>
         </div>
         {move.say && (
           <div>
             <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1">Say</p>
-            <p className="text-[0.825rem] text-ink-muted leading-relaxed italic">{move.say}</p>
+            <p className="text-[13.5px] text-ink-muted leading-relaxed italic">{move.say}</p>
           </div>
         )}
         {move.nonverbal && (
@@ -172,7 +172,7 @@ function ProficiencyColumn({
             <p className="text-[12px] font-bold uppercase tracking-[0.08em] mb-1" style={{ color: 'var(--color-entering-text)' }}>
               Without words
             </p>
-            <p className="text-[0.825rem] leading-relaxed" style={{ color: 'var(--color-entering-text)' }}>
+            <p className="text-[13.5px] leading-relaxed" style={{ color: 'var(--color-entering-text)' }}>
               {move.nonverbal}
             </p>
           </div>
@@ -180,7 +180,7 @@ function ProficiencyColumn({
         {move.avoid && (
           <div>
             <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1">Avoid</p>
-            <p className="text-[0.825rem] text-ink-muted leading-relaxed">{move.avoid}</p>
+            <p className="text-[13.5px] text-ink-muted leading-relaxed">{move.avoid}</p>
           </div>
         )}
       </div>
@@ -217,14 +217,14 @@ function ScenarioCard({
     >
       <div className="flex items-center gap-2 mb-2 flex-wrap">
         <span
-          className="text-[12px] font-bold tracking-[0.02em] px-2 py-0.5 rounded-full border"
+          className="text-[12px] tracking-[0.02em] px-2 py-0.5 rounded-full border font-bold"
           style={{ color: meta.color, borderColor: meta.color }}
         >
           {meta.label}
         </span>
         {scenario.more && (
           <span
-            className="text-[12px] font-bold tracking-[0.02em] px-2 py-0.5 rounded-full border border-line text-ink-muted"
+            className="text-[12px] tracking-[0.02em] px-2 py-0.5 rounded-full border border-line text-ink-muted font-bold"
             title="In Premo’s notes for this lesson, but not in Premo Prep"
           >
             More to watch for
@@ -232,7 +232,7 @@ function ScenarioCard({
         )}
         {scenario.is_mll && (
           <span
-            className="text-[12px] font-bold tracking-[0.02em] px-2 py-0.5 rounded-full"
+            className="text-[12px] tracking-[0.02em] px-2 py-0.5 rounded-full font-bold"
             style={{ backgroundColor: MLL_ACCENT, color: 'white' }}
           >
             MLL
@@ -242,19 +242,18 @@ function ScenarioCard({
           <MlrChip mlr={scenario.mlr} whyHere={whyHereFor(lesson, scenario.activity_id, scenario.mlr)} />
         )}
         {visited && (
-          <span className="ml-auto text-[10px] text-ink-faint flex items-center gap-1">
+          <span className="ml-auto text-[12px] text-ink-muted flex items-center gap-1 font-semibold">
             <span className="inline-block h-1.5 w-1.5 rounded-full" style={{ backgroundColor: ACCENT, opacity: 0.5 }} />
             viewed
           </span>
         )}
       </div>
       <p
-        className="text-[0.95rem] text-ink leading-snug group-hover:text-ink"
-        style={{ fontFamily: 'var(--font-dm-serif), serif' }}
+        className="text-[16px] text-ink leading-snug group-hover:text-ink"
       >
         {scenario.label}
       </p>
-      <p className="mt-2 text-[0.75rem] text-ink-faint">Open →</p>
+      <p className="mt-2 text-[12px] text-ink-muted font-semibold">Open →</p>
     </div>
   );
 }
@@ -290,7 +289,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
     return (
       <div className="pt-6">
         <ToolInfo toolId="moves" />
-        <p className="mt-6 text-[0.875rem] text-ink-muted">No scenarios available for this lesson.</p>
+        <p className="mt-6 text-[13.5px] text-ink-muted">No scenarios available for this lesson.</p>
       </div>
     );
   }
@@ -336,8 +335,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
               How to use this
             </p>
             <p
-              className="text-[1rem] text-ink leading-[1.6]"
-              style={{ fontFamily: 'var(--font-dm-serif), serif' }}
+              className="text-[16px] text-ink leading-[1.6]"
             >
               Each card below is a moment you might see during this lesson. Open the ones that feel less familiar. Each one shows what you might see, what it usually means, and how to respond — all on a single screen.
             </p>
@@ -346,8 +344,8 @@ export default function MoveWalkthrough({ lesson }: Props) {
 
         <div className="mt-6 mb-4">
           <p
-            className="text-[0.825rem] leading-relaxed rounded-lg px-3 py-2"
-            style={{ backgroundColor: 'var(--color-developing-bg)', color: 'var(--color-developing-text)' }}
+            className="text-[13.5px] leading-relaxed rounded-lg px-3 py-2"
+            style={{ backgroundColor: 'var(--sec-language-bg)', color: 'var(--sec-language-text)' }}
           >
             <span className="font-semibold">
               {mllCount} of {scenarios.length} moments involve multilingual learners.
@@ -362,7 +360,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
             <div className="inline-flex rounded-full border" style={{ borderColor: 'var(--color-line)' }}>
               <button
                 onClick={() => setGrouping('activity')}
-                className="px-3 py-1 text-[11px] font-semibold rounded-full cursor-pointer transition-colors focus-visible:outline-none"
+                className="px-3 py-1 text-[12px] rounded-full cursor-pointer transition-colors focus-visible:outline-none font-bold"
                 style={
                   grouping === 'activity'
                     ? { backgroundColor: ACCENT, color: 'white' }
@@ -373,7 +371,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
               </button>
               <button
                 onClick={() => setGrouping('mlr')}
-                className="px-3 py-1 text-[11px] font-semibold rounded-full cursor-pointer transition-colors focus-visible:outline-none"
+                className="px-3 py-1 text-[12px] rounded-full cursor-pointer transition-colors focus-visible:outline-none font-bold"
                 style={
                   grouping === 'mlr'
                     ? { backgroundColor: ACCENT, color: 'white' }
@@ -392,12 +390,12 @@ export default function MoveWalkthrough({ lesson }: Props) {
           return (
             <section key={aid} className="mb-8">
               <div className="flex items-baseline justify-between mb-3 gap-3">
-                <h3 className="text-[0.95rem] font-semibold text-ink">
+                <h3 className="text-[15px] text-ink font-bold">
                   {activityLabel(aid, first.activity_title)}
                 </h3>
                 {first.is_crux_activity && (
                   <span
-                    className="text-[12px] font-bold tracking-[0.02em] text-white px-2 py-0.5 rounded-full shrink-0"
+                    className="text-[12px] tracking-[0.02em] text-white px-2 py-0.5 rounded-full shrink-0 font-bold"
                     style={{ backgroundColor: ACCENT }}
                   >
                     Crux
@@ -426,10 +424,10 @@ export default function MoveWalkthrough({ lesson }: Props) {
           return (
             <section key={n} className="mb-8">
               <div className="flex items-baseline justify-between mb-3 gap-3 flex-wrap">
-                <h3 className="text-[0.95rem] font-semibold text-ink">
+                <h3 className="text-[15px] text-ink font-bold">
                   MLR {n}: {mlrMeta.name}
                 </h3>
-                <span className="text-[11px] text-ink-faint">{items.length} moment{items.length === 1 ? '' : 's'}</span>
+                <span className="text-[12px] text-ink-muted font-semibold">{items.length} moment{items.length === 1 ? '' : 's'}</span>
               </div>
               <div className="space-y-2">
                 {items.map((s) => (
@@ -449,12 +447,12 @@ export default function MoveWalkthrough({ lesson }: Props) {
         <div className="mt-10 pt-6 border-t border-line">
           <button
             onClick={() => setScreen('cheat-sheet')}
-            className="w-full rounded-xl px-5 py-3 text-[0.875rem] font-semibold cursor-pointer transition-colors focus-visible:outline-none"
+            className="w-full rounded-xl px-5 py-3 text-[15px] cursor-pointer transition-colors focus-visible:outline-none font-bold"
             style={{ backgroundColor: ACCENT, color: 'white' }}
           >
             See the pre-lesson cheat sheet →
           </button>
-          <p className="mt-3 text-center text-[0.75rem] text-ink-faint">
+          <p className="mt-3 text-center text-[12px] text-ink-muted font-semibold">
             A printable summary of every moment in this lesson on one page.
           </p>
         </div>
@@ -471,7 +469,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
 
         <button
           onClick={() => setScreen('overview')}
-          className="text-[0.8rem] text-ink-faint hover:text-ink-muted cursor-pointer mb-5 transition-colors"
+          className="text-[13.5px] text-ink-muted hover:text-ink-muted cursor-pointer mb-5 transition-colors"
         >
           ← Back to walkthrough
         </button>
@@ -480,15 +478,14 @@ export default function MoveWalkthrough({ lesson }: Props) {
           Pre-lesson cheat sheet
         </p>
         <h2
-          className="text-[1.5rem] text-ink leading-tight mb-3"
-          style={{ fontFamily: 'var(--font-dm-serif), serif' }}
+          className="text-[17px] text-ink leading-tight mb-3 font-medium"
         >
           Moments to watch for
         </h2>
-        <p className="text-[0.85rem] text-ink-muted leading-relaxed mb-2 max-w-[58ch]">
+        <p className="text-[13.5px] text-ink-muted leading-relaxed mb-2 max-w-[58ch]">
           {lesson.meta.grade} · {lesson.meta.unit} · {lesson.meta.lesson_number} — {lesson.meta.lesson_title}
         </p>
-        <p className="text-[0.85rem] text-ink-muted mb-8 leading-relaxed max-w-[58ch]">
+        <p className="text-[13.5px] text-ink-muted mb-8 leading-relaxed max-w-[58ch]">
           When you see one of these moments in class, take a second before you do anything. Try to name what is happening. That pause — even for just a beat — is how you get better at this.
         </p>
 
@@ -513,14 +510,14 @@ export default function MoveWalkthrough({ lesson }: Props) {
                     </span>
                     {isCrux && (
                       <span
-                        className="text-[12px] font-bold tracking-[0.02em] text-white px-2 py-0.5 rounded-full"
+                        className="text-[12px] tracking-[0.02em] text-white px-2 py-0.5 rounded-full font-bold"
                         style={{ backgroundColor: ACCENT }}
                       >
                         Crux
                       </span>
                     )}
                   </div>
-                  <p className="text-[1rem] text-ink font-semibold leading-snug mb-2">
+                  <p className="text-[15px] text-ink leading-snug mb-2 font-bold">
                     {activityLabel(aid, items[0]?.activity_title ?? '')}
                   </p>
                 </div>
@@ -535,14 +532,13 @@ export default function MoveWalkthrough({ lesson }: Props) {
                         />
                         <div className="flex-1 min-w-0">
                           <p
-                            className="text-[1.05rem] text-ink leading-[1.5] mb-1.5"
-                            style={{ fontFamily: 'var(--font-dm-serif), serif' }}
+                            className="text-[17px] text-ink leading-[1.5] mb-1.5"
                           >
                             {s.label}
                           </p>
                           <div className="flex gap-1.5 flex-wrap">
                             <span
-                              className="inline-block text-[12px] font-bold tracking-[0.02em] px-1.5 py-0.5 rounded-full border"
+                              className="inline-block text-[12px] tracking-[0.02em] px-1.5 py-0.5 rounded-full border font-bold"
                               style={{
                                 color: metaFor(s.scenario_type).color,
                                 borderColor: metaFor(s.scenario_type).color,
@@ -552,7 +548,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
                             </span>
                             {s.more && (
                               <span
-                                className="inline-block text-[12px] font-bold tracking-[0.02em] px-1.5 py-0.5 rounded-full border border-line text-ink-muted"
+                                className="inline-block text-[12px] tracking-[0.02em] px-1.5 py-0.5 rounded-full border border-line text-ink-muted font-bold"
                                 title="In Premo’s notes for this lesson, but not in Premo Prep"
                               >
                                 More to watch for
@@ -560,7 +556,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
                             )}
                             {s.is_mll && (
                               <span
-                                className="inline-block text-[12px] font-bold tracking-[0.02em] px-1.5 py-0.5 rounded-full"
+                                className="inline-block text-[12px] tracking-[0.02em] px-1.5 py-0.5 rounded-full font-bold"
                                 style={{ backgroundColor: MLL_ACCENT, color: 'white' }}
                               >
                                 MLL
@@ -574,7 +570,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
                         <span className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted">
                           Means
                         </span>
-                        <span className="ml-2 text-[0.85rem] text-ink-muted leading-relaxed">
+                        <span className="ml-2 text-[13.5px] text-ink-muted leading-relaxed">
                           {s.interpretation}
                         </span>
                       </div>
@@ -585,7 +581,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
                             <span className="text-[12px] font-bold uppercase tracking-[0.08em]" style={{ color: ACCENT }}>
                               Move
                             </span>
-                            <span className="ml-2 text-[0.875rem] text-ink leading-relaxed">
+                            <span className="ml-2 text-[14px] text-ink leading-relaxed">
                               {s.flat_move.move}
                               {s.flat_move.say && (
                                 <span className="text-ink-muted italic"> — {s.flat_move.say}</span>
@@ -598,7 +594,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
                             className="rounded-md border px-2.5 py-1.5"
                             style={{ backgroundColor: 'var(--color-developing-bg)', borderColor: 'var(--color-developing-border)' }}
                           >
-                            <p className="text-[0.78rem] leading-snug" style={{ color: 'var(--color-developing-text)' }}>
+                            <p className="text-[13.5px] leading-snug" style={{ color: 'var(--color-developing-text)' }}>
                               The response depends on the learner’s WIDA level. Open this scenario to see the move.
                             </p>
                           </div>
@@ -622,10 +618,10 @@ export default function MoveWalkthrough({ lesson }: Props) {
                 .filter((s) => reflections[s.index]?.trim())
                 .map((s) => (
                   <div key={s.index}>
-                    <p className="text-[0.75rem] text-ink-faint mb-0.5">
+                    <p className="text-[12px] text-ink-muted mb-0.5 font-semibold">
                       {s.activity_id} {activitySlot(s.activity_title)} · {s.label}
                     </p>
-                    <p className="text-[0.825rem] text-ink-muted italic">{reflections[s.index]}</p>
+                    <p className="text-[13.5px] text-ink-muted italic">{reflections[s.index]}</p>
                   </div>
                 ))}
             </div>
@@ -635,13 +631,13 @@ export default function MoveWalkthrough({ lesson }: Props) {
         <div className="mt-8 flex gap-3 flex-wrap">
           <button
             onClick={() => setScreen('overview')}
-            className="flex-1 min-w-0 rounded-xl border border-line bg-card px-5 py-3 text-[0.875rem] font-semibold text-ink hover:bg-surface-accent transition-colors cursor-pointer text-center"
+            className="flex-1 min-w-0 rounded-xl border border-line bg-card px-5 py-3 text-[15px] text-ink hover:bg-surface-accent transition-colors cursor-pointer text-center font-bold"
           >
             Back to walkthrough
           </button>
           <button
             onClick={() => window.print()}
-            className="flex-1 min-w-0 rounded-xl px-5 py-3 text-[0.875rem] font-semibold cursor-pointer transition-colors focus-visible:outline-none text-center"
+            className="flex-1 min-w-0 rounded-xl px-5 py-3 text-[15px] cursor-pointer transition-colors focus-visible:outline-none text-center font-bold"
             style={{ backgroundColor: ACCENT, color: 'white' }}
           >
             Print this summary
@@ -660,7 +656,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
       <div className="flex items-center justify-between gap-3 flex-wrap mb-5">
         <button
           onClick={() => setScreen('overview')}
-          className="text-[0.8rem] text-ink-faint hover:text-ink-muted cursor-pointer transition-colors"
+          className="text-[13.5px] text-ink-muted hover:text-ink-muted cursor-pointer transition-colors"
         >
           ← All scenarios
         </button>
@@ -668,32 +664,32 @@ export default function MoveWalkthrough({ lesson }: Props) {
           <button
             onClick={goPrev}
             disabled={currentIndex === 0}
-            className="text-[0.75rem] text-ink-faint hover:text-ink-muted cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed transition-colors px-2 py-1"
+            className="text-[12px] text-ink-muted hover:text-ink-muted cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed transition-colors px-2 py-1 font-semibold"
           >
             ← Previous
           </button>
-          <span className="text-ink-faint text-[0.65rem]">·</span>
-          <span className="text-[0.7rem] text-ink-faint px-1">
+          <span className="text-ink-muted text-[12px] font-semibold">·</span>
+          <span className="text-[12px] text-ink-muted px-1 font-semibold">
             {currentIndex + 1} of {scenarios.length}
           </span>
-          <span className="text-ink-faint text-[0.65rem]">·</span>
+          <span className="text-ink-muted text-[12px] font-semibold">·</span>
           <button
             onClick={goNext}
             disabled={currentIndex === scenarios.length - 1}
-            className="text-[0.75rem] text-ink-faint hover:text-ink-muted cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed transition-colors px-2 py-1"
+            className="text-[12px] text-ink-muted hover:text-ink-muted cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed transition-colors px-2 py-1 font-semibold"
           >
             Next →
           </button>
         </div>
       </div>
 
-      <p className="text-[0.75rem] text-ink-faint mb-3">
+      <p className="text-[12px] text-ink-muted mb-3 font-semibold">
         {activityLabel(current.activity_id, current.activity_title)}
       </p>
 
       <div className="flex items-center gap-2 mb-3 flex-wrap">
         <span
-          className="text-[12px] font-bold tracking-[0.02em] px-2 py-0.5 rounded-full border"
+          className="text-[12px] tracking-[0.02em] px-2 py-0.5 rounded-full border font-bold"
           style={{
             color: metaFor(current.scenario_type).color,
             borderColor: metaFor(current.scenario_type).color,
@@ -703,7 +699,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
         </span>
         {current.more && (
           <span
-            className="text-[12px] font-bold tracking-[0.02em] px-2 py-0.5 rounded-full border border-line text-ink-muted"
+            className="text-[12px] tracking-[0.02em] px-2 py-0.5 rounded-full border border-line text-ink-muted font-bold"
             title="In Premo’s notes for this lesson, but not in Premo Prep"
           >
             More to watch for
@@ -711,7 +707,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
         )}
         {current.is_mll && (
           <span
-            className="text-[12px] font-bold tracking-[0.02em] px-2 py-0.5 rounded-full"
+            className="text-[12px] tracking-[0.02em] px-2 py-0.5 rounded-full font-bold"
             style={{ backgroundColor: MLL_ACCENT, color: 'white' }}
           >
             MLL
@@ -747,7 +743,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
         >
           You might see this
         </p>
-        <p className="text-[1.1rem] text-ink leading-[1.55]" style={{ fontFamily: 'var(--font-dm-serif), serif' }}>
+        <p className="text-[17px] text-ink leading-[1.55]">
           {current.label}
         </p>
       </div>
@@ -773,8 +769,8 @@ export default function MoveWalkthrough({ lesson }: Props) {
             }}
           >
             <p
-              className="text-[1.025rem] leading-[1.6]"
-              style={{ color: 'var(--color-ontrack-text)', fontFamily: 'var(--font-dm-serif), serif' }}
+              className="text-[16px] leading-[1.6]"
+              style={{ color: 'var(--color-ontrack-text)' }}
             >
               {current.interpretation}
             </p>
@@ -841,7 +837,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
             >
               The response depends on the learner’s WIDA level
             </p>
-            <p className="text-[0.825rem] text-ink-muted mb-4 leading-relaxed">
+            <p className="text-[13.5px] text-ink-muted mb-4 leading-relaxed">
               Select your class’s WIDA levels in the header to see the moves for each.
             </p>
 
@@ -853,7 +849,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
 
       {/* Reflection — optional */}
       <details className="mb-6 rounded-xl border border-line bg-card">
-        <summary className="cursor-pointer px-5 py-3 text-[0.825rem] font-medium text-ink-muted hover:text-ink select-none">
+        <summary className="cursor-pointer px-5 py-3 text-[13.5px] text-ink-muted hover:text-ink select-none">
           Note your thinking (optional)
         </summary>
         <div className="px-5 pb-4">
@@ -864,7 +860,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
             }
             placeholder="What would you do differently? What did you notice?"
             rows={2}
-            className="w-full text-[0.85rem] text-ink bg-surface rounded-lg border border-line-subtle px-3 py-2 placeholder:text-ink-faint focus-visible:outline-none focus-visible:border-ink-faint resize-none"
+            className="w-full text-[13.5px] text-ink bg-surface rounded-lg border border-line-subtle px-3 py-2 placeholder:text-ink-muted focus-visible:outline-none focus-visible:border-ink-faint resize-none"
           />
         </div>
       </details>
@@ -873,7 +869,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
       <div className="flex items-center justify-between gap-3 pt-6 border-t border-line">
         <button
           onClick={() => setScreen('overview')}
-          className="text-[0.8rem] text-ink-muted hover:text-ink cursor-pointer transition-colors"
+          className="text-[13.5px] text-ink-muted hover:text-ink cursor-pointer transition-colors"
         >
           ← All scenarios
         </button>
@@ -881,14 +877,14 @@ export default function MoveWalkthrough({ lesson }: Props) {
           <button
             onClick={goPrev}
             disabled={currentIndex === 0}
-            className="rounded-xl border border-line bg-card px-4 py-2 text-[0.825rem] text-ink hover:bg-surface-accent disabled:opacity-30 disabled:cursor-not-allowed cursor-pointer transition-colors"
+            className="rounded-xl border border-line bg-card px-4 py-2 text-[14px] text-ink hover:bg-surface-accent disabled:opacity-30 disabled:cursor-not-allowed cursor-pointer transition-colors"
           >
             ← Previous
           </button>
           <button
             onClick={goNext}
             disabled={currentIndex === scenarios.length - 1}
-            className="rounded-xl px-4 py-2 text-[0.825rem] font-semibold cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed transition-colors focus-visible:outline-none"
+            className="rounded-xl px-4 py-2 text-[13px] cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed transition-colors focus-visible:outline-none font-semibold"
             style={{ backgroundColor: ACCENT, color: 'white' }}
           >
             Next →

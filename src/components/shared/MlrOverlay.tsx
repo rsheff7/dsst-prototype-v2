@@ -51,18 +51,18 @@ export default function MlrOverlay({ mlrNumber, whyHere, onClose }: MlrOverlayPr
         <div className="px-6 py-6">
           <p
             className="text-[12px] font-bold uppercase tracking-[0.08em] mb-2"
-            style={{ color: 'var(--color-thinking)' }}
+            style={{ color: 'var(--sec-language-text)' }}
           >
             Mathematical Language Routine
           </p>
           <h3
-            className="text-[1.25rem] leading-tight"
+            className="text-[25px] leading-tight"
             style={{ fontFamily: 'var(--font-dm-serif), serif', color: 'var(--color-ink)' }}
           >
             MLR {mlr.number}: {mlr.name}
           </h3>
 
-          <p className="text-[0.875rem] text-ink mt-3 leading-relaxed">{mlr.definition}</p>
+          <p className="text-[14px] text-ink mt-3 leading-relaxed">{mlr.definition}</p>
 
           <section className="mt-5">
             <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-2">
@@ -72,12 +72,12 @@ export default function MlrOverlay({ mlrNumber, whyHere, onClose }: MlrOverlayPr
               {mlr.structure.map((step, i) => (
                 <li key={i} className="flex items-start gap-2.5">
                   <span
-                    className="mt-[2px] shrink-0 inline-flex h-4 w-4 items-center justify-center rounded-full text-[10px] font-bold"
+                    className="mt-[2px] shrink-0 inline-flex h-4 w-4 items-center justify-center rounded-full text-[12px] font-bold"
                     style={{ backgroundColor: 'var(--color-developing-bg)', color: 'var(--color-developing-text)' }}
                   >
                     {i + 1}
                   </span>
-                  <span className="text-[0.825rem] text-ink-muted leading-relaxed">{step}</span>
+                  <span className="text-[13.5px] text-ink-muted leading-relaxed">{step}</span>
                 </li>
               ))}
             </ol>
@@ -87,21 +87,21 @@ export default function MlrOverlay({ mlrNumber, whyHere, onClose }: MlrOverlayPr
             <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1.5">
               Example
             </p>
-            <p className="text-[0.825rem] text-ink-muted leading-relaxed italic">{mlr.example}</p>
+            <p className="text-[13.5px] text-ink-muted leading-relaxed italic">{mlr.example}</p>
           </section>
 
           {whyHere && (
             <section
               className="mt-5 rounded-xl px-4 py-3 border-l-[3px]"
-              style={{ backgroundColor: 'var(--color-surface)', borderLeftColor: 'var(--color-thinking)' }}
+              style={{ backgroundColor: 'var(--color-surface)', borderLeftColor: 'var(--sec-language-text)' }}
             >
               <p
                 className="text-[12px] font-bold uppercase tracking-[0.08em] mb-1"
-                style={{ color: 'var(--color-thinking)' }}
+                style={{ color: 'var(--sec-language-text)' }}
               >
                 Why here
               </p>
-              <p className="text-[0.825rem] text-ink leading-relaxed">{whyHere}</p>
+              <p className="text-[14px] text-ink leading-relaxed">{whyHere}</p>
             </section>
           )}
         </div>

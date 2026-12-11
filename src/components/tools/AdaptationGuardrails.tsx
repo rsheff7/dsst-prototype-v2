@@ -23,13 +23,13 @@ export default function AdaptationGuardrails({ lesson }: Props) {
       {/* Mathematical purpose */}
       <div
         className="rounded-xl border border-line bg-card shadow-sm overflow-hidden border-l-[3px]"
-        style={{ borderLeftColor: 'var(--color-adapt)' }}
+        style={{ borderLeftColor: 'var(--color-brand-primary)' }}
       >
         <div className="px-6 py-5">
-          <p className="text-[12px] font-bold uppercase tracking-[0.08em] mb-2" style={{ color: 'var(--color-adapt)' }}>
+          <p className="text-[12px] font-bold uppercase tracking-[0.08em] mb-2 text-ink-muted">
             What this lesson is for
           </p>
-          <p className="text-[1.05rem] text-ink leading-[1.65]" style={{ fontFamily: 'var(--font-dm-serif), serif' }}>
+          <p className="text-[17px] text-ink leading-[1.65]">
             {g.mathematical_purpose}
           </p>
         </div>
@@ -57,7 +57,7 @@ export default function AdaptationGuardrails({ lesson }: Props) {
               {g.safe_to_change.map((item, i) => (
                 <li key={i} className="flex items-start gap-2.5">
                   <span className="mt-[3px] shrink-0 text-[12px]" style={{ color: 'var(--color-demand-low-text)' }}>●</span>
-                  <p className="text-[0.825rem] text-ink leading-relaxed">{item}</p>
+                  <p className="text-[14px] text-ink leading-relaxed">{item}</p>
                 </li>
               ))}
             </ul>
@@ -76,7 +76,7 @@ export default function AdaptationGuardrails({ lesson }: Props) {
                 <li key={i} className="flex items-start gap-2.5">
                   <span className="mt-[3px] shrink-0 text-[12px]" style={{ color: 'var(--color-demand-high-text)' }}>▲</span>
                   <div className="flex-1 min-w-0">
-                    <p className="text-[0.825rem] text-ink leading-relaxed">{item.text}</p>
+                    <p className="text-[14px] text-ink leading-relaxed">{item.text}</p>
                     {item.mlr && (
                       <div className="mt-1.5">
                         <MlrChip mlr={item.mlr} />
@@ -115,7 +115,7 @@ export default function AdaptationGuardrails({ lesson }: Props) {
           >
             Differentiation by language proficiency
           </p>
-          <p className="text-[0.85rem] leading-relaxed" style={{ color: 'var(--color-developing-text)' }}>
+          <p className="text-[13.5px] leading-relaxed" style={{ color: 'var(--color-developing-text)' }}>
             Differentiation is now activity-specific and tied to a learner’s WIDA
             level. Select your class’s WIDA levels in the header, then open <strong>Pathway</strong>{' '}
             or <strong>Moves</strong> to see the embedded move per activity.
@@ -132,8 +132,8 @@ export default function AdaptationGuardrails({ lesson }: Props) {
           Before you adapt — ask yourself:
         </p>
         <p
-          className="text-[1.15rem] leading-[1.55]"
-          style={{ fontFamily: 'var(--font-dm-serif), serif', color: 'var(--color-adapt)' }}
+          className="text-[17px] leading-[1.55]"
+          style={{ color: 'var(--color-ink)' }}
         >
           {g.rigor_check}
         </p>

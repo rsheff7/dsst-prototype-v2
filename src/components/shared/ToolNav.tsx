@@ -31,7 +31,7 @@ export default function ToolNav({ activeTool, onSelect, mobile }: ToolNavProps) 
               }`}
             >
               <span
-                className={`text-[11px] font-semibold ${isActive ? 'text-brand-primary' : 'text-ink-faint'}`}
+                className={`text-[13px] font-semibold ${isActive ? 'text-brand-primary' : 'text-ink-muted'}`}
               >
                 {label}
               </span>
@@ -53,10 +53,10 @@ export default function ToolNav({ activeTool, onSelect, mobile }: ToolNavProps) 
           <button
             key={id}
             onClick={() => onSelect(id)}
-            className={`px-4 py-2.5 text-[11px] font-semibold cursor-pointer transition-colors border-b-2 focus-visible:outline-none -mb-px ${
+            className={`px-4 py-2.5 text-[13px] font-semibold cursor-pointer transition-colors border-b-2 focus-visible:outline-none -mb-px ${
               isActive
                 ? 'text-brand-primary border-brand-primary'
-                : 'text-ink-faint hover:text-ink-muted border-transparent'
+                : 'text-ink-muted hover:text-ink-muted border-transparent'
             }`}
           >
             {label}

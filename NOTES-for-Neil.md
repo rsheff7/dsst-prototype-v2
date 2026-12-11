@@ -68,3 +68,17 @@ I worked from the sections the build directions cite (§2.3 allowlist, §6.4 pla
 - `reveals` is a new top-level map, not in the design.
 - `usePrepState.ts` (coach side, `/u3`, `/prep`) still uses localStorage directly; this build left it alone.
 - The phone layout has no desktop breakpoint. I removed the one desktop media query from `plan.module.css`.
+
+## Collab against DESIGN.md and BRANDING.md (Dec 11, 2026)
+
+Robert asked that Collab (the five coaching tools) follow your guide. Branch `tools-plan-alignment` brings its type and color into line:
+
+- One serif per screen: the lesson title (Display, 25px). Overlays (tool info, MLR) keep a serif title of their own. All card text is DM Sans.
+- Every size is on the type scale, by role: Label and Pill 12px/700, Metadata 13.5px muted, Supporting 14px, Body 16px, Item heading 15px/700, Primary 17px/500, tabs and links 13px/600. No muted text above 13.5px; no ink text below 14px except the IM buttons, which copy Prep's `.imBtn` (13px).
+- `--color-ink-faint` is gone from Collab (not in DESIGN.md's tokens); it uses `--color-ink-muted`.
+- Per-tool hues retired from tool chrome, per BRANDING: tool titles are ink, the "?" buttons, tool accents and active tabs are Cerulean (`--color-brand-primary`). Language content (WIDA levels, MLRs, MLL badges, the multilingual banner) uses `--sec-language-*`.
+
+Two things I left for you, because they need a design call rather than a mapping:
+
+1. **Categorical colors built on the old tool hues.** Moves' scenario types (On track, Productive insight, Routine breaking down…), Pathway's ▲ markers and Quick Read's "math" demand still use `--color-pathway`, `--color-moves` and `--color-adapt`. They carry meaning, so they aren't decoration, but they're the retired hues. They belong in the theming pass BRANDING.md describes.
+2. **Surface tiers.** DESIGN.md says a box must be tappable. Collab boxes a lot of read-only content (the "You might see this" and "What this usually means" cards in Moves, Adapt's purpose card, Thinking's pattern cards). Unboxing them is a layout change per tool, not a style swap.

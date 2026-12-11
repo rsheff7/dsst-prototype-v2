@@ -31,7 +31,7 @@ const PATTERN_STYLES: Record<ThinkingPattern['type'], { bg: string; border: stri
   },
   'language-math': {
     bg: 'var(--color-developing-bg)', border: 'var(--color-developing-border)', text: 'var(--color-developing-text)',
-    badge: 'Language barrier', badgeBg: 'var(--color-thinking)', badgeText: 'var(--color-card)',
+    badge: 'Language barrier', badgeBg: 'var(--sec-language-text)', badgeText: 'var(--color-card)',
   },
 };
 
@@ -71,18 +71,16 @@ export default function AnticipatedThinking({ lesson }: Props) {
       {lesson.anticipated_thinking.orientation && (
         <div
           className="rounded-xl border border-line bg-card shadow-sm overflow-hidden border-l-[3px] mb-8"
-          style={{ borderLeftColor: 'var(--color-thinking)' }}
+          style={{ borderLeftColor: 'var(--color-brand-primary)' }}
         >
           <div className="px-6 py-5">
             <p
-              className="text-[12px] font-bold uppercase tracking-[0.08em] mb-2"
-              style={{ color: 'var(--color-thinking)' }}
+              className="text-[12px] font-bold uppercase tracking-[0.08em] mb-2 text-ink-muted"
             >
               What student thinking to expect
             </p>
             <p
-              className="text-[1rem] text-ink leading-[1.65]"
-              style={{ fontFamily: 'var(--font-dm-serif), serif' }}
+              className="text-[16px] text-ink leading-[1.65]"
             >
               {lesson.anticipated_thinking.orientation}
             </p>
@@ -104,12 +102,12 @@ export default function AnticipatedThinking({ lesson }: Props) {
                 onClick={() => {
                   setActiveActivityId(a.activity_id);
                 }}
-                className={`px-4 py-2.5 text-[11px] font-semibold cursor-pointer transition-colors whitespace-nowrap border-b-2 -mb-px focus-visible:outline-none ${
+                className={`px-4 py-2.5 text-[13px] font-semibold cursor-pointer transition-colors whitespace-nowrap border-b-2 -mb-px focus-visible:outline-none ${
                   isActive
                     ? 'text-ink border-b-2'
-                    : 'text-ink-faint hover:text-ink-muted border-transparent'
+                    : 'text-ink-muted hover:text-ink-muted border-transparent'
                 }`}
-                style={isActive ? { borderBottomColor: 'var(--color-thinking)', color: 'var(--color-thinking)' } : {}}
+                style={isActive ? { borderBottomColor: 'var(--color-brand-primary)', color: 'var(--color-brand-primary)' } : {}}
               >
                 {label}
               </button>
@@ -146,14 +144,14 @@ export default function AnticipatedThinking({ lesson }: Props) {
                 <div className="flex items-baseline justify-between gap-3 mb-3 flex-wrap">
                   <div className="flex items-center gap-2 flex-wrap">
                     <span
-                      className="rounded-full px-2.5 py-0.5 text-[12px] font-bold tracking-[0.02em]"
+                      className="rounded-full px-2.5 py-0.5 text-[12px] tracking-[0.02em] font-bold"
                       style={{ backgroundColor: styles.badgeBg, color: styles.badgeText }}
                     >
                       {styles.badge}
                     </span>
                     {pattern.more && (
                       <span
-                        className="rounded-full border border-line px-2 py-0.5 text-[12px] font-bold tracking-[0.02em] text-ink-muted"
+                        className="rounded-full border border-line px-2 py-0.5 text-[12px] tracking-[0.02em] text-ink-muted font-bold"
                         title="In Premo’s notes for this lesson, but not in Premo Prep"
                       >
                         More to watch for
@@ -161,8 +159,8 @@ export default function AnticipatedThinking({ lesson }: Props) {
                     )}
                     {pattern.is_mll_specific && (
                       <span
-                        className="rounded-full px-2 py-0.5 text-[10px] font-semibold"
-                        style={{ backgroundColor: 'var(--color-thinking)', color: 'var(--color-card)' }}
+                        className="rounded-full px-2 py-0.5 text-[12px] font-bold"
+                        style={{ backgroundColor: 'var(--sec-language-text)', color: 'var(--color-card)' }}
                       >
                         MLL
                       </span>
@@ -175,21 +173,20 @@ export default function AnticipatedThinking({ lesson }: Props) {
                     )}
                   </div>
                   {pattern.frequency && (
-                    <span className="text-[11px] font-medium text-ink-faint shrink-0">
+                    <span className="text-[12px] font-medium text-ink-muted shrink-0">
                       {FREQUENCY_LABELS[pattern.frequency] ?? pattern.frequency}
                     </span>
                   )}
                 </div>
 
                 <h3
-                  className="text-[1.1rem] text-ink leading-snug mb-2"
-                  style={{ fontFamily: 'var(--font-dm-serif), serif' }}
+                  className="text-[17px] text-ink leading-snug mb-2"
                 >
                   {pattern.label}
                 </h3>
 
                 {pattern.description && (
-                  <p className="text-[0.875rem] text-ink-muted leading-relaxed">
+                  <p className="text-[13.5px] text-ink-muted leading-relaxed">
                     {pattern.description}
                   </p>
                 )}
@@ -201,7 +198,7 @@ export default function AnticipatedThinking({ lesson }: Props) {
                   <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-2">
                     What to do
                   </p>
-                  <p className="text-[0.875rem] text-ink leading-relaxed">{pattern.move}</p>
+                  <p className="text-[14px] text-ink leading-relaxed">{pattern.move}</p>
                 </div>
               )}
             </article>
@@ -220,7 +217,7 @@ export default function AnticipatedThinking({ lesson }: Props) {
                 key={i}
                 className="rounded-xl border-2 border-dashed border-line bg-card px-5 py-3"
               >
-                <p className="text-[0.85rem] text-ink-muted leading-relaxed italic">&ldquo;{sf.frame}&rdquo;</p>
+                <p className="text-[13.5px] text-ink-muted leading-relaxed italic">&ldquo;{sf.frame}&rdquo;</p>
                 {sf.mlr && (
                   <div className="mt-1.5">
                     <MlrChip mlr={sf.mlr} whyHere={whyHereFor(lesson, activeActivityId, sf.mlr)} />
@@ -241,7 +238,7 @@ export default function AnticipatedThinking({ lesson }: Props) {
             {activeActivity.questions_to_listen_for.map((q, i) => (
               <li key={i} className="flex items-start gap-2.5">
                 <span className="mt-[0.35rem] h-1.5 w-1.5 shrink-0 rounded-full bg-line" />
-                <p className="text-[0.85rem] text-ink-muted leading-relaxed">{q}</p>
+                <p className="text-[13.5px] text-ink-muted leading-relaxed">{q}</p>
               </li>
             ))}
           </ul>
@@ -269,14 +266,14 @@ export default function AnticipatedThinking({ lesson }: Props) {
               <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1">
                 Drive them toward
               </p>
-              <p className="text-[0.875rem] text-ink leading-[1.55]">{sourceActivity.learning_target}</p>
+              <p className="text-[14px] text-ink leading-[1.55]">{sourceActivity.learning_target}</p>
             </div>
           )}
           <div className="px-5 py-4">
             <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-2">
               How to close
             </p>
-            <p className="text-[0.9rem] text-ink leading-[1.65]">{sourceActivity.synthesis_prompt}</p>
+            <p className="text-[14px] text-ink leading-[1.65]">{sourceActivity.synthesis_prompt}</p>
           </div>
         </div>
       )}
@@ -297,7 +294,7 @@ export default function AnticipatedThinking({ lesson }: Props) {
             </div>
             {lesson.lesson_synthesis.prompt && (
               <div className="px-5 py-4">
-                <p className="text-[0.9rem] leading-[1.65]" style={{ color: 'var(--color-synth-bg)' }}>
+                <p className="text-[14px] leading-[1.65]" style={{ color: 'var(--color-synth-bg)' }}>
                   {lesson.lesson_synthesis.prompt}
                 </p>
                 {lesson.lesson_synthesis.from_im && <ImSynthesisCredit omitted={lesson.lesson_synthesis.im_omitted} />}

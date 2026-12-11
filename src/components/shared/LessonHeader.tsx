@@ -36,10 +36,10 @@ if (compact) {
     return (
       <div className="py-3 flex flex-col gap-1">
         <div className="flex items-center justify-between gap-3">
-<p className="text-[0.8rem] font-bold text-gray-900 truncate">
+<p className="text-[13px] text-ink truncate font-semibold">
             Lesson {meta.grade}.{meta.lesson_number}: {meta.lesson_title}
           </p>
-          <p className="text-[0.75rem] font-semibold text-ink shrink-0">{TOOL_NAMES[activeTool]}</p>
+          <p className="text-[12px] font-semibold text-ink shrink-0">{TOOL_NAMES[activeTool]}</p>
         </div>
       </div>
     );
@@ -55,7 +55,7 @@ if (compact) {
           {onSavePlan && (
             <button
               onClick={onSavePlan}
-              className="flex items-center gap-2 px-3 py-1.5 text-[0.75rem] font-medium text-ink-muted hover:text-ink transition-colors rounded border border-ink-muted hover:border-ink"
+              className="flex items-center gap-2 px-3 py-1.5 text-[12px] text-ink-muted hover:text-ink transition-colors rounded border border-ink-muted hover:border-ink font-bold"
             >
               <ExportIcon className="w-4 h-4" />
               Export to file
@@ -64,14 +64,14 @@ if (compact) {
           {actions}
           <Link
             href={back.href}
-            className="text-[0.75rem] font-medium text-ink-muted hover:text-ink transition-colors shrink-0"
+            className="text-[12px] font-medium text-ink-muted hover:text-ink transition-colors shrink-0"
           >
             {back.label}
           </Link>
         </div>
       </div>
       <p
-        className="mt-1 text-[1.1rem] text-ink leading-snug"
+        className="mt-1 text-[25px] text-ink leading-tight tracking-[-0.005em]"
         style={{ fontFamily: 'var(--font-dm-serif), serif' }}
       >
         {meta.lesson_title}
@@ -96,10 +96,10 @@ function WidaLevelSelector() {
               key={level}
               type="button"
               onClick={() => toggleWidaLevel(level)}
-              className="px-2.5 py-1 text-[10px] font-semibold cursor-pointer transition-colors focus-visible:outline-none first:rounded-l-full last:rounded-r-full"
+              className="px-2.5 py-1 text-[12px] cursor-pointer transition-colors focus-visible:outline-none first:rounded-l-full last:rounded-r-full font-bold"
               style={
                 isActive
-                  ? { backgroundColor: 'var(--color-thinking)', color: 'white' }
+                  ? { backgroundColor: 'var(--sec-language-text)', color: 'white' }
                   : { color: 'var(--color-ink-muted)' }
               }
               aria-pressed={isActive}
@@ -114,7 +114,7 @@ function WidaLevelSelector() {
         <button
           type="button"
           onClick={clearWidaLevels}
-          className="text-[10px] text-ink-faint hover:text-ink-muted cursor-pointer underline-offset-2 hover:underline"
+          className="text-[12px] text-ink-muted hover:text-ink-muted cursor-pointer underline-offset-2 hover:underline font-semibold"
         >
           Clear
         </button>

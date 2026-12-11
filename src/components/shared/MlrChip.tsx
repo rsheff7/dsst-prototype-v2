@@ -24,11 +24,11 @@ export default function MlrChip({ mlr, whyHere, showName = true }: MlrChipProps)
           setOpen(true);
         }}
         aria-label={`About MLR ${mlr.number}: ${mlr.name}`}
-        className="inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-semibold cursor-pointer hover:opacity-85 transition-opacity focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-1"
+        className="inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[12px] cursor-pointer hover:opacity-85 transition-opacity focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-1 font-bold"
         style={{ backgroundColor: 'var(--color-developing-bg)', color: 'var(--color-developing-text)' }}
       >
         <span>{label}</span>
-        <span aria-hidden="true" className="opacity-60 text-[9px]">
+        <span aria-hidden="true" className="opacity-60 text-[12px]">
           i
         </span>
       </button>

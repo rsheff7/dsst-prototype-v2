@@ -10,7 +10,7 @@ import EldProficiencyView from '@/components/shared/EldProficiencyView';
 import LevelSupports from '@/components/collab/LevelSupports';
 import { ImButton, ImSynthesisCredit } from '@/components/collab/ImNotes';
 
-const ACCENT = 'var(--color-pathway)';
+const ACCENT = 'var(--color-brand-primary)';
 const SYNTH_ACCENT = 'var(--color-synth-accent)';
 const SYNTH_BG = 'var(--color-synth-bg)';
 const SYNTH_BG_TINT = 'var(--color-synth-bg-tint)';
@@ -67,14 +67,14 @@ function ProficiencyRow({
         <p className="text-[12px] font-bold uppercase tracking-[0.08em]">{label}</p>
         {level.mlr && (
           <span
-            className="text-[9px] font-semibold rounded-full px-1.5 py-0.5"
+            className="text-[12px] rounded-full px-1.5 py-0.5 font-bold"
             style={{ backgroundColor: 'var(--color-developing-bg)', color: 'var(--color-developing-text)' }}
           >
             MLR {level.mlr.number}
           </span>
         )}
       </div>
-      <p className="text-[0.825rem] leading-relaxed">{level.text}</p>
+      <p className="text-[13.5px] leading-relaxed">{level.text}</p>
     </div>
   );
 }
@@ -139,7 +139,7 @@ function ActivityCard({
         className={`absolute left-0 top-5 h-10 w-10 rounded-full border-2 bg-card flex items-center justify-center shadow-sm ${activity.is_crux ? '' : 'border-line'}`}
         style={activity.is_crux ? { borderColor: ACCENT, borderWidth: 2 } : {}}
       >
-        <span className="text-[11px] font-semibold text-ink-muted">{activity.id}</span>
+        <span className="text-[12px] font-semibold text-ink-muted">{activity.id}</span>
       </div>
 
       <div
@@ -153,18 +153,18 @@ function ActivityCard({
                 {activity.function}
               </span>
               {activity.is_crux && (
-                <span className="text-[12px] font-bold tracking-[0.02em] text-white px-2 py-0.5 rounded-full" style={{ backgroundColor: ACCENT }}>
+                <span className="text-[12px] tracking-[0.02em] text-white px-2 py-0.5 rounded-full font-bold" style={{ backgroundColor: ACCENT }}>
                   Crux
                 </span>
               )}
             </div>
-            <h3 className="text-[1.05rem] font-semibold text-ink leading-snug">{activity.title}</h3>
+            <h3 className="text-[17px] text-ink leading-snug font-medium">{activity.title}</h3>
             <div className="mt-1 flex items-center gap-2.5 flex-wrap">
-              <span className="text-[0.75rem] text-ink-muted">{activity.duration}</span>
+              <span className="text-[12px] text-ink-muted font-semibold">{activity.duration}</span>
               {activity.grouping && (
                 <>
-                  <span className="text-ink-faint text-[0.65rem]">·</span>
-                  <span className="text-[0.75rem] text-ink-muted">{activity.grouping}</span>
+                  <span className="text-ink-muted text-[12px] font-semibold">·</span>
+                  <span className="text-[12px] text-ink-muted font-semibold">{activity.grouping}</span>
                 </>
               )}
             </div>
@@ -173,7 +173,7 @@ function ActivityCard({
                 <p className="text-[12px] font-bold uppercase tracking-[0.08em] mb-1" style={{ color: ACCENT }}>
                   Key idea students walk away with
                 </p>
-                <p className="text-[0.925rem] text-ink leading-[1.6]">{keyIdea}</p>
+                <p className="text-[14px] text-ink leading-[1.6]">{keyIdea}</p>
               </div>
             )}
           </div>
@@ -191,7 +191,7 @@ function ActivityCard({
             </span>
             {activity.is_crux && (
               <span
-                className="text-[12px] font-bold tracking-[0.02em] text-white px-2 py-0.5 rounded-full"
+                className="text-[12px] tracking-[0.02em] text-white px-2 py-0.5 rounded-full font-bold"
                 style={{ backgroundColor: ACCENT }}
               >
                 Crux
@@ -199,19 +199,18 @@ function ActivityCard({
             )}
           </div>
 
-          <h3 className="text-[1.05rem] font-semibold text-ink leading-snug">{activity.title}</h3>
+          <h3 className="text-[17px] text-ink leading-snug font-medium">{activity.title}</h3>
 
           <p
-            className="mt-2.5 text-[0.925rem] text-ink leading-[1.65] max-w-[58ch]"
-            style={{ fontFamily: 'var(--font-dm-serif), serif' }}
+            className="mt-2.5 text-[14px] text-ink leading-[1.65] max-w-[58ch]"
           >
             {activity.function_summary}
           </p>
 
           <div className="mt-3.5 flex items-center gap-2.5 flex-wrap">
-            <span className="text-[0.7rem] text-ink-faint">{activity.duration}</span>
-            <span className="text-ink-faint text-[0.65rem]">·</span>
-            <span className="text-[0.7rem] text-ink-faint">{activity.grouping}</span>
+            <span className="text-[12px] text-ink-muted font-semibold">{activity.duration}</span>
+            <span className="text-ink-muted text-[12px] font-semibold">·</span>
+            <span className="text-[12px] text-ink-muted font-semibold">{activity.grouping}</span>
             <span className="ml-auto inline-flex items-center gap-1.5 flex-wrap">
               <span
                 role="button"
@@ -228,21 +227,21 @@ function ActivityCard({
                     toggleLang();
                   }
                 }}
-                className="rounded-full px-2 py-0.5 text-[10px] font-semibold cursor-pointer hover:opacity-85 transition-opacity focus-visible:outline-none inline-flex items-center gap-1"
+                className="rounded-full px-2 py-0.5 text-[12px] cursor-pointer hover:opacity-85 transition-opacity focus-visible:outline-none inline-flex items-center gap-1 font-bold"
                 style={{ backgroundColor: demand.bg, color: demand.text }}
                 aria-label={`${demand.label} language demand. ${langOpen ? 'Hide' : 'Show'} language support.`}
                 aria-expanded={langOpen}
               >
                 Language support
-                <span className="text-[9px] opacity-70">{langOpen ? '−' : '+'}</span>
+                <span className="text-[12px] opacity-70">{langOpen ? '−' : '+'}</span>
               </span>
               <span
-                className="rounded-full border px-2 py-0.5 text-[10px] font-semibold inline-flex items-center gap-1 select-none"
+                className="rounded-full border px-2 py-0.5 text-[12px] inline-flex items-center gap-1 select-none font-bold"
                 style={{ borderColor: ACCENT, color: ACCENT, backgroundColor: 'var(--color-card)' }}
                 aria-hidden="true"
               >
                 Activity guidance
-                <span className="text-[9px] opacity-70">{open ? '−' : '+'}</span>
+                <span className="text-[12px] opacity-70">{open ? '−' : '+'}</span>
               </span>
             </span>
           </div>
@@ -267,10 +266,10 @@ function ActivityCard({
                       <div key={i} className="flex items-start gap-2.5">
                         <span className="mt-[3px] shrink-0 text-adapt text-[12px]">▲</span>
                         <div className="flex-1 min-w-0">
-                          <p className="text-[0.825rem] text-ink-muted leading-relaxed">{fp.description}</p>
+                          <p className="text-[13.5px] text-ink-muted leading-relaxed">{fp.description}</p>
                           <div className="mt-1.5 flex items-center gap-1.5 flex-wrap">
                             <span
-                              className="inline-block rounded-full px-2 py-0.5 text-[10px] font-semibold"
+                              className="inline-block rounded-full px-2 py-0.5 text-[12px] font-bold"
                               style={{ backgroundColor: typeStyle.bg, color: typeStyle.text }}
                             >
                               {typeStyle.label}
@@ -292,7 +291,7 @@ function ActivityCard({
                 </p>
                 <ul className="space-y-1.5">
                   {langNotes.barriers.map((b, i) => (
-                    <li key={i} className="flex items-start gap-2.5 text-[0.825rem] text-ink-muted leading-relaxed">
+                    <li key={i} className="flex items-start gap-2.5 text-[13.5px] text-ink-muted leading-relaxed">
                       <span className="mt-[3px] shrink-0 text-adapt text-[12px]">▲</span>
                       <span>{b}</span>
                     </li>
@@ -309,13 +308,13 @@ function ActivityCard({
                   {langNotes.im.map((x, i) => (
                     <div key={i} className="space-y-1.5">
                       {x.mlr && <MlrChip mlr={x.mlr} />}
-                      <p className="text-[0.825rem] text-ink-muted leading-relaxed">{x.text}</p>
+                      <p className="text-[13.5px] text-ink-muted leading-relaxed">{x.text}</p>
                     </div>
                   ))}
                 </div>
                 <div className="mt-3 flex items-center justify-between gap-3 flex-wrap">
                   <ImButton target={{ activity: activity.id, section: 'supports' }} label="Read it in IM’s notes" />
-                  <p className="text-[11px] font-semibold text-ink-muted">IM 6–8 Math, CC BY 4.0, as IM wrote it.</p>
+                  <p className="text-[12px] font-semibold text-ink-muted">IM 6–8 Math, CC BY 4.0, as IM wrote it.</p>
                 </div>
               </div>
             )}
@@ -329,7 +328,7 @@ function ActivityCard({
                   activity.id === lesson.level_supports.activity_id ? (
                     <LevelSupports data={lesson.level_supports} levels={selectedWidaLevels} compact />
                   ) : (
-                    <p className="text-[0.825rem] text-ink-muted">
+                    <p className="text-[13.5px] text-ink-muted">
                       Supports by level are on the crux, {lesson.level_supports.activity_id}.
                     </p>
                   )
@@ -366,8 +365,7 @@ function ActivityCard({
                   Learning target for this activity
                 </p>
                 <p
-                  className="text-[0.95rem] text-ink leading-[1.55]"
-                  style={{ fontFamily: 'var(--font-dm-serif), serif' }}
+                  className="text-[16px] text-ink leading-[1.55]"
                 >
                   {activity.learning_target}
                 </p>
@@ -381,7 +379,7 @@ function ActivityCard({
                 <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1.5">
                   Why this activity matters
                 </p>
-                <p className="text-[0.825rem] text-ink-muted leading-[1.65] italic">
+                <p className="text-[13.5px] text-ink-muted leading-[1.65] italic">
                   {activity.causal_link}
                 </p>
               </div>
@@ -396,7 +394,7 @@ function ActivityCard({
                   {activity.success_signals.map((signal, i) => (
                     <div key={i} className="flex items-start gap-2.5">
                       <span className="mt-[3px] shrink-0 text-[12px]" style={{ color: ACCENT }}>●</span>
-                      <p className="text-[0.825rem] text-ink-muted leading-relaxed">{signal}</p>
+                      <p className="text-[13.5px] text-ink-muted leading-relaxed">{signal}</p>
                     </div>
                   ))}
                 </div>
@@ -415,10 +413,10 @@ function ActivityCard({
                       <div key={i} className="flex items-start gap-2.5">
                         <span className="mt-[3px] shrink-0 text-adapt text-[12px]">▲</span>
                         <div className="flex-1 min-w-0">
-                          <p className="text-[0.825rem] text-ink-muted leading-relaxed">{fp.description}</p>
+                          <p className="text-[13.5px] text-ink-muted leading-relaxed">{fp.description}</p>
                           <div className="mt-1.5 flex items-center gap-1.5 flex-wrap">
                             <span
-                              className="inline-block rounded-full px-2 py-0.5 text-[10px] font-semibold"
+                              className="inline-block rounded-full px-2 py-0.5 text-[12px] font-bold"
                               style={{ backgroundColor: typeStyle.bg, color: typeStyle.text }}
                             >
                               {typeStyle.label}
@@ -443,7 +441,7 @@ function ActivityCard({
                     <li key={i} className="flex items-start gap-2.5">
                       <span className="mt-[0.45rem] h-1.5 w-1.5 shrink-0 rounded-full bg-line" />
                       <div className="flex-1 min-w-0">
-                        <span className="text-[0.825rem] text-ink-muted leading-relaxed">{move.text}</span>
+                        <span className="text-[13.5px] text-ink-muted leading-relaxed">{move.text}</span>
                         {move.mlr && (
                           <div className="mt-1">
                             <MlrChip mlr={move.mlr} />
@@ -456,15 +454,15 @@ function ActivityCard({
                     <li key={eldResolved.surfaceAnchor.level} className="flex items-start gap-2.5">
                       <span
                         className="mt-[0.4rem] h-1.5 w-1.5 shrink-0 rounded-full"
-                        style={{ backgroundColor: 'var(--color-thinking)' }}
+                        style={{ backgroundColor: 'var(--sec-language-text)' }}
                       />
                       <div className="flex-1 min-w-0">
-                        <span className="text-[0.825rem] text-ink leading-relaxed">
+                        <span className="text-[14px] text-ink leading-relaxed">
                           {eldResolved.embeddedMove}
                         </span>
                         <div className="mt-1">
                           <span
-                            className="inline-block rounded-full px-2 py-0.5 text-[10px] font-semibold"
+                            className="inline-block rounded-full px-2 py-0.5 text-[12px] font-bold"
                             style={{ backgroundColor: 'var(--color-developing-bg)', color: 'var(--color-developing-text)' }}
                             title={`Differentiated for a learner at WIDA ${eldResolved.surfaceAnchor.level}: ${eldResolved.surfaceAnchor.label}`}
                           >
@@ -486,7 +484,7 @@ function ActivityCard({
               >
                 <div className="flex items-center gap-2 mb-2">
                   <span
-                    className="text-[12px] font-bold tracking-[0.02em] text-white px-2 py-0.5 rounded-full"
+                    className="text-[12px] tracking-[0.02em] text-white px-2 py-0.5 rounded-full font-bold"
                     style={{ backgroundColor: SYNTH_ACCENT }}
                   >
                     Close
@@ -498,7 +496,7 @@ function ActivityCard({
                     Synthesize toward the learning target
                   </p>
                 </div>
-                <p className="text-[0.875rem] text-ink leading-[1.65]">
+                <p className="text-[14px] text-ink leading-[1.65]">
                   {activity.synthesis_prompt}
                 </p>
               </div>
@@ -510,7 +508,7 @@ function ActivityCard({
                   For students who finish early
                 </p>
                 <div className="rounded-lg border-2 border-dashed border-line p-3">
-                  <p className="text-[0.825rem] text-ink-muted leading-relaxed">{activity.extension}</p>
+                  <p className="text-[13.5px] text-ink-muted leading-relaxed">{activity.extension}</p>
                 </div>
               </div>
             )}
@@ -544,8 +542,7 @@ export default function LessonPathway({ lesson, onNavigate, teacherView }: Props
             The arc of this lesson
           </p>
           <p
-            className="text-[1rem] text-ink leading-[1.65]"
-            style={{ fontFamily: 'var(--font-dm-serif), serif' }}
+            className="text-[16px] text-ink leading-[1.65]"
           >
             {lesson.arc_statement}
           </p>
@@ -555,7 +552,7 @@ export default function LessonPathway({ lesson, onNavigate, teacherView }: Props
           <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1">
             Where students must arrive
           </p>
-          <p className="text-[0.825rem] text-ink-muted leading-[1.65]">{lesson.destination}</p>
+          <p className="text-[13.5px] text-ink-muted leading-[1.65]">{lesson.destination}</p>
         </div>
       </div>
 
@@ -580,7 +577,7 @@ export default function LessonPathway({ lesson, onNavigate, teacherView }: Props
             className="absolute left-0 top-5 h-10 w-10 rounded-full border-2 flex items-center justify-center shadow-sm"
             style={{ borderColor: SYNTH_ACCENT, backgroundColor: SYNTH_BG_TINT, borderWidth: 2 }}
           >
-            <span className="text-[14px] font-bold" style={{ color: SYNTH_ACCENT }}>★</span>
+            <span className="text-[15px] font-bold" style={{ color: SYNTH_ACCENT }}>★</span>
           </div>
 
           <div
@@ -605,8 +602,7 @@ export default function LessonPathway({ lesson, onNavigate, teacherView }: Props
                   Land here
                 </p>
                 <p
-                  className="text-[1rem] text-ink leading-[1.55]"
-                  style={{ fontFamily: 'var(--font-dm-serif), serif' }}
+                  className="text-[16px] text-ink leading-[1.55]"
                 >
                   {lesson.destination}
                 </p>
@@ -620,7 +616,7 @@ export default function LessonPathway({ lesson, onNavigate, teacherView }: Props
                 <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-2">
                   How to close
                 </p>
-                <p className="text-[0.95rem] text-ink leading-[1.65]">
+                <p className="text-[16px] text-ink leading-[1.65]">
                   {lesson.lesson_synthesis.prompt}
                 </p>
                 {lesson.lesson_synthesis.from_im && <ImSynthesisCredit omitted={lesson.lesson_synthesis.im_omitted} />}
@@ -636,7 +632,7 @@ export default function LessonPathway({ lesson, onNavigate, teacherView }: Props
                   {lesson.lesson_synthesis.builds_on.map((line, i) => (
                     <li key={i} className="flex items-start gap-2">
                       <span className="mt-[5px] shrink-0" style={{ color: SYNTH_ACCENT }}>›</span>
-                      <span className="text-[0.825rem] text-ink-muted leading-[1.55]">{line}</span>
+                      <span className="text-[13.5px] text-ink-muted leading-[1.55]">{line}</span>
                     </li>
                   ))}
                 </ul>
@@ -657,10 +653,10 @@ export default function LessonPathway({ lesson, onNavigate, teacherView }: Props
           <div className="divide-y" style={{ borderColor: 'var(--color-line)' }}>
             {lesson.key_vocabulary.map((v) => (
               <div key={v.term} className="px-5 py-3">
-                <span className="text-[0.85rem] font-semibold" style={{ color: 'var(--color-entering-text)' }}>
+                <span className="text-[13px] font-semibold" style={{ color: 'var(--color-entering-text)' }}>
                   {v.term}
                 </span>
-                <span className="text-[0.82rem] ml-1" style={{ color: 'var(--color-entering-text)', opacity: 0.85 }}>
+                <span className="text-[13.5px] ml-1" style={{ color: 'var(--color-entering-text)', opacity: 0.85 }}>
                   {' — '}
                   {v.definition}
                 </span>
@@ -675,13 +671,13 @@ export default function LessonPathway({ lesson, onNavigate, teacherView }: Props
       <div className="mt-8 flex gap-3 flex-wrap">
         <button
           onClick={() => onNavigate('moves')}
-          className="flex-1 min-w-0 rounded-xl border border-line bg-card px-5 py-3 text-[0.875rem] font-semibold text-ink hover:bg-surface-accent transition-colors cursor-pointer text-left"
+          className="flex-1 min-w-0 rounded-xl border border-line bg-card px-5 py-3 text-[15px] text-ink hover:bg-surface-accent transition-colors cursor-pointer text-left font-bold"
         >
           Walk through the moves →
         </button>
         <button
           onClick={() => onNavigate('adapt')}
-          className="flex-1 min-w-0 rounded-xl border border-line bg-card px-5 py-3 text-[0.875rem] font-semibold text-ink hover:bg-surface-accent transition-colors cursor-pointer text-left"
+          className="flex-1 min-w-0 rounded-xl border border-line bg-card px-5 py-3 text-[15px] text-ink hover:bg-surface-accent transition-colors cursor-pointer text-left font-bold"
         >
           Adapt this lesson →
         </button>

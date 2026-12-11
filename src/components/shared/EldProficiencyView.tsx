@@ -37,7 +37,7 @@ interface Props {
   scenario?: DecisionScenario;
 }
 
-const WIDA_ACCENT = 'var(--color-thinking)';
+const WIDA_ACCENT = 'var(--sec-language-text)';
 const WIDA_BG = 'var(--color-developing-bg)';
 const WIDA_BORDER = 'var(--color-developing-border)';
 const WIDA_INK = 'var(--color-developing-text)';
@@ -79,7 +79,7 @@ function EldProficiencyOne({ activityId, lesson, compact = false, scenario, leve
         >
           ↑
         </span>
-        <p className="text-[0.8rem] leading-relaxed" style={{ color: WIDA_INK }}>
+        <p className="text-[13.5px] leading-relaxed" style={{ color: WIDA_INK }}>
           Select your class’s WIDA levels in the header to see differentiation.
         </p>
       </div>
@@ -161,19 +161,19 @@ function EldProficiencyOne({ activityId, lesson, compact = false, scenario, leve
       <div className="px-4 pt-2 pb-4 mt-2 border-t-2" style={{ borderColor: WIDA_BORDER }}>
         <div className="flex items-baseline gap-2 mb-1.5 flex-wrap">
           <span
-            className="text-[12px] font-bold tracking-[0.02em] text-white px-2 py-0.5 rounded-full"
+            className="text-[12px] tracking-[0.02em] text-white px-2 py-0.5 rounded-full font-bold"
             style={{ backgroundColor: WIDA_ACCENT }}
           >
             WIDA
           </span>
           <p
-            className="text-[0.8rem] font-semibold"
+            className="text-[13px] font-semibold"
             style={{ color: WIDA_INK }}
           >
             {surfaceAnchor.label}
           </p>
         </div>
-        <p className="text-[0.825rem] font-semibold text-gray-800 leading-tight">
+        <p className="text-[13px] text-ink leading-tight font-semibold">
           {move}
         </p>
       </div>
@@ -187,13 +187,13 @@ function EldProficiencyOne({ activityId, lesson, compact = false, scenario, leve
     >
         <div className="px-4 py-2.5 flex items-baseline gap-2 flex-wrap border-b" style={{ borderColor: WIDA_BORDER }}>
           <span
-            className="text-[12px] font-bold tracking-[0.02em] text-white px-2 py-0.5 rounded-full"
+            className="text-[12px] tracking-[0.02em] text-white px-2 py-0.5 rounded-full font-bold"
             style={{ backgroundColor: WIDA_ACCENT }}
           >
             WIDA
           </span>
           <p
-            className="text-[0.95rem] font-semibold"
+            className="text-[15px] font-bold"
             style={{ color: WIDA_INK }}
           >
             {surfaceAnchor.label}
@@ -208,11 +208,11 @@ function EldProficiencyOne({ activityId, lesson, compact = false, scenario, leve
               ? 'Embedded move — this lesson'
               : 'Embedded move'}
         </p>
-        <p className="text-[0.875rem] leading-relaxed" style={{ color: WIDA_INK }}>
+        <p className="text-[14px] leading-relaxed" style={{ color: WIDA_INK }}>
           {move}
         </p>
         {avoid && (
-          <p className="text-[0.825rem] leading-relaxed mt-2" style={{ color: WIDA_INK }}>
+          <p className="text-[13.5px] leading-relaxed mt-2" style={{ color: WIDA_INK }}>
             <span className="font-semibold">Avoid: </span>
             <span className="italic">{avoid}</span>
           </p>
@@ -243,12 +243,12 @@ function DimensionCell({
       >
         {title}
       </p>
-      <p className="text-[0.78rem] leading-snug mb-1.5" style={{ color: WIDA_INK }}>
+      <p className="text-[13.5px] leading-snug mb-1.5" style={{ color: WIDA_INK }}>
         <span className="font-semibold">Does: </span>
         {target.does}
       </p>
       {target.reaching && target.reaching !== '—' && (
-        <p className="text-[0.78rem] leading-snug" style={{ color: WIDA_INK, opacity: 0.85 }}>
+        <p className="text-[13.5px] leading-snug" style={{ color: WIDA_INK, opacity: 0.85 }}>
           <span className="font-semibold">Reaching: </span>
           {target.reaching}
         </p>

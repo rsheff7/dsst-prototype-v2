@@ -43,7 +43,7 @@ export default function CollabTools({
         </div>
         <Link
           href={prepHref}
-          className="flex items-center justify-between px-4 py-2.5 border-t border-line bg-surface-accent text-[0.8rem] font-semibold text-[#006C57]"
+          className="flex items-center justify-between px-4 py-2.5 border-t border-line bg-surface-accent text-[13px] text-[#006C57] font-semibold"
         >
           <span>Prep tonight on your phone</span>
           <span aria-hidden="true">→</span>

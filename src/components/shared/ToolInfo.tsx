@@ -24,7 +24,7 @@ const TOOL_CONTENT: Record<ToolId, {
   pathway: {
     title: 'Lesson Pathway',
     subtitle: 'Plan the lesson',
-    accent: 'var(--color-pathway)',
+    accent: 'var(--color-brand-primary)',
     purpose: 'Get oriented before you teach. See the story of the lesson — where students start, where they shift, where the math has to land.',
     whenToUse: 'The night before or morning of the lesson.',
     whatItGives: 'A narrative arc, an activity-by-activity breakdown with language demand, signals of strong thinking, and the friction points to watch for.',
@@ -32,7 +32,7 @@ const TOOL_CONTENT: Record<ToolId, {
   adapt: {
     title: 'Adaptation Guardrails',
     subtitle: 'Adapt without losing the math',
-    accent: 'var(--color-adapt)',
+    accent: 'var(--color-brand-primary)',
     purpose: 'Modify a task without accidentally removing what makes it worth teaching.',
     whenToUse: 'Pre-lesson, when planning a change for a class, small group, or individual student.',
     whatItGives: 'What is safe to change, what cannot be removed, proficiency-specific adaptations, and a single rigor check question to ask before you finalize.',
@@ -40,7 +40,7 @@ const TOOL_CONTENT: Record<ToolId, {
   thinking: {
     title: 'Anticipated Student Thinking',
     subtitle: 'Predict what students will do',
-    accent: 'var(--color-thinking)',
+    accent: 'var(--color-brand-primary)',
     purpose: 'See the patterns of student thinking you are likely to encounter — including the productive ones, not just the errors.',
     whenToUse: 'While planning the lesson.',
     whatItGives: 'Pattern cards per activity (misconceptions, on-track responses, MLL-specific friction), sentence frames you can hand to students, and questions worth listening for.',
@@ -48,7 +48,7 @@ const TOOL_CONTENT: Record<ToolId, {
   moves: {
     title: 'Move Walkthrough',
     subtitle: 'Walk through what you might see',
-    accent: 'var(--color-moves)',
+    accent: 'var(--color-brand-primary)',
     purpose: 'Before you teach, practice noticing the moments that will show up. For each scenario, pause to think about what you would do — then see how the framework reads it.',
     whenToUse: 'After you have read the Pathway. A coaching session works well here too.',
     whatItGives: 'A scenario-by-scenario walkthrough that builds noticing capacity — what to attend to, what it means, how to respond. Ends with a printable summary of moments to watch for.',
@@ -81,17 +81,16 @@ export default function ToolInfo({ toolId }: ToolInfoProps) {
       <div className="pt-2 pb-1 flex items-baseline justify-between gap-3">
         <div className="min-w-0">
           <h2
-            className="text-[0.95rem] font-semibold leading-tight"
-            style={{ color: content.accent }}
+            className="text-[15px] leading-tight font-bold text-ink"
           >
             {content.title}
           </h2>
-          <p className="text-[0.78rem] text-ink-faint mt-0.5">{content.subtitle}</p>
+          <p className="text-[13.5px] text-ink-muted mt-0.5">{content.subtitle}</p>
         </div>
         <button
           onClick={() => setOpen(true)}
           aria-label={`About ${content.title}`}
-          className="shrink-0 h-7 w-7 rounded-full border flex items-center justify-center text-[0.8rem] font-semibold cursor-pointer transition-colors hover:bg-card focus-visible:outline-none focus-visible:ring-2"
+          className="shrink-0 h-7 w-7 rounded-full border flex items-center justify-center text-[12px] cursor-pointer transition-colors hover:bg-card focus-visible:outline-none focus-visible:ring-2 font-bold"
           style={{
             color: content.accent,
             borderColor: content.accent,
@@ -125,33 +124,33 @@ export default function ToolInfo({ toolId }: ToolInfoProps) {
                 About this tool
               </p>
               <h3
-                className="text-[1.25rem] leading-tight"
+                className="text-[25px] leading-tight"
                 style={{ fontFamily: 'var(--font-dm-serif), serif', color: 'var(--color-ink)' }}
               >
                 {content.title}
               </h3>
-              <p className="text-[0.85rem] text-ink-muted mt-1 mb-5">{content.subtitle}</p>
+              <p className="text-[13.5px] text-ink-muted mt-1 mb-5">{content.subtitle}</p>
 
               <div className="space-y-4">
                 <section>
                   <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1.5">
                     Purpose
                   </p>
-                  <p className="text-[0.875rem] text-ink leading-relaxed">{content.purpose}</p>
+                  <p className="text-[14px] text-ink leading-relaxed">{content.purpose}</p>
                 </section>
 
                 <section>
                   <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1.5">
                     When to use
                   </p>
-                  <p className="text-[0.875rem] text-ink leading-relaxed">{content.whenToUse}</p>
+                  <p className="text-[14px] text-ink leading-relaxed">{content.whenToUse}</p>
                 </section>
 
                 <section>
                   <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1.5">
                     What it gives you
                   </p>
-                  <p className="text-[0.875rem] text-ink leading-relaxed">{content.whatItGives}</p>
+                  <p className="text-[14px] text-ink leading-relaxed">{content.whatItGives}</p>
                 </section>
               </div>
 

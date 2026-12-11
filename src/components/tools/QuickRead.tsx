@@ -16,7 +16,7 @@ const FRICTION_PILL: Record<WristbandTile['friction_type'], { bg: string; text: 
 const FRICTION_BAR: Record<WristbandTile['friction_type'], string> = {
   math: 'var(--color-adapt)',
   language: 'var(--color-entering-text)',
-  'language-math': 'var(--color-thinking)',
+  'language-math': 'var(--sec-language-text)',
 };
 
 const QR_ACCENT = 'var(--color-brand-primary)';
@@ -53,14 +53,14 @@ export default function QuickRead({ lesson }: Props) {
           <button
             type="button"
             onClick={() => window.print()}
-            className="rounded-full px-3 py-1 text-[11px] font-semibold cursor-pointer hover:opacity-85 transition-opacity"
+            className="rounded-full px-3 py-1 text-[12px] cursor-pointer hover:opacity-85 transition-opacity font-bold"
             style={{ backgroundColor: QR_ACCENT, color: 'var(--color-card)' }}
           >
             Print
           </button>
         )}
         {mode === 'inclass' && (
-          <p className="text-[10px] text-ink-faint">For your phone, mid-lesson.</p>
+          <p className="text-[12px] text-ink-muted font-semibold">For your phone, mid-lesson.</p>
         )}
       </div>
 
@@ -89,8 +89,7 @@ export default function QuickRead({ lesson }: Props) {
                     By the end of the lesson, students can
                   </p>
                   <p
-                    className="text-[1.35rem] text-ink leading-[1.4]"
-                    style={{ fontFamily: 'var(--font-dm-serif), serif' }}
+                    className="text-[17px] text-ink leading-[1.4] font-medium"
                   >
                     {stripSwbatPrefix(lesson.destination)}
                   </p>
@@ -99,7 +98,7 @@ export default function QuickRead({ lesson }: Props) {
               <button
                 type="button"
                 onClick={() => setDestinationExpanded(!destinationExpanded)}
-                className="w-full py-3 text-[10px] font-medium text-ink-faint hover:text-ink transition-colors border-t border-line-subtle flex items-center justify-center gap-1"
+                className="w-full py-3 text-[12px] font-medium text-ink-muted hover:text-ink transition-colors border-t border-line-subtle flex items-center justify-center gap-1"
               >
                 {destinationExpanded ? 'Hide destination ▲' : 'Show destination ▼'}
               </button>
@@ -111,7 +110,7 @@ export default function QuickRead({ lesson }: Props) {
             <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1.5">
               The arc that gets them there
             </p>
-            <p className="text-[0.875rem] text-ink-muted leading-[1.65]">{wb.arc_one_line}</p>
+            <p className="text-[13.5px] text-ink-muted leading-[1.65]">{wb.arc_one_line}</p>
 </div>
       )}
       </header>
@@ -148,7 +147,7 @@ function ModeToggle({ mode, onChange }: { mode: Mode; onChange: (m: Mode) => voi
       <button
         type="button"
         onClick={() => onChange('plan')}
-        className="px-3 py-1 text-[11px] font-semibold rounded-full cursor-pointer transition-colors focus-visible:outline-none"
+        className="px-3 py-1 text-[12px] rounded-full cursor-pointer transition-colors focus-visible:outline-none font-bold"
         style={mode === 'plan' ? { backgroundColor: QR_ACCENT, color: 'var(--color-card)' } : { color: 'var(--color-ink-muted)' }}
       >
         Plan view
@@ -156,7 +155,7 @@ function ModeToggle({ mode, onChange }: { mode: Mode; onChange: (m: Mode) => voi
       <button
         type="button"
         onClick={() => onChange('inclass')}
-        className="px-3 py-1 text-[11px] font-semibold rounded-full cursor-pointer transition-colors focus-visible:outline-none"
+        className="px-3 py-1 text-[12px] rounded-full cursor-pointer transition-colors focus-visible:outline-none font-bold"
         style={mode === 'inclass' ? { backgroundColor: QR_ACCENT, color: 'var(--color-card)' } : { color: 'var(--color-ink-muted)' }}
       >
         In class
@@ -191,7 +190,7 @@ function PlanView({
             {wb.preflight.map((item, i) => (
               <li key={i} className="flex items-start gap-2.5">
                 <span className="mt-[3px] shrink-0 text-[12px]" style={{ color: QR_ACCENT }}>●</span>
-                <p className="text-[0.825rem] text-ink-muted leading-relaxed">{item}</p>
+                <p className="text-[13.5px] text-ink-muted leading-relaxed">{item}</p>
               </li>
             ))}
           </ul>
@@ -232,7 +231,7 @@ function PlanView({
               </p>
             )}
             {wb.lesson_synthesis_short && (
-              <p className="text-[0.925rem] font-semibold text-ink leading-[1.55] mb-2">
+              <p className="text-[15px] text-ink leading-[1.55] mb-2 font-bold">
                 {wb.lesson_synthesis_short}
               </p>
             )}
@@ -241,7 +240,7 @@ function PlanView({
                 {lessonSynthesis?.builds_on.map((line, i) => (
                   <li key={i} className="flex items-start gap-2">
                     <span className="mt-[5px] shrink-0" style={{ color: SYNTH_ACCENT }}>›</span>
-                    <span className="text-[0.78rem] text-ink-muted leading-[1.5]">{line}</span>
+                    <span className="text-[13.5px] text-ink-muted leading-[1.5]">{line}</span>
                   </li>
                 ))}
               </ul>
@@ -261,7 +260,7 @@ function PlanView({
             {wb.mlr_legend.map((entry, i) => (
               <li key={i} className="px-5 py-3 flex items-center gap-3 flex-wrap">
                 <MlrChip mlr={entry.mlr} />
-                <span className="text-[0.825rem] text-ink-muted leading-relaxed">{entry.one_line_cue}</span>
+                <span className="text-[13.5px] text-ink-muted leading-relaxed">{entry.one_line_cue}</span>
               </li>
             ))}
           </ul>
@@ -297,7 +296,7 @@ function PlanActivityRow({
           </span>
           {activity.is_crux && (
             <span
-              className="shrink-0 text-[12px] font-bold tracking-[0.02em] text-white px-2 py-0.5 rounded-full"
+              className="shrink-0 text-[12px] tracking-[0.02em] text-white px-2 py-0.5 rounded-full font-bold"
               style={{ backgroundColor: QR_ACCENT }}
             >
               Crux
@@ -305,10 +304,10 @@ function PlanActivityRow({
           )}
         </div>
         <div className="flex items-baseline gap-2.5 flex-wrap">
-          <h2 className="text-[1.1rem] font-semibold text-ink leading-tight">
+          <h2 className="text-[17px] text-ink leading-tight font-medium">
             {activityHeading(activity.title)}
           </h2>
-          <span className="text-[11px] text-ink-faint shrink-0">{formatWindow(window, activity.duration)}</span>
+          <span className="text-[12px] text-ink-muted shrink-0 font-semibold">{formatWindow(window, activity.duration)}</span>
         </div>
       </div>
 
@@ -318,7 +317,7 @@ function PlanActivityRow({
           <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1">
             Learning target
           </p>
-          <p className="text-[0.825rem] text-ink-muted leading-[1.65]">{activity.learning_target}</p>
+          <p className="text-[13.5px] text-ink-muted leading-[1.65]">{activity.learning_target}</p>
         </div>
       )}
 
@@ -336,12 +335,12 @@ function PlanActivityRow({
           style={{ backgroundColor: SYNTH_BG, borderTopColor: SYNTH_ACCENT }}
         >
           <span
-            className="shrink-0 text-[12px] font-bold tracking-[0.02em] text-white px-2 py-0.5 rounded-full mt-[1px]"
+            className="shrink-0 text-[12px] tracking-[0.02em] text-white px-2 py-0.5 rounded-full mt-[1px] font-bold"
             style={{ backgroundColor: SYNTH_ACCENT }}
           >
             Close
           </span>
-          <p className="text-[0.875rem] font-semibold text-ink leading-[1.55] flex-1">
+          <p className="text-[15px] text-ink leading-[1.55] flex-1 font-bold">
             {wba.synthesis_short}
           </p>
         </div>
@@ -375,7 +374,7 @@ function PlanTile({ tile }: { tile: WristbandTile }) {
           <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1.5">
             Notice
           </p>
-          <p className="text-[0.825rem] text-ink leading-relaxed">{tile.observation_short}</p>
+          <p className="text-[14px] text-ink leading-relaxed">{tile.observation_short}</p>
         </div>
 
         {/* CLARIFY */}
@@ -385,7 +384,7 @@ function PlanTile({ tile }: { tile: WristbandTile }) {
           </p>
           <div className="flex items-center gap-1.5 flex-wrap">
             <span
-              className="rounded-full px-2 py-0.5 text-[10px] font-semibold"
+              className="rounded-full px-2 py-0.5 text-[12px] font-bold"
               style={{ backgroundColor: pill.bg, color: pill.text }}
             >
               {pill.label}
@@ -400,13 +399,13 @@ function PlanTile({ tile }: { tile: WristbandTile }) {
           </p>
           <div className="flex items-start gap-2 flex-wrap">
             {tile.mlr && <MlrChip mlr={tile.mlr} showName={false} />}
-            <p className="text-[0.825rem] text-ink-muted leading-relaxed flex-1 min-w-0">
+            <p className="text-[13.5px] text-ink-muted leading-relaxed flex-1 min-w-0">
               {tile.move_short}
             </p>
           </div>
           {tile.avoid_short && (
             <p
-              className="qr-tile-avoid mt-2 text-[0.75rem] leading-relaxed italic"
+              className="qr-tile-avoid mt-2 text-[12px] leading-relaxed italic"
               style={{ color: 'var(--color-demand-high-text)' }}
             >
               <span className="font-semibold not-italic">Avoid:</span> {tile.avoid_short}
@@ -459,11 +458,11 @@ function InClassLessonClose({ short, buildsOn }: { short: string; buildsOn: stri
         <span className="text-[12px] font-bold uppercase tracking-[0.08em] text-white">
           Lesson close
         </span>
-        <span className="text-[10px] text-white opacity-60">synthesize</span>
+        <span className="text-[12px] text-white opacity-60">synthesize</span>
       </div>
       <div className="bg-white px-4 py-3">
         {short && (
-          <p className="text-[0.9rem] font-semibold text-ink leading-tight tracking-tight">
+          <p className="text-[15px] text-ink leading-tight tracking-tight font-bold">
             {short}
           </p>
         )}
@@ -471,8 +470,8 @@ function InClassLessonClose({ short, buildsOn }: { short: string; buildsOn: stri
           <ul className="mt-2 space-y-1">
             {buildsOn.map((line, i) => (
               <li key={i} className="flex items-start gap-1.5">
-                <span className="mt-[3px] text-[10px]" style={{ color: SYNTH_ACCENT }}>›</span>
-                <span className="text-[0.72rem] text-ink-muted leading-snug">{line}</span>
+                <span className="mt-[3px] text-[12px]" style={{ color: SYNTH_ACCENT }}>›</span>
+                <span className="text-[12px] text-ink-muted leading-snug font-semibold">{line}</span>
               </li>
             ))}
           </ul>
@@ -499,13 +498,13 @@ function InClassActivityBlock({
           <span className="text-[12px] font-bold uppercase tracking-[0.08em] text-white">
             {activityShortLabel(activity)}
           </span>
-          <span className="text-[10px] text-white opacity-60">
+          <span className="text-[12px] text-white opacity-60">
             {formatWindow(window, activity.duration)}
           </span>
         </div>
         {activity.is_crux && (
           <span
-            className="text-[12px] font-bold tracking-[0.02em] px-2 py-0.5 rounded-full"
+            className="text-[12px] tracking-[0.02em] px-2 py-0.5 rounded-full font-bold"
             style={{ backgroundColor: 'var(--color-card)', color: 'var(--color-ink)' }}
           >
             Crux
@@ -533,13 +532,13 @@ function InClassSynthRow({ text }: { text: string }) {
         className="shrink-0 w-8 flex items-center justify-center"
         style={{ borderRight: '1px solid var(--color-bridging-bg)' }}
       >
-        <span className="text-[10px] font-bold" style={{ color: SYNTH_ACCENT }}>↳</span>
+        <span className="text-[12px] font-bold" style={{ color: SYNTH_ACCENT }}>↳</span>
       </div>
       <div className="flex-1 min-w-0 px-3 py-2.5">
         <p className="text-[0.7rem] font-bold uppercase tracking-[0.08em] mb-1 text-[12px]" style={{ color: SYNTH_ACCENT }}>
           Close — synthesize
         </p>
-        <p className="text-[0.83rem] font-semibold text-ink leading-tight tracking-tight">{text}</p>
+        <p className="text-[15px] text-ink leading-tight tracking-tight font-bold">{text}</p>
       </div>
     </div>
   );
@@ -562,14 +561,14 @@ function InClassTile({ tile }: { tile: WristbandTile }) {
         {isCrux ? (
           <span className="text-[14px]" style={{ color: CRUX_ACCENT }}>★</span>
         ) : (
-          <span className="text-[12px] text-ink-faint">·</span>
+          <span className="text-[12px] text-ink-muted font-semibold">·</span>
         )}
       </div>
 
       {/* Main content */}
       <div className="flex-1 min-w-0 px-3 py-2.5">
-        <p className="text-[0.78rem] font-bold text-ink leading-tight tracking-tight mb-1">{obs}</p>
-        <p className="text-[0.85rem] font-semibold text-ink leading-tight tracking-tight">{move}</p>
+        <p className="text-[15px] text-ink leading-tight tracking-tight mb-1 font-bold">{obs}</p>
+        <p className="text-[15px] text-ink leading-tight tracking-tight font-bold">{move}</p>
       </div>
 
       {/* MLR badge on right */}
@@ -578,7 +577,7 @@ function InClassTile({ tile }: { tile: WristbandTile }) {
           className="shrink-0 px-2 flex items-center"
           style={{ backgroundColor: 'var(--color-developing-bg)', borderLeft: '1px solid var(--color-developing-border)' }}
         >
-          <span className="text-[10px] font-bold" style={{ color: 'var(--color-developing-text)' }}>
+          <span className="text-[12px] font-bold" style={{ color: 'var(--color-developing-text)' }}>
             MLR {tile.mlr.number}
           </span>
         </div>
@@ -599,16 +598,16 @@ function InClassLegend({ entries }: { entries: WristbandLegendEntry[] }) {
         {entries.map((entry, i) => (
           <li key={i} className="px-3 py-2 flex items-baseline gap-2">
             <span
-              className="text-[10px] font-bold shrink-0 inline-flex items-center justify-center rounded-full px-1.5 py-0.5"
+              className="text-[12px] shrink-0 inline-flex items-center justify-center rounded-full px-1.5 py-0.5 font-bold"
               style={{ backgroundColor: 'var(--color-developing-bg)', color: 'var(--color-developing-text)' }}
             >
               MLR {entry.mlr.number}
             </span>
-            <span className="text-[0.8rem] font-medium text-ink leading-snug">{entry.one_line_cue}</span>
+            <span className="text-[14px] text-ink leading-snug">{entry.one_line_cue}</span>
           </li>
         ))}
       </ul>
-      <p className="text-center text-[9px] text-ink-faint italic py-1.5 border-t" style={{ borderColor: 'var(--color-line)' }}>
+      <p className="text-center text-[12px] text-ink-muted italic py-1.5 border-t font-semibold" style={{ borderColor: 'var(--color-line)' }}>
         {MLRS[1].name.length > 0 ? 'Tap a chip in Plan view for the full routine.' : ''}
       </p>
     </section>
