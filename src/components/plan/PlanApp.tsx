@@ -1154,6 +1154,8 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
   type Card = {
     kind: 'card';
     title: string;
+    /** R11: the lesson section this card belongs to (null: none, e.g. 4F, the end goal). */
+    sec?: Section | null;
     criteria?: string;
     mine: Field[];
     premo: Field[];
@@ -1275,6 +1277,7 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
         footer: 'Option 1 (3 Reads launch) and Option 3 (facilitating synthesis): practice with your coach.',
       },
     ];
+    for (const c of cards) if (c.kind === 'card') c.sec = sectionOfActCard(c.title.slice(0, 2));
     return cards;
   };
   const lessonNo = im.code.split('.').pop();
@@ -1312,6 +1315,7 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
         {
               kind: 'card',
               title: 'Content language objective',
+              sec: 'language',
               tag: `Language demands: ${(plan.clo.functions ?? [plan.clo.function]).join(' + ')} · ${plan.clo.precise.join(', ')}`,
               criteria: 'Content from IM’s learning goals; language says how students will communicate, using the language demands.',
               mine: cloMine,
@@ -1333,6 +1337,7 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
           {
                 kind: 'card',
                 title: 'Cool-down exemplar',
+                sec: 'coolDown',
                 criteria: 'Correct answer, with an explanation that uses the language demands and elements of the sentence frame.',
                 mine,
                 premo: premoF('Exemplar', v13?.coolDown.exemplar?.strongSentence ?? join(v13?.coolDown.exemplar?.imResponse)),
@@ -1464,7 +1469,15 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
         </header>
         {docSections().map((x) => (
           <div key={x.title} className={p.ippSec}>
-            <h2>{x.title}</h2>
+            <h2>
+              {x.title.endsWith(' (crux)') ? (
+                <>
+                  {x.title.slice(0, -7)} <span className={cx(s.pill, s.pillCrux)}>Crux</span>
+                </>
+              ) : (
+                x.title
+              )}
+            </h2>
             {x.blocks.map((b, j) =>
               b.kind === 'note' ? (
                 b.label && !b.text ? (
@@ -1478,11 +1491,12 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
                   </p>
                 )
               ) : (
-                <div key={j} className={p.ippCard}>
+                <div key={j} className={cx(p.ippCard, secCls(b.sec ?? null))}>
                   <div className={p.ippCardHead}>
                     <span>{b.title}</span>
                     {b.tag && <span className={p.ippTagN}>{b.tag}</span>}
                     {b.seenFirst && <span className={p.ippTag}>Premo’s opened before writing</span>}
+                    <SecTag sec={b.sec ?? null} />
                   </div>
                   {b.criteria && <p className={p.ippCrit}>Criteria: {b.criteria}</p>}
                   {b.table ? (
