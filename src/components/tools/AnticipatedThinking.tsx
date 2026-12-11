@@ -75,7 +75,7 @@ export default function AnticipatedThinking({ lesson }: Props) {
         >
           <div className="px-6 py-5">
             <p
-              className="text-[10px] font-semibold uppercase tracking-[0.12em] mb-2"
+              className="text-[12px] font-bold uppercase tracking-[0.08em] mb-2"
               style={{ color: 'var(--color-thinking)' }}
             >
               What student thinking to expect
@@ -121,7 +121,7 @@ export default function AnticipatedThinking({ lesson }: Props) {
       {/* Collab, Unit 3: what IM expects students to do and get wrong in this activity. */}
       {lesson.language_notes && (
         <div className="mb-4 flex flex-wrap items-center gap-2">
-          <span className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint">Compare with IM</span>
+          <span className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted">Compare with IM</span>
           <ImButton target={{ activity: activeActivityId, section: 'response' }} label="IM’s student response" />
           <ImButton target={{ activity: activeActivityId, section: 'misconceptions' }} label="IM’s misconceptions" />
         </div>
@@ -146,14 +146,14 @@ export default function AnticipatedThinking({ lesson }: Props) {
                 <div className="flex items-baseline justify-between gap-3 mb-3 flex-wrap">
                   <div className="flex items-center gap-2 flex-wrap">
                     <span
-                      className="rounded-full px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.08em]"
+                      className="rounded-full px-2.5 py-0.5 text-[12px] font-bold tracking-[0.02em]"
                       style={{ backgroundColor: styles.badgeBg, color: styles.badgeText }}
                     >
                       {styles.badge}
                     </span>
                     {pattern.more && (
                       <span
-                        className="rounded-full border border-line px-2 py-0.5 text-[10px] font-semibold text-ink-muted"
+                        className="rounded-full border border-line px-2 py-0.5 text-[12px] font-bold tracking-[0.02em] text-ink-muted"
                         title="In Premo’s notes for this lesson, but not in Premo Prep"
                       >
                         More to watch for
@@ -198,7 +198,7 @@ export default function AnticipatedThinking({ lesson }: Props) {
               {/* Move section — bg-surface tinted; strategies in authored lessons have none */}
               {pattern.move && (
                 <div className="border-t border-line-subtle bg-surface px-5 py-4">
-                  <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2">
+                  <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-2">
                     What to do
                   </p>
                   <p className="text-[0.875rem] text-ink leading-relaxed">{pattern.move}</p>
@@ -211,7 +211,7 @@ export default function AnticipatedThinking({ lesson }: Props) {
 
       {activeActivity.sentence_frames.length > 0 && (
         <div className="mb-8">
-          <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-3">
+          <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-3">
             Ready to hand to students
           </p>
           <div className="space-y-2">
@@ -234,7 +234,7 @@ export default function AnticipatedThinking({ lesson }: Props) {
 
       {activeActivity.questions_to_listen_for.length > 0 && (
         <div>
-          <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-3">
+          <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-3">
             Questions worth listening for
           </p>
           <ul className="space-y-2">
@@ -258,7 +258,7 @@ export default function AnticipatedThinking({ lesson }: Props) {
             style={{ borderColor: 'var(--color-synth-border)', backgroundColor: 'var(--color-synth-bg-tint)' }}
           >
             <p
-              className="text-[10px] font-bold uppercase tracking-[0.14em]"
+              className="text-[12px] font-bold uppercase tracking-[0.08em]"
               style={{ color: 'var(--color-synth-accent)' }}
             >
               Close this activity — synthesize what their thinking surfaced
@@ -266,14 +266,14 @@ export default function AnticipatedThinking({ lesson }: Props) {
           </div>
           {sourceActivity.learning_target && (
             <div className="px-5 py-3 border-b" style={{ borderColor: 'var(--color-synth-border)' }}>
-              <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-1">
+              <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1">
                 Drive them toward
               </p>
               <p className="text-[0.875rem] text-ink leading-[1.55]">{sourceActivity.learning_target}</p>
             </div>
           )}
           <div className="px-5 py-4">
-            <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2">
+            <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-2">
               How to close
             </p>
             <p className="text-[0.9rem] text-ink leading-[1.65]">{sourceActivity.synthesis_prompt}</p>
@@ -289,7 +289,7 @@ export default function AnticipatedThinking({ lesson }: Props) {
           >
             <div className="px-5 py-3 border-b" style={{ borderColor: 'var(--color-synth-accent)' }}>
               <p
-                className="text-[10px] font-bold uppercase tracking-[0.14em]"
+                className="text-[12px] font-bold uppercase tracking-[0.08em]"
                 style={{ color: 'var(--color-synth-bg)' }}
               >
                 Then — lesson close

@@ -26,7 +26,7 @@ export default function AdaptationGuardrails({ lesson }: Props) {
         style={{ borderLeftColor: 'var(--color-adapt)' }}
       >
         <div className="px-6 py-5">
-          <p className="text-[10px] font-semibold uppercase tracking-[0.12em] mb-2" style={{ color: 'var(--color-adapt)' }}>
+          <p className="text-[12px] font-bold uppercase tracking-[0.08em] mb-2" style={{ color: 'var(--color-adapt)' }}>
             What this lesson is for
           </p>
           <p className="text-[1.05rem] text-ink leading-[1.65]" style={{ fontFamily: 'var(--font-dm-serif), serif' }}>
@@ -38,7 +38,7 @@ export default function AdaptationGuardrails({ lesson }: Props) {
       {/* Collab, Unit 3: what IM says the lesson and its crux are for, before deciding what to cut. */}
       {crux && (
         <div className="flex flex-wrap items-center gap-2">
-          <span className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint">Read IM first</span>
+          <span className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted">Read IM first</span>
           <ImButton target={{ lesson: true, section: 'goals' }} label="IM’s learning goals" />
           <ImButton target={{ activity: crux.id, section: 'purpose' }} label={`IM’s notes for the crux, ${crux.id}`} />
         </div>
@@ -48,7 +48,7 @@ export default function AdaptationGuardrails({ lesson }: Props) {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div className="rounded-xl border border-line bg-card shadow-sm overflow-hidden">
           <div className="px-5 py-4 border-b border-line-subtle" style={{ backgroundColor: 'var(--color-demand-low-bg)' }}>
-            <p className="text-[10px] font-semibold uppercase tracking-[0.1em]" style={{ color: 'var(--color-demand-low-text)' }}>
+            <p className="text-[12px] font-bold uppercase tracking-[0.08em]" style={{ color: 'var(--color-demand-low-text)' }}>
               Safe to change
             </p>
           </div>
@@ -66,7 +66,7 @@ export default function AdaptationGuardrails({ lesson }: Props) {
 
         <div className="rounded-xl border border-line bg-card shadow-sm overflow-hidden">
           <div className="px-5 py-4 border-b border-line-subtle" style={{ backgroundColor: 'var(--color-demand-high-bg)' }}>
-            <p className="text-[10px] font-semibold uppercase tracking-[0.1em]" style={{ color: 'var(--color-demand-high-text)' }}>
+            <p className="text-[12px] font-bold uppercase tracking-[0.08em]" style={{ color: 'var(--color-demand-high-text)' }}>
               Do not remove
             </p>
           </div>
@@ -98,7 +98,7 @@ export default function AdaptationGuardrails({ lesson }: Props) {
           className="rounded-xl border px-5 py-4 space-y-3"
           style={{ backgroundColor: 'var(--color-developing-bg)', borderColor: 'var(--color-developing-border)' }}
         >
-          <p className="text-[10px] font-semibold uppercase tracking-[0.1em]" style={{ color: 'var(--color-developing-text)' }}>
+          <p className="text-[12px] font-bold uppercase tracking-[0.08em]" style={{ color: 'var(--color-developing-text)' }}>
             Language supports by level{crux ? ` · ${crux.id} ${crux.title}` : ''}
           </p>
           <LevelSupports data={lesson.level_supports} levels={selectedWidaLevels} />
@@ -110,7 +110,7 @@ export default function AdaptationGuardrails({ lesson }: Props) {
           style={{ backgroundColor: 'var(--color-developing-bg)', borderColor: 'var(--color-developing-border)' }}
         >
           <p
-            className="text-[10px] font-semibold uppercase tracking-[0.1em] mb-2"
+            className="text-[12px] font-bold uppercase tracking-[0.08em] mb-2"
             style={{ color: 'var(--color-developing-text)' }}
           >
             Differentiation by language proficiency
@@ -128,7 +128,7 @@ export default function AdaptationGuardrails({ lesson }: Props) {
         className="rounded-xl border px-6 py-6"
         style={{ backgroundColor: 'var(--color-demand-medium-bg)', borderColor: 'var(--color-demand-medium-border)' }}
       >
-        <p className="text-[10px] font-semibold uppercase tracking-[0.12em] mb-3" style={{ color: 'var(--color-demand-medium-text)' }}>
+        <p className="text-[12px] font-bold uppercase tracking-[0.08em] mb-3" style={{ color: 'var(--color-demand-medium-text)' }}>
           Before you adapt — ask yourself:
         </p>
         <p

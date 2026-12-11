@@ -50,7 +50,7 @@ export default function MlrOverlay({ mlrNumber, whyHere, onClose }: MlrOverlayPr
 
         <div className="px-6 py-6">
           <p
-            className="text-[10px] font-semibold uppercase tracking-[0.1em] mb-2"
+            className="text-[12px] font-bold uppercase tracking-[0.08em] mb-2"
             style={{ color: 'var(--color-thinking)' }}
           >
             Mathematical Language Routine
@@ -65,7 +65,7 @@ export default function MlrOverlay({ mlrNumber, whyHere, onClose }: MlrOverlayPr
           <p className="text-[0.875rem] text-ink mt-3 leading-relaxed">{mlr.definition}</p>
 
           <section className="mt-5">
-            <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2">
+            <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-2">
               How it runs
             </p>
             <ol className="space-y-1.5 list-none">
@@ -84,7 +84,7 @@ export default function MlrOverlay({ mlrNumber, whyHere, onClose }: MlrOverlayPr
           </section>
 
           <section className="mt-5">
-            <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-1.5">
+            <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1.5">
               Example
             </p>
             <p className="text-[0.825rem] text-ink-muted leading-relaxed italic">{mlr.example}</p>
@@ -96,7 +96,7 @@ export default function MlrOverlay({ mlrNumber, whyHere, onClose }: MlrOverlayPr
               style={{ backgroundColor: 'var(--color-surface)', borderLeftColor: 'var(--color-thinking)' }}
             >
               <p
-                className="text-[10px] font-semibold uppercase tracking-[0.1em] mb-1"
+                className="text-[12px] font-bold uppercase tracking-[0.08em] mb-1"
                 style={{ color: 'var(--color-thinking)' }}
               >
                 Why here

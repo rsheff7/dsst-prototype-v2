@@ -48,7 +48,7 @@ if (compact) {
   return (
     <div className="py-4">
       <div className="flex items-baseline justify-between gap-4">
-        <p className="text-[0.7rem] font-semibold uppercase tracking-[0.08em] text-ink-faint">
+        <p className="text-[0.7rem] font-bold uppercase tracking-[0.08em] text-ink-muted text-[12px]">
           {meta.grade} · {meta.unit} · {meta.lesson_number}
         </p>
         <div className="flex items-center gap-3">
@@ -85,7 +85,7 @@ function WidaLevelSelector() {
   const { selectedWidaLevels, toggleWidaLevel, clearWidaLevels } = useLesson();
   return (
     <div className="mt-3 flex items-center gap-2 flex-wrap">
-      <p className="text-[10px] font-semibold uppercase tracking-[0.08em] text-ink-faint shrink-0">
+      <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted shrink-0">
         WIDA levels in your class (pick any)
       </p>
       <div className="inline-flex rounded-full border" style={{ borderColor: 'var(--color-line)' }}>

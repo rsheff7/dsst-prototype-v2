@@ -64,7 +64,7 @@ function ProficiencyRow({
       style={{ backgroundColor: bg, borderColor: border, color: text }}
     >
       <div className="flex items-baseline justify-between gap-2 mb-1 flex-wrap">
-        <p className="text-[10px] font-semibold uppercase tracking-[0.08em]">{label}</p>
+        <p className="text-[12px] font-bold uppercase tracking-[0.08em]">{label}</p>
         {level.mlr && (
           <span
             className="text-[9px] font-semibold rounded-full px-1.5 py-0.5"
@@ -149,11 +149,11 @@ function ActivityCard({
         {keyIdea !== undefined ? (
           <div className="w-full text-left px-5 pt-5 pb-4">
             <div className="flex items-center justify-between gap-3 mb-1.5">
-              <span className="text-[10px] font-semibold uppercase tracking-[0.12em]" style={{ color: ACCENT }}>
+              <span className="text-[12px] font-bold uppercase tracking-[0.08em]" style={{ color: ACCENT }}>
                 {activity.function}
               </span>
               {activity.is_crux && (
-                <span className="text-[9px] font-bold uppercase tracking-[0.1em] text-white px-2 py-0.5 rounded-full" style={{ backgroundColor: ACCENT }}>
+                <span className="text-[12px] font-bold tracking-[0.02em] text-white px-2 py-0.5 rounded-full" style={{ backgroundColor: ACCENT }}>
                   Crux
                 </span>
               )}
@@ -170,7 +170,7 @@ function ActivityCard({
             </div>
             {keyIdea && (
               <div className="mt-3">
-                <p className="text-[10px] font-bold uppercase tracking-[0.12em] mb-1" style={{ color: ACCENT }}>
+                <p className="text-[12px] font-bold uppercase tracking-[0.08em] mb-1" style={{ color: ACCENT }}>
                   Key idea students walk away with
                 </p>
                 <p className="text-[0.925rem] text-ink leading-[1.6]">{keyIdea}</p>
@@ -184,14 +184,14 @@ function ActivityCard({
         >
           <div className="flex items-center justify-between gap-3 mb-1.5">
             <span
-              className="text-[10px] font-semibold uppercase tracking-[0.12em]"
+              className="text-[12px] font-bold uppercase tracking-[0.08em]"
               style={{ color: ACCENT }}
             >
               {activity.function}
             </span>
             {activity.is_crux && (
               <span
-                className="text-[9px] font-bold uppercase tracking-[0.1em] text-white px-2 py-0.5 rounded-full"
+                className="text-[12px] font-bold tracking-[0.02em] text-white px-2 py-0.5 rounded-full"
                 style={{ backgroundColor: ACCENT }}
               >
                 Crux
@@ -257,7 +257,7 @@ function ActivityCard({
           <div className="overflow-hidden">
             {langFrictions.length > 0 && (
               <div className="border-t border-line-subtle px-5 py-4">
-                <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2.5">
+                <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-2.5">
                   Where language gets in the way
                 </p>
                 <div className="space-y-2.5">
@@ -287,7 +287,7 @@ function ActivityCard({
             {/* Authored lessons (Collab): Premo's language barriers and IM's supports for English learners. */}
             {keyIdea === undefined && langNotes && langNotes.barriers.length > 0 && (
               <div className="border-t border-line-subtle px-5 py-4">
-                <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2.5">
+                <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-2.5">
                   Where language may get in the way · Premo’s notes
                 </p>
                 <ul className="space-y-1.5">
@@ -302,7 +302,7 @@ function ActivityCard({
             )}
             {keyIdea === undefined && langNotes && langNotes.im.length > 0 && (
               <div className="border-t border-line-subtle px-5 py-4">
-                <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2.5">
+                <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-2.5">
                   Supports for multilingual learners · IM
                 </p>
                 <div className="space-y-3">
@@ -315,14 +315,14 @@ function ActivityCard({
                 </div>
                 <div className="mt-3 flex items-center justify-between gap-3 flex-wrap">
                   <ImButton target={{ activity: activity.id, section: 'supports' }} label="Read it in IM’s notes" />
-                  <p className="text-[10px] text-ink-faint">IM 6–8 Math, CC BY 4.0, as IM wrote it.</p>
+                  <p className="text-[11px] font-semibold text-ink-muted">IM 6–8 Math, CC BY 4.0, as IM wrote it.</p>
                 </div>
               </div>
             )}
             {/* The teacher view (planning app) leaves this out: its supports come in Step 4. */}
             {keyIdea === undefined && (
               <div className="border-t border-line-subtle px-5 py-4">
-                <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2.5">
+                <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-2.5">
                   {lesson.level_supports ? 'Language supports by level' : 'Differentiation for this learner'}
                 </p>
                 {lesson.level_supports ? (
@@ -360,7 +360,7 @@ function ActivityCard({
                 style={{ backgroundColor: 'var(--color-surface)' }}
               >
                 <p
-                  className="text-[10px] font-bold uppercase tracking-[0.14em] mb-1.5"
+                  className="text-[12px] font-bold uppercase tracking-[0.08em] mb-1.5"
                   style={{ color: ACCENT }}
                 >
                   Learning target for this activity
@@ -378,7 +378,7 @@ function ActivityCard({
                 className="border-t border-line-subtle px-5 py-4"
                 style={{ backgroundColor: 'var(--color-surface)' }}
               >
-                <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-1.5">
+                <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1.5">
                   Why this activity matters
                 </p>
                 <p className="text-[0.825rem] text-ink-muted leading-[1.65] italic">
@@ -389,7 +389,7 @@ function ActivityCard({
 
             {activity.success_signals.length > 0 && (
               <div className="border-t border-line-subtle px-5 py-4">
-                <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2.5">
+                <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-2.5">
                   Signals of strong thinking
                 </p>
                 <div className="space-y-2">
@@ -405,7 +405,7 @@ function ActivityCard({
 
             {activity.friction_points.length > 0 && (
               <div className="border-t border-line-subtle px-5 py-4">
-                <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2.5">
+                <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-2.5">
                   Where it gets hard
                 </p>
                 <div className="space-y-2.5">
@@ -435,7 +435,7 @@ function ActivityCard({
 
             {(activity.teacher_moves.length > 0 || eldResolved) && (
               <div className="border-t border-line-subtle px-5 py-4">
-                <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2.5">
+                <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-2.5">
                   Teacher moves
                 </p>
                 <ul className="space-y-2.5">
@@ -486,13 +486,13 @@ function ActivityCard({
               >
                 <div className="flex items-center gap-2 mb-2">
                   <span
-                    className="text-[9px] font-bold uppercase tracking-[0.12em] text-white px-2 py-0.5 rounded-full"
+                    className="text-[12px] font-bold tracking-[0.02em] text-white px-2 py-0.5 rounded-full"
                     style={{ backgroundColor: SYNTH_ACCENT }}
                   >
                     Close
                   </span>
                   <p
-                    className="text-[10px] font-bold uppercase tracking-[0.14em]"
+                    className="text-[12px] font-bold uppercase tracking-[0.08em]"
                     style={{ color: SYNTH_ACCENT }}
                   >
                     Synthesize toward the learning target
@@ -506,7 +506,7 @@ function ActivityCard({
 
             {activity.extension && (
               <div className="border-t border-line-subtle px-5 py-4">
-                <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2">
+                <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-2">
                   For students who finish early
                 </p>
                 <div className="rounded-lg border-2 border-dashed border-line p-3">
@@ -538,7 +538,7 @@ export default function LessonPathway({ lesson, onNavigate, teacherView }: Props
       >
         <div className="px-6 py-5">
           <p
-            className="text-[10px] font-semibold uppercase tracking-[0.12em] mb-2"
+            className="text-[12px] font-bold uppercase tracking-[0.08em] mb-2"
             style={{ color: ACCENT }}
           >
             The arc of this lesson
@@ -552,7 +552,7 @@ export default function LessonPathway({ lesson, onNavigate, teacherView }: Props
         </div>
 
         <div className="border-t border-line-subtle px-6 py-4 bg-surface">
-          <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-1">
+          <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1">
             Where students must arrive
           </p>
           <p className="text-[0.825rem] text-ink-muted leading-[1.65]">{lesson.destination}</p>
@@ -592,7 +592,7 @@ export default function LessonPathway({ lesson, onNavigate, teacherView }: Props
               style={{ borderColor: 'var(--color-synth-border)', backgroundColor: SYNTH_BG_TINT }}
             >
               <p
-                className="text-[10px] font-bold uppercase tracking-[0.14em]"
+                className="text-[12px] font-bold uppercase tracking-[0.08em]"
                 style={{ color: SYNTH_ACCENT }}
               >
                 Lesson close — synthesize toward the destination
@@ -601,7 +601,7 @@ export default function LessonPathway({ lesson, onNavigate, teacherView }: Props
 
             {lesson.destination && (
               <div className="px-6 py-4 border-b" style={{ borderColor: 'var(--color-synth-border)' }}>
-                <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-1.5">
+                <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1.5">
                   Land here
                 </p>
                 <p
@@ -617,7 +617,7 @@ export default function LessonPathway({ lesson, onNavigate, teacherView }: Props
 
             {!teacherView?.close && lesson.lesson_synthesis.prompt && (
               <div className="px-6 py-5">
-                <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2">
+                <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-2">
                   How to close
                 </p>
                 <p className="text-[0.95rem] text-ink leading-[1.65]">
@@ -629,7 +629,7 @@ export default function LessonPathway({ lesson, onNavigate, teacherView }: Props
 
             {lesson.lesson_synthesis.builds_on.length > 0 && (
               <div className="px-6 py-4 border-t" style={{ borderColor: 'var(--color-synth-border)' }}>
-                <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2">
+                <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-2">
                   This close builds on
                 </p>
                 <ul className="space-y-1.5">
@@ -650,7 +650,7 @@ export default function LessonPathway({ lesson, onNavigate, teacherView }: Props
       {lesson.key_vocabulary.length > 0 && (
         <div className="mt-2 mb-8 rounded-xl overflow-hidden" style={{ backgroundColor: 'var(--color-surface-accent)' }}>
           <div className="px-5 py-3 border-b" style={{ borderColor: 'var(--color-line)' }}>
-            <p className="text-[10px] font-semibold uppercase tracking-[0.1em]" style={{ color: 'var(--color-entering-text)' }}>
+            <p className="text-[12px] font-bold uppercase tracking-[0.08em]" style={{ color: 'var(--color-entering-text)' }}>
               Pre-teach before the lesson
             </p>
           </div>

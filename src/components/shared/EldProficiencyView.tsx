@@ -161,7 +161,7 @@ function EldProficiencyOne({ activityId, lesson, compact = false, scenario, leve
       <div className="px-4 pt-2 pb-4 mt-2 border-t-2" style={{ borderColor: WIDA_BORDER }}>
         <div className="flex items-baseline gap-2 mb-1.5 flex-wrap">
           <span
-            className="text-[9px] font-bold uppercase tracking-[0.1em] text-white px-2 py-0.5 rounded-full"
+            className="text-[12px] font-bold tracking-[0.02em] text-white px-2 py-0.5 rounded-full"
             style={{ backgroundColor: WIDA_ACCENT }}
           >
             WIDA
@@ -187,7 +187,7 @@ function EldProficiencyOne({ activityId, lesson, compact = false, scenario, leve
     >
         <div className="px-4 py-2.5 flex items-baseline gap-2 flex-wrap border-b" style={{ borderColor: WIDA_BORDER }}>
           <span
-            className="text-[9px] font-bold uppercase tracking-[0.1em] text-white px-2 py-0.5 rounded-full"
+            className="text-[12px] font-bold tracking-[0.02em] text-white px-2 py-0.5 rounded-full"
             style={{ backgroundColor: WIDA_ACCENT }}
           >
             WIDA
@@ -201,7 +201,7 @@ function EldProficiencyOne({ activityId, lesson, compact = false, scenario, leve
         </div>
 
       <div className="px-4 py-3">
-        <p className="text-[10px] font-semibold uppercase tracking-[0.1em] mb-1.5" style={{ color: WIDA_INK, opacity: 0.7 }}>
+        <p className="text-[12px] font-bold uppercase tracking-[0.08em] mb-1.5" style={{ color: WIDA_INK, opacity: 0.7 }}>
           {moveScope === 'scenario'
             ? 'Embedded move — this scenario'
             : moveScope === 'lesson'
@@ -238,7 +238,7 @@ function DimensionCell({
   return (
     <div className="px-4 py-3" style={{ borderColor: WIDA_BORDER }}>
       <p
-        className="text-[10px] font-semibold uppercase tracking-[0.08em] mb-1.5"
+        className="text-[12px] font-bold uppercase tracking-[0.08em] mb-1.5"
         style={{ color: WIDA_INK, opacity: 0.7 }}
       >
         {title}

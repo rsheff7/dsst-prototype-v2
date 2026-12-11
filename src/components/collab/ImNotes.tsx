@@ -92,7 +92,7 @@ export function ImButton({ target: asked, label: askedLabel, className = '' }: {
         e.stopPropagation();
         im.open(target);
       }}
-      className={`inline-flex items-center gap-1.5 rounded-full border border-line bg-card px-2.5 py-1 text-[11px] font-semibold text-ink hover:bg-surface-accent transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-thinking)] [&_svg]:h-3.5 [&_svg]:w-3.5 ${className}`}
+      className={`inline-flex items-center gap-1.5 rounded-full border border-line bg-card px-2.5 py-1 text-[13px] font-semibold text-ink hover:bg-surface-accent transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-thinking)] [&_svg]:h-3.5 [&_svg]:w-3.5 ${className}`}
     >
       {Icon.book}
       {label}
@@ -159,7 +159,7 @@ function ImPanel({ lesson, target, onNavigate, onClose }: { lesson: U3Lesson; ta
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-end md:items-stretch md:justify-end bg-[rgba(26,25,22,0.35)] md:bg-[rgba(26,25,22,0.12)]"
+      className="fixed inset-0 z-50 flex items-end md:items-stretch md:justify-end bg-ink/35 md:bg-ink/10"
       onClick={(e) => e.target === e.currentTarget && onClose()}
     >
       <style>{`.im-flash{outline:2px solid var(--color-thinking);outline-offset:6px;border-radius:6px;transition:outline-color 1.2s}`}</style>
@@ -172,7 +172,7 @@ function ImPanel({ lesson, target, onNavigate, onClose }: { lesson: U3Lesson; ta
         <header className="border-b border-line px-5 pt-4 pb-3 space-y-3">
           <div className="flex items-start justify-between gap-3">
             <div>
-              <p className="text-[10px] font-semibold uppercase tracking-[0.12em] text-ink-faint">IM’s notes · as IM wrote them</p>
+              <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted">IM’s notes · as IM wrote them</p>
               <p className="mt-0.5 text-[1.05rem] leading-snug text-ink" style={{ fontFamily: 'var(--font-dm-serif), serif' }}>
                 {title}
               </p>
@@ -204,7 +204,7 @@ function ImPanel({ lesson, target, onNavigate, onClose }: { lesson: U3Lesson; ta
                 key={x.key}
                 type="button"
                 onClick={() => onNavigate(isLesson ? { lesson: true, section: x.key as LessonSection } : { activity: act!.id, section: x.key as ImSection })}
-                className={`text-[11px] font-semibold cursor-pointer underline-offset-2 hover:underline ${section === x.key ? 'text-ink underline' : 'text-ink-muted'}`}
+                className={`text-[13px] font-semibold cursor-pointer underline-offset-2 hover:underline ${section === x.key ? 'text-ink underline' : 'text-ink-muted'}`}
               >
                 {x.label}
               </button>
@@ -229,7 +229,7 @@ function PartTab({ on, onClick, title, children }: { on: boolean; onClick: () =>
       onClick={onClick}
       title={title}
       aria-current={on ? 'true' : undefined}
-      className={`rounded-full px-2.5 py-0.5 text-[11px] font-semibold cursor-pointer transition-colors ${
+      className={`rounded-full px-2.5 py-0.5 text-[12px] font-bold tracking-[0.02em] cursor-pointer transition-colors ${
         on ? 'bg-ink text-card' : 'border border-line text-ink-muted hover:text-ink'
       }`}
     >
@@ -240,7 +240,7 @@ function PartTab({ on, onClick, title, children }: { on: boolean; onClick: () =>
 
 function LessonNotes({ lesson, prefix }: { lesson: U3Lesson; prefix: string }) {
   const { im } = lesson;
-  const lab = 'block text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-1.5';
+  const lab = 'block text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1.5';
   return (
     <div className="space-y-5 text-[14px] leading-relaxed text-ink">
       <section id={`${prefix}-goals`}>
@@ -283,7 +283,7 @@ export function ImSynthesisCredit({ omitted }: { omitted?: boolean }) {
   return (
     <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
       <ImButton target={{ lesson: true, section: 'lesson-synthesis' }} label={omitted ? 'IM’s lesson synthesis, with its table and images' : 'IM’s lesson synthesis'} />
-      <p className="text-[10px] text-ink-faint">IM 6–8 Math, CC BY 4.0, as IM wrote it.</p>
+      <p className="text-[11px] font-semibold text-ink-muted">IM 6–8 Math, CC BY 4.0, as IM wrote it.</p>
     </div>
   );
 }

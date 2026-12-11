@@ -30,7 +30,7 @@ export default function LevelSupports({ data, levels, compact = false }: { data:
           const sup = x.supports?.length ? x.supports : x.frame ? [x.frame] : [];
           return (
             <div key={b} className="rounded-xl border border-line bg-card px-4 py-3 space-y-2">
-              <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-adapt">{ls.length === 1 ? `Level ${levelName(ls[0])}` : ls.length ? `Levels ${ls.slice(0, -1).join(', ')} and ${ls[ls.length - 1]}` : BAND_LEVELS[b]}</p>
+              <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-adapt">{ls.length === 1 ? `Level ${levelName(ls[0])}` : ls.length ? `Levels ${ls.slice(0, -1).join(', ')} and ${ls[ls.length - 1]}` : BAND_LEVELS[b]}</p>
               {tier && <p className="text-[0.75rem] text-ink-muted">{TIER_WORDS[tier].frame}:</p>}
               {sup.map((f, i) => (
                 <p key={i} className="rounded-md bg-surface px-3 py-2 text-[0.85rem] text-ink leading-snug">

@@ -121,7 +121,7 @@ export default function ToolInfo({ toolId }: ToolInfoProps) {
             </button>
 
             <div className="px-6 py-6">
-              <p className="text-[10px] font-semibold uppercase tracking-[0.1em] mb-2" style={{ color: content.accent }}>
+              <p className="text-[12px] font-bold uppercase tracking-[0.08em] mb-2" style={{ color: content.accent }}>
                 About this tool
               </p>
               <h3
@@ -134,21 +134,21 @@ export default function ToolInfo({ toolId }: ToolInfoProps) {
 
               <div className="space-y-4">
                 <section>
-                  <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-1.5">
+                  <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1.5">
                     Purpose
                   </p>
                   <p className="text-[0.875rem] text-ink leading-relaxed">{content.purpose}</p>
                 </section>
 
                 <section>
-                  <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-1.5">
+                  <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1.5">
                     When to use
                   </p>
                   <p className="text-[0.875rem] text-ink leading-relaxed">{content.whenToUse}</p>
                 </section>
 
                 <section>
-                  <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-1.5">
+                  <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1.5">
                     What it gives you
                   </p>
                   <p className="text-[0.875rem] text-ink leading-relaxed">{content.whatItGives}</p>
