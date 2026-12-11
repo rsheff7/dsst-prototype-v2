@@ -232,11 +232,13 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
         const pat = patternOf(hit?.pattern ?? null);
         const mom = momentOf(hit?.moment ?? null);
         const lang = isLanguage(p.error) || pat?.type === 'language';
+        // A second pattern for the same thinking, e.g. "only the cans" and "only the price".
+        const also = (hit?.also ?? []).map((n) => premo.patterns[n]).filter(Boolean).map((x) => t(`Also: “${x.says.replace(/^“|”$/g, '')}” ${x.why} ${x.shows}`));
         return {
           label: t(p.error),
           type: pat ? PATTERN_TYPE[pat.type] : lang ? 'language-math' : 'misconception',
           frequency: undefined as unknown as ThinkingPattern['frequency'],
-          description: pat ? why(pat) : t(mom?.means),
+          description: [pat ? why(pat) : t(mom?.means), ...also].filter(Boolean).join(' '),
           move: t(p.bpq),
           is_mll_specific: lang,
           ...(lang && mlrOfMoment(mom) ? { mlr: mlrOfMoment(mom) } : {}),
@@ -394,7 +396,7 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
     language_notes: im.activities.map((a) => ({
       activity_id: a.id,
       barriers: ts(actPlan(a.id)?.barriers ?? []),
-      im: a.ell.map((e) => ({ routine: e.routine || null, ...(mlrOf(e.routine ?? '') ? { mlr: mlrOf(e.routine) } : {}), text: t(supportBody(e.text)) })),
+      im: a.ell.map((e) => ({ routine: e.routine ? e.routine.replace(/^MLR(\d)/, 'MLR $1') : null, ...(mlrOf(e.routine ?? '') ? { mlr: mlrOf(e.routine) } : {}), text: t(supportBody(e.text)) })),
     })),
     level_supports: {
       activity_id: premo.crux,

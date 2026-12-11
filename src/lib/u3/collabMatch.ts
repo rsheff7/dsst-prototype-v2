@@ -8,7 +8,8 @@ import m5 from '../../../content/u3/collab/6.3.5.json';
 
 export interface CollabMatchActivity {
   /** Prep's 4B misconception (v13 pair index) → Premo moment id and pattern index (into premo.patterns). */
-  matches: { pair: number; moment: string | null; pattern: number | null }[];
+  matches: { pair: number; moment: string | null; pattern: number | null; also?: number[] }[];
+  // `also`: further patterns that describe the same thinking (shown with it in Thinking).
   /** Prep's 4A strategy (v13 strategy index) → Premo pattern index. */
   strategies: { strategy: number; pattern: number }[];
   /** In the Premo layer but not in Prep: shown in Collab as "More to watch for". */

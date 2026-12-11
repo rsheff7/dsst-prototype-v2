@@ -45,6 +45,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'collab')).filter((x) => x.endsWi
       pairsSeen.add(x.pair);
       if (x.moment) take(seenMoments, x.moment, 'moment'), momentAct.set(x.moment, aid);
       if (x.pattern !== null) take(seenPatterns, x.pattern, 'pattern'), patternIn(x.pattern, aid);
+      for (const n of x.also ?? []) take(seenPatterns, n, 'pattern'), patternIn(n, aid);
     }
     if (pairsSeen.size !== va.pairs.length) fail(code, `${aid}: ${va.pairs.length - pairsSeen.size} of Prep's misconceptions not listed`);
     for (const x of a.strategies) {
