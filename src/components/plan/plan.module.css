@@ -67,24 +67,7 @@
 .printRecord h2 { font-size: 11pt; margin: 0 0 3pt; text-transform: uppercase; letter-spacing: 0.04em; }
 .printRecord p, .printRecord ul { margin: 0 0 3pt; }
 .printRecord ul { padding-left: 16pt; }
-.prMeta { color: #444; font-size: 9pt; margin-bottom: 1pt !important; }
-.prMeta:last-of-type { margin-bottom: 8pt !important; }
 .prBlock { padding: 4pt 0 4pt 8pt; margin-bottom: 6pt; break-inside: avoid; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-/* The record on screen (Step 6 Preview), the same page as the print. */
-.recordScreen { display: block; font-size: 14px; line-height: 1.45; color: var(--color-ink); }
-.recordScreen h1 { font-size: 17px; margin: 0 0 4px; }
-.recordScreen h2 { font-size: 13px; margin: 0 0 4px; text-transform: uppercase; letter-spacing: 0.04em; }
-.recordScreen p { margin: 0 0 4px; overflow-wrap: anywhere; }
-.recordScreen .prBlock { margin-bottom: 10px; }
-.prCard { font-size: 1em; margin: 8pt 0 2pt; padding-top: 4pt; border-top: 1px solid #ccc; }
-.prPair { margin: 0 0 6pt; break-inside: avoid; }
-.prLabel { font-weight: 700; margin-bottom: 1pt !important; }
-.prPremo { color: #555; }
-.prSeen { color: #b04a1c; }
-.prEmpty { color: #777; font-style: italic; }
-.prTable { width: 100%; border-collapse: collapse; margin: 2pt 0 4pt; table-layout: fixed; }
-.prTable th, .prTable td { border: 1px solid #bbb; padding: 3pt 5pt; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
-.prTable th { font-size: 0.85em; background: #f1f1f1; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 @page { margin: 0.5in; }
 
 .srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
@@ -234,71 +217,72 @@
 .beingUpdated { font-size: 14px; padding: 10px 12px; border-radius: 10px; background: var(--color-surface); border: 1px dashed var(--color-line); }
 .optionCard { display: grid; gap: 6px; padding: 12px; border: 1px solid var(--color-line); border-radius: 12px; background: var(--color-card); }
 .widaNote { font-size: 13px; color: inherit; opacity: 0.85; }
-/* Coaching evidence (record and cards) */
-.selfCheck { padding-top: 4px; }
+/* "Ask my coach about this" box on cards and steps */
 .flagBox { padding-top: 8px; border-top: 1px dashed var(--color-line); }
-.prSmall { font-size: 0.88em; color: #444; }
-.prWarn { color: #a3410f; }
-.prWarnLine { color: #7a3410; }
-.prFlag { color: #7a3410; font-weight: 600; }
-.prAgenda { border-left: 3px solid #a3410f; }
-.prNotes { margin-top: 6pt; min-height: 54pt; border: 1px solid #bbb; border-radius: 4pt; padding: 3pt 6pt; font-size: 8.5pt; color: #777; break-inside: avoid; }
-@media print {
-  .printRecord .prAgenda { break-after: page; }
-}
-/* Intellectual-prep document (planning record) */
-.ipp { font-size: 13px; line-height: 1.5; color: #1a1a1a; }
+/* Planning record document */
+.ipp { font-size: 13px; line-height: 1.5; color: var(--color-ink); }
 .ipp p { margin: 0; }
-.ippScreen { background: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 14px; }
+.ippScreen { background: var(--color-card); border: 1px solid var(--color-line); border-radius: 10px; padding: 14px; }
 .ippHead { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap; }
 .ippHead h1 { font-size: 18px; font-weight: 600; margin: 2px 0 0; }
-.ippMeta { font-size: 12px; color: #555; }
-.ippMetaR { font-size: 11.5px; color: #555; text-align: right; }
+.ippMeta { font-size: 12px; color: var(--color-ink-muted); }
+.ippMetaR { font-size: 11.5px; color: var(--color-ink-muted); text-align: right; }
 .ippSec { margin-top: 16px; }
-.ippSec h2 { font-size: 14.5px; font-weight: 600; margin: 0 0 6px; padding-bottom: 3px; border-bottom: 1.5px solid #444; }
+.ippSec h2 { font-size: 14.5px; font-weight: 600; margin: 0 0 6px; padding-bottom: 3px; border-bottom: 1.5px solid var(--color-ink); }
 .ippSub { font-size: 13px; font-weight: 600; margin: 8px 0 2px; }
 .ippNote { margin: 3px 0 !important; }
-.ippMuted { color: #666; }
-.ippCard { margin-top: 10px; border: 1px solid #c9c9c9; border-radius: 6px; overflow: hidden; break-inside: avoid; }
-.ippCardHead { display: flex; justify-content: space-between; gap: 8px; padding: 5px 9px; background: #f1f0ec; font-weight: 600; }
-.ippTag { font-weight: 400; font-size: 11px; color: #7a3410; }
-.ippCrit { padding: 5px 9px; font-size: 12px; color: #555; border-bottom: 1px solid #e3e3e3; }
+.ippMuted { color: var(--color-ink-muted); }
+.ippCard { margin-top: 10px; border: 1px solid var(--color-line); border-radius: 6px; overflow: hidden; break-inside: avoid; }
+.ippCardHead { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 5px 9px; background: var(--color-surface-sunk); font-weight: 600; }
+.ippTag { font-weight: 600; font-size: 11px; color: var(--color-adapt); margin-left: auto; }
+.ippCrit { padding: 5px 9px; font-size: 12px; color: var(--color-ink-muted); border-bottom: 1px solid var(--color-line); }
 .ippTwo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 .ippTwo > div { padding: 7px 9px; }
 .ippOne { grid-template-columns: minmax(0, 1fr); }
-.ippPremo { border-left: 1px solid #e3e3e3; background: #fafaf8; color: #555; }
+.ippPremo { border-left: 1px solid var(--color-line); background: var(--color-surface); color: var(--color-ink-muted); }
 .ippBody { padding: 7px 9px; }
 .ippField + .ippField { margin-top: 6px; }
-.ippLab { font-size: 11px; color: #666; margin-bottom: 1px !important; }
-.ippFirst { font-size: 11.5px; color: #666; margin-top: 3px !important; }
-.ippFirst s { color: #888; }
-.ippFoot { padding: 5px 9px; font-size: 12px; color: #555; border-top: 1px solid #e3e3e3; white-space: pre-line; }
+.ippLab { font-size: 11px; color: var(--color-ink-muted); margin-bottom: 1px !important; }
+.ippFirst { font-size: 11.5px; color: var(--color-ink-muted); margin-top: 3px !important; }
+.ippFirst s { color: var(--color-ink-faint); }
+.ippFoot { padding: 5px 9px; font-size: 12px; color: var(--color-ink-muted); border-top: 1px solid var(--color-line); white-space: pre-line; }
 .ippTable { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 12px; }
-.ippTable th, .ippTable td { border: 1px solid #c9c9c9; padding: 3px 6px; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
-.ippTable th { background: #f1f0ec; font-weight: 600; }
-.ippPremoText td { color: #555; }
+.ippTable th, .ippTable td { border: 1px solid var(--color-line); padding: 3px 6px; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.ippTable th { background: var(--color-surface-sunk); font-weight: 600; }
+.ippPremoText td { color: var(--color-ink-muted); }
 @media (max-width: 560px) {
   .ippTwo { grid-template-columns: minmax(0, 1fr); }
-  .ippPremo { border-left: 0; border-top: 1px solid #e3e3e3; }
+  .ippPremo { border-left: 0; border-top: 1px solid var(--color-line); }
 }
 @media print {
   .printRecord.ipp { font-size: 10pt; }
   .printRecord .ippTwo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .printRecord .ippPremo { border-left: 1px solid #e3e3e3; border-top: 0; }
+  .printRecord .ippPremo { border-left: 1px solid var(--color-line); border-top: 0; }
 }
 .ipp h2 { text-transform: none; letter-spacing: 0; }
-.ippCol { font-size: 11px; font-weight: 600; letter-spacing: .03em; color: #444; margin-bottom: 3px !important; }
+.ippCol { font-size: 11px; font-weight: 600; letter-spacing: .03em; color: var(--color-ink-muted); margin-bottom: 3px !important; }
 .ipp h1, .ipp h2, .ipp h3, .ippCardHead { font-family: var(--font-sans, system-ui, sans-serif); }
 .ippField p { white-space: pre-line; }
-.ippEmpty { color: #888; font-style: italic; min-height: 2.6em; }
-.ippTagN { font-weight: 400; font-size: 11px; color: #666; text-align: right; }
-.ippTwo > div + div:not(.ippPremo) { border-left: 1px solid #e3e3e3; }
-/* Step 6 fold-out sections */
-.ippScreen { background: none; border: 0; padding: 0; display: grid; gap: 10px; }
-.ippScreen .ippHead { padding: 0 2px 2px; }
-.fold > summary { display: flex !important; align-items: center; justify-content: space-between; gap: 10px; }
-.fold > summary::after { content: ''; width: 8px; height: 8px; border-right: 2px solid #666; border-bottom: 2px solid #666; transform: rotate(45deg); margin-right: 4px; transition: transform .15s; flex: none; }
-.fold[open] > summary::after { transform: rotate(-135deg); }
-.foldTitle { font-weight: 600; font-size: 15px; }
-.foldIn { padding: 4px 12px 12px; display: grid; gap: 10px; }
-.foldIn > .ippCard:first-child { margin-top: 8px; }
+.ippEmpty { color: var(--color-ink-faint); font-style: italic; min-height: 2.6em; }
+.ippTagN { font-weight: 400; font-size: 11px; color: var(--color-ink-muted); text-align: right; }
+.ippTwo > div + div:not(.ippPremo) { border-left: 1px solid var(--color-line); }
+/* Step 6 section dropdowns: the app's section-header title (h3), a chevron, and the tile below */
+.secFold > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 4px 2px; }
+.secFold > summary::-webkit-details-marker { display: none; }
+.secFold > summary::after { content: ''; width: 9px; height: 9px; border-right: 2px solid var(--color-ink); border-bottom: 2px solid var(--color-ink); transform: rotate(45deg); margin: -4px 6px 0 0; flex: none; transition: transform .15s; }
+.secFold[open] > summary::after { transform: rotate(-135deg); margin-top: 4px; }
+.secFold[open] > summary + * { margin-top: 10px; }
+/* Printing the record: white paper, and a section title never ends a page on its own */
+@media print {
+  :global(html[data-print='record']) .root { background: var(--color-card) !important; }
+  .ippSec h2, .ippSub { break-after: avoid; page-break-after: avoid; }
+}
+/* R11 in the record: the card's section rule (the shorthand border above would hide .secCard's) */
+.ippCard.secCard { border-left: 4px solid var(--sbo); }
+.ippCardHead .sec { font-size: 11px; padding: 1px 8px; flex: none; }
+.ippSec h2 .recCrux { font-size: 11px; padding: 1px 8px; vertical-align: 2px; }
+@media print { .recCrux { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+/* A save the browser refused: caution color (DESIGN.md --color-flag role, token --color-adapt) */
+.saveWarn { margin: 0 0 12px; padding: 10px 12px; border: 1px solid var(--color-adapt); border-radius: 10px; background: var(--color-card); color: var(--color-adapt); font-size: 14px; line-height: 1.4; }
+.saveWarn b { font-weight: 700; }
+.notSaved { color: var(--color-adapt); font-weight: 600; }

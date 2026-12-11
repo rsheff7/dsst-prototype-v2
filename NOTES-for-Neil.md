@@ -23,6 +23,8 @@ Branch `v1.3.0-dsst-edits`, cut from `main` at release 2026.50.1. Not merged; Ro
   - `rehearsal[{errorRef,response}]`
   - `done[]`
 - `reveals[key] = {revealedAt, withInput}` records every Submit-then-reveal. Keys are `clo`, `coolDown`, `<id>:4A`, `<id>:4B`, `<id>:4C:r1..r3`, `<id>:4D`, `<id>:4E` and `<id>:4F:<errorRef>`. `withInput: false` means a coach pressed "Show Premo's version" before writing, which could also serve as card-level telemetry.
+- `firstTry[key]` holds what the teacher had written at the moment they pressed Submit, using the same keys as `reveals` (for 4B, the rows as text). The planning record prints it struck through as "First submitted" when the final text differs.
+- `coachFlags[key] = {on, note}` holds "Ask my coach about this" on each card and step (keys `clo`, `coolDown`, `<id>:<card>`, …). The record lists them under "Questions for my coach".
 - Kept from v1: `shown`, `ticks`, `flags`, `said`, `cells`, `levels`, `started`, `view`.
 - `legacy` (optional) holds v1 work with no v2 field. That is the old Step 2 "strong sentence at the crux" plus any scripts other than the crux launch and send-to-work ones. It prints in the record.
 
@@ -48,6 +50,7 @@ Field paths are written to be usable for the server allowlist (§2.3). The free-
   - There is a new optional `teacherView` prop. It drops the tool info, shows each activity open with its "Key idea students walk away with", swaps the close section, and hides "Differentiation for this learner".
   - The coach call sites (`/lesson`, PrepApp) are unchanged. I checked `/lesson` with the sample lesson, and it looks and behaves as before.
 - `src/lib/sections.ts`: `sectionOfStep` also accepts the new keys. `sectionOfActCard` is new.
+- `src/app/globals.css`: one print-only rule at the end, so the printed planning record is on white paper (`html[data-print='record']`). CSS modules can't target `html` or `body`, so it had to go here.
 
 ## New files
 
@@ -60,6 +63,15 @@ Field paths are written to be usable for the server allowlist (§2.3). The free-
 - `scripts/build-v13-content.ts`
 - `content/u3/v13/**`
 
+## Step 6 (Planning record), Dec 10
+
+Josh's Dec 4 ask: "teachers' submitted and revised responses, along with the relevant criteria and AI-generated guidance, in the printable intellectual-prep document." Robert asked that the app not use the phrase "intellectual prep" anywhere a teacher sees it; the document is called the planning record.
+
+- The record is built once (`docSections()` in PlanApp) and rendered three ways: the on-screen Preview, the printed page (`printRecord`), and Markdown for Copy, Download and Share (`record()`).
+- Each card shows the DSST criteria, the teacher's text ("Mine"), and Premo's version side by side. "Include Premo's versions" (`shown['rec:noPremo']`) drops Premo's column. Robert decided to keep that button; it's on by default.
+- **A style for you to settle:** the three sections under the record ("The language objective to post", "What your coach will look for", "Before class tomorrow") are dropdowns whose titles use the app's section-header style (the h3, DM Serif 19px, ink) with a chevron, and each opens onto its white card. That's `.secFold` in `plan.module.css`. `PLAN-UI.md`'s collapsible pattern (`details.more`) uses the 13px green link style, which Robert felt didn't match the other section headers. If you agree, it may be worth adding `.secFold` to `PLAN-UI.md` as a second collapsible pattern for section-level dropdowns; if not, tell me what you'd rather it be.
+- Print: the record prints on white, section titles stay with their first card (`break-after: avoid`), and cards never split. Checked as PDFs for 6.3.8 and 6.3.11 with Premo's versions on and off (4/2 and 6/4 pages). Not yet checked in Safari or on a real printer.
+
 ## Against the Technical Design
 
 I worked from the sections the build directions cite (§2.3 allowlist, §6.4 planStore), not a full re-read, and found no conflicts there. Things you may want to settle:
@@ -68,6 +80,27 @@ I worked from the sections the build directions cite (§2.3 allowlist, §6.4 pla
 - `reveals` is a new top-level map, not in the design.
 - `usePrepState.ts` (coach side, `/u3`, `/prep`) still uses localStorage directly; this build left it alone.
 - The phone layout has no desktop breakpoint. I removed the one desktop media query from `plan.module.css`.
+
+## Persona review fixes (Jordan, Priya), Dec 10
+
+- **planStore**
+  - `normalize` now checks every field and every activity (`normalizeAct`). A bad field falls back to empty; the rest of the plan is kept.
+  - `load` parses v2 and v1 separately, so a corrupt v2 entry falls back to the v1.2.0 plan.
+  - New `canStore()` probe.
+- **Save failures are shown**
+  - `flush` returns the save result. When the browser refuses, a "Not saved on this device" warning appears: `.saveWarn` / `.notSaved` in `plan.module.css`, in `--color-adapt`, the caution role DESIGN.md gives `--color-flag`.
+  - `SubmitReveal`'s `onSave` may now return `Promise<boolean>`.
+- **Error page:** `src/app/plan/[code]/error.tsx` is the lesson route's error boundary, so a crash shows Try again / Back to lessons. Inline styles use the tokens.
+- **Record gating:** Premo's version of a card prints in the record, and fills the coach checklist, only once that card's reveal is recorded (`opened(...)` in PlanApp).
+- **Activities**
+  - The crux toggle is locked on (`aria-disabled`).
+  - `chosen` always includes the crux.
+  - An activity unchecked after the teacher wrote for it still prints, titled "not chosen in Step 4".
+- **Smaller fixes**
+  - 6.3.17 (no cool-down): the Step 3 answer prints as "3. The closing check".
+  - In-class card: the teacher's own 4B rows are marked "(yours)", and their 4D criteria are labeled.
+  - Step 5's label now reads "While you say them:".
+  - The 4F coach options now say what to practice.
 
 ## Collab against DESIGN.md and BRANDING.md (Dec 11, 2026)
 

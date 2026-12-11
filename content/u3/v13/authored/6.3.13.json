@@ -9,7 +9,8 @@
     "13.3 pairs: the plan has 2 misconceptions and 3 back-pocket questions. “If 9 is a quarter, what is the whole?” is not paired; it is in the synthesis prompts.",
     "13.4 pairs: the plan has 1 misconception and 2 back-pocket questions. “What percentage is one quarter?” is used in the response.",
     "13.4 is optional in IM; it is authored in full anyway.",
-    "13.1’s strong sentence uses frame 2 for tape C only and names A and B after it; IM’s warm-up asks only for the percentages, so a reviewer may prefer a plainer sentence."
+    "13.1’s strong sentence uses frame 2 for tape C only and names A and B after it; IM’s warm-up asks only for the percentages, so a reviewer may prefer a plainer sentence.",
+    "Reviewed and revised 2026-12-10 (content review, Robert approved): 13.1 and 13.2 stamps say “X% of a number is a fraction of it,” not “a fraction is a percentage” (IM avoids that usage); 13.1 strong sentence removed, so the warm-up shows IM’s response (fallback); 13.1 directions frame matches its words; 13.3 stamp spells out 150% = 3/2 and the step to 6; 13.3 response 1 asks “the whole or a part?”, as its question does."
   ],
   "clo": {
     "content": "Students will find 10%, 25%, 50% and 75% of a quantity by reasoning about the fractions \\(\\frac{1}{10}\\), \\(\\frac{1}{4}\\), \\(\\frac{1}{2}\\) and \\(\\frac{3}{4}\\), and generalize a process for each.",
@@ -22,9 +23,7 @@
   },
   "activities": {
     "13.1": {
-      "stamp": "The whole tape is 100%. A fraction of the tape is also a percentage: \\(\\frac{1}{10}\\) is 10%, \\(\\frac{1}{2}\\) is 50%, and \\(\\frac{3}{4}\\) is 75%.",
-      "strongSentence": "Tape C has 3 of 4 equal parts shaded, and 75% is \\(\\frac{3}{4}\\) of 100%, so 75% of any number is \\(\\frac{3}{4}\\) of it. C is 75% shaded. In the same way, A is \\(\\frac{1}{10}\\) shaded, or 10%, and B is \\(\\frac{1}{2}\\), or 50%.",
-      "mathChecked": true,
+      "stamp": "The whole tape is 100%. \\(\\frac{1}{10}\\) of the tape is 10% of the tape, \\(\\frac{1}{2}\\) of the tape is 50%, and \\(\\frac{3}{4}\\) of the tape is 75%.",
       "pairs": [
         { "error": "Writing “1%” for A because one box is shaded.", "bpq": "If the whole tape is 100%, what is each box?" },
         { "error": "Writing “3%” for C, counting shaded parts.", "bpq": "What fraction is shaded? What percentage is that?" }
@@ -35,7 +34,7 @@
         "r3": "Count the equal parts and find what one part is worth. Or name the shaded part as a fraction first, \\(\\frac{3}{4}\\), then as a percentage."
       },
       "monitor": {
-        "directionsCfs": "Say what fraction is shaded, then the percentage. Use “fraction”: “The shaded part is ___ of the tape, so it is ___%.”",
+        "directionsCfs": "Say the fraction shaded, then the percentage: “The shaded part is ___ of the tape, so it is ___% of the tape.”",
         "grouping": "Pairs: display the image and take a few noticings first, then 1–2 minutes of quiet think time, then partner and whole-class discussion (IM).",
         "strategies": "Who counts equal parts and says each part of A is 10%. Who sees B is half. Who names C two ways, \\(\\frac{3}{4}\\) of the diagram and 75%: share this one."
       },
@@ -56,7 +55,7 @@
       ]
     },
     "13.2": {
-      "stamp": "Benchmark percentages are fractions of the number: 50% is \\(\\frac{1}{2}\\), 10% is \\(\\frac{1}{10}\\), and 75% is \\(\\frac{3}{4}\\). So 75% of a 24-hour day is 24 ÷ 4 × 3 = 18 hours, and this works for any number.",
+      "stamp": "50% of a number is \\(\\frac{1}{2}\\) of it, 10% of a number is \\(\\frac{1}{10}\\) of it, and 75% of a number is \\(\\frac{3}{4}\\) of it. So 75% of a 24-hour day is 24 ÷ 4 × 3 = 18 hours, and this works for any number.",
       "strongSentence": "75% of a number is the same as \\(\\frac{3}{4}\\) of that number, which means I divide by 4 and multiply by 3, or multiply by \\(\\frac{3}{4}\\). So 75% of a 24-hour day is 18 hours, 75% of a 2,000-kilometer trip is 1,500 kilometers, and 75% of 10 liters of milk is 7.5 liters.",
       "mathChecked": true,
       "pairs": [
@@ -86,7 +85,7 @@
       ]
     },
     "13.3": {
-      "stamp": "When we know a percentage and its value, the fraction works backward: 9 is \\(\\frac{1}{4}\\) of the number, so the number is 9 × 4 = 36. 9 is 150%, \\(\\frac{3}{2}\\) of the number, so the number, 6, is less than 9.",
+      "stamp": "When we know a percentage and its value, the fraction works backward: 9 is \\(\\frac{1}{4}\\) of the number, so the number is 9 × 4 = 36. 9 is 150% of the number, which is \\(\\frac{3}{2}\\) of it. So the number is less than 9: half of it is 9 ÷ 3 = 3, and the number is 6.",
       "strongSentence": "150% of a number is the same as \\(\\frac{3}{2}\\) of that number, which means 9 is 3 halves of it. One half is 9 ÷ 3 = 3, so the number is 3 × 2 = 6. In the same way, 9 is 50% of 18, 25% of 36, 10% of 90 and 75% of 12.",
       "mathChecked": true,
       "pairs": [
@@ -116,7 +115,7 @@
         ]
       },
       "responses": [
-        "Say: “Point to the 9 on the diagram. Is it the whole or half?” If not: “If 9 is one half, what are both halves together?” Let the student find 18 without being told to double.",
+        "Say: “Point to the 9 on the diagram. Is it the whole or a part?” If not: “If 9 is one half, what are both halves together?” Let the student find 18 without being told to double.",
         "Ask: “Is 9 more or less than the whole? So is your answer more or less than 9?” If not: “If 9 is 150%, is 9 bigger or smaller than 100%?” Let the student see 13.5 is too big."
       ]
     },

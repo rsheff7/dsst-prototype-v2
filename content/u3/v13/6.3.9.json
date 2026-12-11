@@ -51,14 +51,16 @@
           "B: \\(\\frac{1}{10}\\), \\(\\frac{10}{100}\\), 0.1, 0.10",
           "C: \\(\\frac{75}{100}\\), 0.75, \\(\\frac{3}{4}\\)"
         ],
-        "strongSentence": "A is a 5 by 5 block: 25 per 100, or \\(\\frac{1}{4}\\). B is one column: 10 per 100, or 0.1. In C, whereas the original unit rate is 10 shaded per column in columns 1–5, the new one is 5 shaded per column in columns 6–10, so 50 + 25 = 75 per 100, or \\(\\frac{3}{4}\\).",
-        "path": "generated",
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "For the same number of ___, one offer costs ___ and the other costs ___, so ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
         "gate": {
           "imUsesFrame": false,
           "imUsesDemands": false,
-          "words": 57,
-          "frameOk": true,
-          "mathChecked": true
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
         }
       },
       "strategies": [
@@ -72,14 +74,14 @@
           "bpq": "What is the whole grid worth?"
         },
         {
-          "error": "Naming B as \\(\\frac{1}{100}\\) : reading its one column of 10 squares as a single square.",
+          "error": "Naming B as \\(\\frac{1}{100}\\), counting the column as one square, when it is 10 of the 100 squares.",
           "bpq": "How did you see the shaded portion?"
         }
       ],
       "reads": {
         "r1": "We will see a grid for only 3 seconds. The whole grid is 1. We want to know how much of it is shaded.",
         "r2": "Each grid has 100 small squares, 10 by 10, and the whole grid is 1. We are asked how much is shaded in A, B and C.",
-        "r3": "See the shaded part as blocks, columns, halves or quarters instead of counting squares. Name it as a fraction, a decimal or a percent."
+        "r3": "See the shaded part as blocks, columns, halves or quarters instead of counting squares. Name it as a fraction or a decimal."
       },
       "monitor": {
         "directionsCfs": "Say how much is shaded and how you saw it. Use “of the whole grid”: “I saw ___, so it is ___ of the whole grid.”",
@@ -197,14 +199,16 @@
           "Ostrich sprinted 1,150 meters, because \\((1.15) \\boldcdot 1,\\!000 = 1,\\!150\\).",
           "Kangaroo sprinted 1,073 meters."
         ],
-        "strongSentence": "Whereas the original unit rate is 1,408 yards per minute for the cougar, the new one is 4,224 feet per minute. In feet per minute, the ranking is antelope 5,280, cougar 4,224, hare 4,136, coyote 3,773, ostrich just under 3,773, kangaroo about 3,520, so the antelope sprinted farthest.",
-        "path": "generated",
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "For the same number of ___, one offer costs ___ and the other costs ___, so ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
         "gate": {
           "imUsesFrame": false,
           "imUsesDemands": false,
-          "words": 48,
-          "frameOk": true,
-          "mathChecked": true
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
         }
       },
       "strategies": [

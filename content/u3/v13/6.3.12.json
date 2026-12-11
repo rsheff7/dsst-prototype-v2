@@ -61,14 +61,16 @@
           "What situation does this represent?",
           "What percentage should be used in place of the question mark?"
         ],
-        "strongSentence": "The two bars are the same length, so the whole is 80. If the whole is 100%, then in the tape diagram, 100% is 4 equal parts of 20 each, so 3 parts are 75% of 80, or 60.",
-        "path": "generated",
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "In the tape diagram, 100% is ___ equal parts of ___ each, so ___ parts are ___% of ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
         "gate": {
           "imUsesFrame": false,
           "imUsesDemands": false,
-          "words": 39,
-          "frameOk": true,
-          "mathChecked": true
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
         }
       },
       "strategies": [
@@ -124,12 +126,12 @@
           "b. The puppy's weight is \\(\\frac{1}{10}\\) the weight of the dog.",
           "c. The puppy's weight is 10% the weight of the dog."
         ],
-        "strongSentence": "In the tape diagram, 100% is 5 equal parts of 9 pounds each, so 5 parts are 100% of the adult weight: 45 pounds. The puppy is \\(\\frac{1}{5}\\) of it. The dog is 10 times the puppy, so the puppy’s 10% is the same as \\(\\frac{1}{10}\\) as much, because it is 1 of the dog’s 10 equal parts.",
+        "strongSentence": "In the tape diagram, 100% is 5 equal parts of 9 pounds each, so 1 part is 20% of the adult weight, 45 pounds: the puppy is \\(\\frac{1}{5}\\) of it. The puppy is 10% of the dog. 10% is the same as \\(\\frac{1}{10}\\) as much, because the puppy is 1 of the dog’s 10 equal parts.",
         "path": "generated",
         "gate": {
           "imUsesFrame": false,
           "imUsesDemands": false,
-          "words": 58,
+          "words": 56,
           "frameOk": true,
           "mathChecked": true
         }
@@ -151,7 +153,7 @@
       ],
       "reads": {
         "r1": "Jada has a puppy that will grow. Then we compare her puppy with her friend’s grown dog.",
-        "r2": "The puppy weighs 9 pounds, about 20% of its adult weight. The dog weighs 90 pounds. We are asked how the diagrams show 45 pounds and \\(\\frac{1}{5}\\), and to compare the puppy and dog with times, fractions and percentages.",
+        "r2": "The puppy weighs 9 pounds, about 20% of its adult weight. The dog weighs 90 pounds. We are asked how the diagram shows the 45-pound adult weight, what fraction of it the puppy is now, and to compare the puppy and dog with times, fractions and percentages.",
         "r3": "Count the parts of 9 in each tape: 5 parts for the adult weight, 10 parts for the dog. Read the fraction from the equal parts, then say it as a percentage."
       },
       "monitor": {
@@ -171,12 +173,12 @@
         ]
       },
       "responses": [
-        "Say: “We’re comparing the puppy to the dog. Which tape is the whole?” If they stall: “In the first diagram, which tape was 100%: the puppy or the grown dog?” Let the student move the 100% label to the dog’s tape.",
+        "Say: “We’re comparing the puppy to the dog. Which tape is the whole?” If they stall: “In the first diagram, was 100% the puppy now or its adult weight?” Let the student move the 100% label to the dog’s tape.",
         "Ask: “How many puppy-sized parts fit in the dog’s tape?” Have the student count 10, then say: “The puppy is \\(\\frac{1}{10}\\) of the dog, so it is 10% of the dog.”"
       ]
     },
     "12.3": {
-      "stamp": "To compare with a percentage, first name the whole: Noah’s $5 is 100%. Elena has 40% as much, 2 of 5 equal parts: $2, or \\(\\frac{2}{5}\\) as much. Diego has 150% as much, 3 halves of $2.50: $7.50, or \\(1\\frac{1}{2}\\) as much.",
+      "stamp": "To compare with a percentage, first name the whole: Noah’s $5 is 100%. Elena has 40% as much, 2 of 5 equal parts: $2, or \\(\\frac{2}{5}\\) as much. Diego has 150% as much, 3 halves of Noah’s $5, $2.50 each: $7.50, or \\(1\\frac{1}{2}\\) as much.",
       "exemplar": {
         "imResponse": [
           "1. a. Elena has $2.",
@@ -222,14 +224,15 @@
       "monitor": {
         "directionsCfs": "Name what is 100%. Then say the percentage and the fraction. You can start: “In the tape diagram, 100% is ___ equal parts of ___ each, so ___ parts are ___% of ___.”",
         "grouping": "Alone, then pairs: 3 minutes of quiet work time, then partner talk on question 1. Then 3 minutes of quiet think time on question 2, followed by a whole-class discussion (IM).",
-        "strategies": "Who splits Noah’s $5 into 5 parts of $1 (40% is 2 parts). Who uses 10 parts of 50 cents (40% is 4 parts). Who only calculates, 0.4 × 5 = 2. Show them in that order. For Diego, who draws a tape past Noah’s: 3 halves of $2.50."
+        "strategies": "Who splits Noah’s $5 into 5 parts of $1 (40% is 2 parts). Who uses 10 parts of 50 cents (40% is 4 parts). Who only calculates, 0.4 × 5 = 2. Show them in that order. For Diego, who draws a tape past Noah’s: 3 halves of $5, $2.50 each."
       },
       "synthesis": {
         "prompts": [
           "Where is Noah’s $5 on your tape? Why is it 100%?",
           "Where do you see 40% on this tape? Where do you see \\(\\frac{2}{5}\\)?",
+          "Noah has 250% as much as Elena. Where do you see that on their tapes?",
           "How does 0.4 × 5 = 2 show up on the tape?",
-          "Why is Diego’s tape longer than Noah’s? Where would 250% be?"
+          "Why is Diego’s tape longer than Noah’s?"
         ],
         "stamps": [
           "Noah’s $5 is 100%, in 5 equal parts of $1. Elena’s $2 is 2 parts: 40%, or \\(\\frac{2}{5}\\) as much.",
@@ -280,7 +283,7 @@
           "bpq": "What if you marked every 10%?"
         },
         {
-          "error": "Taking 80% of 1.5 liters to get 1.2, instead of 80% of all 3 liters (IM’s flawed answer).",
+          "error": "Taking 80% of 1.5 liters to get 1.2, instead of 80% of all 3 liters (IM’s MLR3 sample error).",
           "bpq": "80% of what?"
         },
         {

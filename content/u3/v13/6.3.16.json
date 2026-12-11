@@ -24,12 +24,12 @@
       "imResponse": [
         "\\(130,\\!000 \\div 200,\\!000 = 0.65\\), so it burned 65% of its fuel capacity on the flight."
       ],
-      "strongSentence": "In general, to find what percentage 130,000 liters is of 200,000 liters, I divide 130,000 by 200,000, then multiply by 100. The quotient tells us the jet used 0.65 of its capacity, which means 65 hundredths: 65% of its fuel capacity.",
+      "strongSentence": "To find what percentage 130,000 liters is of 200,000 liters, I divide 130,000 by 200,000, then multiply by 100. The quotient tells us the jet used 0.65 of its capacity, which means 65 hundredths: 65% of its fuel capacity.",
       "path": "generated",
       "gate": {
         "imUsesFrame": false,
         "imUsesDemands": false,
-        "words": 41,
+        "words": 39,
         "frameOk": true,
         "mathChecked": true
       }
@@ -46,14 +46,16 @@
           "3. True; These are equal because \\(\\frac{3}{10} \\boldcdot 44 = \\frac{3}{100} \\boldcdot 440\\)",
           "4. True; These are equal, because \\(\\frac{21}{28} = \\frac{3}{4} = \\frac{30}{40}\\)"
         ],
-        "strongSentence": "When I divide 21 by 28 and 30 by 40, the quotient tells us each is 0.75 of the whole, which means both are 75%, so statement 4 is true. Statement 1 is false: \\(\\frac{1}{4}\\) of 512 is not \\(\\frac{1}{4}\\) of 500. Statements 2 and 3 are true: 90% is 0.9, and \\(\\frac{3}{10} \\boldcdot 44 = \\frac{3}{100} \\boldcdot 440\\).",
-        "path": "generated",
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "In general, to find what percentage ___ is of ___, I ___, then ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
         "gate": {
           "imUsesFrame": false,
           "imUsesDemands": false,
-          "words": 59,
-          "frameOk": true,
-          "mathChecked": true
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
         }
       },
       "strategies": [
@@ -96,7 +98,7 @@
       },
       "responses": [
         "Ask: “What fraction of 28 is 21? Of 40 is 30?” If not: “Can you write 21 out of 28 as a fraction?” Let the student simplify both to \\(\\frac{3}{4}\\) and say both are 75%.",
-        "Ask: “Can you decide without working out both sides?” Then: “3% is what part of 30%? 440 is how many times 44?” Let the student say the two changes cancel out, so the statement is true."
+        "Ask: “Can you decide without working out both sides?” Then: “3% is what part of 30%? 440 is how many times 44?” Let the student say 3% is a tenth of 30% and 440 is ten times 44, so the two amounts are equal: both are 13.2."
       ]
     },
     "16.2": {
@@ -114,12 +116,12 @@
           "| 9 | 45 | \\(\\frac{9}{20} = 0.45\\)",
           "5. The percentages in the second to last column are 100 times the decimals in the last column. To find what percentage a number is of 20, divide it by 20, and then multiply by 100."
         ],
-        "strongSentence": "In general, to find what percentage 15 minutes is of 20 minutes, I divide 15 by 20, then multiply by 100. The quotient tells us 15 is 0.75 of 20, which means 75 hundredths: 75%. In the same way, Lin’s 24 minutes is 1.2 × 100 = 120%, and Noah’s 9 minutes is 0.45 × 100 = 45%.",
+        "strongSentence": "To find what percentage 15 minutes is of 20 minutes, I divide 15 by 20, then multiply by 100. The quotient tells us 15 is 0.75 of 20, which means 75 hundredths: 75%. In the same way, Lin’s 24 minutes is 1.2 × 100 = 120%, and Noah’s 9 minutes is 0.45 × 100 = 45%.",
         "path": "generated",
         "gate": {
           "imUsesFrame": false,
           "imUsesDemands": true,
-          "words": 58,
+          "words": 56,
           "frameOk": true,
           "mathChecked": true
         }
@@ -183,12 +185,12 @@
           "84 is 9 more than 75. We already know that 9 people is 12% and 75 people is 100%, so 84 people is \\((12 + 100)\\) or 112%.",
           "\\(\\frac{84}{75} \\boldcdot 100 = \\frac{8,\\!400}{75}\\), which is 112."
         ],
-        "strongSentence": "In general, to find what percentage 9 people is of 75 people, I divide 9 by 75, then multiply by 100: 0.12 × 100 = 12%. In the same way, 51 people is 0.68 × 100 = 68%, and 84 people is 1.12 × 100 = 112% of capacity.",
+        "strongSentence": "In general, to find what percentage one number is of another, I divide, then multiply by 100. So 9 people is 9 ÷ 75 × 100 = 12% of capacity, 51 people is 68%, and 84 people is 112%.",
         "path": "generated",
         "gate": {
           "imUsesFrame": false,
           "imUsesDemands": false,
-          "words": 49,
+          "words": 39,
           "frameOk": true,
           "mathChecked": true
         }
@@ -205,7 +207,7 @@
         },
         {
           "error": "Deciding 84 people can’t be a percentage, because it is over capacity.",
-          "bpq": "How many people is 4%?"
+          "bpq": "If 75 people is 100%, what percentage is more than 75 people?"
         },
         {
           "error": "Dividing 75 by 9 instead of 9 by 75.",
@@ -224,8 +226,8 @@
       },
       "synthesis": {
         "prompts": [
-          "Start us off. How did you find 9 people?",
-          "Where do you see 12% in the slower way?",
+          "How did you find what percentage of capacity 9 people is?",
+          "Where do you see \\(\\frac{9}{75}\\) or 12% in this diagram?",
           "How did knowing 9 people is 12% help with 84 people?",
           "How does dividing 9 by 75, then multiplying by 100, give the same answer?"
         ],
@@ -236,7 +238,7 @@
       },
       "responses": [
         "Ask: “What percentage is the full 75 people?” If not: “In the jump rope table, what was Diego’s 20 minutes as a percentage?” Let the student find 9 people as part of 75 for themselves.",
-        "Ask: “How many people is 4%?” Then: “How many 4% steps make 9 people? How many people more than 75 is 84?” Let the student say 84 people is 100% + 12% = 112% of capacity.",
+        "Ask: “If 75 people is 100%, what is more than 75 people?” Then: “84 is 75 plus how many? You found 9 people is 12%.” Let the student say 84 people is 100% + 12% = 112% of capacity.",
         "Ask: “Which number is the whole here?” Then: “So which number do you divide by?” Let the student fix the division to 9 ÷ 75 and say the quotient, 0.12, is less than 1."
       ]
     }

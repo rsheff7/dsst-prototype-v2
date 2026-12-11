@@ -31,12 +31,12 @@
         "c. 13 dimes",
         "d. 26 nickels"
       ],
-      "strongSentence": "A percentage is a rate per 100, so 8 dimes, 80 cents per 100 cents, is 80% of a dollar. If one dime is 10% of a dollar, then 13 of them is 130% of a dollar.",
+      "strongSentence": "A percentage is a rate per 100, so 8 dimes, 80 cents for every 100 cents, is 80% of a dollar. If one dime is 10% of a dollar, then 13 of them is 130% of a dollar.",
       "path": "generated",
       "gate": {
         "imUsesFrame": false,
         "imUsesDemands": false,
-        "words": 37,
+        "words": 38,
         "frameOk": true,
         "mathChecked": true
       }
@@ -52,14 +52,16 @@
           "3. There are 100 cents in 1 dollar.",
           "4. \\(\\frac{1}{100}\\) (or 0.01) of a dollar. Since there are 100 cents in 1 dollar, 1 dollar is divided by 100."
         ],
-        "strongSentence": "There are 100 cents in one dollar, so one cent is \\(\\frac{1}{100}\\), or 0.01, of a dollar. If one cent is 1% of a dollar, then 25 of them is 25% of a dollar: 0.25 dollars. And 1.50 dollars is 150 cents.",
-        "path": "generated",
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "A percentage is a rate per 100, so ___ is ___% of ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
         "gate": {
           "imUsesFrame": false,
           "imUsesDemands": false,
-          "words": 42,
-          "frameOk": true,
-          "mathChecked": true
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
         }
       },
       "strategies": [
@@ -180,7 +182,7 @@
       ]
     },
     "10.3": {
-      "stamp": "On a double number line, 1 dollar lines up with 100%. Four equal ticks reach 1, so each tick is $0.25 and 25%: 75% of a dollar is $0.75 and 150% is $1.50.",
+      "stamp": "On a double number line, 1 dollar lines up with 100%. Four equal spaces go from 0 to 1, so each space is $0.25 and 25%: 75% of a dollar is $0.75 and 150% is $1.50.",
       "exemplar": {
         "imResponse": [
           "| value of coins (dollars) | 0 | 0.25 | 0.50 | 0.75 | 1.00 | 1.25 | 1.50",
@@ -218,7 +220,7 @@
       "reads": {
         "r1": "Jada, Diego and Elena each have coins. We compare what their coins are worth with one dollar.",
         "r2": "A $1 coin is 100% of a dollar. 75% and 150% are Jada’s and Diego’s coins; we are asked for dollars. Elena has 3 quarters and 5 dimes; we are asked for a percentage.",
-        "r3": "Fill in the double number line: four equal ticks from 0 to 1, so each is 0.25. Or halve 1, then halve again. Or 100 ÷ 4 = 25, so 1 ÷ 4 = 0.25. For Elena, add the cents."
+        "r3": "Fill in the double number line: four equal spaces from 0 to 1, so each tick is 0.25 more. Or halve 1, then halve again. Or 100 ÷ 4 = 25, so 1 ÷ 4 = 0.25. For Elena, add the cents."
       },
       "monitor": {
         "directionsCfs": "Say what lines up with 100% and what each tick is worth. Use “% of a dollar”: “75% of a dollar is ___ dollars.”",

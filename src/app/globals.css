@@ -170,3 +170,8 @@ body {
   @apply flex-1 min-w-0 px-3 py-2 rounded-lg bg-gray-50 border-l-4;
   border-left-style: solid;
 }
+/* Printing the planning record: white paper */
+@media print {
+  html[data-print='record'],
+  html[data-print='record'] body { background: #fff !important; }
+}

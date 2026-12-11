@@ -45,21 +45,23 @@
   },
   "activities": {
     "13.1": {
-      "stamp": "The whole tape is 100%. A fraction of the tape is also a percentage: \\(\\frac{1}{10}\\) is 10%, \\(\\frac{1}{2}\\) is 50%, and \\(\\frac{3}{4}\\) is 75%.",
+      "stamp": "The whole tape is 100%. \\(\\frac{1}{10}\\) of the tape is 10% of the tape, \\(\\frac{1}{2}\\) of the tape is 50%, and \\(\\frac{3}{4}\\) of the tape is 75%.",
       "exemplar": {
         "imResponse": [
           "A. 10%",
           "B. 50%",
           "C. 75%"
         ],
-        "strongSentence": "Tape C has 3 of 4 equal parts shaded, and 75% is \\(\\frac{3}{4}\\) of 100%, so 75% of any number is \\(\\frac{3}{4}\\) of it. C is 75% shaded. In the same way, A is \\(\\frac{1}{10}\\) shaded, or 10%, and B is \\(\\frac{1}{2}\\), or 50%.",
-        "path": "generated",
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "___% of a number is the same as ___ of that number, which means ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
         "gate": {
           "imUsesFrame": false,
           "imUsesDemands": false,
-          "words": 44,
-          "frameOk": true,
-          "mathChecked": true
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
         }
       },
       "strategies": [
@@ -83,7 +85,7 @@
         "r3": "Count the equal parts and find what one part is worth. Or name the shaded part as a fraction first, \\(\\frac{3}{4}\\), then as a percentage."
       },
       "monitor": {
-        "directionsCfs": "Say what fraction is shaded, then the percentage. Use “fraction”: “The shaded part is ___ of the tape, so it is ___%.”",
+        "directionsCfs": "Say the fraction shaded, then the percentage: “The shaded part is ___ of the tape, so it is ___% of the tape.”",
         "grouping": "Pairs: display the image and take a few noticings first, then 1–2 minutes of quiet think time, then partner and whole-class discussion (IM).",
         "strategies": "Who counts equal parts and says each part of A is 10%. Who sees B is half. Who names C two ways, \\(\\frac{3}{4}\\) of the diagram and 75%: share this one."
       },
@@ -104,7 +106,7 @@
       ]
     },
     "13.2": {
-      "stamp": "Benchmark percentages are fractions of the number: 50% is \\(\\frac{1}{2}\\), 10% is \\(\\frac{1}{10}\\), and 75% is \\(\\frac{3}{4}\\). So 75% of a 24-hour day is 24 ÷ 4 × 3 = 18 hours, and this works for any number.",
+      "stamp": "50% of a number is \\(\\frac{1}{2}\\) of it, 10% of a number is \\(\\frac{1}{10}\\) of it, and 75% of a number is \\(\\frac{3}{4}\\) of it. So 75% of a 24-hour day is 24 ÷ 4 × 3 = 18 hours, and this works for any number.",
       "exemplar": {
         "imResponse": [
           "1. a. 5 liters of milk",
@@ -175,7 +177,7 @@
       ]
     },
     "13.3": {
-      "stamp": "When we know a percentage and its value, the fraction works backward: 9 is \\(\\frac{1}{4}\\) of the number, so the number is 9 × 4 = 36. 9 is 150%, \\(\\frac{3}{2}\\) of the number, so the number, 6, is less than 9.",
+      "stamp": "When we know a percentage and its value, the fraction works backward: 9 is \\(\\frac{1}{4}\\) of the number, so the number is 9 × 4 = 36. 9 is 150% of the number, which is \\(\\frac{3}{2}\\) of it. So the number is less than 9: half of it is 9 ÷ 3 = 3, and the number is 6.",
       "exemplar": {
         "imResponse": [
           "Answers vary. Sample responses:",
@@ -234,7 +236,7 @@
         ]
       },
       "responses": [
-        "Say: “Point to the 9 on the diagram. Is it the whole or half?” If not: “If 9 is one half, what are both halves together?” Let the student find 18 without being told to double.",
+        "Say: “Point to the 9 on the diagram. Is it the whole or a part?” If not: “If 9 is one half, what are both halves together?” Let the student find 18 without being told to double.",
         "Ask: “Is 9 more or less than the whole? So is your answer more or less than 9?” If not: “If 9 is 150%, is 9 bigger or smaller than 100%?” Let the student see 13.5 is too big."
       ]
     },

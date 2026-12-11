@@ -7,6 +7,7 @@
     "14.1’s strong sentence reads the number talk as percentages (0.8 of 12 is 80% of 12). That uses the frame and previews the lesson, but IM’s warm-up is about decimal products, not percentages. A reviewer may prefer a plainer sentence.",
     "14.2 pairs: the plan has 3 misconceptions and 4 back-pocket questions. The fourth (“How many equal parts make $24? What is each part?”) is folded into the third response, for a student stuck on Clare’s diagram.",
     "14.3 has 3 misconceptions and 3 back-pocket questions, so the script pairs them; responses follow that order.",
+    "Reviewed and revised 2026-12-10 (content review, Robert approved): 14.1 strong sentence removed, so the Number Talk shows IM’s response (fallback); 14.3 r2 no longer lists data-card facts (the problem card has no prices); 14.3 first stamp says she can afford Device A because $15 ≤ $24.",
     "2026-12-11 DRAFT (Elena, persona review of the match files): 14.3: drawing every tick mark is now “it works, but slowly”, as IM calls it time-consuming, not wrong. Not reviewed by a person."
   ],
   "clo": {
@@ -21,8 +22,6 @@
   "activities": {
     "14.1": {
       "stamp": "We can multiply factors in any order to make mental math easier: 6 · 2 = 12, and 0.8 of 12 is 9.6; 4.5 · 4 = 18, and 0.6 of 18 is 10.8.",
-      "strongSentence": "The product 6 · 2 = 12 corresponds to 100%, so 6 · (0.8) · 2, which is 0.8 of 12, corresponds to 80%: 80% of 12 is 9.6. Likewise, 4.5 · 4 = 18 corresponds to 100%, so 0.6 of 18 corresponds to 60%: 10.8.",
-      "mathChecked": true,
       "pairs": [
         { "error": "Writing 6 × 0.8 as 48, losing the tenths.", "bpq": "Is your answer more or less than 12? How do you know?" },
         { "error": "Working left to right only, when regrouping the factors is easier.", "bpq": "Which two factors did you multiply first, and why?" }
@@ -91,7 +90,7 @@
       "mathChecked": true,
       "reads": {
         "r1": "A store sells music devices. Jada wants to buy one, and we work out what she can afford. Your partner has facts you need.",
-        "r2": "Device A is $15, B is $25 and C is $40. Jada has 60% of Device C’s price. On card 2, she has $24, which is 40% of Device D’s price. We are asked what she can afford, what percentage of Device B’s price she has, and what Device D costs.",
+        "r2": "A store sells Devices A, B and C. The problem card asks which device Jada can afford and what percentage of Device B’s price she has, but it gives no prices or amounts. Those are on the data card.",
         "r3": "Ask for one fact at a time and say why. Then use a double number line or table with the right price at 100%: 10% of $40 is $4; each dollar of $25 is 4%; 10% of Device D is $6."
       },
       "monitor": {
@@ -106,7 +105,7 @@
           "How could the same strategy solve the second problem? How could you solve it more quickly?"
         ],
         "stamps": [
-          "Jada has $24, 60% of $40. That is 96% of $25, so she can afford only Device A.",
+          "Jada has $24, 60% of $40, so she can afford only Device A ($15). $24 is 96% of Device B’s $25.",
           "If $24 is 40% of Device D’s price, then $6 is 10% and $60 is 100%."
         ]
       },

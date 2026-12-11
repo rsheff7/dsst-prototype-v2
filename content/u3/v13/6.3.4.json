@@ -54,14 +54,16 @@
           "12. Possible strategies: \\(32 \\div 8 \\boldcdot 3\\), or since \\(\\frac{3}{8}\\) is half of \\(\\frac{3}{4}\\), the product is half of the product in the second question (\\(24 \\div 2\\)).",
           "24. Possible strategies: \\(64 \\div 8 \\boldcdot 3\\), or since one factor doubled from the previous problem and the other stayed the same, the product doubles (\\(12 \\boldcdot 2\\))."
         ],
-        "strongSentence": "In this context, 8 per fourth means each fourth of 32 is 8, so \\(\\frac{3}{4}\\) of 32 is 3 × 8 = 24. Each eighth of 32 is 4, so \\(\\frac{3}{8}\\) of 32 is 12, half of 24. \\(\\frac{3}{8}\\) of 64 is double that: 24.",
-        "path": "generated",
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "In this context, ___ per ___ means ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
         "gate": {
           "imUsesFrame": false,
           "imUsesDemands": false,
-          "words": 45,
-          "frameOk": true,
-          "mathChecked": true
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
         }
       },
       "strategies": [
@@ -108,7 +110,7 @@
       ]
     },
     "4.2": {
-      "stamp": "Measurements of the same thing in two units are equivalent ratios. 8 kilometers is about 5 miles, so 1 kilometer is \\(\\frac{5}{8}\\) mile and 1 mile is \\(\\frac{8}{5}\\) kilometers. 80 kilometers per hour is 50 miles per hour, so at 75 miles per hour she was speeding by about 25.",
+      "stamp": "Measurements of the same thing in two units are equivalent ratios. 8 kilometers is about 5 miles, so 1 kilometer is \\(\\frac{5}{8}\\) mile and 1 mile is \\(\\frac{8}{5}\\) kilometers. 80 kilometers per hour is 50 miles per hour, so at 75 miles per hour she was speeding by about 25 miles per hour.",
       "exemplar": {
         "imResponse": [
           "1. a. About \\(\\frac{8}{5}\\) or 1.6 kilometers",
@@ -158,7 +160,7 @@
       "monitor": {
         "directionsCfs": "When you explain, say how many of one unit there are per one of the other, with units. Say whether you multiply or divide, and why your answer makes sense: “In this context, ___ per ___ means ___.”",
         "grouping": "Alone: 2 minutes of quiet work time, a pause after the first question to check both rates, then the second question. Whole-class discussion (IM).",
-        "strategies": "At the pause, check every student has both rates the right way round. In the second question, find one of each (IM): a double number line or table (8 to 5, … 80 to 50), 80 × \\(\\frac{5}{8}\\) = 50, and 75 × \\(\\frac{8}{5}\\) = 120. Share in that order."
+        "strategies": "At the pause, check every student has both rates the right way around. In the second question, find one of each (IM): a double number line or table (8 to 5, … 80 to 50), 80 × \\(\\frac{5}{8}\\) = 50, and 75 × \\(\\frac{8}{5}\\) = 120. Share in that order."
       },
       "synthesis": {
         "prompts": [
@@ -173,7 +175,7 @@
         ]
       },
       "responses": [
-        "Ask: “Where might you see this sign? What units might it use?” Let the class find that it may be in kilometers. Don’t tell them before anyone wonders.",
+        "Ask: “Where might you see this sign? What units might it use?” If no one says kilometers, tell the class this sign is from Canada or another country that uses the metric system more than we do (IM).",
         "Ask: “Which is longer, a mile or a kilometer? Does your answer fit?” Have the student check each rate and swap it themselves.",
         "Ask: “Can you write 5 ÷ 8 as a fraction?” Let the student write \\(\\frac{5}{8}\\) and say: “There is \\(\\frac{5}{8}\\) mile per kilometer.”",
         "Ask: “75 what? 80 what? Can you compare them yet?” Let the student put both speeds in one unit, then compare: 50 miles per hour is less than 75."

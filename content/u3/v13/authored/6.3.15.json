@@ -8,6 +8,7 @@
     "15.1 pairs: the plan has 2 misconceptions and 3 back-pocket questions. The third (“Is your answer more or less than 1?”) is used in the second response.",
     "15.3 pairs: the plan has 2 misconceptions and 4 back-pocket questions. “Will this expression always work?” and “Does that work for every item? Can you make it one step?” are not paired; they belong to the partner rounds (MLR1), and the first is in the synthesis prompts.",
     "15.2 has 3 misconceptions and 3 back-pocket questions, so the script pairs them; responses follow that order.",
+    "Reviewed and revised 2026-12-10 (content review, Robert approved): 15.1 response 1 no longer asks “How many hundredths are in 7?” (there are 700); 15.1 strong sentence removed, so the warm-up shows IM’s response (fallback); 15.2 directions no longer give the 1% route (IM saves it for last) and the strong sentence builds from 1% instead of “0.44 times 250” (15.3’s idea); 15.3 prompt 2 shows the table rows; cool-down finishes the reason and orders the expressions, as IM’s task asks.",
     "2026-12-11 DRAFT (Elena, persona review of the match files): 15.2: drawing every tick mark is now “it works, but slowly”, as IM calls it time-consuming, not wrong. Not reviewed by a person."
   ],
   "clo": {
@@ -16,14 +17,12 @@
   },
   "coolDown": {
     "type": null,
-    "strongSentence": "For any number, 82% of it is 0.82 times the number, because 1% of it is the number divided by 100. So 82% of 50 is 41, 170% of 30 is 1.7 × 30 = 51, and 65% of 80 is 0.65 × 80 = 52. Least to greatest: 41, 51, 52.",
+    "strongSentence": "For any number, 82% of it is 0.82 times the number, because 1% of it is the number divided by 100, and 82% is 82 of those. So 82% of 50 is 41, 170% of 30 is 51, and 65% of 80 is 52. Least to greatest: 82% of 50, 170% of 30, 65% of 80.",
     "mathChecked": true
   },
   "activities": {
     "15.1": {
       "stamp": "Multiplying by \\(\\frac{1}{100}\\) is the same as dividing by 100: each digit moves two places. 7 ÷ 100 is 0.07, and 145 · \\(\\frac{1}{100}\\) is 1.45.",
-      "strongSentence": "For any number, 1% of it is \\(\\frac{1}{100}\\) times the number, because multiplying by \\(\\frac{1}{100}\\) is dividing by 100. So (0.23) · 100 = 23, 50 ÷ 100 = 0.5, 145 · \\(\\frac{1}{100}\\) = 1.45, and 7 ÷ 100 = 0.07.",
-      "mathChecked": true,
       "pairs": [
         { "error": "Writing 7 ÷ 100 as 0.7, one place instead of two.", "bpq": "What is important to remember about dividing a one digit number by 100?" },
         { "error": "Multiplying 145 by \\(\\frac{1}{100}\\) as if it made the number bigger.", "bpq": "How is multiplying by \\(\\frac{1}{100}\\) related to division?" }
@@ -50,13 +49,13 @@
         ]
       },
       "responses": [
-        "Ask: “What is important to remember about dividing a one digit number by 100?” If they stall: “How many hundredths are in 7?” Let the student say 7 hundredths, 0.07.",
+        "Ask: “What is important to remember about dividing a one digit number by 100?” If they stall: “What is 1 ÷ 100? So what is 7 ÷ 100?” Let the student say 7 ÷ 100 is 7 hundredths, 0.07.",
         "Ask: “How is multiplying by \\(\\frac{1}{100}\\) related to division?” Then: “Is your answer more or less than 145? Than 1?” Let the student say why 1.45 fits."
       ]
     },
     "15.2": {
       "stamp": "When 10% steps don’t reach a percentage, find 1% first. 1% of 250 is 2.5 people, so 44% is 44 × 2.5 = 110. This works for any percentage, like a unit rate.",
-      "strongSentence": "For any number, 44% of it is \\(\\frac{44}{100}\\) times the number, because 1% of it is the number divided by 100. So 44% of 250 is 0.44 times 250, which is 110 people. In the same way, 30% of 250 is 75 and 140% of 250 is 350.",
+      "strongSentence": "For any number, 44% of it is \\(\\frac{44}{100}\\) times the number, because 1% of it is the number divided by 100. So 1% of 250 is 2.5 people, and 44% of 250 is 44 × 2.5 = 110 people. In the same way, 30% of 250 is 75 and 140% of 250 is 350.",
       "mathChecked": true,
       "reads": {
         "r1": "A school held four evening events. We know how many came to the concert, and we compare the others with it.",
@@ -64,7 +63,7 @@
         "r3": "Find 10% (25 people) and build 30% and 140%. For 44%, find 4% (10 people) and take 11 of them, or find 1% (2.5 people) and multiply by 44."
       },
       "monitor": {
-        "directionsCfs": "When you explain, say what 100% is and what smaller percentage you built from. Use “% of”: “1% of 250 is ___, so 44% of 250 is ___.”",
+        "directionsCfs": "When you explain, say what 100% is and what smaller percentage you built from: “___% of 250 is ___, so ___% of 250 is ___.”",
         "grouping": "Alone, then pairs: quiet think time for all three questions, then share your explanation with a partner (IM).",
         "strategies": "Who uses 10% steps (25, 75, 350). Who finds 4% is 10 people and multiplies by 11. Who draws many tick marks. Who finds 1% (2.5 people) and multiplies by 44: save this one for last."
       },
@@ -102,7 +101,7 @@
       "synthesis": {
         "prompts": [
           "What process did you repeat to find each sale price?",
-          "Where does each row of the table (100, 1, 80) show up in your final draft?",
+          "Look at the table: 100% is \\(x\\), 1% is \\(\\frac{1}{100} \\boldcdot x\\), 80% is \\(\\frac{80}{100} \\boldcdot x\\). Where does each row show up in your expression?",
           "Will this expression always work? How do you know?",
           "Which other expressions equal \\(\\frac{80}{100} \\boldcdot x\\), and why?"
         ],
