@@ -18,10 +18,10 @@
 .cruxFixed { border-left: 3px solid var(--color-crux-accent); border-radius: 0 8px 8px 0; }
 
 .poster { display: grid; gap: 12px; padding: 18px; border-radius: 14px; border: 2px solid var(--color-ink); background: var(--color-card); }
-.posterBig { font-size: 22px; line-height: 1.35; font-weight: 600; }
+.posterBig { font-size: 17px; line-height: 1.4; font-weight: 500; }
 
 /* Printing the posted exemplar: only the poster prints. */
-.posterFrame { font-size: 15px; }
+.posterFrame { font-size: 17px; line-height: 1.4; }
 /* Vertical step list inside the hero card. */
 .ministeps { display: grid; gap: 6px; }
 .ministep {
@@ -48,7 +48,7 @@
   /* The language objective poster (the default print). */
   :global(html:not([data-print='record'])) .root .poster, :global(html:not([data-print='record'])) .root .poster :global(*) { visibility: visible; }
   :global(html:not([data-print='record'])) .root .poster { position: absolute; top: 0; left: 0; right: 0; border: 0; padding: 0; font-size: 22px; background: none; }
-  .posterBig { font-size: 36px; }
+  .posterBig { font-size: 26px; }
   .posterFrame { font-size: 26px; }
   /* R7: the planning record, when "Print" on the last step asks for it. */
   :global(html[data-print='record']) .root .printRecord { display: block; visibility: visible; position: absolute; top: 0; left: 0; right: 0; }

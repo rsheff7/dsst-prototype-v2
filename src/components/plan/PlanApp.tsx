@@ -286,6 +286,23 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
       {Icon.book} {IM_TEXT[part]}
     </button>
   );
+  /** IM's full notes for an activity (task, response, misconceptions, supports), as in v1.2.0. */
+  const notesButton = (id: string, label = 'IM’s notes') => (
+    <button type="button" className={p.imBtn} onClick={() => setSheet(`act:${id}`)}>
+      {Icon.book} {label}
+    </button>
+  );
+  /** A routine IM lists, opening IM's routine notes where the catalog has it. */
+  const routineChip = (name: string) =>
+    findRoutine(name) ? (
+      <button key={name} type="button" className={cx(s.pill, s.pillAct, s.pillBtn)} onClick={() => setSheet(`rt:${name}`)}>
+        {routineTitle(name)} ⓘ
+      </button>
+    ) : (
+      <span key={name} className={cx(s.pill, s.pillAct)}>
+        {name}
+      </span>
+    );
   const beingUpdated = <p className={p.beingUpdated}>{BEING_UPDATED}</p>;
   const framesBox = (
     <div className={s.stack} style={{ gap: 4 }}>
@@ -372,15 +389,16 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
           {im.coolDown.title}
         </p>
       )}
-      <section className={s.stack}>
-        <span className={s.lab}>IM’s notes for each activity</span>
-        <div className={s.row}>
-          {im.activities.map((a) => (
-            <button key={a.id} type="button" className={cx(s.pill, s.pillBtn, a.id === cruxId && s.pillCrux)} onClick={() => setSheet(`act:${a.id}`)}>
-              {a.id} {a.title} ⓘ
-            </button>
-          ))}
-        </div>
+      <section className={cx(s.card, s.stack)}>
+        <span className={s.eyebrow}>IM’s notes for each activity</span>
+        <span className={cx(s.muted, s.small)}>Tap an activity for IM’s full notes: the task, the response, misconceptions and supports.</span>
+        {im.activities.map((a) => (
+          <div key={a.id} className={s.row}>
+            {notesButton(a.id, `${a.id} ${a.title}`)}
+            {a.id === cruxId && <span className={cx(s.pill, s.pillCrux)}>Crux</span>}
+            {a.routines.map(routineChip)}
+          </div>
+        ))}
         <details className={s.more}>
           <summary>IM’s lesson narrative</summary>
           <div className={s.stack}>
@@ -436,6 +454,21 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
         <span className={s.eyebrow}>Language Supports</span>
         {framesBox}
         <span className={cx(s.muted, s.small)}>Supports for other levels come in Step 4 and on the posted board.</span>
+      </section>
+      <section className={s.stack}>
+        <div className={s.row}>
+          <span className={cx(s.pill, s.pillCrux)}>
+            Crux · {crux.id} {crux.title}
+          </span>
+          {notesButton(cruxId)}
+        </div>
+        <details className={s.more}>
+          <summary>The crux task</summary>
+          <IMLines lines={crux.task} />
+        </details>
+        <span className={cx(s.muted, s.small)}>
+          From IM’s goal: <MathText>{plan.clo.imGoal}</MathText>
+        </span>
       </section>
       <SubmitReveal
         fields={[
@@ -835,17 +868,7 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
     return (
       <>
         {imButton('synth', id)}
-        {id === cruxId && (
-          <div className={s.row}>
-            {findRoutine(plan.crux.synthesis.routine) ? (
-              <button type="button" className={cx(s.pill, s.pillAct, s.pillBtn)} onClick={() => setSheet(`rt:${plan.crux.synthesis.routine}`)}>
-                {routineTitle(plan.crux.synthesis.routine)} ⓘ
-              </button>
-            ) : (
-              <span className={cx(s.pill, s.pillAct)}>{plan.crux.synthesis.routine}</span>
-            )}
-          </div>
-        )}
+        {id === cruxId && !actIm(id)!.routines.includes(plan.crux.synthesis.routine) && <div className={s.row}>{routineChip(plan.crux.synthesis.routine)}</div>}
         <WhyHow why={synth?.why && <MathText>{synth.why}</MathText>} how={synth?.runIt?.length ? <Lines xs={synth.runIt} /> : undefined} />
         {v?.stamp && (
           <p className={s.small} style={{ margin: 0 }}>
@@ -1016,6 +1039,10 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
             <h3>
               {card} {CARD_NAME[card]}
             </h3>
+            <div className={s.row}>
+              {notesButton(id)}
+              {a.routines.map(routineChip)}
+            </div>
           </div>
           {CARD_VIEW[card](id)}
         </article>
