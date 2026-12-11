@@ -234,3 +234,15 @@
 .beingUpdated { font-size: 14px; padding: 10px 12px; border-radius: 10px; background: var(--color-surface); border: 1px dashed var(--color-line); }
 .optionCard { display: grid; gap: 6px; padding: 12px; border: 1px solid var(--color-line); border-radius: 12px; background: var(--color-card); }
 .widaNote { font-size: 13px; color: inherit; opacity: 0.85; }
+/* Coaching evidence (record and cards) */
+.selfCheck { padding-top: 4px; }
+.flagBox { padding-top: 8px; border-top: 1px dashed var(--color-line); }
+.prSmall { font-size: 0.88em; color: #444; }
+.prWarn { color: #a3410f; }
+.prWarnLine { color: #7a3410; }
+.prFlag { color: #7a3410; font-weight: 600; }
+.prAgenda { border-left: 3px solid #a3410f; }
+.prNotes { margin-top: 6pt; min-height: 54pt; border: 1px solid #bbb; border-radius: 4pt; padding: 3pt 6pt; font-size: 8.5pt; color: #777; break-inside: avoid; }
+@media print {
+  .printRecord .prAgenda { break-after: page; }
+}

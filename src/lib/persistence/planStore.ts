@@ -139,6 +139,8 @@ export function normalize(raw: unknown, cruxId: string): PlanState | null {
     cells: rec<string>(r.cells),
     act,
     reveals: rec(r.reveals),
+    firstTry: rec<string>(r.firstTry),
+    coachFlags: rec<{ on: boolean; note: string }>(r.coachFlags),
     shown: rec<boolean>(r.shown),
     ticks: rec<boolean>(r.ticks),
     flags: rec<boolean>(r.flags),

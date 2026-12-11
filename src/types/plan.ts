@@ -85,6 +85,13 @@ export interface PlanState {
   ticks: Record<string, boolean>;
   flags: Record<string, boolean>;
   said: Record<string, boolean>;
+  /**
+   * The teacher's text at the moment they pressed Submit, by reveal key: the unaided first
+   * attempt, before Premo's version was seen. Coaches compare it with the final text.
+   */
+  firstTry: Record<string, string>;
+  /** Cards the teacher flagged for their coach, by card key ('clo', 'coolDown', '11.3:4B'…), with an optional question. */
+  coachFlags: Record<string, { on: boolean; note: string }>;
   /** Work saved by v1.2.0 that has no place in the new flow, kept so it still prints. */
   legacy?: { cruxSentence?: string; scripts?: Record<string, string> };
 }
@@ -119,6 +126,8 @@ export const freshPlan = (cruxId: string): PlanState => ({
   cells: {},
   act: {},
   reveals: {},
+  firstTry: {},
+  coachFlags: {},
   shown: {},
   ticks: {},
   flags: {},

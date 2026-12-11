@@ -56,6 +56,7 @@ export default function SubmitReveal({
   submitLabel = 'Submit',
   locked,
   lockedNote,
+  afterReveal,
 }: {
   /** Labeled text areas. Use `inputs` instead (or as well) for a table. */
   fields?: SRField[];
@@ -71,6 +72,8 @@ export default function SubmitReveal({
   /** 4C: a read stays locked until the one before it is submitted. */
   locked?: boolean;
   lockedNote?: string;
+  /** Shown under the reveal: the teacher's self-check. */
+  afterReveal?: ReactNode;
 }) {
   const [savedAt, setSavedAt] = useState<number | null>(null);
   const save = () => {
@@ -126,6 +129,7 @@ export default function SubmitReveal({
             </span>
             {reveal}
           </section>
+          {afterReveal}
         </>
       )}
     </div>
