@@ -20,9 +20,11 @@ interface LessonHeaderProps {
   activeTool: ToolId;
   compact: boolean;
   onSavePlan?: () => void;
+  /** Where the header's back link goes; the upload flow by default, Collab's unit page from Collab. */
+  back?: { href: string; label: string };
 }
 
-export default function LessonHeader({ lesson, activeTool, compact, onSavePlan }: LessonHeaderProps) {
+export default function LessonHeader({ lesson, activeTool, compact, onSavePlan, back = { href: '/upload', label: 'Upload a different lesson' } }: LessonHeaderProps) {
   const { meta } = lesson;
   const hasElsfInference = lesson.elsf_inference?.activities && lesson.elsf_inference.activities.length > 0;
 
@@ -56,10 +58,10 @@ if (compact) {
             </button>
           )}
           <Link
-            href="/"
+            href={back.href}
             className="text-[0.75rem] font-medium text-ink-muted hover:text-ink transition-colors shrink-0"
           >
-            Upload a different lesson
+            {back.label}
           </Link>
         </div>
       </div>

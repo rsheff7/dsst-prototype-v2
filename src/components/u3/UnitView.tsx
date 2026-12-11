@@ -19,12 +19,15 @@ export default function UnitView({
   href,
   go,
   foldLanguage = false,
+  opens = 'a prep for the night before',
 }: {
   lessons: string[];
   href: (code: string) => string;
   go: string;
   /** Show "How the language grows" as a closed accordion (the planning view). */
   foldLanguage?: boolean;
+  /** What each lesson link opens, for the line under the title. */
+  opens?: string;
 }) {
   const built = new Set(lessons);
   const builtTerms = lessons.map((c) => [c, UNIT.terminology[c]] as const).filter(([, t]) => t);
@@ -74,7 +77,7 @@ export default function UnitView({
         <span className={s.eyebrow}>Grade 6 · Unit 3 · IM 6–8 Math</span>
         <h1>{UNIT.title}</h1>
         <p className={s.muted}>
-          {lessons.length} of {Object.keys(UNIT.lessonTitles).length} lessons built so far. Each opens a prep for the night before.
+          {lessons.length} of {Object.keys(UNIT.lessonTitles).length} lessons built so far. Each opens {opens}.
         </p>
       </header>
 

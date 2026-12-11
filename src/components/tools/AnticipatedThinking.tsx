@@ -156,9 +156,11 @@ export default function AnticipatedThinking({ lesson }: Props) {
                       />
                     )}
                   </div>
-                  <span className="text-[11px] font-medium text-ink-faint shrink-0">
-                    {FREQUENCY_LABELS[pattern.frequency] ?? pattern.frequency}
-                  </span>
+                  {pattern.frequency && (
+                    <span className="text-[11px] font-medium text-ink-faint shrink-0">
+                      {FREQUENCY_LABELS[pattern.frequency] ?? pattern.frequency}
+                    </span>
+                  )}
                 </div>
 
                 <h3

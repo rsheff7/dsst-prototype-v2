@@ -1,0 +1,215 @@
+/**
+ * Premo Collaboration (Collab): the five tools, fed from the same authored Unit 3 content
+ * that Premo Prep v1.3.0 shows (docs/TOOLS-PLAN-ALIGNMENT.md §3.4). Like toPathway, this
+ * only reshapes: every line comes from the IM layer, the Premo layer, the plan file or the
+ * v1.3.0 file, picked the way PlanApp picks it. Where the tools have a field the authored
+ * content doesn't fill (language demand, how often a pattern appears), it is left out,
+ * never made up.
+ */
+import type {
+  Activity,
+  ActivityFunction,
+  AnticipatedThinkingActivity,
+  DecisionGuideActivity,
+  ELSFInferenceActivity,
+  LessonData,
+  MlrInferenceActivity,
+  MlrRef,
+  ThinkingPattern,
+  WristbandActivity,
+} from '@/lib/types';
+import type { MlrNumber } from '@/lib/mlrs';
+import type { U3Lesson } from './types';
+import type { PlanLesson } from './planTypes';
+import type { V13Lesson } from './v13Types';
+
+/** IM's \( … \) math as plain text, since the tools render strings (MathText's rules). */
+export function plainMath(text: string): string {
+  return text.replace(/\\\(([\s\S]*?)\\\)/g, (_, tex: string) =>
+    tex
+      .replace(/\\frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}/g, '$1/$2')
+      .replace(/\\frac\s*(\S)\s*(\S)/g, '$1/$2')
+      .replace(/\\boldcdot|\\cdot/g, '·')
+      .replace(/\\div/g, '÷')
+      .replace(/\\approx/g, '≈')
+      .replace(/\\times/g, '×')
+      .replace(/\\text\s*/g, '')
+      .replace(/\\%/g, '%')
+      .replace(/\\\$/g, '$')
+      .replace(/\\left|\\right/g, '')
+      .replace(/\\,|\\!|\\ /g, '')
+      .replace(/[{}]/g, ''),
+  );
+}
+const t = (x: string | null | undefined) => (x ? plainMath(x) : '');
+const ts = (xs: (string | null | undefined)[] | null | undefined) => (xs ?? []).filter(Boolean).map((x) => plainMath(x as string));
+
+/** "MLR1: Stronger and Clearer Each Time" → { number: 1, name }. */
+function mlrOf(routine: string): MlrRef | undefined {
+  const m = routine.match(/^MLR\s?(\d)\s*:\s*(.+)$/);
+  return m ? { number: Number(m[1]) as MlrNumber, name: m[2].trim() } : undefined;
+}
+
+const SLOT_FUNCTION: Record<string, string> = { 'warm-up': 'Warm-up', activity: 'Activity', optional: 'Optional activity', 'cool-down': 'Cool-down' };
+const groupingShort = (g?: string) => (g ? g.split(/[:.(]/)[0].trim() : '');
+const isLanguage = (s: string) => /^language\b/i.test(s.trim());
+
+export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | null): LessonData {
+  const { im, premo } = lesson;
+  const [grade, unit, num] = im.code.split('.');
+  const actPlan = (id: string) => plan.activities.find((a) => a.id === id);
+  const actV = (id: string) => v13?.activities[id];
+
+  // PlanApp's premoPairs: v1.3.0's pairs, else v1.2.0's lists where the counts match.
+  const pairs = (id: string): { error: string; bpq: string; response: string | null }[] => {
+    const v = actV(id);
+    if (v?.pairs.length) return v.pairs.map((p, i) => ({ ...p, response: v.responses[i] ?? null }));
+    const pa = actPlan(id);
+    if (!pa || pa.misconceptions.length !== pa.backPocket.length) return [];
+    return pa.misconceptions.map((e, i) => ({ error: e, bpq: pa.backPocket[i], response: null }));
+  };
+  const strategies = (id: string) => (actV(id)?.strategies.length ? actV(id)!.strategies : actPlan(id)?.strategies ?? []);
+
+  const activities: Activity[] = im.activities.map((a) => {
+    const v = actV(a.id);
+    const isCrux = a.id === premo.crux;
+    const mlr = a.routines.map(mlrOf).find(Boolean);
+    return {
+      id: a.id,
+      title: a.title,
+      function: (SLOT_FUNCTION[a.slot] ?? 'Activity') as ActivityFunction,
+      duration: `${a.minutes} min`,
+      grouping: groupingShort(actPlan(a.id)?.grouping),
+      language_demand: undefined as unknown as Activity['language_demand'],
+      function_summary: t(premo.watchFor[a.id]),
+      learning_target: t(v?.stamp),
+      synthesis_prompt: t(v?.synthesis?.prompts[0] ?? a.synthesis[0]),
+      is_crux: isCrux,
+      friction_points: pairs(a.id).map((p) => ({
+        description: t(p.error),
+        type: isLanguage(p.error) ? ('language-math' as const) : ('math' as const),
+        ...(isLanguage(p.error) && mlr ? { mlr } : {}),
+      })),
+      success_signals: ts(strategies(a.id)),
+      teacher_moves: pairs(a.id).map((p) => ({ text: t(p.bpq) })),
+      causal_link: null,
+      extension: a.extension ? ts(a.extension.task).join(' ') || null : null,
+    };
+  });
+  const totalMinutes = im.activities.reduce((n, a) => n + Number(a.minutes || 0), 0) + Number(v13?.coolDown.minutes ?? im.coolDown.minutes ?? 0);
+
+  const thinking: AnticipatedThinkingActivity[] = im.activities.map((a) => ({
+    activity_id: a.id,
+    patterns: [
+      ...pairs(a.id).map(
+        (p): ThinkingPattern => ({
+          label: t(p.error),
+          type: isLanguage(p.error) ? 'language-math' : 'misconception',
+          frequency: undefined as unknown as ThinkingPattern['frequency'],
+          description: '',
+          move: t(p.bpq),
+          is_mll_specific: isLanguage(p.error),
+        }),
+      ),
+      ...strategies(a.id).map(
+        (s): ThinkingPattern => ({
+          label: t(s),
+          type: 'on-track',
+          frequency: undefined as unknown as ThinkingPattern['frequency'],
+          description: '',
+          move: '',
+          is_mll_specific: false,
+        }),
+      ),
+    ],
+    sentence_frames: a.id === premo.crux ? ts(v13?.frames.length ? v13.frames : plan.crux.release.byBand.developing.supports ?? []).map((frame) => ({ frame })) : [],
+    questions_to_listen_for: [],
+  }));
+
+  const moves: DecisionGuideActivity[] = im.activities.map((a) => ({
+    activity_id: a.id,
+    scenarios: pairs(a.id).map((p) => ({
+      scenario_type: 'common-error' as const,
+      label: t(p.error),
+      interpretation: '',
+      is_mll: isLanguage(p.error),
+      flat_move: { move: t(p.response ?? p.bpq), say: p.response ? t(p.bpq) : null, nonverbal: null, avoid: '' },
+      proficiency_moves: null,
+      mll_framework_note: null,
+    })),
+  }));
+
+  const mlrs: MlrInferenceActivity[] = im.activities.map((a) => ({
+    activity_id: a.id,
+    lesson_outcome: t(actV(a.id)?.stamp),
+    mlrs: a.routines
+      .map(mlrOf)
+      .filter((m): m is MlrRef => !!m)
+      .map((m) => ({ number: m.number, name: m.name, why_here: '' })),
+  }));
+
+  // Language: the crux carries the authored by-level content; other activities have none.
+  const elsf: ELSFInferenceActivity[] = premo.cruxLanguage
+    ? [
+        {
+          activity_id: premo.crux,
+          learner_profile: (['emerging', 'developing', 'expanding'] as const)
+            .filter((b) => premo.cruxLanguage.byBand?.[b])
+            .map((b) => {
+              const x = premo.cruxLanguage.byBand[b] as { does?: string; reaching?: string };
+              return { band: b, discourse_does: t(x.does), discourse_reaching: t(x.reaching), sentence_does: '', sentence_reaching: '', word_does: '', word_reaching: '' };
+            }),
+          language_demands: { receptive: '', productive: '', interactive: '', everyday_to_academic_bridge: '', elsf_guidelines_applied: [] },
+          functional_language: { language_functions: [], example_phrases: ts(v13?.frames ?? []), l1_bridge: null, elsf_guidelines_applied: [] },
+        },
+      ]
+    : [];
+
+  const band = (b: 'emerging' | 'developing' | 'expanding') => {
+    const x = plan.crux.release.byBand[b];
+    return { text: ts([...(x.supports ?? [x.frame]), x.nonverbal ? `Without words: ${x.nonverbal}` : null]).join('\n') };
+  };
+
+  const wristband: WristbandActivity[] = im.activities.map((a) => ({
+    activity_id: a.id,
+    tiles: pairs(a.id).map((p) => ({
+      observation_short: t(p.error),
+      friction_type: isLanguage(p.error) ? ('language-math' as const) : ('math' as const),
+      move_short: t(p.bpq),
+      is_crux_moment: a.id === premo.crux,
+    })),
+    synthesis_short: t(actV(a.id)?.stamp),
+  }));
+
+  const synthesis = v13?.lessonSynthesis.length ? v13.lessonSynthesis : im.lessonSynthesis;
+
+  return {
+    meta: { grade, unit, lesson_number: num, lesson_title: im.title, total_time: `${totalMinutes} min` },
+    arc_statement: t(plan.story),
+    // The tools print "By the end of the lesson, students can …", so drop the goal's own subject.
+    destination: t(premo.goal).replace(/^Students (will )?/, ''),
+    key_vocabulary: [...im.vocabulary.productive, ...im.vocabulary.receptive].map((term) => ({ term, definition: '' })),
+    activities,
+    adaptation_guardrails: {
+      mathematical_purpose: t(premo.goal),
+      safe_to_change: premo.cuts.map((c) => t(`${c.activityId}: ${c.note}`)),
+      do_not_remove: premo.neverCut.map((text) => ({ text: t(text) })),
+      rigor_check: t(premo.rigorCheck),
+      by_proficiency: { emerging: band('emerging'), developing: band('developing'), expanding: band('expanding') },
+    },
+    anticipated_thinking: { orientation: t(premo.cruxWhy), activities: thinking },
+    decision_guide: { activities: moves },
+    elsf_inference: { activities: elsf },
+    mlr_inference: { activities: mlrs },
+    lesson_synthesis: { prompt: ts(synthesis).join(' '), builds_on: [] },
+    wristband: {
+      arc_one_line: t(plan.story),
+      preflight: ts(premo.beforeClass),
+      top_signals: [],
+      top_frictions: pairs(premo.crux).map((p) => t(p.error)),
+      activities: wristband,
+      mlr_legend: [],
+      lesson_synthesis_short: '',
+    },
+  };
+}

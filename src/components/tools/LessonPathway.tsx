@@ -110,7 +110,8 @@ function ActivityCard({
           selectedWidaLevel,
         )
       : null;
-  const demand = DEMAND_STYLES[activity.language_demand];
+  // Authored lessons (Collab) don't rate language demand; show the badge without a rating.
+  const demand = DEMAND_STYLES[activity.language_demand] ?? { bg: 'var(--color-demand-medium-bg)', text: 'var(--color-demand-medium-text)', label: 'Unrated' };
   const langFrictions = activity.friction_points.filter(
     (fp) => fp.type === 'language' || fp.type === 'language-math',
   );

@@ -1,0 +1,41 @@
+'use client';
+
+import { useEffect, useMemo, useState } from 'react';
+import Link from 'next/link';
+import { useParams } from 'next/navigation';
+import { getLesson } from '@/lib/u3/content';
+import { getPlan } from '@/lib/u3/planContent';
+import { getV13 } from '@/lib/u3/v13Content';
+import { u3ToCollab } from '@/lib/u3/toCollab';
+import { useLesson } from '@/lib/lessonContext';
+import CollabTools from '@/components/collab/CollabTools';
+
+// One Unit 3 lesson in Premo Collaboration: the five tools, from the authored content Prep shows.
+export default function CollabLessonPage() {
+  const { code } = useParams<{ code: string }>();
+  // The content lookups build new objects each call, so key the adapter on the code alone.
+  const data = useMemo(() => {
+    const lesson = getLesson(code);
+    const plan = getPlan(code);
+    return lesson && plan ? u3ToCollab(lesson, plan, getV13(code)) : null;
+  }, [code]);
+  const { setLesson } = useLesson();
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+  // Some tools read the shared lesson context; keep it on this lesson.
+  useEffect(() => {
+    if (data) setLesson(data);
+  }, [data, setLesson]);
+
+  if (!mounted) return null;
+  if (!data)
+    return (
+      <main style={{ maxWidth: 560, margin: '0 auto', padding: 24 }}>
+        <p>Lesson {code} isn’t ready in Collab yet.</p>
+        <p>
+          <Link href="/">All lessons</Link>
+        </p>
+      </main>
+    );
+  return <CollabTools lesson={data} back={{ href: '/', label: 'All lessons' }} prepHref={`/plan/${code}`} />;
+}
