@@ -4,7 +4,23 @@
  * moment or pattern adds what it means, what to say and what to avoid. Moments and patterns
  * that match nothing in Prep are listed under `more`, so none is dropped without a decision.
  */
+import m1 from '../../../content/u3/collab/6.3.1.json';
+import m2 from '../../../content/u3/collab/6.3.2.json';
+import m3 from '../../../content/u3/collab/6.3.3.json';
+import m4 from '../../../content/u3/collab/6.3.4.json';
 import m5 from '../../../content/u3/collab/6.3.5.json';
+import m6 from '../../../content/u3/collab/6.3.6.json';
+import m7 from '../../../content/u3/collab/6.3.7.json';
+import m8 from '../../../content/u3/collab/6.3.8.json';
+import m9 from '../../../content/u3/collab/6.3.9.json';
+import m10 from '../../../content/u3/collab/6.3.10.json';
+import m11 from '../../../content/u3/collab/6.3.11.json';
+import m12 from '../../../content/u3/collab/6.3.12.json';
+import m13 from '../../../content/u3/collab/6.3.13.json';
+import m14 from '../../../content/u3/collab/6.3.14.json';
+import m15 from '../../../content/u3/collab/6.3.15.json';
+import m16 from '../../../content/u3/collab/6.3.16.json';
+import m17 from '../../../content/u3/collab/6.3.17.json';
 
 export interface CollabMatchActivity {
   /** Prep's 4B misconception (v13 pair index) → Premo moment id and pattern index (into premo.patterns). */
@@ -24,7 +40,23 @@ export interface CollabMatch {
 }
 
 const MATCHES: Record<string, CollabMatch> = {
+  '6.3.1': m1 as unknown as CollabMatch,
+  '6.3.2': m2 as unknown as CollabMatch,
+  '6.3.3': m3 as unknown as CollabMatch,
+  '6.3.4': m4 as unknown as CollabMatch,
   '6.3.5': m5 as unknown as CollabMatch,
+  '6.3.6': m6 as unknown as CollabMatch,
+  '6.3.7': m7 as unknown as CollabMatch,
+  '6.3.8': m8 as unknown as CollabMatch,
+  '6.3.9': m9 as unknown as CollabMatch,
+  '6.3.10': m10 as unknown as CollabMatch,
+  '6.3.11': m11 as unknown as CollabMatch,
+  '6.3.12': m12 as unknown as CollabMatch,
+  '6.3.13': m13 as unknown as CollabMatch,
+  '6.3.14': m14 as unknown as CollabMatch,
+  '6.3.15': m15 as unknown as CollabMatch,
+  '6.3.16': m16 as unknown as CollabMatch,
+  '6.3.17': m17 as unknown as CollabMatch,
 };
 
 export const getCollabMatch = (code: string): CollabMatch | null => MATCHES[code] ?? null;
