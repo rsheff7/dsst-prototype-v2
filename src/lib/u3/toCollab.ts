@@ -29,6 +29,8 @@ import type { DecisionScenario, ScenarioType, TeacherMove } from '@/lib/types';
 export function plainMath(text: string): string {
   return text.replace(/\\\(([\s\S]*?)\\\)/g, (_, tex: string) =>
     tex
+      // A whole number before a fraction is a mixed number: 1\frac{1}{2} → "1 1/2", not "11/2".
+      .replace(/(\d)\s*\\frac/g, '$1 \\frac')
       .replace(/\\frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}/g, '$1/$2')
       .replace(/\\frac\s*(\S)\s*(\S)/g, '$1/$2')
       .replace(/\\boldcdot|\\cdot/g, '·')
@@ -286,6 +288,11 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
     elsf_inference: { activities: elsf },
     mlr_inference: { activities: mlrs },
     lesson_synthesis: { prompt: ts(synthesis).join(' '), builds_on: [] },
+    language_notes: im.activities.map((a) => ({
+      activity_id: a.id,
+      barriers: ts(actPlan(a.id)?.barriers ?? []),
+      im: a.ell.map((e) => ({ routine: e.routine || null, ...(mlrOf(e.routine ?? '') ? { mlr: mlrOf(e.routine) } : {}), text: t(e.text) })),
+    })),
     level_supports: {
       activity_id: premo.crux,
       bands: { emerging: levelBand('emerging'), developing: levelBand('developing'), expanding: levelBand('expanding') },

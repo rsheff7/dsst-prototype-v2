@@ -18,6 +18,7 @@
 import { DecisionScenario, LessonData } from '@/lib/types';
 import { useLesson } from '@/lib/lessonContext';
 import { kluFromElsf, resolve, bandForLevel } from '@/lib/eld';
+import type { WidaLevel } from '@/lib/eld';
 
 interface Props {
   /** The activity id to differentiate. Used to look up ELSF inference. */
@@ -41,8 +42,22 @@ const WIDA_BG = 'var(--color-developing-bg)';
 const WIDA_BORDER = 'var(--color-developing-border)';
 const WIDA_INK = 'var(--color-developing-text)';
 
-export default function EldProficiencyView({ activityId, lesson, compact = false, scenario }: Props) {
-  const { selectedWidaLevel, setSelectedWidaLevel } = useLesson();
+/** One block per level picked in the header (or the "pick a level" prompt when none is). */
+export default function EldProficiencyView(props: Props) {
+  const { selectedWidaLevels } = useLesson();
+  if (selectedWidaLevels.length <= 1) return <EldProficiencyOne {...props} level={selectedWidaLevels[0] ?? null} />;
+  return (
+    <div className="space-y-3">
+      {selectedWidaLevels.map((level) => (
+        <EldProficiencyOne key={level} {...props} level={level} />
+      ))}
+    </div>
+  );
+}
+
+function EldProficiencyOne({ activityId, lesson, compact = false, scenario, level }: Props & { level: WidaLevel | null }) {
+  const { setSelectedWidaLevel } = useLesson();
+  const selectedWidaLevel = level;
   const elsfActivity = lesson.elsf_inference?.activities.find(
     (a) => a.activity_id === activityId,
   );

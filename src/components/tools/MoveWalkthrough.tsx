@@ -187,8 +187,17 @@ function ScenarioCard({
 }) {
   const meta = metaFor(scenario.scenario_type);
   return (
-    <button
+    // A div, not a button: the card holds an MLR chip, which is a button itself.
+    <div
+      role="button"
+      tabIndex={0}
       onClick={onOpen}
+      onKeyDown={(e) => {
+        if (e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ')) {
+          e.preventDefault();
+          onOpen();
+        }
+      }}
       className="w-full text-left rounded-xl border bg-card hover:bg-surface-accent transition-colors cursor-pointer focus-visible:outline-none px-5 py-4 group"
       style={{ borderColor: 'var(--color-line)' }}
     >
@@ -232,12 +241,12 @@ function ScenarioCard({
         {scenario.label}
       </p>
       <p className="mt-2 text-[0.75rem] text-ink-faint">Open →</p>
-    </button>
+    </div>
   );
 }
 
 export default function MoveWalkthrough({ lesson }: Props) {
-  const { selectedWidaLevel } = useLesson();
+  const { selectedWidaLevels } = useLesson();
   // Flatten scenarios with activity context
   const scenarios = useMemo<FlatScenario[]>(() => {
     const flat: FlatScenario[] = [];
@@ -767,17 +776,18 @@ export default function MoveWalkthrough({ lesson }: Props) {
         {lesson.level_supports && current.proficiency_moves && (
           <div className="mt-5 space-y-3">
             <p className="text-[10px] font-semibold uppercase tracking-[0.12em]" style={{ color: MLL_ACCENT }}>
-              {selectedWidaLevel ? `For a student at Level ${selectedWidaLevel}` : 'By level'}
+              {selectedWidaLevels.length ? `For students at Level${selectedWidaLevels.length > 1 ? 's' : ''} ${selectedWidaLevels.length > 1 ? `${selectedWidaLevels.slice(0, -1).join(', ')} and ${selectedWidaLevels[selectedWidaLevels.length - 1]}` : selectedWidaLevels[0]}` : 'By level'}
             </p>
             {(['emerging', 'developing', 'expanding'] as const)
-              .filter((b) => !selectedWidaLevel || b === bandForLevel(selectedWidaLevel))
+              .filter((b) => !selectedWidaLevels.length || selectedWidaLevels.some((l) => bandForLevel(l) === b))
               .map((b) => (
                 <div key={b}>
-                  {!selectedWidaLevel && (
-                    <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-1.5">
-                      {b === 'emerging' ? 'Levels 1–2' : b === 'developing' ? 'Levels 3–4' : 'Levels 5–6'}
-                    </p>
-                  )}
+                  <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-1.5">
+                    {(() => {
+                      const ls = selectedWidaLevels.filter((l) => bandForLevel(l) === b);
+                      return ls.length ? `Level${ls.length > 1 ? 's' : ''} ${ls.join(' and ')}` : b === 'emerging' ? 'Levels 1–2' : b === 'developing' ? 'Levels 3–4' : 'Levels 5–6';
+                    })()}
+                  </p>
                   <MoveCard move={current.proficiency_moves![b]} />
                 </div>
               ))}
@@ -790,7 +800,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
             <p className="text-[10px] font-semibold uppercase tracking-[0.12em] mb-3" style={{ color: MLL_ACCENT }}>
               Language supports by level
             </p>
-            <LevelSupports data={lesson.level_supports} level={selectedWidaLevel} compact />
+            <LevelSupports data={lesson.level_supports} levels={selectedWidaLevels} compact />
           </div>
         )}
 

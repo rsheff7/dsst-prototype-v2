@@ -11,24 +11,26 @@ const HOME = { lower: HOME_FIRST, higher: HOME_FALLBACK } as const;
 
 /**
  * The crux's language supports by level, as Premo Prep shows them (PlanApp's supportsByLevel):
- * the same content and the same level-tier rule, for the WIDA level picked in the header.
- * With no level picked, all three bands show.
+ * the same content and the same level-tier rule, for the WIDA levels picked in the header.
+ * With none picked, all three bands show.
  */
-export default function LevelSupports({ data, level, compact = false }: { data: LevelSupportsData; level: WidaLevel | null; compact?: boolean }) {
-  const bands = level ? BANDS.filter((b) => b === bandForLevel(level)) : [...BANDS];
-  const tier = level ? tierOf(level) : null;
+export default function LevelSupports({ data, levels, compact = false }: { data: LevelSupportsData; levels: WidaLevel[]; compact?: boolean }) {
+  // PlanApp's supportsByLevel: the bands the picked levels fall in; a band's tier comes from its lowest picked level.
+  const bands = levels.length ? BANDS.filter((b) => levels.some((l) => bandForLevel(l) === b)) : [...BANDS];
   return (
     <div className="space-y-3">
-      {!level && (
-        <p className="text-[0.8rem] text-ink-muted">Select a WIDA level in the header to see the supports for that level. All levels show until you do.</p>
+      {!levels.length && (
+        <p className="text-[0.8rem] text-ink-muted">Select WIDA levels in the header to see the supports for your students. All levels show until you do.</p>
       )}
-      <div className={compact ? 'space-y-3' : 'grid gap-3 md:grid-cols-3'}>
+      <div className={compact || bands.length === 1 ? 'space-y-3' : bands.length === 2 ? 'grid gap-3 md:grid-cols-2' : 'grid gap-3 md:grid-cols-3'}>
         {bands.map((b) => {
           const x = data.bands[b];
+          const ls = levels.filter((l) => bandForLevel(l) === b);
+          const tier = ls.length ? tierOf(Math.min(...ls) as WidaLevel) : null;
           const sup = x.supports?.length ? x.supports : x.frame ? [x.frame] : [];
           return (
             <div key={b} className="rounded-xl border border-line bg-card px-4 py-3 space-y-2">
-              <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-adapt">{level ? `Level ${levelName(level)}` : BAND_LEVELS[b]}</p>
+              <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-adapt">{ls.length === 1 ? `Level ${levelName(ls[0])}` : ls.length ? `Levels ${ls.slice(0, -1).join(', ')} and ${ls[ls.length - 1]}` : BAND_LEVELS[b]}</p>
               {tier && <p className="text-[0.75rem] text-ink-muted">{TIER_WORDS[tier].frame}:</p>}
               {sup.map((f, i) => (
                 <p key={i} className="rounded-md bg-surface px-3 py-2 text-[0.85rem] text-ink leading-snug">

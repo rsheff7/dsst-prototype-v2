@@ -1,6 +1,6 @@
 'use client';
 
-import { createContext, useContext, useState, ReactNode } from 'react';
+import { createContext, useCallback, useContext, useState, ReactNode } from 'react';
 import { LessonData } from './types';
 import type { WidaLevel } from './eld';
 
@@ -14,16 +14,31 @@ interface LessonContextValue {
    */
   selectedWidaLevel: WidaLevel | null;
   setSelectedWidaLevel: (level: WidaLevel | null) => void;
+  /**
+   * Every level picked, lowest first (a class usually has several). selectedWidaLevel is the
+   * lowest of them, for views that show one level at a time.
+   */
+  selectedWidaLevels: WidaLevel[];
+  toggleWidaLevel: (level: WidaLevel) => void;
+  clearWidaLevels: () => void;
 }
 
 const LessonContext = createContext<LessonContextValue | null>(null);
 
 export function LessonProvider({ children }: { children: ReactNode }) {
   const [lesson, setLesson] = useState<LessonData | null>(null);
-  const [selectedWidaLevel, setSelectedWidaLevel] = useState<WidaLevel | null>(null);
+  const [selectedWidaLevels, setLevels] = useState<WidaLevel[]>([]);
+  const selectedWidaLevel = selectedWidaLevels.length ? selectedWidaLevels[0] : null;
+  const setSelectedWidaLevel = useCallback((level: WidaLevel | null) => setLevels(level === null ? [] : [level]), []);
+  const toggleWidaLevel = useCallback(
+    (level: WidaLevel) =>
+      setLevels((ls) => (ls.includes(level) ? ls.filter((l) => l !== level) : [...ls, level].sort((a, b) => a - b))),
+    [],
+  );
+  const clearWidaLevels = useCallback(() => setLevels([]), []);
   return (
     <LessonContext.Provider
-      value={{ lesson, setLesson, selectedWidaLevel, setSelectedWidaLevel }}
+      value={{ lesson, setLesson, selectedWidaLevel, setSelectedWidaLevel, selectedWidaLevels, toggleWidaLevel, clearWidaLevels }}
     >
       {children}
     </LessonContext.Provider>

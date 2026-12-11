@@ -94,7 +94,7 @@ function ActivityCard({
 }) {
   const [open, setOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
-  const { selectedWidaLevel } = useLesson();
+  const { selectedWidaLevels } = useLesson();
 
   // ELD Convergence — resolve the embedded move for the educator-selected
   // WIDA level. The KLU is DERIVED from ELSF's existing language_functions
@@ -104,15 +104,14 @@ function ActivityCard({
   const elsfActivity = lesson.elsf_inference?.activities.find(
     (a) => a.activity_id === activity.id,
   );
-  const eldResolved =
-    // Authored lessons carry their own by-level supports; the generic lens move isn't shown for them.
-    selectedWidaLevel !== null && elsfActivity && !lesson.level_supports
-      ? resolve(
-          kluFromElsf(elsfActivity.functional_language.language_functions),
-          selectedWidaLevel,
-        )
-      : null;
+  // One embedded move per level picked in the header (generated lessons only).
+  const eldMoves =
+    elsfActivity && !lesson.level_supports
+      ? selectedWidaLevels.map((level) => resolve(kluFromElsf(elsfActivity.functional_language.language_functions), level))
+      : [];
+  const eldResolved = eldMoves[0] ?? null;
   // Authored lessons (Collab) don't rate language demand; show the badge without a rating.
+  const langNotes = lesson.language_notes?.find((n) => n.activity_id === activity.id);
   const demand = DEMAND_STYLES[activity.language_demand] ?? { bg: 'var(--color-demand-medium-bg)', text: 'var(--color-demand-medium-text)', label: 'Unrated' };
   const langFrictions = activity.friction_points.filter(
     (fp) => fp.type === 'language' || fp.type === 'language-math',
@@ -284,15 +283,47 @@ function ActivityCard({
                 </div>
               </div>
             )}
+            {/* Authored lessons (Collab): Premo's language barriers and IM's supports for English learners. */}
+            {keyIdea === undefined && langNotes && langNotes.barriers.length > 0 && (
+              <div className="border-t border-line-subtle px-5 py-4">
+                <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2.5">
+                  Where language may get in the way · Premo’s notes
+                </p>
+                <ul className="space-y-1.5">
+                  {langNotes.barriers.map((b, i) => (
+                    <li key={i} className="flex items-start gap-2.5 text-[0.825rem] text-ink-muted leading-relaxed">
+                      <span className="mt-[3px] shrink-0 text-adapt text-[12px]">▲</span>
+                      <span>{b}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            {keyIdea === undefined && langNotes && langNotes.im.length > 0 && (
+              <div className="border-t border-line-subtle px-5 py-4">
+                <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2.5">
+                  Supports for English learners · IM
+                </p>
+                <div className="space-y-3">
+                  {langNotes.im.map((x, i) => (
+                    <div key={i} className="space-y-1.5">
+                      {x.mlr && <MlrChip mlr={x.mlr} />}
+                      <p className="text-[0.825rem] text-ink-muted leading-relaxed">{x.text}</p>
+                    </div>
+                  ))}
+                </div>
+                <p className="mt-2 text-[10px] text-ink-faint">IM 6–8 Math, CC BY 4.0, as IM wrote it.</p>
+              </div>
+            )}
             {/* The teacher view (planning app) leaves this out: its supports come in Step 4. */}
             {keyIdea === undefined && (
               <div className="border-t border-line-subtle px-5 py-4">
                 <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2.5">
-                  Differentiation for this learner
+                  {lesson.level_supports ? 'Supports by level' : 'Differentiation for this learner'}
                 </p>
                 {lesson.level_supports ? (
                   activity.id === lesson.level_supports.activity_id ? (
-                    <LevelSupports data={lesson.level_supports} level={selectedWidaLevel} compact />
+                    <LevelSupports data={lesson.level_supports} levels={selectedWidaLevels} compact />
                   ) : (
                     <p className="text-[0.825rem] text-ink-muted">
                       Premo Prep gives supports by level for the crux, Activity {lesson.level_supports.activity_id}. Open it to see them.
@@ -409,8 +440,8 @@ function ActivityCard({
                       </div>
                     </li>
                   ))}
-                  {eldResolved && (
-                    <li className="flex items-start gap-2.5">
+                  {eldMoves.map((eldResolved) => (
+                    <li key={eldResolved.surfaceAnchor.level} className="flex items-start gap-2.5">
                       <span
                         className="mt-[0.4rem] h-1.5 w-1.5 shrink-0 rounded-full"
                         style={{ backgroundColor: 'var(--color-thinking)' }}
@@ -431,7 +462,7 @@ function ActivityCard({
                         </div>
                       </div>
                     </li>
-                  )}
+                  ))}
                 </ul>
               </div>
             )}

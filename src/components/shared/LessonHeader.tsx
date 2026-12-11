@@ -77,20 +77,20 @@ if (compact) {
 }
 
 function WidaLevelSelector() {
-  const { selectedWidaLevel, setSelectedWidaLevel } = useLesson();
+  const { selectedWidaLevels, toggleWidaLevel, clearWidaLevels } = useLesson();
   return (
     <div className="mt-3 flex items-center gap-2 flex-wrap">
       <p className="text-[10px] font-semibold uppercase tracking-[0.08em] text-ink-faint shrink-0">
-        Show moves for a learner at
+        Show moves for learners at (pick any)
       </p>
       <div className="inline-flex rounded-full border" style={{ borderColor: 'var(--color-line)' }}>
         {WIDA_LEVELS.map((level: WidaLevel) => {
-          const isActive = selectedWidaLevel === level;
+          const isActive = selectedWidaLevels.includes(level);
           return (
             <button
               key={level}
               type="button"
-              onClick={() => setSelectedWidaLevel(isActive ? null : level)}
+              onClick={() => toggleWidaLevel(level)}
               className="px-2.5 py-1 text-[10px] font-semibold cursor-pointer transition-colors focus-visible:outline-none first:rounded-l-full last:rounded-r-full"
               style={
                 isActive
@@ -105,10 +105,10 @@ function WidaLevelSelector() {
           );
         })}
       </div>
-      {selectedWidaLevel !== null && (
+      {selectedWidaLevels.length > 0 && (
         <button
           type="button"
-          onClick={() => setSelectedWidaLevel(null)}
+          onClick={clearWidaLevels}
           className="text-[10px] text-ink-faint hover:text-ink-muted cursor-pointer underline-offset-2 hover:underline"
         >
           clear

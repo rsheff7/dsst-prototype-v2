@@ -330,6 +330,15 @@ export interface LevelSupports {
   bands: Record<'emerging' | 'developing' | 'expanding', LevelSupportBand>;
 }
 
+/** Authored lessons only (Collab, Unit 3): what sits behind each activity's Language Support button. */
+export interface ActivityLanguageNotes {
+  activity_id: string;
+  /** Premo Prep's language barriers for the activity (plan file, shown in Prep's step 4). */
+  barriers: string[];
+  /** IM's Supports for English Language Learners, word for word. */
+  im: { routine: string | null; mlr?: MlrRef; text: string }[];
+}
+
 export interface LessonData {
   meta: LessonMeta;
   arc_statement: string;
@@ -346,6 +355,7 @@ export interface LessonData {
   provenance?: LessonProvenance;
   selection?: LessonSelection;
   level_supports?: LevelSupports;
+  language_notes?: ActivityLanguageNotes[];
 }
 
 export type ToolId = 'quickread' | 'pathway' | 'adapt' | 'thinking' | 'moves';

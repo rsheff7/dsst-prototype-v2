@@ -11,7 +11,7 @@ interface Props {
 }
 
 export default function AdaptationGuardrails({ lesson }: Props) {
-  const { selectedWidaLevel } = useLesson();
+  const { selectedWidaLevels } = useLesson();
   const crux = lesson.level_supports ? lesson.activities.find((a) => a.id === lesson.level_supports!.activity_id) : null;
   const g = lesson.adaptation_guardrails;
 
@@ -91,7 +91,7 @@ export default function AdaptationGuardrails({ lesson }: Props) {
           <p className="text-[10px] font-semibold uppercase tracking-[0.1em]" style={{ color: 'var(--color-developing-text)' }}>
             Language supports by level{crux ? ` · ${crux.id} ${crux.title}` : ''}
           </p>
-          <LevelSupports data={lesson.level_supports} level={selectedWidaLevel} />
+          <LevelSupports data={lesson.level_supports} levels={selectedWidaLevels} />
         </div>
       ) : (
         <div
