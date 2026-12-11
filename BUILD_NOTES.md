@@ -97,6 +97,14 @@ No lesson hit the fallback path. The gate is strict on the frame (75% of its fix
 - IM facts not checkable from our files (image-only): 6.3.2 cool-down (who has which unit), 9.2 card E, 17.2 north wall (76 sq ft).
 - 2.1's sentence uses the 2.5 cm edge that IM gives only after sharing; 10.1 says "1% of a dollar" before percentages are taught.
 
+## Planning record (Step 6), Dec 10
+
+- Follows Josh's Dec 4 ask (Jignasha's notes): teachers' submitted and revised responses, the criteria, and Premo's guidance, in a printable document. The app calls it the planning record; "intellectual prep" appears nowhere a teacher sees it (Robert, Dec 10).
+- Sections: 1 end goal (key ideas by activity, cool-down), 2 CLO (language demands, frames), 3 cool-down, 4 each planned activity's cards 4A–4F, 5 lesson synthesis, then "Questions for my coach". Each card: criteria, Mine, Premo's. Every card prints even when empty ("Not written yet").
+- New saved fields: `firstTry` (text at Submit, printed struck through when revised) and `coachFlags` (questions for the coach).
+- Step 6 screen: one line of intro, Share / Copy / Print / Download, "Include Premo's versions" (kept, on by default), Preview of the full document, then three dropdowns (posted objective, coach look-fors, before class) in the section-header style, each opening onto its card. All closed by default.
+- Print check (PDF, Chrome's engine): fixed beige page background, a section title stranded at a page foot, and 4F showing no Premo response when the teacher's own 4B errors came first. Pages: 6.3.8 4 (2 without Premo), 6.3.11 6 (4 without Premo). Safari and paper not checked.
+
 ## Not built or changed in v1.3.0
 
 - Old Rehearse cards removed from the flow (their content is still in `content/u3/plan/*.json`, unused): "Do the math" cards (→ 4A, 4B), Three Reads rounds (→ 4C), send-to-work (→ 4D, with its script), activity synthesis (→ 4E), student-moment cards (→ 4F Option 2, via the new pairs and responses), by-level language cards (their supports now show in 4D and the in-class card), "Choose who shares first" decision cards (not carried over), and the R3 "Predict first" gate (→ 4A and 4B). "Mark as hard" flags are gone with the deck.
