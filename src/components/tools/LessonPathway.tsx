@@ -8,6 +8,7 @@ import { useLesson } from '@/lib/lessonContext';
 import { kluFromElsf, resolve } from '@/lib/eld';
 import EldProficiencyView from '@/components/shared/EldProficiencyView';
 import LevelSupports from '@/components/collab/LevelSupports';
+import { ImButton } from '@/components/collab/ImNotes';
 
 const ACCENT = 'var(--color-pathway)';
 const SYNTH_ACCENT = 'var(--color-synth-accent)';
@@ -312,7 +313,10 @@ function ActivityCard({
                     </div>
                   ))}
                 </div>
-                <p className="mt-2 text-[10px] text-ink-faint">IM 6–8 Math, CC BY 4.0, as IM wrote it.</p>
+                <div className="mt-3 flex items-center justify-between gap-3 flex-wrap">
+                  <ImButton target={{ activity: activity.id, section: 'supports' }} label="Read it in IM’s notes" />
+                  <p className="text-[10px] text-ink-faint">IM 6–8 Math, CC BY 4.0, as IM wrote it.</p>
+                </div>
               </div>
             )}
             {/* The teacher view (planning app) leaves this out: its supports come in Step 4. */}
@@ -342,6 +346,14 @@ function ActivityCard({
           style={{ gridTemplateRows: open ? '1fr' : '0fr' }}
         >
           <div className="overflow-hidden">
+            {/* Collab, Unit 3: IM's own notes for this activity, as Prep offers them. */}
+            {keyIdea === undefined && lesson.language_notes && (
+              <div className="border-t border-line-subtle px-5 py-3 flex flex-wrap gap-2">
+                <ImButton target={{ activity: activity.id, section: 'purpose' }} label="IM’s notes" />
+                <ImButton target={{ activity: activity.id, section: 'launch' }} label="IM launch" />
+                <ImButton target={{ activity: activity.id, section: 'synthesis' }} label="IM activity synthesis" />
+              </div>
+            )}
             {activity.learning_target && (
               <div
                 className="border-t border-line-subtle px-5 py-4"

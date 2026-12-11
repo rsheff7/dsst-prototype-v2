@@ -11,6 +11,7 @@ import AdaptationGuardrails from '@/components/tools/AdaptationGuardrails';
 import AnticipatedThinking from '@/components/tools/AnticipatedThinking';
 import MoveWalkthrough from '@/components/tools/MoveWalkthrough';
 import QuickRead from '@/components/tools/QuickRead';
+import { ImButton } from '@/components/collab/ImNotes';
 
 /** The five tools for one lesson: from an uploaded PDF (/lesson) or Unit 3's authored content (/collab/<code>). */
 export default function CollabTools({
@@ -30,7 +31,7 @@ export default function CollabTools({
       {/* Desktop: fixed top bar with header + nav */}
       <div className="hidden md:block fixed top-0 left-0 right-0 z-40 bg-card border-b border-line">
         <div className="mx-auto max-w-3xl px-6">
-          <LessonHeader lesson={lesson} activeTool={activeTool} compact={false} onSavePlan={onSavePlan} back={back} />
+          <LessonHeader lesson={lesson} activeTool={activeTool} compact={false} onSavePlan={onSavePlan} back={back} actions={<ImButton target={{ lesson: true }} label="IM’s lesson" />} />
           <ToolNav activeTool={activeTool} onSelect={setActiveTool} />
         </div>
       </div>

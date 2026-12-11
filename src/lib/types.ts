@@ -141,6 +141,8 @@ export interface DecisionScenario {
   proficiency_divergence_note?: string | null;
   /** Authored lessons: in the Premo layer but not in Premo Prep ("More to watch for"). */
   more?: boolean;
+  /** Authored lessons: the section of IM's notes for this activity that this scenario rests on. */
+  im_section?: 'purpose' | 'launch' | 'task' | 'response' | 'misconceptions' | 'synthesis' | 'supports';
 }
 
 export interface DecisionGuideActivity {

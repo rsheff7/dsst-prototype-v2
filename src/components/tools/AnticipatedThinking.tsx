@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { LessonData, ThinkingPattern, MlrRef } from '@/lib/types';
 import ToolInfo from '@/components/shared/ToolInfo';
+import { ImButton } from '@/components/collab/ImNotes';
 import MlrChip from '@/components/shared/MlrChip';
 import { activitySlot } from '@/lib/activityLabel';
 
@@ -114,6 +115,15 @@ export default function AnticipatedThinking({ lesson }: Props) {
               </button>
             );
           })}
+        </div>
+      )}
+
+      {/* Collab, Unit 3: what IM expects students to do and get wrong in this activity. */}
+      {lesson.language_notes && (
+        <div className="mb-4 flex flex-wrap items-center gap-2">
+          <span className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint">Compare with IM</span>
+          <ImButton target={{ activity: activeActivityId, section: 'response' }} label="IM student response" />
+          <ImButton target={{ activity: activeActivityId, section: 'misconceptions' }} label="IM misconceptions" />
         </div>
       )}
 

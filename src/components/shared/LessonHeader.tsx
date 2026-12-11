@@ -1,5 +1,7 @@
 'use client';
 
+import type { ReactNode } from 'react';
+
 import Link from 'next/link';
 import ExportIcon from '@/components/icons/ExportIcon';
 import ImportIcon from '@/components/icons/ImportIcon';
@@ -22,9 +24,11 @@ interface LessonHeaderProps {
   onSavePlan?: () => void;
   /** Where the header's back link goes; the upload flow by default, Collab's unit page from Collab. */
   back?: { href: string; label: string };
+  /** Extra buttons beside the back link (Collab: IM's lesson). */
+  actions?: ReactNode;
 }
 
-export default function LessonHeader({ lesson, activeTool, compact, onSavePlan, back = { href: '/upload', label: 'Upload a different lesson' } }: LessonHeaderProps) {
+export default function LessonHeader({ lesson, activeTool, compact, onSavePlan, back = { href: '/upload', label: 'Upload a different lesson' }, actions }: LessonHeaderProps) {
   const { meta } = lesson;
   const hasElsfInference = lesson.elsf_inference?.activities && lesson.elsf_inference.activities.length > 0;
 
@@ -57,6 +61,7 @@ if (compact) {
               Export to file
             </button>
           )}
+          {actions}
           <Link
             href={back.href}
             className="text-[0.75rem] font-medium text-ink-muted hover:text-ink transition-colors shrink-0"

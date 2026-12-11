@@ -4,6 +4,7 @@ import { LessonData } from '@/lib/types';
 import ToolInfo from '@/components/shared/ToolInfo';
 import MlrChip from '@/components/shared/MlrChip';
 import LevelSupports from '@/components/collab/LevelSupports';
+import { ImButton } from '@/components/collab/ImNotes';
 import { useLesson } from '@/lib/lessonContext';
 
 interface Props {
@@ -33,6 +34,15 @@ export default function AdaptationGuardrails({ lesson }: Props) {
           </p>
         </div>
       </div>
+
+      {/* Collab, Unit 3: what IM says the lesson and its crux are for, before deciding what to cut. */}
+      {crux && (
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint">Before you adapt, read IM</span>
+          <ImButton target={{ lesson: true, section: 'goals' }} label="IM learning goals" />
+          <ImButton target={{ activity: crux.id, section: 'purpose' }} label={`IM’s notes for the crux, ${crux.id}`} />
+        </div>
+      )}
 
       {/* Safe to change / Do not remove */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -92,6 +102,7 @@ export default function AdaptationGuardrails({ lesson }: Props) {
             Language supports by level{crux ? ` · ${crux.id} ${crux.title}` : ''}
           </p>
           <LevelSupports data={lesson.level_supports} levels={selectedWidaLevels} />
+          {crux && <ImButton target={{ activity: crux.id, section: 'supports' }} label={`IM’s supports for ${crux.id}`} />}
         </div>
       ) : (
         <div

@@ -126,6 +126,24 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
     return { emerging: one('emerging'), developing: one('developing'), expanding: one('expanding') };
   };
   const mlrOfMoment = (m: ReturnType<typeof momentOf>) => (m?.routine ? mlrOf(m.routine) : undefined);
+  // Which part of IM's notes a moment rests on, for Collab's "IM's notes" button in Moves.
+  const imSectionOf = (m: ReturnType<typeof momentOf>, lang: boolean): DecisionScenario['im_section'] => {
+    if (lang) return 'supports';
+    switch (m?.kind) {
+      case 'im-misconception':
+        return 'misconceptions';
+      case 'which-work-first':
+        return 'synthesis';
+      case 'run-routine':
+      case 'routine-breakdown':
+      case 'teacher-move':
+        return 'launch';
+      case 'student-thinking':
+        return 'response';
+      default:
+        return m ? 'response' : 'misconceptions';
+    }
+  };
 
   const thinking: AnticipatedThinkingActivity[] = im.activities.map((a) => {
     const mt = match?.activities[a.id];
@@ -195,6 +213,7 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
         proficiency_moves: byBand(mom),
         mll_framework_note: null,
         ...(mlrOfMoment(mom) ? { mlr: mlrOfMoment(mom) } : {}),
+        im_section: imSectionOf(mom, lang),
       };
     });
     const extra: DecisionScenario[] = (mt?.more.moments ?? [])
@@ -210,6 +229,7 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
         mll_framework_note: null,
         ...(mlrOfMoment(m) ? { mlr: mlrOfMoment(m) } : {}),
         more: true,
+        im_section: imSectionOf(m, m.kind === 'language'),
       }));
     return { activity_id: a.id, scenarios: [...matched, ...extra] };
   });

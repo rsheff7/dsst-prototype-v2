@@ -295,13 +295,6 @@ export default function HomePage() {
           >
             How to use Premo →
           </a>
-          <span className="hidden sm:block text-ink-faint text-[0.7rem]">·</span>
-          <a
-            href="/framework"
-            className="text-[0.875rem] text-ink-muted hover:text-ink cursor-pointer transition-colors"
-          >
-            About Premo →
-          </a>
         </div>
         <p className="mt-10 text-[0.7rem] text-ink-faint italic">
           Premo · v2.4 — ELD Convergence preview

@@ -9,6 +9,7 @@ import MlrChip from '@/components/shared/MlrChip';
 import { activitySlot, activityHeading } from '@/lib/activityLabel';
 import EldProficiencyView from '@/components/shared/EldProficiencyView';
 import LevelSupports from '@/components/collab/LevelSupports';
+import { ImButton } from '@/components/collab/ImNotes';
 import { useLesson } from '@/lib/lessonContext';
 import { bandForLevel } from '@/lib/eld';
 
@@ -46,6 +47,17 @@ const SCENARIO_TYPE_META: Record<ScenarioType, { label: string; color: string }>
 function metaFor(scenarioType: ScenarioType): { label: string; color: string } {
   return SCENARIO_TYPE_META[scenarioType] ?? SCENARIO_TYPE_META['common-error'];
 }
+
+// Collab, Unit 3: the part of IM's notes each scenario rests on.
+const IM_SECTION_LABEL: Record<NonNullable<DecisionScenario['im_section']>, string> = {
+  purpose: 'IM’s notes',
+  launch: 'IM launch',
+  task: 'IM student task',
+  response: 'IM student response',
+  misconceptions: 'IM misconceptions',
+  synthesis: 'IM activity synthesis',
+  supports: 'IM supports for English learners',
+};
 
 type Screen = 'overview' | 'detail' | 'cheat-sheet';
 
@@ -705,6 +717,13 @@ export default function MoveWalkthrough({ lesson }: Props) {
         )}
         {current.mlr && (
           <MlrChip mlr={current.mlr} whyHere={whyHereFor(lesson, current.activity_id, current.mlr)} />
+        )}
+        {current.im_section && (
+          <ImButton
+            className="ml-auto"
+            target={{ activity: current.activity_id, section: current.im_section }}
+            label={IM_SECTION_LABEL[current.im_section]}
+          />
         )}
       </div>
 

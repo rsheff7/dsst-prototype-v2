@@ -1,7 +1,6 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import Link from 'next/link';
 import { ToolId } from '@/lib/types';
 
 const TOOL_CONTENT: Record<ToolId, {
@@ -156,16 +155,6 @@ export default function ToolInfo({ toolId }: ToolInfoProps) {
                 </section>
               </div>
 
-              <Link
-                href="/framework"
-                onClick={() => setOpen(false)}
-                className="mt-6 block rounded-xl border border-line bg-surface px-4 py-3 hover:bg-surface-accent cursor-pointer transition-colors focus-visible:outline-none"
-              >
-                <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-0.5">
-                  Curious how this is generated?
-                </p>
-                <p className="text-[0.875rem] font-semibold text-ink">Read the framework →</p>
-              </Link>
             </div>
           </div>
         </div>

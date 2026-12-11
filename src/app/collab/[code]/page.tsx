@@ -10,11 +10,13 @@ import { u3ToCollab } from '@/lib/u3/toCollab';
 import { getCollabMatch } from '@/lib/u3/collabMatch';
 import { useLesson } from '@/lib/lessonContext';
 import CollabTools from '@/components/collab/CollabTools';
+import { ImNotesProvider } from '@/components/collab/ImNotes';
 
 // One Unit 3 lesson in Premo Collaboration: the five tools, from the authored content Prep shows.
 export default function CollabLessonPage() {
   const { code } = useParams<{ code: string }>();
   // The content lookups build new objects each call, so key the adapter on the code alone.
+  const u3 = useMemo(() => getLesson(code), [code]);
   const data = useMemo(() => {
     const lesson = getLesson(code);
     const plan = getPlan(code);
@@ -38,5 +40,9 @@ export default function CollabLessonPage() {
         </p>
       </main>
     );
-  return <CollabTools lesson={data} back={{ href: '/', label: 'All lessons' }} prepHref={`/plan/${code}`} />;
+  return (
+    <ImNotesProvider lesson={u3!}>
+      <CollabTools lesson={data} back={{ href: '/', label: 'All lessons' }} prepHref={`/plan/${code}`} />
+    </ImNotesProvider>
+  );
 }
