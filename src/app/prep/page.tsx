@@ -22,7 +22,7 @@ export default function PrepPage() {
     if (lesson) return saveLastLesson(lesson);
     const saved = loadLastLesson();
     if (saved) setLesson(saved);
-    else router.replace('/upload');
+    else router.replace('/');
   }, [lesson, setLesson, router]);
 
   if (!lesson) return null;

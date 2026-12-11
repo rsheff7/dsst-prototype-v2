@@ -22,13 +22,13 @@ interface LessonHeaderProps {
   activeTool: ToolId;
   compact: boolean;
   onSavePlan?: () => void;
-  /** Where the header's back link goes; the upload flow by default, Collab's unit page from Collab. */
+  /** Where the header's back link goes; the unit page by default, Collab's unit page from Collab. */
   back?: { href: string; label: string };
   /** Extra buttons beside the back link (Collab: IM's lesson). */
   actions?: ReactNode;
 }
 
-export default function LessonHeader({ lesson, activeTool, compact, onSavePlan, back = { href: '/upload', label: 'Upload a different lesson' }, actions }: LessonHeaderProps) {
+export default function LessonHeader({ lesson, activeTool, compact, onSavePlan, back = { href: '/', label: 'All lessons' }, actions }: LessonHeaderProps) {
   const { meta } = lesson;
   const hasElsfInference = lesson.elsf_inference?.activities && lesson.elsf_inference.activities.length > 0;
 
