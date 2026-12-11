@@ -47,7 +47,7 @@ I coached math teachers for years. The meeting that changes practice is the one 
 
 None of this is a content error in the usual sense. Each file was right when it was written. It's a structural problem: the same idea has more than one home.
 
-**With v1.3.0 as the anchor, each of these is settled by what v1.3.0 shows.** For the CLO, the misconceptions and the frames, it reads the v1.3.0 authored file first and falls back to the plan file (`PlanApp.tsx`: `v13?.clo … ?? plan.clo.board`, `premoPairs`, `framesBox`); the by-level supports come from `plan.crux.release.byBand`, and the goal, crux, rigor check and keep/cut lists from the Premo layer. So the one CLO is `v13.clo` (with "whereas"), the crux's misconceptions are the three in 4B, and the by-level supports are the plan file's, not the copy in `premo.cruxLanguage`. Collab adopts the same rule. The extra Premo-layer entries don't disappear: they become a content question for Robert (R5).
+**With v1.3.0 as the anchor, each of these is settled by what v1.3.0 shows.** For the CLO, the misconceptions and the frames, it reads the v1.3.0 authored file first and falls back to the plan file (`PlanApp.tsx`: `v13?.clo … ?? plan.clo.board`, `premoPairs`, `framesBox`); the by-level supports come from `plan.crux.release.byBand`, and the goal, crux, rigor check and keep/cut lists from the Premo layer. So the one CLO is `v13.clo` (with "whereas"), the crux's misconceptions are the three in 4B, and the by-level supports are the plan file's, not the copy in `premo.cruxLanguage`. Collab adopts the same rule. The extra Premo-layer entries don't disappear: Collab shows them, tagged "More to watch for" (R5, decided Dec 11).
 
 ---
 
@@ -112,7 +112,7 @@ Each adapter only reshapes the content; it writes nothing new. If a tool needs a
 
 - **I wouldn't keep the generated `LessonData` path for pilot lessons.** It's the one source no person has reviewed, and the whole point of the authored layer was that someone has. Keep the upload pipeline for exploring other lessons, off the pilot path (decision R3).
 - **I wouldn't let a support change the task by level.** The merge must keep Robert's rule: every level works toward the same question, and supports never change it.
-- **I wouldn't let Collab show what Prep doesn't.** A coach raising a misconception the teacher was never shown turns the meeting into a quiz.
+- **I wouldn't let Collab show what Prep doesn't without saying so.** A coach raising a misconception the teacher was never shown turns the meeting into a quiz. Robert decided (R5) that Collab shows the Premo layer's extra moments and patterns, tagged "More to watch for", so the coach can tell them apart.
 - **I wouldn't reconcile by linking.** Cross-links between two disagreeing sources only make the disagreement faster to find.
 
 ---
@@ -207,7 +207,7 @@ DSST's pilot Phase 1 runs Jan 5 to Feb 17. Neil's Technical Design (§1.1 scope 
 - **R2** Merge the three authored files into one Premo layer (February), on the condition that v1.3.0 shows the same afterward?
 - **R3** Ingestion (§7): one authored pipeline for every pilot lesson, the model as drafter only, and IM's own text as the floor when a lesson isn't reviewed in time? This plan recommends it over showing generated content with a "not reviewed" label.
 - **R4** The coach's shared-plan view: an overlay in Premo Collab (this plan), or the separate document in the D5 mockup?
-- **R5** The Premo layer has misconceptions v1.3.0 doesn't show (three more for 5.3). Retire them, or move the ones worth keeping into the v1.3.0 file so Prep and Collab both get them? Collab won't show anything Prep doesn't.
+- **R5** *Decided Dec 11:* Collab shows the Premo layer's moments and patterns that Prep doesn't, tagged "More to watch for". Each lesson has a match file (`content/u3/collab/<code>.json`) linking Prep's misconceptions and strategies to the Premo moments and patterns; Prep's wording stays on screen, and `npm run check:collab` fails if a moment or pattern is left out. Robert also approved the labels for routine moments: Routine breaking down, Running the routine, Who shares first. 6.3.5 is matched (draft); the other 16 lessons are not.
 
 **Neil (infrastructure)**
 - **N1** May adapters from the authored content feed Premo Collab in January, behind a switch, inside the scope fence?
