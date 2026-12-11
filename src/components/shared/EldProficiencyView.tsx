@@ -80,7 +80,7 @@ function EldProficiencyOne({ activityId, lesson, compact = false, scenario, leve
           ↑
         </span>
         <p className="text-[0.8rem] leading-relaxed" style={{ color: WIDA_INK }}>
-          Select a WIDA level in the header to see differentiation for this learner.
+          Select your class’s WIDA levels in the header to see differentiation.
         </p>
       </div>
     );

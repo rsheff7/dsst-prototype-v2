@@ -8,7 +8,7 @@ import { useLesson } from '@/lib/lessonContext';
 import { kluFromElsf, resolve } from '@/lib/eld';
 import EldProficiencyView from '@/components/shared/EldProficiencyView';
 import LevelSupports from '@/components/collab/LevelSupports';
-import { ImButton } from '@/components/collab/ImNotes';
+import { ImButton, ImSynthesisCredit } from '@/components/collab/ImNotes';
 
 const ACCENT = 'var(--color-pathway)';
 const SYNTH_ACCENT = 'var(--color-synth-accent)';
@@ -233,7 +233,7 @@ function ActivityCard({
                 aria-label={`${demand.label} language demand. ${langOpen ? 'Hide' : 'Show'} language support.`}
                 aria-expanded={langOpen}
               >
-                Language Support
+                Language support
                 <span className="text-[9px] opacity-70">{langOpen ? '−' : '+'}</span>
               </span>
               <span
@@ -241,7 +241,7 @@ function ActivityCard({
                 style={{ borderColor: ACCENT, color: ACCENT, backgroundColor: 'var(--color-card)' }}
                 aria-hidden="true"
               >
-                Activity Guidance
+                Activity guidance
                 <span className="text-[9px] opacity-70">{open ? '−' : '+'}</span>
               </span>
             </span>
@@ -303,7 +303,7 @@ function ActivityCard({
             {keyIdea === undefined && langNotes && langNotes.im.length > 0 && (
               <div className="border-t border-line-subtle px-5 py-4">
                 <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2.5">
-                  Supports for English learners · IM
+                  Supports for multilingual learners · IM
                 </p>
                 <div className="space-y-3">
                   {langNotes.im.map((x, i) => (
@@ -323,14 +323,14 @@ function ActivityCard({
             {keyIdea === undefined && (
               <div className="border-t border-line-subtle px-5 py-4">
                 <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2.5">
-                  {lesson.level_supports ? 'Supports by level' : 'Differentiation for this learner'}
+                  {lesson.level_supports ? 'Language supports by level' : 'Differentiation for this learner'}
                 </p>
                 {lesson.level_supports ? (
                   activity.id === lesson.level_supports.activity_id ? (
                     <LevelSupports data={lesson.level_supports} levels={selectedWidaLevels} compact />
                   ) : (
                     <p className="text-[0.825rem] text-ink-muted">
-                      Premo Prep gives supports by level for the crux, Activity {lesson.level_supports.activity_id}. Open it to see them.
+                      Supports by level are on the crux, {lesson.level_supports.activity_id}.
                     </p>
                   )
                 ) : (
@@ -350,8 +350,8 @@ function ActivityCard({
             {keyIdea === undefined && lesson.language_notes && (
               <div className="border-t border-line-subtle px-5 py-3 flex flex-wrap gap-2">
                 <ImButton target={{ activity: activity.id, section: 'purpose' }} label="IM’s notes" />
-                <ImButton target={{ activity: activity.id, section: 'launch' }} label="IM launch" />
-                <ImButton target={{ activity: activity.id, section: 'synthesis' }} label="IM activity synthesis" />
+                <ImButton target={{ activity: activity.id, section: 'launch' }} label="IM’s launch" />
+                <ImButton target={{ activity: activity.id, section: 'synthesis' }} label="IM’s activity synthesis" />
               </div>
             )}
             {activity.learning_target && (
@@ -623,6 +623,7 @@ export default function LessonPathway({ lesson, onNavigate, teacherView }: Props
                 <p className="text-[0.95rem] text-ink leading-[1.65]">
                   {lesson.lesson_synthesis.prompt}
                 </p>
+                {lesson.lesson_synthesis.from_im && <ImSynthesisCredit omitted={lesson.lesson_synthesis.im_omitted} />}
               </div>
             )}
 

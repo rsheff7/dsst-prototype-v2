@@ -12,6 +12,8 @@ import LevelSupports from '@/components/collab/LevelSupports';
 import { ImButton } from '@/components/collab/ImNotes';
 import { useLesson } from '@/lib/lessonContext';
 import { bandForLevel } from '@/lib/eld';
+import type { WidaLevel } from '@/lib/eld';
+import { forTier, tierOf } from '@/lib/prep/levelTiers';
 
 function activityLabel(activityId: string, activityTitle: string): string {
   const slot = activitySlot(activityTitle);
@@ -51,12 +53,12 @@ function metaFor(scenarioType: ScenarioType): { label: string; color: string } {
 // Collab, Unit 3: the part of IM's notes each scenario rests on.
 const IM_SECTION_LABEL: Record<NonNullable<DecisionScenario['im_section']>, string> = {
   purpose: 'IM’s notes',
-  launch: 'IM launch',
-  task: 'IM student task',
-  response: 'IM student response',
-  misconceptions: 'IM misconceptions',
-  synthesis: 'IM activity synthesis',
-  supports: 'IM supports for English learners',
+  launch: 'IM’s launch',
+  task: 'IM’s student task',
+  response: 'IM’s student response',
+  misconceptions: 'IM’s misconceptions',
+  synthesis: 'IM’s activity synthesis',
+  supports: 'IM’s supports for multilingual learners',
 };
 
 type Screen = 'overview' | 'detail' | 'cheat-sheet';
@@ -112,7 +114,7 @@ function MoveCard({ move }: { move: TeacherMove }) {
           style={{ backgroundColor: 'var(--color-entering-bg)', borderColor: 'var(--color-entering-border)' }}
         >
           <p className="text-[10px] font-semibold uppercase tracking-[0.1em] mb-2" style={{ color: 'var(--color-entering-text)' }}>
-            Non-verbal move
+            Without words
           </p>
           <p className="text-[0.875rem] leading-[1.6]" style={{ color: 'var(--color-entering-text)' }}>
             {move.nonverbal}
@@ -168,7 +170,7 @@ function ProficiencyColumn({
         {move.nonverbal && (
           <div>
             <p className="text-[10px] font-semibold uppercase tracking-[0.1em] mb-1" style={{ color: 'var(--color-entering-text)' }}>
-              Non-verbal
+              Without words
             </p>
             <p className="text-[0.825rem] leading-relaxed" style={{ color: 'var(--color-entering-text)' }}>
               {move.nonverbal}
@@ -223,7 +225,7 @@ function ScenarioCard({
         {scenario.more && (
           <span
             className="text-[10px] font-bold uppercase tracking-[0.08em] px-2 py-0.5 rounded-full border border-line text-ink-muted"
-            title="In Premo's notes for this lesson, but not in Premo Prep"
+            title="In Premo’s notes for this lesson, but not in Premo Prep"
           >
             More to watch for
           </span>
@@ -350,7 +352,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
             <span className="font-semibold">
               {mllCount} of {scenarios.length} moments involve multilingual learners.
             </span>{' '}
-            The response is calibrated to a learner&apos;s WIDA level — select one in the header to see the move embedded inside each scenario.
+            The response depends on each learner’s WIDA level. Select your class’s WIDA levels in the header to see the moves inside each scenario.
           </p>
         </div>
 
@@ -551,7 +553,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
                             {s.more && (
                               <span
                                 className="inline-block text-[9px] font-bold uppercase tracking-[0.08em] px-1.5 py-0.5 rounded-full border border-line text-ink-muted"
-                                title="In Premo's notes for this lesson, but not in Premo Prep"
+                                title="In Premo’s notes for this lesson, but not in Premo Prep"
                               >
                                 More to watch for
                               </span>
@@ -597,7 +599,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
                             style={{ backgroundColor: 'var(--color-developing-bg)', borderColor: 'var(--color-developing-border)' }}
                           >
                             <p className="text-[0.78rem] leading-snug" style={{ color: 'var(--color-developing-text)' }}>
-                              Response is calibrated to the learner&apos;s WIDA level — open this scenario to see the move.
+                              The response depends on the learner’s WIDA level. Open this scenario to see the move.
                             </p>
                           </div>
                         )}
@@ -702,7 +704,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
         {current.more && (
           <span
             className="text-[10px] font-bold uppercase tracking-[0.08em] px-2 py-0.5 rounded-full border border-line text-ink-muted"
-            title="In Premo's notes for this lesson, but not in Premo Prep"
+            title="In Premo’s notes for this lesson, but not in Premo Prep"
           >
             More to watch for
           </span>
@@ -807,7 +809,15 @@ export default function MoveWalkthrough({ lesson }: Props) {
                       return ls.length ? `Level${ls.length > 1 ? 's' : ''} ${ls.join(' and ')}` : b === 'emerging' ? 'Levels 1–2' : b === 'developing' ? 'Levels 3–4' : 'Levels 5–6';
                     })()}
                   </p>
-                  <MoveCard move={current.proficiency_moves![b]} />
+                  {(() => {
+                    // Prep's level-tier rule: a band's text, worded for the lowest level picked in it.
+                    const ls = selectedWidaLevels.filter((l) => bandForLevel(l) === b);
+                    const mv = current.proficiency_moves![b];
+                    if (!ls.length) return <MoveCard move={mv} />;
+                    const tier = tierOf(Math.min(...ls) as WidaLevel);
+                    const f = (x: string | null) => (x ? forTier(x, tier) : x);
+                    return <MoveCard move={{ ...mv, move: forTier(mv.move, tier), say: f(mv.say), nonverbal: f(mv.nonverbal) }} />;
+                  })()}
                 </div>
               ))}
           </div>
@@ -829,10 +839,10 @@ export default function MoveWalkthrough({ lesson }: Props) {
               className="text-[10px] font-semibold uppercase tracking-[0.12em] mb-2"
               style={{ color: MLL_ACCENT }}
             >
-              The response depends on the learner&apos;s proficiency level
+              The response depends on the learner’s WIDA level
             </p>
             <p className="text-[0.825rem] text-ink-muted mb-4 leading-relaxed">
-              Select a WIDA level in the header to see the move calibrated to that learner.
+              Select your class’s WIDA levels in the header to see the moves for each.
             </p>
 
             <EldProficiencyView activityId={current.activity_id} lesson={lesson} scenario={current} />

@@ -27,11 +27,20 @@ import type { DecisionScenario, ScenarioType, TeacherMove } from '@/lib/types';
 
 /** IM's \( … \) math as plain text, since the tools render strings (MathText's rules). */
 export function plainMath(text: string): string {
-  return text.replace(/\\\(([\s\S]*?)\\\)/g, (_, tex: string) =>
+  // A whole number before a fraction is a mixed number, written inside the math (1\frac{1}{2})
+  // or just outside it (IM's 1\(\frac12\)): "1 1/2", never "11/2".
+  const frac = (a: string, b: string) => {
+    const g = (x: string) => (/[\s+\-·×÷]|\\(boldcdot|cdot|times|div)/.test(x.trim()) ? `(${x.trim()})` : x.trim());
+    return `${g(a)}/${g(b)}`;
+  };
+  return text
+    .replace(/(\d)\\\((\s*\\frac)/g, '$1 \\($2')
+    .replace(/\\\$/g, '$')
+    .replace(/\\\(([\s\S]*?)\\\)/g, (_, tex: string) =>
     tex
-      // A whole number before a fraction is a mixed number: 1\frac{1}{2} → "1 1/2", not "11/2".
+      .replace(/\\displaystyle\s*/g, '')
       .replace(/(\d)\s*\\frac/g, '$1 \\frac')
-      .replace(/\\frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}/g, '$1/$2')
+      .replace(/\\frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}/g, (_m, a: string, b: string) => frac(a, b))
       .replace(/\\frac\s*(\S)\s*(\S)/g, '$1/$2')
       .replace(/\\boldcdot|\\cdot/g, '·')
       .replace(/\\div/g, '÷')
@@ -45,6 +54,48 @@ export function plainMath(text: string): string {
       .replace(/[{}]/g, ''),
   );
 }
+
+/** IM's lines for prose: no image placeholders, caption markup or table rows (those stay in IM's notes). */
+export function proseLines(lines: string[]): { lines: string[]; dropped: boolean } {
+  let dropped = false;
+  const out = lines
+    .map((l) => {
+      const c = l
+        .replace(/\[image(?:#\d+)?:[^\]]*\]/g, () => ((dropped = true), ''))
+        .replace(/Description:\s*<[\s\S]*$/i, () => ((dropped = true), ''))
+        .replace(/<\/?[a-z][^>]*>/gi, '')
+        .trim();
+      if (/^\|.*\|$/.test(c) || /^\|?\s*[-–]+\s*\|/.test(c)) {
+        dropped = true;
+        return '';
+      }
+      return c;
+    })
+    .filter(Boolean);
+  return { lines: out, dropped };
+}
+
+/** IM's support text without its "Speaking, Reading: MLR8 Discussion Supports." opening: the chip names the routine. */
+export const supportBody = (text: string) =>
+  text.replace(/^[A-Z][A-Za-z, ]*?: (?:This activity uses )?MLR ?\d\s*:?\s*[A-Z][^.]*?\.\s*/, '');
+
+/** "Alone: 5 minutes…; Pairs: two rounds…, then a whole-class share" → "Alone, then pairs, then whole class". */
+export function groupingShort(g?: string): string {
+  if (!g || /^Not set/i.test(g)) return '';
+  const seen: { at: number; word: string }[] = [];
+  const find = (re: RegExp, word: string) => {
+    const m = re.exec(g);
+    if (m && !seen.some((x) => x.word === word)) seen.push({ at: m.index, word });
+  };
+  find(/\balone\b/i, 'alone');
+  find(/\bpairs?\b|\bpartners?\b/i, 'pairs');
+  find(/\bgroups?\b/i, 'groups');
+  find(/\bwhole[- ]class\b|\bclass discussion\b|\bthe class\b/i, 'whole class');
+  const words = seen.sort((a, b) => a.at - b.at).map((x) => x.word);
+  if (!words.length) return g.split(/[:.(]/)[0].trim();
+  const out = words.join(', then ');
+  return out[0].toUpperCase() + out.slice(1);
+}
 const t = (x: string | null | undefined) => (x ? plainMath(x) : '');
 const ts = (xs: (string | null | undefined)[] | null | undefined) => (xs ?? []).filter(Boolean).map((x) => plainMath(x as string));
 
@@ -55,7 +106,6 @@ function mlrOf(routine: string): MlrRef | undefined {
 }
 
 const SLOT_FUNCTION: Record<string, string> = { 'warm-up': 'Warm-up', activity: 'Activity', optional: 'Optional activity', 'cool-down': 'Cool-down' };
-const groupingShort = (g?: string) => (g ? g.split(/[:.(]/)[0].trim() : '');
 const isLanguage = (s: string) => /^language\b/i.test(s.trim());
 
 export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | null, match: CollabMatch | null = null): LessonData {
@@ -100,7 +150,10 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
       extension: a.extension ? ts(a.extension.task).join(' ') || null : null,
     };
   });
-  const totalMinutes = im.activities.reduce((n, a) => n + Number(a.minutes || 0), 0) + Number(v13?.coolDown.minutes ?? im.coolDown.minutes ?? 0);
+  // As Prep counts it: optional activities aren't in the lesson's time.
+  const totalMinutes =
+    im.activities.filter((a) => a.slot !== 'optional').reduce((n, a) => n + Number(a.minutes || 0), 0) + Number(v13?.coolDown.minutes ?? im.coolDown.minutes ?? 0);
+  const optionalMinutes = im.activities.filter((a) => a.slot === 'optional').reduce((n, a) => n + Number(a.minutes || 0), 0);
 
   // ---- Thinking and Moves: Prep's lists, with the matched Premo moments and patterns attached.
   const momentOf = (id: string | null) => (id ? premo.moments.find((m) => m.id === id) ?? null : null);
@@ -127,8 +180,24 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
   };
   const mlrOfMoment = (m: ReturnType<typeof momentOf>) => (m?.routine ? mlrOf(m.routine) : undefined);
   // Which part of IM's notes a moment rests on, for Collab's "IM's notes" button in Moves.
-  const imSectionOf = (m: ReturnType<typeof momentOf>, lang: boolean): DecisionScenario['im_section'] => {
+  const norm = (x: string) => x.replace(/\\\(|\\\)/g, '').replace(/[“”"’']/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
+  const imSectionOf = (m: ReturnType<typeof momentOf>, lang: boolean, activityId?: string): DecisionScenario['im_section'] => {
     if (lang) return 'supports';
+    const a = im.activities.find((x) => x.id === (m?.activityId ?? activityId));
+    // The section that holds the IM sentence the moment rests on.
+    if (a && m?.evidence) {
+      const ev = norm(m.evidence).slice(0, 60);
+      const has = (lines: string[] | null | undefined) => !!lines?.some((l) => norm(l).includes(ev));
+      if (has(a.misconceptions)) return 'misconceptions';
+      if (has(a.synthesis)) return 'synthesis';
+      if (has(a.launch)) return 'launch';
+      if (has(a.response)) return 'response';
+      if (has(a.task)) return 'task';
+      if (has(a.narrative)) return 'purpose';
+      if (a.ell.some((e) => norm(e.text).includes(ev))) return 'supports';
+    }
+    // No moment: Prep's misconception sits beside IM's list where IM has one, else IM's purpose.
+    if (!m) return a?.misconceptions.length ? 'misconceptions' : 'purpose';
     switch (m?.kind) {
       case 'im-misconception':
         return 'misconceptions';
@@ -144,6 +213,14 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
         return m ? 'response' : 'misconceptions';
     }
   };
+
+  // Without a match file, nothing is linked to Prep's lists, so every Premo moment and pattern
+  // of the activity shows as "More to watch for" (R5), instead of being left out.
+  const moreOf = (id: string) =>
+    match?.activities[id]?.more ?? {
+      moments: premo.moments.filter((m) => m.activityId === id).map((m) => m.id),
+      patterns: premo.patterns.map((p, i) => (p.activityId === id ? i : -1)).filter((i) => i >= 0),
+    };
 
   const thinking: AnticipatedThinkingActivity[] = im.activities.map((a) => {
     const mt = match?.activities[a.id];
@@ -176,7 +253,7 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
           is_mll_specific: false,
         };
       }),
-      ...(mt?.more.patterns ?? []).map((n): ThinkingPattern => {
+      ...moreOf(a.id).patterns.map((n): ThinkingPattern => {
         const pat = premo.patterns[n];
         return {
           label: t(pat.says),
@@ -209,14 +286,20 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
         label: t(p.error),
         interpretation: t(mom?.means),
         is_mll: lang,
-        flat_move: { move: t(p.response ?? p.bpq), say: p.response ? t(p.bpq) : null, nonverbal: null, avoid: t(mom?.dont) },
+        // Prep's response is the move; its question is the say line, unless the move already says it.
+        flat_move: {
+          move: t(p.response ?? p.bpq),
+          say: p.response && !norm(p.response).includes(norm(p.bpq).slice(0, 60)) ? t(p.bpq) : null,
+          nonverbal: null,
+          avoid: t(mom?.dont),
+        },
         proficiency_moves: byBand(mom),
         mll_framework_note: null,
         ...(mlrOfMoment(mom) ? { mlr: mlrOfMoment(mom) } : {}),
-        im_section: imSectionOf(mom, lang),
+        im_section: imSectionOf(mom, lang, a.id),
       };
     });
-    const extra: DecisionScenario[] = (mt?.more.moments ?? [])
+    const extra: DecisionScenario[] = moreOf(a.id).moments
       .map((id) => momentOf(id))
       .filter((m): m is NonNullable<typeof m> => !!m)
       .map((m) => ({
@@ -290,7 +373,7 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
   const synthesis = v13?.lessonSynthesis.length ? v13.lessonSynthesis : im.lessonSynthesis;
 
   return {
-    meta: { grade, unit, lesson_number: num, lesson_title: im.title, total_time: `${totalMinutes} min` },
+    meta: { grade, unit, lesson_number: num, lesson_title: im.title, total_time: `${totalMinutes} min${optionalMinutes ? ` (+${optionalMinutes} optional)` : ''}` },
     arc_statement: t(plan.story),
     // The tools print "By the end of the lesson, students can …", so drop the goal's own subject.
     destination: t(premo.goal).replace(/^Students (will )?/, ''),
@@ -307,11 +390,11 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
     decision_guide: { activities: moves },
     elsf_inference: { activities: elsf },
     mlr_inference: { activities: mlrs },
-    lesson_synthesis: { prompt: ts(synthesis).join(' '), builds_on: [] },
+    lesson_synthesis: { prompt: ts(proseLines(synthesis).lines).join(' '), builds_on: [], from_im: true, im_omitted: proseLines(synthesis).dropped },
     language_notes: im.activities.map((a) => ({
       activity_id: a.id,
       barriers: ts(actPlan(a.id)?.barriers ?? []),
-      im: a.ell.map((e) => ({ routine: e.routine || null, ...(mlrOf(e.routine ?? '') ? { mlr: mlrOf(e.routine) } : {}), text: t(e.text) })),
+      im: a.ell.map((e) => ({ routine: e.routine || null, ...(mlrOf(e.routine ?? '') ? { mlr: mlrOf(e.routine) } : {}), text: t(supportBody(e.text)) })),
     })),
     level_supports: {
       activity_id: premo.crux,

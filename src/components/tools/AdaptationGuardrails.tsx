@@ -38,8 +38,8 @@ export default function AdaptationGuardrails({ lesson }: Props) {
       {/* Collab, Unit 3: what IM says the lesson and its crux are for, before deciding what to cut. */}
       {crux && (
         <div className="flex flex-wrap items-center gap-2">
-          <span className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint">Before you adapt, read IM</span>
-          <ImButton target={{ lesson: true, section: 'goals' }} label="IM learning goals" />
+          <span className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint">Read IM first</span>
+          <ImButton target={{ lesson: true, section: 'goals' }} label="IM’s learning goals" />
           <ImButton target={{ activity: crux.id, section: 'purpose' }} label={`IM’s notes for the crux, ${crux.id}`} />
         </div>
       )}
@@ -116,8 +116,8 @@ export default function AdaptationGuardrails({ lesson }: Props) {
             Differentiation by language proficiency
           </p>
           <p className="text-[0.85rem] leading-relaxed" style={{ color: 'var(--color-developing-text)' }}>
-            Differentiation is now activity-specific and tied to a learner&apos;s WIDA
-            level. Select a WIDA level in the header, then open <strong>Pathway</strong>{' '}
+            Differentiation is now activity-specific and tied to a learner’s WIDA
+            level. Select your class’s WIDA levels in the header, then open <strong>Pathway</strong>{' '}
             or <strong>Moves</strong> to see the embedded move per activity.
           </p>
         </div>

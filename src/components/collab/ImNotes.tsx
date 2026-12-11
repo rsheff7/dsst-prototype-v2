@@ -78,7 +78,9 @@ export function ImButton({ target: asked, label: askedLabel, className = '' }: {
     const act = im.lesson.im.activities.find((a) => a.id === asked.activity);
     if (!act) return null;
     // IM has nothing in that section for this activity: open the activity's notes instead.
-    if (asked.section && !hasSection(act, asked.section)) {
+    // "Supports" from a language panel means IM's English learner supports, not only disability supports.
+    const missing = asked.section === 'supports' ? act.ell.length === 0 : asked.section && !hasSection(act, asked.section);
+    if (missing) {
       target = { activity: act.id };
       label = `IM’s notes for ${act.id}`;
     }
@@ -272,6 +274,16 @@ function LessonNotes({ lesson, prefix }: { lesson: U3Lesson; prefix: string }) {
         <span className={lab}>Student lesson summary</span>
         <IMLines lines={im.summary} />
       </section>
+    </div>
+  );
+}
+
+/** Under IM's lesson synthesis shown in a tool: IM's credit, and the way to IM's full text. */
+export function ImSynthesisCredit({ omitted }: { omitted?: boolean }) {
+  return (
+    <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
+      <ImButton target={{ lesson: true, section: 'lesson-synthesis' }} label={omitted ? 'IM’s lesson synthesis, with its table and images' : 'IM’s lesson synthesis'} />
+      <p className="text-[10px] text-ink-faint">IM 6–8 Math, CC BY 4.0, as IM wrote it.</p>
     </div>
   );
 }

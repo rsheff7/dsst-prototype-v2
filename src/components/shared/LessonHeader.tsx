@@ -86,7 +86,7 @@ function WidaLevelSelector() {
   return (
     <div className="mt-3 flex items-center gap-2 flex-wrap">
       <p className="text-[10px] font-semibold uppercase tracking-[0.08em] text-ink-faint shrink-0">
-        Show moves for learners at (pick any)
+        WIDA levels in your class (pick any)
       </p>
       <div className="inline-flex rounded-full border" style={{ borderColor: 'var(--color-line)' }}>
         {WIDA_LEVELS.map((level: WidaLevel) => {
@@ -116,7 +116,7 @@ function WidaLevelSelector() {
           onClick={clearWidaLevels}
           className="text-[10px] text-ink-faint hover:text-ink-muted cursor-pointer underline-offset-2 hover:underline"
         >
-          clear
+          Clear
         </button>
       )}
     </div>

@@ -275,6 +275,10 @@ export interface Wristband {
 export interface LessonSynthesis {
   prompt: string;
   builds_on: string[];
+  /** Authored lessons: the prompt is IM's lesson synthesis, shown as IM wrote it. */
+  from_im?: boolean;
+  /** IM's table or images were left out of the prose; they're in IM's notes. */
+  im_omitted?: boolean;
 }
 
 // Stamped by the analyze route so a generated lesson can be attributed after

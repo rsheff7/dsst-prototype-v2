@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { LessonData, ThinkingPattern, MlrRef } from '@/lib/types';
 import ToolInfo from '@/components/shared/ToolInfo';
-import { ImButton } from '@/components/collab/ImNotes';
+import { ImButton, ImSynthesisCredit } from '@/components/collab/ImNotes';
 import MlrChip from '@/components/shared/MlrChip';
 import { activitySlot } from '@/lib/activityLabel';
 
@@ -122,8 +122,8 @@ export default function AnticipatedThinking({ lesson }: Props) {
       {lesson.language_notes && (
         <div className="mb-4 flex flex-wrap items-center gap-2">
           <span className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint">Compare with IM</span>
-          <ImButton target={{ activity: activeActivityId, section: 'response' }} label="IM student response" />
-          <ImButton target={{ activity: activeActivityId, section: 'misconceptions' }} label="IM misconceptions" />
+          <ImButton target={{ activity: activeActivityId, section: 'response' }} label="IM’s student response" />
+          <ImButton target={{ activity: activeActivityId, section: 'misconceptions' }} label="IM’s misconceptions" />
         </div>
       )}
 
@@ -154,7 +154,7 @@ export default function AnticipatedThinking({ lesson }: Props) {
                     {pattern.more && (
                       <span
                         className="rounded-full border border-line px-2 py-0.5 text-[10px] font-semibold text-ink-muted"
-                        title="In Premo's notes for this lesson, but not in Premo Prep"
+                        title="In Premo’s notes for this lesson, but not in Premo Prep"
                       >
                         More to watch for
                       </span>
@@ -300,6 +300,7 @@ export default function AnticipatedThinking({ lesson }: Props) {
                 <p className="text-[0.9rem] leading-[1.65]" style={{ color: 'var(--color-synth-bg)' }}>
                   {lesson.lesson_synthesis.prompt}
                 </p>
+                {lesson.lesson_synthesis.from_im && <ImSynthesisCredit omitted={lesson.lesson_synthesis.im_omitted} />}
               </div>
             )}
           </div>

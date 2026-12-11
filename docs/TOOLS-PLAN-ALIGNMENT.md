@@ -1,11 +1,11 @@
 # One lesson, two views: aligning Premo Prep and Premo Collaboration
 
-**Draft for Robert and Neil · Dec 11, 2026**
+**Draft for Robert and Neil · Dec 10, 2026**
 Written as Dr. Elena Vásquez-Tran, Persona 1 in `docs/REVIEW-PERSONAS.md`. She is a former network math coach, led an IM adoption, and specializes in mathematics for multilingual learners. Each proposal is also checked against Jordan Ellis (Persona 2), because Elena is not the judge of what works at 9 pm. Priya's release checks are in §9.
 
-**The anchor is v1.3.0** (Robert, Dec 11). Premo Prep as built in v1.3.0 (its flow, its cards and the content it shows) is fixed. This plan updates the coaching collaboration tools, Premo Collab, to fit it. Wherever the two differ, Collab changes.
+**The anchor is v1.3.0** (Robert, Dec 10). Premo Prep as built in v1.3.0 (its flow, its cards and the content it shows) is fixed. This plan updates the coaching collaboration tools, Premo Collab, to fit it. Wherever the two differ, Collab changes.
 
-Names follow Robert's (Dec 11): **Premo Prep** is the teacher's planning flow at `/plan`; **Premo Collaboration**, or **Collab** for short, is the five coaching collaboration tools (Quick Read, Pathway, Adapt, Thinking, Moves). Collab replaces the earlier working name "Premo Study". Neil has not agreed to these names yet (decision N4).
+Names follow Robert's (Dec 10): **Premo Prep** is the teacher's planning flow at `/plan`; **Premo Collaboration**, or **Collab** for short, is the five coaching collaboration tools (Quick Read, Pathway, Adapt, Thinking, Moves). Collab replaces the earlier working name "Premo Study". Neil has not agreed to these names yet (decision N4).
 
 ---
 
@@ -209,7 +209,7 @@ DSST's pilot Phase 1 runs Jan 5 to Feb 17. Neil's Technical Design (§1.1 scope 
 - **R2** Merge the three authored files into one Premo layer (February), on the condition that v1.3.0 shows the same afterward?
 - **R3** *Decided Dec 10:* the DSST app runs off IM's teacher-edition content, ingested and authored as Unit 3 was for Prep: one authored pipeline, the model as drafter only. No lesson comes in by direct upload, and the upload tools are removed (§7.2, point 6). Still open: IM's own text as the floor when a lesson isn't reviewed in time (§7.2, point 3).
 - **R4** The coach's shared-plan view: an overlay in Premo Collab (this plan), or the separate document in the D5 mockup?
-- **R5** *Decided Dec 11:* Collab shows the Premo layer's moments and patterns that Prep doesn't, tagged "More to watch for". Each lesson has a match file (`content/u3/collab/<code>.json`) linking Prep's misconceptions and strategies to the Premo moments and patterns; Prep's wording stays on screen, and `npm run check:collab` fails if a moment or pattern is left out. Robert also approved the labels for routine moments: Routine breaking down, Running the routine, Who shares first. 6.3.5 is matched (draft); the other 16 lessons are not.
+- **R5** *Decided Dec 10:* Collab shows the Premo layer's moments and patterns that Prep doesn't, tagged "More to watch for". Each lesson has a match file (`content/u3/collab/<code>.json`) linking Prep's misconceptions and strategies to the Premo moments and patterns; Prep's wording stays on screen, and `npm run check:collab` fails if a moment or pattern is left out. Robert also approved the labels for routine moments: Routine breaking down, Running the routine, Who shares first. 6.3.5 is matched (draft); the other 16 lessons are not.
 
 **Neil (infrastructure)**
 - **N1** May adapters from the authored content feed Premo Collab in January, behind a switch, inside the scope fence?
