@@ -1270,7 +1270,7 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
         mine: ap.rehearsal.flatMap((r) => mineF(`Responding to: ${errs.find((x) => x.ref === r.errorRef)?.error ?? 'an error since removed'}`, r.response, `${k('4F')}:${r.errorRef}`)),
         premo: ap.rehearsal.length
           ? ap.rehearsal.flatMap((r) => premoF('Premo’s response', errs.find((x) => x.ref === r.errorRef)?.premo))
-          : errs.slice(0, 2).flatMap((e) => premoF(`Responding to: ${e.error}`, e.premo)),
+          : errs.filter((e) => e.premo).slice(0, 2).flatMap((e) => premoF(`Responding to: ${e.error}`, e.premo)),
         seenFirst: seenFirst(...ap.rehearsal.map((r) => `${k('4F')}:${r.errorRef}`)),
         footer: 'Option 1 (3 Reads launch) and Option 3 (facilitating synthesis): practice with your coach.',
       },

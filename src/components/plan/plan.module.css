@@ -299,3 +299,8 @@
 .secFold > summary::after { content: ''; width: 9px; height: 9px; border-right: 2px solid var(--color-ink, #1d1d1b); border-bottom: 2px solid var(--color-ink, #1d1d1b); transform: rotate(45deg); margin: -4px 6px 0 0; flex: none; transition: transform .15s; }
 .secFold[open] > summary::after { transform: rotate(-135deg); margin-top: 4px; }
 .secFold[open] > summary + * { margin-top: 10px; }
+/* Printing the record: white paper, and a section title never ends a page on its own */
+@media print {
+  :global(html[data-print='record']) .root { background: #fff !important; }
+  .ippSec h2, .ippSub { break-after: avoid; page-break-after: avoid; }
+}
