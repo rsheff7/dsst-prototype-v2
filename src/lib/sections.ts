@@ -22,7 +22,11 @@ export const sectionOfSlot = (slot: string): Section | null => (slot === 'warm-u
 
 /** A planning step's section, when the step is one section. */
 export const sectionOfStep = (key: string): Section | null =>
-  key === 'clo' ? 'language' : key === 'cool' ? 'coolDown' : key === 'synth' ? 'lessonSynthesis' : null;
+  key === 'clo' ? 'language' : key === 'cool' || key === 'coolDown' ? 'coolDown' : key === 'synth' || key === 'lessonSynthesis' ? 'lessonSynthesis' : null;
+
+/** v1.3.0: each Step 4 card's section (4F rehearses across sections, so it has none). */
+export const sectionOfActCard = (card: string): Section | null =>
+  ({ '4A': 'work', '4B': 'work', '4C': 'launch', '4D': 'work', '4E': 'activitySynthesis' } as Record<string, Section>)[card] ?? null;
 
 /** A rehearsal card's section: what part of the lesson the moment happens in. */
 export function sectionOfCard(c: Pick<RehearsalCard, 'kind'> & { name?: string }, slot?: string, momentKind?: string): Section | null {

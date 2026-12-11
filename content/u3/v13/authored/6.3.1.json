@@ -1,0 +1,126 @@
+{
+  "code": "6.3.1",
+  "notes": [
+    "Draft, authored 2026-12-10, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two. Frame 1 (“At this rate, ___ per ___ is more useful than ___ per ___, because ___.”) for the cool-down, 1.2 and 1.3; frame 2 for the 1.1 warm-up.",
+    "Math checked by hand: cool-down 330 ÷ 10 = 33, 33 × 11 = 363, 330 + 33 = 363, 10 ÷ 330 = \\(\\frac{1}{33}\\); 1.2 18 ÷ 15 = 1.2, 15 ÷ 18 = \\(\\frac{5}{6}\\), 24,348 × 1.2 = 29,217.6, 90 windows = 108 minutes, 300 windows = 360 minutes, 30 × 1.2 = 36, 29,217.6 ÷ 60 ≈ 487 hours ≈ 20 days; 1.3 828 ÷ 3 = 276, 828 ÷ 6 = 138, 5 × 138 = 690, 828 − 138 = 690, 138 ÷ 4 = 34.5, 6 ÷ 828 = \\(\\frac{1}{138}\\), 2 ÷ 4 = 0.5; 1.1 400 ft ÷ 3.3 ≈ 121 m.",
+    "Doubt: the 1.1 warm-up is an estimate, not a rate task. Its strong sentence forces frame 2 (“300 feet per Statue of Liberty”, “3.3 feet per meter”) and says about 120 meters where IM says “100 m or 400 ft”: 400 feet is about 122 meters. A reviewer should check it sounds natural enough, or accept the fallback for the warm-up.",
+    "Pairs authored for all three activities (plan lists differ in length). 1.1 folds the plan’s third question (“How many of that person…”) into response 2. 1.2 adds the plan’s language barrier (“It’s 1.2,” no units) as a fourth error, matched to “1.2 what? Per what?”; the dividing-by-1.2 error gets “How long for 30 windows? For 90?” 1.3 folds “How far in 1 hour?” into response 2.",
+    "1.2 is the crux: its reads come from the plan’s Three Reads, so none are authored here."
+  ],
+  "clo": {
+    "content": "Students will find how much for 1, such as minutes per window or meters per hour, and use it to solve problems with less familiar rates.",
+    "language": "Students will evaluate out loud which number for 1 answers the question, comparing minutes per window with windows per minute and using “per” and “at this rate.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "At this rate, 33 feet per second is more useful than \\(\\frac{1}{33}\\) second per foot, because the question asks how far. 330 ÷ 10 = 33 feet per second, so in 11 seconds the elevator travels 33 × 11 = 363 feet.",
+    "mathChecked": true
+  },
+  "activities": {
+    "1.1": {
+      "stamp": "An estimate is a number with a reason and a sensible unit. Hyperion is taller than the Statue of Liberty, about 300 feet, so it is about 400 feet, a bit more than 100 meters.",
+      "strongSentence": "Whereas about 300 feet per Statue of Liberty tells us the statue’s height, about 3.3 feet per meter tells us how to change units. At this rate, Hyperion, a bit taller than the statue, is about 400 feet, or about 120 meters.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Picking a tiny unit, like inches, for something this tall.", "bpq": "Could you record your measurement using a different unit?" },
+        { "error": "Thinking an estimate must be exact, so refusing to give one.", "bpq": "What in the picture do you know the height of?" }
+      ],
+      "reads": {
+        "r1": "A picture shows a person, a tree and the Statue of Liberty. We want to know how tall the tree, Hyperion, is.",
+        "r2": "No numbers are given. We are asked for an estimate of Hyperion’s height, in a unit we choose.",
+        "r3": "Compare with something we know the height of, like the Statue of Liberty or a person. Count how many fit. Then choose feet or meters, and convert."
+      },
+      "monitor": {
+        "directionsCfs": "Give your estimate with a unit, and say what in the picture you used. Then say it in another unit: “About ___ feet is about ___ meters.”",
+        "grouping": "Pairs: 2 minutes of quiet think time, then 3 minutes to discuss estimates with a partner, using IM’s four questions on the board (IM).",
+        "strategies": "Who uses the Statue of Liberty (about 300 feet). Who stacks the person up to the tree. Who picks feet, who picks meters, and who converts. Choose students with different strategies and units to share."
+      },
+      "synthesis": {
+        "prompts": [
+          "What in the picture did you use to make your estimate?",
+          "How did you decide on the unit of measure?",
+          "Can you write your estimate in a different unit?",
+          "How close are our estimates? Why might they differ?"
+        ],
+        "stamps": [
+          "An estimate needs a reason: Hyperion is taller than the Statue of Liberty, about 300 feet, so it is about 400 feet.",
+          "We can say the same height in another unit: about 400 feet is a bit more than 100 meters."
+        ]
+      },
+      "responses": [
+        "Ask: “Could you record your measurement using a different unit?” Then: “Would you measure a tree in inches or in feet?” Let the student rewrite the estimate in feet or meters.",
+        "Say: “An estimate doesn’t need to be exact.” Ask: “What in the picture do you know the height of?” If they stall: “How many of that person would stack up to the tree?”"
+      ]
+    },
+    "1.2": {
+      "stamp": "When the total isn’t a multiple of the numbers given, find how much for 1. 18 ÷ 15 = 1.2 minutes per window, so 24,348 windows take 24,348 × 1.2 = 29,217.6 minutes.",
+      "strongSentence": "At this rate, 1.2 minutes per window is more useful than \\(\\frac{5}{6}\\) window per minute, because the question asks how long. 18 ÷ 15 = 1.2, so 24,348 windows take 24,348 × 1.2 = 29,217.6 minutes.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Stuck because 15 does not divide evenly into 18 (IM).", "bpq": "At this rate, how long will it take the crew to finish 90 windows? 300 windows?" },
+        { "error": "\\(\\frac{5}{6}\\) minutes per window instead of \\(1\\frac{1}{5}\\) (IM’s error example), giving fewer minutes than windows.", "bpq": "Does 1 window take more or less than a minute? How do you know?" },
+        { "error": "Dividing 24,348 by 1.2 instead of multiplying, going the wrong way.", "bpq": "How long for 30 windows? For 90?" },
+        { "error": "Language: “It’s 1.2,” with no units and no “per.”", "bpq": "1.2 what? Per what?" }
+      ],
+      "monitor": {
+        "directionsCfs": "Say what your number means, with “per,” and why it helps: “At this rate, ___ per ___ is more useful than ___ per ___, because ___.”",
+        "grouping": "Whole class for IM’s launch: students share what they wonder about the Burj Khalifa. Then 3–5 minutes of quiet think time on their own (IM).",
+        "strategies": "Who finds minutes per window (18 ÷ 15 = 1.2). Who finds windows per minute (\\(\\frac{5}{6}\\)). Who scales a table: 15 | 18, 15,000 | 18,000, then 1 | 1.2. Ask each what their number means and how they plan to use it (IM). Note errors students catch themselves."
+      },
+      "synthesis": {
+        "prompts": [
+          "What does 1.2 count? What does \\(\\frac{5}{6}\\) count?",
+          "Both numbers are right. Which one answers “how long?” more easily, and why?",
+          "A student wrote \\(\\frac{5}{6}\\) minutes per window. How do you know it’s wrong?",
+          "Is 29,217.6 minutes a sensible answer? About how many days is it?"
+        ],
+        "stamps": [
+          "15 windows in 18 minutes is 1.2 minutes per window, or \\(\\frac{5}{6}\\) window per minute. Both are right.",
+          "Minutes per window answers “how long?”: 24,348 × 1.2 = 29,217.6 minutes."
+        ]
+      },
+      "responses": [
+        "Say: “Dividing is the right idea.” Ask: “At this rate, how long will it take the crew to finish 90 windows? 300 windows?” If they stall: “If 15 windows share 18 minutes equally, does each get more or less than 1 minute?”",
+        "Ask: “Does 1 window take more or less than a minute? How do you know?” Let the student see 18 minutes is more than 15, so 1 window takes more than a minute: 1.2 minutes.",
+        "Ask: “How long for 30 windows? For 90?” Have the student see that more windows take more minutes, so they multiply: 24,348 × 1.2.",
+        "Ask: “What does 1.2 count? Why does it help?” Have the student say: “1.2 minutes per window, so I multiply by the windows.” If they have only 1.2, ask: “What would 15 ÷ 18 tell you?”"
+      ]
+    },
+    "1.3": {
+      "stamp": "Find how far in 1 hour, then use it for any time. 828 ÷ 6 = 138 meters per hour, so 5 hours is 690 meters, and the final 15 minutes, \\(\\frac{1}{4}\\) hour, is 138 ÷ 4 = 34.5 meters.",
+      "strongSentence": "At this rate, 138 meters per hour is more useful than \\(\\frac{1}{138}\\) hour per meter, because the questions ask how far. So 2 hours is 276 meters, 5 hours is 5 × 138 = 690 meters, and the final 15 minutes is 138 ÷ 4 = 34.5 meters.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "“34 r 2 meters” or “34.2 meters” for the final 15 minutes (IM).", "bpq": "The 2 left over: 2 what?" },
+        { "error": "Reading “final 15 minutes” as 15 hours, or as the first 15 minutes.", "bpq": "What part of an hour is 15 minutes?" }
+      ],
+      "reads": {
+        "r1": "A climber went up the outside of the Burj Khalifa at the same rate the whole way. We want to know how far they climbed in different times.",
+        "r2": "828 meters in 6 hours. We are asked how far for the first 2 hours, for 5 hours, and for the final 15 minutes, which is part of an hour.",
+        "r3": "Scale down: 2 hours is \\(\\frac{1}{3}\\) of 6. Find meters per hour, 828 ÷ 6, then multiply. Sketch the climb, or use a table or double number line, to place the final 15 minutes."
+      },
+      "monitor": {
+        "directionsCfs": "For each question, say your number for 1 with “per,” and how you used it: “At this rate, the climber goes ___ meters per hour, so ___.”",
+        "grouping": "Think Pair Share: 5 minutes of quiet think time, then a minute to share with a partner (IM).",
+        "strategies": "Who scales down by 3 for 2 hours. Who finds 138 meters per hour and multiplies by 5, and who subtracts 828 − 138. Who uses a table or double number line for the final 15 minutes. Share the more common way first (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you find the first 2 hours? Who found it a different way?",
+          "How far does the climber go in 1 hour? How did that help with 5 hours?",
+          "Why does 828 − 138 also give 690 meters?",
+          "Where are the final 15 minutes on the climb? What part of an hour is that?"
+        ],
+        "stamps": [
+          "At this rate, the climber goes 828 ÷ 6 = 138 meters per hour.",
+          "15 minutes is \\(\\frac{1}{4}\\) hour, so in the final 15 minutes the climber goes 138 ÷ 4 = 34.5 meters."
+        ]
+      },
+      "responses": [
+        "Ask: “The 2 left over: 2 what? Write the answer in meters.” If they stall: “If 2 meters are shared among the 4 quarters of the hour, how much is each share?” Let the student write 34.5 meters.",
+        "Say: “Sketch the climb. Where on it are the final 15 minutes?” Then ask: “What part of an hour is 15 minutes?” If they stall: “How far in 1 hour?”"
+      ]
+    }
+  }
+}

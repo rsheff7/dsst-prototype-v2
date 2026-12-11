@@ -1,15 +1,15 @@
 {
   "code": "6.3.2",
   "status": "draft",
-  "complete": false,
+  "complete": true,
   "learningGoals": [
     "Compare (orally) the relative size of different units of measure for one attribute, i.e., length, volume, weight or mass.",
     "Comprehend the approximate size of 1 “inch,” “foot,” “yard,” “mile,” “millimeter,” “centimeter,” “meter,” “kilometer,” “ounce,” “pound,” “ton,” “gram,” “kilogram,” “cup,” “quart,” “gallon,” “milliliter,” and “liter.”",
     "Identify which unit is closest to the length, volume, weight, or mass of a given object, and explain (orally) the reasoning."
   ],
   "clo": {
-    "content": "",
-    "language": ""
+    "content": "Students will match everyday objects to the closest unit of length, volume, or weight or mass, and compare the sizes of units that measure the same attribute.",
+    "language": "Students will explain out loud why a unit is closest to an object’s size, comparing it with a familiar object and a nearby unit, using “unit,” “length,” “volume,” “weight” and “mass.”"
   },
   "frames": [
     "___ is closest to ___ because it is about the same ___ as ___.",
@@ -21,55 +21,221 @@
   "coolDown": {
     "minutes": 5,
     "type": null,
-    "exemplar": null
+    "exemplar": {
+      "imResponse": [
+        "1. Lin walks 500 feet, and Elena walks 500 yards, because yards are longer than feet and Elena’s house is farther away than Lin’s. For example, it looks like 500 rulers could reach from Lin’s house to the school, but it would take 500 yardsticks to reach from Elena’s house to the school.",
+        "2. Elena’s fish tank holds 20 gallons, and Lin’s fish bowl holds 20 cups, because gallons are bigger than cups, and Elena’s tank is larger. For example, it looks like Elena’s fish tank could hold 20 large milk jugs of water while Lin’s fish bowl could only hold 20 school milk cartons of water.",
+        "3. Lin’s brother weighs 40 pounds, and Elena’s brother weighs 40 kilograms, because kilograms are heavier than pounds and Elena’s brother is bigger. For example, it looks like Lin’s brother would weigh as much as 40 boxes of crayons while Elena’s brother would weigh as much as 40 textbooks."
+      ],
+      "strongSentence": "Elena’s walk is closest to 500 yards because it is about the same length as 500 yardsticks; a yard is a longer unit than a foot, so Lin walks 500 feet. Elena’s larger tank holds 20 gallons, Lin’s 20 cups. Elena’s bigger brother weighs 40 kilograms, Lin’s 40 pounds: a kilogram is more weight than a pound.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 57,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
   },
   "activities": {
     "2.1": {
-      "stamp": "",
-      "exemplar": null,
+      "stamp": "Volume is how much something holds, so we pick a unit of volume. The tiny salt shaker holds about 15 milliliters, about 3 teaspoons or \\(\\frac{1}{2}\\) ounce.",
+      "exemplar": {
+        "imResponse": [
+          "Reasonable estimates would be close to \\(\\frac{1}{2}\\) ounce, 3 teaspoons, 15 milliliters, or 15 cubic centimeters."
+        ],
+        "strongSentence": "The salt shaker’s volume is more than 1 milliliter but less than 1 cup, so I estimate about 15 milliliters, or 3 teaspoons. Its edges are about 2.5 centimeters long, so its volume is about 2.5 × 2.5 × 2.5 ≈ 15.6 cubic centimeters, which is about 15 milliliters.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 49,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
       "strategies": [
         "Compare with a spoon: about 3 teaspoons, or about 15 milliliters (IM).",
         "Picture a cube about 2.5 centimeters on each side: about 15 cubic centimeters.",
         "Use a customary unit: about \\(\\frac{1}{2}\\) ounce."
       ],
-      "pairs": [],
-      "reads": null,
-      "monitor": null,
-      "synthesis": null,
-      "responses": []
+      "pairs": [
+        {
+          "error": "Giving a length, like “2 centimeters,” for the volume.",
+          "bpq": "Is that how long it is, or how much it holds?"
+        },
+        {
+          "error": "Picking a much bigger unit, like a cup, for a tiny shaker.",
+          "bpq": "What spoon or cup would it fill?"
+        }
+      ],
+      "reads": {
+        "r1": "A hand holds a tiny salt shaker. We want to know how much it holds.",
+        "r2": "No numbers are given. We are asked to estimate its volume, in a unit we choose.",
+        "r3": "Compare with a spoon or a small container we know. Or picture a cube about two fingers wide on each side. Then write the estimate in another unit."
+      },
+      "monitor": {
+        "directionsCfs": "Give your estimate with a unit of volume, and say what you compared it with: “It is more than ___ but less than ___, so ___.”",
+        "grouping": "Pairs: 2 minutes of quiet think time, then 3 minutes to discuss estimates with a partner, using IM’s four questions on the board (IM).",
+        "strategies": "Who compares with a spoon (about 3 teaspoons). Who pictures a cube and uses milliliters or cubic centimeters. Who uses ounces. Choose a few to share, and record each with a conversion. If there is time, give the edge lengths, 2.5 cm, to check (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "What in the picture did you use to make your estimate?",
+          "How did you decide on the unit of measure?",
+          "Can you write your estimate in a different unit?",
+          "Would the shaker really hold that much salt? What did you assume?"
+        ],
+        "stamps": [
+          "Volume is how much something holds. The tiny salt shaker holds about 15 milliliters, or about 3 teaspoons.",
+          "A small volume needs a small unit: milliliters or teaspoons, not cups."
+        ]
+      },
+      "responses": [
+        "Ask: “Is that how long it is, or how much it holds?” If they stall: “What spoon would it fill?” Let the student choose a unit of volume, like milliliters or teaspoons.",
+        "Ask: “What spoon or cup would it fill?” Then: “Would it fill a whole cup?” Have the student pick a smaller unit, like teaspoons or milliliters."
+      ]
     },
     "2.2": {
-      "stamp": "",
-      "exemplar": null,
+      "stamp": "A benchmark helps us picture a unit: an inch is about a thumb, a yard is about an arm. 1 meter is slightly longer than 1 yard.",
+      "exemplar": {
+        "imResponse": [
+          "Strings of varying lengths"
+        ],
+        "strongSentence": "Our string is closest to 1 yard because it is about the same length as my arm. A meter stick is a little longer than a yardstick, so 1 meter is slightly more than 1 yard.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 36,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
       "strategies": [
         "Use a body benchmark: an inch is about a thumb, a yard is about an arm (IM’s examples).",
         "Use a known object: a foot is about a ruler or a shoe.",
         "Start from one unit to get another: a meter is a little longer than a yard."
       ],
-      "pairs": [],
-      "reads": null,
-      "monitor": null,
-      "synthesis": null,
-      "responses": []
+      "pairs": [
+        {
+          "error": "“A meter is basically a yard” (IM: fine in pairs; settle it in the discussion).",
+          "bpq": "Which stick is longer: the yardstick or the meter stick?"
+        },
+        {
+          "error": "Mixing up an inch and a centimeter.",
+          "bpq": "What on your body is about that long?"
+        }
+      ],
+      "reads": {
+        "r1": "We cut a piece of string to a length the teacher assigns, without a ruler.",
+        "r2": "The lengths are 1 centimeter, 1 foot, 1 inch, 1 meter and 1 yard. We are asked to cut as close to our length as we can.",
+        "r3": "Think of something we know that is about that long, like a thumb, a ruler or an arm. Or start from a unit we know, like a yard for a meter."
+      },
+      "monitor": {
+        "directionsCfs": "Say what you used to picture your length: “Our string is closest to ___ because it is about the same length as ___.”",
+        "grouping": "Whole class first: estimate one object in centimeters, then share with a partner. Then pairs, each assigned one length; each length goes to 2–3 pairs so the strings can be compared (IM).",
+        "strategies": "Listen for benchmarks: a thumb for an inch, a ruler or a shoe for a foot, an arm for a yard. Note who starts from a yard to get a meter. Highlight these in the discussion if students don’t; don’t hand out a list (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "How close are these estimates to each other? To the actual length?",
+          "What strategies or benchmarks did you use?",
+          "Which is longer: the yardstick or the meter stick?",
+          "Which of these strings are closer to 1 yard, and which to 1 meter?"
+        ],
+        "stamps": [
+          "A benchmark helps us picture a unit: an inch is about a thumb, a yard is about an arm.",
+          "1 meter is slightly longer than 1 yard."
+        ]
+      },
+      "responses": [
+        "Say: “Look at both sticks. Which one is longer?” Let the student say: “1 meter is slightly longer than 1 yard.” Then have them regroup the strings by the closer unit.",
+        "Ask: “What on your body is about that long?” Then: “Is your string longer or shorter than a ruler?” Have the student say which is longer: an inch is longer than a centimeter."
+      ]
     },
     "2.3": {
-      "stamp": "",
-      "exemplar": null,
+      "stamp": "Each unit measures one attribute: length, volume, or weight or mass. To choose the closest unit, compare with an object we know: a loaf of bread is about 1 pound, and a textbook is about 1 kilogram.",
+      "exemplar": {
+        "imResponse": [
+          "1. Units grouped by attribute:",
+          "| length | volume | weight or mass",
+          "| 1 inch, 1 foot, 1 yard, 1 mile, 1 millimeter, 1 centimeter, 1 meter, 1 kilometer | 1 cup, 1 quart, 1 gallon, 1 milliliter, 1 liter | 1 ounce, 1 pound, 1 ton, 1 gram, 1 kilogram",
+          "2. Objects matched to units of length:",
+          "| 1 inch | 1 foot | 1 yard | 1 mile",
+          "| length of a thumb, width of a quarter, thickness of a hockey puck | length of a ruler, length of a shoe, length of a football, length of a license plate | length from chest to fingers, length of a baseball bat | distance run in 10 minutes",
+          "| 1 millimeter | 1 centimeter | 1 meter | 1 kilometer",
+          "| thickness of a dime | width of a pinky finger, width of the head of a golf tee | length from fingers to opposite armpit, length of a baseball bat and ball | distance walked in 10 minutes",
+          "3. Objects matched to units of volume:",
+          "| 1 cup | 1 quart | 1 gallon | 1 milliliter | 1 liter",
+          "| measuring cup, school milk carton | large sports drink bottle, small paint can | large milk jug, large paint can | raindrop, 1s cube, packet of artificial sweeter | reusable water bottle, 1,000s cube, half of a large soda bottle",
+          "4. Objects matched to units of weight or mass:",
+          "| 1 ounce | 1 pound | 1 ton | 1 gram | 1 kilogram",
+          "| slice of bread, birthday card, mouse | loaf of bread, jar of peanut butter, box of 96 crayons, hooded sweatshirt, crow | small car, draft horse | paperclip, dollar bill, 2 raisins | textbook, bunch of bananas, guinea pig"
+        ],
+        "strongSentence": "The jar of peanut butter is closest to 1 pound because it is about the same weight as a loaf of bread. The textbook is closest to 1 kilogram, a bigger unit of weight or mass, because it is about the same weight as a bunch of bananas.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 48,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
       "strategies": [
         "Sort first by what each unit measures: 8 units of length, 5 of volume, 5 of weight or mass.",
         "Match by comparing with an object you know: the loaf of bread is about 1 pound, so the jar of peanut butter goes there too.",
         "Compare the two close units: a kilogram is more than a pound, so the textbook goes under 1 kilogram.",
         "Use the real objects on display, like the quart bottle, to check sizes."
       ],
-      "pairs": [],
+      "pairs": [
+        {
+          "error": "Sorting into customary and metric piles instead of by what each unit measures (IM).",
+          "bpq": "What does this unit measure: length, volume, or weight?"
+        },
+        {
+          "error": "Putting pound objects, like the loaf of bread, under 1 kilogram (IM).",
+          "bpq": "Which is more: 1 pound or 1 kilogram? How do you know?"
+        },
+        {
+          "error": "Keeping weight and mass in separate piles (IM: group them together today).",
+          "bpq": "What does this unit measure: length, volume, or weight?"
+        },
+        {
+          "error": "Language: “It’s small. Ounce,” with no comparison.",
+          "bpq": "Which card do you know already? Compare this one with it."
+        }
+      ],
       "reads": {
         "r1": "Sort cards with units on them, then match picture cards to units.",
         "r2": "Length, volume and weight or mass. L is length, V is volume, WM is weight or mass.",
         "r3": "Compare with something we know. Use the real objects. Compare two units that are close, like pound and kilogram."
       },
-      "monitor": null,
-      "synthesis": null,
-      "responses": []
+      "monitor": {
+        "directionsCfs": "Say the closest unit, and compare it with something you know: “___ is closest to ___ because it is about the same ___ as ___.”",
+        "grouping": "Groups of 4–6, each student labeled. Sort the units, pause for the teacher’s check, then match the pictures. Then new groups, one student from each original group, analyze another group’s matches (IM).",
+        "strategies": "Check every group’s sort first: 8 units of length, 5 of volume, 5 of weight or mass. Who matches by comparing with a known object, like the loaf of bread for 1 pound. Who compares two close units: pound and kilogram, quart and liter. Track objects most groups match wrongly, to show one in the synthesis."
+      },
+      "synthesis": {
+        "prompts": [
+          "Did your original groups match the objects to the same units?",
+          "Which objects or units were the hardest to match? Why?",
+          "What is wrong with this match? Where do these cards belong, and why?",
+          "Which is more: 1 pound or 1 kilogram? How do you know?"
+        ],
+        "stamps": [
+          "Each unit measures one attribute: length, volume, or weight or mass.",
+          "A loaf of bread is about 1 pound and a textbook is about 1 kilogram, so a kilogram is more than a pound."
+        ]
+      },
+      "responses": [
+        "Say: “Put all the units of length together. What’s left?” If they stall: “What does a cup measure, and what does a pound measure?” Let the group re-sort by what each unit measures.",
+        "Say: “Textbook: about 1 kilogram. Bread: about 1 pound. Where does the peanut butter go?” If they stall, hold the textbook, then the bread: “Which is heavier?”",
+        "Ask: “What does this unit measure?” Then tell the group, as IM does, that today weight and mass go together: we mean the weight of objects on Earth’s surface.",
+        "Ask: “Why is that unit closest? Compare it with something you know.” If they stall: “Which card here weighs about as much as the mouse?” Have the student say: “The mouse is closest to 1 ounce because it is about the same weight as a slice of bread.”"
+      ]
     }
   }
 }

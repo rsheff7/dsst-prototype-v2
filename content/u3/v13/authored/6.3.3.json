@@ -1,0 +1,91 @@
+{
+  "code": "6.3.3",
+  "notes": [
+    "Draft, authored 2026-12-10, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two. Frame 1 (“Whenever the unit is ___, it takes ___ of them, because ___.”) for the cool-down and 3.2; frame 2 (“The ___ the unit, the ___ of them it takes.”) for the 3.1 warm-up.",
+    "Math checked by hand: cool-down 38 kg ≈ 83.8 lb, 6 oz ≈ 170.1 g, 180 gal ≈ 681 L, 29 m³ ≈ 1,024 ft³, so each smaller number goes with the larger unit, as IM says. 3.1 printer paper ≈ 21.6 cm wide: 21.6 ÷ 6 = 3.6 green rods, 21.6 ÷ 9 = 2.4 blue rods. 3.2 25 rods × 10 = 250 cubic centimeters; 16 cubic inches ≈ 262 cubic centimeters; 6 m ≈ 19.7 ft (IM: 20); 20 ÷ 4 = 5 ml per teaspoon, 100 ÷ 5 = 20 teaspoons, 15 × 5 = 75 ml, 15 ÷ 5 = 3 (the error).",
+    "Doubt, for the lead: 3.2’s plan lists have 5 errors and 5 questions, so the script would pair them by position, but they don’t line up (Station 1’s rods error would get “Before you measure: which unit will take more?”). I authored pairs that keep the plan’s wording and reorder the questions: Station 1 → “How many cubes in one rod?”, Station 2 → “Before you measure…”, Station 4 → “Which unit is smaller? Which took more?”, Station 5 → “Is your teaspoon level…?”, 15 teaspoons → “Which unit is bigger?”. The Station 2 and Station 4 matches are loose; responses add IM’s fix (measure from zero; switch the scale’s unit). Delete the authored pairs if you want the plan’s order.",
+    "3.1 pairs authored: one error, three plan questions. The pair uses “If each rod covers more paper…”; the response draws on rehearsal m1 (“Test it.”).",
+    "3.1’s 3.6 and 2.4 rods are not in IM; the stamp says “between 3 and 4” and “between 2 and 3,” as the plan does. Students are not told the rods’ lengths, so the reads don’t use them.",
+    "3.2 is the crux: its reads come from the plan’s Three Reads (they cover only Station 2, feet and meters), so none are authored here."
+  ],
+  "clo": {
+    "content": "Students will measure the same quantity in two units, generalize that it takes more of a smaller unit and fewer of a larger unit, and use that to estimate a measurement in another unit.",
+    "language": "Students will generalize, out loud and in writing, why one unit took more than another, stating the rule with “smaller unit,” “larger unit” and “same quantity.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "Whenever the unit is larger, it takes fewer of them, because each larger unit measures more of the same quantity. So 38 is kilograms and 84 is pounds; 6 is ounces and 170 is grams; 180 is gallons and 680 is liters; 29 is cubic meters and 1024 is cubic feet.",
+    "mathChecked": true
+  },
+  "activities": {
+    "3.1": {
+      "stamp": "It takes more of a smaller unit to measure the same length. The green rods are shorter, so it takes between 3 and 4 green rods to cross the paper, but only between 2 and 3 blue rods.",
+      "strongSentence": "The smaller the unit, the more of them it takes. The green rods are a smaller unit than the blue rods, so it takes more green rods to measure the same quantity, the width of the paper.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "More of the longer rods, because “more” goes with “larger” (IM).", "bpq": "If each rod covers more paper, do you need more rods or fewer?" }
+      ],
+      "reads": {
+        "r1": "We measure the width of a sheet of printer paper with rods lined up end to end.",
+        "r2": "There are two sizes of rods: the green rods are shorter than the blue rods. We are asked which color it takes more of.",
+        "r3": "Picture the rods across the paper: a shorter rod covers less each time. Draw it, or check with the rods after everyone predicts."
+      },
+      "monitor": {
+        "directionsCfs": "Predict first, then say why: “The ___ the unit, the ___ of them it takes.”",
+        "grouping": "Alone, then whole class: rods held up, quiet think time without them, then share. Rods only after everyone predicts (IM).",
+        "strategies": "Who says the shorter green rods take more. Who links “more” to the bigger blue rods. Who draws the rods across the paper. Ask one of each to share, then let students check with the rods."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which rod did you choose, and why?",
+          "Which rod is longer? Does each blue rod cover more or less of the paper?",
+          "How could we check with the rods?"
+        ],
+        "stamps": [
+          "It takes more green rods, because they are shorter than the blue rods.",
+          "It takes more of a smaller unit and fewer of a larger unit to measure the same length."
+        ]
+      },
+      "responses": [
+        "Say: “Test it. Line up the blue rods, then the green.” If they stall: “If each rod covers more of the paper, do you need more rods or fewer?” Let the student say: “The blue rods are longer, so it takes fewer of them.”"
+      ]
+    },
+    "3.2": {
+      "stamp": "It takes more of a smaller unit and fewer of a larger unit to measure the same quantity. The box is 16 cubic inches or 250 cubic centimeters; the length is 6 meters or 20 feet.",
+      "strongSentence": "Whenever the unit is smaller, it takes more of them, because each smaller unit measures less of the same quantity. It took 20 feet but only 6 meters. Salt is about 5 milliliters per teaspoon, so 100 milliliters is about 20 teaspoons, and 15 teaspoons fill about 75 milliliters.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Station 1: counting the 10-cube rods instead of the cubes, so 25 instead of 250 (IM).", "bpq": "The question asks for cubes. How many cubes in one rod?" },
+        { "error": "Station 2: measuring from the ruler’s end, not zero, or letting the ruler veer (IM).", "bpq": "Before you measure: which unit will take more?" },
+        { "error": "Station 4: not switching the scale’s unit, or saying weight and mass can’t be compared (IM).", "bpq": "Which unit is smaller? Which took more?" },
+        { "error": "Station 5: heaped or half-full teaspoons, which hide the 5 to 1 pattern (IM).", "bpq": "Is your teaspoon level with the top?" },
+        { "error": "15 teaspoons → 3 milliliters: dividing by 5 instead of multiplying (IM).", "bpq": "Which unit is bigger? So which number should be bigger?" }
+      ],
+      "monitor": {
+        "directionsCfs": "At each station, say which unit took more and which is smaller. Then say the rule: “Whenever the unit is ___, it takes ___ of them, because ___.”",
+        "grouping": "Five groups, one per station, rotating through all five stations. Then each group answers the summary questions together (IM).",
+        "strategies": "Who uses the counts to say which unit is smaller: 250 cubic centimeters and 16 cubic inches, 20 feet and 6 meters, 4 quarts and a little less than 4 liters. Who orders gram, ounce, pound, kilogram from Station 4. For the salt, who scales the table by 5 and who uses about 5 milliliters per teaspoon. At Station 5, check for level teaspoons."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which is larger, a cubic inch or a cubic centimeter? How do the counts show it?",
+          "Why did it take more feet than meters?",
+          "What is the same about every station’s reason?",
+          "What surprised you from the measuring?"
+        ],
+        "stamps": [
+          "It takes more of a smaller unit and fewer of a larger unit to measure the same quantity.",
+          "Salt is about 5 milliliters per teaspoon: 100 milliliters is about 20 teaspoons, and 15 teaspoons is about 75 milliliters."
+        ]
+      },
+      "responses": [
+        "Ask: “The question asks for cubes. How many cubes in one rod?” Have the student count again: 25 rods of 10 cubes is 250 cubic centimeters.",
+        "Show the group how to start at zero and measure along the edge (IM). Ask: “Before you measure: which unit will take more?” Then have them check their counts against that.",
+        "Show how to switch the scale’s unit for each object. If a student says weight and mass can’t be compared, say we mean weight on Earth’s surface (IM). Then ask: “Which unit is smaller? Which took more?”",
+        "Ask: “Is your teaspoon level with the top?” Repeat the straightedge demonstration (IM), then have the group refill and recount.",
+        "Ask: “Which unit is bigger? What does that tell you about the numbers?” If they stall: “In your table, how many milliliters did 4 teaspoons fill?” Let the group see 15 teaspoons is about 75 milliliters."
+      ]
+    }
+  }
+}

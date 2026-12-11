@@ -1,0 +1,123 @@
+{
+  "code": "6.3.8",
+  "notes": [
+    "Draft, authored 2026-12-10, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two: “For every ___, the ___ changes by ___ because ___.” and “So I multiply (or divide) ___ by ___ to find the ___.” Every strong sentence uses frame 1. Frame 2 can’t pass the script’s check unless a sentence says “(or divide)” word for word, so where a sentence follows it, it says “So I multiply …” or “So I divide …”; a reviewer may want frame 2 reworded.",
+    "Math checked by hand: cool-down 10 ÷ 6 = \\(\\frac{5}{3}\\), 45 × \\(\\frac{5}{3}\\) = 75, 6 ÷ 10 = 0.6, 45 × 0.6 = 27; 8.1 12 ÷ 75 = 0.16, 30 × 0.16 = 4.8, 75 ÷ 12 = 6.25, 8 × 6.25 = 50, 30 ÷ 6.25 = 4.8; 8.2 24 − 3 − 3.4 = 17.6, 17.6 − 6.4 = 11.2, 11.2 − 6.4 = 4.8, 24 ÷ 6.4 = 3.75 hours = 3 hours 45 minutes, 8:00 + 3:45 = 11:45 a.m., 8:00 to 10:30 = 2.5 hours, 24 ÷ 2.5 = 9.6, 9.6 − 3.4 = 6.2, 3.4 × 2.5 = 8.5, 24 − 8.5 = 15.5, 15.5 ÷ 2.5 = 6.2; 8.3 2 miles in 12 minutes = 10 miles per hour, 1 mile in 24 minutes = 2.5 miles per hour, 10 − 2.5 = 7.5, 15 ÷ 6 = 2.5, 15 ÷ 24 = \\(\\frac{5}{8}\\), 2.5 + \\(\\frac{5}{8}\\) = \\(3\\frac{1}{8}\\), 10 + 2.5 = 12.5, 5 ÷ 12.5 = 0.4 hours = 24 minutes.",
+    "Doubt: frame 1 speaks of how a quantity “changes by” an amount “for every” unit. It fits the crux and 8.3 (distance apart) well; for the cool-down and 8.1 it reads as “the distance changes by \\(\\frac{5}{3}\\) feet for every second,” which is right but less natural than “the speed is \\(\\frac{5}{3}\\) feet per second.”",
+    "Pairs: 8.1 is authored (plan lists differ); “Can you find 4.8 another way?” is a discussion question, so it moves to the synthesis prompts. 8.2 is authored because the plan’s two lists are the same length but not in matching order (the script would have paired “3 hours 75 minutes” with “How much closer do they get each hour?”); reordered so each error gets the question that fixes it, all in the plan’s wording. 8.3 uses the plan’s pairs as they are (they line up)."
+  ],
+  "clo": {
+    "content": "Students will calculate speed and pace as unit rates and use them to find unknown distances and times, including when two people move toward or away from each other at constant speeds.",
+    "language": "Students will explain out loud how two speeds change the distance apart by the same amount each hour and how that rate finds an unknown time, using “speed,” “pace,” “per” and “miles per hour.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "For every second, the distance changes by \\(\\frac{5}{3}\\) feet because 10 ÷ 6 = \\(\\frac{5}{3}\\) feet per second is the penguin’s speed. So I multiply 45 by \\(\\frac{5}{3}\\) to find the distance: 75 feet. Its pace is 6 ÷ 10 = 0.6 seconds per foot, so 45 feet takes 45 × 0.6 = 27 seconds.",
+    "mathChecked": true
+  },
+  "activities": {
+    "8.1": {
+      "stamp": "A ratio of distance and time has two unit rates. 12 miles in 75 minutes is a speed of 0.16 miles per minute and a pace of 6.25 minutes per mile. Use either one: 30 minutes is 4.8 miles, and 8 miles is 50 minutes.",
+      "strongSentence": "For every minute, the distance changes by 0.16 miles because 12 ÷ 75 = 0.16 miles per minute is his speed. So I multiply 30 by 0.16 to find the distance: 4.8 miles. His pace is 75 ÷ 12 = 6.25 minutes per mile, so 8 miles takes 8 × 6.25 = 50 minutes.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Stopping at “12 ÷ 75” because it “doesn’t come out even.”", "bpq": "12 out of 75. What would that be out of 100?" },
+        { "error": "Calling 6.25 a speed in miles per minute, when it is a pace: 6.25 minutes per mile.", "bpq": "Is your number miles per minute, or minutes per mile?" }
+      ],
+      "reads": {
+        "r1": "Andre’s dad is training for a race on a treadmill. He runs at the same rate the whole time.",
+        "r2": "12 miles in 75 minutes. We are asked how long 8 miles takes, and how far he runs in 30 minutes.",
+        "r3": "Find the speed (12 ÷ 75 miles per minute) or the pace (75 ÷ 12 minutes per mile) and use it. Or scale the table: 30 is 75 × 0.4."
+      },
+      "monitor": {
+        "directionsCfs": "Name your unit rate with “per,” and say if it is a speed or a pace: “For every ___, the ___ changes by ___ because ___.”",
+        "grouping": "Pairs: 3 minutes of quiet think time, share with a partner, then a whole-class discussion. In the synthesis, students share again with a new partner (IM, MLR1: Stronger and Clearer Each Time).",
+        "strategies": "IM’s four ways: the speed (0.16 miles per minute × 30), the pace (30 ÷ 6.25), a scale factor (75 × 0.4 = 30, so 12 × 0.4) and scaling up (30 × 2.5 = 75, so 12 ÷ 2.5). Note who uses each, so each way is shared and written down."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you find how far he runs in 30 minutes? Can you find 4.8 another way?",
+          "Is 0.16 miles per minute or minutes per mile? What about 6.25?",
+          "Which is the speed and which is the pace? How do you know?",
+          "When was the speed easier to use? When was the pace easier?"
+        ],
+        "stamps": [
+          "Miles per minute is a speed: 12 ÷ 75 = 0.16 miles per minute.",
+          "Minutes per mile is a pace: 75 ÷ 12 = 6.25 minutes per mile, so 8 miles takes 50 minutes."
+        ]
+      },
+      "responses": [
+        "Ask: “12 out of 75. What would that be out of 100?” If they stall: “Can you make \\(\\frac{12}{75}\\) simpler first?” Let the student find 0.16, then multiply by 30.",
+        "Ask: “Is your number miles per minute, or minutes per mile?” Have the student label it, then say: “6.25 minutes per mile is his pace.”"
+      ]
+    },
+    "8.2": {
+      "stamp": "When two people walk toward each other, the distance apart shrinks by both speeds together each hour: 3 + 3.4 = 6.4 miles. So 24 miles takes 24 ÷ 6.4 = 3.75 hours, and they meet at 11:45 a.m.",
+      "strongSentence": "For every hour, the distance apart changes by 6.4 miles because Kiran walks 3 and Clare walks 3.4 miles per hour toward each other. So I divide 24 by 6.4 to find the time: 3.75 hours, or 3 hours 45 minutes. They meet at 11:45 a.m.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Taking off only Kiran’s 3 miles, so the 1-hour row says 21.", "bpq": "Where is Clare after 1 hour? Show both of them." },
+        { "error": "Reading 3.75 hours as 3 hours 75 minutes: “11:75, so 12:15.”", "bpq": "0.75 hours. How many minutes is that?" },
+        { "error": "Calling 9.6 Kiran’s jogging speed, when it is both friends together.", "bpq": "Is 9.6 Kiran alone, or both of them?" },
+        { "error": "Saying Kiran is “not correct”: the meeting time is right, but the place would be Clare’s house.", "bpq": "Same meeting time? Same meeting place?" },
+        { "error": "Language: calling 6.4 “their speed.” Each walker has a speed; 6.4 is how many miles the distance apart decreases each hour.", "bpq": "How much closer do they get each hour? Why that much?" }
+      ],
+      "monitor": {
+        "directionsCfs": "Name each speed with “per,” and say how you used it: “For every hour, the distance apart changes by ___ because ___.”",
+        "grouping": "Groups of 3–4: a few minutes of quiet think time on the first two questions, then share with a partner. Pause to display a solution to each; then 8–10 minutes in groups, each group assigned one problem to explain on a visual display (IM).",
+        "strategies": "Who takes off both walks each hour (24 − 3 − 3.4). Who uses a four-column table or a sketch of the trail with distances marked off (IM). Who adds the speeds to 6.4. For the jog, who finds 9.6 together, then 9.6 − 3.4. Share from most common to least common (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did your group set up the table?",
+          "Where does each group’s way show the 6.4?",
+          "Why does the distance apart shrink by 6.4 miles, not 3 or 3.4?",
+          "If they meet at 10:30 a.m., how much closer do they get each hour? How does that give Kiran’s speed?"
+        ],
+        "stamps": [
+          "Each hour, the distance apart shrinks by 3 + 3.4 = 6.4 miles, so they meet after 24 ÷ 6.4 = 3.75 hours, at 11:45 a.m.",
+          "Meeting after 2.5 hours means 24 ÷ 2.5 = 9.6 miles closer each hour together, so Kiran jogged 9.6 − 3.4 = 6.2 miles per hour."
+        ]
+      },
+      "responses": [
+        "Ask: “Where is Clare after 1 hour? Show both of them.” If they stall: “Make a column for Kiran and one for Clare. How far has each walked after 1 hour?”",
+        "Ask: “0.75 hours. How many minutes is that?” Let the student find 45 minutes, then add 3 hours 45 minutes to 8:00 a.m.: 11:45 a.m.",
+        "Ask: “Is 9.6 Kiran alone, or both of them?” Let the student take off Clare’s 3.4: Kiran jogged 6.2 miles per hour.",
+        "Ask: “Same meeting time? Same meeting place? Which part is wrong?” Let the student say Kiran is right about the time, and only the place changes.",
+        "Ask: “How much closer do they get each hour? Why that much?” Have the student say: “For every hour, the distance apart changes by 6.4 miles because 3 + 3.4 = 6.4.”"
+      ]
+    },
+    "8.3": {
+      "stamp": "Different unit rates answer different questions, so say what each one measures. Jada bikes 10 miles per hour and her cousin swims 2.5. Moving apart, the distance grows by both: 12.5 miles each hour, so 5 miles takes 0.4 hours, or 24 minutes.",
+      "strongSentence": "For every hour, the distance apart changes by 12.5 miles because Jada bikes 10 and her cousin swims 2.5 miles per hour in opposite directions. Jada is 7.5 miles per hour faster. After 15 minutes they are 2.5 + \\(\\frac{5}{8}\\) = \\(3\\frac{1}{8}\\) miles apart, and 5 ÷ 12.5 = 0.4 hours, or 24 minutes.",
+      "mathChecked": true,
+      "reads": {
+        "r1": "Jada bikes and her cousin swims. They start at the same pier and move away from each other.",
+        "r2": "Jada bikes 2 miles in 12 minutes. Her cousin swims 1 mile in 24 minutes. We are asked who is faster and by how much, how far apart they are after 15 minutes, and how long until they are 5 miles apart.",
+        "r3": "Compare the same time or the same distance. Find each pace or speed, with units. Add the distances, or the speeds, since they move apart. A drawing or number line can help."
+      },
+      "monitor": {
+        "directionsCfs": "Label every rate with its units, and say if it is a speed or a pace: “For every ___, the ___ changes by ___ because ___.”",
+        "grouping": "Alone: a few minutes of quiet think time on the two questions, then a brief whole-class discussion (IM).",
+        "strategies": "IM’s list: a drawing or diagram, the same time (in 24 minutes, 4 miles and 1 mile), the same distance, each pace, each speed, and the combined speed (12.5 miles per hour). Share a drawing first, then most common to least common (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Who is faster? How did you decide, and what units did you use?",
+          "Which unit rate helped most to find how far apart they are after 15 minutes?",
+          "Which unit rate helped most to find how long until they are 5 miles apart?",
+          "How did moving away from each other change the problem?"
+        ],
+        "stamps": [
+          "Say what a unit rate measures: 6 minutes per mile is Jada’s pace, and 10 miles per hour is her speed.",
+          "Moving apart, the distance grows by both speeds together: 10 + 2.5 = 12.5 miles per hour."
+        ]
+      },
+      "responses": [
+        "Ask: “Label the units. What does 24 minutes per mile mean?” If they stall: “Who takes longer to go 1 mile?” Don’t tell them pace works backwards.",
+        "Ask: “Moving apart: does the gap grow by one distance or both?” Have the student sketch the pier with one going each way, then add: 2.5 + \\(\\frac{5}{8}\\) = \\(3\\frac{1}{8}\\) miles."
+      ]
+    }
+  }
+}

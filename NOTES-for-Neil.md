@@ -1,0 +1,70 @@
+# Notes for Neil: planning app v1.3.0 (DSST Dec 4 edits)
+
+Branch `v1.3.0-dsst-edits`, cut from `main` at release 2026.50.1. Not merged; Robert decides when.
+
+## First: your Dec 9 merge dropped v1.2.0 planning features
+
+`bf91f16` (the merge that shipped 2026.50.1) replaced `src/components/plan/PlanApp.tsx` with an older copy, so production lost R2 (script boxes), R3 (predict first), R5/R6 (level-labeled supports) and R11 (section colors) from v1.2.0. This branch restores the `dec4-review` version first (commit `a7daf63`) and then rebuilds on it. If you merge other work into `main` before this lands, please take this branch's `PlanApp.tsx` whole.
+
+## PlanState v2 (`src/types/plan.ts`)
+
+- `schemaVersion: 2`.
+- Step keys: `endGoal`, `clo`, `coolDown`, `activities`, `lessonSynthesis`, `record`.
+- `completion: CompletionKey[]` holds step keys plus `act.4A` … `act.4F`. A card key is added once that card is done for every chosen activity; each activity's own progress is `act[id].done`.
+- `actCursor`: `"select"` or `"<activityId>:<card>"`, for example `"11.3:4B"`.
+- `activitiesSelected` starts as `[cruxId]`.
+- `clo.teacherDraft` and `coolDown.exemplar` hold the teacher's text.
+- `act[activityId]` holds the teacher's work on cards 4A–4F (`ActPlan`):
+  - `exemplar` and `strategies`
+  - `misconceptions[{error,bpq}]`
+  - `reads{r1,r2,r3}` and `launchScript`
+  - `monitor{directionsCfs,grouping,strategies}` and `monitorScript`
+  - `synthesis{prompts,stamps}`
+  - `rehearsal[{errorRef,response}]`
+  - `done[]`
+- `reveals[key] = {revealedAt, withInput}` records every Submit-then-reveal. Keys are `clo`, `coolDown`, `<id>:4A`, `<id>:4B`, `<id>:4C:r1..r3`, `<id>:4D`, `<id>:4E` and `<id>:4F:<errorRef>`. `withInput: false` means a coach pressed "Show Premo's version" before writing, which could also serve as card-level telemetry.
+- Kept from v1: `shown`, `ticks`, `flags`, `said`, `cells`, `levels`, `started`, `view`.
+- `legacy` (optional) holds v1 work with no v2 field. That is the old Step 2 "strong sentence at the crux" plus any scripts other than the crux launch and send-to-work ones. It prints in the record.
+
+Field paths are written to be usable for the server allowlist (§2.3). The free-text fields are the teacher-text ones above. The privacy hint "Use student initials only." sits under the boxes in 4B, 4D (strategies to monitor) and 4F. There is no PII stripping.
+
+## `src/lib/persistence/planStore.ts`
+
+- `load(lessonId, cruxId)` reads `dsst-plan:v2:<id>`. If that's missing, it migrates the v1 key `dsst-plan:<id>` (`migrateV1toV2`) and leaves the v1 key untouched.
+- `save(lessonId, plan)` writes to localStorage and returns a boolean.
+- `share(lessonId, coachEmail)` is a **stub** that throws "not implemented".
+- All three are async so you can swap in Supabase (`plans.state`) behind the same interface.
+- PlanApp is the only caller. No planning component touches localStorage.
+- PlanApp saves 500 ms after typing stops, on blur, on Submit and "Save my work", and when the page is hidden or closed (`pagehide` and `visibilitychange`).
+- Start over saves `freshPlan()` rather than deleting, so the v1 save is never migrated again. A server `delete` would need the same care.
+
+## Your files I touched
+
+- `src/lib/version.ts`: `BUILD = '2026.50.2'`, `RELEASE_LABEL = 'Dec 11, 2026'`. Set by hand; I didn't run `npm run release`.
+- `src/components/u3/U3Notice.tsx`: the pilot banner now reads `Version 2026.50.2 · Dec 11, 2026`.
+- `src/components/tools/LessonPathway.tsx`: these are additive only.
+  - It exports `PathwayTeacherView`.
+  - `onNavigate` is now optional, and the bottom nav hides without it.
+  - There is a new optional `teacherView` prop. It drops the tool info, shows each activity open with its "Key idea students walk away with", swaps the close section, and hides "Differentiation for this learner".
+  - The coach call sites (`/lesson`, PrepApp) are unchanged. I checked `/lesson` with the sample lesson, and it looks and behaves as before.
+- `src/lib/sections.ts`: `sectionOfStep` also accepts the new keys. `sectionOfActCard` is new.
+
+## New files
+
+- `src/types/plan.ts`
+- `src/lib/persistence/planStore.ts`
+- `src/components/plan/SubmitReveal.tsx`
+- `src/lib/u3/v13Types.ts`
+- `src/lib/u3/v13Content.ts`: static imports, so a missing lesson file fails the build.
+- `src/lib/u3/toPathway.ts`: turns the planning lesson into `LessonData` for the pathway. It never loads the coach suite's own generation of a lesson.
+- `scripts/build-v13-content.ts`
+- `content/u3/v13/**`
+
+## Against the Technical Design
+
+I worked from the sections the build directions cite (§2.3 allowlist, §6.4 planStore), not a full re-read, and found no conflicts there. Things you may want to settle:
+
+- Completion is per card per activity in `act[id].done`, with the `act.4X` summary key added only when all chosen activities are done. If your `completion text[]` column should hold per-activity keys (`act.11.3.4A`), say so and I'll change it.
+- `reveals` is a new top-level map, not in the design.
+- `usePrepState.ts` (coach side, `/u3`, `/prep`) still uses localStorage directly; this build left it alone.
+- The phone layout has no desktop breakpoint. I removed the one desktop media query from `plan.module.css`.

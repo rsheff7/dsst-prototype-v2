@@ -1,0 +1,157 @@
+{
+  "code": "6.3.13",
+  "notes": [
+    "Draft, authored 2026-12-10, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two.",
+    "Math checked by hand: cool-down 60 ÷ 2 = 30, 60 ÷ 10 = 6, 60 ÷ 4 = 15, 15 × 3 = 45; 13.1 1 of 10 parts = 10%, 1 of 2 = 50%, 3 of 4 = 75%; crux 10 ÷ 2 = 5, 2,000 ÷ 2 = 1,000, 24 ÷ 2 = 12, 2,000 ÷ 10 = 200, 10 ÷ 10 = 1, 24 ÷ 10 = 2.4 (2 hours 24 minutes), 24 ÷ 4 × 3 = 18, 2,000 ÷ 4 × 3 = 1,500, 10 ÷ 4 × 3 = 7.5; 13.3 9 × 2 = 18, 9 × 4 = 36, 9 × 10 = 90, 9 ÷ 3 × 4 = 12, 9 ÷ 3 × 2 = 6 (check: \\(\\frac{3}{2}\\) × 6 = 9); 13.4 7 ÷ 14 = \\(\\frac{1}{2}\\), 5 ÷ 20 = \\(\\frac{1}{4}\\), 3 ÷ 30 = \\(\\frac{1}{10}\\), 6 ÷ 8 = \\(\\frac{3}{4}\\), 20 ÷ 5 = 4, so 4% is left over.",
+    "13.1 pairs: the plan has 2 misconceptions and 3 back-pocket questions. “How many equal parts is the tape cut into?” is not paired; it is used in the first response.",
+    "13.2 pairs: the plan has 2 misconceptions and 3 back-pocket questions, and none of the questions addresses reading 2.4 hours as 2 hours 4 minutes. That pair’s question (“How many minutes is 0.4 of an hour?”) is authored, not the plan’s wording: a reviewer should check it. “How much of 100% is 50%?” (IM’s get-started scaffold) is not paired; it is in the synthesis prompts. “What fraction of the number is 75%?” is used in the first response.",
+    "13.3 pairs: the plan has 2 misconceptions and 3 back-pocket questions. “If 9 is a quarter, what is the whole?” is not paired; it is in the synthesis prompts.",
+    "13.4 pairs: the plan has 1 misconception and 2 back-pocket questions. “What percentage is one quarter?” is used in the response.",
+    "13.4 is optional in IM; it is authored in full anyway.",
+    "13.1’s strong sentence uses frame 2 for tape C only and names A and B after it; IM’s warm-up asks only for the percentages, so a reviewer may prefer a plainer sentence."
+  ],
+  "clo": {
+    "content": "Students will find 10%, 25%, 50% and 75% of a quantity by reasoning about the fractions \\(\\frac{1}{10}\\), \\(\\frac{1}{4}\\), \\(\\frac{1}{2}\\) and \\(\\frac{3}{4}\\), and generalize a process for each.",
+    "language": "Students will explain, out loud and in writing, how to find a benchmark percentage of any number and generalize the steps, using “fraction,” “of that number,” “divide by” and “multiply by.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "50% of a number is the same as \\(\\frac{1}{2}\\) of that number, which means 50% of 60 minutes is 30 minutes. In the same way, 10% is \\(\\frac{1}{10}\\), so I divide by 10: 6 minutes. 75% is \\(\\frac{3}{4}\\), so I divide by 4 and multiply by 3: 45 minutes.",
+    "mathChecked": true
+  },
+  "activities": {
+    "13.1": {
+      "stamp": "The whole tape is 100%. A fraction of the tape is also a percentage: \\(\\frac{1}{10}\\) is 10%, \\(\\frac{1}{2}\\) is 50%, and \\(\\frac{3}{4}\\) is 75%.",
+      "strongSentence": "Tape C has 3 of 4 equal parts shaded, and 75% is \\(\\frac{3}{4}\\) of 100%, so 75% of any number is \\(\\frac{3}{4}\\) of it. C is 75% shaded. In the same way, A is \\(\\frac{1}{10}\\) shaded, or 10%, and B is \\(\\frac{1}{2}\\), or 50%.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Writing “1%” for A because one box is shaded.", "bpq": "If the whole tape is 100%, what is each box?" },
+        { "error": "Writing “3%” for C, counting shaded parts.", "bpq": "What fraction is shaded? What percentage is that?" }
+      ],
+      "reads": {
+        "r1": "Three tapes are the same length, and part of each is shaded. We want to know how much of each tape is shaded.",
+        "r2": "Each whole tape is 100%. A has 10 equal parts with 1 shaded, B has 2 with 1 shaded, and C has 4 with 3 shaded. We are asked for a percentage for each.",
+        "r3": "Count the equal parts and find what one part is worth. Or name the shaded part as a fraction first, \\(\\frac{3}{4}\\), then as a percentage."
+      },
+      "monitor": {
+        "directionsCfs": "Say what fraction is shaded, then the percentage. Use “fraction”: “The shaded part is ___ of the tape, so it is ___%.”",
+        "grouping": "Pairs: display the image and take a few noticings first, then 1–2 minutes of quiet think time, then partner and whole-class discussion (IM).",
+        "strategies": "Who counts equal parts and says each part of A is 10%. Who sees B is half. Who names C two ways, \\(\\frac{3}{4}\\) of the diagram and 75%: share this one."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you find the percentage shaded for each tape?",
+          "What is the whole tape worth? How does that help with one box of A?",
+          "C is \\(\\frac{3}{4}\\) shaded. What is another way to say that?"
+        ],
+        "stamps": [
+          "Each whole tape is 100%, so one of 10 equal parts is 10%.",
+          "\\(\\frac{3}{4}\\) of the diagram and 75% of the diagram name the same shaded part."
+        ]
+      },
+      "responses": [
+        "Ask: “If the whole tape is 100%, what is each box?” If they stall: “How many equal parts is the tape cut into?” Let the student work out that each box is 10%.",
+        "Ask: “What fraction is shaded? What percentage is that?” Let the student say 3 of 4 equal parts is \\(\\frac{3}{4}\\), and \\(\\frac{3}{4}\\) of 100% is 75%."
+      ]
+    },
+    "13.2": {
+      "stamp": "Benchmark percentages are fractions of the number: 50% is \\(\\frac{1}{2}\\), 10% is \\(\\frac{1}{10}\\), and 75% is \\(\\frac{3}{4}\\). So 75% of a 24-hour day is 24 ÷ 4 × 3 = 18 hours, and this works for any number.",
+      "strongSentence": "75% of a number is the same as \\(\\frac{3}{4}\\) of that number, which means I divide by 4 and multiply by 3, or multiply by \\(\\frac{3}{4}\\). So 75% of a 24-hour day is 18 hours, 75% of a 2,000-kilometer trip is 1,500 kilometers, and 75% of 10 liters of milk is 7.5 liters.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Writing “Multiply by 75” as the rule for 75%.", "bpq": "Does your rule work on the 24-hour day?" },
+        { "error": "Reading 2.4 hours as 2 hours 4 minutes.", "bpq": "How many minutes is 0.4 of an hour?" }
+      ],
+      "monitor": {
+        "directionsCfs": "Do the first three of each set in your head. For each “any number” question, write a rule: name the fraction, say “of that number,” and say what you divide or multiply by.",
+        "grouping": "Alone, then partners: quiet think time, then share your explanation with a partner (IM). Premo’s plan makes the share 2–3 Stronger and Clearer rounds on the 75% rule.",
+        "strategies": "Who halves for 50% and divides by 10 for 10%. Who divides by 4 and multiplies by 3 for 75%. Who builds 75% from 50% and 25% (12 + 6 = 18 hours). Who multiplies by the fraction or decimal. Note who names \\(\\frac{3}{4}\\), who writes only steps, and who writes “Multiply by 75.”"
+      },
+      "synthesis": {
+        "prompts": [
+          "How much of 100% is 50%? How did that help you find 50% of each amount?",
+          "How did you find 10% of a 24-hour day? What is 2.4 hours in hours and minutes?",
+          "How can you find 75% of any number? Why do your steps work?",
+          "Who multiplied by a fraction instead? How is that the same as dividing by 4 and multiplying by 3?"
+        ],
+        "stamps": [
+          "50%, 10% and 75% of a quantity are \\(\\frac{1}{2}\\), \\(\\frac{1}{10}\\) and \\(\\frac{3}{4}\\) of that quantity.",
+          "To find 75% of any number, divide by 4 and multiply by 3, or multiply by \\(\\frac{3}{4}\\): 75% of 2,000 kilometers is 1,500 kilometers."
+        ]
+      },
+      "responses": [
+        "Say: “Try your rule on the 24-hour day. Does it make sense?” If not: “Is 75% of a day more or less than a whole day?” Then: “What fraction of the number is 75%?” Let the student rewrite the rule.",
+        "Ask: “How many minutes is 0.4 of an hour?” If they stall: “What is \\(\\frac{1}{10}\\) of an hour? How many tenths is 0.4?” Let the student say 2.4 hours is 2 hours 24 minutes."
+      ]
+    },
+    "13.3": {
+      "stamp": "When we know a percentage and its value, the fraction works backward: 9 is \\(\\frac{1}{4}\\) of the number, so the number is 9 × 4 = 36. 9 is 150%, \\(\\frac{3}{2}\\) of the number, so the number, 6, is less than 9.",
+      "strongSentence": "150% of a number is the same as \\(\\frac{3}{2}\\) of that number, which means 9 is 3 halves of it. One half is 9 ÷ 3 = 3, so the number is 3 × 2 = 6. In the same way, 9 is 50% of 18, 25% of 36, 10% of 90 and 75% of 12.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Treating 9 as 100% and answering 4.5 (IM).", "bpq": "Point to the 9 on the diagram. Is it the whole or a part?" },
+        { "error": "Finding 150% of 9, 13.5, instead of the number 9 is 150% of.", "bpq": "Is 9 more or less than the whole for 150%?" }
+      ],
+      "reads": {
+        "r1": "There is no story here: five questions about the number 9. We explain how we find each answer in our heads.",
+        "r2": "9 is the part each time, not 100%. The percentages are 50%, 25%, 10%, 75% and 150%. We are asked for the whole number in each.",
+        "r3": "Use the fraction backward: 9 is half, a quarter or a tenth, so multiply 9 by 2, 4 or 10. For 75% and 150%, find one quarter or one half first. Or draw a tape like IM’s."
+      },
+      "monitor": {
+        "directionsCfs": "Spend most of your time on how you reasoned. Name the fraction: “9 is ___ of the number, so the number is ___.”",
+        "grouping": "Alone, then partners: quiet think time, then share your explanations with a partner (IM), then the whole class.",
+        "strategies": "Who multiplies 9 by 2, 4 and 10. Who finds \\(\\frac{1}{4}\\) is 3 for 75% (whole 12). Who finds \\(\\frac{1}{2}\\) is 3 for 150% (whole 6). Who draws a tape. Look for the fractions students used."
+      },
+      "synthesis": {
+        "prompts": [
+          "In “9 is 50% of what number?”, is 9 the whole or a part? How do you know?",
+          "If 9 is a quarter, what is the whole? What fraction did you use?",
+          "How did you find the number for 75%? Who did it another way?",
+          "Why is the answer for 150% less than 9?"
+        ],
+        "stamps": [
+          "9 is \\(\\frac{1}{4}\\) of the number, so the number is 9 × 4 = 36.",
+          "9 is 150%, more than 100%, so the whole is less than 9: one half is 3, and the whole is 6."
+        ]
+      },
+      "responses": [
+        "Say: “Point to the 9 on the diagram. Is it the whole or half?” If not: “If 9 is one half, what are both halves together?” Let the student find 18 without being told to double.",
+        "Ask: “Is 9 more or less than the whole? So is your answer more or less than 9?” If not: “If 9 is 150%, is 9 bigger or smaller than 100%?” Let the student see 13.5 is too big."
+      ]
+    },
+    "13.4": {
+      "stamp": "To match a percentage, name the fraction first: 5 is \\(\\frac{1}{4}\\) of 20, so 5 is 25% of 20, not 4%. 20 is 4 times 5, so 20 is 400% of 5.",
+      "strongSentence": "25% is \\(\\frac{1}{4}\\) of 100%, so 25% of any number is \\(\\frac{1}{4}\\) of it. 5 is \\(\\frac{1}{4}\\) of 20, so 5 is 25% of 20. In the same way, 7 is 50% of 14, 3 is 10% of 30, 6 is 75% of 8, and 20 is 400% of 5. 4% is left over.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Matching 5 and 20 with 4%, because 5 goes into 20 four times (IM).", "bpq": "What fraction of 20 is 5?" }
+      ],
+      "reads": {
+        "r1": "There is no story here: five pairs of numbers to match with percentages. One percentage will be left over.",
+        "r2": "Each question asks what percentage the first number is of the second. The choices are 4%, 10%, 25%, 50%, 75% and 400%.",
+        "r3": "Name the fraction first: is the first number half, a quarter, a tenth or three quarters of the second? For 20 and 5, how many times as big is 20?"
+      },
+      "monitor": {
+        "directionsCfs": "Spend most of your time on how you reasoned. Say the fraction, then the percentage: “___ is ___ of ___, so it is ___%.”",
+        "grouping": "Alone, then partners: quiet think time, then share your explanation with a partner (IM).",
+        "strategies": "Who matches by fraction: half, a quarter, a tenth. Who finds 2 is \\(\\frac{1}{4}\\) of 8, so 6 is \\(\\frac{3}{4}\\). Who reasons 20 is 4 times 5, so 400%. Ask for each mental math strategy, not only the match."
+      },
+      "synthesis": {
+        "prompts": [
+          "What fraction of 20 is 5? What percentage is that?",
+          "How did you match 6 and 8?",
+          "How can 20 be 400% of 5?",
+          "Why is 4% left over?"
+        ],
+        "stamps": [
+          "5 is \\(\\frac{1}{4}\\) of 20, and \\(\\frac{1}{4}\\) is 25%, so 5 is 25% of 20.",
+          "20 is 4 times 5, so 20 is 400% of 5."
+        ]
+      },
+      "responses": [
+        "Ask: “What fraction of 20 is 5?” Then: “5 is one quarter of 20. What percentage is one quarter?” If not: “On a tape for 20 in 4 equal parts, what percentage is one part?” Let the student move the match."
+      ]
+    }
+  }
+}

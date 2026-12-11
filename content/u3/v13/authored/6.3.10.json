@@ -1,0 +1,126 @@
+{
+  "code": "6.3.10",
+  "notes": [
+    "Draft, authored 2026-12-10, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two: “A percentage is a rate per 100, so ___ is ___% of ___.” and “If one ___ is ___% of ___, then ___ of them is ___% of ___.”",
+    "Math checked by hand: cool-down 8 × 10 = 80 cents, 80%; 13 × 10 = 130 cents, 130%; 10.1 4 × 25 = 100, 1.50 × 100 = 150, 1 ÷ 100 = 0.01; 10.2 table 1, 5, 10, 25, 50, 100; 6 × 10 = 60, 60%; 6 × 25 = 150, 150%; 10.3 1 ÷ 4 = 0.25 per tick, 75% → $0.75, 150% → $1.50, 3 × 25 + 5 × 10 = 125 cents, 125%.",
+    "Doubt: the 10.1 warm-up comes before students meet percentages in 10.2. Its strong sentence uses frame 2 with “1% of a dollar” for one cent, which previews 10.2. A reviewer may prefer the fallback for the warm-up.",
+    "10.2 pairs are authored even though the plan’s lists are both 4 long: in the plan’s order, the first two questions are swapped against the errors (“How many cents make a whole dollar?” answers the cents shortcut, per rehearsal card m3; “How many cents are the coins worth?” answers “6%”). Same four errors and four questions, reordered.",
+    "10.1 pairs (plan: 1 error, 3 questions): adds a second error, a 25-cent sticker called 25 dollars, matched to “How many quarters make a dollar?”; drops “How many cents are in 1 dollar? In half a dollar?” (kept as a synthesis prompt). 10.3 pairs (2 errors, 3 questions): drops “What is lined up with 100%?”, which overlaps “Find 100% on the line. What is it worth?”",
+    "IM’s 10.2 misconception (the percentage matching the cents only works when 100% is 100) is the first plan error; the stamp and synthesis close with IM’s double number line lining up 100% with 100."
+  ],
+  "clo": {
+    "content": "Students will understand a percentage as a rate per 100 and use the % symbol, finding what percentage of a dollar some coins are worth and using a double number line to find how much a percentage of a dollar is worth.",
+    "language": "Students will explain, out loud and in writing, what percentage of a dollar some coins are worth, comparing their value with 100 cents and using “percentage,” “rate per 100” and “% of.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "A percentage is a rate per 100, so 8 dimes, 80 cents per 100 cents, is 80% of a dollar. If one dime is 10% of a dollar, then 13 of them is 130% of a dollar.",
+    "mathChecked": true
+  },
+  "activities": {
+    "10.1": {
+      "stamp": "There are 100 cents in one dollar. So 25 cents is \\(\\frac{1}{4}\\), or 0.25, of a dollar, 1.50 dollars is 150 cents, and one cent is \\(\\frac{1}{100}\\), or 0.01, of a dollar.",
+      "strongSentence": "There are 100 cents in one dollar, so one cent is \\(\\frac{1}{100}\\), or 0.01, of a dollar. If one cent is 1% of a dollar, then 25 of them is 25% of a dollar: 0.25 dollars. And 1.50 dollars is 150 cents.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Saying there are no dollars at all in one cent, instead of a fraction of a dollar.", "bpq": "What fraction of a dollar is one cent?" },
+        { "error": "Calling the 25-cent sticker 25 dollars, mixing up cents and dollars.", "bpq": "How many quarters make a dollar?" }
+      ],
+      "reads": {
+        "r1": "A sticker and a pen have prices. We are changing amounts of money between cents and dollars.",
+        "r2": "25 cents, 1.50 dollars, one dollar and one cent. Each question asks for the amount in the other unit: dollars or cents.",
+        "r3": "Use 100 cents in a dollar: multiply dollars by 100 to get cents, or divide cents by 100 to get dollars. Or think in quarters: 4 quarters make a dollar."
+      },
+      "monitor": {
+        "directionsCfs": "Find each answer in your head. Be ready to say how: “There are 100 cents in a dollar, so ___.”",
+        "grouping": "Whole class: students solve each question mentally, then 1–2 students share per question, with a pause between questions (IM).",
+        "strategies": "Who uses 100 cents in a dollar as their tool. Who thinks in quarters for 25 cents. Who answers the last question with a fraction or decimal, not “zero.”"
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you find how many dollars a 25-cent sticker is?",
+          "How many cents are in 1 dollar? In half a dollar? So how many in 1.50 dollars?",
+          "Are there zero dollars in one cent? What fraction of a dollar is one cent?"
+        ],
+        "stamps": [
+          "There are 100 cents in a dollar, so 1.50 dollars is 150 cents.",
+          "One cent is \\(\\frac{1}{100}\\), or 0.01, of a dollar."
+        ]
+      },
+      "responses": [
+        "Ask: “What fraction of a dollar is one cent?” If they stall: “How many cents make one dollar?” Let the student say: “One cent is \\(\\frac{1}{100}\\) of a dollar, or 0.01 dollars.”",
+        "Ask: “How many quarters make a dollar?” Then: “So what part of a dollar is one quarter?” Have the student say: “25 cents is \\(\\frac{1}{4}\\) of a dollar, 0.25 dollars.”"
+      ]
+    },
+    "10.2": {
+      "stamp": "A percentage is a rate per 100. A dollar is 100 cents, so 6 dimes, 60 cents, is 60% of a dollar, and 6 quarters, 150 cents, is 150% of a dollar: more than a whole dollar.",
+      "strongSentence": "A percentage is a rate per 100, so 6 dimes, 60 cents for every 100 cents, is 60% of a dollar. If one quarter is 25% of a dollar, then 6 of them is 150% of a dollar.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Taking “the percentage is the cents” as a rule for every percentage, not only for a dollar.", "bpq": "How many cents make a whole dollar?" },
+        { "error": "Writing “6%” for 6 dimes: counting coins, not their value.", "bpq": "How many cents are the coins worth?" },
+        { "error": "Calling 6 quarters 50%, from 150 − 100 cents, instead of 150% of a dollar.", "bpq": "Is 6 quarters more or less than a dollar? So more or less than 100%?" },
+        { "error": "Language: “It’s 150,” with no % symbol and no “of a dollar.”", "bpq": "150 what? Of what?" }
+      ],
+      "monitor": {
+        "directionsCfs": "Write the % symbol and “of a dollar.” Say how the cents compare with 100 cents. You can start: “A percentage is a rate per 100, so ___ is ___% of ___.”",
+        "grouping": "Pairs: 3 minutes of quiet think time, then partners share responses and finish the remaining questions together (IM).",
+        "strategies": "On 6 dimes and 6 quarters: who compares cents with 100 cents (150 cents, so 150%), who goes quarter by quarter (4 quarters is 100%, 2 more is 50% more), and who uses one coin’s percentage times the coins (6 × 25% = 150%). Note who leaves off the % symbol. Share cents first, ratio reasoning last."
+      },
+      "synthesis": {
+        "prompts": [
+          "What is wrong with this explanation: “6 quarters is 50% of the value of a dollar”?",
+          "What percentage of a dollar is the value of 6 quarters, and how do you know?",
+          "Is 6 quarters more or less than a dollar? So more or less than 100%?",
+          "Why does “the percentage is the number of cents” work for a dollar? Where do 100 and 100% line up on the double number line?"
+        ],
+        "stamps": [
+          "A percentage is a rate per 100: 60 cents for every 100 cents is 60% of a dollar.",
+          "6 quarters is 150 cents, so it is 150% of a dollar: 50% more than a dollar, not 50% of a dollar."
+        ]
+      },
+      "responses": [
+        "Say: “That works for a dollar. Why does it work?” If they stall: “How many cents make a whole dollar?” Let the student say: “A dollar is 100 cents, and a percentage is a rate per 100.”",
+        "Ask: “How many cents are the coins worth?” Have the student find 6 × 10 = 60 cents, then say: “6 dimes is 60% of a dollar.”",
+        "Ask: “Is 6 quarters more or less than a dollar? So more or less than 100%?” Let the student say: “6 quarters is 150% of a dollar. It is 50% more than a dollar.”",
+        "Ask: “150 what? Of what?” If they stall, point to the dollar bar: “How many cents is that?” Have the student say: “The value of 6 quarters is 150 cents, so it is 150% of a dollar.”"
+      ]
+    },
+    "10.3": {
+      "stamp": "On a double number line, 1 dollar lines up with 100%. Four equal ticks reach 1, so each tick is $0.25 and 25%: 75% of a dollar is $0.75 and 150% is $1.50.",
+      "strongSentence": "On the double number line, 1 dollar lines up with 100%, so each tick is $0.25 and 25%. Jada has $0.75 and Diego has $1.50. A percentage is a rate per 100, so Elena’s 3 quarters and 5 dimes, 125 cents, is 125% of a dollar.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Labeling the top ticks \\(\\frac{1}{4}\\), \\(\\frac{1}{2}\\), \\(\\frac{3}{4}\\), which doesn’t answer “in dollars.”", "bpq": "What is each tick worth in dollars?" },
+        { "error": "Writing $150 for 150%, carrying over 100 cents from 10.2.", "bpq": "Find 100% on the line. What is it worth?" }
+      ],
+      "reads": {
+        "r1": "Jada, Diego and Elena each have coins. We compare what their coins are worth with one dollar.",
+        "r2": "A $1 coin is 100% of a dollar. 75% and 150% are Jada’s and Diego’s coins; we are asked for dollars. Elena has 3 quarters and 5 dimes; we are asked for a percentage.",
+        "r3": "Fill in the double number line: four equal ticks from 0 to 1, so each is 0.25. Or halve 1, then halve again. Or 100 ÷ 4 = 25, so 1 ÷ 4 = 0.25. For Elena, add the cents."
+      },
+      "monitor": {
+        "directionsCfs": "Say what lines up with 100% and what each tick is worth. Use “% of a dollar”: “75% of a dollar is ___ dollars.”",
+        "grouping": "Same pairs: 2–3 minutes of quiet think time, then partners share, guided by IM’s three displayed questions (IM).",
+        "strategies": "Who sees four equal ticks from 0 to 1, each 0.25. Who halves: 0.50, then 0.25. Who uses 100 ÷ 4 = 25, so 1 ÷ 4 = 0.25 (share last). Who labels ticks with fractions or cents. For Elena, who adds 75 + 50 cents."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you know what each tick is worth in dollars?",
+          "What lines up with 100% here? How is that different from 10.2?",
+          "100 ÷ 4 = 25. How does that tell us 1 ÷ 4 = 0.25 is 25% of a dollar?",
+          "Elena has 3 quarters and 5 dimes. Where is her amount on the line?"
+        ],
+        "stamps": [
+          "100% of a dollar is $1.00, so each tick is $0.25 and 25%.",
+          "150% of a dollar is $1.50, not $150, because 1 dollar lines up with 100%."
+        ]
+      },
+      "responses": [
+        "Say: “Those are right. What is each one in dollars?” If they stall: “How many cents is a quarter of a dollar?” Let the student relabel the ticks 0.25, 0.50, 0.75.",
+        "Ask: “Find 100% on the line. What is it worth?” If they stall: “Is $150 more or less than a dollar?” Have the student say: “100% is $1, so 150% is $1.50.”"
+      ]
+    }
+  }
+}

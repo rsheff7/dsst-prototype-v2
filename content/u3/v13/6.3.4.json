@@ -1,15 +1,15 @@
 {
   "code": "6.3.4",
   "status": "draft",
-  "complete": false,
+  "complete": true,
   "learningGoals": [
     "Choose and create a double number line diagram or table to solve problems involving unit conversion.",
     "Explain (orally) how to use a “rate per 1” to solve problems involving unit conversion.",
     "Recognize that when we measure things in two different units, the pairs of measurements are equivalent ratios."
   ],
   "clo": {
-    "content": "",
-    "language": ""
+    "content": "Students will convert measurements from one unit to another with a double number line, a table or a rate per 1, and recognize that the pairs of measurements are equivalent ratios.",
+    "language": "Students will explain out loud what a rate per 1 means in context and why multiplying or dividing by it converts one unit to the other, using “per” and “convert.”"
   },
   "frames": [
     "In this context, ___ per ___ means ___.",
@@ -25,27 +25,108 @@
   "coolDown": {
     "minutes": 5,
     "type": null,
-    "exemplar": null
+    "exemplar": {
+      "imResponse": [
+        "\\(\\frac{38}{5}\\) (or 7.6 or equivalent). Possible strategy:",
+        "| gallons | liters",
+        "| 5 | 19",
+        "| 1 | \\(\\frac{19}{5}\\)",
+        "| 2 | \\(\\frac{38}{5}\\)"
+      ],
+      "strongSentence": "In this context, \\(\\frac{19}{5}\\) liters per gallon means 1 gallon is about 3.8 liters. To convert 2 gallons to liters, I multiply by \\(\\frac{19}{5}\\) because each gallon is \\(\\frac{19}{5}\\) liters: 2 × \\(\\frac{19}{5}\\) = \\(\\frac{38}{5}\\), so the small bucket holds about 7.6 liters.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 43,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
   },
   "activities": {
     "4.1": {
-      "stamp": "",
-      "exemplar": null,
+      "stamp": "Finding a fraction of a number is multiplying, and we can do it by dividing and multiplying: \\(\\frac{1}{4}\\) of 32 is 8, so \\(\\frac{3}{4}\\) of 32 is 24. One answer helps with the next: \\(\\frac{3}{8}\\) of 32 is half of that, 12, and \\(\\frac{3}{8}\\) of 64 is double, 24.",
+      "exemplar": {
+        "imResponse": [
+          "8. Possible strategies: \\(32 \\div 4\\) or \\(4 \\boldcdot 8\\).",
+          "24. Possible strategies: \\(32 \\div 4 \\boldcdot 3\\), or since one of the factors in the first question tripled and the other remained constant, the product triples (\\(8 \\boldcdot 3\\)).",
+          "12. Possible strategies: \\(32 \\div 8 \\boldcdot 3\\), or since \\(\\frac{3}{8}\\) is half of \\(\\frac{3}{4}\\), the product is half of the product in the second question (\\(24 \\div 2\\)).",
+          "24. Possible strategies: \\(64 \\div 8 \\boldcdot 3\\), or since one factor doubled from the previous problem and the other stayed the same, the product doubles (\\(12 \\boldcdot 2\\))."
+        ],
+        "strongSentence": "In this context, 8 per fourth means each fourth of 32 is 8, so \\(\\frac{3}{4}\\) of 32 is 3 × 8 = 24. Each eighth of 32 is 4, so \\(\\frac{3}{8}\\) of 32 is 12, half of 24. \\(\\frac{3}{8}\\) of 64 is double that: 24.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 45,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
       "strategies": [
         "\\(\\frac{1}{4}\\) of 32: 32 ÷ 4, or 4 × 8, is 8.",
         "\\(\\frac{3}{4}\\) of 32: 32 ÷ 4 × 3, or three times the first answer: 24.",
         "\\(\\frac{3}{8}\\) of 32: 32 ÷ 8 × 3, or half of the second answer: 12.",
         "\\(\\frac{3}{8}\\) of 64: 64 ÷ 8 × 3, or double the third answer: 24."
       ],
-      "pairs": [],
-      "reads": null,
-      "monitor": null,
-      "synthesis": null,
-      "responses": []
+      "pairs": [
+        {
+          "error": "Dividing by the numerator: 32 ÷ 3 for \\(\\frac{3}{4}\\) of 32.",
+          "bpq": "What is \\(\\frac{1}{4}\\) of 32? How does that help?"
+        },
+        {
+          "error": "Working each problem from scratch, without using the one before.",
+          "bpq": "What changed from the last problem?"
+        }
+      ],
+      "reads": {
+        "r1": "There are four problems, shown one at a time. Each asks for a fraction of a number, found mentally.",
+        "r2": "The fractions are \\(\\frac{1}{4}\\), \\(\\frac{3}{4}\\) and \\(\\frac{3}{8}\\). The numbers are 32, then 64. “Of” means multiply. We are asked for each value.",
+        "r3": "Divide by the denominator, then multiply by the numerator. Or use the problem before: triple it, halve it, double it."
+      },
+      "monitor": {
+        "directionsCfs": "Give your answer and how you found it. Say what you did first: “First, I ___ because …”",
+        "grouping": "Whole class: one problem at a time, 1 minute of quiet think time each, a signal for an answer and a strategy, then a whole-class discussion (IM).",
+        "strategies": "Who divides by the denominator, then multiplies: 32 ÷ 4 × 3. Who uses the problem before: 3 × 8, then 24 ÷ 2, then 12 × 2. Gather two or three strategies per problem, as IM says."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you find \\(\\frac{3}{4}\\) of 32? Who did it a different way?",
+          "How did knowing \\(\\frac{1}{4}\\) of 32 help with \\(\\frac{3}{4}\\) of 32?",
+          "\\(\\frac{3}{8}\\) is half of \\(\\frac{3}{4}\\). What does that do to the answer?",
+          "What changed from \\(\\frac{3}{8}\\) of 32 to \\(\\frac{3}{8}\\) of 64? Why does the answer double?"
+        ],
+        "stamps": [
+          "To find a fraction of a number, divide by the denominator and multiply by the numerator: \\(\\frac{3}{4}\\) of 32 is 32 ÷ 4 × 3 = 24.",
+          "When one factor doubles or halves, so does the answer: \\(\\frac{3}{8}\\) of 32 is 12, so \\(\\frac{3}{8}\\) of 64 is 24."
+        ]
+      },
+      "responses": [
+        "Ask: “What is \\(\\frac{1}{4}\\) of 32? How does that help?” Wait. Let the student find 8, then say: “\\(\\frac{3}{4}\\) is three fourths, so 3 × 8 = 24.” Record their words.",
+        "Ask: “What changed from the last problem?” Let the student name the factor that changed, then use the answer before: “\\(\\frac{3}{8}\\) is half of \\(\\frac{3}{4}\\), so 12 is half of 24.”"
+      ]
     },
     "4.2": {
-      "stamp": "",
-      "exemplar": null,
+      "stamp": "Measurements of the same thing in two units are equivalent ratios. 8 kilometers is about 5 miles, so 1 kilometer is \\(\\frac{5}{8}\\) mile and 1 mile is \\(\\frac{8}{5}\\) kilometers. 80 kilometers per hour is 50 miles per hour, so at 75 miles per hour she was speeding by about 25.",
+      "exemplar": {
+        "imResponse": [
+          "1. a. About \\(\\frac{8}{5}\\) or 1.6 kilometers",
+          "b. About \\(\\frac{5}{8}\\) or 0.625 miles",
+          "2. Yes, she was speeding by about 25 miles per hour or about 40 kilometers per hour. Possible strategies:",
+          "Convert 80 kilometers per hour into miles per hour: \\(80 \\boldcdot \\frac{5}{8} = 50\\) and \\(75 - 50 = 25\\)",
+          "Convert 75 miles per hour into kilometers per hour: \\(75 \\boldcdot \\frac{8}{5} = 120\\) and \\(120 - 80 = 40\\)"
+        ],
+        "strongSentence": "In this context, \\(\\frac{5}{8}\\) mile per kilometer means each kilometer is about \\(\\frac{5}{8}\\) of a mile. To convert 80 kilometers per hour to miles per hour, I multiply by \\(\\frac{5}{8}\\) because each kilometer is \\(\\frac{5}{8}\\) mile: 50 miles per hour. At 75, she was speeding by about 25 miles per hour.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 51,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
       "strategies": [
         "Double number line or table: 8 kilometers to 5 miles, 16 to 10, … 80 to 50. So 80 kilometers per hour is 50 miles per hour.",
         "Rate per 1, miles per kilometer: \\(\\frac{5}{8}\\) mile in 1 kilometer. So 80 × \\(\\frac{5}{8}\\) = 50 miles per hour; 75 − 50 = 25 over.",
@@ -54,19 +135,19 @@
       "pairs": [
         {
           "error": "Reading the sign as 80 miles per hour (IM’s launch).",
-          "bpq": "Which is longer, a mile or a kilometer?"
+          "bpq": "Where might you see this sign? What units might it use?"
         },
         {
           "error": "Swapped rates: \\(\\frac{5}{8}\\) kilometer in a mile.",
-          "bpq": "Can you write 5 ÷ 8 as a fraction?"
+          "bpq": "Which is longer, a mile or a kilometer?"
         },
         {
           "error": "Stuck on 5 ÷ 8 as long division; it can stay a fraction (IM).",
-          "bpq": "75 what? 80 what? Can you compare them yet?"
+          "bpq": "Can you write 5 ÷ 8 as a fraction?"
         },
         {
           "error": "“75 is less than 80, so not speeding”: comparing speeds in two units.",
-          "bpq": "What does \\(\\frac{5}{8}\\) mean here?"
+          "bpq": "75 what? 80 what? Can you compare them yet?"
         }
       ],
       "reads": {
@@ -74,37 +155,167 @@
         "r2": "75 is her speed in miles per hour. 80 is the limit. 8 kilometers is about 5 miles.",
         "r3": "Put both speeds in one unit: find kilometers in 1 mile or miles in 1 kilometer, or use a double number line."
       },
-      "monitor": null,
-      "synthesis": null,
-      "responses": []
+      "monitor": {
+        "directionsCfs": "When you explain, say how many of one unit there are per one of the other, with units. Say whether you multiply or divide, and why your answer makes sense: “In this context, ___ per ___ means ___.”",
+        "grouping": "Alone: 2 minutes of quiet work time, a pause after the first question to check both rates, then the second question. Whole-class discussion (IM).",
+        "strategies": "At the pause, check every student has both rates the right way round. In the second question, find one of each (IM): a double number line or table (8 to 5, … 80 to 50), 80 × \\(\\frac{5}{8}\\) = 50, and 75 × \\(\\frac{8}{5}\\) = 120. Share in that order."
+      },
+      "synthesis": {
+        "prompts": [
+          "What does each tick mark on the double number line show?",
+          "What does \\(\\frac{5}{8}\\) mean here, and why multiply 80 by it?",
+          "Where does \\(\\frac{5}{8}\\) show up on the double number line?",
+          "One student found 25 miles per hour over, another 40 kilometers per hour over. Can both be right?"
+        ],
+        "stamps": [
+          "8 kilometers is about 5 miles, so there is \\(\\frac{5}{8}\\) mile per kilometer and \\(\\frac{8}{5}\\) kilometers per mile.",
+          "To compare speeds, convert to one unit: 80 × \\(\\frac{5}{8}\\) = 50 miles per hour, so 75 miles per hour is about 25 over."
+        ]
+      },
+      "responses": [
+        "Ask: “Where might you see this sign? What units might it use?” Let the class find that it may be in kilometers. Don’t tell them before anyone wonders.",
+        "Ask: “Which is longer, a mile or a kilometer? Does your answer fit?” Have the student check each rate and swap it themselves.",
+        "Ask: “Can you write 5 ÷ 8 as a fraction?” Let the student write \\(\\frac{5}{8}\\) and say: “There is \\(\\frac{5}{8}\\) mile per kilometer.”",
+        "Ask: “75 what? 80 what? Can you compare them yet?” Let the student put both speeds in one unit, then compare: 50 miles per hour is less than 75."
+      ]
     },
     "4.3": {
-      "stamp": "",
-      "exemplar": null,
+      "stamp": "When the rate isn’t given per 1, we find it: 10 kilograms for every 22 pounds is \\(\\frac{10}{22}\\) kilogram per pound and \\(\\frac{22}{10}\\) pounds per kilogram. Keep the fraction and multiply: 88 pounds is 40 kilograms, and 25 kilograms is 55 pounds.",
+      "exemplar": {
+        "imResponse": [
+          "1. Sample reasoning for each part: There are \\(\\frac{10}{22}\\) kilograms per pound, so I can multiply by \\(\\frac{10}{22}\\) to convert from pounds to kilograms.",
+          "a. 40, because \\(88 \\boldcdot \\frac{10}{22} = 40\\)",
+          "b. 15, because \\(33 \\boldcdot \\frac{10}{22} = 15\\)",
+          "c. \\(2\\frac{1}{2}\\) (or equivalent). \\(5\\frac{1}{2} \\boldcdot \\frac{10}{22} = 2\\frac{1}{2}\\)",
+          "2. 55 pounds. Sample reasoning: Since 10 kilograms is 22 pounds, 1 kilogram is \\(\\frac{22}{10}\\) pounds. Therefore, 25 kilograms is 55 pounds because \\(\\frac{22}{10} \\boldcdot 25 = 55\\).",
+          "Here is a table that may be used to organize the work:",
+          "| weight (pounds) | weight (kilograms)",
+          "| 22 | 10",
+          "| 1 | \\(\\frac{10}{22}\\)",
+          "| 88 | 40",
+          "| 33 | 15",
+          "| \\(5\\frac{1}{2}\\) | \\(2\\frac{1}{2}\\)",
+          "| \\(\\frac{22}{10}\\) | 1",
+          "| 55 | 25"
+        ],
+        "strongSentence": null,
+        "path": "im",
+        "gate": {
+          "imUsesFrame": true,
+          "imUsesDemands": true,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
       "strategies": [
         "Rate per 1: \\(\\frac{10}{22}\\) kilogram per pound, so 88 × \\(\\frac{10}{22}\\) = 40, 33 × \\(\\frac{10}{22}\\) = 15, \\(5\\frac{1}{2}\\) × \\(\\frac{10}{22}\\) = \\(2\\frac{1}{2}\\).",
         "Other rate: \\(\\frac{22}{10}\\) pounds per kilogram, so 25 kilograms is \\(\\frac{22}{10}\\) × 25 = 55 pounds.",
         "Table of equivalent ratios: 22 to 10, 88 to 40, 33 to 15, 55 to 25."
       ],
-      "pairs": [],
-      "reads": null,
-      "monitor": null,
-      "synthesis": null,
-      "responses": []
+      "pairs": [
+        {
+          "error": "Turning \\(\\frac{10}{22}\\) into a long decimal and stalling (IM).",
+          "bpq": "Can you keep it as a fraction and multiply?"
+        },
+        {
+          "error": "Multiplying pounds by \\(\\frac{22}{10}\\), which gives a bigger number, not a smaller one.",
+          "bpq": "Which is heavier, a pound or a kilogram? So should the number get bigger or smaller?"
+        }
+      ],
+      "reads": {
+        "r1": "A veterinarian needs animals’ weights in kilograms to choose medicine doses. We convert dogs’ weights between pounds and kilograms.",
+        "r2": "10 kilograms is 22 pounds. Fido is 88 pounds, Spot 33 and Bella \\(5\\frac{1}{2}\\). We are asked each weight in kilograms, and 25 kilograms in pounds.",
+        "r3": "Find a rate per 1: \\(\\frac{10}{22}\\) kilogram per pound, or \\(\\frac{22}{10}\\) pounds per kilogram, and multiply. Or build a table of equivalent ratios from 22 to 10."
+      },
+      "monitor": {
+        "directionsCfs": "When you explain to your partner, say your rate with “per” and say why you multiplied: “In this context, ___ per ___ means ___.”",
+        "grouping": "Think Pair Share: quiet think time, then share an explanation with a partner, then a whole-class discussion (IM).",
+        "strategies": "Who finds and uses \\(\\frac{10}{22}\\) kilogram per pound and \\(\\frac{22}{10}\\) pounds per kilogram (IM: have them share). Who builds a table: 22 to 10, 88 to 40, 33 to 15, 55 to 25. Who turns \\(\\frac{10}{22}\\) into a decimal and stalls."
+      },
+      "synthesis": {
+        "prompts": [
+          "What does \\(\\frac{10}{22}\\) mean here? What does \\(\\frac{22}{10}\\) mean?",
+          "Where do 1 pound and 1 kilogram show up in the table?",
+          "Why is a dog’s weight in kilograms a smaller number than in pounds?",
+          "Why was the fraction easier than the decimal here?"
+        ],
+        "stamps": [
+          "10 kilograms for every 22 pounds means \\(\\frac{10}{22}\\) kilogram per pound, so 88 pounds is 88 × \\(\\frac{10}{22}\\) = 40 kilograms.",
+          "To go back, use \\(\\frac{22}{10}\\) pounds per kilogram: 25 kilograms is 55 pounds."
+        ]
+      },
+      "responses": [
+        "Ask: “Can you keep it as a fraction and multiply?” If they stall: “How many 22s are in 88?” Let the student finish Fido’s weight: 40 kilograms. Don’t hand them a rounded decimal.",
+        "Ask: “Which is heavier, a pound or a kilogram? So should the number get bigger or smaller?” Then: “How many kilograms in 1 pound?” Let the student switch to \\(\\frac{10}{22}\\)."
+      ]
     },
     "4.4": {
-      "stamp": "",
-      "exemplar": null,
+      "stamp": "1 cup is 16 tablespoons, so we multiply by 16 to go from cups to tablespoons and divide by 16 to go back. \\(2\\frac{3}{4}\\) cups is 44 tablespoons, and 6 tablespoons is \\(\\frac{3}{8}\\) cup.",
+      "exemplar": {
+        "imResponse": [
+          "1. Cup to tablespoon conversions:",
+          "a. 8 tablespoons of almonds, because \\(\\frac{1}{2} \\boldcdot 16 = 8\\).",
+          "b. 20 tablespoons of oatmeal, because \\(\\frac{1}{4} \\boldcdot 16 = 4\\) and \\(16 + 4 = 20\\).",
+          "c. 44 tablespoons of flour, because \\(2\\frac{3}{4} \\boldcdot 16 = 44\\).",
+          "2. Tablespoon to cup conversions",
+          "a. \\(1\\frac{3}{4}\\) cups of sugar. Possible strategies:",
+          "From earlier, 20 tablespoons is \\(1\\frac{1}{4}\\) cups. For 28 tablespoons, you need an additional 8 tablespoons, or an additional \\(\\frac{1}{2}\\) cup. \\(1\\frac{1}{4} + \\frac{1}{2} = 1\\frac{3}{4}\\).",
+          "1 tablespoon is \\(\\frac{1}{16}\\) of a cup. \\(\\frac{1}{16} \\boldcdot 28 = \\frac{28}{16}\\), which is equivalent to \\(1\\frac{12}{16}\\) and \\(1\\frac{3}{4}\\).",
+          "b. \\(\\frac{3}{8}\\) cup of cocoa powder. Possible strategies:",
+          "Notice that to convert from tablespoons to cups, always divide by 16, so \\(6 \\div 16 = \\frac{6}{16} = \\frac{3}{8}\\).",
+          "1 tablespoon is \\(\\frac{1}{16}\\) of a cup, so \\(\\frac{1}{16} \\boldcdot 6 = \\frac{6}{16} = \\frac{3}{8}\\)."
+        ],
+        "strongSentence": "In this context, 16 tablespoons per cup means 1 tablespoon is \\(\\frac{1}{16}\\) of a cup. To convert cups to tablespoons, I multiply by 16 because each cup is 16 tablespoons: 8, 20 and 44 tablespoons. To go back, I divide by 16: 28 tablespoons is \\(1\\frac{3}{4}\\) cups and 6 is \\(\\frac{3}{8}\\) cup.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 52,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
       "strategies": [
         "Cups to tablespoons, multiply by 16: \\(\\frac{1}{2}\\) cup is 8, \\(1\\frac{1}{4}\\) cups is 20, \\(2\\frac{3}{4}\\) cups is 44.",
         "Tablespoons to cups, divide by 16: 28 tablespoons is \\(1\\frac{3}{4}\\) cups; 6 tablespoons is \\(\\frac{6}{16} = \\frac{3}{8}\\) cup.",
         "Build from earlier: 20 tablespoons is \\(1\\frac{1}{4}\\) cups, and 8 more is \\(\\frac{1}{2}\\) cup more."
       ],
-      "pairs": [],
-      "reads": null,
-      "monitor": null,
-      "synthesis": null,
-      "responses": []
+      "pairs": [
+        {
+          "error": "“Zero cups” for 6 tablespoons, because it is less than one (IM).",
+          "bpq": "What fraction of a cup is 1 tablespoon?"
+        },
+        {
+          "error": "Dividing by 16 to go from cups to tablespoons, so the number gets smaller.",
+          "bpq": "Cups to tablespoons: will the number get bigger or smaller?"
+        }
+      ],
+      "reads": {
+        "r1": "Diego is following a recipe with only a tablespoon, no measuring cups. We switch between cups and tablespoons.",
+        "r2": "1 cup is 16 tablespoons. We are asked how many tablespoons are \\(\\frac{1}{2}\\), \\(1\\frac{1}{4}\\) and \\(2\\frac{3}{4}\\) cups, and how many cups are 28 and 6 tablespoons.",
+        "r3": "Multiply cups by 16. Divide tablespoons by 16, or multiply by \\(\\frac{1}{16}\\). Or use a table or double number line, or build from an earlier answer."
+      },
+      "monitor": {
+        "directionsCfs": "When you explain to your partner, say whether you multiply or divide by 16, and why: “To convert ___ to ___, I ___ by ___ because ___.”",
+        "grouping": "Think Pair Share: quiet think time, then share an explanation with a partner, then a whole-class discussion (IM). Calculators allowed.",
+        "strategies": "Who multiplies cups by 16. Who divides tablespoons by 16 or multiplies by \\(\\frac{1}{16}\\). Who builds from earlier: 20 tablespoons is \\(1\\frac{1}{4}\\) cups, and 8 more is \\(\\frac{1}{2}\\) cup more. Share from less to more efficient (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you find the tablespoons for \\(2\\frac{3}{4}\\) cups?",
+          "How did you find the cups for 28 tablespoons? Who did it a different way?",
+          "How do you know whether to multiply or divide by 16?"
+        ],
+        "stamps": [
+          "Since 1 cup is 16 tablespoons, we multiply cups by 16 to get tablespoons.",
+          "We divide tablespoons by 16, or multiply by \\(\\frac{1}{16}\\), to get cups: 6 tablespoons is \\(\\frac{6}{16} = \\frac{3}{8}\\) cup."
+        ]
+      },
+      "responses": [
+        "Agree that 6 tablespoons is less than a cup. Ask: “What fraction of a cup is 6 tablespoons?” If they stall: “What fraction of a cup is 1 tablespoon?” Let the student write \\(\\frac{6}{16}\\).",
+        "Ask: “Cups to tablespoons: will the number get bigger or smaller?” Let the student check: a tablespoon is smaller, so there are more of them. Then they multiply by 16."
+      ]
     }
   }
 }

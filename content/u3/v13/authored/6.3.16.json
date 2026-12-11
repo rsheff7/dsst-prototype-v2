@@ -1,0 +1,120 @@
+{
+  "code": "6.3.16",
+  "notes": [
+    "Draft, authored 2026-12-10, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two.",
+    "Math checked by hand: cool-down 130,000 ÷ 200,000 = 0.65, 0.65 × 100 = 65%; 16.1 \\(\\frac{1}{4}\\) × 512 = 128 and \\(\\frac{1}{4}\\) × 500 = 125 (false), 0.9 × 133 = 119.7 both sides (true), 0.3 × 44 = 13.2 and 0.03 × 440 = 13.2 (true), 21 ÷ 28 = 0.75 and 30 ÷ 40 = 0.75 (true); crux 15 ÷ 20 = 0.75, 24 ÷ 20 = 1.2, 9 ÷ 20 = 0.45, so 75%, 120%, 45%; 100 ÷ 20 = 5% per minute, 4 × 5 = 20, 100 + 20 = 120; 16.3 9 ÷ 75 = 0.12, 51 ÷ 75 = 0.68, 84 ÷ 75 = 1.12, so 12%, 68%, 112%; 75 ÷ 25 = 3 people is 4%, 3 × 4 = 12 (9 people), 75 + 9 = 84 so 100% + 12% = 112%.",
+    "16.1 pairs: the plan has 2 misconceptions and 3 back-pocket questions. “Who thought about it a different way?” is not paired; it belongs to the warm-up discussion (rehearsal m1) and is in the synthesis prompts.",
+    "16.1’s strong sentence uses frame 2 for statement 4 only (the one statement about finding a percentage), then names the other three. IM’s warm-up is about properties of operations, so a reviewer may prefer a plainer sentence.",
+    "16.2 pairs: the plan has 2 misconceptions and 4 back-pocket questions. “Which time is the whole here?” and “What do you do to the decimal to get the percentage?” are not paired; the second is in the synthesis prompts (rehearsal m5).",
+    "16.3 has 3 misconceptions and 3 back-pocket questions, so the script pairs them in order. The second pair (“84 people can’t be a percentage” with “How many people is 4%?”) is a loose match; the response builds 112% from 4% = 3 people. A reviewer may want “What percentage is the full 75 people?” there instead."
+  ],
+  "clo": {
+    "content": "Students will find what percentage one number is of another, generalize the process as \\(\\frac{C}{B} \\boldcdot 100\\), and decide whether statements about percentages and equivalent expressions are true.",
+    "language": "Students will generalize, out loud, a rule for finding what percentage one number is of another and justify why it works, using “percentage,” “divide,” “quotient” and “multiply by 100.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "In general, to find what percentage 130,000 liters is of 200,000 liters, I divide 130,000 by 200,000, then multiply by 100. The quotient tells us the jet used 0.65 of its capacity, which means 65 hundredths: 65% of its fuel capacity.",
+    "mathChecked": true
+  },
+  "activities": {
+    "16.1": {
+      "stamp": "We can decide if two expressions are equal without working out both sides. 30% of 44 equals 3% of 440: one percentage is a tenth of the other, and one number is ten times the other. 21 is 75% of 28, just as 30 is 75% of 40.",
+      "strongSentence": "When I divide 21 by 28 and 30 by 40, the quotient tells us each is 0.75 of the whole, which means both are 75%, so statement 4 is true. Statement 1 is false: \\(\\frac{1}{4}\\) of 512 is not \\(\\frac{1}{4}\\) of 500. Statements 2 and 3 are true: 90% is 0.9, and \\(\\frac{3}{10} \\boldcdot 44 = \\frac{3}{100} \\boldcdot 440\\).",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Statement 4: comparing 21 and 28 with 30 and 40 as numbers, not as fractions.", "bpq": "What fraction of 28 is 21?" },
+        { "error": "Statement 3: deciding 3% of 440 must be smaller, because 3% is less than 30%.", "bpq": "Can you decide without working out both sides?" }
+      ],
+      "reads": {
+        "r1": "There is no story here: four statements about percentages. We decide if each one is true or false.",
+        "r2": "Each statement compares two amounts: 25% of 512 and \\(\\frac{1}{4}\\) of 500, 90% of 133 and 0.9 times 133, 30% of 44 and 3% of 440, and the percentage 21 is of 28 and 30 is of 40. We are asked: true or false, and why?",
+        "r3": "Look for what is the same and what is different on each side before working anything out. 25% is \\(\\frac{1}{4}\\), and 90% is 0.9. Compare 3% with 30% and 440 with 44. Write 21 out of 28 as a fraction."
+      },
+      "monitor": {
+        "directionsCfs": "Give a signal when you decide. Be ready to say why, without working out both sides if you can: “It is true (false) because ___.”",
+        "grouping": "Whole class: one statement at a time, 1 minute of quiet think time, a signal when decided, then a whole-class discussion (IM).",
+        "strategies": "Who sees that 512 isn’t 500, with no working. Who uses 90% = 0.9. Who sees 3% is a tenth of 30% and 440 is ten times 44. Who writes \\(\\frac{21}{28}\\) and \\(\\frac{30}{40}\\) as \\(\\frac{3}{4}\\). Gather two or three ways for each statement."
+      },
+      "synthesis": {
+        "prompts": [
+          "Who thought about it a different way? Do you agree or disagree? Why?",
+          "How could we change statement 1 to make it true?",
+          "Why is 3% of 440 the same as 30% of 44?",
+          "What fraction of 28 is 21? Of 40 is 30? What does that tell us about the percentages?"
+        ],
+        "stamps": [
+          "30% of 44 equals 3% of 440: \\(\\frac{3}{10} \\boldcdot 44 = \\frac{3}{100} \\boldcdot 440\\) = 13.2.",
+          "21 is \\(\\frac{3}{4}\\) of 28 and 30 is \\(\\frac{3}{4}\\) of 40, so both are 75%."
+        ]
+      },
+      "responses": [
+        "Ask: “What fraction of 28 is 21? Of 40 is 30?” If not: “Can you write 21 out of 28 as a fraction?” Let the student simplify both to \\(\\frac{3}{4}\\) and say both are 75%.",
+        "Ask: “Can you decide without working out both sides?” Then: “3% is what part of 30%? 440 is how many times 44?” Let the student say the two changes cancel out, so the statement is true."
+      ]
+    },
+    "16.2": {
+      "stamp": "To find what percentage one number is of another, divide, then multiply by 100. 15 ÷ 20 = 0.75, so Jada jumped 75% of Diego’s time. Each minute is 5%, so this matches 15 × 5%.",
+      "strongSentence": "In general, to find what percentage 15 minutes is of 20 minutes, I divide 15 by 20, then multiply by 100. The quotient tells us 15 is 0.75 of 20, which means 75 hundredths: 75%. In the same way, Lin’s 24 minutes is 1.2 × 100 = 120%, and Noah’s 9 minutes is 0.45 × 100 = 45%.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Deciding 24 minutes can’t be a percentage, because it is more than 100%.", "bpq": "If 20 minutes is 100%, what is 1 minute?" },
+        { "error": "Using the difference: Lin jumped 4 minutes more, so 4%.", "bpq": "What could you multiply 20 by to get 100?" }
+      ],
+      "monitor": {
+        "directionsCfs": "Say the percentage and what it is of. Then say your steps and why: “In general, to find what percentage ___ is of ___, I ___, then ___.”",
+        "grouping": "Alone, then partners: quiet think time, then share your explanations with a partner (IM). If needed, first display \\(\\frac{15}{25}\\) and ask how to write it as a decimal (IM).",
+        "strategies": "Who finds a fraction of 20 (15 is \\(\\frac{3}{4}\\) of 20). Who finds 5% per minute (9 × 5 = 45). Who divides by 20, then multiplies by 100. Listen for phrases with “of,” such as “75% of 20 minutes.” Call them in that order."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you find Jada’s percentage? Who found it another way?",
+          "What do you notice about the last two columns of the table?",
+          "What do you do to the decimal to get the percentage? Why does that work?",
+          "How does 5% for 1 minute give the same answers as dividing by 20, then multiplying by 100?"
+        ],
+        "stamps": [
+          "To find what percentage a time is of 20 minutes, divide it by 20, then multiply by 100: 9 ÷ 20 = 0.45, so 45%.",
+          "Each minute is 100 ÷ 20, or 5%, so 15 minutes is 15 × 5% = 75%, the same as 15 ÷ 20 × 100."
+        ]
+      },
+      "responses": [
+        "Ask: “If 20 minutes is 100%, what is 1 minute?” Then: “So what is 4 more minutes?” Let the student say Lin jumped 100% + 20%, or 120% of Diego’s time.",
+        "Ask: “What could you multiply 20 by to get 100?” Then: “So what is 4 minutes as a percentage?” Let the student see 4 minutes is 20%, not 4%, and say “120% of Diego’s time.”"
+      ]
+    },
+    "16.3": {
+      "stamp": "Divide, then multiply by 100 works for any numbers: 9 ÷ 75 = 0.12, so 9 people is 12% of capacity. 84 people is more than the whole, so it is more than 100%: 112%.",
+      "strongSentence": "In general, to find what percentage 9 people is of 75 people, I divide 9 by 75, then multiply by 100: 0.12 × 100 = 12%. In the same way, 51 people is 0.68 × 100 = 68%, and 84 people is 1.12 × 100 = 112% of capacity.",
+      "mathChecked": true,
+      "reads": {
+        "r1": "A restaurant has a sign about the most people allowed inside. We compare different numbers of people with that.",
+        "r2": "75 people is the maximum occupancy, the capacity, so it is 100%. The groups are 9, 51 and 84 people. We are asked what percentage of capacity each is.",
+        "r3": "Write an equivalent fraction out of 100: \\(\\frac{9}{75} = \\frac{3}{25} = \\frac{12}{100}\\). Or divide by 75, then multiply by 100. Or build from what you know: 3 people is 4%, and 84 is 75 + 9."
+      },
+      "monitor": {
+        "directionsCfs": "Say the percentage and what it is of. Show your steps: “In general, to find what percentage ___ is of ___, I ___, then ___.”",
+        "grouping": "Alone, then partners: quiet think time, then share your explanations with a partner (IM).",
+        "strategies": "IM asks you to monitor for more- and less-efficient ways. Note a number line or table, equivalent fractions, building from 9 people = 12%, and dividing by 75, then multiplying by 100. Share in that order."
+      },
+      "synthesis": {
+        "prompts": [
+          "Start us off. How did you find 9 people?",
+          "Where do you see 12% in the slower way?",
+          "How did knowing 9 people is 12% help with 84 people?",
+          "How does dividing 9 by 75, then multiplying by 100, give the same answer?"
+        ],
+        "stamps": [
+          "To find what percentage 9 is of 75, divide 9 by 75, then multiply by 100: 12%.",
+          "84 people is 75 + 9, so it is 100% + 12% = 112% of capacity."
+        ]
+      },
+      "responses": [
+        "Ask: “What percentage is the full 75 people?” If not: “In the jump rope table, what was Diego’s 20 minutes as a percentage?” Let the student find 9 people as part of 75 for themselves.",
+        "Ask: “How many people is 4%?” Then: “How many 4% steps make 9 people? How many people more than 75 is 84?” Let the student say 84 people is 100% + 12% = 112% of capacity.",
+        "Ask: “Which number is the whole here?” Then: “So which number do you divide by?” Let the student fix the division to 9 ÷ 75 and say the quotient, 0.12, is less than 1."
+      ]
+    }
+  }
+}

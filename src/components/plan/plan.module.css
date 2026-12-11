@@ -201,6 +201,7 @@
 .whyHow { padding: 10px 12px; border: 1px solid var(--color-line); border-radius: 10px; background: var(--color-card); }
 .cardHead { display: grid; gap: 6px; }
 .imBtn { justify-self: start; display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--color-line); background: var(--color-card); color: var(--color-ink); cursor: pointer; }
+.imBtn svg { width: 16px; height: 16px; flex: none; }
 .cardNav { display: flex; gap: 6px; flex-wrap: wrap; }
 .cardNav button { min-width: 40px; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--color-line); background: var(--color-card); font-size: 13px; font-weight: 600; cursor: pointer; color: var(--color-ink); }
 .cardNav button[aria-current='true'] { background: var(--color-ink); color: var(--color-card); border-color: var(--color-ink); }
@@ -216,4 +217,4 @@
 .mbRow p { margin: 0; overflow-wrap: anywhere; }
 .beingUpdated { font-size: 14px; padding: 10px 12px; border-radius: 10px; background: var(--color-surface); border: 1px dashed var(--color-line); }
 .optionCard { display: grid; gap: 6px; padding: 12px; border: 1px solid var(--color-line); border-radius: 12px; background: var(--color-card); }
-.widaNote { font-size: 13px; color: var(--color-ink-muted); }
+.widaNote { font-size: 13px; color: inherit; opacity: 0.85; }

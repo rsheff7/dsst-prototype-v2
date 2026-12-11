@@ -41,7 +41,7 @@ Static JSON, imported at build time; nothing generated at runtime.
 
 Fields DSST's new cards need that do **not** exist yet: Premo CLO, WIDA 3–4 frames (only `byBand.developing.supports` exists, written as patterns), activity stamps, cool-down type, cool-down "strong sentence", crux exemplar for the crux task (the plan's `clo.exemplar` is one sentence), 4D plan, 4E prompts and stamps, misconception–question pairs (counts don't match in 9 of 17 lessons), 4F responses keyed to errors.
 
-## How teacher input is saved (v1.2.0)
+## How teacher input was saved (v1.2.0)
 
 - One `localStorage` key per lesson: `dsst-plan:<code>`, JSON `PlanState` with `v: 3` (v1.1.0 saved `v: 2`; `upgrade()` carries v2 over). Written on every state change by `usePlanState` inside PlanApp. No explicit save button except the R3 "Save my predictions" gate, which only marks predictions done; the text was already saved on each keystroke (tracker #20's "save only in some places").
 - Fields: `view, step (index), completed (indexes), ai, cardId, started, levels, extra, clo, cool, synth, shown, said, ticks, flags, cells, scripts{cardId}, predict{strategy,misconception,done}`.
@@ -52,6 +52,53 @@ Fields DSST's new cards need that do **not** exist yet: Premo CLO, WIDA 3–4 fr
 
 The planning app makes no model calls. The only runtime call is `src/app/api/analyze/route.ts` (coach suite upload, via `src/lib/llm-client.ts`); untouched. Lesson content was authored ahead by Claude agents following the repo's content rules (no API key is configured locally), and checked by `scripts/u3-check.mjs`.
 
+## How teacher input is saved (v1.3.0)
+
+- `src/lib/persistence/planStore.ts` is the only reader and writer: `load`, `save`, and a `share` stub that throws "not implemented". Key `dsst-plan:v2:<code>`; `PlanState` in `src/types/plan.ts`, `schemaVersion: 2`.
+- PlanApp saves 500 ms after typing stops, on blur, on Submit and "Save my work", and when the page is hidden or closed.
+- A v1.2.0 save (`dsst-plan:<code>`) is migrated on load by `migrateV1toV2` and left as it was. Tested: a seeded v1 save for 6.3.11 resumed at Step 4 with its levels, extra activity, predictions (crux 4A strategies, 4B first error), scripts (4C and 4D) and cool-down text; its old Step 2 sentence prints in the record as "Saved in v1.2.0…".
+- Start over saves a fresh plan rather than deleting it, so the v1 save never loads again.
+
 ## Content pipeline
 
-See the section at the end of this file (filled in as lessons are built), including which #12 path each lesson took.
+`node --experimental-strip-types scripts/build-v13-content.ts [codes]` builds `content/u3/v13/<code>.json` from the IM, Premo and plan layers plus `content/u3/v13/authored/<code>.json`. The authored files were written by Claude agents (Dec 10), one per lesson, each with a `notes` array of the arithmetic checked. 6.3.5, 6.3.8 and 6.3.14 were spot-checked by hand; all numbers check out. Status of every file: `draft`.
+
+### #12 result per lesson (Dec 10 build)
+
+All 17 lessons are complete. IM's own response never uses the day's sentence frame, so almost every exemplar is the generated version (IM's answer stays verbatim above it):
+
+| Lesson | Cool-down | Activities |
+|---|---|---|
+| 6.3.1 | generated | 1.1, 1.2 (crux), 1.3 generated |
+| 6.3.2 | generated | 2.1, 2.2, 2.3 (crux) generated |
+| 6.3.3 | generated | 3.1, 3.2 (crux) generated |
+| 6.3.4 | generated | 4.1, 4.2 (crux), 4.4 generated; **4.3 IM as is** |
+| 6.3.5 | generated | 5.1, 5.2, 5.3 (crux) generated |
+| 6.3.6 | generated | 6.1, 6.2 (crux), 6.3 generated |
+| 6.3.7 | generated | 7.1, 7.2, 7.3 (crux), 7.4 generated |
+| 6.3.8 | generated | 8.1, 8.2 (crux), 8.3 generated |
+| 6.3.9 | generated | 9.1, 9.2 (crux), 9.3 generated |
+| 6.3.10 | generated | 10.1, 10.2 (crux), 10.3 generated |
+| 6.3.11 | generated | 11.1, 11.2, 11.3 (crux) generated |
+| 6.3.12 | generated | 12.1, 12.2, 12.3 (crux), 12.4 generated |
+| 6.3.13 | generated | 13.1, 13.2 (crux), 13.3, 13.4 generated |
+| 6.3.14 | generated | 14.1, 14.2 (crux), 14.3 generated |
+| 6.3.15 | generated | 15.1, 15.2, 15.3 (crux) generated |
+| 6.3.16 | generated | 16.1, 16.2 (crux), 16.3 generated |
+| 6.3.17 | no cool-down in IM | 17.1, 17.2 (crux), 17.3 generated |
+
+No lesson hit the fallback path. The gate is strict on the frame (75% of its fixed words, in order), so warm-ups that aren't rate tasks (1.1, 4.1, 7.1, 7.2, 9.1, 10.1, 12.1, 16.1) were forced into the frame and read stiffly; the fallback may suit them better. 6.3.8's second frame ("So I multiply (or divide)…") can never pass the check as written.
+
+### Content to review before DSST sees it
+
+- Pairs overridden by hand because the plan's misconceptions and back pocket questions are in different orders (automatic pairing would mismatch them): 3.2, 4.2, 8.2, 10.2, 12.3, 12.4, 17.3. The plan files' own order may need fixing.
+- Errors added that the plan doesn't list: 1.2, 2.3 (from the plan's language barriers), 4.4, 7.3, 10.1, 11.2 (second pair).
+- Open-ended tasks where the strong sentence is one sample answer: 2.2, 17.1, 17.2.
+- IM facts not checkable from our files (image-only): 6.3.2 cool-down (who has which unit), 9.2 card E, 17.2 north wall (76 sq ft).
+- 2.1's sentence uses the 2.5 cm edge that IM gives only after sharing; 10.1 says "1% of a dollar" before percentages are taught.
+
+## Not built or changed in v1.3.0
+
+- Old Rehearse cards removed from the flow (their content is still in `content/u3/plan/*.json`, unused): "Do the math" cards (→ 4A, 4B), Three Reads rounds (→ 4C), send-to-work (→ 4D, with its script), activity synthesis (→ 4E), student-moment cards (→ 4F Option 2, via the new pairs and responses), by-level language cards (their supports now show in 4D and the in-class card), "Choose who shares first" decision cards (not carried over), and the R3 "Predict first" gate (→ 4A and 4B). "Mark as hard" flags are gone with the deck.
+- `usePrepState.ts` (coach side) still uses localStorage directly; out of scope.
+

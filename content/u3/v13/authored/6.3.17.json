@@ -1,0 +1,117 @@
+{
+  "code": "6.3.17",
+  "notes": [
+    "Draft, authored 2026-12-10, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two.",
+    "No cool-down: IM’s lesson 17 is a two-day project with no cool-down task, so coolDown is omitted.",
+    "Math checked by hand: east 3 yards = 9 feet, 9 × 8 = 72; south 10 × 8 = 80, 80 − 15 = 65; west 72 − 21 = 51; small wall 2 × 8 × 2 = 32 plus 0.5 × 8 = 4, so 36; north 76 is IM’s figure (the floor plan image isn’t in our files, so north was not checked against it); total 76 + 72 + 65 + 51 + 36 = 300 square feet. Paint 175 ÷ 2 = 87.5 square feet per quart; two coats 600 square feet; 600 ÷ 87.5 ≈ 6.86, so 7 quarts (6 × 87.5 = 525, 7 × 87.5 = 612.5). Costs 7 × $10.90 = $76.30, + $20 = $96.30; 2 × $34.90 = $69.80, + $20 = $89.80; 3 × $10.90 = $32.70, + $34.90 = $67.60, + $20 = $87.60. Coupon $10.90 × 0.8 = $8.72; 7 × $8.72 = $61.04, + $20 = $81.04; 3 × $8.72 = $26.16, + $34.90 + $20 = $81.06. 17.3 72 ÷ 300 = 0.24, so 24%; 96 ÷ 24 = 4 minutes per 1%; 76 × 4 = 304; 304 − 150 = 154 minutes. m5’s one-coat answer: 300 ÷ 87.5 ≈ 3.43, so 4 quarts.",
+    "17.1 is an open brainstorm. Its strong sentence is a model answer using IM’s list and the $20 kit, an example, not the only answer.",
+    "17.2 is open-ended (containers vary). Its strong sentence is a model for one sample case, 1 gallon and 3 quarts with the $20 kit ($87.60), the plan’s exemplar; $89.80 and $96.30 are also correct.",
+    "17.1 pairs: the plan has 1 misconception and 3 back-pocket questions. “What protects the floor?” is used in the response; “What might this cost at a hardware store?” is in the synthesis prompts.",
+    "17.2 has 4 misconceptions and 4 back-pocket questions, so the script pairs them in order; responses follow that order.",
+    "17.3 pairs: the plan has 3 misconceptions and 3 back-pocket questions, but in a different order (the script would pair drying time with “Are all four walls the same size?”). The pairs are authored here to match each error with its question, in the plan’s wording. A reviewer may want the plan’s order fixed instead."
+  ],
+  "clo": {
+    "content": "Students will apply rates and percentages to find how much paint a room needs, what the project costs and how long it takes, making simplifying assumptions and deciding what information they need.",
+    "language": "Students will explain out loud, step by step, how a rate takes them from the wall area to the paint and the total cost, and why different totals can all be correct, using “square feet,” “rate,” “quarts” and “total cost.”"
+  },
+  "activities": {
+    "17.1": {
+      "stamp": "Painting a room takes more than paint: brushes, rollers, a drop cloth, painter’s tape and a ladder. Supplies cost money too. A painting kit is around $20, and it goes into the total cost.",
+      "strongSentence": "The total cost depends on the paint and the tools we need, so we list paint, paint brushes, paint rollers, drop cloths, painter’s tape, mixing sticks, a ladder and a paint can opener. A painting kit with brushes, rollers, a tray and a drop sheet costs around $20.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Listing only paint, because the job is unfamiliar.", "bpq": "What is the painter holding?" }
+      ],
+      "reads": {
+        "r1": "Our next project is painting a room. First, we think about what we need to do the job.",
+        "r2": "There are no numbers yet. We are asked for tools that help when painting a room; later, we add what each one might cost.",
+        "r3": "Think of someone painting, or watch a video: what is in their hands, on the floor and on the walls? Ask a group member who has painted."
+      },
+      "monitor": {
+        "directionsCfs": "List every tool you would need, not only paint. If you can, say what it might cost: “We need ___ because ___.”",
+        "grouping": "Small groups: poll the class first, then put at least one student who has painted in each group, if possible. If few have painted, show a short video and ask students to notice the tools (IM).",
+        "strategies": "Who lists tools beyond paint: brushes, rollers, drop cloths, tape, a ladder. Who adds a cost for each item. Record the class list, with costs where you can, and keep it up all lesson."
+      },
+      "synthesis": {
+        "prompts": [
+          "What tools did your group list? What did other groups add?",
+          "What protects the floor? What helps you reach the top of the wall?",
+          "What might this cost at a hardware store?"
+        ],
+        "stamps": [
+          "Painting a room needs paint, brushes, rollers, a drop cloth, tape and a ladder.",
+          "A painting kit (brushes, rollers, a tray and a drop sheet) costs around $20; paint is extra and depends on the room."
+        ]
+      },
+      "responses": [
+        "Say: “Watch the painter. What are they holding? What’s on the floor?” If not: “If you painted your bedroom wall, what would you need first?” Then: “What protects the floor?” Let the group add tools to their list."
+      ]
+    },
+    "17.2": {
+      "stamp": "A rate turns wall area into paint, and paint into cost. Two coats on 300 square feet is 600 square feet. At 87.5 square feet per quart, that is 7 quarts. Different totals ($87.60, $89.80, $96.30) can all be correct, because each buys enough paint.",
+      "strongSentence": "First, I found 300 square feet, so two coats is 600 square feet. Next, since there are 87.5 square feet for every quart, I needed 7 quarts. Buying 1 gallon and 3 quarts costs $67.60, so with the $20 kit, the total cost is $87.60.",
+      "mathChecked": true,
+      "monitor": {
+        "directionsCfs": "Say how much paint you need, using the rate. Then say how you got your total cost: “First, I found ___. Next, since there are ___ for every ___, I needed ___.”",
+        "grouping": "Pairs: make sense of a classroom floor plan together, then 2–3 minutes to read the task alone. About 15 minutes of quiet think time on the area, then partners compare and the class agrees on the area. Then each student finishes the rest alone (IM).",
+        "strategies": "Who organizes the area wall by wall (north 76, east 72, south 65, west 51, small wall 36). Who changes yards to feet first. Who finds the rate per quart (87.5 square feet). Track each pair’s area, then each student’s containers and total cost."
+      },
+      "synthesis": {
+        "prompts": [
+          "How much paint did you need? How did two coats change your answer?",
+          "Which containers did you buy, and what was your total cost?",
+          "Can all of these values be correct? How?",
+          "The coupon is 20% off quarts only. Which way is the best deal now, and why?"
+        ],
+        "stamps": [
+          "Two coats on 300 square feet is 600 square feet. Since 1 quart covers 87.5 square feet, we need 7 quarts.",
+          "The total cost depends on the containers we buy: $87.60, $89.80 and $96.30 can all be correct. With the coupon, 7 quarts costs $81.04 in all."
+        ]
+      },
+      "responses": [
+        "Say: “Your four walls look right. Walk me around the room. Which surfaces get paint?” If not: “Put your finger on the closet. What sticks out beside it?” Let the student find the small wall, 36 square feet.",
+        "Ask: “3 what, and 8 what?” Let the student change 3 yards to 9 feet first, then find 9 × 8 = 72 square feet for the east wall.",
+        "Say: “You used the rate right for one coat. How many coats? How much wall does that make?” If not: “Read the question again. What does it say about coats?” Let the student find 600 square feet and 7 quarts.",
+        "Ask: “Can both totals be right? What did each one buy?” If not: “How many quarts of paint does each total buy?” Let the student say each buys enough for 600 square feet, so both are correct."
+      ]
+    },
+    "17.3": {
+      "stamp": "The east wall is 72 of 300 square feet: 72 ÷ 300 × 100 = 24%, not 25%. 96 minutes for 24% is 4 minutes per 1%, so the rest would take 304 minutes alone, and the friend saved 154 minutes.",
+      "strongSentence": "First, I found the east wall is 72 ÷ 300 × 100 = 24% of the painting, not 25%. Next, since there are 4 minutes for every 1%, I needed 76 × 4 = 304 minutes alone for the rest. So my friend saved me 304 − 150 = 154 minutes.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Counting drying time between coats; the problem counts painting time only.", "bpq": "Which time does the problem count?" },
+        { "error": "Saying 25% because the east wall is one of four walls.", "bpq": "Are all four walls the same size?" },
+        { "error": "Subtracting 150 from 96, or from 400, instead of from the time alone for the rest.", "bpq": "How many minutes is 1% of the painting?" }
+      ],
+      "reads": {
+        "r1": "You painted one wall, then a friend helped with the rest. We check what the friend said and how much time they saved you.",
+        "r2": "96 minutes is the time for two coats on the east wall, 72 of the 300 square feet. 150 minutes is the time together for the rest. We are asked if 25% is right, and how many minutes the friend saved.",
+        "r3": "Find what percentage 72 is of 300: divide, then multiply by 100, or find 1% first (3 square feet). Then use a rate: minutes for every 1%, to find the time alone for the rest."
+      },
+      "monitor": {
+        "directionsCfs": "Check your partner’s first answer before you go on. Be ready to explain your partner’s way: “First, I found ___. Next, since there are ___ for every ___, I needed ___.”",
+        "grouping": "Alone, then pairs: quiet think time, then share work with a partner and check each other’s answers. Each student gets ready to explain their partner’s strategy to the class (IM).",
+        "strategies": "Who divides 72 by 300, then multiplies by 100. Who finds 1% first: 3 square feet. Who finds 4 minutes per 1% and 304 minutes for the other 76%. Check the first answer before partners move on; the second needs it."
+      },
+      "synthesis": {
+        "prompts": [
+          "Whose partner used a quick way to check the 25%? What did they do?",
+          "Who found 1% first? How does that match \\(\\frac{72}{300} \\boldcdot 100\\)?",
+          "How long would the rest of the painting take you alone? How do you know?",
+          "Why do we subtract 150 from 304, not from 96?"
+        ],
+        "stamps": [
+          "The east wall is \\(\\frac{72}{300} \\boldcdot 100\\) = 24% of the painting, so the friend is close but not correct.",
+          "96 minutes for 24% is 4 minutes per 1%, so the other 76% takes 304 minutes alone. The friend saved 304 − 150 = 154 minutes."
+        ]
+      },
+      "responses": [
+        "Credit the real-world thinking. Say: “Read it again. Which time does the problem count?” If not: “What does ‘150 more minutes of painting time’ leave out?” Let the student take out the drying time.",
+        "Ask: “Are all four walls the same size? How do you know?” If not: “What percentage of 300 square feet is 72 square feet?” Let the student find 24%.",
+        "Ask: “How many minutes is 1% of the painting?” Then: “How long would the other 76% take you alone?” Let the student find 304 minutes, then 304 − 150 = 154 minutes saved."
+      ]
+    }
+  }
+}

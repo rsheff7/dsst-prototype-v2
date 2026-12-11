@@ -1,14 +1,14 @@
 {
   "code": "6.3.3",
   "status": "draft",
-  "complete": false,
+  "complete": true,
   "learningGoals": [
     "Generalize (orally and in writing) that it takes more of a smaller unit or fewer of a larger unit to measure the same quantity.",
     "Given a measurement in one unit, estimate what would be the same amount expressed in a different unit, and explain (orally) the reasoning."
   ],
   "clo": {
-    "content": "",
-    "language": ""
+    "content": "Students will measure the same quantity in two units, generalize that it takes more of a smaller unit and fewer of a larger unit, and use that to estimate a measurement in another unit.",
+    "language": "Students will generalize, out loud and in writing, why one unit took more than another, stating the rule with “smaller unit,” “larger unit” and “same quantity.”"
   },
   "frames": [
     "Whenever the unit is ___, it takes ___ of them, because ___.",
@@ -25,25 +25,117 @@
   "coolDown": {
     "minutes": 5,
     "type": null,
-    "exemplar": null
+    "exemplar": {
+      "imResponse": [
+        "1. 38 is in kilograms and 84 is in pounds because a kilograms is heavier than a pound, so you need fewer kilograms to measure the same quantity.",
+        "2. 6 is in ounces and 170 is in grams because an ounce weighs more than a gram.",
+        "3. 180 is in gallons and 680 is in liters because gallons are a larger unit than liters.",
+        "4. 29 is in cubic meters and 1024 is in cubic feet because cubic meters are larger than cubic feet, so you need fewer of them to measure the same quantity."
+      ],
+      "strongSentence": "Whenever the unit is larger, it takes fewer of them, because each larger unit measures more of the same quantity. So 38 is kilograms and 84 is pounds; 6 is ounces and 170 is grams; 180 is gallons and 680 is liters; 29 is cubic meters and 1024 is cubic feet.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": true,
+        "words": 51,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
   },
   "activities": {
     "3.1": {
-      "stamp": "",
-      "exemplar": null,
+      "stamp": "It takes more of a smaller unit to measure the same length. The green rods are shorter, so it takes between 3 and 4 green rods to cross the paper, but only between 2 and 3 blue rods.",
+      "exemplar": {
+        "imResponse": [
+          "It takes more green rods, because they are shorter than the blue rods."
+        ],
+        "strongSentence": "The smaller the unit, the more of them it takes. The green rods are a smaller unit than the blue rods, so it takes more green rods to measure the same quantity, the width of the paper.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 37,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
       "strategies": [
         "Picture it: the green rods are shorter, so it takes more of them to reach across the paper.",
         "Test it with the rods: printer paper is about 21.6 centimeters wide, so about 3–4 green rods (6 cm) and 2–3 blue rods (9 cm)."
       ],
-      "pairs": [],
-      "reads": null,
-      "monitor": null,
-      "synthesis": null,
-      "responses": []
+      "pairs": [
+        {
+          "error": "More of the longer rods, because “more” goes with “larger” (IM).",
+          "bpq": "If each rod covers more paper, do you need more rods or fewer?"
+        }
+      ],
+      "reads": {
+        "r1": "We measure the width of a sheet of printer paper with rods lined up end to end.",
+        "r2": "There are two sizes of rods: the green rods are shorter than the blue rods. We are asked which color it takes more of.",
+        "r3": "Picture the rods across the paper: a shorter rod covers less each time. Draw it, or check with the rods after everyone predicts."
+      },
+      "monitor": {
+        "directionsCfs": "Predict first, then say why: “The ___ the unit, the ___ of them it takes.”",
+        "grouping": "Alone, then whole class: rods held up, quiet think time without them, then share. Rods only after everyone predicts (IM).",
+        "strategies": "Who says the shorter green rods take more. Who links “more” to the bigger blue rods. Who draws the rods across the paper. Ask one of each to share, then let students check with the rods."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which rod did you choose, and why?",
+          "Which rod is longer? Does each blue rod cover more or less of the paper?",
+          "How could we check with the rods?"
+        ],
+        "stamps": [
+          "It takes more green rods, because they are shorter than the blue rods.",
+          "It takes more of a smaller unit and fewer of a larger unit to measure the same length."
+        ]
+      },
+      "responses": [
+        "Say: “Test it. Line up the blue rods, then the green.” If they stall: “If each rod covers more of the paper, do you need more rods or fewer?” Let the student say: “The blue rods are longer, so it takes fewer of them.”"
+      ]
     },
     "3.2": {
-      "stamp": "",
-      "exemplar": null,
+      "stamp": "It takes more of a smaller unit and fewer of a larger unit to measure the same quantity. The box is 16 cubic inches or 250 cubic centimeters; the length is 6 meters or 20 feet.",
+      "exemplar": {
+        "imResponse": [
+          "|  | cubic inches | cubic centimeters",
+          "| volume of the box | 16 | 250",
+          "|  | meters | feet",
+          "| length of ____________ | 6 | 20",
+          "|  | quarts | liters",
+          "| 1 gallon of water | 4 | a little less than 4",
+          "| object to weigh | ounces | pounds | grams | kilograms",
+          "| Answers vary |  |  |  | ",
+          "|  | milliliters | teaspoons",
+          "| small amount of salt | 20 | 4",
+          "| medium amount of salt | 40 | 8",
+          "| large amount of salt | 50 | 10",
+          "1. A cubic inch is larger. More cubic centimeters fit in the box because they are smaller.",
+          "2. It took more feet because feet are smaller than meters.",
+          "3. A liter is bigger than a quart because the gallon filled fewer of them.",
+          "4. From least to greatest, the units are gram, ounce, pound, and kilogram, because each object’s weight was the largest number of grams, fewer ounces, even fewer pounds, and the smallest number of kilograms.",
+          "5. a. About 20 teaspoons for 100 milliliters of salt",
+          "| milliliters | teaspoons",
+          "| 20 | 4",
+          "| 40 | 8",
+          "| 50 | 10",
+          "| 100 | 20",
+          "[image: Arrows labeled \\(\\div 5\\) go from each number of milliliters to its number of teaspoons. Arrows labeled \\(\\boldcdot 5\\) go from 20 to 100 and from 4 to 20. Arrows labeled \\(\\boldcdot 2\\) go from 50 to 100 and from 10 to 20.]",
+          "b. About 75 milliliters for 15 teaspoons of salt",
+          "c. About 5 milliliters per teaspoon",
+          "d. About \\(\\frac{1}{5}\\) teaspoons per milliliter"
+        ],
+        "strongSentence": "Whenever the unit is smaller, it takes more of them, because each smaller unit measures less of the same quantity. It took 20 feet but only 6 meters. Salt is about 5 milliliters per teaspoon, so 100 milliliters is about 20 teaspoons, and 15 teaspoons fill about 75 milliliters.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 49,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
       "strategies": [
         "Count at each station: 16 cubic inches and 250 cubic centimeters (25 rods of 10 cubes). Then 6 meters and 20 feet; 4 quarts and a little less than 4 liters.",
         "Reason from the counts: the unit that took more is the smaller one. Station 4’s counts put the units in order: gram, ounce, pound, kilogram.",
@@ -53,15 +145,15 @@
       "pairs": [
         {
           "error": "Station 1: counting the 10-cube rods instead of the cubes, so 25 instead of 250 (IM).",
-          "bpq": "Before you measure: which unit will take more?"
+          "bpq": "The question asks for cubes. How many cubes in one rod?"
         },
         {
           "error": "Station 2: measuring from the ruler’s end, not zero, or letting the ruler veer (IM).",
-          "bpq": "Which unit is smaller? Which took more?"
+          "bpq": "Before you measure: which unit will take more?"
         },
         {
           "error": "Station 4: not switching the scale’s unit, or saying weight and mass can’t be compared (IM).",
-          "bpq": "The question asks for cubes. How many cubes in one rod?"
+          "bpq": "Which unit is smaller? Which took more?"
         },
         {
           "error": "Station 5: heaped or half-full teaspoons, which hide the 5 to 1 pattern (IM).",
@@ -77,9 +169,30 @@
         "r2": "Feet and meters: how many of each it takes to cover the same length.",
         "r3": "Measure the length both ways and compare the counts; think about which unit is longer."
       },
-      "monitor": null,
-      "synthesis": null,
-      "responses": []
+      "monitor": {
+        "directionsCfs": "At each station, say which unit took more and which is smaller. Then say the rule: “Whenever the unit is ___, it takes ___ of them, because ___.”",
+        "grouping": "Five groups, one per station, rotating through all five stations. Then each group answers the summary questions together (IM).",
+        "strategies": "Who uses the counts to say which unit is smaller: 250 cubic centimeters and 16 cubic inches, 20 feet and 6 meters, 4 quarts and a little less than 4 liters. Who orders gram, ounce, pound, kilogram from Station 4. For the salt, who scales the table by 5 and who uses about 5 milliliters per teaspoon. At Station 5, check for level teaspoons."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which is larger, a cubic inch or a cubic centimeter? How do the counts show it?",
+          "Why did it take more feet than meters?",
+          "What is the same about every station’s reason?",
+          "What surprised you from the measuring?"
+        ],
+        "stamps": [
+          "It takes more of a smaller unit and fewer of a larger unit to measure the same quantity.",
+          "Salt is about 5 milliliters per teaspoon: 100 milliliters is about 20 teaspoons, and 15 teaspoons is about 75 milliliters."
+        ]
+      },
+      "responses": [
+        "Ask: “The question asks for cubes. How many cubes in one rod?” Have the student count again: 25 rods of 10 cubes is 250 cubic centimeters.",
+        "Show the group how to start at zero and measure along the edge (IM). Ask: “Before you measure: which unit will take more?” Then have them check their counts against that.",
+        "Show how to switch the scale’s unit for each object. If a student says weight and mass can’t be compared, say we mean weight on Earth’s surface (IM). Then ask: “Which unit is smaller? Which took more?”",
+        "Ask: “Is your teaspoon level with the top?” Repeat the straightedge demonstration (IM), then have the group refill and recount.",
+        "Ask: “Which unit is bigger? What does that tell you about the numbers?” If they stall: “In your table, how many milliliters did 4 teaspoons fill?” Let the group see 15 teaspoons is about 75 milliliters."
+      ]
     }
   }
 }

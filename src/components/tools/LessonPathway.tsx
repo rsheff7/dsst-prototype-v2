@@ -281,12 +281,15 @@ function ActivityCard({
                 </div>
               </div>
             )}
-            <div className="border-t border-line-subtle px-5 py-4">
-              <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2.5">
-                Differentiation for this learner
-              </p>
-              <EldProficiencyView activityId={activity.id} lesson={lesson} compact />
-            </div>
+            {/* The teacher view (planning app) leaves this out: its supports come in Step 4. */}
+            {keyIdea === undefined && (
+              <div className="border-t border-line-subtle px-5 py-4">
+                <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2.5">
+                  Differentiation for this learner
+                </p>
+                <EldProficiencyView activityId={activity.id} lesson={lesson} compact />
+              </div>
+            )}
           </div>
         </div>
 

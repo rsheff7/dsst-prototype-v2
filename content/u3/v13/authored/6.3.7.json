@@ -1,0 +1,156 @@
+{
+  "code": "6.3.7",
+  "notes": [
+    "Draft, authored 2026-12-10, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two: “For every ___, there are ___, so I multiply ___ by ___.” and “To go the other way, I divide by ___ because ___.” Every strong sentence uses frame 1; those that go back across the table also use frame 2.",
+    "Math checked by hand: cool-down 120 ÷ 4 = 30, 25 × 30 = 750, 270 ÷ 30 = 9; 7.1 15 minutes × 4 = 1 hour, 5 × 4 = 20 miles per hour, 60 ÷ 3 = 20 miles per hour, 32 kilometers ≈ 19.9 miles (IM: 19.8839); 7.2 14 ÷ 2 = 7, 4 × 7 = 28, 5 × 7 = 35, 10 × 7 = 70, \\(\\frac{2c}{2b} = \\frac{c}{b}\\); 7.3 2 × 6 = 12, 5 × 6 = 30, 7 × 6 = 42, 66 ÷ 6 = 11, 100 ÷ 6 = \\(16\\frac{4}{6} = 16\\frac{2}{3}\\), 14 ÷ 7 = 2, 28 ÷ 7 = 4; 7.4 6 ÷ 4 = 1.5, 7 × 1.5 = 10.5, 10 × 1.5 = 15, 9 ÷ 1.5 = 6, 20 ÷ 1.5 = \\(13\\frac{1}{3}\\).",
+    "Doubt: 7.1 is a Which One Doesn’t Belong with no single answer. Its strong sentence gives one reason (5 miles in 15 minutes is the only rate not written as a unit rate) and uses frame 1 to show it is still 20 miles per hour. A reviewer may prefer the fallback for the warm-up.",
+    "Doubt: the 7.2 strong sentence says “there are 7 dollars” to fit frame 1 (“For every burrito, there are 7 dollars”). It reads a little stiffly.",
+    "Pairs authored for every activity (plan lists differ in length). 7.1: “What does ‘per’ mean in 20 miles per hour?” and 7.2: “What do you notice down the unit price column?” are discussion questions, not fixes for an error, so they move to the synthesis prompts. 7.3: a third error, a blank bracelets column because the student doesn’t see what the 6s are for, comes from IM’s narrative and Premo moment m4. 7.4: “How many pounds do you need for 1 cup?” is folded into the single response."
+  ],
+  "clo": {
+    "content": "Students will use a unit rate to complete a table of equivalent ratios, multiplying by it to go from one column to the other and dividing by it to go back, and explain that equivalent ratios have the same rate per 1.",
+    "language": "Students will explain, out loud and in writing, how the unit rate connects the columns of a table, using “unit rate,” “per,” “multiply by” and “divide by.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "120 ÷ 4 = 30, so the unit rate is 30 meters per second. For every second, there are 30 meters, so I multiply 25 by 30: 750 meters. To go the other way, I divide by 30 because 30 is the unit rate: 270 ÷ 30 = 9 seconds.",
+    "mathChecked": true
+  },
+  "activities": {
+    "7.1": {
+      "stamp": "A unit rate tells how much for 1. 5 miles in 15 minutes and 3 minutes per mile are both the same speed as 20 miles per hour; 32 kilometers per hour is a little slower.",
+      "strongSentence": "5 miles in 15 minutes doesn’t belong: it is the only rate not written per 1. For every 15 minutes, there are 5 miles, so I multiply 5 by 4 to get 20 miles in an hour. That is the same speed as 20 miles per hour.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Thinking there is one right answer, when each rate doesn’t belong for a different reason.", "bpq": "Can you find a reason for each one?" },
+        { "error": "Thinking 5 miles in 15 minutes is slower than 20 miles per hour, when it’s the same speed.", "bpq": "Which two rates are the same speed? How do you know?" }
+      ],
+      "reads": {
+        "r1": "There are four rates, each about how fast something goes. We decide which one doesn’t belong.",
+        "r2": "5 miles in 15 minutes, 3 minutes per mile, 20 miles per hour and 32 kilometers per hour. We are asked for a reason one doesn’t belong; each can be the one.",
+        "r3": "Look at how each is written: per 1 or not, pace or speed, miles or kilometers. Or put each in miles per hour and compare."
+      },
+      "monitor": {
+        "directionsCfs": "Give a reason for each rate, not just one. Say what “per” means in it: “___ per ___ means ___ for every 1 ___.”",
+        "grouping": "Groups of 2–4: 1 minute of quiet think time, then each student shares a reason in the group, and the group finds at least one reason for each rate (IM).",
+        "strategies": "Who spots the rate not written per 1 (5 miles in 15 minutes). Who calls 3 minutes per mile a pace, not a speed. Who converts to compare: three rates are 20 miles per hour; 32 kilometers per hour is a little slower. Listen for “unit rate,” “speed” and “pace” (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which one doesn’t belong, and why? Who agrees or disagrees?",
+          "What does “per” mean in 20 miles per hour?",
+          "Which rates are the same speed? How do you know?",
+          "What is a unit rate? Which of these are unit rates?"
+        ],
+        "stamps": [
+          "A unit rate is how much for 1: 20 miles per hour is 20 miles for every 1 hour.",
+          "5 miles in 15 minutes is 20 miles in 60 minutes, the same speed as 20 miles per hour."
+        ]
+      },
+      "responses": [
+        "Say: “Find a reason for each one.” Don’t name the one you had in mind. Ask the group if each reason holds up.",
+        "Ask: “Which two rates are the same speed? How do you know?” If they stall: “How many 15 minutes are in an hour?” Let the student find 20 miles in an hour."
+      ]
+    },
+    "7.2": {
+      "stamp": "Equivalent ratios have the same unit rate. 2 burritos for $14, 4 for $28 and 10 for $70 all cost $7 per burrito. Lin buys twice as many for twice the cost, so she pays the same per burrito as Noah.",
+      "strongSentence": "14 ÷ 2 = 7. For every burrito, there are 7 dollars, so I multiply the number of burritos by 7: 4 cost $28, 5 cost $35 and 10 cost $70. The unit price is $7 per burrito in every row. Lin pays \\(\\frac{2c}{2b}\\), which equals \\(\\frac{c}{b}\\), the same as Noah.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Writing “14 per 2” or “28 per 4” in the unit price column instead of the price of one burrito.", "bpq": "Per burrito means for one burrito. What does one cost?" },
+        { "error": "Thinking Lin pays twice as much per burrito because she pays twice as much in all.", "bpq": "Lin buys twice as many. What happens to the price of one?" }
+      ],
+      "reads": {
+        "r1": "People are buying burritos. We look at how many they buy and what they pay.",
+        "r2": "2 burritos cost $14. We are asked the cost of 4, 5 and 10 burritos, and the unit price, dollars per 1 burrito. Then Noah buys \\(b\\) burritos for \\(c\\) dollars, and Lin buys \\(2b\\) for \\(2c\\).",
+        "r3": "Go row to row: 4 is double 2. Or divide cost by burritos for the unit price, then multiply. For Noah and Lin, compare \\(\\frac{2c}{2b}\\) with \\(\\frac{c}{b}\\), or use a double number line."
+      },
+      "monitor": {
+        "directionsCfs": "Say the unit price with “per”: “For every burrito, there are ___ dollars.” Tell your partner what you notice in the table.",
+        "grouping": "Pairs: a few minutes of quiet think time on the first two questions, 1–2 minutes with a partner on what they notice, then the last two questions together (IM).",
+        "strategies": "Who goes row to row (4 is double 2, so $28). Who divides cost by burritos for $7, then multiplies. Who describes the table’s structure well. Who can explain why \\(b\\) and \\(2b\\) burritos cost the same per item (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "What do you notice down the unit price column?",
+          "How did you find the unit price in each row?",
+          "Lin paid twice as much in all. Why is her price per burrito the same as Noah’s?",
+          "Where is the price of 1 burrito on a double number line?"
+        ],
+        "stamps": [
+          "The ratios in every row are equivalent, and every row has the same unit price: $7 per burrito.",
+          "Doubling both the burritos and the cost gives an equivalent ratio, so the unit price stays the same: \\(\\frac{2c}{2b} = \\frac{c}{b}\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “Per burrito means for 1 burrito. What does 1 cost?” If they stall: “If 2 burritos cost $14, what does 1 burrito cost?” Let the student fix the column to $7.",
+        "Ask: “Lin buys twice as many. What happens to the price of one?” Let the student try numbers: 2 for $14 and 4 for $28 are both $7 each."
+      ]
+    },
+    "7.3": {
+      "stamp": "The unit rate is the factor that takes you from one column to the other. Multiply hours by 6 bracelets per hour to get bracelets: 7 hours is 42. Divide bracelets by 6 to go back: 66 bracelets is 11 hours.",
+      "strongSentence": "For every hour, there are 6 bracelets, so I multiply the hours by 6: 2 × 6 = 12, 5 × 6 = 30 and 7 × 6 = 42 bracelets. To go the other way, I divide by 6 because 6 is the unit rate: 66 ÷ 6 = 11 hours and 100 ÷ 6 = \\(16\\frac{2}{3}\\) hours.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Writing “16 r 4 hours” for 100 bracelets: the 4 bracelets are \\(\\frac{4}{6} = \\frac{2}{3}\\) of an hour.", "bpq": "4 bracelets left over. What part of an hour is that?" },
+        { "error": "Multiplying 66 by 6 instead of dividing, going the wrong way across the table.", "bpq": "How do you get from hours to bracelets? And back?" },
+        { "error": "Leaving the bracelets column blank, not seeing what the 6 in each row is for (IM).", "bpq": "What does the 6 in each row tell you?" }
+      ],
+      "monitor": {
+        "directionsCfs": "Name the unit rate, and say whether you multiply or divide by it: “For every ___, there are ___, so I multiply ___ by ___.”",
+        "grouping": "Pairs: 3–4 minutes of quiet think time to complete the table and answer the questions, then discuss with a partner (IM).",
+        "strategies": "Who builds a 1-hour row first, then scales (IM: share first). Who goes row to row. Who multiplies hours by 6 to go across and divides bracelets by 6, or multiplies by \\(\\frac{1}{6}\\), to go back. Share in that order."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you get your first row?",
+          "How does the 1-hour row show the 6 we multiply by across?",
+          "How do you get from hours to bracelets? How do you get back?",
+          "Does your burrito table match the one from the last activity? Why?"
+        ],
+        "stamps": [
+          "To find bracelets from hours, multiply by 6, the unit rate in bracelets per hour.",
+          "To find hours from bracelets, divide by 6, or multiply by \\(\\frac{1}{6}\\): 66 ÷ 6 = 11 hours."
+        ]
+      },
+      "responses": [
+        "Ask: “4 bracelets left over. What part of an hour is that?” Let the student write \\(\\frac{4}{6}\\), then \\(\\frac{2}{3}\\): \\(16\\frac{2}{3}\\) hours.",
+        "Ask: “How do you get from hours to bracelets? And back?” Have the student check a row: 11 hours times 6 is 66 bracelets, so 66 bracelets is 66 ÷ 6 hours.",
+        "Ask: “Look back at the burrito table. What did the 7 do?” If they stall: “What does the 6 in each row tell you?” Let them fill the first bracelet row themselves."
+      ]
+    },
+    "7.4": {
+      "stamp": "When rows aren’t multiples of each other, use a unit rate. 4 pounds make 6 cups, so 1 pound makes 1.5 cups: 7 pounds make 10.5 cups. Divide by 1.5 to go back: 20 cups need \\(13\\frac{1}{3}\\) pounds.",
+      "strongSentence": "For every pound, there are 1.5 cups, so I multiply the pounds by 1.5: 7 pounds make 10.5 cups and 10 make 15. To go the other way, I divide by 1.5 because 1.5 cups per pound is the unit rate: 9 cups need 6 pounds and 20 cups need \\(13\\frac{1}{3}\\) pounds.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Doubling 4 pounds to 8, then getting stuck at 7, since 7 isn’t a multiple of 4.", "bpq": "What does 1 pound of apples make?" }
+      ],
+      "reads": {
+        "r1": "Someone is making applesauce from apples. We compare pounds of apples with cups of applesauce.",
+        "r2": "4 pounds of apples make 6 cups of applesauce. We are asked the cups from 7 and 10 pounds, and the pounds for 9 and 20 cups.",
+        "r3": "Find cups per pound (6 ÷ 4) and multiply. Divide cups by 1.5, or multiply by \\(\\frac{2}{3}\\), to go back. Or build a 1-pound row first."
+      },
+      "monitor": {
+        "directionsCfs": "Name the unit rate with “per,” and say whether you multiply or divide by it: “For every ___, there are ___, so I multiply ___ by ___.”",
+        "grouping": "Not set by IM: students work the way your class usually does. First, ask who has made applesauce, or explain how it’s made (IM).",
+        "strategies": "Who finds cups per pound (1.5) and multiplies. Who divides cups by 1.5 or multiplies by \\(\\frac{2}{3}\\) pound per cup. Who builds a 1-pound row first. Who doubles 4 to 8 and gets stuck at 7."
+      },
+      "synthesis": {
+        "prompts": [
+          "Why doesn’t going row to row work well here?",
+          "What does 1 pound of apples make? How did you find it?",
+          "How many pounds do you need for 1 cup? How did you use it?"
+        ],
+        "stamps": [
+          "6 ÷ 4 = 1.5 cups per pound, so multiply pounds by 1.5 to get cups.",
+          "To go back, divide cups by 1.5, or multiply by \\(\\frac{2}{3}\\) pound per cup."
+        ]
+      },
+      "responses": [
+        "Ask: “What does 1 pound make?” Let the student find 1.5 cups per pound. If they stay stuck: “Look back at the bracelet table. What row helped there?” For cups to pounds, ask: “How many pounds do you need for 1 cup?”"
+      ]
+    }
+  }
+}
