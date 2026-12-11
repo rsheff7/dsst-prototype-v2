@@ -1160,6 +1160,9 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
     table?: { mine: [string, string][]; premo: [string, string][]; first?: string };
     seenFirst?: boolean;
     footer?: string;
+    /** Column headings; defaults to Mine / Premo's. */
+    cols?: [string, string];
+    tag?: string;
   };
   type Block = Card | { kind: 'note'; label?: string; text: string; muted?: boolean };
   type Sec = { title: string; blocks: Block[] };
@@ -1194,7 +1197,7 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
   const norm = (t: string) => t.toLowerCase().replace(/[^a-z0-9%]+/g, ' ').trim();
   const READ_SHORT = ['context', 'given and asked', 'strategies'];
   /** One activity's cards, 4A–4F; null when the teacher wrote nothing for it. */
-  const actCards = (id: string): Block[] | null => {
+  const actCards = (id: string): Block[] => {
     const ap = actOf(id);
     const v = actV(id);
     const k = (c: string) => `${id}:${c}`;
@@ -1221,7 +1224,7 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
         criteria: 'Errors and misconceptions specific to this task, each with a back pocket question.',
         mine: [],
         premo: [],
-        table: rows.length ? { mine: rows, premo: withPremo ? premoRows : [], first: first4B && first4B !== rowsText(ap.misconceptions) ? first4B : undefined } : undefined,
+        table: { mine: rows, premo: withPremo ? premoRows : [], first: first4B && first4B !== rowsText(ap.misconceptions) ? first4B : undefined },
         seenFirst: seenFirst(k('4B')),
       },
       {
@@ -1232,7 +1235,7 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
           ...READS.flatMap((r, i) => mineF(`Read ${i + 1} · ${READ_SHORT[i] ?? ''}`, ap.reads[r.key], `${k('4C')}:${r.key}`)),
           ...mineF('My 3 Reads script', ap.launchScript),
         ],
-        premo: READS.flatMap((r, i) => (ap.reads[r.key].trim() ? premoF(`Read ${i + 1}`, v?.reads?.[r.key]) : [])),
+        premo: READS.flatMap((r, i) => premoF(`Read ${i + 1} · ${READ_SHORT[i] ?? ''}`, v?.reads?.[r.key])),
         seenFirst: seenFirst(...READS.map((r) => `${k('4C')}:${r.key}`)),
       },
       {
@@ -1265,26 +1268,40 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
         title: `4F ${CARD_NAME['4F']}`,
         criteria: 'Respond to the error with a question that sends the student back to the task.',
         mine: ap.rehearsal.flatMap((r) => mineF(`Responding to: ${errs.find((x) => x.ref === r.errorRef)?.error ?? 'an error since removed'}`, r.response, `${k('4F')}:${r.errorRef}`)),
-        premo: ap.rehearsal.flatMap((r) => premoF('Premo’s response', errs.find((x) => x.ref === r.errorRef)?.premo)),
+        premo: ap.rehearsal.length
+          ? ap.rehearsal.flatMap((r) => premoF('Premo’s response', errs.find((x) => x.ref === r.errorRef)?.premo))
+          : errs.slice(0, 2).flatMap((e) => premoF(`Responding to: ${e.error}`, e.premo)),
         seenFirst: seenFirst(...ap.rehearsal.map((r) => `${k('4F')}:${r.errorRef}`)),
         footer: 'Option 1 (3 Reads launch) and Option 3 (facilitating synthesis): practice with your coach.',
       },
     ];
-    const written = cards.filter((c) => c.mine.length || c.table);
-    if (!written.length) return null;
-    return cards.map((c) => (c.mine.length || c.table ? c : { kind: 'note' as const, label: c.title, text: 'Not planned', muted: true }));
+    return cards;
   };
   const lessonNo = im.code.split('.').pop();
   const docSections = (): Sec[] => {
     const out: Sec[] = [];
     const coolLine = hasCool ? `Cool-down · ${v13?.coolDown.minutes ?? im.coolDown.minutes ?? 5} min${v13?.coolDown.type ? ` · ${v13.coolDown.type}` : ''} · ${im.coolDown.title}` : '';
+    const firstSentence = (t: string) => (t.match(/^.*?[.!?](?=\s|$)/)?.[0] ?? t).trim();
     out.push({
       title: '1. Understand the end goal',
       blocks: [
-        ...im.activities
-          .filter((a) => actV(a.id)?.stamp)
-          .map((a) => ({ kind: 'note' as const, label: `${a.id} ${a.title}${a.id === cruxId ? ' (crux)' : ''}`, text: actV(a.id)!.stamp! })),
-        ...(coolLine ? [{ kind: 'note' as const, text: coolLine, muted: true }] : []),
+        {
+          kind: 'card',
+          title: 'The end goal',
+          cols: ['Key ideas by activity', 'Cool-down'],
+          mine: [
+            {
+              label: '',
+              text: im.activities
+                .filter((a) => actV(a.id)?.stamp)
+                .map((a) => `${a.id}${a.id === cruxId ? ' (crux)' : ''}: ${firstSentence(actV(a.id)!.stamp!)}`)
+                .join('\n'),
+            },
+          ],
+          premo: hasCool
+            ? [{ label: `${v13?.coolDown.minutes ?? im.coolDown.minutes ?? 5} min${v13?.coolDown.type ? ` · ${v13.coolDown.type}` : ''}`, text: im.coolDown.title ?? 'Cool-down' }]
+            : [{ label: '', text: 'No cool-down in this lesson.' }],
+        },
       ],
     });
     const frames = v13?.frames ?? [];
@@ -1292,10 +1309,10 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
     out.push({
       title: '2. Content language objective(s)',
       blocks: [
-        cloMine.length
-          ? {
+        {
               kind: 'card',
               title: 'Content language objective',
+              tag: `Language demands: ${(plan.clo.functions ?? [plan.clo.function]).join(' + ')} · ${plan.clo.precise.join(', ')}`,
               criteria: 'Content from IM’s learning goals; language says how students will communicate, using the language demands.',
               mine: cloMine,
               premo: [
@@ -1303,14 +1320,8 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
                 ...premoF('Language', v13?.clo.language ?? plan.clo.board.language),
               ],
               seenFirst: seenFirst('clo'),
-              footer: [
-                `Language demands: ${(plan.clo.functions ?? [plan.clo.function]).join(' + ')} · ${plan.clo.precise.join(', ')}`,
-                frames.length ? `Sentence frames (WIDA 3–4): ${frames.join(' · ')}` : '',
-              ]
-                .filter(Boolean)
-                .join('\n'),
-            }
-          : { kind: 'note', label: 'My CLO', text: 'Not written', muted: true },
+              footer: frames.length ? `Sentence frames (WIDA 3–4): ${frames.join(' · ')}` : undefined,
+            },
       ],
     });
     if (hasCool) {
@@ -1319,28 +1330,21 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
       out.push({
         title: '3. Do the cool-down',
         blocks: [
-          mine.length
-            ? {
+          {
                 kind: 'card',
                 title: 'Cool-down exemplar',
                 criteria: 'Correct answer, with an explanation that uses the language demands and elements of the sentence frame.',
                 mine,
                 premo: premoF('Exemplar', v13?.coolDown.exemplar?.strongSentence ?? join(v13?.coolDown.exemplar?.imResponse)),
                 seenFirst: seenFirst('coolDown'),
-              }
-            : { kind: 'note', label: 'My exemplar response', text: 'Not written', muted: true },
+              },
         ],
       });
     }
-    const untouched: string[] = [];
     for (const id of chosen) {
       const a = actIm(id)!;
-      const name = `${a.id} ${a.title}${id === cruxId ? ' (crux)' : ''}`;
-      const blocks = actCards(id);
-      if (blocks) out.push({ title: `4. Planning for lesson activities · ${name}`, blocks });
-      else untouched.push(name);
+      out.push({ title: `4. Planning for lesson activities · ${a.id} ${a.title}${id === cruxId ? ' (crux)' : ''}`, blocks: actCards(id) });
     }
-    if (untouched.length) out.push({ title: '4. Planning for lesson activities', blocks: [{ kind: 'note', text: `${untouched.join('; ')}: not planned`, muted: true }] });
     const legacyScripts = Object.entries(st.legacy?.scripts ?? {}).filter(([, x]) => x.trim());
     if (legacyScripts.length)
       out.push({ title: 'Scripts saved in v1.2.0', blocks: legacyScripts.map(([key, x]) => ({ kind: 'note', label: plan.rehearsal?.find((c) => c.id === key)?.name ?? key, text: x.trim() })) });
@@ -1392,16 +1396,17 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
         }
         L.push('', `### ${b.title}${b.seenFirst ? ' (Premo’s opened before writing)' : ''}`);
         if (b.criteria) L.push(`Criteria: ${b.criteria}`);
+        if (!b.mine.length && !b.table?.mine.length) L.push('Mine: not written yet');
         for (const f of b.mine) {
-          L.push(`Mine · ${f.label}: ${f.text}`);
+          L.push(`${b.cols ? b.cols[0] : 'Mine'}${f.label ? ` · ${f.label}` : ''}: ${f.text}`);
           if (f.first) L.push(`  First submitted: ${f.first}`);
         }
         if (b.table) {
-          L.push('Mine:', ...tbl(b.table.mine));
+          if (b.table.mine.length) L.push('Mine:', ...tbl(b.table.mine));
           if (b.table.first) L.push('First submitted:', ...b.table.first.split('\n').map((l) => `  ${l}`));
-          if (b.table.premo.length) L.push('Premo’s (rows not already in mine):', ...tbl(b.table.premo));
+          if (b.table.premo.length) L.push(b.table.mine.length ? 'Premo’s (rows not already in mine):' : 'Premo’s:', ...tbl(b.table.premo));
         }
-        for (const f of b.premo) L.push(`Premo’s · ${f.label}: ${f.text}`);
+        for (const f of b.premo) L.push(`${b.cols ? b.cols[1] : 'Premo’s'}${f.label ? ` · ${f.label}` : ''}: ${f.text}`);
         if (b.footer) L.push(...b.footer.split('\n'));
       }
     }
@@ -1434,7 +1439,7 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
     const fields = (fs: Field[]) =>
       fs.map((f, j) => (
         <div key={j} className={p.ippField}>
-          <p className={p.ippLab}>{f.label}</p>
+          {f.label && <p className={p.ippLab}>{f.label}</p>}
           <p>
             <MathText>{f.text}</MathText>
           </p>
@@ -1476,18 +1481,19 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
                 <div key={j} className={p.ippCard}>
                   <div className={p.ippCardHead}>
                     <span>{b.title}</span>
+                    {b.tag && <span className={p.ippTagN}>{b.tag}</span>}
                     {b.seenFirst && <span className={p.ippTag}>Premo’s opened before writing</span>}
                   </div>
                   {b.criteria && <p className={p.ippCrit}>Criteria: {b.criteria}</p>}
                   {b.table ? (
                     <div className={p.ippBody}>
-                      <p className={p.ippLab}>Mine</p>
-                      {table(b.table.mine)}
+                      <p className={p.ippCol}>Mine</p>
+                      {b.table.mine.length ? table(b.table.mine) : <p className={p.ippEmpty}>Not written yet</p>}
                       {b.table.first && <p className={p.ippFirst}>First submitted: {b.table.first.split('\n').join('; ')}</p>}
                       {b.table.premo.length > 0 && (
                         <>
-                          <p className={p.ippLab} style={{ marginTop: 8 }}>
-                            Premo’s · rows not already in mine
+                          <p className={p.ippCol} style={{ marginTop: 8 }}>
+                            {b.table.mine.length ? 'Premo’s · rows not already in mine' : 'Premo’s'}
                           </p>
                           {table(b.table.premo, true)}
                         </>
@@ -1496,12 +1502,12 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
                   ) : (
                     <div className={cx(p.ippTwo, !b.premo.length && p.ippOne)}>
                       <div>
-                        <p className={p.ippCol}>Mine</p>
-                        {fields(b.mine)}
+                        <p className={p.ippCol}>{b.cols?.[0] ?? 'Mine'}</p>
+                        {b.mine.length ? fields(b.mine) : <p className={p.ippEmpty}>Not written yet</p>}
                       </div>
                       {b.premo.length > 0 && (
-                        <div className={p.ippPremo}>
-                          <p className={p.ippCol}>Premo’s</p>
+                        <div className={b.cols ? undefined : p.ippPremo}>
+                          <p className={p.ippCol}>{b.cols?.[1] ?? 'Premo’s'}</p>
                           {fields(b.premo)}
                         </div>
                       )}
