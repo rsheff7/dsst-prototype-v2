@@ -1,7 +1,7 @@
 'use client';
 
 /**
- * The planning view (/plan/<code>): DSST's Lesson Intellectual Preparation Protocol on a
+ * The planning view (/plan/<code>): DSST's lesson planning protocol on a
  * phone, for one Unit 3 lesson. v1.3.0 follows DSST's Dec 4 edits (tracker #1–#26):
  *
  *   1 Understand the End Goal            the lesson pathway, key ideas, IM's lesson synthesis
@@ -1146,9 +1146,9 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
     { look: 'The teacher listens for students’ language, not only their answers', sounds: plan.crux.release.talkMoments[0] ?? '' },
     { look: `Students say the language objective at least once in the ${routineTitle(plan.crux.synthesis.routine)} synthesis`, sounds: synthCard?.sounds ?? plan.crux.synthesis.sounds },
   ];
-  // ------------------------------------------------------------- intellectual-prep document
+  // ------------------------------------------------------------- planning record document
   // WP7, shaped by Josh's Dec 4 notes: "teachers' submitted and revised responses, along with the
-  // relevant criteria and AI-generated guidance, in the printable intellectual-prep document."
+  // relevant criteria and AI-generated guidance" in the printable planning record.
   // IPP order; on every card: criteria, then the teacher's work, then Premo's guidance.
   type Field = { label: string; text: string; first?: string };
   type Card = {
@@ -1357,7 +1357,7 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
     if (qs.length) out.push({ title: 'Questions for my coach', blocks: qs.map(([key, f]) => ({ kind: 'note', label: keyLabel(key), text: f.note.trim() || '(flagged, no question written)' })) });
     return out;
   };
-  const docMeta = () => [`Intellectual prep · Grade 6 · Unit 3 · Lesson ${lessonNo}`, `${today()} · ${levelsLine(levels)} · Crux ${cruxId} · ${VERSION_FULL}`];
+  const docMeta = () => [`Planning record · Grade 6 · Unit 3 · Lesson ${lessonNo}`, `${today()} · ${levelsLine(levels)} · Crux ${cruxId} · ${VERSION_FULL}`];
   /** What the coach watches for in class (Step 6 screen), from the teacher's own plan; Premo's where they wrote nothing. */
   const checklist = (): Block[] => {
     const mineOr = (label: string, mine: string, premo?: string | null): Block[] =>
@@ -1590,9 +1590,11 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
           <div className={s.accIn}>{recordBody(true)}</div>
         </details>
       </section>
-      <details className={s.more}>
-        <summary>The language objective to post</summary>
-        <div className={s.stack}>
+      <details className={p.secFold}>
+        <summary>
+          <h3>The language objective to post</h3>
+        </summary>
+        <div className={cx(s.card, s.stack)}>
         <p className={s.small}>
           <b>The level labels are for you, not your students.</b> Leave them off when you post the board, so no one is marked by level in front of the class.
         </p>
@@ -1627,9 +1629,11 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
         </button>
         </div>
       </details>
-      <details className={s.more}>
-        <summary>What your coach will look for</summary>
-        <div className={s.stack}>
+      <details className={p.secFold}>
+        <summary>
+          <h3>What your coach will look for</h3>
+        </summary>
+        <div className={cx(s.card, s.stack)}>
         <p className={cx(s.muted, s.small)}>Built from your own plan. Where you haven’t written something yet, Premo’s version stands in.</p>
         {checklist().map((i, j) =>
           i.kind !== 'note' ? null : i.label && !i.text ? (
@@ -1646,9 +1650,11 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
         </div>
       </details>
       {plan.beforeClass.length > 0 && (
-        <details className={s.more}>
-          <summary>Before class tomorrow</summary>
-          <div className={s.checks}>
+        <details className={p.secFold}>
+          <summary>
+            <h3>Before class tomorrow</h3>
+          </summary>
+          <div className={cx(s.card, s.checks)}>
             {plan.beforeClass.map((t, i) => (
               <Check key={i} on={!!st.ticks[`bc#${i}`]} onClick={() => toggle('ticks', `bc#${i}`)}>
                 <MathText>{t}</MathText>

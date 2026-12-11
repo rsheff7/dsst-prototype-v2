@@ -246,7 +246,7 @@
 @media print {
   .printRecord .prAgenda { break-after: page; }
 }
-/* Intellectual-prep document (planning record) */
+/* Planning record document */
 .ipp { font-size: 13px; line-height: 1.5; color: #1a1a1a; }
 .ipp p { margin: 0; }
 .ippScreen { background: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 14px; }
@@ -293,3 +293,9 @@
 .ippEmpty { color: #888; font-style: italic; min-height: 2.6em; }
 .ippTagN { font-weight: 400; font-size: 11px; color: #666; text-align: right; }
 .ippTwo > div + div:not(.ippPremo) { border-left: 1px solid #e3e3e3; }
+/* Step 6 section dropdowns: the app's section-header title (h3), a chevron, and the tile below */
+.secFold > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 4px 2px; }
+.secFold > summary::-webkit-details-marker { display: none; }
+.secFold > summary::after { content: ''; width: 9px; height: 9px; border-right: 2px solid var(--color-ink, #1d1d1b); border-bottom: 2px solid var(--color-ink, #1d1d1b); transform: rotate(45deg); margin: -4px 6px 0 0; flex: none; transition: transform .15s; }
+.secFold[open] > summary::after { transform: rotate(-135deg); margin-top: 4px; }
+.secFold[open] > summary + * { margin-top: 10px; }
