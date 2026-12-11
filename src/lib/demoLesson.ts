@@ -2,7 +2,7 @@ import { LessonData } from './types';
 
 // ---------------------------------------------------------------------------
 // Demo lesson — IM Grade 6, Unit 2, Lesson 1 "Introducing Ratios and Ratio
-// Language". Loaded by the home page sample, /framework, /how-to, /qa, /audit.
+// Language". Loaded by /qa and /audit.
 //
 // PROVENANCE: generated 2026-08-27T11:27:52.071Z on gemini/gemini-3.7-flash
 // (thinking=medium), pipeline 2026-08-22.5+0e47bc81dddd64d2, from
@@ -13,7 +13,7 @@ import { LessonData } from './types';
 // Mode. Regenerated rather than key-renamed in place so the sample reads the way
 // the current prompt actually writes an outcome.
 //
-// To refresh: POST the source PDF to /api/analyze and paste the response here.
+// The analysis API that produced it is retired; this copy is fixed.
 // ---------------------------------------------------------------------------
 
 export const demoLesson = {

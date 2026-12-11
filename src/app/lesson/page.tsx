@@ -6,7 +6,7 @@ import { useLesson } from '@/lib/lessonContext';
 import { exportLessonToFile } from '@/lib/fileUtils';
 import CollabTools from '@/components/collab/CollabTools';
 
-// The five tools for a lesson analyzed from an uploaded PDF (exploration only; the upload page is retired, so only a lesson already loaded, such as /how-to's sample, opens here).
+// The five tools for a lesson analyzed from an uploaded PDF (exploration only; with the upload page and analysis API retired, only a lesson already held in this browser opens here).
 export default function LessonPage() {
   const { lesson } = useLesson();
   const router = useRouter();
