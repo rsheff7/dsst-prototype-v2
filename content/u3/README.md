@@ -21,7 +21,7 @@ In the app, the same files feed three views:
 | `unit.json` | Sections, narrative, language progression, terminology, readiness items | Built from `source/tg-unit.txt` |
 | `plan/6.3.<n>.json` | Premo Prep's planning content: activities, crux, supports by band, rehearsal cards | Premo |
 | `v13/6.3.<n>.json` | The v1.3.0 content Prep shows: pairs, responses, frames, CLO, stamps. `v13/authored/` holds the authored fields it is built from | `node --experimental-strip-types scripts/build-v13-content.ts`, from IM, plan, Premo and `v13/authored/` |
-| `collab/6.3.<n>.json` | Collab's match file: which Premo moments and patterns go with Prep's misconceptions and strategies (R5). 6.3.5 so far, `draft` | Premo; checked by `npm run check:collab` |
+| `collab/6.3.<n>.json` | Collab's match file: which Premo moments and patterns go with Prep's misconceptions and strategies (R5). All 17, `draft` | Premo; checked by `npm run check:collab` |
 | `images/6.3.<n>.json` | The addresses of the images on each lesson's IM pages | `node scripts/u3-images.mjs` |
 | `corrections.json` | Places where IM's own text looks wrong; the IM line stays as written and the app shows the note under it | Premo, for a reviewer to confirm |
 | `../routines.json` | IM's 18 routine definitions, verbatim, with each routine's likely breakdowns | IM's text; breakdowns are Premo's |
