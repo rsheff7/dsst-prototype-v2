@@ -6,6 +6,11 @@
 > infrastructure layer (prompt versioning, runtime loading, technical schema structure, API
 > surfaces, validation mechanics). The lines below have been updated to match.
 
+> **Note, Dec 10, 2026.** `/prep` and `/lesson`, the routes this note describes, are removed with
+> the PDF upload: the app runs only on IM's teacher-edition content (R3,
+> `docs/TOOLS-PLAN-ALIGNMENT.md`). The phone prep lives on at `/u3/<code>`, built from the
+> Unit 3 content through `src/lib/u3/toPrepModel.ts`. `prepModel.ts` and its rules below still apply.
+
 Branch: `phone-prep-view`. Source design: `premo-prep-v2.html` (Premo Prep 7.7.9, Social Studies).
 Status: first working cut on this branch (`/prep`). The only change to `/lesson` is a link to it on phone widths.
 

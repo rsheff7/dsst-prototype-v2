@@ -46,11 +46,13 @@ Fields DSST's new cards need that do **not** exist yet: Premo CLO, WIDA 3–4 fr
 - One `localStorage` key per lesson: `dsst-plan:<code>`, JSON `PlanState` with `v: 3` (v1.1.0 saved `v: 2`; `upgrade()` carries v2 over). Written on every state change by `usePlanState` inside PlanApp. No explicit save button except the R3 "Save my predictions" gate, which only marks predictions done; the text was already saved on each keystroke (tracker #20's "save only in some places").
 - Fields: `view, step (index), completed (indexes), ai, cardId, started, levels, extra, clo, cool, synth, shown, said, ticks, flags, cells, scripts{cardId}, predict{strategy,misconception,done}`.
 - The planning record (Step 7, `record()` and `printRecord()`) reads `st` directly: `clo`, `predict`, `scripts`, `cells` (cool-down table), `cool`, `flags`, `levels`.
-- Other storage in the repo: `src/components/prep/usePrepState.ts` (the phone prep at `/u3` and `/prep`, part of the coach side). Not touched by this build.
+- Other storage in the repo: `src/components/prep/usePrepState.ts` (the phone prep at `/u3`, and at `/prep` until that route was removed on Dec 10, part of the coach side). Not touched by this build.
 
 ## Runtime AI
 
-The planning app makes no model calls. The only runtime call is `src/app/api/analyze/route.ts` (coach suite upload, via `src/lib/llm-client.ts`); untouched. Lesson content was authored ahead by Claude agents following the repo's content rules (no API key is configured locally), and checked by `scripts/u3-check.mjs`.
+The planning app makes no model calls. The only runtime call is `src/app/api/analyze/route.ts` (coach suite upload, via `src/lib/llm-client.ts`); untouched.
+
+*Update, Dec 10 (branch `tools-plan-alignment`):* that route and the model client are removed. The app now makes no model calls at all; every view runs on content ingested from IM's teacher edition (R3, `docs/TOOLS-PLAN-ALIGNMENT.md`). Lesson content was authored ahead by Claude agents following the repo's content rules (no API key is configured locally), and checked by `scripts/u3-check.mjs`.
 
 ## How teacher input is saved (v1.3.0)
 

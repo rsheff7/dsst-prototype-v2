@@ -1,5 +1,11 @@
 # Working Together on DSST
 
+> **Note, Dec 10, 2026.** The agreement stands. Some files it names are gone: the PDF analysis
+> pipeline was removed when the app moved to IM's teacher-edition content only (R3,
+> `docs/TOOLS-PLAN-ALIGNMENT.md`). That took `llm-client.ts`, `mlrSelection.ts`, the lesson-identity
+> cache, `prompt-dev/` and the variance benchmark with it. The shared files to coordinate on
+> now are listed in `CLAUDE.md` (Rule 4).
+
 *A short working agreement between the two of us (and our AI coding agents)*
 
 Robert —

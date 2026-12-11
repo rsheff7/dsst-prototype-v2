@@ -1,44 +1,48 @@
 # DSST Math Teacher Tools — v2
 
-The second major build of the DSST math teacher tools prototype. Integrates the IM Mathematical Language Routines (MLRs) as first-class intelligence and embedded UI annotations.
+The second major build of the DSST math teacher tools prototype: lesson planning and coaching tools for IM 6–8 Math, with the Mathematical Language Routines (MLRs) and WIDA-level language supports built in.
 
-**Live URL:** TBD (this build, dsst-prototype-v2)
+**Live URL:** https://dsst-prototype-v2.vercel.app
 **v1 (still live):** https://dsst-prototype.vercel.app
 
-## What this build adds
+## What the app is
 
-- **Quick Read** — a new first-tab tool. Tile-driven, scannable, printable. The single artifact a teacher carries into class.
-- **MLR integration** — every MLL-flagged item is anchored to one of the 8 Mathematical Language Routines. Chips inline; tap-to-look-up overlay with definition, structure, and the AI's "Why here:" reasoning.
-- **Notice → Sort → Respond** — the framework primer now integrates professional noticing (Jacobs/Lamb/Philipp) with the MLRs as the response vocabulary for language moments.
-- **Analysis pipeline** — single pass with explicit `mlr_inference` block produced first; subsequent JSON references it. MLR application rule set embedded in the prompt.
+Two views of each lesson, built from the same reviewed content:
 
-## Architecture & Documentation
+- **Premo Prep** (`/plan`, `/plan/<code>`): the teacher's planning view, anchored on v1.3.0.
+- **Premo Collaboration, or Collab** (`/`, `/collab/<code>`): five tools for studying a lesson with a coach: Quick Read, Pathway, Adapt, Thinking and Moves. Each tool opens IM's own notes at the matching section.
+- The earlier phone prep is at `/u3` and `/u3/<code>`.
 
-**ARCHITECTURE.md** — System design deep dive: anchor + parallel passes pipeline, data flow from PDF upload through Claude API to five React views, component responsibilities. Read this first before contributing code.
+**Content comes from IM's teacher edition only** (IM 6–8 Math, CC BY edition). Each lesson is ingested and authored ahead of time: IM's layer copied word for word from IM's teacher pages, plus Premo's layer, drafted ahead and marked `reviewed` only after a person checks it. Nothing is uploaded and no model is called while a teacher uses the app. Grade 6 Unit 3 (17 lessons) is built so far. How a lesson is added: `content/u3/README.md`.
 
-**DIRECTORY-STRUCTURE.md** — File-by-file mapping of every folder and module. Use when onboarding new developers or planning feature additions.
+## Documentation
 
-**RULES.md** — Development guidelines for AI coding agents: viewport & stickiness rules, progressive disclosure patterns, mobile scope constraints. Read before making UI/layout changes to prevent common bugs.
+- **ARCHITECTURE.md**: how content flows from IM's pages to the screens, and which code does what. Read this first before contributing code.
+- **DIRECTORY-STRUCTURE.md**: what each folder and file is for.
+- **RULES.md**: rules for AI coding agents on viewport, stickiness, progressive disclosure and mobile scope. Read before UI or layout changes.
+- **DESIGN.md**, **PLAN-UI.md**, **BRANDING.md**: Neil's style guide: tokens, type scale and section colors. Every UI change follows them.
+- **docs/TOOLS-PLAN-ALIGNMENT.md**: how Prep and Collab are kept in step, and the decisions behind it.
 
-All three documents live in the repo root alongside this README.
+## Running it
 
 ```bash
 npm install
 npm run dev
 ```
 
-Set `ANTHROPIC_API_KEY` in `.env.local`.
+No keys or environment variables are needed: the content ships with the app.
 
-## Model Configuration
+## Checks
 
-Model and thinking settings are chosen at deploy time via environment variables — there are no query parameters on `/api/analyze`. Set them in `.env.local` for local runs, or in the Vercel dashboard for deployments:
+```bash
+npm run check
+```
 
-- `DSST_MODEL_PRESET` — Model backend selection: `claude-sonnet` (default), `claude-opus`, `gemini-flash`, or `gemini-pro`.
-- `DSST_THINKING_LEVEL` — Optional reasoning budget override: `minimal`, `low`, `medium`, `high`, or `off`. If unset, the chosen preset's built-in default thinking level applies.
-
-Changing either requires a server restart locally or a redeploy on Vercel. There is no runtime model switching.
-
-The system prompt is always the frozen `PRODUCTION_SYSTEM_PROMPT` constant (Robert Voice profile). Profile selection happens at freeze time when regenerating `production-prompt.ts`. See `src/lib/prompts/profiles.ts` for available profiles and `ARCHITECTURE.md` § Prompt Architecture for details on how the five slots compose.
+It runs four checks:
+- `check:eld`: the language-support resolver.
+- `check:prep`: the Prep model.
+- `check:u3`: every line marked as IM's, checked word for word against IM's pages, plus the content standard.
+- `check:collab`: each Collab match file accounts for every Premo moment and pattern.
 
 ## Releasing
 
@@ -58,13 +62,3 @@ The script (`scripts/release.mjs`) performs the following steps:
 6. Commits, tags (`v{version}`), and pushes to `origin`.
 
 Commit your feature work before running the release script — it only touches `version.ts`.
-
-## Telemetry
-
-Structured logging for the PDF inference pipeline. Disabled by default. Dev-time tool; writes to a local file.
-
-**Enable:** Set `DSST_TELEMETRY_ENABLED=true` in `.env.local` and restart the dev server.
-
-**Logs:** `~/Library/Logs/DSST/dsst_structured.jsonl` — one JSON object per line.
-
-**Format:** Each entry has `timestamp`, `level`, `category`, `event`, and `metadata`. See `ws-telemetry/README.md` for the full schema, event catalog, and developer guidelines.

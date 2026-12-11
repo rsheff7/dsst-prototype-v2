@@ -11,6 +11,8 @@ Names follow Robert's (Dec 11): **Premo Prep** is the teacher's planning flow at
 
 ## 1. The short version
 
+*Written before the Dec 10 decisions. Collab now reads the authored content through `toCollab`, and the PDF pipeline is removed (R3). The findings below are kept as the case for those changes.*
+
 I coached math teachers for years. The meeting that changes practice is the one where the coach and the teacher are looking at the same lesson, the same misconceptions and the same moves, in the same words. Right now Premo can't promise that.
 
 - **One lesson is written down four times.** For lesson 6.3.5, the IM layer, the Premo layer, the plan file and the v1.3.0 authored file each carry part of the lesson. Parts of it appear in more than one file, and they already disagree in places a teacher would say aloud (§2.2).
@@ -138,7 +140,7 @@ Labels are Neil's layer (N4). This table is the content side's request; check ea
 
 This is Robert's layer (generation, prompts, content), with storage and loading on Neil's side. Neil's design assumes lessons arrive pre-ingested in the private `shared/` bucket and never asks how they're made. The answer decides whether this whole plan holds, because adapters can only show the same thing as v1.3.0 if both views are fed by the same pipeline.
 
-### 7.1 The two pipelines today
+### 7.1 The two pipelines (before Dec 10; the PDF one is now removed)
 
 | | Authored (Unit 3) | Generated (Collab's `LessonData`) |
 |---|---|---|
