@@ -246,3 +246,45 @@
 @media print {
   .printRecord .prAgenda { break-after: page; }
 }
+/* Intellectual-prep document (planning record) */
+.ipp { font-size: 13px; line-height: 1.5; color: #1a1a1a; }
+.ipp p { margin: 0; }
+.ippScreen { background: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 14px; }
+.ippHead { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap; }
+.ippHead h1 { font-size: 18px; font-weight: 600; margin: 2px 0 0; }
+.ippMeta { font-size: 12px; color: #555; }
+.ippMetaR { font-size: 11.5px; color: #555; text-align: right; }
+.ippSec { margin-top: 16px; }
+.ippSec h2 { font-size: 14.5px; font-weight: 600; margin: 0 0 6px; padding-bottom: 3px; border-bottom: 1.5px solid #444; }
+.ippSub { font-size: 13px; font-weight: 600; margin: 8px 0 2px; }
+.ippNote { margin: 3px 0 !important; }
+.ippMuted { color: #666; }
+.ippCard { margin-top: 10px; border: 1px solid #c9c9c9; border-radius: 6px; overflow: hidden; break-inside: avoid; }
+.ippCardHead { display: flex; justify-content: space-between; gap: 8px; padding: 5px 9px; background: #f1f0ec; font-weight: 600; }
+.ippTag { font-weight: 400; font-size: 11px; color: #7a3410; }
+.ippCrit { padding: 5px 9px; font-size: 12px; color: #555; border-bottom: 1px solid #e3e3e3; }
+.ippTwo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.ippTwo > div { padding: 7px 9px; }
+.ippOne { grid-template-columns: minmax(0, 1fr); }
+.ippPremo { border-left: 1px solid #e3e3e3; background: #fafaf8; color: #555; }
+.ippBody { padding: 7px 9px; }
+.ippField + .ippField { margin-top: 6px; }
+.ippLab { font-size: 11px; color: #666; margin-bottom: 1px !important; }
+.ippFirst { font-size: 11.5px; color: #666; margin-top: 3px !important; }
+.ippFirst s { color: #888; }
+.ippFoot { padding: 5px 9px; font-size: 12px; color: #555; border-top: 1px solid #e3e3e3; white-space: pre-line; }
+.ippTable { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 12px; }
+.ippTable th, .ippTable td { border: 1px solid #c9c9c9; padding: 3px 6px; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.ippTable th { background: #f1f0ec; font-weight: 600; }
+.ippPremoText td { color: #555; }
+@media (max-width: 560px) {
+  .ippTwo { grid-template-columns: minmax(0, 1fr); }
+  .ippPremo { border-left: 0; border-top: 1px solid #e3e3e3; }
+}
+@media print {
+  .printRecord.ipp { font-size: 10pt; }
+  .printRecord .ippTwo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .printRecord .ippPremo { border-left: 1px solid #e3e3e3; border-top: 0; }
+}
+.ipp h2 { text-transform: none; letter-spacing: 0; }
+.ippCol { font-size: 11px; font-weight: 600; letter-spacing: .03em; color: #444; margin-bottom: 3px !important; }

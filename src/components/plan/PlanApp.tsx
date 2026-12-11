@@ -67,30 +67,6 @@ const BAND_LEVELS = { emerging: 'Levels 1–2', developing: 'Levels 3–4', expa
 const HOME: Record<'lower' | 'higher', string> = { lower: HOME_FIRST, higher: HOME_FALLBACK };
 const BEING_UPDATED = 'Premo’s version of this card is being updated for this lesson. Your own work still saves and prints.';
 
-/** The teacher's self-check after each reveal, by kind of card. Plain criteria a coach can follow up on. */
-const SELF_CHECKS = {
-  clo: ['Mine names the math students will learn', 'Mine says how students will communicate it (say, write, explain)', 'Mine uses today’s math words'],
-  exemplar: ['My answer is correct', 'Mine uses the sentence frame', 'Mine uses today’s math words'],
-  misconceptions: ['My errors are specific to this task', 'My back pocket questions ask; they don’t give the answer'],
-  read: ['Mine matches what this read is for'],
-  monitor: ['My criteria for success are about the language students use', 'My grouping says who talks with whom', 'The strategies I’ll monitor match the ones from 4A'],
-  synthesis: ['My stamp states the activity’s key idea', 'My prompts connect students’ strategies to the stamp', 'My stamp uses today’s math words'],
-  response: ['My response asks a question', 'It sends the student back to the task or the representation'],
-} as const;
-const selfCheckKind = (key: string): keyof typeof SELF_CHECKS =>
-  key === 'clo'
-    ? 'clo'
-    : key === 'coolDown' || key.endsWith(':4A')
-      ? 'exemplar'
-      : key.endsWith(':4B')
-        ? 'misconceptions'
-        : key.includes(':4C:')
-          ? 'read'
-          : key.endsWith(':4D')
-            ? 'monitor'
-            : key.endsWith(':4E')
-              ? 'synthesis'
-              : 'response';
 /** 4B rows as one line each, for the first-try snapshot. */
 const rowsText = (rows: { error: string; bpq: string }[]) =>
   rows
@@ -292,22 +268,6 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
             firstTry: { ...x.firstTry, ...Object.fromEntries(Object.entries(snaps).map(([k, v]) => [k, v.trim()])) },
           },
     );
-  /** The teacher's own check of their work against Premo's, shown once the reveal is open. */
-  const selfCheck = (key: string) => {
-    const items = SELF_CHECKS[selfCheckKind(key)];
-    return (
-      <div className={cx(s.stack, p.selfCheck)} style={{ gap: 4 }}>
-        <span className={s.lab}>Check yours</span>
-        <div className={s.checks}>
-          {items.map((t, i) => (
-            <Check key={i} on={!!st.ticks[`sc:${key}#${i}`]} onClick={() => toggle('ticks', `sc:${key}#${i}`)}>
-              {t}
-            </Check>
-          ))}
-        </div>
-      </div>
-    );
-  };
   /** "Flag for my coach", with an optional question, on every step and card. */
   const flagBox = (key: string) => {
     const f = st.coachFlags[key];
@@ -569,7 +529,6 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
         revealed={st.reveals.clo}
         onReveal={revealer('clo', { clo: st.clo.teacherDraft })}
         onSave={flush}
-        afterReveal={selfCheck('clo')}
         revealTitle="Premo’s CLO"
         reveal={
           <div className={s.stack} style={{ gap: 6 }}>
@@ -624,7 +583,6 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
         revealed={st.reveals.coolDown}
         onReveal={revealer('coolDown', { coolDown: st.coolDown.exemplar })}
         onSave={flush}
-        afterReveal={selfCheck('coolDown')}
         revealTitle="Premo’s exemplar"
         reveal={
           v13?.coolDown.exemplar ? (
@@ -722,7 +680,6 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
           revealed={st.reveals[k]}
           onReveal={revealer(k, { [`${k}:ex`]: ap.exemplar, [`${k}:strat`]: ap.strategies })}
           onSave={flush}
-          afterReveal={selfCheck(k)}
           revealTitle="Premo’s exemplar"
           reveal={
             <>
@@ -797,7 +754,6 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
           revealed={st.reveals[k]}
           onReveal={revealer(k, { [k]: rowsText(ap.misconceptions) })}
           onSave={flush}
-          afterReveal={selfCheck(k)}
           revealTitle="Premo’s misconceptions and back pocket questions"
           reveal={
             pairs.length ? (
@@ -856,7 +812,6 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
                 revealed={st.reveals[k]}
                 onReveal={revealer(k, { [k]: ap.reads[r.key] })}
                 onSave={flush}
-                afterReveal={selfCheck(k)}
                 revealTitle={r.reveal}
                 reveal={reads?.[r.key] ? <MathText>{reads[r.key]}</MathText> : beingUpdated}
               />
@@ -901,7 +856,6 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
           revealed={st.reveals[k]}
           onReveal={revealer(k, { [`${k}:cfs`]: ap.monitor.directionsCfs, [`${k}:grp`]: ap.monitor.grouping, [`${k}:mon`]: ap.monitor.strategies })}
           onSave={flush}
-          afterReveal={selfCheck(k)}
           revealTitle="Premo’s plan for monitoring"
           reveal={
             v?.monitor ? (
@@ -985,7 +939,6 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
           revealed={st.reveals[k]}
           onReveal={revealer(k, { [`${k}:prompts`]: ap.synthesis.prompts, [`${k}:stamps`]: ap.synthesis.stamps })}
           onSave={flush}
-          afterReveal={selfCheck(k)}
           revealTitle="Premo’s prompts and stamps"
           reveal={
             v?.synthesis ? (
@@ -1063,7 +1016,6 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
                   revealed={st.reveals[k]}
                   onReveal={revealer(k, { [k]: respOf(e.ref) })}
                   onSave={flush}
-                  afterReveal={selfCheck(k)}
                   revealTitle="Premo’s suggested response"
                   reveal={
                     e.premo ? (
@@ -1194,84 +1146,31 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
     { look: 'The teacher listens for students’ language, not only their answers', sounds: plan.crux.release.talkMoments[0] ?? '' },
     { look: `Students say the language objective at least once in the ${routineTitle(plan.crux.synthesis.routine)} synthesis`, sounds: synthCard?.sounds ?? plan.crux.synthesis.sounds },
   ];
-  // ------------------------------------------------------------- coaching evidence
-  // Rule-based indicators for the coach (no AI): signals to follow up on, never grades.
-  type Ind = { ok: boolean; text: string };
-  const normT = (t: string) => ` ${t.toLowerCase().replace(/[“”"‘’.,;:!?()]/g, ' ').replace(/\s+/g, ' ')} `;
-  const mathWordsInd = (t: string): Ind => {
-    const ws = plan.clo.precise;
-    const n = normT(t);
-    const used = ws.filter((w) => n.includes(normT(w).trim()));
-    const missing = ws.filter((w) => !used.includes(w));
-    return { ok: used.length >= Math.ceil(ws.length / 2), text: `Uses ${used.length} of ${ws.length} math words${missing.length ? ` (not: ${missing.join(', ')})` : ''}` };
+  // ------------------------------------------------------------- intellectual-prep document
+  // WP7, shaped by Josh's Dec 4 notes: "teachers' submitted and revised responses, along with the
+  // relevant criteria and AI-generated guidance, in the printable intellectual-prep document."
+  // IPP order; on every card: criteria, then the teacher's work, then Premo's guidance.
+  type Field = { label: string; text: string; first?: string };
+  type Card = {
+    kind: 'card';
+    title: string;
+    criteria?: string;
+    mine: Field[];
+    premo: Field[];
+    table?: { mine: [string, string][]; premo: [string, string][]; first?: string };
+    seenFirst?: boolean;
+    footer?: string;
   };
-  /** The share of a frame's fixed words found in order, best frame of the lesson (the #12 gate's test). */
-  const frameRatio = (t: string) => {
-    const n = normT(t);
-    return Math.max(
-      0,
-      ...(v13?.frames ?? []).map((f) => {
-        const parts = f
-          .split(/_{2,}/)
-          .map((x) => normT(x).trim())
-          .filter(Boolean);
-        let pos = 0;
-        let hits = 0;
-        for (const part of parts) {
-          const i = n.indexOf(part, pos);
-          if (i >= 0) {
-            hits++;
-            pos = i + part.length;
-          }
-        }
-        return parts.length ? hits / parts.length : 0;
-      }),
-    );
-  };
-  const frameInd = (t: string): Ind[] => (v13?.frames.length ? [frameRatio(t) >= 0.75 ? { ok: true, text: 'Uses a sentence frame' } : { ok: false, text: 'Doesn’t follow a sentence frame' }] : []);
-  const indicatorsFor = (field: string, text: string): Ind[] => {
-    if (!text.trim()) return [];
-    if (field === 'clo')
-      return [
-        /\b(say|says|explain|write|justify|describe|tell|share|orally|out loud|discuss|compare|argue)\b/i.test(text)
-          ? { ok: true, text: 'Names how students communicate' }
-          : { ok: false, text: 'Doesn’t say how students communicate' },
-        mathWordsInd(text),
-      ];
-    if (field === 'coolDown' || field.endsWith(':4A:ex')) return [...frameInd(text), mathWordsInd(text)];
-    if (field.endsWith(':4B')) {
-      const qs = text.split('\n').map((l) => l.split('→')[1]?.trim() ?? '').filter((x) => x && x !== '—');
-      const asks = qs.filter((x) => x.endsWith('?')).length;
-      return qs.length ? [{ ok: asks === qs.length, text: `${asks} of ${qs.length} back pocket questions are questions` }] : [];
-    }
-    if (field.endsWith(':4C:r1')) return [/\d/.test(text) ? { ok: false, text: 'Has numbers (Read 1 is the situation only)' } : { ok: true, text: 'No numbers, as Read 1 should be' }];
-    if (field.endsWith(':4D:cfs'))
-      return [
-        mathWordsInd(text).text.startsWith('Uses 0') && frameRatio(text) < 0.5 && !/frame|sentence|word|vocabulary/i.test(text)
-          ? { ok: false, text: 'Doesn’t name the language students should use' }
-          : { ok: true, text: 'Names the language students should use' },
-      ];
-    if (field.endsWith(':4E:stamps')) return [mathWordsInd(text)];
-    if (field.includes(':4F:')) return [text.includes('?') ? { ok: true, text: 'Asks the student a question' } : { ok: false, text: 'Doesn’t ask a question' }];
-    return [];
-  };
-
-  // The record (WP7, built for the coach): an agenda first, then the evidence step by step
-  // (first try, Premo's, revision, self-check, indicators), then a classroom checklist from the
-  // teacher's own plan. Nothing prints for what wasn't written.
-  type Evidence = { first?: string; seen?: boolean; checks?: { text: string; on: boolean }[]; ind?: Ind[] };
-  type RecItem =
-    | ({ kind: 'pair'; label: string; mine: string; premo?: string } & Evidence)
-    | ({ kind: 'table'; label: string; cols: [string, string]; mine: [string, string][]; premo?: [string, string][] } & Evidence)
-    | { kind: 'note'; label?: string; text: string; tone?: 'empty' | 'flag' | 'warn' };
-  type RecSec = { title: string; sec: Section | null; items: RecItem[]; notes?: boolean };
+  type Block = Card | { kind: 'note'; label?: string; text: string; muted?: boolean };
+  type Sec = { title: string; blocks: Block[] };
+  const BPQ_COLS: [string, string] = ['Anticipated error/misconception', 'Back pocket question'];
   const withPremo = !st.shown['rec:noPremo'];
-  const seenFirst = (key: string) => !!st.reveals[key] && !st.reveals[key].withInput;
+  const seenFirst = (...keys: string[]) => keys.some((key) => !!st.reveals[key] && !st.reveals[key].withInput);
   const keyLabel = (key: string) => {
     const step = STEPS.find((x) => x.key === key);
     if (step) return step.name;
     const [id, card] = key.split(':') as [string, ActCard];
-    return `${id} ${CARD_NAME[card] ?? card} (${card})`;
+    return `${id} ${card} ${CARD_NAME[card] ?? ''}`.trim();
   };
   const coolCells = () => {
     const tables = (im.coolDown.task ?? []).filter((l) => l.includes('|'));
@@ -1283,182 +1182,183 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
         return `${header[Number(col)] || 'value'} (row ${Number(row) + 1}): ${v.trim()}`;
       });
   };
-  const checksOf = (key: string) => (st.reveals[key] ? SELF_CHECKS[selfCheckKind(key)].map((text, i) => ({ text, on: !!st.ticks[`sc:${key}#${i}`] })) : undefined);
-  /** One answer: its first try when it changed, Premo's version, self-check (once per card) and indicators. */
-  const pair = (label: string, mine: string, premo: string | null | undefined, field: string, revealKey: string, withChecks = true): RecItem[] => {
-    const m = mine.trim();
-    if (!m) return [];
-    const first = st.firstTry[field];
-    return [
-      {
-        kind: 'pair',
-        label,
-        mine: m,
-        premo: premo || undefined,
-        first: first && first !== m ? first : undefined,
-        seen: withChecks && seenFirst(revealKey),
-        checks: withChecks ? checksOf(revealKey) : undefined,
-        ind: indicatorsFor(field, m),
-      },
-    ];
+  const join = (xs?: string[] | null) => (xs?.length ? xs.join(' ') : '');
+  /** The teacher's answer, with the version they first submitted when they later changed it. */
+  const mineF = (label: string, text: string, field?: string): Field[] => {
+    const t = text.trim();
+    if (!t) return [];
+    const first = field ? st.firstTry[field] : undefined;
+    return [{ label, text: t, first: first && first !== t ? first : undefined }];
   };
-  const join = (xs?: string[] | null) => (xs?.length ? xs.join(' ') : undefined);
-  /** What the teacher wrote on one activity's cards, card by card; null when nothing at all. */
-  const actItems = (id: string): RecItem[] | null => {
+  const premoF = (label: string, text?: string | null): Field[] => (withPremo && text?.trim() ? [{ label, text: text.trim() }] : []);
+  const norm = (t: string) => t.toLowerCase().replace(/[^a-z0-9%]+/g, ' ').trim();
+  const READ_SHORT = ['context', 'given and asked', 'strategies'];
+  /** One activity's cards, 4A–4F; null when the teacher wrote nothing for it. */
+  const actCards = (id: string): Block[] | null => {
     const ap = actOf(id);
     const v = actV(id);
-    const errs = rehearsalErrors(id);
-    const rows = ap.misconceptions.filter((r) => r.error.trim() || r.bpq.trim()).map((r) => [r.error.trim(), r.bpq.trim()] as [string, string]);
     const k = (c: string) => `${id}:${c}`;
+    const rows = ap.misconceptions.filter((r) => r.error.trim() || r.bpq.trim()).map((r) => [r.error.trim(), r.bpq.trim()] as [string, string]);
+    const mineQs = new Set(rows.map((r) => norm(r[1])).filter(Boolean));
+    const mineEs = new Set(rows.map((r) => norm(r[0])).filter(Boolean));
+    const premoRows = premoPairs(id)
+      .filter((r) => !mineQs.has(norm(r.bpq)) && !mineEs.has(norm(r.error)))
+      .map((r) => [r.error, r.bpq] as [string, string]);
     const first4B = st.firstTry[k('4B')];
-    const cards: { card: ActCard; items: RecItem[] }[] = [
+    const errs = rehearsalErrors(id);
+    const cards: Card[] = [
       {
-        card: '4A',
-        items: [
-          ...pair('My exemplar', ap.exemplar, v?.exemplar?.strongSentence ?? join(v?.exemplar?.imResponse), `${k('4A')}:ex`, k('4A')),
-          ...pair('Strategies I anticipate', ap.strategies, join(v?.strategies), `${k('4A')}:strat`, k('4A'), false),
+        kind: 'card',
+        title: `4A ${CARD_NAME['4A']}`,
+        criteria: 'Exemplar uses the language demands and the sentence frame; 1–2 student strategies to monitor for.',
+        mine: [...mineF('My exemplar', ap.exemplar, `${k('4A')}:ex`), ...mineF('Strategies I anticipate', ap.strategies, `${k('4A')}:strat`)],
+        premo: [...premoF('Exemplar', v?.exemplar?.strongSentence ?? join(v?.exemplar?.imResponse)), ...premoF('Strategies (IM)', join(v?.strategies))],
+        seenFirst: seenFirst(k('4A')),
+      },
+      {
+        kind: 'card',
+        title: `4B ${CARD_NAME['4B']}`,
+        criteria: 'Errors and misconceptions specific to this task, each with a back pocket question.',
+        mine: [],
+        premo: [],
+        table: rows.length ? { mine: rows, premo: withPremo ? premoRows : [], first: first4B && first4B !== rowsText(ap.misconceptions) ? first4B : undefined } : undefined,
+        seenFirst: seenFirst(k('4B')),
+      },
+      {
+        kind: 'card',
+        title: `4C ${CARD_NAME['4C']}`,
+        criteria: 'What do you want to hear after each read?',
+        mine: [
+          ...READS.flatMap((r, i) => mineF(`Read ${i + 1} · ${READ_SHORT[i] ?? ''}`, ap.reads[r.key], `${k('4C')}:${r.key}`)),
+          ...mineF('My 3 Reads script', ap.launchScript),
         ],
+        premo: READS.flatMap((r, i) => (ap.reads[r.key].trim() ? premoF(`Read ${i + 1}`, v?.reads?.[r.key]) : [])),
+        seenFirst: seenFirst(...READS.map((r) => `${k('4C')}:${r.key}`)),
       },
       {
-        card: '4B',
-        items: rows.length
-          ? [
-              {
-                kind: 'table',
-                label: 'Errors and back pocket questions',
-                cols: ['Anticipated error/misconception', 'Back pocket question'],
-                mine: rows,
-                premo: premoPairs(id).map((r) => [r.error, r.bpq]),
-                first: first4B && first4B !== rowsText(ap.misconceptions) ? first4B : undefined,
-                seen: seenFirst(k('4B')),
-                checks: checksOf(k('4B')),
-                ind: indicatorsFor(k('4B'), rowsText(ap.misconceptions)),
-              },
-            ]
-          : [],
-      },
-      {
-        card: '4C',
-        items: [
-          ...READS.flatMap((r, i) => pair(`Read ${i + 1}: ${r.ask}`, ap.reads[r.key], v?.reads?.[r.key], `${k('4C')}:${r.key}`, `${k('4C')}:${r.key}`)),
-          ...(ap.launchScript.trim() ? [{ kind: 'note' as const, label: 'My 3 Reads script', text: ap.launchScript.trim() }] : []),
+        kind: 'card',
+        title: `4D ${CARD_NAME['4D']}`,
+        criteria: 'Directions and criteria for success for the language students use; how students work; strategies to monitor for.',
+        mine: [
+          ...mineF('Directions and criteria for success', ap.monitor.directionsCfs, `${k('4D')}:cfs`),
+          ...mineF('How students work', ap.monitor.grouping, `${k('4D')}:grp`),
+          ...mineF('Strategies to monitor for', ap.monitor.strategies, `${k('4D')}:mon`),
+          ...mineF('My send-to-work script', ap.monitorScript),
         ],
-      },
-      {
-        card: '4D',
-        items: [
-          ...pair('Directions and criteria for success', ap.monitor.directionsCfs, v?.monitor?.directionsCfs, `${k('4D')}:cfs`, k('4D')),
-          ...pair('How students work', ap.monitor.grouping, v?.monitor?.grouping, `${k('4D')}:grp`, k('4D'), false),
-          ...pair('Strategies to monitor for', ap.monitor.strategies, v?.monitor?.strategies, `${k('4D')}:mon`, k('4D'), false),
-          ...(ap.monitorScript.trim() ? [{ kind: 'note' as const, label: 'My send-to-work script', text: ap.monitorScript.trim() }] : []),
+        premo: [
+          ...premoF('Directions and criteria for success', v?.monitor?.directionsCfs),
+          ...premoF('How students work', v?.monitor?.grouping),
+          ...premoF('Strategies to monitor for', v?.monitor?.strategies),
         ],
+        seenFirst: seenFirst(k('4D')),
       },
       {
-        card: '4E',
-        items: [
-          ...pair('Prompts and connecting questions', ap.synthesis.prompts, join(v?.synthesis?.prompts), `${k('4E')}:prompts`, k('4E')),
-          ...pair('Stamp(s)', ap.synthesis.stamps, join(v?.synthesis?.stamps), `${k('4E')}:stamps`, k('4E'), false),
-        ],
+        kind: 'card',
+        title: `4E ${CARD_NAME['4E']}`,
+        criteria: 'Prompts and connecting questions that push students toward the stamp; the stamp written with the language demands and the frame.',
+        mine: [...mineF('Prompts and connecting questions', ap.synthesis.prompts, `${k('4E')}:prompts`), ...mineF('Stamp', ap.synthesis.stamps, `${k('4E')}:stamps`)],
+        premo: [...premoF('Prompts and connecting questions', join(v?.synthesis?.prompts)), ...premoF('Stamp', join(v?.synthesis?.stamps))],
+        seenFirst: seenFirst(k('4E')),
       },
       {
-        card: '4F',
-        items: ap.rehearsal.flatMap((r) => {
-          const e = errs.find((x) => x.ref === r.errorRef);
-          const rk = `${k('4F')}:${r.errorRef}`;
-          return pair(`Responding to: ${e?.error ?? 'an error since removed'}`, r.response, e?.premo, rk, rk);
-        }),
+        kind: 'card',
+        title: `4F ${CARD_NAME['4F']}`,
+        criteria: 'Respond to the error with a question that sends the student back to the task.',
+        mine: ap.rehearsal.flatMap((r) => mineF(`Responding to: ${errs.find((x) => x.ref === r.errorRef)?.error ?? 'an error since removed'}`, r.response, `${k('4F')}:${r.errorRef}`)),
+        premo: ap.rehearsal.flatMap((r) => premoF('Premo’s response', errs.find((x) => x.ref === r.errorRef)?.premo)),
+        seenFirst: seenFirst(...ap.rehearsal.map((r) => `${k('4F')}:${r.errorRef}`)),
+        footer: 'Option 1 (3 Reads launch) and Option 3 (facilitating synthesis): practice with your coach.',
       },
     ];
-    if (!cards.some((c) => c.items.length) && !ACT_CARDS.some((c) => st.coachFlags[k(c)]?.on)) return null;
-    return cards.flatMap((c) => {
-      const f = st.coachFlags[k(c.card)];
-      return [
-        { kind: 'note' as const, label: `${CARD_NAME[c.card]} (${c.card})`, text: c.items.length ? '' : 'Not started', tone: c.items.length ? undefined : ('empty' as const) },
-        ...(f?.on ? [{ kind: 'note' as const, label: '⚑ Flagged for coach', text: f.note.trim() || '(no question written)', tone: 'flag' as const }] : []),
-        ...c.items,
-      ];
-    });
+    const written = cards.filter((c) => c.mine.length || c.table);
+    if (!written.length) return null;
+    return cards.map((c) => (c.mine.length || c.table ? c : { kind: 'note' as const, label: c.title, text: 'Not planned', muted: true }));
   };
-  const recordSections = (): RecSec[] => {
-    const out: RecSec[] = [];
-    const frames = v13?.frames ?? [];
-    const bandLines = BANDS.filter((b) => !levels.length || levels.some((l) => bandForLevel(l) === b))
-      .map((b) => {
-        const x = plan.crux.release.byBand[b];
-        const sup = x.supports ?? [x.frame];
-        if (sup.every((f) => frames.includes(f)) && !x.bank?.length) return null;
-        return { kind: 'note' as const, label: `Supports, ${BAND_LEVELS[b]}`, text: [...sup, ...(x.bank?.length ? [`Word bank: ${x.bank.join(' · ')}`] : [])].join(' · ') };
-      })
-      .filter(Boolean) as RecItem[];
-    const stepFlag = (key: string): RecItem[] => (st.coachFlags[key]?.on ? [{ kind: 'note', label: '⚑ Flagged for coach', text: st.coachFlags[key].note.trim() || '(no question written)', tone: 'flag' }] : []);
+  const lessonNo = im.code.split('.').pop();
+  const docSections = (): Sec[] => {
+    const out: Sec[] = [];
+    const coolLine = hasCool ? `Cool-down · ${v13?.coolDown.minutes ?? im.coolDown.minutes ?? 5} min${v13?.coolDown.type ? ` · ${v13.coolDown.type}` : ''} · ${im.coolDown.title}` : '';
     out.push({
-      title: 'Content Language Objective(s)',
-      sec: 'language',
-      items: [
-        ...stepFlag('clo'),
-        ...(st.clo.teacherDraft.trim()
-          ? pair('My CLO', st.clo.teacherDraft, `Content: ${v13?.clo.content ?? plan.clo.board.content} Language: ${v13?.clo.language ?? plan.clo.board.language}`, 'clo', 'clo')
-          : [{ kind: 'note' as const, label: 'My CLO', text: 'Not written', tone: 'empty' as const }]),
-        ...(st.legacy?.cruxSentence?.trim() ? [{ kind: 'note' as const, label: 'Saved in v1.2.0, my strong sentence at the crux', text: st.legacy.cruxSentence.trim() }] : []),
-        ...(withPremo
-          ? [
-              { kind: 'note' as const, label: 'Language Demands', text: `${(plan.clo.functions ?? [plan.clo.function]).join(' + ')} · math words: ${plan.clo.precise.join(', ')}${plan.clo.mortar?.length ? ` · connecting words: ${plan.clo.mortar.join(', ')}` : ''}` },
-              ...(frames.length ? [{ kind: 'note' as const, label: 'Sentence frames, WIDA 3–4', text: frames.join(' · ') }] : []),
-              ...bandLines,
-            ]
-          : []),
+      title: '1. Understand the end goal',
+      blocks: [
+        ...im.activities
+          .filter((a) => actV(a.id)?.stamp)
+          .map((a) => ({ kind: 'note' as const, label: `${a.id} ${a.title}${a.id === cruxId ? ' (crux)' : ''}`, text: actV(a.id)!.stamp! })),
+        ...(coolLine ? [{ kind: 'note' as const, text: coolLine, muted: true }] : []),
       ],
     });
-    const cool = [
-      ...stepFlag('coolDown'),
-      ...coolCells().map((t) => ({ kind: 'note' as const, label: 'My table', text: t })),
-      ...pair('My exemplar response', st.coolDown.exemplar, v13?.coolDown.exemplar?.strongSentence ?? join(v13?.coolDown.exemplar?.imResponse), 'coolDown', 'coolDown'),
-    ];
-    out.push({ title: 'Cool-down', sec: 'coolDown', items: cool.some((i) => i.kind !== 'note' || i.label === 'My table') ? cool : [...cool, { kind: 'note', text: 'Not started', tone: 'empty' }] });
+    const frames = v13?.frames ?? [];
+    const cloMine = [...mineF('My CLO', st.clo.teacherDraft, 'clo'), ...mineF('Saved in v1.2.0: my strong sentence at the crux', st.legacy?.cruxSentence ?? '')];
+    out.push({
+      title: '2. Content language objective(s)',
+      blocks: [
+        cloMine.length
+          ? {
+              kind: 'card',
+              title: 'Content language objective',
+              criteria: 'Content from IM’s learning goals; language says how students will communicate, using the language demands.',
+              mine: cloMine,
+              premo: [
+                ...premoF('Content', v13?.clo.content ?? plan.clo.board.content),
+                ...premoF('Language', v13?.clo.language ?? plan.clo.board.language),
+              ],
+              seenFirst: seenFirst('clo'),
+              footer: [
+                `Language demands: ${(plan.clo.functions ?? [plan.clo.function]).join(' + ')} · ${plan.clo.precise.join(', ')}`,
+                frames.length ? `Sentence frames (WIDA 3–4): ${frames.join(' · ')}` : '',
+              ]
+                .filter(Boolean)
+                .join('\n'),
+            }
+          : { kind: 'note', label: 'My CLO', text: 'Not written', muted: true },
+      ],
+    });
+    if (hasCool) {
+      const cells = coolCells();
+      const mine = [...(cells.length ? [{ label: 'My table', text: cells.join('; ') }] : []), ...mineF('My exemplar response', st.coolDown.exemplar, 'coolDown')];
+      out.push({
+        title: '3. Do the cool-down',
+        blocks: [
+          mine.length
+            ? {
+                kind: 'card',
+                title: 'Cool-down exemplar',
+                criteria: 'Correct answer, with an explanation that uses the language demands and elements of the sentence frame.',
+                mine,
+                premo: premoF('Exemplar', v13?.coolDown.exemplar?.strongSentence ?? join(v13?.coolDown.exemplar?.imResponse)),
+                seenFirst: seenFirst('coolDown'),
+              }
+            : { kind: 'note', label: 'My exemplar response', text: 'Not written', muted: true },
+        ],
+      });
+    }
     const untouched: string[] = [];
     for (const id of chosen) {
       const a = actIm(id)!;
-      const items = actItems(id);
       const name = `${a.id} ${a.title}${id === cruxId ? ' (crux)' : ''}`;
-      if (!items) untouched.push(name);
-      else out.push({ title: `Activity ${name}`, sec: null, items, notes: true });
+      const blocks = actCards(id);
+      if (blocks) out.push({ title: `4. Planning for lesson activities · ${name}`, blocks });
+      else untouched.push(name);
     }
-    if (untouched.length) out.push({ title: 'Also chosen', sec: null, items: [{ kind: 'note', text: `${untouched.join('; ')}: not started`, tone: 'empty' }] });
-    const legacyScripts = Object.entries(st.legacy?.scripts ?? {}).filter(([, v]) => v.trim());
+    if (untouched.length) out.push({ title: '4. Planning for lesson activities', blocks: [{ kind: 'note', text: `${untouched.join('; ')}: not planned`, muted: true }] });
+    const legacyScripts = Object.entries(st.legacy?.scripts ?? {}).filter(([, x]) => x.trim());
     if (legacyScripts.length)
-      out.push({ title: 'Scripts saved in v1.2.0', sec: null, items: legacyScripts.map(([key, v]) => ({ kind: 'note', label: plan.rehearsal?.find((c) => c.id === key)?.name ?? key, text: v.trim() })) });
-    if (st.coachFlags.endGoal?.on || st.coachFlags.lessonSynthesis?.on)
-      out.push({ title: 'Other flags', sec: null, items: (['endGoal', 'lessonSynthesis'] as const).flatMap((key) => (st.coachFlags[key]?.on ? [{ kind: 'note' as const, label: `⚑ ${keyLabel(key)}`, text: st.coachFlags[key].note.trim() || '(no question written)', tone: 'flag' as const }] : [])) });
+      out.push({ title: 'Scripts saved in v1.2.0', blocks: legacyScripts.map(([key, x]) => ({ kind: 'note', label: plan.rehearsal?.find((c) => c.id === key)?.name ?? key, text: x.trim() })) });
+    if (withPremo)
+      out.push({
+        title: '5. Lesson synthesis',
+        blocks: [...plan.lessonSynthesis.ideas.map((t) => ({ kind: 'note' as const, text: t, muted: true })), { kind: 'note', label: 'Quick check', text: q(plan.lessonSynthesis.check.question), muted: true }],
+      });
+    const qs = Object.entries(st.coachFlags).filter(([, f]) => f.on);
+    if (qs.length) out.push({ title: 'Questions for my coach', blocks: qs.map(([key, f]) => ({ kind: 'note', label: keyLabel(key), text: f.note.trim() || '(flagged, no question written)' })) });
     return out;
   };
-  /** Page one: what the coach should take up first. Built from the evidence, never from Premo's content. */
-  const agendaItems = (secs: RecSec[]): RecItem[] => {
-    const out: RecItem[] = [];
-    for (const [key, f] of Object.entries(st.coachFlags)) if (f.on) out.push({ kind: 'note', label: `⚑ ${keyLabel(key)}`, text: f.note.trim() || '(no question written)', tone: 'flag' });
-    const seen = Object.entries(st.reveals)
-      .filter(([, r]) => !r.withInput)
-      .map(([key]) => (key.includes(':4C:') ? `${key.split(':')[0]} Launch, Read ${key.slice(-1)}` : key.includes(':4F:') ? `${key.split(':')[0]} Rehearsal` : keyLabel(key)));
-    if (seen.length) out.push({ kind: 'note', label: 'Opened Premo’s version before writing', text: seen.join('; '), tone: 'warn' });
-    for (const x of secs)
-      for (const i of x.items)
-        if (i.kind !== 'note') {
-          const where = x.title.startsWith('Activity ') ? `${x.title.replace(/^Activity /, '').split(' ')[0]} · ${i.label}` : `${x.title} · ${i.label}`;
-          for (const n of i.ind ?? []) if (!n.ok) out.push({ kind: 'note', label: where, text: n.text, tone: 'warn' });
-          const notYet = (i.checks ?? []).filter((c) => !c.on);
-          if (notYet.length && i.checks!.some((c) => c.on)) out.push({ kind: 'note', label: where, text: `Didn’t tick: ${notYet.map((c) => c.text).join('; ')}`, tone: 'warn' });
-          if (i.checks && !i.checks.some((c) => c.on)) out.push({ kind: 'note', label: where, text: 'Self-check not done', tone: 'warn' });
-        }
-    const skipped = chosen.flatMap((id) => ACT_CARDS.filter((c) => !actOf(id).done.includes(c)).map((c) => `${id} ${c}`));
-    if (skipped.length) out.push({ kind: 'note', label: 'Cards not marked done', text: skipped.join(', '), tone: 'empty' });
-    if (!st.clo.teacherDraft.trim()) out.push({ kind: 'note', label: 'Not written', text: 'Content Language Objective(s)', tone: 'empty' });
-    if (!st.coolDown.exemplar.trim() && hasCool) out.push({ kind: 'note', label: 'Not written', text: 'Cool-down exemplar', tone: 'empty' });
-    return out.length ? out : [{ kind: 'note', text: 'Nothing flagged. Every reveal followed the teacher’s own attempt.' }];
-  };
-  /** What the coach watches for in class, from the teacher's own plan; Premo's only where the teacher wrote nothing. */
-  const checklist = (): RecItem[] => {
-    const mineOr = (label: string, mine: string, premo?: string | null): RecItem[] =>
-      mine.trim() ? [{ kind: 'note', label, text: mine.trim() }] : premo ? [{ kind: 'note', label, text: `${premo} (Premo’s)`, tone: 'empty' }] : [];
-    const out: RecItem[] = [...mineOr('Says the CLO', st.clo.teacherDraft, `${v13?.clo.content ?? plan.clo.board.content} ${v13?.clo.language ?? plan.clo.board.language}`)];
+  const docMeta = () => [`Intellectual prep · Grade 6 · Unit 3 · Lesson ${lessonNo}`, `${today()} · ${levelsLine(levels)} · Crux ${cruxId} · ${VERSION_FULL}`];
+  /** What the coach watches for in class (Step 6 screen), from the teacher's own plan; Premo's where they wrote nothing. */
+  const checklist = (): Block[] => {
+    const mineOr = (label: string, mine: string, premo?: string | null): Block[] =>
+      mine.trim() ? [{ kind: 'note', label, text: mine.trim() }] : premo ? [{ kind: 'note', label, text: `${premo} (Premo’s)`, muted: true }] : [];
+    const out: Block[] = [...mineOr('Says the CLO', st.clo.teacherDraft, `${v13?.clo.content ?? plan.clo.board.content} ${v13?.clo.language ?? plan.clo.board.language}`)];
     for (const id of chosen) {
       const a = actIm(id)!;
       const ap = actOf(id);
@@ -1472,73 +1372,49 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
         ...mineOr('Monitors for', ap.monitor.strategies, v?.monitor?.strategies),
         ...(rows.length
           ? rows.map((r) => ({ kind: 'note' as const, label: 'Watch for', text: `${r.error.trim()}${r.bpq.trim() ? ` → asks ${q(r.bpq.trim())}` : ''}` }))
-          : premoPairs(id).slice(0, 2).map((r) => ({ kind: 'note' as const, label: 'Watch for', text: `${r.error} → asks ${q(r.bpq)} (Premo’s)`, tone: 'empty' as const }))),
+          : premoPairs(id).slice(0, 2).map((r) => ({ kind: 'note' as const, label: 'Watch for', text: `${r.error} → asks ${q(r.bpq)} (Premo’s)`, muted: true }))),
         ...mineOr('Stamp', ap.synthesis.stamps, join(v?.synthesis?.stamps)),
       );
     }
     out.push({ kind: 'note', label: 'Every lesson', text: '' }, ...LOOK_FORS.map((x) => ({ kind: 'note' as const, text: x.look })));
     return out;
   };
-  const recordSummary = () => {
-    const cardsDone = chosen.reduce((n, id) => n + actOf(id).done.length, 0);
-    return [
-      `${today()} · Grade 6 · Unit 3 · ${levelsLine(levels)} · ${VERSION_FULL}`,
-      `Activities planned: ${chosen.map((id) => `${id}${id === cruxId ? ' (crux)' : ''}`).join(', ') || 'none'} · Cards done: ${cardsDone} of ${chosen.length * ACT_CARDS.length}`,
-    ];
-  };
-  const allSections = (): RecSec[] => {
-    const secs = recordSections();
-    return [
-      { title: 'Coaching agenda', sec: null, items: agendaItems(secs), notes: true },
-      ...secs,
-      { title: 'Classroom checklist', sec: null, items: checklist() },
-      ...(withPremo
-        ? [
-            {
-              title: 'Lesson synthesis',
-              sec: 'lessonSynthesis' as Section,
-              items: [...plan.lessonSynthesis.ideas.map((t) => ({ kind: 'note' as const, text: t })), { kind: 'note' as const, label: 'Quick check', text: q(plan.lessonSynthesis.check.question) }],
-            },
-            ...(plan.beforeClass.length ? [{ title: 'Before class tomorrow', sec: null, items: plan.beforeClass.map((t) => ({ kind: 'note' as const, text: t })) }] : []),
-          ]
-        : []),
-    ];
-  };
-  const evidenceText = (i: Evidence) => [
-    ...(i.checks ? [`  Self-check: ${i.checks.map((c) => `${c.on ? '✓' : '✗'} ${c.text}`).join(' · ')}`] : []),
-    ...(i.ind?.length ? [`  Indicators: ${i.ind.map((n) => `${n.ok ? '✓' : '⚠'} ${n.text}`).join(' · ')}`] : []),
-  ];
+  /** Plain text for Copy, Share and Download: the same document, with Markdown headings and tables. */
   const record = () => {
-    const lines = [`Lesson ${im.code} ${im.title}: planning record`, ...recordSummary(), '* = Premo’s version was opened before the teacher wrote theirs'];
-    for (const x of allSections()) {
-      lines.push('', `## ${x.title}`);
-      for (const i of x.items) {
-        if (i.kind === 'note') lines.push(i.label ? (i.text ? `${i.label}: ${i.text}` : `\n### ${i.label}`) : `- ${i.text}`);
-        else if (i.kind === 'pair') {
-          lines.push(`${i.label}${i.seen ? ' *' : ''}`);
-          if (i.first) lines.push(`  First try: ${i.first}`, `  Revised: ${i.mine}`);
-          else lines.push(`  Mine: ${i.mine}`);
-          if (withPremo && i.premo) lines.push(`  Premo’s: ${i.premo}`);
-          lines.push(...evidenceText(i));
-        } else {
-          lines.push(`${i.label}${i.seen ? ' *' : ''}`, `| ${i.cols[0]} | ${i.cols[1]} |`, '| --- | --- |', ...i.mine.map((r) => `| ${r[0] || '—'} | ${r[1] || '—'} |`));
-          if (i.first) lines.push('First try:', ...i.first.split('\n').map((l) => `  ${l}`));
-          if (withPremo && i.premo?.length) lines.push('Premo’s:', `| ${i.cols[0]} | ${i.cols[1]} |`, '| --- | --- |', ...i.premo.map((r) => `| ${r[0]} | ${r[1]} |`));
-          lines.push(...evidenceText(i));
+    const L: string[] = [`# ${im.title}`, ...docMeta(), 'Teacher: ____________'];
+    const tbl = (rows: [string, string][]) => [`| ${BPQ_COLS[0]} | ${BPQ_COLS[1]} |`, '| --- | --- |', ...rows.map((r) => `| ${r[0] || '—'} | ${r[1] || '—'} |`)];
+    for (const x of docSections()) {
+      L.push('', `## ${x.title}`);
+      for (const b of x.blocks) {
+        if (b.kind === 'note') {
+          L.push(b.label ? (b.text ? `${b.label}: ${b.text}` : `${b.label}`) : `- ${b.text}`);
+          continue;
         }
+        L.push('', `### ${b.title}${b.seenFirst ? ' (Premo’s opened before writing)' : ''}`);
+        if (b.criteria) L.push(`Criteria: ${b.criteria}`);
+        for (const f of b.mine) {
+          L.push(`Mine · ${f.label}: ${f.text}`);
+          if (f.first) L.push(`  First submitted: ${f.first}`);
+        }
+        if (b.table) {
+          L.push('Mine:', ...tbl(b.table.mine));
+          if (b.table.first) L.push('First submitted:', ...b.table.first.split('\n').map((l) => `  ${l}`));
+          if (b.table.premo.length) L.push('Premo’s (rows not already in mine):', ...tbl(b.table.premo));
+        }
+        for (const f of b.premo) L.push(`Premo’s · ${f.label}: ${f.text}`);
+        if (b.footer) L.push(...b.footer.split('\n'));
       }
-      if (x.notes) lines.push('', 'Coach notes:', '', '');
     }
-    return plain(lines.join('\n'));
+    return plain(L.join('\n'));
   };
-  /** The record as a page: printed on paper, and shown on screen under Preview. */
+  /** The document as a page: printed, and shown on screen under Preview. */
   const recordBody = (screen: boolean) => {
-    const table = (cols: [string, string], rows: [string, string][], premo?: boolean) => (
-      <table className={cx(p.prTable, premo && p.prPremo)}>
+    const table = (rows: [string, string][], premo?: boolean) => (
+      <table className={cx(p.ippTable, premo && p.ippPremoText)}>
         <thead>
           <tr>
-            <th>{cols[0]}</th>
-            <th>{cols[1]}</th>
+            <th>{BPQ_COLS[0]}</th>
+            <th>{BPQ_COLS[1]}</th>
           </tr>
         </thead>
         <tbody>
@@ -1555,115 +1431,90 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
         </tbody>
       </table>
     );
-    const evidence = (i: Evidence) => (
-      <>
-        {i.checks && (
-          <p className={p.prSmall}>
-            <b>Self-check: </b>
-            {i.checks.map((c, j) => (
-              <span key={j} className={c.on ? undefined : p.prWarn}>
-                {j > 0 && ' · '}
-                {c.on ? '✓' : '✗'} {c.text}
-              </span>
-            ))}
+    const fields = (fs: Field[]) =>
+      fs.map((f, j) => (
+        <div key={j} className={p.ippField}>
+          <p className={p.ippLab}>{f.label}</p>
+          <p>
+            <MathText>{f.text}</MathText>
           </p>
-        )}
-        {i.ind && i.ind.length > 0 && (
-          <p className={p.prSmall}>
-            <b>Indicators: </b>
-            {i.ind.map((n, j) => (
-              <span key={j} className={n.ok ? undefined : p.prWarn}>
-                {j > 0 && ' · '}
-                {n.ok ? '✓' : '⚠'} {n.text}
-              </span>
-            ))}
-          </p>
-        )}
-      </>
-    );
-    const label = (i: { label: string; seen?: boolean }) => (
-      <p className={p.prLabel}>
-        {i.label}
-        {i.seen && <span className={p.prSeen}> *</span>}
-      </p>
-    );
+          {f.first && (
+            <p className={p.ippFirst}>
+              First submitted: <s>{f.first}</s>
+            </p>
+          )}
+        </div>
+      ));
     return (
-      <section className={screen ? p.recordScreen : p.printRecord} aria-hidden={screen ? undefined : 'true'}>
-        <h1>
-          Lesson {im.code} {im.title}: planning record
-        </h1>
-        {recordSummary().map((l, i) => (
-          <p key={i} className={p.prMeta}>
-            {l}
-          </p>
-        ))}
-        <p className={p.prMeta}>
-          <span className={p.prSeen}>*</span> Premo’s version was opened before the teacher wrote theirs
-        </p>
-        {allSections().map((x) => (
-          <div key={x.title} className={cx(p.prBlock, x.sec && p.secCard, x.sec && p[`sec_${x.sec}`], x.title === 'Coaching agenda' && p.prAgenda)}>
-            <h2 className={x.sec ? cx(p.secLab, p[`sec_${x.sec}`]) : undefined}>{x.title}</h2>
-            {x.items.map((i, j) =>
-              i.kind === 'note' ? (
-                i.label && !i.text ? (
-                  <h3 key={j} className={p.prCard}>
-                    {i.label}
+      <section className={cx(p.ipp, screen ? p.ippScreen : p.printRecord)} aria-hidden={screen ? undefined : 'true'}>
+        <header className={p.ippHead}>
+          <div>
+            <p className={p.ippMeta}>{docMeta()[0]}</p>
+            <h1>{im.title}</h1>
+          </div>
+          <div className={p.ippMetaR}>
+            {docMeta()[1]}
+            {!screen && <div>Teacher: ____________</div>}
+          </div>
+        </header>
+        {docSections().map((x) => (
+          <div key={x.title} className={p.ippSec}>
+            <h2>{x.title}</h2>
+            {x.blocks.map((b, j) =>
+              b.kind === 'note' ? (
+                b.label && !b.text ? (
+                  <h3 key={j} className={p.ippSub}>
+                    {b.label}
                   </h3>
                 ) : (
-                  <p key={j} className={i.tone === 'empty' ? p.prEmpty : i.tone === 'flag' ? p.prFlag : i.tone === 'warn' ? p.prWarnLine : undefined}>
-                    {i.label && <b>{i.label}: </b>}
-                    <MathText>{i.text}</MathText>
+                  <p key={j} className={cx(p.ippNote, b.muted && p.ippMuted)}>
+                    {b.label && <b>{b.label}: </b>}
+                    <MathText>{b.text}</MathText>
                   </p>
                 )
-              ) : i.kind === 'pair' ? (
-                <div key={j} className={p.prPair}>
-                  {label(i)}
-                  {i.first ? (
-                    <>
-                      <p>
-                        <b>First try: </b>
-                        <MathText>{i.first}</MathText>
-                      </p>
-                      <p>
-                        <b>Revised: </b>
-                        <MathText>{i.mine}</MathText>
-                      </p>
-                    </>
-                  ) : (
-                    <p>
-                      <b>Mine: </b>
-                      <MathText>{i.mine}</MathText>
-                    </p>
-                  )}
-                  {withPremo && i.premo && (
-                    <p className={p.prPremo}>
-                      <b>Premo’s: </b>
-                      <MathText>{i.premo}</MathText>
-                    </p>
-                  )}
-                  {evidence(i)}
-                </div>
               ) : (
-                <div key={j} className={p.prPair}>
-                  {label(i)}
-                  {table(i.cols, i.mine)}
-                  {i.first && (
-                    <p className={p.prSmall}>
-                      <b>First try: </b>
-                      {i.first.split('\n').join('; ')}
+                <div key={j} className={p.ippCard}>
+                  <div className={p.ippCardHead}>
+                    <span>{b.title}</span>
+                    {b.seenFirst && <span className={p.ippTag}>Premo’s opened before writing</span>}
+                  </div>
+                  {b.criteria && <p className={p.ippCrit}>Criteria: {b.criteria}</p>}
+                  {b.table ? (
+                    <div className={p.ippBody}>
+                      <p className={p.ippLab}>Mine</p>
+                      {table(b.table.mine)}
+                      {b.table.first && <p className={p.ippFirst}>First submitted: {b.table.first.split('\n').join('; ')}</p>}
+                      {b.table.premo.length > 0 && (
+                        <>
+                          <p className={p.ippLab} style={{ marginTop: 8 }}>
+                            Premo’s · rows not already in mine
+                          </p>
+                          {table(b.table.premo, true)}
+                        </>
+                      )}
+                    </div>
+                  ) : (
+                    <div className={cx(p.ippTwo, !b.premo.length && p.ippOne)}>
+                      <div>
+                        <p className={p.ippCol}>Mine</p>
+                        {fields(b.mine)}
+                      </div>
+                      {b.premo.length > 0 && (
+                        <div className={p.ippPremo}>
+                          <p className={p.ippCol}>Premo’s</p>
+                          {fields(b.premo)}
+                        </div>
+                      )}
+                    </div>
+                  )}
+                  {b.footer && (
+                    <p className={p.ippFoot}>
+                      <MathText>{b.footer}</MathText>
                     </p>
                   )}
-                  {withPremo && i.premo && i.premo.length > 0 && (
-                    <>
-                      <p className={cx(p.prLabel, p.prPremo)}>Premo’s</p>
-                      {table(i.cols, i.premo, true)}
-                    </>
-                  )}
-                  {evidence(i)}
                 </div>
               ),
             )}
-            {x.notes && !screen && <div className={p.prNotes}>Coach notes</div>}
           </div>
         ))}
       </section>
@@ -1674,8 +1525,8 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
   const stepRecord = () => (
     <div className={s.stackLg}>
       <section className={cx(s.card, s.stack)}>
-        <h3>Your planning record</h3>
-        <p className={cx(s.muted, s.small)}>Everything you wrote, in order, with Premo’s version beside it. For your planning folder and your coach.</p>
+        <h3>Your intellectual prep</h3>
+        <p className={cx(s.muted, s.small)}>Your intellectual prep for this lesson: on each card, what it asks for, what you wrote, and Premo’s guidance. For your planning folder and your coach.</p>
         <div className={s.duo}>
           <button
             type="button"
@@ -1778,7 +1629,7 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
               {i.label}
             </b>
           ) : (
-            <p key={j} className={cx(s.small, i.tone === 'empty' && s.muted)} style={{ margin: 0 }}>
+            <p key={j} className={cx(s.small, i.muted && s.muted)} style={{ margin: 0 }}>
               {i.label && <b>{i.label}: </b>}
               <MathText>{i.text}</MathText>
             </p>
