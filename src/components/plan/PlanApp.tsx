@@ -1472,7 +1472,7 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
             <h2>
               {x.title.endsWith(' (crux)') ? (
                 <>
-                  {x.title.slice(0, -7)} <span className={cx(s.pill, s.pillCrux)}>Crux</span>
+                  {x.title.slice(0, -7)} <span className={cx(s.pill, s.pillCrux, p.recCrux)}>Crux</span>
                 </>
               ) : (
                 x.title

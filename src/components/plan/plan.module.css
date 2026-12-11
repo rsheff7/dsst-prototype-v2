@@ -280,5 +280,5 @@
 /* R11 in the record: the card's section rule (the shorthand border above would hide .secCard's) */
 .ippCard.secCard { border-left: 4px solid var(--sbo); }
 .ippCardHead .sec { font-size: 11px; padding: 1px 8px; flex: none; }
-.ippSec h2 .pill { font-size: 11px; padding: 1px 8px; vertical-align: 2px; }
-@media print { .ippSec h2 .pill { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+.ippSec h2 .recCrux { font-size: 11px; padding: 1px 8px; vertical-align: 2px; }
+@media print { .recCrux { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
