@@ -1,0 +1,44 @@
+/**
+ * v1.3.0 lesson content (DSST Dec 4 edits), built by scripts/build-v13-content.ts.
+ * Static imports, so a missing file fails the build.
+ */
+import type { V13Lesson } from './v13Types';
+import v1 from '../../../content/u3/v13/6.3.1.json';
+import v2 from '../../../content/u3/v13/6.3.2.json';
+import v3 from '../../../content/u3/v13/6.3.3.json';
+import v4 from '../../../content/u3/v13/6.3.4.json';
+import v5 from '../../../content/u3/v13/6.3.5.json';
+import v6 from '../../../content/u3/v13/6.3.6.json';
+import v7 from '../../../content/u3/v13/6.3.7.json';
+import v8 from '../../../content/u3/v13/6.3.8.json';
+import v9 from '../../../content/u3/v13/6.3.9.json';
+import v10 from '../../../content/u3/v13/6.3.10.json';
+import v11 from '../../../content/u3/v13/6.3.11.json';
+import v12 from '../../../content/u3/v13/6.3.12.json';
+import v13 from '../../../content/u3/v13/6.3.13.json';
+import v14 from '../../../content/u3/v13/6.3.14.json';
+import v15 from '../../../content/u3/v13/6.3.15.json';
+import v16 from '../../../content/u3/v13/6.3.16.json';
+import v17 from '../../../content/u3/v13/6.3.17.json';
+
+const V13: Record<string, V13Lesson> = {
+  '6.3.1': v1 as unknown as V13Lesson,
+  '6.3.2': v2 as unknown as V13Lesson,
+  '6.3.3': v3 as unknown as V13Lesson,
+  '6.3.4': v4 as unknown as V13Lesson,
+  '6.3.5': v5 as unknown as V13Lesson,
+  '6.3.6': v6 as unknown as V13Lesson,
+  '6.3.7': v7 as unknown as V13Lesson,
+  '6.3.8': v8 as unknown as V13Lesson,
+  '6.3.9': v9 as unknown as V13Lesson,
+  '6.3.10': v10 as unknown as V13Lesson,
+  '6.3.11': v11 as unknown as V13Lesson,
+  '6.3.12': v12 as unknown as V13Lesson,
+  '6.3.13': v13 as unknown as V13Lesson,
+  '6.3.14': v14 as unknown as V13Lesson,
+  '6.3.15': v15 as unknown as V13Lesson,
+  '6.3.16': v16 as unknown as V13Lesson,
+  '6.3.17': v17 as unknown as V13Lesson,
+};
+
+export const getV13 = (code: string): V13Lesson | null => V13[code] ?? null;

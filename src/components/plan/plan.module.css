@@ -193,3 +193,27 @@
 .sec_coolDown { --st: var(--sec-coolDown-text); --sb: var(--sec-coolDown-bg); --sbo: var(--sec-coolDown-border); }
 .sec_language { --st: var(--sec-language-text); --sb: var(--sec-language-bg); --sbo: var(--sec-language-border); }
 @media print { .sec { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+
+/* v1.3.0: Submit-then-reveal, 4B table, card header buttons (phone first, 375px). */
+.srLabel { font-size: 15px; font-weight: 600; line-height: 1.35; color: var(--color-ink); }
+.srReveal { border-left: 3px solid var(--color-accent); padding-left: 12px; }
+.srNoInput { text-transform: none; letter-spacing: 0; font-weight: 500; }
+.whyHow { padding: 10px 12px; border: 1px solid var(--color-line); border-radius: 10px; background: var(--color-card); }
+.cardHead { display: grid; gap: 6px; }
+.imBtn { justify-self: start; display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--color-line); background: var(--color-card); color: var(--color-ink); cursor: pointer; }
+.cardNav { display: flex; gap: 6px; flex-wrap: wrap; }
+.cardNav button { min-width: 40px; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--color-line); background: var(--color-card); font-size: 13px; font-weight: 600; cursor: pointer; color: var(--color-ink); }
+.cardNav button[aria-current='true'] { background: var(--color-ink); color: var(--color-card); border-color: var(--color-ink); }
+.cardNav button[data-done='true'] { border-color: var(--color-accent); }
+/* 4B: each misconception keeps its back pocket question on the same row. At 375px the
+   two columns stack inside one card per row, so a pair is never split. No desktop breakpoint (Phase 1 is phone only). */
+.mbTable { display: grid; gap: 8px; }
+.mbHead { display: none; }
+.mbRow { display: grid; gap: 6px; padding: 10px; border: 1px solid var(--color-line); border-radius: 10px; background: var(--color-card); }
+.mbCell { display: grid; gap: 2px; min-width: 0; }
+.mbCell textarea { min-height: 64px; }
+.mbCellLab { font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-ink-muted); }
+.mbRow p { margin: 0; overflow-wrap: anywhere; }
+.beingUpdated { font-size: 14px; padding: 10px 12px; border-radius: 10px; background: var(--color-surface); border: 1px dashed var(--color-line); }
+.optionCard { display: grid; gap: 6px; padding: 12px; border: 1px solid var(--color-line); border-radius: 12px; background: var(--color-card); }
+.widaNote { font-size: 13px; color: var(--color-ink-muted); }

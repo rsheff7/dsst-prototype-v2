@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import { LessonData, Activity, FrictionPoint, ToolId } from '@/lib/types';
 import ToolInfo from '@/components/shared/ToolInfo';
 import MlrChip from '@/components/shared/MlrChip';
@@ -25,9 +25,22 @@ const FRICTION_TYPE_LABEL: Record<FrictionPoint['type'], { label: string; bg: st
   'language-math': { label: 'Language + math', bg: 'var(--color-developing-bg)', text: 'var(--color-developing-text)' },
 };
 
+/**
+ * The teacher planning app (/plan, Step 1) shows this pathway too (DSST tracker #1–#4).
+ * Optional; without it the coach suite renders exactly as before.
+ */
+export interface PathwayTeacherView {
+  /** Under each activity, the key idea / stamp students walk away with, in place of the misconception text. */
+  keyIdeas: Record<string, string>;
+  /** The lesson close's body (IM's lesson synthesis, verbatim, with credit). */
+  close?: ReactNode;
+}
+
 interface Props {
   lesson: LessonData;
-  onNavigate: (tool: ToolId) => void;
+  /** Bottom links to the other coach tools. Without it they aren't shown. */
+  onNavigate?: (tool: ToolId) => void;
+  teacherView?: PathwayTeacherView;
 }
 
 function ProficiencyRow({
@@ -67,8 +80,11 @@ function ProficiencyRow({
 function ActivityCard({
   activity,
   lesson,
+  keyIdea,
 }: {
   activity: Activity;
+  /** Teacher view: the stamp, shown in place of the guidance and language folds. */
+  keyIdea?: string;
   // by_proficiency used to be threaded in here and rendered as three cards. The
   // ELD surface superseded that view, and the prop was left behind unread while
   // the component below showed the generic lens move instead. EldProficiencyView
@@ -127,6 +143,38 @@ function ActivityCard({
         className={`rounded-xl border border-line bg-card shadow-sm overflow-hidden ${activity.is_crux ? 'border-l-[3px]' : ''}`}
         style={activity.is_crux ? { borderLeftColor: ACCENT } : {}}
       >
+        {keyIdea !== undefined ? (
+          <div className="w-full text-left px-5 pt-5 pb-4">
+            <div className="flex items-center justify-between gap-3 mb-1.5">
+              <span className="text-[10px] font-semibold uppercase tracking-[0.12em]" style={{ color: ACCENT }}>
+                {activity.function}
+              </span>
+              {activity.is_crux && (
+                <span className="text-[9px] font-bold uppercase tracking-[0.1em] text-white px-2 py-0.5 rounded-full" style={{ backgroundColor: ACCENT }}>
+                  Crux
+                </span>
+              )}
+            </div>
+            <h3 className="text-[1.05rem] font-semibold text-ink leading-snug">{activity.title}</h3>
+            <div className="mt-1 flex items-center gap-2.5 flex-wrap">
+              <span className="text-[0.75rem] text-ink-muted">{activity.duration}</span>
+              {activity.grouping && (
+                <>
+                  <span className="text-ink-faint text-[0.65rem]">·</span>
+                  <span className="text-[0.75rem] text-ink-muted">{activity.grouping}</span>
+                </>
+              )}
+            </div>
+            {keyIdea && (
+              <div className="mt-3">
+                <p className="text-[10px] font-bold uppercase tracking-[0.12em] mb-1" style={{ color: ACCENT }}>
+                  Key idea students walk away with
+                </p>
+                <p className="text-[0.925rem] text-ink leading-[1.6]">{keyIdea}</p>
+              </div>
+            )}
+          </div>
+        ) : (
         <button
           onClick={toggleMain}
           className="w-full text-left px-5 pt-5 pb-3 focus-visible:outline-none cursor-pointer"
@@ -196,6 +244,7 @@ function ActivityCard({
             </span>
           </div>
         </button>
+        )}
 
         {/* Language demand accordion */}
         <div
@@ -413,11 +462,15 @@ function ActivityCard({
   );
 }
 
-export default function LessonPathway({ lesson, onNavigate }: Props) {
+export default function LessonPathway({ lesson, onNavigate, teacherView }: Props) {
   return (
-    <div className="pt-6">
-      <ToolInfo toolId="pathway" />
-      <div className="h-6" />
+    <div className={teacherView ? '' : 'pt-6'}>
+      {!teacherView && (
+        <>
+          <ToolInfo toolId="pathway" />
+          <div className="h-6" />
+        </>
+      )}
 
       {/* Arc statement */}
       <div
@@ -456,13 +509,13 @@ export default function LessonPathway({ lesson, onNavigate }: Props) {
 
         <div className="space-y-0">
           {lesson.activities.map((activity) => (
-            <ActivityCard key={activity.id} activity={activity} lesson={lesson} />
+            <ActivityCard key={activity.id} activity={activity} lesson={lesson} keyIdea={teacherView ? (teacherView.keyIdeas[activity.id] ?? '') : undefined} />
           ))}
         </div>
       </div>
 
       {/* Lesson close — lesson_synthesis */}
-      {(lesson.lesson_synthesis.prompt || lesson.lesson_synthesis.builds_on.length > 0) && (
+      {(lesson.lesson_synthesis.prompt || lesson.lesson_synthesis.builds_on.length > 0 || teacherView?.close) && (
         <div className="relative pl-12 pb-2">
           <div
             className="absolute left-0 top-5 h-10 w-10 rounded-full border-2 flex items-center justify-center shadow-sm"
@@ -501,7 +554,9 @@ export default function LessonPathway({ lesson, onNavigate }: Props) {
               </div>
             )}
 
-            {lesson.lesson_synthesis.prompt && (
+            {teacherView?.close && <div className="px-6 py-5">{teacherView.close}</div>}
+
+            {!teacherView?.close && lesson.lesson_synthesis.prompt && (
               <div className="px-6 py-5">
                 <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-faint mb-2">
                   How to close
@@ -556,6 +611,7 @@ export default function LessonPathway({ lesson, onNavigate }: Props) {
       )}
 
       {/* Bottom nav */}
+      {onNavigate && (
       <div className="mt-8 flex gap-3 flex-wrap">
         <button
           onClick={() => onNavigate('moves')}
@@ -570,6 +626,7 @@ export default function LessonPathway({ lesson, onNavigate }: Props) {
           Adapt this lesson →
         </button>
       </div>
+      )}
     </div>
   );
 }

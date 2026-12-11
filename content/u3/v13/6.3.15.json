@@ -1,0 +1,250 @@
+{
+  "code": "6.3.15",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Choose and create diagrams to calculate A% of B, and explain (orally) the solution method.",
+    "Generalize a process for finding A% of B and justify (orally) why this can be abstracted as $\\frac{A}{100} \\boldcdot B$.",
+    "Identify equivalent expressions that could be used to find A% of B and justify (orally) that they are equivalent."
+  ],
+  "clo": {
+    "content": "Students will find A% of B with diagrams or tables and generalize the process: A% of B is \\(\\frac{A}{100}\\) times B, or an equivalent expression.",
+    "language": "Students will generalize, out loud, a process for finding a percentage of any number and justify it from 1%, using “percentage,” “% of,” “1%” and “multiply.”"
+  },
+  "frames": [
+    "For any number, ___% of it is ___ times the number, because ___.",
+    "___ is equivalent to ___, so both give ___% of the number."
+  ],
+  "lessonSynthesis": [
+    "The main idea in this lesson is that to find \\(P\\%\\) of \\(x\\), multiply: \\(\\displaystyle \\frac{P}{100} \\boldcdot x\\) Ask students to describe a procedure for finding a percent of a number. If they struggle to describe a general method, ask about some specific examples, like “How could you find 32% of 500?” (You could multiply 500 by \\(\\frac{32}{100}\\).)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "The least is 82% of 50, because \\((0.82) \\boldcdot 50 = 41\\). Next is 170% of 30, because \\((1.7) \\boldcdot 30 = 51\\). The greatest is 65% of 80, \\((0.65) \\boldcdot 80 = 52\\)."
+      ],
+      "strongSentence": "For any number, 82% of it is 0.82 times the number, because 1% of it is the number divided by 100. So 82% of 50 is 41, 170% of 30 is 1.7 × 30 = 51, and 65% of 80 is 0.65 × 80 = 52. Least to greatest: 41, 51, 52.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 52,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "15.1": {
+      "stamp": "Multiplying by \\(\\frac{1}{100}\\) is the same as dividing by 100: each digit moves two places. 7 ÷ 100 is 0.07, and 145 · \\(\\frac{1}{100}\\) is 1.45.",
+      "exemplar": {
+        "imResponse": [
+          "23. Possible reasoning: 23 hundredths times 100 is 23.",
+          "0.5. Possible reasoning: 50 is one half of 100, and one half can be written as 0.5.",
+          "1.45. Possible reasoning: 145 is bigger than 100 but close to 100, and the answer has to have the digits 1, 4, and 5, so it must be 1.45.",
+          "0.07. The answer is the same as 7 times \\(\\frac{1}{100}\\), which is \\(\\frac{7}{100}\\)."
+        ],
+        "strongSentence": "For any number, 1% of it is \\(\\frac{1}{100}\\) times the number, because multiplying by \\(\\frac{1}{100}\\) is dividing by 100. So (0.23) · 100 = 23, 50 ÷ 100 = 0.5, 145 · \\(\\frac{1}{100}\\) = 1.45, and 7 ÷ 100 = 0.07.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 41,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "\\((0.23) \\boldcdot 100\\): 23 hundredths times 100 is 23.",
+        "\\(50 \\div 100\\): 50 is half of 100, so 0.5.",
+        "\\(145 \\boldcdot \\frac{1}{100}\\): a bit more than 1, with digits 1, 4, 5, so 1.45.",
+        "\\(7 \\div 100\\): 7 times \\(\\frac{1}{100}\\), which is \\(\\frac{7}{100}\\), or 0.07."
+      ],
+      "pairs": [
+        {
+          "error": "Writing 7 ÷ 100 as 0.7, one place instead of two.",
+          "bpq": "What is important to remember about dividing a one digit number by 100?"
+        },
+        {
+          "error": "Multiplying 145 by \\(\\frac{1}{100}\\) as if it made the number bigger.",
+          "bpq": "How is multiplying by \\(\\frac{1}{100}\\) related to division?"
+        }
+      ],
+      "reads": {
+        "r1": "There is no story here: four expressions to find in our heads, one at a time.",
+        "r2": "Each one multiplies or divides by 100, or multiplies by \\(\\frac{1}{100}\\). The numbers are 0.23, 50, 145 and 7. We are asked for each value, found mentally.",
+        "r3": "Think in hundredths: 23 hundredths times 100 is 23. Use halves: 50 is half of 100. See that times \\(\\frac{1}{100}\\) and divide by 100 are the same move."
+      },
+      "monitor": {
+        "directionsCfs": "Give a signal when you have an answer and a strategy. Be ready to give a place-value reason, not only “move the point.”",
+        "grouping": "Whole class: one problem at a time, 30 seconds of quiet think time each, a signal when ready; keep all previous problems displayed (IM).",
+        "strategies": "Who reasons in hundredths (0.23 is 23 hundredths). Who uses half of 100 for 50 ÷ 100. Who sees 145 · \\(\\frac{1}{100}\\) is a bit more than 1. Who writes 7 ÷ 100 as \\(\\frac{7}{100}\\). Pick a couple of students per problem."
+      },
+      "synthesis": {
+        "prompts": [
+          "How is multiplying by \\(\\frac{1}{100}\\) related to division?",
+          "What is important to remember about dividing a one digit number by 100?",
+          "Did anyone solve the problem in a different way?"
+        ],
+        "stamps": [
+          "Multiplying by \\(\\frac{1}{100}\\) and dividing by 100 give the same value: 145 · \\(\\frac{1}{100}\\) = 145 ÷ 100 = 1.45.",
+          "7 ÷ 100 is 7 hundredths, 0.07."
+        ]
+      },
+      "responses": [
+        "Ask: “What is important to remember about dividing a one digit number by 100?” If they stall: “How many hundredths are in 7?” Let the student say 7 hundredths, 0.07.",
+        "Ask: “How is multiplying by \\(\\frac{1}{100}\\) related to division?” Then: “Is your answer more or less than 145? Than 1?” Let the student say why 1.45 fits."
+      ]
+    },
+    "15.2": {
+      "stamp": "When 10% steps don’t reach a percentage, find 1% first. 1% of 250 is 2.5 people, so 44% is 44 × 2.5 = 110. This works for any percentage, like a unit rate.",
+      "exemplar": {
+        "imResponse": [
+          "1. 75 people attended the basketball game.",
+          "2. 350 people attended the drama play. Possible strategies:",
+          "[double number line] number of people: 0, 25, 75, 250, 350; percentage: 0%, 10%, 30%, 100%, 140%, with a tick every 10%. 75 and 30% are circled; 350 and 140% are circled.",
+          "| number of people | percentage",
+          "| 250 | 100",
+          "| 25 | 10",
+          "| 75 | 30",
+          "| 350 | 140",
+          "3. 110 people attended literacy night. Possible strategies:",
+          "There is 4% for every 10 people, so multiply \\(10 \\boldcdot 11 = 110\\).",
+          "First find 1%, then multiply by 44 to find 44%.",
+          "| number of people | percentage",
+          "| 250 | 100",
+          "| 2.5 | 1",
+          "| 110 | 44"
+        ],
+        "strongSentence": "For any number, 44% of it is \\(\\frac{44}{100}\\) times the number, because 1% of it is the number divided by 100. So 44% of 250 is 0.44 times 250, which is 110 people. In the same way, 30% of 250 is 75 and 140% of 250 is 350.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 48,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "10% steps: 10% of 250 is 25, so 30% is 75 and 140% is 350.",
+        "4% steps: 4% is 10 people, so 44% is 11 of those, 110.",
+        "1% first: 1% is 250 ÷ 100 = 2.5 people, so 44% is 44 × 2.5 = 110.",
+        "A double number line with a tick every 10%, which gets awkward for 44%."
+      ],
+      "pairs": [
+        {
+          "error": "Stopping at 44%: 10% steps reach 40% but not 44%.",
+          "bpq": "What smaller percentage could you build 44% from?"
+        },
+        {
+          "error": "Drawing 25 tick marks instead of multiplying 4% and 10 people by 11.",
+          "bpq": "How many people is 1% of 250?"
+        },
+        {
+          "error": "Finding 140% as 40% of 250, leaving out the whole 100%.",
+          "bpq": "Is 140% more or less than the concert crowd?"
+        }
+      ],
+      "reads": {
+        "r1": "A school held four evening events. We know how many came to the concert, and we compare the others with it.",
+        "r2": "250 people came to the concert, so 250 is 100%. The basketball game was 30%, the play 140% and literacy night 44% of it. We are asked how many people came to each.",
+        "r3": "Find 10% (25 people) and build 30% and 140%. For 44%, find 4% (10 people) and take 11 of them, or find 1% (2.5 people) and multiply by 44."
+      },
+      "monitor": {
+        "directionsCfs": "When you explain, say what 100% is and what smaller percentage you built from. Use “% of”: “1% of 250 is ___, so 44% of 250 is ___.”",
+        "grouping": "Alone, then pairs: quiet think time for all three questions, then share your explanation with a partner (IM).",
+        "strategies": "Who uses 10% steps (25, 75, 350). Who finds 4% is 10 people and multiplies by 11. Who draws many tick marks. Who finds 1% (2.5 people) and multiplies by 44: save this one for last."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you find 30% and 140%? How did that help, or not, with 44%?",
+          "How did you find 44% of 250? Who found it another way?",
+          "Where is 1% in this table? How does it get us to 44%?",
+          "How is finding 1% like finding a unit rate?"
+        ],
+        "stamps": [
+          "1% of 250 is 2.5, so 44% of 250 is 44 × 2.5 = 110 people.",
+          "Finding 1% works for any percentage, the way a unit rate works for any ratio."
+        ]
+      },
+      "responses": [
+        "Ask: “What smaller percentage could you build 44% from?” If they stall: “You have 40%. How much more do you need?” Let them find 4% themselves.",
+        "Ask: “How many people is 1% of 250?” Let the student use 2.5 people, or 4% as 10 people, and multiply instead of drawing every tick mark.",
+        "Ask: “Is 140% more or less than the concert crowd?” Let the student say 140% is 100% plus 40%: 250 + 100 = 350 people."
+      ]
+    },
+    "15.3": {
+      "stamp": "P% of a number is \\(\\frac{P}{100}\\) times the number: 1% is the number divided by 100, and 80% is 80 of those. So 80% of x is \\(\\frac{80}{100}\\) · x, which equals \\(\\frac{8}{10}\\) · x, \\(\\frac{4}{5}\\) · x and (0.8) · x.",
+      "exemplar": {
+        "imResponse": [
+          "1. $8",
+          "2. Here is the table:",
+          "|  | item 1 | item 2 | item 3 | item 4 | item 5",
+          "| normal price | $1 | $4 | $10 | $55 | $120",
+          "| sale price | $0.80 | $3.20 | $8 | $44 | $96",
+          "3. Answers vary. Sample response: Multiply each normal price by 0.8 (or by \\(\\frac{80}{100}\\)) to find the sale price.",
+          "4. These expressions work:",
+          "\\(\\frac{80}{100} \\boldcdot x\\) (See discussion.)",
+          "\\(\\frac{8}{10} \\boldcdot x\\) because \\(\\frac{80}{100} = \\frac{8}{10}\\)",
+          "\\(\\frac{4}{5} \\boldcdot x\\) because \\(\\frac{8}{10} = \\frac{4}{5}\\)",
+          "\\((0.8) \\boldcdot x\\) because \\(\\frac{80}{100} = 0.8\\)"
+        ],
+        "strongSentence": "For any number, 80% of it is \\(\\frac{80}{100}\\) times the number, because 1% of it is the number divided by 100, and 80% is 80 of those. So 80% of $55 is 0.8 times $55, which is $44. \\(\\frac{8}{10}\\), \\(\\frac{4}{5}\\) and 0.8 are equivalent to \\(\\frac{80}{100}\\).",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 46,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Multiply each regular price by 0.8: $10 becomes $8.",
+        "Find 1% (divide by 100), then multiply by 80: \\(\\frac{80}{100}\\) of the price.",
+        "Find 10%, then take 8 of them: for $55, 10% is 5.50 and 8 × 5.50 = 44.",
+        "Take 20% off: $55 − $11 = $44, which works but takes two steps.",
+        "Expressions that work: \\(\\frac{80}{100} \\boldcdot x\\), \\(\\frac{8}{10} \\boldcdot x\\), \\(\\frac{4}{5} \\boldcdot x\\), \\((0.8) \\boldcdot x\\)."
+      ],
+      "pairs": [
+        {
+          "error": "Selecting \\(\\frac{8}{100} \\boldcdot x\\) or \\((0.08) \\boldcdot x\\), reading 80% as 8 hundredths.",
+          "bpq": "What percentage of the number is \\(\\frac{8}{100}\\) of it?"
+        },
+        {
+          "error": "Selecting \\(80 \\boldcdot x\\) or \\(8 \\boldcdot x\\), using the 80 in 80% as a plain number.",
+          "bpq": "What is 1% of the regular price? How do you get 80% from it?"
+        }
+      ],
+      "reads": {
+        "r1": "A store is having a sale, and every item costs less than usual.",
+        "r2": "Each sale price is 80% of that item’s regular price. The regular price is 100%.",
+        "r3": "Find 10% and take 8 of them, find 1% and take 80, or multiply by a fraction or decimal."
+      },
+      "monitor": {
+        "directionsCfs": "In your process sentence, say what you multiply by, and why it works, starting from 1%. You can start: “For any number, ___% of it is ___ times the number, because ___.”",
+        "grouping": "Alone, then partners: quiet think time, then share your explanation with a partner (IM). Premo’s plan adds 2–3 partner rounds to revise question 3.",
+        "strategies": "Who multiplies each regular price by 0.8. Who finds 1% and multiplies by 80. Who finds 10% and takes 8 of them ($5.50 × 8 = $44). Who takes 20% off. Check each first draft has a table and an expression."
+      },
+      "synthesis": {
+        "prompts": [
+          "What process did you repeat to find each sale price?",
+          "Where does each row of the table (100, 1, 80) show up in your final draft?",
+          "Will this expression always work? How do you know?",
+          "Which other expressions equal \\(\\frac{80}{100} \\boldcdot x\\), and why?"
+        ],
+        "stamps": [
+          "80% of x is \\(\\frac{80}{100} \\boldcdot x\\): 1% is \\(\\frac{1}{100}\\) of x, and 80% is 80 of those.",
+          "\\(\\frac{80}{100} \\boldcdot x\\), \\(\\frac{8}{10} \\boldcdot x\\), \\(\\frac{4}{5} \\boldcdot x\\) and \\((0.8) \\boldcdot x\\) are equivalent, so each finds 80% of x."
+        ]
+      },
+      "responses": [
+        "Ask: “What percentage of the number is \\(\\frac{8}{100}\\) of it?” If they aren’t sure: “Try \\(\\frac{8}{100}\\) on the $10 T-shirt. Do you get the sale price?” They get $0.80, not $8.",
+        "Ask: “What is 1% of the regular price? How do you get 80% from it?” Let them test 80 · x on the $10 T-shirt: $800 is more than the regular price, so it can’t be a sale price."
+      ]
+    }
+  }
+}

@@ -5,7 +5,7 @@ import { RELEASE_LABEL, VERSION_FULL } from '@/lib/version';
 export function PilotBanner() {
   return (
     <div className={s.pilot}>
-      {VERSION_FULL}
+      {VERSION_FULL} · {RELEASE_LABEL}
     </div>
   );
 }
