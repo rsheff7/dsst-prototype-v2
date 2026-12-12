@@ -1,0 +1,162 @@
+{
+ "code": "6.6.13",
+ "status": "draft",
+ "reviewNotes": [
+  "Matched by Claude on 2026-12-12 for Robert's review. Each of Prep's 4B misconceptions (v13 pairs, by index) is linked to the Premo moment and pattern that describe the same student thinking.",
+  "13.2 pair 0 (\\(2^4\\) read as \\(2 \\boldcdot 4\\)): m3 and pattern 2 match; pattern 4 (\\(3^5\\) read as 15) is the same thinking on another equation, so it is listed as `also`.",
+  "13.2 pair 2 (a verdict with no reason) is m5, the Discussion Supports breakdown; no pattern describes it.",
+  "13.2 more: m4 runs the routine, m6 is the language moment, m10 is IM's friend question (four halves), which has no Prep misconception of its own. Patterns 7 (\\(\\left(\\frac{1}{2}\\right)^4\\) as \\(\\frac{1}{8}\\)) and 8 (the language pattern) have no Prep line.",
+  "Strategies: 13.1 strategy 2 (evaluate each) = pattern 0; 13.2 strategy 0 (evaluate each side) = pattern 5, strategy 2 (structure) = pattern 6; 13.3 strategy 0 (rewrite as repeated multiplication) = pattern 11.",
+  "13.3 more: m9 (\\(\\left(\\frac{5}{3}\\right)^2\\) matched with \\(\\frac{10}{6}\\)) and m12 (a listener who never disagrees) have no Prep misconception; pattern 12 is the extension (last digit of \\(3^{1{,}000}\\))."
+ ],
+ "activities": {
+  "13.1": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m1",
+     "pattern": 1,
+     "text": {
+      "pair": "Reading \\(2^4\\) as 2 times 4, so \\(2^4\\)",
+      "moment": "A student says: “\\(2^4\\) is 8, so it goe",
+      "pattern": "“\\(2^4\\) is 8, the same as \\(4 \\boldcdot"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m2",
+     "pattern": null,
+     "text": {
+      "pair": "Thinking there is one right answer, when",
+      "moment": "A group argues over which one is the rig"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 2,
+     "pattern": 0,
+     "text": {
+      "strategy": "Evaluate each: three are 16, and \\(4 \\bo",
+      "pattern": "“\\(4 \\boldcdot 2\\) doesn’t belong. It’s "
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  },
+  "13.2": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m3",
+     "pattern": 2,
+     "also": [
+      4
+     ],
+     "text": {
+      "pair": "Reading \\(2^4\\) as \\(2 \\boldcdot 4\\), so",
+      "moment": "A student marks \\(2^4 = 2 \\boldcdot 4\\) ",
+      "pattern": "\\(2^4 = 2 \\boldcdot 4\\): “True. Both are",
+      "also": [
+       "“\\(3^5\\) is 15, so \\(3 + 3 + 3 + 3 + 3 ="
+      ]
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m11",
+     "pattern": 3,
+     "text": {
+      "pair": "Thinking \\(2^3 = 3^2\\) is true because t",
+      "moment": "A student marks \\(2^3 = 3^2\\) true: “Sam",
+      "pattern": "\\(2^3 = 3^2\\): “True. Same numbers, swit"
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m5",
+     "pattern": null,
+     "text": {
+      "pair": "Marking an equation false with no reason",
+      "moment": "A student says: “\\(3 + 3 + 3 + 3 + 3 = 3"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 5,
+     "text": {
+      "strategy": "Evaluate each side: \\(3 + 3 + 3 + 3 + 3\\",
+      "pattern": "“\\(8^2\\) is 64 and \\(4^3\\) is 64. True.”"
+     }
+    },
+    {
+     "strategy": 2,
+     "pattern": 6,
+     "text": {
+      "strategy": "Use structure without evaluating: \\(8^2\\",
+      "pattern": "“\\(8 \\boldcdot 8\\) is \\(4 \\boldcdot 2 \\b"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m4",
+     "m6",
+     "m10"
+    ],
+    "patterns": [
+     7,
+     8
+    ]
+   }
+  },
+  "13.3": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m7",
+     "pattern": 9,
+     "text": {
+      "pair": "Matching \\(6 + 6 + 6\\) with \\(6^3\\): add",
+      "moment": "In the list with \\(6 + 6 + 6\\), a studen",
+      "pattern": "\\(6 + 6 + 6\\) matched with \\(6^3\\)."
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m8",
+     "pattern": 10,
+     "text": {
+      "pair": "Matching \\(\\left(\\frac{1}{5}\\right)^3\\) ",
+      "moment": "In the fifths list, a student matches \\(",
+      "pattern": "\\(\\left(\\frac{1}{5}\\right)^3\\) matched w"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 11,
+     "text": {
+      "strategy": "Rewrite as repeated multiplication: \\(4^",
+      "pattern": "“\\(4^3\\) and \\(4 \\boldcdot 4 \\boldcdot 4"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m9",
+     "m12"
+    ],
+    "patterns": [
+     12
+    ]
+   }
+  }
+ }
+}

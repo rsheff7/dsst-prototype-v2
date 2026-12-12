@@ -1,0 +1,93 @@
+{
+  "code": "6.6.16",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4): frame 1 “In ___, ___ is the independent variable because we use it to find ___.” and frame 2 “Both ___ show ___, but in one the independent variable is ___, and in the other it is ___.”",
+    "16.1 has no strong sentence on purpose: a unit-price answer can’t use a frame about independent variables without reading stiffly (content review, section D). The card falls back to IM’s own response.",
+    "Math checked by hand: cool-down \\(\\frac12 \\times 1 = \\frac12\\), \\(\\frac12 \\times 2 = 1\\); graph B’s points have flour twice the sugar. 16.1 \\(15.35 \\div 5 = 3.07\\), \\(3 \\times 1.5 = 4.5\\), \\(13.05 \\div 4.5 = 2.90\\), \\(13.05 \\div 1.5 = 8.70\\). 16.2 every table row has \\(y = \\frac32 r\\) and \\(t = r + y\\); \\(\\frac32 \\times 2 = 3\\), \\(\\frac23 \\times 3 = 2\\), \\(\\frac32 \\times 3 = 4.5\\); \\(20 \\div 5 = 4\\), so 8 red and 12 yellow.",
+    "Pairs: the plan’s misconception and back-pocket lists line up one to one for both activities, so they are written out here in the same order.",
+    "16.2 is the crux: its reads come from the plan’s Three Reads, so none are authored for it."
+  ],
+  "clo": {
+    "content": "Students will write two equations and two graphs for one paint ratio, from a table, with the independent and dependent variables switched.",
+    "language": "Students will compare out loud the two equations and their graphs, saying which is the “independent variable” and the “dependent variable” in each, and why."
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "In \\(f = \\frac{1}{2}s\\), \\(s\\) is the independent variable because we use it to find \\(f\\). Graph A has sugar across the bottom: 1 cup of sugar gives \\(\\frac{1}{2}\\) cup of flour, and 2 cups give 1 cup. Graph B switches the variables.",
+    "mathChecked": true
+  },
+  "activities": {
+    "16.1": {
+      "stamp": "Unit price tells you which is cheaper per pound: the jug is $3.07 a pound and the jars are $2.90. Other reasons can still decide the choice.",
+      "pairs": [
+        { "error": "Choosing the 5-pound jug because larger quantities must be a better deal (IM).", "bpq": "Can you be more precise? What does one pound cost in each?" },
+        { "error": "Dividing $13.05 by 1.5 pounds, as if the price were for one jar.", "bpq": "Is $13.05 for one jar or for all three?" }
+      ],
+      "reads": {
+        "r1": "Two ways to buy honey: a big jug, or three small jars. We choose one and explain why.",
+        "r2": "A 5-pound jug for $15.35. Three 1.5-pound jars for $13.05, the price for all three.",
+        "r3": "Find what one pound costs in each and compare. Or give another reason, like storing or sharing."
+      },
+      "monitor": {
+        "directionsCfs": "Choose one and be ready to defend it. If you use price, find what one pound costs in each.",
+        "grouping": "Pairs (IM): 1 minute of quiet think time, 1 minute to discuss with a partner, then a whole-class discussion.",
+        "strategies": "Listen for different ways of reasoning (IM). Choose at least one student who found the unit cost (IM). Note who divides $13.05 by 1.5, and who chooses for a reason other than price."
+      },
+      "synthesis": {
+        "prompts": [
+          "Who chose the jug? Who chose the jars?",
+          "Who can restate ___’s reasoning in a different way?",
+          "Does anyone want to add on to _____’s reasoning?",
+          "Do you agree or disagree? Why?"
+        ],
+        "stamps": [
+          "The price of one pound compares the two: $15.35 ÷ 5 = $3.07, and $13.05 ÷ 4.5 = $2.90.",
+          "The jars are cheaper per pound, but the question asks which you would choose, so other reasons count."
+        ]
+      },
+      "responses": [
+        "Ask: “Can you be more precise? What does one pound cost in each?” If they stall: “How could you find what one pound of the jug costs?” Let the student find $3.07 and $2.90, then defend a choice.",
+        "Ask: “Is $13.05 for one jar or for all three?” Then: “How many pounds is that?” Let the student divide $13.05 by 4.5 pounds."
+      ]
+    },
+    "16.2": {
+      "stamp": "One ratio gives two equations. With red as the independent variable, \\(y = \\frac{3}{2}r\\); with yellow, \\(r = \\frac{2}{3}y\\). Their graphs have the axes switched.",
+      "strongSentence": "In \\(y = \\frac{3}{2}r\\), \\(r\\) is the independent variable because we use it to find \\(y\\). Both equations show 3 yellow for every 2 red, but in one the independent variable is \\(r\\), and in the other it is \\(y\\).",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Adding instead of scaling: 7 cups of yellow for 6 of red, because 3 is 1 more than 2.", "bpq": "How many groups of 2 red are in 6 red?" },
+        { "error": "Splitting the total in half: 10 red and 10 yellow for 20 cups.", "bpq": "Does 10 and 10 keep 3 yellow for every 2 red?" },
+        { "error": "Calling \\(r\\) independent in \\(r = \\frac25 t\\) because it comes first.", "bpq": "Which do you choose first? Which do you work out?" },
+        { "error": "Writing the ratio’s numbers in the order read: \\(r = \\frac{3}{2}y\\) for question 3.", "bpq": "Try your first row. Does 3 yellow give 2 red?" },
+        { "error": "Not knowing how to start an equation from a full table (IM).", "bpq": "What do you do to each red number to get yellow?" },
+        { "error": "Plotting both graphs with the same points, without reading which paint is across the bottom.", "bpq": "Which paint is across the bottom on this graph?" }
+      ],
+      "monitor": {
+        "directionsCfs": "Name the independent variable in each equation and say why, then compare: “In ___, ___ is the independent variable because we use it to find ___.”",
+        "grouping": "On their own (IM): 5–8 minutes of quiet work time, then a whole-class discussion. Partners take one turn after question 4.",
+        "strategies": "Check the 6-red row first: who scales by 3 and who adds 1. At question 3, look for \\(r = \\frac32 y\\). On the graphs, check the second has the points reversed. Choose students who wrote each equation to share."
+      },
+      "synthesis": {
+        "prompts": [
+          "Why is it possible to write two different equations to describe the same situation?",
+          "What do you notice about the numbers that multiply by the independent variable in each equation?",
+          "What do you notice about the similarities and differences between the graphs?",
+          "How are the two equations and their graphs the same, and how are they different?"
+        ],
+        "stamps": [
+          "Either quantity can be the independent variable: the one we use to find the other. The dependent variable depends on it.",
+          "The numbers that multiply, \\(\\frac{3}{2}\\) and \\(\\frac{2}{3}\\), are reciprocals, the two unit rates. Switching the variables reverses the coordinates."
+        ]
+      },
+      "responses": [
+        "Ask: “How many groups of 2 red are in 6 red?” Then: “So how many groups of 3 yellow?” Let the student fill the row and check it against 2 and 3.",
+        "Ask: “Does 10 and 10 keep 3 yellow for every 2 red?” If they stall: “How many cups are in one group of 2 red and 3 yellow?” Let the student find 4 groups of 5.",
+        "Ask: “Which do you choose first? Which do you work out?” If they stall: “In the neighbor’s age example, whose age did you work out?” Let the student say \\(r\\) depends on \\(t\\).",
+        "Ask: “Try your first row. Does 3 yellow give 2 red?” If they stall: “What do you multiply 3 by to get 2?” Let the student fix the fraction.",
+        "Ask IM’s question: “What can you do to each number in the \\(r\\) column to get the number in the \\(y\\) column?” Let the student say it in words first, then with letters.",
+        "Ask: “Which paint is across the bottom on this graph?” Then: “So which number in each pair goes first?” Let the student replot the points reversed."
+      ]
+    }
+  }
+}

@@ -1,0 +1,438 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 13.2 (Is the Equation True?), not 13.3. 13.2 is where the lesson’s errors with exponent notation come up (\\(2^4\\) read as \\(2 \\boldcdot 4\\), \\(2^3\\) and \\(3^2\\) treated as equal, \\(3^5\\) read as repeated addition), and its synthesis asks students to critique a friend’s claim that two different expressions are equal. The cool-down (Andre’s \\(2^{28} = 2 \\boldcdot 28\\) and Elena’s \\(28 \\boldcdot 28\\)) is the same critique. 13.3 is the strong alternative: its narrative names MP3 (construct arguments and critique the reasoning of others), and a reviewer could pick it.",
+  "Task purposes (purposes.json): 13.2 is read as mastery (“give students experience working with exponential expressions”), 13.3 as practice-language (partners explain and critique). Both lessons’ activities are practice of Lesson 12’s new idea, so the crux check passes with a mastery crux. A reviewer may prefer new-concept for 13.2 (the equal sign as “same value”).",
+  "Two IM goals: goal 1 (critique arguments that claim two different numerical expressions are equal) and goal 2 (justify whether expressions with exponents are equal). The CLO is built on goal 1, because the cool-down asks students to critique Andre’s and Elena’s claims.",
+  "Testable object: the true-or-false reason, the “because” each student writes after each of 13.2’s eight verdicts. The synthesis tests it with IM’s friend question (\\(\\frac{1}{2} \\boldcdot \\frac{1}{2} \\boldcdot \\frac{1}{2} \\boldcdot \\frac{1}{2} = 4 \\boldcdot \\frac{1}{2}\\)); the cool-down tests it again.",
+  "IM lists no anticipated misconceptions for any activity in this lesson. IM’s own moments used: the cool-down response on Andre (m3’s evidence), IM’s synthesis questions in 13.2 (m10, m11), IM’s MLR8 support in 13.2 (m4, m5), the Which One Doesn’t Belong synthesis note (m2), IM’s 13.3 launch (m12).",
+  "Premo’s moments: m1 (\\(2^4\\) read as 8 in the warm-up), m6 (the language moment and its by-level moves), m7, m8 and m9 (the wrong matches in 13.3’s lists 3, 5 and 6, which are IM’s distractors but not named by IM as misconceptions).",
+  "The catalog has no breakdown for MLR8. m5’s breakdown (a verdict recorded with no reason) is Premo’s reading of IM’s “push for clarity in reasoning” and its frame “The equation is true (or false) because ______.”",
+  "cruxLanguage.routine is IM’s MLR8 support for 13.2, which the extractor places at the synthesis. IM’s text says to revoice and push for clarity “when students discuss their strategies,” so the run sheet follows the class discussion.",
+  "13.2’s launch names no grouping. IM suggests demonstrating \\(4^2 = 2^3\\) first; the run sheet and plan keep that demonstration.",
+  "Math checked: 13.1 \\(2^4 = 16\\), \\(4 \\boldcdot 2 = 8\\). 13.2 \\(2^4 = 16\\) vs \\(2 \\boldcdot 4 = 8\\); \\(3 + 3 + 3 + 3 + 3 = 15\\) vs \\(3^5 = 243\\); \\(5^3 = 125\\); \\(2^3 = 8\\) vs \\(3^2 = 9\\); \\(16^1 = 16\\) vs \\(8^2 = 64\\); \\(\\left(\\frac{1}{2}\\right)^4 = \\frac{1}{16}\\) vs \\(4 \\boldcdot \\frac{1}{2} = 2\\); \\(\\left(\\frac{1}{2}\\right)^3 = \\frac{1}{8}\\); \\(8^2 = 4^3 = 64\\). 13.3 \\(5^2 = 25\\), \\(2^5 = 32\\), \\(2 \\boldcdot 5 = 10\\); \\(4^3 = 64\\), \\(3^4 = 81\\), \\(4 + 4 + 4 = 12\\); \\(6 + 6 + 6 = 3 \\boldcdot 6 = 18\\), \\(6^3 = 216\\); \\(\\left(\\frac{1}{5}\\right)^3 = \\frac{1}{125}\\); \\(\\left(\\frac{5}{3}\\right)^2 = \\frac{25}{9}\\), \\(\\frac{10}{6} = 2 \\boldcdot \\frac{5}{3}\\). Cool-down \\(2 \\boldcdot 28 = 56\\), \\(28 \\boldcdot 28 = 784\\).",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person.",
+  "Cuts are Premo’s: IM gives no time notes for this lesson."
+ ],
+ "crux": "13.2",
+ "cruxWhy": "13.2 is where students decide if two different expressions are equal and say why, from what an exponent means. The errors IM’s synthesis asks about, like \\(2^4 = 2 \\boldcdot 4\\), come up here. IM’s language support, Discussion Supports (MLR 8), sits in 13.2’s class discussion.",
+ "object": {
+  "name": "the true-or-false reason",
+  "what": "The “because” each student writes after each of the eight verdicts in 13.2. The class discussion tests it with IM’s friend question, and the cool-down tests it again."
+ },
+ "goal": "Students decide whether two expressions with exponents are equal, and critique a claim that they are, using what an exponent means.",
+ "rigorCheck": "Does every student still write a reason for each verdict, and hear one claim critiqued from what the exponent means?",
+ "watchFor": {
+  "13.1": "A student calls \\(2^4\\) 8 and groups it with \\(4 \\boldcdot 2\\).",
+  "13.2": "\\(2^4 = 2 \\boldcdot 4\\) marked true: “Both are 2 and 4.”",
+  "13.3": "\\(6 + 6 + 6\\) matched with \\(6^3\\)."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "13.1",
+   "kind": "student-thinking",
+   "see": "A student says: “\\(2^4\\) is 8, so it goes with \\(4 \\boldcdot 2\\). 16 doesn’t belong.”",
+   "means": "They read the raised 4 as “times 4.” Lesson 12’s meaning, 2 multiplied 4 times, hasn’t stuck yet.",
+   "say": "What does the 4 in \\(2^4\\) tell you to do?",
+   "dont": "Tell them \\(2^4\\) is 16.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what the exponent tells them to do",
+    "Let the student work out the value",
+    "Didn’t give the 16"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "13.1",
+   "kind": "routine-breakdown",
+   "routine": "Which One Doesn’t Belong?",
+   "see": "A group argues over which one is the right answer.",
+   "means": "Each expression doesn’t belong for a different reason. There is no single answer.",
+   "say": "Find a reason for each one.",
+   "dont": "Name the one you had in mind.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Since there is no single correct answer to the question of which one does not belong, attend to students’ explanations and ensure the reasons given are correct.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for a reason for each expression",
+    "Didn’t name a favorite",
+    "Checked that each reason holds up"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "13.2",
+   "kind": "student-thinking",
+   "see": "A student marks \\(2^4 = 2 \\boldcdot 4\\) true and writes: “Both are 2 and 4.”",
+   "means": "They read the exponent as a second factor. IM’s cool-down names this: exponents taken as multiplying two numbers.",
+   "say": "Write \\(2^4\\) out the long way. Does it match \\(2 \\boldcdot 4\\)?",
+   "dont": "Cross out “true” and write “false.”",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Andre thinks exponents are just a different way of writing multiplication of two numbers.",
+   "rehearse": true,
+   "criteria": [
+    "Asked them to write out the exponent the long way",
+    "Let them compare the two sides themselves",
+    "Didn’t change the verdict for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "13.2",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Students have decided all eight equations. You bring the class together to discuss how they decided.",
+   "means": "Discussion Supports push for a reason after every verdict. IM says to revoice and press for clarity, with a frame for the “because.”",
+   "say": "Say true or false, then finish it: because ___.",
+   "runSheet": [
+    {
+     "step": "Post IM’s frame: “The equation is true (or false) because ______.”"
+    },
+    {
+     "step": "Call a student who evaluated both sides, then one who rewrote them as repeated multiplication."
+    },
+    {
+     "step": "After each verdict, ask for the reason. Revoice it with base and exponent, then ask the student to say it again."
+    },
+    {
+     "step": "Ask IM’s question: can we show \\(8^2 = 4^3\\) is true without evaluating both sides?"
+    }
+   ],
+   "dont": "Read out the answer key, one verdict at a time.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Revoice language and push for clarity in reasoning when students discuss their strategies for determining whether the equations are true or false.",
+   "rehearse": true,
+   "criteria": [
+    "Posted the frame before the discussion",
+    "Asked for a reason after every verdict",
+    "Had students say their reason again with the math words"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "13.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "A student says: “\\(3 + 3 + 3 + 3 + 3 = 3^5\\) is false.” You write “false” and call the next hand.",
+   "means": "The verdict is right, but the reason is the point. Without it, the class has nothing to critique.",
+   "say": "False because what? What does \\(3^5\\) mean?",
+   "dont": "Write the verdict and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Provide a sentence frame such as “The equation is true (or false) because ______.”",
+   "rehearse": true,
+   "criteria": [
+    "Asked for the reason before recording",
+    "Pointed them to what the exponent means",
+    "Didn’t move on with only “false”"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "13.2",
+   "kind": "language",
+   "routine": "MLR8: Discussion Supports",
+   "see": "About \\(2^4 = 2 \\boldcdot 4\\), a student says: “False. The little number means do the 2 four times.”",
+   "means": "The idea is right: 2 is used four times. The words for it, the base 2 multiplied 4 times, aren’t there yet.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me the base. How many times is it multiplied?",
+     "move": "They point to the 2 and the 4, then say or write the reason with their supports. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They circle the base, box the exponent, and write the 2s out under \\(2^4\\)."
+    },
+    "developing": {
+     "say": "Which number is the base? What does the exponent tell you?",
+     "move": "With their supports, they tell a partner why the equation is false, then write it beside the equation. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write \\(2 \\boldcdot 2 \\boldcdot 2 \\boldcdot 2\\) under one side and \\(2 \\boldcdot 4\\) under the other, then point."
+    },
+    "expanding": {
+     "say": "Say it with base and exponent. Why isn’t it \\(2 \\boldcdot 4\\)?",
+     "move": "They give the reason in their own words, say what \\(2 \\boldcdot 4\\) does instead, and make it clearer once after a partner asks. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point to each side and show with their fingers how many 2s are multiplied."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level to name the base and the exponent",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "13.2",
+   "kind": "student-thinking",
+   "see": "A student marks \\(\\frac{1}{2} \\boldcdot \\frac{1}{2} \\boldcdot \\frac{1}{2} \\boldcdot \\frac{1}{2} = 4 \\boldcdot \\frac{1}{2}\\) true: “Four halves on both sides.”",
+   "means": "Both sides use four halves. One side multiplies them; \\(4 \\boldcdot \\frac{1}{2}\\) adds four copies of \\(\\frac{1}{2}\\).",
+   "say": "Which side multiplies the halves? Which side adds them?",
+   "dont": "Work out \\(\\frac{1}{16}\\) and 2 for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "What do you think they are misunderstanding? How can you convince them it is false?"
+  },
+  {
+   "id": "m11",
+   "activityId": "13.2",
+   "kind": "student-thinking",
+   "see": "A student marks \\(2^3 = 3^2\\) true: “Same numbers, just switched.”",
+   "means": "Switching works for multiplication, so they expect it here. \\(2^3\\) is 8 and \\(3^2\\) is 9.",
+   "say": "Does switching keep the value? Write both out and check.",
+   "dont": "Tell them exponents can’t be switched.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Can we switch the order with exponents like we can with addition and multiplication—specifically, are \\(a^b\\) and \\(b^a\\) equivalent? How do you know?"
+  },
+  {
+   "id": "m7",
+   "activityId": "13.3",
+   "kind": "student-thinking",
+   "see": "In the list with \\(6 + 6 + 6\\), a student matches it with \\(6^3\\). Their partner agrees.",
+   "means": "They read the exponent as repeated addition. \\(6 + 6 + 6\\) is 18; \\(6^3\\) is 216.",
+   "say": "Is \\(6^3\\) six added three times, or multiplied three times?",
+   "dont": "Draw a line to \\(3 \\boldcdot 6\\) for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m8",
+   "activityId": "13.3",
+   "kind": "student-thinking",
+   "see": "In the fifths list, a student matches \\(\\left(\\frac{1}{5}\\right)^3\\) with \\(\\frac{1}{15}\\).",
+   "means": "They multiplied 5 by 3 instead of multiplying three fifths. \\(\\left(\\frac{1}{5}\\right)^3\\) is \\(\\frac{1}{125}\\).",
+   "say": "Write \\(\\left(\\frac{1}{5}\\right)^3\\) out the long way. What do you multiply?",
+   "dont": "Tell them the answer is \\(\\frac{1}{125}\\).",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m9",
+   "activityId": "13.3",
+   "kind": "student-thinking",
+   "see": "In the last list, a student matches \\(\\left(\\frac{5}{3}\\right)^2\\) with \\(\\frac{10}{6}\\).",
+   "means": "They doubled \\(\\frac{5}{3}\\) instead of multiplying it by itself. \\(\\left(\\frac{5}{3}\\right)^2\\) is \\(\\frac{25}{9}\\).",
+   "say": "What does the 2 tell you to do with \\(\\frac{5}{3}\\)?",
+   "dont": "Write \\(\\frac{5}{3} \\boldcdot \\frac{5}{3}\\) for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m12",
+   "activityId": "13.3",
+   "kind": "student-thinking",
+   "see": "One partner explains every match. The other says “OK” each time and writes it down.",
+   "means": "IM wants the listener to disagree out loud when they do. Agreeing every time means nobody is checking.",
+   "say": "Your turn to explain. Your partner, do you agree? Why?",
+   "dont": "Let one partner do every list.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If their partner disagrees, the partner explains why they don’t think the match is equivalent."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "13.1",
+   "type": "build",
+   "says": "“\\(4 \\boldcdot 2\\) doesn’t belong. It’s the only one that isn’t 16.”",
+   "why": "They worked out each value and compared.",
+   "shows": "They can evaluate \\(2^4\\) and see three ways to write 16.",
+   "from": "im",
+   "evidence": "is the only expression that is not equal to 16."
+  },
+  {
+   "activityId": "13.1",
+   "type": "error",
+   "says": "“\\(2^4\\) is 8, the same as \\(4 \\boldcdot 2\\).”",
+   "why": "The raised 4 reads as “times 4.”",
+   "shows": "They link \\(2^4\\) to the 2 and the 4. The meaning is the next step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.2",
+   "type": "error",
+   "says": "\\(2^4 = 2 \\boldcdot 4\\): “True. Both are 2 and 4.”",
+   "why": "The exponent is read as a second factor.",
+   "shows": "They compare the parts of each side. Writing \\(2^4\\) out is the next step.",
+   "from": "im",
+   "evidence": "Andre thinks exponents are just a different way of writing multiplication of two numbers."
+  },
+  {
+   "activityId": "13.2",
+   "type": "error",
+   "says": "\\(2^3 = 3^2\\): “True. Same numbers, switched.”",
+   "why": "Switching works for multiplication and addition.",
+   "shows": "They know the commutative property and are testing where it holds.",
+   "from": "im",
+   "evidence": "are \\(a^b\\) and \\(b^a\\) equivalent? How do you know?"
+  },
+  {
+   "activityId": "13.2",
+   "type": "error",
+   "says": "“\\(3^5\\) is 15, so \\(3 + 3 + 3 + 3 + 3 = 3^5\\) is true.”",
+   "why": "\\(3^5\\) is read as \\(3 \\boldcdot 5\\), which is five 3s added.",
+   "shows": "They can evaluate the left side and know \\(3 \\boldcdot 5\\) is repeated addition.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.2",
+   "type": "build",
+   "says": "“\\(8^2\\) is 64 and \\(4^3\\) is 64. True.”",
+   "why": "They evaluate both sides and compare.",
+   "shows": "They know an equation is true when both sides have the same value.",
+   "from": "im",
+   "evidence": "True, both sides of the equation equal 64"
+  },
+  {
+   "activityId": "13.2",
+   "type": "stretch",
+   "says": "“\\(8 \\boldcdot 8\\) is \\(4 \\boldcdot 2 \\boldcdot 4 \\boldcdot 2\\), which is \\(4 \\boldcdot 4 \\boldcdot 4\\).”",
+   "why": "They regroup factors instead of evaluating.",
+   "shows": "They use structure: factors can be multiplied in any order.",
+   "from": "im",
+   "evidence": "We are using the understanding that we can multiply in any order, or the commutative and associative properties of multiplication."
+  },
+  {
+   "activityId": "13.2",
+   "type": "almost",
+   "says": "\\(\\left(\\frac{1}{2}\\right)^4 = \\frac{1}{8}\\): “True. Half of a half of a half.”",
+   "why": "They multiplied three halves, not four.",
+   "shows": "They know the base is multiplied. Counting the factors is the last step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.2",
+   "type": "language",
+   "says": "“False. The little number means do the 2 four times.”",
+   "why": "The idea is ahead of the words.",
+   "shows": "They know what the exponent does. “Base,” “exponent” and “multiplied” come next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.3",
+   "type": "error",
+   "says": "\\(6 + 6 + 6\\) matched with \\(6^3\\).",
+   "why": "The exponent reads as repeated addition.",
+   "shows": "They know 3 says how many 6s. Multiply, not add, is the next step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.3",
+   "type": "error",
+   "says": "\\(\\left(\\frac{1}{5}\\right)^3\\) matched with \\(\\frac{1}{15}\\).",
+   "why": "They multiplied the 5 by the exponent.",
+   "shows": "They link the base and the exponent. Writing three fifths out is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.3",
+   "type": "build",
+   "says": "“\\(4^3\\) and \\(4 \\boldcdot 4 \\boldcdot 4\\). I didn’t work out either one.”",
+   "why": "They used what the exponent means, not the values.",
+   "shows": "They see equivalence from structure.",
+   "from": "im",
+   "evidence": "It is not always necessary to evaluate the expressions in order to find equivalent expressions."
+  },
+  {
+   "activityId": "13.3",
+   "type": "stretch",
+   "says": "“The last digits go 3, 9, 7, 1, so \\(3^{1{,}000}\\) ends in 1.”",
+   "why": "They found the repeating pattern of last digits.",
+   "shows": "They can reason about a power too large to evaluate.",
+   "from": "im",
+   "evidence": "repeating every four terms."
+  }
+ ],
+ "predict": {
+  "context": "After IM’s \\(4^2 = 2^3\\) example, students get eight equations, most with exponents. Some bases are fractions. They decide if each is true or false and explain how they know.",
+  "question": "What will most students write for \\(2^4 = 2 \\boldcdot 4\\)?",
+  "countQuestion": "How many students will mark \\(2^4 = 2 \\boldcdot 4\\) true?",
+  "countUnit": "students will mark it true.",
+  "tell": "If many do, the exponent reads as a second factor. That’s the first crux moment you’ll rehearse: have them write \\(2^4\\) out the long way.",
+  "activityIds": [
+   "13.1",
+   "13.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "base",
+   "exponent",
+   "to the power",
+   "multiplied"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In the discussion, they point to the base and the exponent on one equation, then say or write true or false with a reason. They can work it out first in any language they share with a partner.",
+    "frame": "The equation is ___ because ___ means ___ multiplied ___ times.",
+    "does": "They can say true or false and point to the numbers on each side.",
+    "reaching": "Naming the base and the exponent, and saying the base is multiplied.",
+    "stretch": "___ to the power ___ is not ___ times ___."
+   },
+   "developing": {
+    "entry": "They tell a partner why one equation is false, then say it to the class with their supports. They can work it out first in any language they share with a partner.",
+    "frame": "The equation is ___ because the base ___ is multiplied ___ times, so ___.",
+    "does": "They can tell a partner, in short phrases, how they decided one equation.",
+    "reaching": "Giving a reason from the exponent’s meaning, and saying why a wrong claim is wrong.",
+    "stretch": "Instead of multiplying the base by the exponent, the exponent tells ___."
+   },
+   "expanding": {
+    "entry": "They critique a claim aloud: what the person may be thinking, and why the two sides aren’t equal. They can work it out first in any language they share with a partner.",
+    "frame": "The claim is ___ because the exponent shows ___, whereas ___ shows ___.",
+    "does": "They can explain how they decided each equation in their own words.",
+    "reaching": "Saying what a wrong claim misunderstands, using “base” and “exponent.”",
+    "stretch": "Someone might think ___ because ___, but the exponent means ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "13.3",
+   "note": "If short on time, do the lists with fractions and two whole-number lists. Keep partners explaining and disagreeing."
+  },
+  {
+   "activityId": "13.1",
+   "note": "Keep it short: one reason for each expression, then move on."
+  },
+  {
+   "activityId": "13.2",
+   "note": "Never cut the reasons or the class discussion. If time is tight, partners split the eight equations, then share."
+  }
+ ],
+ "neverCut": [
+  "A reason after every true or false in 13.2",
+  "The class discussion of how students decided",
+  "IM’s friend question about four halves",
+  "Partners explaining and disagreeing in 13.3"
+ ],
+ "inClass": {
+  "launch": "“Decide true or false, then say because.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m3",
+   "m6",
+   "m4"
+  ],
+  "sequence": [
+   "A student who evaluated both sides",
+   "A student who wrote the sides as repeated multiplication",
+   "A student who regrouped factors, like \\(8^2\\) as \\(4 \\boldcdot 4 \\boldcdot 4\\)"
+  ]
+ },
+ "beforeClass": [
+  "For 13.2: write \\(4^2 = 2^3\\) on the board for IM’s example.",
+  "For Discussion Supports: post IM’s frame, “The equation is true (or false) because ______.”",
+  "Know the answers: in 13.2 only \\(5^3 = 5 \\boldcdot 5 \\boldcdot 5\\) and \\(8^2 = 4^3\\) are true."
+ ]
+}

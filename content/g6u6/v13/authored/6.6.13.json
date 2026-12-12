@@ -1,0 +1,121 @@
+{
+  "code": "6.6.13",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two: “The equation is ___ because the base ___ is multiplied ___ times, so ___.” and “I disagree because ___ to the power ___ means ___, not ___.” The 13.2 strong sentence uses frame 1; the cool-down, 13.1 and 13.3 use frame 2, since they critique a claim or a match.",
+    "Math checked by hand: cool-down 2 · 28 = 56, 28 · 28 = 784 = \\(28^2\\); 13.1 \\(2^4 = 16\\), 4 · 2 = 8; 13.2 \\(2^4 = 16\\), 2 · 4 = 8, 3 + 3 + 3 + 3 + 3 = 15, \\(3^5 = 243\\), \\(2^3 = 8\\), \\(3^2 = 9\\), \\(8^2 = 64 = 4^3\\), 8 · 8 = 4 · 2 · 4 · 2 = 4 · 4 · 4, \\(\\left(\\frac{1}{2}\\right)^4 = \\frac{1}{16}\\), 4 · \\(\\frac{1}{2}\\) = 2; 13.3 \\(5^2 = 25\\), \\(2^5 = 32\\), 2 · 5 = 10, \\(4^3 = 64\\), \\(3^4 = 81\\), 6 + 6 + 6 = 3 · 6 = 18, \\(6^3 = 216\\), \\(\\left(\\frac{1}{5}\\right)^3 = \\frac{1}{125}\\), \\(\\left(\\frac{5}{3}\\right)^2 = \\frac{25}{9}\\), \\(11^5\\) = 11 · 11 · 11 · 11 · 11.",
+    "Doubt: 13.1 is a Which One Doesn’t Belong with no single answer. Its strong sentence gives one reason (\\(4 \\boldcdot 2\\) is the only one not equal to 16) and uses frame 2 to say why \\(2^4\\) isn’t \\(4 \\boldcdot 2\\). A reviewer may prefer the fallback for the warm-up.",
+    "Pairs follow the plan’s misconceptions and back-pocket questions one to one."
+  ],
+  "clo": {
+    "content": "Students will decide whether expressions with whole-number exponents are equal, by evaluating them or by using what an exponent means: the base multiplied that many times.",
+    "language": "Students will critique, out loud and in writing, claims that two different expressions are equal, using “base,” “exponent,” “to the power” and “multiplied.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "I disagree with both. I disagree because 2 to the power 28 means the base 2 multiplied 28 times, not 2 · 28 = 56. Elena found 28 · 28 = 784, which is 28 to the power 2.",
+    "mathChecked": true
+  },
+  "activities": {
+    "13.1": {
+      "stamp": "An exponent says how many times the base is multiplied. \\(2 \\boldcdot 2 \\boldcdot 2 \\boldcdot 2\\), 16 and \\(2^4\\) are the same number; \\(4 \\boldcdot 2\\) is 8.",
+      "strongSentence": "\\(4 \\boldcdot 2\\) doesn’t belong: it is 8, and the other three are 16. I disagree because 2 to the power 4 means 2 · 2 · 2 · 2, not 4 · 2.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Reading \\(2^4\\) as 2 times 4, so \\(2^4\\) seems to go with \\(4 \\boldcdot 2\\).", "bpq": "What does the 4 in \\(2^4\\) tell you to do?" },
+        { "error": "Thinking there is one right answer, when each one doesn’t belong for a different reason.", "bpq": "Can you find a reason for each one?" }
+      ],
+      "reads": {
+        "r1": "There are four expressions. We decide which one doesn’t belong and say why.",
+        "r2": "\\(2 \\boldcdot 2 \\boldcdot 2 \\boldcdot 2\\), 16, \\(2^4\\) and \\(4 \\boldcdot 2\\). Each one can be the one that doesn’t belong, for a different reason.",
+        "r3": "Look at how each is written: factors, a number, an exponent. Or work out each value and compare."
+      },
+      "monitor": {
+        "directionsCfs": "Give a reason for each expression, not just one. If you say “exponent,” say what it means: “The exponent tells ___.”",
+        "grouping": "Groups of 2–4: 1 minute of quiet think time, then each student shares a reason in the group, and the group finds at least one reason for each (IM).",
+        "strategies": "Who counts the factors in \\(2 \\boldcdot 2 \\boldcdot 2 \\boldcdot 2\\). Who calls 16 just a number, and \\(2^4\\) the only exponent. Who works out each value and finds \\(4 \\boldcdot 2\\) is 8. Press for what “exponent” means (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which one doesn’t belong, and why? Who agrees or disagrees?",
+          "What does the 4 in \\(2^4\\) mean?",
+          "Which ones are equal? How do you know?"
+        ],
+        "stamps": [
+          "\\(2^4\\) means 2 multiplied 4 times: \\(2 \\boldcdot 2 \\boldcdot 2 \\boldcdot 2\\), which is 16.",
+          "\\(4 \\boldcdot 2\\) is 8, so it is not equal to the other three."
+        ]
+      },
+      "responses": [
+        "Ask: “What does the 4 in \\(2^4\\) tell you to do?” If they stall: “Which of the four shows the 2 written out four times?” Let the student find 16.",
+        "Say: “Find a reason for each one.” Don’t name the one you had in mind. Ask the group if each reason holds up."
+      ]
+    },
+    "13.2": {
+      "stamp": "An equation is true when both sides have the same value. An exponent says how many times the base is multiplied, so \\(2^4\\) is not \\(2 \\boldcdot 4\\), and \\(2^3\\) is not \\(3^2\\).",
+      "strongSentence": "The equation is false because the base 2 is multiplied 4 times, so \\(2^4\\) is 16, not 8. In \\(8^2 = 4^3\\), 8 · 8 regroups as 4 · 4 · 4, so it is true.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Reading \\(2^4\\) as \\(2 \\boldcdot 4\\), so marking \\(2^4 = 2 \\boldcdot 4\\) true.", "bpq": "Write \\(2^4\\) out the long way. Does it match \\(2 \\boldcdot 4\\)?" },
+        { "error": "Thinking \\(2^3 = 3^2\\) is true because the numbers are just switched, as in multiplication.", "bpq": "Does switching the numbers keep the value? Write both out." },
+        { "error": "Marking an equation false with no reason, or “they look different.”", "bpq": "False because what? What does each side mean?" }
+      ],
+      "monitor": {
+        "directionsCfs": "Say true or false, then give a reason from what the exponent means: “The equation is ___ because the base ___ is multiplied ___ times, so ___.”",
+        "grouping": "Not set by IM. Show IM’s \\(4^2 = 2^3\\) example first (\\(4 \\boldcdot 4 = 2 \\boldcdot 2 \\boldcdot 2\\), then \\(4 \\boldcdot 4 = 4 \\boldcdot 2\\)), then students work.",
+        "strategies": "Who evaluates each side. Who rewrites as repeated multiplication. Who regroups factors without evaluating, like \\(8^2\\) as \\(4 \\boldcdot 4 \\boldcdot 4\\). Invite both kinds to present (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Can we switch the order with exponents, like with addition and multiplication? How do you know?",
+          "What change would make \\(3 + 3 + 3 + 3 + 3 = 3^5\\) true?",
+          "A friend says the four halves equation is true. What are they misunderstanding?",
+          "Can we show \\(8^2 = 4^3\\) without evaluating both sides?"
+        ],
+        "stamps": [
+          "An exponent says how many times the base is multiplied, so \\(2^4\\) is 16, not \\(2 \\boldcdot 4\\).",
+          "\\(4 \\boldcdot \\frac{1}{2}\\) adds four halves; \\(\\left(\\frac{1}{2}\\right)^4\\) multiplies them, which is \\(\\frac{1}{16}\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “Write \\(2^4\\) out the long way. Does it match \\(2 \\boldcdot 4\\)?” If they stall: “How many 2s are multiplied together in \\(2^4\\)?” Let the student change the verdict.",
+        "Ask: “Does switching the numbers keep the value? Write both out.” Let the student find 8 and 9 and say why switching fails here.",
+        "Ask: “False because what? What does \\(3^5\\) mean?” Point to the frame on the board, and wait for a reason before you write the verdict."
+      ]
+    },
+    "13.3": {
+      "stamp": "Equivalent expressions have the same value. \\(4^3\\) is \\(4 \\boldcdot 4 \\boldcdot 4\\), and \\(\\left(\\frac{1}{5}\\right)^3\\) is \\(\\frac{1}{5} \\boldcdot \\frac{1}{5} \\boldcdot \\frac{1}{5}\\), which is \\(\\frac{1}{125}\\), not \\(\\frac{1}{15}\\).",
+      "strongSentence": "I disagree because 5 to the power 2 means 5 · 5, not 2 · 5. So \\(5 \\boldcdot 5\\) and \\(5^2\\) are equivalent, and \\(2^5\\) is 32, not 25.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Matching \\(6 + 6 + 6\\) with \\(6^3\\): adding 6 three times, not multiplying.", "bpq": "Is \\(6^3\\) six added three times, or multiplied three times?" },
+        { "error": "Matching \\(\\left(\\frac{1}{5}\\right)^3\\) with \\(\\frac{1}{15}\\): multiplying 5 by 3, not three fifths.", "bpq": "Write \\(\\left(\\frac{1}{5}\\right)^3\\) out the long way. What do you multiply?" }
+      ],
+      "reads": {
+        "r1": "Partners find expressions that are equal in each list and explain why to each other.",
+        "r2": "There are six lists of four. Some lists have more than two matches. Partners switch roles every list.",
+        "r3": "Write each power out as repeated multiplication. Or work out values. Or write fractions out."
+      },
+      "monitor": {
+        "directionsCfs": "Explain each match, and disagree out loud with a reason: “I disagree because ___ to the power ___ means ___, not ___.”",
+        "grouping": "Pairs, for 10 minutes: partners switch every list. One explains a match; the other listens, and explains why if they disagree (IM).",
+        "strategies": "Who finds matches without evaluating, using what the exponent means. Who works out values. Who writes fraction powers out. Note expressions pairs had to work on to agree (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which expressions did you have to work on to agree with your partner?",
+          "How could you find a match without evaluating every expression?",
+          "What are some ways to recognize equivalent expressions?"
+        ],
+        "stamps": [
+          "We can find a match from what the exponent means: \\(11^5\\) is \\(11 \\boldcdot 11 \\boldcdot 11 \\boldcdot 11 \\boldcdot 11\\).",
+          "The meaning is the same for fractions: \\(\\left(\\frac{5}{3}\\right)^2\\) is \\(\\frac{5}{3} \\boldcdot \\frac{5}{3}\\), which is \\(\\frac{25}{9}\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “Is \\(6^3\\) six added three times, or multiplied three times?” Let the pair find \\(3 \\boldcdot 6\\) as the match for \\(6 + 6 + 6\\).",
+        "Ask: “Write \\(\\left(\\frac{1}{5}\\right)^3\\) out the long way. What do you multiply?” Let the student multiply the fifths and find the match."
+      ]
+    }
+  }
+}

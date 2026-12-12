@@ -1,0 +1,480 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "IM marks the whole lesson optional, and all three activities (18.2, 18.3, 18.4) optional, so an optional activity may be the crux. Crux is 18.2 (Making a Banner): IM’s goal 1 (coordinate graphs, tables and equations) and goal 2 (inversely proportional) are first met there, IM’s 18.2 synthesis asks what the point \\((2,18)\\) means, and the cool-down asks what a point means. 18.3 is the same structure again (IM: “a similar structure”); 18.4 is a different relationship (doubling).",
+  "Testable object: the banner graph, question 5 of 18.2. IM’s synthesis tests it (“What does the point \\((2,18)\\) … mean?”, “Where do you see the area 36 …?”). IM doesn’t name it.",
+  "IM’s English-learner support for 18.2 is Three Reads (MLR 6), in the launch. So the crux’s language routine is Three Reads.",
+  "IM’s lesson narrative says “Consider offering students a choice about which one they work on.” The cuts offer 18.3 and 18.4 as choices; the crux stays 18.2 for everyone.",
+  "IM’s moments used: the Which One Doesn’t Belong breakdown and IM’s question about the two quantities (18.1), the Three Reads steps (18.2 support), extending the graph to the right (18.2 synthesis), the link to the banner (18.3 narrative), the students who connect to exponents (18.4 narrative). Premo’s: perimeter for area (m4), the ruled straight line (m5), the language moment (m6), the switched-axes answer (m8), 18 r 9 (m10), \\(A = \\frac{h}{225}\\) (m11), \\(n = 2d\\) (m13), 48 on day 6 (m15).",
+  "Possible slips in IM, kept as written: (1) 18.2 synthesis lists points to the right as \\((\\frac{9}{10}, 40)\\), \\((\\frac{18}{25},50)\\), \\((\\frac12,72)\\), but length is on the horizontal axis, so points further right are \\((40, \\frac{9}{10})\\), \\((50, \\frac{18}{25})\\), \\((72, \\frac12)\\); IM’s next sentence (“\\(w\\) would be a fraction less than 1 as \\(\\ell\\) gets larger than 36”) agrees with the swapped order. (2) The same synthesis says “length 2 and height 18” and “closer to the \\(x\\)-axis”; the axes are length and width. (3) 18.3’s task says “different boxes box”. (4) The lesson synthesis spells “mosquitos”, the task “mosquitoes”. For corrections.json; none is repeated here.",
+  "Math checked: 18.2 \\(6 \\times 6\\), \\(4 \\times 9\\), \\(9 \\times 4\\), \\(1 \\times 36\\), \\(2 \\times 18\\), \\(3 \\times 12\\), \\(12 \\times 3\\), \\(18 \\times 2\\) all 36; perimeter slip \\(6 + 12 + 6 + 12 = 36\\); the line from (1, 36) to (36, 1) is \\(w = 37 - \\ell\\), 31 at length 6; \\(36 \\div 72 = \\frac12\\). 18.3 \\(225 \\div 3 = 75\\), \\(225 \\div 5 = 45\\), \\(225 \\div 9 = 25\\), \\(225 \\div 12 = 18.75\\) (\\(12 \\times 18 = 216\\), remainder 9, \\(\\frac{9}{12} = \\frac34\\)), \\(225 \\div 15 = 15\\), \\(225 \\div 30 = 7\\frac12\\); \\(\\frac{5}{225} = \\frac{1}{45}\\). 18.4 \\(2^1\\) to \\(2^6\\): 2, 4, 8, 16, 32, 64; \\(2 \\times 3 = 6\\); \\(32 + 16 = 48\\). Cool-down \\(\\frac14 \\times 12 = 3\\), \\(\\frac14 \\times \\frac{20}{21} = \\frac{5}{21}\\).",
+  "IM gives 18.2 15 minutes: 10 of quiet work, then the discussion. Three Reads adds 2–3 minutes at the start; a reviewer should check it fits.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person. The graph responses are described in words with the plotted points."
+ ],
+ "crux": "18.2",
+ "cruxWhy": "18.2 is where the lesson’s idea is first met: each point on the graph is one rectangle, and its coordinates multiply to 36. IM’s first goal and the cool-down are about what a point means. IM marks the whole lesson optional; 18.3 repeats 18.2’s structure. IM’s language support, Three Reads (MLR 6), sits in 18.2’s launch.",
+ "object": {
+  "name": "the banner graph",
+  "what": "The points each student plots for the graph question: one point per rectangle with area 36, length across and width up. IM’s discussion tests it: what does the point (2, 18) mean, and where is the 36?"
+ },
+ "goal": "Students graph rectangles with the same area and say what each point means. They connect the graph, a table and an equation for the same relationship.",
+ "rigorCheck": "Does every student still plot the banner graph, and say what a point on it means and how it fits Mai’s equation?",
+ "watchFor": {
+  "18.1": "A group says “C is curvy” and stops at the shape.",
+  "18.2": "A student uses 36 as the distance around: width 12 for a length of 6.",
+  "18.3": "For a height of 12, a student writes “18 r 9.”",
+  "18.4": "A student writes \\(n = 2d\\): it fits days 1 and 2, not day 3."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "18.1",
+   "kind": "student-thinking",
+   "see": "A group says, “C doesn’t belong. It’s curvy.” Nobody mentions what the axes might show.",
+   "means": "They see the shape but not what it shows: two amounts changing together. The banner graph later needs that reading.",
+   "say": "Think of the axes as amounts. As one grows, what does the other do?",
+   "dont": "Accept “it’s curvy” and move to the next group.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "How would you describe the relationship between the two quantities represented by the two axes?",
+   "rehearse": true,
+   "criteria": [
+    "Asked about the two amounts, not the shape",
+    "Asked what one amount does as the other grows",
+    "Didn’t stop at the shape description"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "18.2",
+   "kind": "run-routine",
+   "routine": "MLR6: Three Reads",
+   "see": "The banner problem is displayed with its questions covered. Pencils are down.",
+   "means": "Three Reads makes sense of the banner before anyone calculates. IM: first the situation, then the quantities, then possible strategies.",
+   "say": "Listen as I read. No numbers yet: what is happening?",
+   "runSheet": [
+    {
+     "step": "Read 1: read the four sentences about the banner aloud. Ask what is happening, with no numbers."
+    },
+    {
+     "step": "Read 2: read it again. Ask what can be counted or measured: the 36 square feet, the length, the width."
+    },
+    {
+     "step": "Read 3: read it once more. Ask how they might find a width for a given length. Take ideas; nobody solves."
+    },
+    {
+     "step": "Uncover the questions. Students get 10 minutes of quiet work time (IM).",
+     "minutes": 10
+    }
+   ],
+   "dont": "Skip the reads because the story seems short.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "In the first read, students read the problem with the goal of comprehending the situation (e.g., This problem is about creating a banner. Mai needs to buy material).",
+   "rehearse": true,
+   "criteria": [
+    "Kept numbers out of the first read",
+    "Had students name the area, the length and the width on the second read",
+    "Took strategy ideas on the third read without solving"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "18.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR6: Three Reads",
+   "see": "On the first read, a student calls out, “6 times 6 is 36!” and pencils start moving.",
+   "means": "Solving before the situation is clear is what Three Reads holds off. The class first needs to know that the 36 is an area.",
+   "say": "Hold that. What is Mai trying to decide?",
+   "dont": "Let one quick answer become the class’s plan.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "To ensure that students know what they are being asked to do",
+   "rehearse": true,
+   "criteria": [
+    "Held the answer for later without dismissing it",
+    "Brought the class back to the situation",
+    "Didn’t let one student’s answer become everyone’s"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "18.2",
+   "kind": "student-thinking",
+   "see": "For a length of 6 feet, a student writes “width 12, because 6 + 12 + 6 + 12 = 36.”",
+   "means": "They used 36 as the perimeter, the distance around. The material covers the banner, so 36 square feet is the area: length times width.",
+   "say": "Does 36 go around the banner, or cover it?",
+   "dont": "Tell them to multiply.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what the 36 square feet measures",
+    "Sent them back to the banner, not a rule",
+    "Didn’t tell them to multiply"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "18.2",
+   "kind": "student-thinking",
+   "see": "A student plots their points, then rules one straight line from (1, 36) down to (36, 1).",
+   "means": "They expect a graph to be a line. Their own (6, 6) sits far below it: the points curve. The line would give a 6-foot length a 31-foot width.",
+   "say": "Does your line go through (6, 6)? Should it?",
+   "dont": "Erase the line for them, or tell them it should curve.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent them to one of their own points",
+    "Asked them to test the line against the area",
+    "Didn’t erase the line or draw the curve for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "18.2",
+   "kind": "language",
+   "routine": "MLR6: Three Reads",
+   "see": "A student points at (2, 18) on their graph: “That’s the skinny one.”",
+   "means": "They see each point as a banner. The words aren’t there yet: the coordinates are the length and the width, and they multiply to 36.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me. Which number is the length? Which is the width?",
+     "move": "They point to each coordinate, then to the axis it matches, and say or write it with the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "Sketch a rectangle beside the point; they write one coordinate on each side."
+    },
+    "developing": {
+     "say": "What does this point mean? How does it fit the equation?",
+     "move": "With “The point (___, ___) means ___ is ___ and ___ is ___,” they tell a partner, then write it beside the point. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "Explain this point. Where do you see the 36?",
+     "move": "They explain the point and how it fits the equation in their own words, hear a partner’s version, and make theirs clearer once. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: what the point means and how it fits",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "18.1",
+   "kind": "routine-breakdown",
+   "routine": "Which One Doesn’t Belong?",
+   "see": "A group argues over whether A or C is the right answer.",
+   "means": "Each graph doesn’t belong for a different reason. There is no single answer.",
+   "say": "Find a reason for each graph.",
+   "dont": "Name the one you had in mind.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Typically, each of the four options “doesn’t belong” for a different reason"
+  },
+  {
+   "id": "m8",
+   "activityId": "18.2",
+   "kind": "student-thinking",
+   "see": "For the last question, a student writes, “It would be different. Length and width switch places.”",
+   "means": "The pairs do switch, but each switched pair is already on the graph: (4, 9) and (9, 4) are both there. So the graph looks the same.",
+   "say": "Is (9, 4) on your graph too?",
+   "dont": "Tell them the graph is the same.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m9",
+   "activityId": "18.2",
+   "kind": "student-thinking",
+   "see": "Asked to extend the graph to the right, a student says, “It stops at 36. It can’t be less than 1 foot wide.”",
+   "means": "They are thinking in whole numbers. A banner 72 feet long is \\(\\frac{1}{2}\\) foot wide: the width shrinks but never reaches 0.",
+   "say": "A banner 72 feet long. How wide is it?",
+   "dont": "Give them \\(\\frac{1}{2}\\).",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "\\(w\\) would be a fraction less than 1 as \\(\\ell\\) gets larger than 36 because \\(w\\) and \\(\\ell\\) have to multiply to 36."
+  },
+  {
+   "id": "m10",
+   "activityId": "18.3",
+   "kind": "student-thinking",
+   "see": "For a height of 12, a student writes “18 r 9.”",
+   "means": "Not wrong, unfinished. \\(12 \\times 18 = 216\\); the 9 left over shared by 12 is \\(\\frac{9}{12} = \\frac{3}{4}\\), so 18.75 square inches.",
+   "say": "9 left over, shared by 12. What part is that?",
+   "dont": "Mark it wrong, or accept “about 19.”",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m11",
+   "activityId": "18.3",
+   "kind": "student-thinking",
+   "see": "A student writes the equation \\(A = \\frac{h}{225}\\).",
+   "means": "They know it divides with 225 and the height, but turned it over. For a height of 5 it gives \\(\\frac{1}{45}\\), not 45.",
+   "say": "Test it with a height of 5. Do you get 45?",
+   "dont": "Turn the fraction over for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m12",
+   "activityId": "18.3",
+   "kind": "student-thinking",
+   "see": "A student who did the banner fills the table fast: “It’s the banner again, with 225.”",
+   "means": "They see the same structure: two quantities that multiply to a constant. IM wants this said in the discussion.",
+   "say": "Hold on to that. How is it the same, and different?",
+   "dont": "Let it pass without asking them to share it.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If students have completed the Making a Banner activity, prompt them to think about similarities and differences they noticed between the activities."
+  },
+  {
+   "id": "m13",
+   "activityId": "18.4",
+   "kind": "student-thinking",
+   "see": "A student writes \\(n = 2d\\) for the mosquito table.",
+   "means": "Days 1 and 2 fit: 2 and 4. Day 3 doesn’t: \\(2 \\times 3 = 6\\), but the table says 8. The number doubles each day; it isn’t 2 times the day.",
+   "say": "Try day 3 in your equation. Do you get 8?",
+   "dont": "Tell them to use an exponent.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m14",
+   "activityId": "18.4",
+   "kind": "which-work-first",
+   "see": "On desks: one student wrote “like the genie’s coins,” another wrote “the jumps get bigger.”",
+   "means": "IM asks these students to share: one links the mosquitoes to exponents, one sees a different kind of change from earlier examples.",
+   "say": "Who connected this to the genie’s coins? Start us off.",
+   "dont": "Start with the day 6 answer instead of the connections.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Monitor for students who connect this activity to the lessons on exponents, or who recognize that the quantities in this relationship are changing with respect to each other in a different manner than previous examples they have seen."
+  },
+  {
+   "id": "m15",
+   "activityId": "18.4",
+   "kind": "student-thinking",
+   "see": "For day 6, a student writes “48 mosquitoes.”",
+   "means": "They added the last jump, 16, again: \\(32 + 16\\). Each day doubles, so day 6 is \\(2 \\times 32 = 64\\).",
+   "say": "How did you get from 16 to 32? Do that again.",
+   "dont": "Tell them it’s 64.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "18.1",
+   "type": "build",
+   "says": "“B is the only one that goes down as you move to the right.”",
+   "why": "They read how the points change across the graph.",
+   "shows": "Describing a graph by how one amount changes as the other grows.",
+   "from": "im",
+   "evidence": "B: The only one that decreases as you move to the right"
+  },
+  {
+   "activityId": "18.2",
+   "type": "error",
+   "says": "“Width 12, because 6 + 12 + 6 + 12 = 36.”",
+   "why": "36 read as the distance around, the perimeter.",
+   "shows": "They can find a missing side from a total. Area is the next step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.2",
+   "type": "build",
+   "says": "“I looked for a number to multiply the length by to get 36.”",
+   "why": "They used the area: length times width is 36.",
+   "shows": "The same idea as Mai’s equation, done with multiplication.",
+   "from": "im",
+   "evidence": "I looked for a number to multiply the length by to get 36."
+  },
+  {
+   "activityId": "18.2",
+   "type": "almost",
+   "says": "A straight line ruled from (1, 36) to (36, 1).",
+   "why": "Earlier graphs in the unit were lines.",
+   "shows": "The points are right. Seeing that they curve is the step left.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.2",
+   "type": "build",
+   "says": "“(2, 18) is a banner 2 feet long and 18 feet wide.”",
+   "why": "They read each point as one rectangle.",
+   "shows": "What a point means in the situation, today’s goal.",
+   "from": "im",
+   "evidence": "each point represents a rectangle with area 36."
+  },
+  {
+   "activityId": "18.2",
+   "type": "almost",
+   "says": "“The graph would be different. Length and width switch.”",
+   "why": "They see the pairs switch, but not that each switched pair is already there.",
+   "shows": "They know the coordinates trade places. Checking (4, 9) and (9, 4) finishes it.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.2",
+   "type": "stretch",
+   "says": "“A banner 72 feet long would be half a foot wide.”",
+   "why": "They kept the product at 36 past whole numbers.",
+   "shows": "Why the points get closer to the length axis but never reach it.",
+   "from": "im",
+   "evidence": "\\(w\\) would be a fraction less than 1 as \\(\\ell\\) gets larger than 36"
+  },
+  {
+   "activityId": "18.2",
+   "type": "language",
+   "says": "“That’s the skinny one.”",
+   "why": "The idea is ahead of the words.",
+   "shows": "They see each point as a banner.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.3",
+   "type": "almost",
+   "says": "“18 r 9” for a height of 12.",
+   "why": "They divided 225 by 12 and left the remainder whole.",
+   "shows": "The right move. \\(\\frac{9}{12} = \\frac{3}{4}\\) finishes it: 18.75.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.3",
+   "type": "error",
+   "says": "\\(A = \\frac{h}{225}\\)",
+   "why": "They turned the division over.",
+   "shows": "They know the equation divides with 225 and the height. Testing a row catches it.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.3",
+   "type": "build",
+   "says": "“It’s the banner again. The two numbers multiply to 225.”",
+   "why": "They saw the same structure.",
+   "shows": "IM’s point for the discussion: two quantities that multiply to a constant.",
+   "from": "im",
+   "evidence": "The structure of the equations was similar: the two quantities multiply to a constant."
+  },
+  {
+   "activityId": "18.4",
+   "type": "error",
+   "says": "\\(n = 2d\\)",
+   "why": "Doubling read as 2 times the day; it fits days 1 and 2.",
+   "shows": "They tested the first rows. Day 3 gives 6, not 8.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.4",
+   "type": "build",
+   "says": "“\\(2^3 = 8\\): on day 3, 2 is multiplied 3 times.”",
+   "why": "They link the day to the exponent.",
+   "shows": "The exponent work from earlier in the unit, used on data.",
+   "from": "im",
+   "evidence": "In the equation, the exponent means that the numbers are doubling each day."
+  },
+  {
+   "activityId": "18.4",
+   "type": "error",
+   "says": "“48 mosquitoes on day 6.”",
+   "why": "They added the last jump, 16, again.",
+   "shows": "They see the growth speeding up. Doubling gives 64.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Students read about a rectangular banner made from 36 square feet of material. They find the width for three lengths, compare their way with Mai’s equation, then plot several lengths and widths on a graph.",
+  "question": "What will most students’ banner graphs look like?",
+  "countQuestion": "How many students will rule a straight line through their points?",
+  "countUnit": "students will rule a straight line.",
+  "tell": "If many do, they read the graph as a line, not as separate rectangles. That is the fifth moment you’ll rehearse.",
+  "activityIds": [
+   "18.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR6: Three Reads",
+  "phase": "launch",
+  "produceToday": [
+   "point",
+   "coordinates",
+   "area",
+   "equation",
+   "length",
+   "width"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "On the second read, they point to the 36 square feet, the length and the width, and say or write each one. They can work it out first in any language they share with a partner.",
+    "frame": "The point means ___ is ___ and ___ is ___.",
+    "does": "They can point to a point and say its two numbers, like 2 and 18.",
+    "reaching": "Saying which coordinate is the length and which is the width.",
+    "stretch": "The first coordinate is the ___, and the second is the ___."
+   },
+   "developing": {
+    "entry": "On the second and third reads, they tell a partner one quantity and one way to find a width. They can work it out first in any language they share with a partner.",
+    "frame": "The point (___, ___) means ___ is ___ and ___ is ___.",
+    "does": "They can tell a partner, in short phrases, how they found one width.",
+    "reaching": "Saying what one point means and how its coordinates fit the equation.",
+    "stretch": "Every point on this graph ___, so when one coordinate grows, the other ___."
+   },
+   "expanding": {
+    "entry": "On the third read, they propose a plan aloud: how to find the width for any length, and why. They can work it out first in any language they share with a partner.",
+    "frame": "The coordinates (___, ___) tell us ___, and they make the equation true because ___.",
+    "does": "They can explain how they found every width in their own words.",
+    "reaching": "Connecting a point, the equation and the 36 square feet in one explanation.",
+    "stretch": "In general, each point’s coordinates make the equation true, which means ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "18.3",
+   "note": "Optional, the same structure as the banner. Cut it first, or offer it as a choice with 18.4 (IM)."
+  },
+  {
+   "activityId": "18.4",
+   "note": "Optional. Cut it next, or offer it as a choice. Keep the lesson synthesis and the cool-down."
+  },
+  {
+   "activityId": "18.1",
+   "note": "Keep it short: one reason for each graph, and IM’s question about the two quantities."
+  },
+  {
+   "activityId": "18.2",
+   "note": "Never cut the graph or the question about what a point means. If short, keep the last question brief."
+  }
+ ],
+ "neverCut": [
+  "Three Reads before students work",
+  "The banner graph, with several rectangles plotted",
+  "Asking what the point (2, 18) means",
+  "Finding the 36 in the graph and the equation"
+ ],
+ "inClass": {
+  "launch": "“Every point is a banner. Find its width, then plot it.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m2",
+   "m4",
+   "m6"
+  ],
+  "sequence": [
+   "A student who asked what times the length makes 36",
+   "A student who divided 36 by the length, like Mai",
+   "A student whose graph shows many rectangles, from (1, 36) to (36, 1)"
+  ]
+ },
+ "beforeClass": [
+  "For Three Reads in 18.2: display the four sentences about Mai’s banner, with the questions covered.",
+  "Have the blank grids ready for 18.2, 18.3 and 18.4. IM has a digital version of each activity.",
+  "Know the answers: widths 6, 9 and 4 feet; points such as (1, 36), (2, 18), (3, 12), (12, 3) and (36, 1). Every pair multiplies to 36."
+ ]
+}

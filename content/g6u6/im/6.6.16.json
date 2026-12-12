@@ -1,0 +1,262 @@
+{
+ "code": "6.6.16",
+ "title": "Two Related Quantities, Part 1",
+ "section": "Relationships Between Quantities",
+ "goals": [
+  {
+   "text": "Compare and contrast (orally) graphs and equations that represent a relationship between the same quantities but have the independent and dependent variables switched.",
+   "modes": [
+    "orally"
+   ]
+  },
+  {
+   "text": "Comprehend the terms “independent variable” and “dependent variable” (in spoken and written language).",
+   "modes": []
+  },
+  {
+   "text": "Create a table, graph, and equation to represent the relationship between quantities in a set of equivalent ratios.",
+   "modes": []
+  }
+ ],
+ "targets": [
+  "I can create tables and graphs that show the relationship between two amounts in a given ratio.",
+  "I can write an equation with variables that shows the relationship between two amounts in a given ratio."
+ ],
+ "narrative": [
+  "This lesson is the first of two that apply new understanding of algebraic expressions and equations to represent relationships between two quantities. Students use and make connections between tables, graphs, and equations that represent these relationships.",
+  "In this lesson, students revisit and extend their understanding of equivalent ratios. A familiar scenario of mixing paints in a given ratio provides the context for writing equations that represents the relationship between two quantities. Students then create a table of values that shows how changes in one quantity affect changes in the other, and graph the points from the table in the coordinate plane. They are invited to notice that these points lie on a line. Students will study proportional relationships in more depth in grade 7.",
+  "Students learn that relationships between two quantities can be described by two different but related equations with one quantity, the dependent variable, affected by changes in the other quantity, the independent variable. When people engage in mathematical modeling, which variable is considered independent and which is considered dependent is often the choice of the modeler (though sometimes the situation suggests choosing one way over the other). The context in this lesson was intentionally chosen because the context does not suggest a preference about which quantity is chosen as the independent variable."
+ ],
+ "materials": [],
+ "preparation": [],
+ "standards": {
+  "buildingOn": [],
+  "addressing": [
+   "6.EE.C.9",
+   "6.RP.A.1",
+   "6.RP.A.3.a",
+   "6.RP.A.3.b"
+  ],
+  "buildingTowards": []
+ },
+ "activities": [
+  {
+   "id": "16.1",
+   "slot": "warm-up",
+   "title": "Which One Would You Choose?",
+   "minutes": 5,
+   "purpose": null,
+   "purposeEvidence": null,
+   "routines": [
+    "Think Pair Share"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.RP.A.3.b"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "The purpose of this warm-up is for students to remember that unit price can be used to figure out which price option is a better deal and also how to compute unit price. When students explain their reasoning, they may engage in constructing arguments and critiquing the reasoning of their classmates (MP3). The question, “Which one would you choose?” is purposefully asked because there is not one correct answer. While there is a choice that is a better deal, that is not the question. In defending their reasoning, students may have other reasons for their choice based on how they make sense of the context. For example, students might reason that a 5-gallon container is easier to store, or that 3 1-gallon containers are easier to share, or they might reject both options because they don't like honey.",
+    "As students work, listen for reasoning about the problem in different ways to share in the whole-class discussion. Choose at least one student who reasoned by finding the unit cost."
+   ],
+   "launch": [
+    "Arrange students in groups of 2. Give 1 minute of quiet think time followed by 1 minute to discuss their responses with a partner. Follow with a whole-class discussion."
+   ],
+   "task": [
+    "Which one would you choose? Be prepared to explain your reasoning.",
+    "A 5-pound jug of honey for $15.35",
+    "Three 1.5-pound jars of honey for $13.05",
+    "[image: A 5-pound jug of honey labeled $15.35. Three 1.5-pound jars of honey.] [image: Expand image]"
+   ],
+   "response": [
+    "Answers vary. Unit costs are $3.07 per pound for the large jug and $2.90 per pound for the smaller jars."
+   ],
+   "misconceptions": [
+    "Students may choose the 5 pound jug because they assume that larger quantities are a better deal. Ask if they can be more precise in their reasoning and defend it mathematically."
+   ],
+   "synthesis": [
+    "Poll the class to find who selected each of the options. Ask selected students to share their reasoning. Record and display their responses for all to see. To involve more students in the conversation, consider asking:",
+    "“Who can restate ___’s reasoning in a different way?”",
+    "“Does anyone want to add on to _____’s reasoning?”",
+    "“Do you agree or disagree? Why?”"
+   ],
+   "extension": null,
+   "ell": [],
+   "access": []
+  },
+  {
+   "id": "16.2",
+   "slot": "activity",
+   "title": "Painting the Set",
+   "minutes": 25,
+   "purpose": "new-representation",
+   "purposeEvidence": "This activity helps students recall what they know about solving problems in a ratio context, and then extends their thinking to consider writing two equations that relate the two quantities in the ratio and representing them with graphs.",
+   "routines": [
+    "MLR8: Discussion Supports"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.EE.C.9",
+     "6.RP.A.1",
+     "6.RP.A.3.a"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "This activity helps students recall what they know about solving problems in a ratio context, and then extends their thinking to consider writing two equations that relate the two quantities in the ratio and representing them with graphs."
+   ],
+   "launch": [
+    "Explain the meaning of independent variable and dependent variable. (This can be done before students start working, or you can have students pause after completing the table.) An example may help: Suppose Lin and her neighbor share the same birthday, but Lin is 3 years older. You can find the neighbor's age by taking Lin’s age and subtracting 3. If Lin’s age is represented by \\(L\\), and her neighbor’s age is represented by \\(n\\), then the equation \\(n=L-3\\) describes the relationship. In this equation, the value of \\(n\\) depends on the value of \\(L\\), so we call \\(n\\) the dependent variable and \\(L\\) the independent variable.",
+    "Give students 5-8 minutes of quiet work time, followed by a whole-class discussion.",
+    "Some students may not be familiar with the word “set” in this context. Explain that it means the scenery and other props and objects that are used on stage during a play or production."
+   ],
+   "task": [
+    "Lin needs to mix a specific shade of orange paint for the set of the school play. The color uses 3 parts yellow for every 2 parts red.",
+    "Complete the table to show different combinations of red and yellow paint that will make the shade of orange Lin needs.",
+    "| cups of red paint \\((r)\\) | cups of yellow paint \\((y)\\) | total cups of paint \\((t)\\)",
+    "| 2 | 3 |",
+    "| 6 | |",
+    "| | | 20",
+    "| | 18 |",
+    "| 14 | |",
+    "| 16 | |",
+    "| | | 50",
+    "| | 42 |",
+    "Lin notices that the number of cups of red paint is always \\(\\frac25\\) of the total number of cups. She writes the equation \\(r=\\frac25 t\\) to describe the relationship. Which is the independent variable? Which is the dependent variable? Explain how you know.",
+    "Write an equation that describes the relationship between \\(r\\) and \\(y\\) where \\(y\\) is the independent variable.",
+    "Write an equation that describes the relationship between \\(y\\) and \\(r\\) where \\(r\\) is the independent variable.",
+    "Use the points in the table to create two graphs that show the relationship between \\(r\\) and \\(y\\). Match each relationship to one of the equations you wrote.",
+    "[image: Two blank coordinate planes.] [image: Expand image]",
+    "Description: <p>Two blank coordinate planes with origins labeled \"O\". For the coordinate plane on the left: the horizontal axis is labeled “cups of red paint” and the numbers 0 through 48, in increments of 4, are indicated. There are gridlines midway between each number. The vertical axis is labeled “cups of yellow paint” and the numbers 0 through 48, in increments of 3, are indicated. For the coordinate plane on the right: the horizontal axis is labeled “cups of yellow paint” and the numbers 0 through 48, in increments of 3, are indicated. The vertical axis is labeled “cups of red paint” and the numbers 0 through 48, in increments of 4, are indicated. There are gridlines midway between each number.</p>"
+   ],
+   "response": [
+    "| cups of red paint \\((r)\\) | cups of yellow paint \\((y)\\) | total cups of paint \\((t)\\)",
+    "| 2 | 3 | 5",
+    "| 6 | 9 | 15",
+    "| 8 | 12 | 20",
+    "| 12 | 18 | 30",
+    "| 14 | 21 | 35",
+    "| 16 | 24 | 40",
+    "| 20 | 30 | 50",
+    "| 28 | 42 | 70",
+    "1. See table.",
+    "2. \\(t\\) is the independent variable and \\(r\\) is the dependent variable. The equation says that \\(r\\) is \\(\\frac{2}{5}\\) of \\(t\\), so the value of \\(r\\) depends on the value of \\(t\\).",
+    "3. \\(r = \\frac{2}{3}y\\)",
+    "4. \\(y = \\frac{3}{2}r\\)",
+    "5. First graph matches \\(y = \\frac{3}{2}r\\), second graph matches \\(r = \\frac{2}{3}y\\).",
+    "[diagram: the first graph, cups of red paint across and cups of yellow paint up, with points at (2, 3), (4, 6), (6, 9), (8, 12), (10, 15), (12, 18), (14, 21), (16, 24), (18, 27), (20, 30) and (28, 42)]",
+    "[diagram: the second graph, cups of yellow paint across and cups of red paint up, with points at (3, 2), (6, 4), (9, 6), (12, 8), (15, 10), (18, 12), (21, 14), (24, 16), (27, 18), (30, 20) and (42, 28)]"
+   ],
+   "misconceptions": [
+    "For students who struggle to write an equation that relates the two quantities, help them to represent the situation in a concrete way, like with a tape diagram or a discrete diagram. You can also draw their attention to the completed table: “What can you do to each number in the \\(r\\) column to get the number in the \\(y\\) column?” Expressing the relationship in words can be a helpful step to expressing it with an equation."
+   ],
+   "synthesis": [
+    "The discussion should focus on how all the representations (tables, equations, graphs) capture the same information but look at it in a different way.",
+    "Some guiding questions:",
+    "“Why is it possible to write two different equations to describe the same situation?” (You can choose either quantity to be the dependent variable.)",
+    "“What do you notice about the numbers that multiply by the independent variable in each equation?” (They are reciprocals, they represent the two unit rates for the situation.)",
+    "“Are there other equations we could have written that describe this situation?” (Yes, for example, we can write equations to describe the relationship between the amount of yellow paint and the total number of cups: \\(y=\\frac35 t\\) and \\(t=\\frac53 y\\))",
+    "“What do you notice about the similarities and differences between the graphs?” (Both have points that appear to lie on a line, both lines go up as you move to the right, the line for Lin’s equation slants up more, the coordinates of the points are reversed.)"
+   ],
+   "extension": {
+    "task": [
+     "A fruit stand sells apples, peaches, and tomatoes. Today, they sold 4 apples for every 5 peaches. They sold 2 peaches for every 3 tomatoes. They sold 132 pieces of fruit in total. How many of each fruit did they sell?"
+    ],
+    "response": [
+     "32 apples, 40 peaches, 60 tomatoes"
+    ]
+   },
+   "ell": [
+    {
+     "routine": "MLR8: Discussion Supports",
+     "phase": "synthesis",
+     "domains": [
+      "representing"
+     ],
+     "principles": [
+      "optimize-output"
+     ],
+     "text": "Representing: MLR8 Discussion Supports. Ask students to identify where the independent and dependent variables are represented in the table, graph, and equation. Use sentence frames such as “For the equation \\(r = \\frac25 t\\), \\(r\\) is the ______ variable because ______. \\(t\\) is the ______ variable because ______.” This will help students make comparisons of the relationship between the variables and how they are represented.",
+     "principleLine": "Design Principle(s): Optimize output (for comparison)"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Develop Language and Symbols",
+     "text": "Representation: Develop Language and Symbols. Create a display of important terms and vocabulary. Include the following terms and maintain the display for reference throughout the unit: dependent variable, independent variable. Invite students to suggest language or diagrams to include on the display that will support their understanding of these terms.",
+     "supports": [
+      "Conceptual processing",
+      "Memory"
+     ]
+    }
+   ]
+  }
+ ],
+ "lessonSynthesis": [
+  "In this lesson we revisited equivalent ratios by writing equations that represent sets of equivalent ratios and graphing them. Some guiding questions for discussion:",
+  "“We wrote two equations to represent the relationship between cups of red paint and cups of yellow paint. How were these the same and how were they different?”",
+  "“Explain the meaning of dependent and independent variable.”",
+  "“How do you know which quantity to choose as the independent variable when you write an equation to describe a situation?” (It depends on what you know and what you need to calculate.)",
+  "“When we first studied equivalent ratios, we used double number lines and tables. How do graphs and equations add to your understanding of equivalent ratios? Do they help in solving problems? If so, how?”"
+ ],
+ "coolDown": {
+  "id": "16.3",
+  "title": "Baking Brownies",
+  "minutes": 5,
+  "task": [
+   "A brownie recipe calls for 1 cup of sugar and \\(\\frac{1}{2}\\) cup of flour to make one batch of brownies. To make multiple batches, the equation \\(f = \\frac{1}{2}s\\) where \\(f\\) is the number of cups of flour and \\(s\\) is the number of cups of sugar represents the relationship. Which graph also represents the relationship? Explain how you know.",
+   "[diagram: graph A, cups of sugar across and cups of flour up, with points at (1, \\(\\frac{1}{2}\\)), (2, 1), (3, \\(1\\frac{1}{2}\\)), (4, 2) and (5, \\(2\\frac{1}{2}\\))]",
+   "[diagram: graph B, cups of sugar across and cups of flour up, with points at (\\(\\frac{1}{2}\\), 1), (1, 2), (\\(1\\frac{1}{2}\\), 3) and (2, 4)]",
+   "[diagram: graph C, cups of sugar across and cups of flour up, with points at (1, 1), (2, 2), (3, 3) and (4, 4)]"
+  ],
+  "response": [
+   "Graph A because for every cup of sugar, there is a half cup of flour. So, at 1 cup of sugar, there is \\(\\frac{1}{2}\\) cup of flour. At 2 cups of sugar, there is 1 cup of flour. For each batch, the sugar goes up by 1 cup and the flour goes up by a half cup."
+  ]
+ },
+ "summary": [
+  "Equations are very useful for describing sets of equivalent ratios. Here is an example.",
+  "A pie recipe calls for 3 green apples for every 5 red apples. We can create a table to show some equivalent ratios.",
+  "We can see from the table that \\(r\\) is always \\(\\frac53\\) as large as \\(g\\) and that \\(g\\) is always \\(\\frac35\\) as large as \\(r\\).",
+  "| green apples (\\(g\\)) | red apples (\\(r\\))",
+  "| 3 | 5",
+  "| 6 | 10",
+  "| 9 | 15",
+  "| 12 | 20",
+  "We can write equations to describe the relationship between \\(g\\) and \\(r\\).",
+  "When we know the number of green apples and want to find the number of red apples, we can write:",
+  "\\(\\displaystyle r=\\frac53g\\)",
+  "In this equation, if \\(g\\) changes, \\(r\\) is affected by the change, so we refer to \\(g\\) as the independent variable and \\(r\\) as the dependent variable.",
+  "We can use this equation with any value of \\(g\\) to find \\(r\\). If 270 green apples are used, then \\(\\frac53 \\boldcdot (270)\\) or 450 red apples are used.",
+  "When we know the number of red apples and want to find the number of green apples, we can write:",
+  "\\(\\displaystyle g=\\frac35r\\)",
+  "In this equation, if \\(r\\) changes, \\(g\\) is affected by the change, so we refer to \\(r\\) as the independent variable and \\(g\\) as the dependent variable.",
+  "We can use this equation with any value of \\(r\\) to find \\(g\\). If 275 red apples are used, then \\(\\frac35 \\boldcdot (275)\\) or 165 green apples are used.",
+  "We can also graph the two equations we wrote to get a visual picture of the relationship between the two quantities.",
+  "[image: Two graphs that represent a ratio of two quantities.] [image: Expand image]",
+  "Description: <p>Two graphs that represent a ratio of two quantities. The graph on the left has a horizontal axis labeled number of green apples and the numbers 1 through 15 are indicated, The vertical axis is labeled number of red apples and the numbers 1 through 20 are indicated. The following four points are indicated on the graph: 3 comma 5, 6 comma 10, 9 comma 15, and 12 comma 20. The graph on the right has a horizontal axis labeled number of red apples and the numbers 1 through 15 are indicated. The vertical axis is labeled number of green apples and the numbers 1 through 20 are indicated. The following three points are indicated on the graph: 5 comma 3, 10 comma 6, and 15 comma 9.</p>"
+ ],
+ "vocabulary": {
+  "receptive": [
+   "independent variable",
+   "dependent variable"
+  ],
+  "productive": [
+   "variable",
+   "relationship"
+  ]
+ },
+ "languageUses": [
+  "describe"
+ ],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/1/6/16/index.html",
+  "https://im.kendallhunt.com/MS/teachers/1/6/16/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 6 Unit 6 (CC BY), transcribed from page images"
+ ]
+}

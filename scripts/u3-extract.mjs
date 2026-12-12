@@ -56,6 +56,8 @@ const content = (lines) => {
   const out = [];
   for (const l of lines) {
     if (!l || l === '|' || GATED.test(l)) continue;
+    // The labels of IM's digital/print switch, printed above some launches.
+    if (/^(Digital|Print)$/.test(l)) continue;
     // IM's full-size copy of a figure, right after it or after its description.
     if (/^\[image(#\d+)?:/.test(l) && out.slice(-2).some((o) => o.replace(/\s*\[image: Expand image\]$/, '') === l)) continue;
     out.push(l);
@@ -103,6 +105,12 @@ function supports(lines, phase) {
         supports: lines[i + 1].replace(/^Supports accessibility for:\s*/, '').split(/;\s*/).map((x) => x.trim()).filter(Boolean),
       });
       i++;
+      continue;
+    }
+    // An older form with no "Supports accessibility for" line (6.6.18's 18.4): the area names the support.
+    const old = /^(Receptive\/Expressive Language): ([^.]+)\./.exec(l);
+    if (old) {
+      access.push({ area: old[1], title: old[2].trim(), text: l, supports: [old[1]] });
       continue;
     }
     // IM sometimes prints the design principle on the support's own line.
@@ -179,7 +187,9 @@ function activity(block, purposes, tg) {
   // The extension runs from its heading to its Student Response; IM sometimes
   // marks its first item up as a heading, so headings in between are content.
   const extAt = body.findIndex((l) => isHead(l) && head(l) === 'Are you ready for more?');
-  const extEnd = extAt < 0 ? -1 : body.findIndex((l, i) => i > extAt && isHead(l) && head(l) === 'Student Response');
+  // It ends at its Student Response, or, where IM prints none (6.6.3), at the next section.
+  const EXT_END = ['Student Response', 'Activity Synthesis', 'Anticipated Misconceptions', 'Access for English Learners', 'Access for Students with Disabilities', 'Lesson Synthesis'];
+  const extEnd = extAt < 0 ? -1 : body.findIndex((l, i) => i > extAt && isHead(l) && EXT_END.includes(head(l)));
   const extTask = extAt < 0 ? [] : content(body.slice(extAt + 1, extEnd < 0 ? undefined : extEnd).map((l) => (isHead(l) ? head(l) : l)));
   const t = tg?.activities?.[id] ?? {};
   const p = purposes[id];

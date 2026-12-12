@@ -1,0 +1,430 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 16.2 (Painting the Set) by default: it is the lesson’s one activity after the warm-up, and it carries all three IM goals. IM’s only English-learner support, Discussion Supports (MLR 8), is in 16.2’s closing discussion.",
+  "Task purpose for 16.2 is “new-representation” (Premo’s reading): IM says it takes students from a ratio table they know to two equations and two graphs.",
+  "Testable object: the two equations, \\(r = \\frac{2}{3}y\\) (question 3) and \\(y = \\frac{3}{2}r\\) (question 4). Question 5 tests them: each graph must be matched to one equation, and the axes say which variable is independent. IM doesn’t name the object.",
+  "All six rehearsed moments are in 16.2, because the lesson has no other activity. The two upstream ones are the table (m3) and Lin’s equation in question 2 (m4): without a right table and a sense of “depends on”, questions 3–5 have nothing to work on.",
+  "IM’s moments used: the jug misconception (m1), the student who can’t start an equation and IM’s table question (m5), the MLR8 frame and its point-to-each-representation move (m8, m9), and the synthesis answers (reciprocals, two unit rates, \\(y = \\frac35 t\\)). Premo’s: the $8.70 jar price, the add-1 table, the 10-and-10 split, “\\(r\\) comes first”, the upside-down fraction, the unswitched graph, and the language moment.",
+  "The catalog lists no breakdowns for MLR8, so m9 (a frame filled without its because) is Premo’s reading of IM’s support.",
+  "IM looks wrong or odd in three places, kept as written. (1) 16.2 synthesis: “the line for Lin’s equation slants up more.” Lin’s equation is \\(r = \\frac25 t\\), which is not graphed; the steeper line is the first graph, \\(y = \\frac32 r\\). (2) 16.1 narrative speaks of a “5-gallon container” and “3 1-gallon containers”; the task is 5 pounds and three 1.5-pound jars. (3) The IM layer’s 16.2 narrative has a stray line, “Digital”, from the web page’s digital-version tab.",
+  "Math checked: 16.1 \\(15.35 \\div 5 = 3.07\\); \\(3 \\times 1.5 = 4.5\\), \\(13.05 \\div 4.5 = 2.90\\); \\(13.05 \\div 1.5 = 8.70\\); \\(15.35 - 13.05 = 2.30\\). 16.2 every row has \\(y = \\frac32 r\\) and \\(t = r + y\\): 2, 3, 5; 6, 9, 15; 8, 12, 20; 12, 18, 30; 14, 21, 35; 16, 24, 40; 20, 30, 50; 28, 42, 70. \\(\\frac25 \\times 20 = 8\\). \\(r = \\frac32 y\\) at \\(y = 3\\) gives 4.5, not 2. \\(\\frac32 \\times \\frac23 = 1\\). \\(y = \\frac35 t\\): \\(\\frac35 \\times 50 = 30\\). Extension: 8 : 10 : 15, 33 per group, \\(132 \\div 33 = 4\\): 32, 40, 60.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "16.2",
+ "cruxWhy": "16.2 is the lesson’s one activity and carries all three IM goals: the table, two equations and two graphs, and which variable is independent. IM’s language support, Discussion Supports (MLR 8), sits in 16.2’s closing discussion.",
+ "object": {
+  "name": "the two equations",
+  "what": "The equations each student writes for questions 3 and 4: \\(r = \\frac{2}{3}y\\), with yellow as the independent variable, and \\(y = \\frac{3}{2}r\\), with red. Question 5 tests them: match each graph to one equation."
+ },
+ "goal": "Students write two equations for one paint ratio and graph each. They compare them out loud: which variable is independent in each, and why.",
+ "rigorCheck": "Does every student still fill the paint table, write both equations, and match each graph to its equation out loud?",
+ "watchFor": {
+  "16.1": "“The big jug, because bigger is always cheaper.”",
+  "16.2": "\\(r = \\frac{3}{2}y\\): the ratio’s numbers in the order they were read."
+ },
+ "moments": [
+  {
+   "id": "m12",
+   "activityId": "16.1",
+   "kind": "routine-breakdown",
+   "routine": "Think Pair Share",
+   "see": "Hands go up as soon as the jug and the jars are shown.",
+   "means": "Think Pair Share starts with a minute of quiet think time. Without it, the first answer becomes everyone’s.",
+   "say": "Pencils first. Find a reason you could defend.",
+   "dont": "Take the first hand.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students have quiet time to think about a problem and work on it individually"
+  },
+  {
+   "id": "m1",
+   "activityId": "16.1",
+   "kind": "im-misconception",
+   "see": "A student says: “The big jug. Bigger is always a better deal.”",
+   "means": "A rule of thumb, not a reason. The jars are cheaper per pound: $2.90 against $3.07.",
+   "say": "Can you be more precise? What does one pound cost?",
+   "dont": "Tell them the jars are the better deal.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may choose the 5 pound jug because they assume that larger quantities are a better deal. Ask if they can be more precise in their reasoning and defend it mathematically."
+  },
+  {
+   "id": "m2",
+   "activityId": "16.1",
+   "kind": "student-thinking",
+   "see": "A student writes “13.05 ÷ 1.5 = 8.70. The jars are $8.70 a pound!”",
+   "means": "Price divided by pounds is the right move. But $13.05 buys all three jars: 4.5 pounds, not 1.5.",
+   "say": "Is $13.05 for one jar or for all three?",
+   "dont": "Do the division for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m3",
+   "activityId": "16.2",
+   "kind": "student-thinking",
+   "see": "In the row with 6 cups of red, a student writes 7 cups of yellow: “3 is 1 more than 2.”",
+   "means": "They kept the difference between the columns, not the ratio. 6 red is 3 groups of 2, so it needs 3 groups of 3 yellow.",
+   "say": "How many groups of 2 red are in 6 red?",
+   "dont": "Write the 9 in for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent them back to the 2 red to 3 yellow",
+    "Asked about groups, not the answer",
+    "Didn’t write the 9 in for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "16.2",
+   "kind": "student-thinking",
+   "see": "For Lin’s equation, \\(r = \\frac25 t\\), a student writes “\\(r\\) is independent. It comes first.”",
+   "means": "They read the order of the letters. The independent variable is the one you start from; \\(r\\) is worked out from \\(t\\), so \\(r\\) depends on \\(t\\).",
+   "say": "Which do you choose first? Which do you work out?",
+   "dont": "Tell them \\(t\\) is the independent variable.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked which value is chosen and which is worked out",
+    "Pointed back to the neighbor’s age example if needed",
+    "Didn’t name the independent variable for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "16.2",
+   "kind": "im-misconception",
+   "see": "A student has a full table and a blank line under question 4.",
+   "means": "The table holds the equation already. Saying the pattern in words comes before writing it with letters.",
+   "say": "What do you do to each red number to get yellow?",
+   "dont": "Write \\(y = \\frac{3}{2}r\\) for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "You can also draw their attention to the completed table: “What can you do to each number in the \\(r\\) column to get the number in the \\(y\\) column?” Expressing the relationship in words can be a helpful step to expressing it with an equation."
+  },
+  {
+   "id": "m6",
+   "activityId": "16.2",
+   "kind": "student-thinking",
+   "see": "For question 3, with \\(y\\) as the independent variable, a student writes \\(r = \\frac{3}{2}y\\).",
+   "means": "They wrote 3 yellow over 2 red in the order they read them. With 3 yellow it gives 4.5 red, not 2: the fraction is upside down.",
+   "say": "Try your first row. Does 3 yellow give 2 red?",
+   "dont": "Flip the fraction for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent them to test a row of their own table",
+    "Let them find that the row doesn’t work",
+    "Didn’t flip the fraction for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "16.2",
+   "kind": "student-thinking",
+   "see": "Both graphs have the same points: (2, 3), (6, 9), (8, 12).",
+   "means": "They plotted red, then yellow, on both. On the second graph yellow is across the bottom, so every point turns around: (3, 2), (9, 6).",
+   "say": "Which paint is across the bottom on this graph?",
+   "dont": "Replot the points for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m8",
+   "activityId": "16.2",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Students have finished both graphs. The table, the two equations and the two graphs are on the board.",
+   "means": "Discussion Supports (MLR 8) gives every student a frame to say which variable is which. IM asks students to find each variable in the table, the graph and the equation.",
+   "say": "Where is the independent variable on this graph? In the table?",
+   "runSheet": [
+    {
+     "step": "Put the table, both equations and both graphs side by side on the board.",
+     "minutes": 1
+    },
+    {
+     "step": "Post IM’s frame: “For the equation \\(r = \\frac25 t\\), \\(r\\) is the ______ variable because ______. \\(t\\) is the ______ variable because ______.”",
+     "minutes": 1
+    },
+    {
+     "step": "Partners say the frame for Lin’s equation, then for \\(y = \\frac{3}{2}r\\) and \\(r = \\frac{2}{3}y\\).",
+     "minutes": 3
+    },
+    {
+     "step": "Students come up and point to each variable in the table, on a graph’s axis and in the equation.",
+     "minutes": 3
+    },
+    {
+     "step": "Throughout, ask a classmate to restate what they heard, with “independent” and “dependent.”"
+    }
+   ],
+   "dont": "Point to the variables yourself while students watch.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask students to identify where the independent and dependent variables are represented in the table, graph, and equation.",
+   "rehearse": true,
+   "criteria": [
+    "Had the table, equations and graphs up side by side",
+    "Got every pair saying the frame before anyone pointed",
+    "Let students point to the variables, not you"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "16.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "A student fills only the first blank, “\\(r\\) is the dependent variable,” and the next student starts on the graphs.",
+   "means": "Discussion Supports (MLR 8) has slipped. The because is the comparison: \\(r\\) depends on \\(t\\). Without it the frame is a label.",
+   "say": "Because? What does \\(r\\) depend on?",
+   "dont": "Finish the because yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "This will help students make comparisons of the relationship between the variables and how they are represented.",
+   "rehearse": true,
+   "criteria": [
+    "Stopped before the next student",
+    "Asked for the because, from the same student or a classmate",
+    "Didn’t finish the because yourself"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "16.2",
+   "kind": "language",
+   "routine": "MLR8: Discussion Supports",
+   "see": "A student points from one graph to the other: “Same graph, just flipped.”",
+   "means": "They see the coordinates reversed. The words for why, which variable is independent in each, aren’t there yet.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me. Which paint is across the bottom here?",
+     "move": "They point to the horizontal axis of each graph, then to its equation, and say or write the frame for one graph. They can work it out first in any language they share with a partner.",
+     "nonverbal": "Put a finger on the horizontal axis of each graph, then on the same letter on the right side of its equation."
+    },
+    "developing": {
+     "say": "On each graph, what do you use to find what?",
+     "move": "With “In ___, ___ is the independent variable because we use it to find ___,” they tell a partner about each graph. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "How are the two graphs alike? How are they different?",
+     "move": "They compare the graphs and equations in their own words, hear a partner’s version, and make theirs clearer once. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: which variable is independent on each graph",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "16.1",
+   "type": "error",
+   "says": "“The 5-pound jug. Bigger is always a better deal.”",
+   "why": "They assume larger amounts cost less per pound.",
+   "shows": "They are comparing value. A precise unit price is the next step.",
+   "from": "im",
+   "evidence": "Students may choose the 5 pound jug because they assume that larger quantities are a better deal."
+  },
+  {
+   "activityId": "16.1",
+   "type": "almost",
+   "says": "“13.05 ÷ 1.5 = 8.70, so $8.70 a pound.”",
+   "why": "They divided the price of all three jars by the weight of one.",
+   "shows": "They know unit price is price divided by pounds.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.1",
+   "type": "build",
+   "says": "“$3.07 a pound for the jug, $2.90 for the jars.”",
+   "why": "They found the unit price of each.",
+   "shows": "The unit rate the warm-up brings back, used again in 16.2’s equations.",
+   "from": "im",
+   "evidence": "Unit costs are $3.07 per pound for the large jug and $2.90 per pound for the smaller jars."
+  },
+  {
+   "activityId": "16.1",
+   "type": "build",
+   "says": "“The jars cost less per pound, but I’d take the jug. It’s easier to store.”",
+   "why": "IM asks which they would choose, not which is cheaper.",
+   "shows": "They can use the math and still reason about the context.",
+   "from": "im",
+   "evidence": "students might reason that a 5-gallon container is easier to store"
+  },
+  {
+   "activityId": "16.2",
+   "type": "error",
+   "says": "6 cups of red, 7 cups of yellow: “add 1, like 2 and 3.”",
+   "why": "They kept the difference between the columns, not the ratio.",
+   "shows": "They see a pattern in the first row. Groups of 2 and 3 are next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.2",
+   "type": "error",
+   "says": "“10 red and 10 yellow” for 20 cups in all.",
+   "why": "They split the total in half.",
+   "shows": "They know red and yellow add to the total. The 2 to 3 split is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.2",
+   "type": "build",
+   "says": "“6 red is 3 groups of 2, so 9 yellow and 15 cups in all.”",
+   "why": "They scale the first row, 2, 3 and 5, by the same number.",
+   "shows": "The equivalent ratios the table is built on.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.2",
+   "type": "error",
+   "says": "“\\(r\\) is independent. It comes first in Lin’s equation.”",
+   "why": "They read the order of the letters.",
+   "shows": "They know the terms belong to the letters. What depends on what is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.2",
+   "type": "error",
+   "says": "\\(r = \\frac{3}{2}y\\) for question 3.",
+   "why": "They wrote 3 yellow over 2 red in the order they read them.",
+   "shows": "They know a fraction multiplies the independent variable. Which way up is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.2",
+   "type": "build",
+   "says": "\\(y = \\frac{3}{2}r\\) and \\(r = \\frac{2}{3}y\\).",
+   "why": "They found what to multiply each column by to get the other.",
+   "shows": "The two equations, the lesson’s testable object.",
+   "from": "im",
+   "evidence": "3. \\(r = \\frac{2}{3}y\\)"
+  },
+  {
+   "activityId": "16.2",
+   "type": "stretch",
+   "says": "“\\(\\frac{3}{2}\\) and \\(\\frac{2}{3}\\) are flipped. They’re the two unit rates.”",
+   "why": "They compared the numbers that multiply the independent variable.",
+   "shows": "The reciprocals IM’s synthesis asks about.",
+   "from": "im",
+   "evidence": "They are reciprocals, they represent the two unit rates for the situation."
+  },
+  {
+   "activityId": "16.2",
+   "type": "almost",
+   "says": "Both graphs drawn with the same points: (2, 3), (6, 9), (8, 12).",
+   "why": "They plotted red, then yellow, without reading the axis labels.",
+   "shows": "They can plot the table’s pairs. Matching the axes is the last step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.2",
+   "type": "stretch",
+   "says": "“\\(y = \\frac35 t\\) works too.”",
+   "why": "They related yellow to the total, as Lin did with red.",
+   "shows": "Any two of the three quantities can be related by an equation.",
+   "from": "im",
+   "evidence": "we can write equations to describe the relationship between the amount of yellow paint and the total number of cups"
+  },
+  {
+   "activityId": "16.2",
+   "type": "language",
+   "says": "“Same graph, just flipped.”",
+   "why": "The idea is ahead of the words.",
+   "shows": "They see the coordinates reversed between the two graphs.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Students fill a table for orange paint, 3 parts yellow for every 2 parts red. Then they write two equations: one with yellow as the independent variable, one with red.",
+  "question": "What will most students write for the equation with \\(y\\) as the independent variable?",
+  "countQuestion": "How many students will write \\(r = \\frac{2}{3}y\\), with the fraction the right way up?",
+  "countUnit": "students will write it the right way up.",
+  "tell": "If few do, the ratio’s numbers went into the equation in the order they were read. Testing a row of the table catches it: the third moment you’ll rehearse.",
+  "activityIds": [
+   "16.1",
+   "16.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "independent variable",
+   "dependent variable",
+   "depends on",
+   "equation"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "When the class points to each variable, they point to the axis on one graph and its letter in the equation. They say or write the frame. They can work it out first in any language they share with a partner.",
+    "frame": "In ___, ___ is the independent variable. ___ is the dependent variable.",
+    "does": "They can point to a row of the table and say its numbers, like 6 red and 9 yellow.",
+    "reaching": "Naming which letter is independent in each equation, and showing it on the graph.",
+    "stretch": "___ is the dependent variable because it depends on ___."
+   },
+   "developing": {
+    "entry": "They tell a partner which variable is independent in each equation and why, then point to it on its graph. They can work it out first in any language they share with a partner.",
+    "frame": "In ___, ___ is the independent variable because we use it to find ___.",
+    "does": "They can tell a partner, in short phrases, how they filled one row.",
+    "reaching": "Saying why for both equations with the frame, then comparing the two graphs.",
+    "stretch": "The numbers that multiply the independent variable are ___ and ___, so they are ___."
+   },
+   "expanding": {
+    "entry": "They compare the two equations and graphs aloud: what each finds from what, and how the graphs differ. They can work it out first in any language they share with a partner.",
+    "frame": "Whereas one equation uses ___ to find ___, the other uses ___ to find ___, so the graphs ___.",
+    "does": "They can explain how they filled the whole table in their own words.",
+    "reaching": "Comparing the two equations and graphs, using “independent variable” and “dependent variable.”",
+    "stretch": "In general, switching the independent and dependent variables switches the ___ and changes the number we multiply by to ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "16.1",
+   "note": "Keep it to IM’s 5 minutes: one unit price for each, one other reason, then move on."
+  },
+  {
+   "activityId": "16.2",
+   "note": "If time runs short, plot four or five rows on each graph, not all eight. Never cut the two equations or matching each graph to one."
+  }
+ ],
+ "neverCut": [
+  "IM’s explanation of independent and dependent variable",
+  "Both equations, questions 3 and 4",
+  "Matching each graph to an equation",
+  "Saying which variable is independent, out loud"
+ ],
+ "inClass": {
+  "launch": "“Keep 3 yellow for every 2 red in every row.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m6",
+   "m8",
+   "m10"
+  ],
+  "sequence": [
+   "A student who wrote \\(y = \\frac{3}{2}r\\) and can say why \\(r\\) is independent",
+   "A student who wrote \\(r = \\frac{2}{3}y\\)",
+   "A student who can point to the switched axes on the two graphs"
+  ]
+ },
+ "beforeClass": [
+  "For the launch: write IM’s example on the board: Lin is 3 years older than her neighbor, \\(n = L - 3\\).",
+  "Copy the two blank graphs: red counts by 4, yellow by 3, both to 48.",
+  "For Discussion Supports: post IM’s frame for Lin’s equation, \\(r = \\frac25 t\\).",
+  "Know the answers: totals 5, 15, 20, 30, 35, 40, 50, 70; \\(r = \\frac{2}{3}y\\) and \\(y = \\frac{3}{2}r\\)."
+ ]
+}
