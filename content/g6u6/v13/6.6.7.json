@@ -1,0 +1,240 @@
+{
+  "code": "6.6.7",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "State explicitly what the chosen variable represents when creating an equation.",
+    "Use equations to solve problems involving percentages and explain (orally) the solution method.",
+    "Write equations of the form $px=q$ or equivalent to represent situations where the amount that corresponds to 100% is unknown."
+  ],
+  "clo": {
+    "content": "Students will write equations like \\(\\frac{60}{100}x = 87\\) for percent problems where the whole is unknown, and solve them by dividing both sides.",
+    "language": "Students will explain, out loud, how an equation solves a percent problem, saying what the variable represents, using “percent,” “equation,” “variable” and “whole.”"
+  },
+  "frames": [
+    "If ___ represents the whole, then ___ percent of ___ is ___, so my equation is ___.",
+    "To solve it, I divide both sides by ___ because ___."
+  ],
+  "lessonSynthesis": [
+    "Students have been solving equations with fraction coefficients in the past few lessons so these percent problems are an application of their prior work. Consider asking some of the following questions to guide the discussion and help students recognize this connection:",
+    "“How are the equations we wrote today related to the equations we have previously written with fractions? How do solution strategies compare?”",
+    "“Can equations be used to solve other types of problems with percents? For example, where we know the part and the whole but not what percent the part is of the whole?” (Yes. For example, the equation \\(20p=5\\) and its solution \\(p=\\frac14\\) or \\(\\frac{25}{100}\\) tells us that 5 is 25% of 20.)",
+    "“Describe a situation where you know what percent a number is of another, but you don't know that second number. Explain to a partner how you would find the second number.”"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. \\(54 = \\frac{60}{100}x\\) (or equivalent)",
+        "2. $90, divide both sides of the equation by \\(\\frac{60}{100} = \\frac{3}{5}\\) to get \\(x = 54 \\boldcdot \\frac{5}{3} = 90\\)"
+      ],
+      "strongSentence": "My equation is \\(54 = \\frac{60}{100}x\\), where \\(x\\) represents the fundraising goal in dollars. To solve it, I divide both sides by \\(\\frac{60}{100}\\) because 54 is only part of the goal. So the goal is $90.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 36,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "7.1": {
+      "stamp": "When we know a part and its percent, we can find the whole: 4 ounces is 25% of Bottle B, so Bottle B holds 16 ounces. Then 150% of it is 24 ounces, and 12 ounces is 75%.",
+      "exemplar": {
+        "imResponse": [
+          "1. 16 ounces",
+          "2. 24 ounces",
+          "3. 75%"
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "If ___ represents the whole, then ___ percent of ___ is ___, so my equation is ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Bottle B: 4 ounces is 25%, a quarter, so Bottle B holds 4 × 4 = 16 ounces.",
+        "Bottle C: 150% is 100% and 50%, so 16 + 8 = 24 ounces.",
+        "Bottle D: 12 is three 4s, and each 4 is 25%, so 75%.",
+        "Double number line: 0, 25%, 50%, 75%, 100%, 150% above 0, 4, 8, 12, 16, 24 ounces."
+      ],
+      "pairs": [
+        {
+          "error": "Taking 25% of 4: Bottle B holds 1 ounce.",
+          "bpq": "Does Bottle B hold more water than Bottle A, or less?"
+        },
+        {
+          "error": "Finding 150% of Bottle A, 6 ounces, instead of 150% of Bottle B.",
+          "bpq": "150% of which bottle? How much is in it?"
+        }
+      ],
+      "reads": {
+        "r1": "Three bottles are compared with Bottle B. We find how much water is in some bottles, and a percentage for one.",
+        "r2": "Bottle A has 4 ounces, 25% of Bottle B. Bottle C has 150% of Bottle B. Bottle D has 12 ounces.",
+        "r3": "Find Bottle B first: 4 ounces is a quarter of it. Then use Bottle B for Bottles C and D."
+      },
+      "monitor": {
+        "directionsCfs": "Solve each problem in your head and signal when you have an answer and a strategy: “First, I ___ because ___.”",
+        "grouping": "Whole class: one problem at a time, 30 seconds of quiet think time each, then a whole-class discussion (IM).",
+        "strategies": "Who treats 4 ounces as a quarter of Bottle B. Who takes 25% of 4. Who uses a double number line. Record each strategy and write an equation beside it (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you find the water in Bottle B?",
+          "150% of which bottle? How do you know?",
+          "How many 4s make 12? What percent is each 4?"
+        ],
+        "stamps": [
+          "4 ounces is 25% of Bottle B, so Bottle B holds 16 ounces: \\(\\frac{25}{100} \\boldcdot 16 = 4\\).",
+          "150% of 16 ounces is 24 ounces, and 12 ounces is 75% of 16 ounces."
+        ]
+      },
+      "responses": [
+        "Ask: “Does Bottle B hold more water than Bottle A, or less?” If they stall: “If 4 ounces is a quarter of Bottle B, how many quarters fill it?” Let the student find 16 ounces.",
+        "Ask: “150% of which bottle? How much is in it?” Then: “What is 100% of Bottle B? And 50%?” Let the student put them together."
+      ]
+    },
+    "7.2": {
+      "stamp": "Any “percent of this is that” problem can be written as an equation. 60% of \\(x\\) is 87 is \\(\\frac{60}{100}x = 87\\). We divide both sides by \\(\\frac{60}{100}\\) to find the whole: \\(x = 145\\).",
+      "exemplar": {
+        "imResponse": [
+          "1. a. No, 60% of 400 equals \\(\\frac{60}{100} \\boldcdot 400\\) or 240",
+          "b. No, 60% of 200 equals \\(\\frac{60}{100} \\boldcdot 200\\) or 120",
+          "c. No, 60% of 120 equals \\(\\frac{60}{100} \\boldcdot 120\\) or 72",
+          "2. \\(\\frac{60}{100}x = 87\\), \\(x = \\frac{87}{\\frac{60}{100}}\\), \\(x = 145\\)",
+          "3. \\(\\frac{60}{100}c = 43.2\\), \\(c = 72\\)",
+          "\\(\\frac{38}{100}e = 190\\), \\(e = 500\\)"
+        ],
+        "strongSentence": "If \\(x\\) represents the whole, then 60 percent of \\(x\\) is 87, so my equation is \\(\\frac{60}{100}x = 87\\). To solve it, I divide both sides by \\(\\frac{60}{100}\\) because 87 is only part of the whole. So \\(x\\) is 145. In the same way, \\(c\\) is 72 and \\(e\\) is 500.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 51,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "First question: \\(\\frac{60}{100} \\boldcdot 400 = 240\\), \\(\\frac{60}{100} \\boldcdot 200 = 120\\), \\(\\frac{60}{100} \\boldcdot 120 = 72\\). None is 87.",
+        "Second question: write \\(\\frac{60}{100}x = 87\\), then divide both sides by \\(\\frac{60}{100}\\), so \\(x = 145\\).",
+        "Tape diagram or double number line: 60% is 87, so 10% is 14.5 and 100% is 145.",
+        "Last question the same way: \\(\\frac{60}{100}c = 43.2\\), so \\(c = 72\\); \\(\\frac{38}{100}e = 190\\), so \\(e = 500\\)."
+      ],
+      "pairs": [
+        {
+          "error": "Finding 60% of 87, \\(0.6 \\boldcdot 87 = 52.2\\), instead of the whole (IM).",
+          "bpq": "Which number is 100% here: 87 or \\(x\\)?"
+        },
+        {
+          "error": "Writing \\(\\frac{60}{100}x = 87\\), then multiplying 87 by \\(\\frac{60}{100}\\) instead of dividing.",
+          "bpq": "Should \\(x\\) be more than 87 or less? Does your answer fit?"
+        },
+        {
+          "error": "Guessing and checking for \\(x\\), with no equation.",
+          "bpq": "What did you do to 400, 200 and 120 each time?"
+        },
+        {
+          "error": "Language: “They did it backwards,” with no part or whole named.",
+          "bpq": "Which number is the whole? Which is the part?"
+        }
+      ],
+      "reads": {
+        "r1": "Check whether a percent of a number equals another number. Then write and solve equations to find an unknown number.",
+        "r2": "60% and 87, with 400, 200 and 120 to check. Then \\(x\\), and \\(c\\) and \\(e\\), with 43.2, 38% and 190.",
+        "r3": "Find 60% of each number by multiplying by \\(\\frac{60}{100}\\). Then do the same with \\(x\\) in place of the number."
+      },
+      "monitor": {
+        "directionsCfs": "Say what your variable represents, write the equation, and say how you solve it: “If ___ represents the whole, then ___ percent of ___ is ___, so my equation is ___.”",
+        "grouping": "Pairs: 5–10 minutes of quiet work, then partners share, then a whole-class discussion (IM).",
+        "strategies": "Who multiplies by \\(\\frac{60}{100}\\) in the first question, then puts \\(x\\) in place of the number. Who guesses and checks. Who multiplies 87 by 0.6. Who draws a tape diagram or double number line, to show beside the equations (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Show us your tape. Where is 43.2 on it?",
+          "Is 25.92 the value of \\(c\\)? Write a correct statement.",
+          "How is the equation for \\(x\\) like your checks of 400, 200 and 120?",
+          "What do the three equations have in common?"
+        ],
+        "stamps": [
+          "60% of \\(c\\) is 43.2, so 43.2 is the part: \\(\\frac{60}{100}c = 43.2\\), and \\(c = 72\\), not 25.92.",
+          "Any percent of an unknown whole is an equation like \\(px = q\\): we divide both sides by \\(p\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “Which number is 100% here: 87 or \\(x\\)?” If they stall: “Sketch a tape for all of \\(x\\). Where does 87 go?” Let the student place 87 as the 60% and rethink.",
+        "Ask: “Should \\(x\\) be more than 87 or less? Does your answer fit?” Then: “What undoes multiplying by \\(\\frac{60}{100}\\)?” Let the student divide both sides.",
+        "Ask: “What did you do to 400, 200 and 120 each time?” Then: “Do the same to \\(x\\). What should it equal?” Let the student write the equation.",
+        "Ask: “Which number is the whole? Which is the part?” If they stall, point to 43.2 on a tape: “Is it all of \\(c\\), or part?” Have the student say what the statement should do."
+      ]
+    },
+    "7.3": {
+      "stamp": "When we choose a letter, we say what it represents. If \\(a\\) is Puppy A’s adult weight in pounds, \\(8 = \\frac{1}{4}a\\), so \\(a = 32\\). Puppy B’s adult weight is \\(\\frac{32}{3}\\), about 10.7 pounds.",
+      "exemplar": {
+        "imResponse": [
+          "1. 32 pounds",
+          "2. \\(\\frac{32}{3}\\) pounds",
+          "3. Answers vary. Sample responses: Divide both sides of \\(8 = \\frac{1}{4}x\\) by \\(\\frac{1}{4}\\) to get \\(32 = x\\). Divide both sides of \\(8 = \\frac{3}{4}x\\) by \\(\\frac{3}{4}\\) to get \\(y = \\frac{32}{3}\\) or about 10.7 pounds."
+        ],
+        "strongSentence": "My equation is \\(\\frac{75}{100}b = 8\\), where \\(b\\) represents Puppy B’s adult weight in pounds. To solve it, I divide both sides by \\(\\frac{75}{100}\\) because 8 pounds is only part of the adult weight. So \\(b\\) is \\(\\frac{32}{3}\\), about 10.7 pounds.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 41,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Puppy A: 8 is 25%, a quarter, so the adult weight is 4 × 8 = 32 pounds.",
+        "Puppy B: 8 is 75%, three quarters, so a quarter is \\(\\frac{8}{3}\\) and the adult weight is \\(\\frac{32}{3}\\), about 10.7 pounds.",
+        "Equations, letter stated: if \\(a\\) is Puppy A’s adult weight in pounds, \\(8 = \\frac{1}{4}a\\), so \\(a = 32\\). The same way for Puppy B."
+      ],
+      "pairs": [
+        {
+          "error": "Finding 75% of 8: Puppy B will weigh 6 pounds.",
+          "bpq": "Will the adult dog weigh more or less than 8 pounds?"
+        },
+        {
+          "error": "Writing an equation with a letter, but not saying what the letter represents.",
+          "bpq": "What does your letter stand for? Write it next to the equation."
+        }
+      ],
+      "reads": {
+        "r1": "Two puppies, each with a puppy weight and a percent of its adult weight. We find the adult weights and write equations.",
+        "r2": "Both puppies weigh 8 pounds now: 25% of Puppy A’s adult weight, and 75% of Puppy B’s. No letter is given.",
+        "r3": "Use a tape diagram or quarters, or write an equation with a letter for the adult weight and divide both sides."
+      },
+      "monitor": {
+        "directionsCfs": "Write an equation for each puppy and say what your letter represents: “My letter ___ represents ___.”",
+        "grouping": "Same pairs: 5 minutes of quiet work, then partners share, then a whole-class discussion (IM).",
+        "strategies": "Who chooses a letter and says what it represents, and where. Who uses quarters: 8 is a quarter of Puppy A’s weight. Who finds 75% of 8."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you decide where to use a variable?",
+          "What did your letter represent in the story? Which letter did you use, and why?",
+          "Why is it important to state what the letter represents? Where did you say it?"
+        ],
+        "stamps": [
+          "When we choose a letter, we write what it represents, with its unit.",
+          "8 pounds is the part, so the adult weights are more than 8: 32 and \\(\\frac{32}{3}\\) pounds."
+        ]
+      },
+      "responses": [
+        "Ask: “Will the adult dog weigh more or less than 8 pounds?” If they stall: “Is 8 pounds the adult weight, or 75% of it?” Let the student rethink which number is the part.",
+        "Ask: “What does your letter stand for? Write it next to the equation.” If they stall: “Could someone reading your page tell what it is?” Let the student write it with its unit."
+      ]
+    }
+  }
+}

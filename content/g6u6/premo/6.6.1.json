@@ -1,0 +1,403 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 1.3, where students draw their own tape diagrams for \\(18 = 3+x\\) and \\(18 = 3 \\boldcdot y\\) and find each unknown. The cool-down asks students to draw the same two kinds of diagram. 1.2 sets it up by matching equations to diagrams that are already drawn; 1.1 is the warm-up.",
+  "Testable object: the two diagrams for 18. Whether the \\(3 \\boldcdot y\\) diagram shows 3 equal parts of \\(y\\), or a box with 3 beside a box with \\(y\\) (IM’s misconception), is what the crux tests. The cool-down tests it again with 15.",
+  "IM gives three learning goals. The cool-down tests goal 1 (draw tape diagrams for x + p = q and px = q), so the plan’s CLO is built on it. Goal 3 (find the unknown and explain it orally) is what the crux’s talk and synthesis practice.",
+  "IM’s own moments used: the letter-resistance misconception in 1.2 (m1), both 1.3 misconceptions (m3, m4), the diagram-then-equation share order (m5), and Compare and Connect’s prompt “Where do you see multiplication in the diagram?” (m10, m11).",
+  "Premo’s moments, with no IM misconception behind them: \\(4 \\boldcdot 3\\) drawn as 4 and 3 in the warm-up (m7), \\(4 \\boldcdot x=12\\) matched by its numbers in 1.2 (m2), and the student who says “6, 6, 6” (m6). m7’s and m2’s say lines are IM’s own discussion questions. Patterns 0, 2, 5 and 12 are Premo’s. A reviewer should check these.",
+  "IM says “variable” and “solution” are not defined until Lesson 2. Premo’s text says “the letter” and “the unknown,” and uses “value” as IM’s 1.3 task does.",
+  "Math checked: 1.1 \\(5 \\boldcdot 2=10\\), \\(2+5=7\\), \\(4+3=7\\), \\(4 \\boldcdot 3=12\\); 1.2 left diagram \\(x=8\\) (five equations), right diagram \\(x=3\\) (four equations), nine in all; 1.3 \\(x=15\\), \\(y=6\\); cool-down \\(5 \\boldcdot 3=15\\), \\(5+10=15\\); student summary \\(3 \\boldcdot 7=21\\); lesson synthesis \\(23+109=132\\).",
+  "IM’s 1.2 misconception says “before thinking out which equations,” likely “thinking about.” IM’s second goal writes the addition form as p + x = q; the other two write x + p = q. IM’s text is kept.",
+  "1.3 timing: IM gives 15 minutes, 5 of them quiet work, then a discussion, and no minutes for Compare and Connect. The cut note says where the time comes from.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "1.3",
+ "cruxWhy": "1.3 is where students first draw their own tape diagrams for equations and use them to find an unknown. The cool-down asks for exactly this. IM’s language support for 1.3, Compare and Connect (MLR 7), sits in its closing discussion.",
+ "object": {
+  "name": "the two diagrams for 18",
+  "what": "Each student’s tape diagrams for \\(18 = 3+x\\) and \\(18 = 3 \\boldcdot y\\). The second tests the lesson: does it show 3 equal parts, each \\(y\\), with a total of 18?"
+ },
+ "goal": "Students draw a tape diagram for an addition or a multiplication equation and use it to find the unknown. They say how the parts and the total match the equation.",
+ "rigorCheck": "Does every student still draw both diagrams for 18 themselves, and hear where the multiplication shows in the diagram?",
+ "watchFor": {
+  "1.1": "A student draws \\(4 \\boldcdot 3\\) as two parts, 4 and 3.",
+  "1.2": "A pair puts \\(4 \\boldcdot x=12\\) with the left diagram because it has a 4.",
+  "1.3": "For \\(18 = 3 \\boldcdot y\\), a box with 3 beside a box with \\(y\\)."
+ },
+ "moments": [
+  {
+   "id": "m7",
+   "activityId": "1.1",
+   "kind": "student-thinking",
+   "see": "For \\(4 \\boldcdot 3=12\\), a student draws two parts labeled 4 and 3, like their diagram for \\(4+3=7\\).",
+   "means": "They read the numbers, not the operation. \\(4 \\boldcdot 3\\) is 4 equal groups of 3, like the five 2s in the first diagram.",
+   "say": "Where do you see the 5 in the first diagram?",
+   "dont": "Redraw it as four 3s for them.",
+   "from": "premo",
+   "sayFrom": "im"
+  },
+  {
+   "id": "m1",
+   "activityId": "1.2",
+   "kind": "im-misconception",
+   "see": "A student stares at the \\(x\\): “I can’t match these. I don’t know what \\(x\\) is.”",
+   "means": "A letter standing in for a number is new to many students. IM says to tell them so; working out the number first is fine.",
+   "say": "\\(x\\) stands for a number. What could it be?",
+   "dont": "Tell them \\(x\\) is 8.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If students resist engaging, explain that the \\(x\\) is just standing in for a number.",
+   "rehearse": true,
+   "criteria": [
+    "Said the letter stands for a number",
+    "Let them work out the number if they wanted to",
+    "Didn’t tell them what \\(x\\) is"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "1.2",
+   "kind": "student-thinking",
+   "see": "A pair puts \\(4 \\boldcdot x=12\\) with the left diagram: “It has a 4 and a 12.”",
+   "means": "They match by the numbers they see. The left diagram adds 4 and \\(x\\); the right one has 4 equal parts, each \\(x\\).",
+   "say": "How can you tell if a diagram represents addition or multiplication?",
+   "dont": "Point to the right diagram for them.",
+   "from": "premo",
+   "sayFrom": "im",
+   "rehearse": true,
+   "criteria": [
+    "Asked about the operation, not the numbers",
+    "Sent them back to the diagram’s parts",
+    "Didn’t point to the right diagram for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "1.3",
+   "kind": "im-misconception",
+   "see": "For \\(18 = 3 \\boldcdot y\\), a student draws a box with 3 beside a box with \\(y\\), and writes 15.",
+   "means": "They drew it like \\(18=3+x\\). \\(3 \\boldcdot y\\) means 3 equal groups, each of size \\(y\\).",
+   "say": "What does \\(3 \\boldcdot y\\) mean? How could you show 3 equal groups?",
+   "dont": "Draw the three \\(y\\) boxes for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students might draw a box with 3 for the equation \\(18 = 3 \\boldcdot y\\). Ask students about the meaning of multiplication and specifically what \\(3 \\boldcdot y\\) means.",
+   "rehearse": true,
+   "criteria": [
+    "Asked what \\(3 \\boldcdot y\\) means",
+    "Asked them to show equal groups",
+    "Didn’t draw the boxes for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "1.3",
+   "kind": "im-misconception",
+   "see": "A student draws boxes of 3 until they reach 18, then counts six boxes.",
+   "means": "Possible, and they found 6. IM says 3 equal groups of size \\(y\\) is simpler to show.",
+   "say": "That works. Can you show it with 3 parts instead?",
+   "dont": "Mark it wrong.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students might think they need to show an unknown number (\\(y\\)) of equal groups of 3. While this is possible, showing 3 equal groups with unknown size \\(y\\) is simpler to represent."
+  },
+  {
+   "id": "m6",
+   "activityId": "1.3",
+   "kind": "language",
+   "routine": "MLR7: Compare and Connect",
+   "see": "A student taps the three \\(y\\) boxes on their diagram: “It’s 6, 6, 6.”",
+   "means": "The value is right. The words for why aren’t there yet: 3 equal parts, each \\(y\\), with a total of 18.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me. How many equal parts? What is the total?",
+     "move": "They point to each part and to the brace, and say or write it with their level’s frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "Tap each equal part, trace the brace to the 18, then hold up fingers for the number of parts."
+    },
+    "developing": {
+     "say": "How many equal parts? What is the total? Use the frame.",
+     "move": "With “My tape diagram has ___ parts labeled ___, and the total is ___,” they tell a partner, then label their diagram. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "How many equal parts? Why does that make 6?",
+     "move": "They explain in their own words how the parts and total match the equation, hear a classmate’s version, and make theirs clearer once. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level about the parts and the total",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "1.3",
+   "kind": "which-work-first",
+   "see": "On desks: diagrams with three \\(y\\) boxes, and “3 times 6 is 18” with no diagram.",
+   "means": "IM asks for at least one student who reasoned with the diagram and one who used the equation. Then the class connects them.",
+   "say": "Start us off. How did your diagram show you the value?",
+   "dont": "Show only the neatest diagram.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Include at least one student who reasoned with the diagram and one who reasoned with the equation."
+  },
+  {
+   "id": "m10",
+   "activityId": "1.3",
+   "kind": "run-routine",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Quiet work is over. Students have both diagrams for 18 and a value for \\(x\\) and \\(y\\).",
+   "means": "Compare and Connect puts a student who used the diagram beside one who used the equation. IM says to point students to where each operation shows.",
+   "say": "Show us your diagram for \\(18 = 3 \\boldcdot y\\).",
+   "runSheet": [
+    {
+     "step": "A student who reasoned with the diagram shows both diagrams for 18."
+    },
+    {
+     "step": "A student who reasoned with the equation shows how they found \\(x\\) and \\(y\\)."
+    },
+    {
+     "step": "Ask: “Where do you see multiplication in the diagram?”"
+    },
+    {
+     "step": "Ask where the 3, the unknown and the 18 are in both students’ work."
+    },
+    {
+     "step": "Throughout, repeat and record students’ words for parts, equal parts and total."
+    }
+   ],
+   "dont": "Show the diagrams yourself and explain them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Use this routine when students present their equations and tape diagrams.",
+   "rehearse": true,
+   "criteria": [
+    "Showed one student who used the diagram and one who used the equation",
+    "Asked where the multiplication shows in the diagram",
+    "Let students say the connections"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "1.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Two students show their work. The class says “Both got 6,” and the discussion stops.",
+   "means": "Matching answers isn’t comparing. The 3 is the number of equal parts in the diagram and the number multiplied in the equation.",
+   "say": "Where do you see multiplication in the diagram?",
+   "dont": "Accept the matching answer as the comparison.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "Draw students’ attention to how the mathematical operations (addition, subtraction, multiplication, division) are represented in each relationship.",
+   "rehearse": true,
+   "criteria": [
+    "Moved them past the matching answer",
+    "Asked where the multiplication shows",
+    "Didn’t accept “both got 6” as the comparison"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "1.1",
+   "type": "error",
+   "says": "\\(4 \\boldcdot 3\\) drawn as two parts, 4 and 3, with a total of 12.",
+   "why": "They draw the numbers they see, as for addition.",
+   "shows": "They can build a diagram from numbers. Equal groups is the next step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "1.1",
+   "type": "build",
+   "says": "Four 3s for \\(4 \\boldcdot 3\\), or three 4s, with 12 under the brace.",
+   "why": "They draw multiplication as equal groups.",
+   "shows": "The idea 1.3 needs: times means equal parts.",
+   "from": "im",
+   "evidence": "Some may represent \\(4\\boldcdot 3\\) as 4 groups of size 3, while some may represent as 3 groups of size 4."
+  },
+  {
+   "activityId": "1.2",
+   "type": "error",
+   "says": "“\\(4 \\boldcdot x=12\\) goes with the left diagram. It has a 4 and a 12.”",
+   "why": "They match by the numbers, not by the operation.",
+   "shows": "They read the diagram’s labels and total. The operation is the next thing to read.",
+   "from": "premo"
+  },
+  {
+   "activityId": "1.2",
+   "type": "build",
+   "says": "“\\(x\\) is 8 in the first one and 3 in the second.”",
+   "why": "They make the diagram make sense before matching.",
+   "shows": "They read each diagram as numbers that fit together.",
+   "from": "im",
+   "evidence": "Students may prefer to figure out the value that \\(x\\) must take to make each diagram make sense (8 in the first diagram and 3 in the second diagram)"
+  },
+  {
+   "activityId": "1.2",
+   "type": "build",
+   "says": "“\\(4+x=12\\) and \\(12=4+x\\) are the same, just flipped.”",
+   "why": "They see that the order around the equal sign doesn’t matter.",
+   "shows": "They treat the equal sign as “same value,” not “the answer comes next.”",
+   "from": "im",
+   "evidence": "It does not matter how expressions are arranged around an equal sign."
+  },
+  {
+   "activityId": "1.2",
+   "type": "almost",
+   "says": "\\(12-x=4\\) left unmatched: “Neither diagram has a minus.”",
+   "why": "They look for the operation sign in the picture.",
+   "shows": "They match the addition equations. Subtraction reads the same parts the other way.",
+   "from": "premo"
+  },
+  {
+   "activityId": "1.2",
+   "type": "language",
+   "says": "“This one’s the plus one and that one’s the times one.”",
+   "why": "The idea comes in everyday words first.",
+   "shows": "They tell an addition diagram from a multiplication one. IM says informal words are fine.",
+   "from": "im",
+   "evidence": "Students are likely to express these ideas using informal language, and that is okay."
+  },
+  {
+   "activityId": "1.3",
+   "type": "error",
+   "says": "For \\(18 = 3 \\boldcdot y\\): a box with 3 beside a box with \\(y\\), and \\(y\\) is 15.",
+   "why": "They draw multiplication like the addition diagram just before it.",
+   "shows": "Their diagram for the addition equation is right. Equal groups is the step to add.",
+   "from": "im",
+   "evidence": "Students might draw a box with 3 for the equation \\(18 = 3 \\boldcdot y\\)."
+  },
+  {
+   "activityId": "1.3",
+   "type": "almost",
+   "says": "Boxes of 3 until the total is 18: six boxes, so 6.",
+   "why": "They read \\(3 \\boldcdot y\\) as groups of 3.",
+   "shows": "The right value. Showing 3 equal parts of \\(y\\) is simpler.",
+   "from": "im",
+   "evidence": "Students might think they need to show an unknown number (\\(y\\)) of equal groups of 3."
+  },
+  {
+   "activityId": "1.3",
+   "type": "build",
+   "says": "Three equal parts, each \\(y\\), with 18 under the brace: “Each part is 6.”",
+   "why": "They draw the multiplication as equal parts and split the total.",
+   "shows": "The lesson’s idea, drawn.",
+   "from": "im",
+   "evidence": "For \\(18=3 \\boldcdot y\\), the value is 6."
+  },
+  {
+   "activityId": "1.3",
+   "type": "build",
+   "says": "“3 plus what is 18? 15. 3 times what is 18? 6.”",
+   "why": "They reason with the equation, not the diagram.",
+   "shows": "A second way IM wants shared beside the diagram.",
+   "from": "im",
+   "evidence": "Include at least one student who reasoned with the diagram and one who reasoned with the equation."
+  },
+  {
+   "activityId": "1.3",
+   "type": "stretch",
+   "says": "“So \\(y=18 \\div 3\\) is another equation for the same diagram.”",
+   "why": "They carry 1.2’s matching into their own diagram.",
+   "shows": "One diagram, many equations: division undoes the multiplication.",
+   "from": "im",
+   "evidence": "A multiplicative relationship can be expressed using division."
+  },
+  {
+   "activityId": "1.3",
+   "type": "language",
+   "says": "Taps the three \\(y\\) boxes: “It’s 6, 6, 6.”",
+   "why": "The idea is ahead of the words.",
+   "shows": "They see 3 equal parts making 18.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "After matching equations to drawn diagrams, students draw their own: one for \\(18 = 3+x\\) and one for \\(18 = 3 \\boldcdot y\\). Then they find each unknown. Nobody shows them how.",
+  "question": "How will most students draw the diagram for \\(18 = 3 \\boldcdot y\\)?",
+  "countQuestion": "How many students will draw 3 equal parts, each labeled \\(y\\)?",
+  "countUnit": "students will draw 3 equal parts labeled \\(y\\).",
+  "tell": "If few do, multiplication is being drawn like addition: a box with 3 beside a box with the letter. That is the third moment you’ll rehearse.",
+  "activityIds": [
+   "1.2",
+   "1.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR7: Compare and Connect",
+  "phase": "synthesis",
+  "produceToday": [
+   "tape diagram",
+   "equal parts",
+   "total",
+   "value"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "When two students show their work, they point to the equal parts and the total, and say or write how many parts. They can work it out first in any language they share with a partner.",
+    "frame": "The diagram has ___ equal parts, and the total is ___.",
+    "does": "They can point to a part of a diagram and read its label, like 3 or \\(y\\).",
+    "reaching": "Saying how many equal parts there are, and what the total is.",
+    "stretch": "Each part is ___ because ___ equal parts make ___."
+   },
+   "developing": {
+    "entry": "They tell a classmate how the diagram shows the equation: the parts, which ones are equal, and the total. They can work it out first in any language they share with a partner.",
+    "frame": "My tape diagram has ___ parts labeled ___, and the total is ___.",
+    "does": "They can tell a partner, in short phrases, what they drew.",
+    "reaching": "Saying the parts and the total with the frame, then the value.",
+    "stretch": "Times means equal parts, so each part is the total divided by ___."
+   },
+   "expanding": {
+    "entry": "They compare the diagram and the equation aloud: where the multiplication shows in each, and where the total is. They can work it out first in any language they share with a partner.",
+    "frame": "The equation and the tape diagram both show ___, so ___.",
+    "does": "They can explain how they found the value in their own words.",
+    "reaching": "Connecting each number in the equation to a part of the diagram, using “equal parts.”",
+    "stretch": "In general, addition shows as ___, whereas multiplication shows as ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "1.1",
+   "note": "Keep it short: label both lengths, draw the two diagrams, and ask one question about \\(4 \\boldcdot 3\\)."
+  },
+  {
+   "activityId": "1.2",
+   "note": "If short, pairs still match all nine equations. Discuss one addition and one multiplication match only."
+  },
+  {
+   "activityId": "1.3",
+   "note": "IM gives 15 minutes, 5 of them quiet work, and no minutes for Compare and Connect. Take them from 1.1, and leave the extension for early finishers."
+  }
+ ],
+ "neverCut": [
+  "Students drawing both diagrams for 18 themselves",
+  "Quiet work time before anyone shares in 1.3",
+  "Asking where the multiplication shows in the diagram",
+  "Matching equations to the drawn diagrams in 1.2"
+ ],
+ "inClass": {
+  "launch": "“Draw a diagram for each equation. Then find the unknown.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m3",
+   "m6",
+   "m11"
+  ],
+  "sequence": [
+   "A student who reasoned with the diagram: three \\(y\\) boxes, total 18",
+   "A student who reasoned with the equation: 3 times what is 18?"
+  ]
+ },
+ "beforeClass": [
+  "For 1.3: blank tape diagram templates for students who need them (IM’s access support).",
+  "For Compare and Connect: board space to show two students’ work side by side.",
+  "Know the answers: in 1.2, five equations go with the left diagram and four with the right. In 1.3, \\(x\\) is 15 and \\(y\\) is 6."
+ ]
+}
