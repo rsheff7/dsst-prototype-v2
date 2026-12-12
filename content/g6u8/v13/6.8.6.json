@@ -1,0 +1,287 @@
+{
+  "code": "6.8.6",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Compare and contrast (orally) dot plots and histograms in terms of how useful they are for answering different statistical questions.",
+    "Create a histogram to represent a data set.",
+    "Interpret a histogram to answer (in writing) statistical questions about a data set."
+  ],
+  "clo": {
+    "content": "Students will read a histogram of dog weights, compare it with a dot plot, and make one for state populations.",
+    "language": "Students will interpret, in writing, what a histogram shows about a data set: how many values are in a bin, and what it can’t show."
+  },
+  "frames": [
+    "The histogram shows ___ values in the bin from ___ to ___, but not ___.",
+    "A dot plot shows ___, but a histogram shows ___."
+  ],
+  "lessonSynthesis": [
+    "In this lesson, we learn about a different way to represent the distribution of numerical data—using a histogram. This histogram, for instance, represents the distribution for the weights of some dogs.",
+    "--> [image: Histogram from 10 to 35 by 5's. Dog weights in kilograms.] [image: Expand image]",
+    "[image: Histogram from 10 to 35 by 5's. Dog weights in kilograms.]",
+    "“What could the smallest dog weigh? The largest?” (10 kilograms up to almost 40 kilograms)",
+    "“What does the bar between 25 and 30 tell you?” (5 dogs weigh between 25 and just under 30 kilograms)",
+    "“What can you say about the dogs who weigh between 10 and 20 kg?” (There are 16 total dogs in this range including 7 dogs between 10 and 15 kg and 9 between 15 and 20 kg)",
+    "“In general, what information does a histogram allow us to see? How is it different from a dot plot?” (A bigger picture of the distribution is shown in the histogram, but some of the detail is lost when compared to a dot plot. For example, this histogram does not show the weight of any individual dogs.)",
+    "“When might it be more useful to use a histogram than a dot plot?” (When the data is very spread out, when there are not very many data points with the same value, or when an overall idea of the distribution is more important than a detailed view.)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1.",
+        "| rainfall (inches) | frequency",
+        "| 0–2 | 1",
+        "| 2–4 | 5",
+        "| 4–6 | 1",
+        "| 6–8 | 2",
+        "| 8–10 | 3",
+        "[diagram: a histogram of “rainfall in inches,” 0 to 10 by twos, frequency 0 to 5. Bars: 1 for 0–2, 5 for 2–4, 1 for 4–6, 2 for 6–8, 3 for 8–10.]",
+        "2. Answers vary. Sample response: It is difficult to say what typical amount of rainfall is. A typical month could be between 2 and 4 inches, this happens in 5 months. But for another 5 months, the rainfall is more than 6 inches, between 6 and 10 inches."
+      ],
+      "strongSentence": "1. The frequencies are 1, 5, 1, 2 and 3. 2. The histogram shows 5 values in the bin from 2 to 4 inches, but not one typical amount: 5 other months had from 6 to 10 inches.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": true,
+        "words": 38,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "6.1": {
+      "stamp": "We gather and display data to answer statistical questions. A dot plot shows each value, so we can count dogs at one weight and see where most weights are.",
+      "exemplar": {
+        "imResponse": [
+          "1. Answers vary. Sample questions:",
+          "How many dogs weigh exactly 70 pounds?",
+          "How many dogs weigh more 80 pounds but less than 150 pounds?",
+          "How much does the heaviest dog at the dog show weigh?",
+          "How many times as heavy as the lightest dog is the heaviest dog?",
+          "How alike or different are the weights of the dog at the show?",
+          "2. Answers vary. Sample responses:",
+          "About 114 pounds, because the largest percentage of the dots are at 114, and it seems to be about where the center of the data is.",
+          "About 100 pounds, because about half of the dogs are 100 pounds or lighter, and half are heavier than 100 pounds."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "The histogram shows ___ values in the bin from ___ to ___, but not ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Ask about counts or ranges the dot plot shows: how many dogs weigh more than 100 pounds (IM).",
+        "Find a typical weight from the tallest stack: about 114 pounds (IM).",
+        "Find a typical weight where about half the dogs are lighter: about 100 pounds (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Asking a question the dot plot can’t answer, like a dog’s breed.",
+          "bpq": "Where on the dot plot would you find that answer?"
+        },
+        {
+          "error": "Giving the whole spread, lightest to heaviest, as the typical weight.",
+          "bpq": "If you picked one dog, about what would it weigh?"
+        }
+      ],
+      "reads": {
+        "r1": "A dot plot of the weights of 40 dogs at a dog show. We write questions it can answer and name a typical weight.",
+        "r2": "Weights in pounds, labeled every ten, with dots every two pounds from 68 to 162.",
+        "r3": "Ask about counts and ranges of weights. For typical, look where most dots are, or where about half are lighter."
+      },
+      "monitor": {
+        "directionsCfs": "Write two questions the dot plot can answer, and name a typical weight with a reason (IM).",
+        "grouping": "Pairs: 1 minute of quiet work, 2 minutes to share and decide if each question can be answered, then the whole class (IM).",
+        "strategies": "Who asks about counts or ranges of weights. Who asks something the dot plot can’t answer, like breed. Who names typical from the tallest stack, and who from about half lighter (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which questions can the dot plot answer? Do you agree?",
+          "How would you find the answer to one of them?",
+          "What is a typical weight? Why do you think so?",
+          "Do you agree or disagree with that typical weight?"
+        ],
+        "stamps": [
+          "We gather, display and analyze data to answer statistical questions (IM).",
+          "A typical weight can be where most dots are, or where about half the dogs are lighter."
+        ]
+      },
+      "responses": [
+        "Ask: “Where on the dot plot would you find that answer?” If they stall: “What does one dot tell you about a dog?” Let the student change the question.",
+        "Ask: “If you picked one dog, about what would it weigh?” Then: “Where are most of the dots?” Let the student name one weight."
+      ]
+    },
+    "6.2": {
+      "stamp": "A histogram groups values into bins and shows each bin as a bar. A bar’s height is the frequency: how many values are in that bin. It can’t show single values.",
+      "exemplar": {
+        "imResponse": [
+          "1. a. 23 dogs.",
+          "b. Unknown. It could be anywhere between 0 and 6.",
+          "c. 8 dogs.",
+          "d. The exact weight cannot be determined, but it weighs at least 160 pounds but less than 180 pounds.",
+          "e. Answers vary. Sample response: Around 100 pounds. The largest percentage (35%) of the weights fall in the third bar (at least 100 pounds and less than 120 pounds), and it is approximately the middle of the data.",
+          "2. Answers vary. Sample responses:",
+          "They are alike in that they are both built on number lines, show the same total number of data values, and show how the values are spread out. They are different in that the dot plot shows individual data points and the histogram groups the data points together.",
+          "With the dot plot we can see the values of individual points and tell how many there are. With the histogram, we can’t tell how many data points have a specific values; we only know how many points fall into a specific range."
+        ],
+        "strongSentence": "The histogram shows 6 values in the bin from 60 to 80 pounds, but not how many weigh exactly 70. A dot plot shows each dog’s weight, but a histogram shows how many are in each bin, like 23 dogs at least 100 pounds.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 44,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Add the heights of the bars that fit the question: at least 100 pounds is the last four bars (IM).",
+        "Say when the histogram can’t answer: exactly 70 pounds could be anywhere from 0 to 6 dogs (IM).",
+        "Find a typical weight from the tallest bar, 100 up to 120 pounds, near the middle (IM).",
+        "Compare with the dot plot: the dot plot shows each dog; the histogram groups them (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Reading a bar as dogs at one weight: “6 dogs weigh exactly 70.”",
+          "bpq": "Which weights does the first bar hold?"
+        },
+        {
+          "error": "Giving the right edge of the last bar, 180, as the heaviest weight.",
+          "bpq": "Does the last bar include 180?"
+        },
+        {
+          "error": "Comparing only how the graphs look: “bars” and “dots.”",
+          "bpq": "Which graph tells you one dog’s weight? How?"
+        },
+        {
+          "error": "Saying the histogram is the dot plot “with boxes,” with nothing about what a bar holds.",
+          "bpq": "How many dogs are in this bar? Can you see each one?"
+        }
+      ],
+      "reads": {
+        "r1": "Dog weights in pounds: the same 40 dogs as the warm-up, shown with bars.",
+        "r2": "From its left end up to, but not including, its right end. The first bar is 60 up to 80.",
+        "r3": "Read a bar’s height, add bars together, or say the histogram can’t tell us."
+      },
+      "monitor": {
+        "directionsCfs": "Use the bars, or say they can’t tell you. Then compare: “The histogram shows ___ values in the bin from ___ to ___, but not ___.”",
+        "grouping": "Three Reads on the task, 3–4 minutes of quiet work, 2–3 minutes with a partner, then the whole class (IM).",
+        "strategies": "Who says exactly 70 pounds can’t be told, and who writes 6. Who gives the heaviest dog as 180. In partner talk, who says the dot plot shows each dog and the histogram groups them. Scribe their words in two columns."
+      },
+      "synthesis": {
+        "prompts": [
+          "What can the dot plot tell you that the histogram can’t?",
+          "How many dogs weigh exactly 70 pounds? How do you know?",
+          "What does the height of a bar tell you?",
+          "How are the histogram and the dot plot alike?"
+        ],
+        "stamps": [
+          "Data values are grouped into bins and shown as vertical bars (IM).",
+          "The height of a bar is the frequency of the values in that bin (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Which weights does the first bar hold?” If they stall: “Could a dog that weighs 68 pounds be in that bar?” Let the student decide what the bar can say about 70.",
+        "Ask: “Does the last bar include 180?” Then: “What is the least the heaviest dog could weigh?” Let the student give the weight as a range.",
+        "Ask: “Which graph tells you one dog’s weight? How?” Scribe what the pair says. Let them say what each graph shows.",
+        "Ask: “How many dogs are in this bar? Can you see each one?” If they stall: “Point to the dots that are inside this bar.” Let the student say what the bar hides."
+      ]
+    },
+    "6.3": {
+      "stamp": "When a data set has many values, or few values repeat, a dot plot gets crowded. A histogram shows the distribution more clearly, but not which value is which.",
+      "exemplar": {
+        "imResponse": [
+          "1. a. Easy (E). Unless some dots are lying directly on top of one another, there are four states with a population greater than 15 million.",
+          "b. Impossible (I). Since the dots are not labeled, it is impossible to tell which states have a population greater than 15 million.",
+          "c. Impossible (I). Since the dots are so close together below 5 million, it's impossible to count how many there are.",
+          "d. Hard (H). Since so many dots are indistinguishable, it's hard to determine a typical state population.",
+          "e. Hard (H). It appears that there are more dots for populations that are less than 5 million than for those between 5 and 10 million, but we can't be sure because dots might be right on top of each other.",
+          "f. Hard (H). Since the dots overlap a lot, it is difficult to give a good estimate for the center and spread.",
+          "2.",
+          "| population in millions | frequency",
+          "| 0–5 | 29",
+          "| 5–10 | 15",
+          "| 10–15 | 3",
+          "| 15–20 | 2",
+          "| 20–25 | 0",
+          "| 25–30 | 1",
+          "| 30–35 | 0",
+          "| 35–40 | 1",
+          "3. [diagram: a histogram of “population of states in millions,” 0 to 40 by fives, frequency 0 to 30 by twos. Bars: 29 for 0–5, 15 for 5–10, 3 for 10–15, 2 for 15–20, 0 for 20–25, 1 for 25–30, 0 for 30–35, 1 for 35–40.]",
+          "4. Revisiting the questions from the first problem:",
+          "a. Still easy (E).",
+          "b. Still impossible (I), based on the histogram alone.",
+          "c. Now it is easy (E) to tell how many states had a population below 5 million. It was previously impossible (I).",
+          "d. From the histogram, we can estimate that a typical state population has fewer than 10 million, but it is hard (H) to be more precise than that at this point. It was previously hard (H).",
+          "e. Using the histogram it is easy (E) to tell how many states have fewer than 5 million people and how many have between 5 and 10 million (there are more states in the smaller population category). It was previously hard (H).",
+          "f. It is easier (E) to describe the data distribution more precisely because the histogram shows the population sizes in intervals of 5 million people."
+        ],
+        "strongSentence": "The histogram shows 29 values in the bin from 0 to 5 million, but not which states they are. A dot plot shows each state as a dot, but a histogram shows how many states are in each bin.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 39,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Count each bin by going down the list once and tallying (IM’s access support).",
+        "Check the frequencies add to the number of values: 50 states and DC.",
+        "Rate each question by what the display shows: the dots overlap below 5 million (IM).",
+        "Estimate a typical population from where most bars are: fewer than 10 million (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Reading the tallest bar’s height as a population: “typical is 29 million.”",
+          "bpq": "What does the 29 count: states or people?"
+        },
+        {
+          "error": "A frequency column that doesn’t add to the number of values.",
+          "bpq": "How many values should your table hold altogether?"
+        },
+        {
+          "error": "Rating “Which states?” easy with the histogram.",
+          "bpq": "Which bar tells you a state’s name?"
+        }
+      ],
+      "reads": {
+        "r1": "The 2010 census populations of the fifty states and DC, first as a dot plot. We rate questions, then make a histogram.",
+        "r2": "Populations in millions. Six questions to rate E, H or I, twice. Eight bins of 5 million, from 0 to 40.",
+        "r3": "Count each bin and check the total. Draw the bars, then rate the questions again with the histogram."
+      },
+      "monitor": {
+        "directionsCfs": "Complete the table, draw the histogram, and rate each question again: “Histograms are easy (or hard or impossible) to use when ___, because …” (IM).",
+        "grouping": "Groups of 3–4 with straightedges, 10–12 minutes, then the whole class (IM).",
+        "strategies": "In the first 2–3 minutes, who has a way to keep track of counting (IM). Who checks the total. Who reads the tallest bar’s height as a population. Who says which ratings changed and why."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which ratings changed when you used the histogram? Why?",
+          "What are some benefits of histograms?",
+          "When might histograms be preferable to dot plots?",
+          "When might dot plots be preferable to histograms?"
+        ],
+        "stamps": [
+          "With many values that don’t repeat, a histogram shows the distribution better than a dot plot (IM).",
+          "Neither display tells you which states are which."
+        ]
+      },
+      "responses": [
+        "Ask: “What does the 29 count: states or people?” If they stall: “Where does that bar sit on the number line?” Let the student say a typical population.",
+        "Ask: “How many values should your table hold altogether?” Then: “How will you keep track as you count?” Let the student find the missing values.",
+        "Ask: “Which bar tells you a state’s name?” Then: “What does the histogram show instead?” Let the student rate the question again."
+      ]
+    }
+  }
+}

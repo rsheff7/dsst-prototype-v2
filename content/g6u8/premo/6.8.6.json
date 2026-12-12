@@ -1,0 +1,416 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 6.2 (Dog Show, Part 2), not 6.3. 6.2 is where histograms arrive: the same 40 dogs as the warm-up, now in bars, and IM’s synthesis names bins and bar height as frequency. 6.3 uses that to build a histogram and rate which questions each display answers. 6.2 reads as new-representation; 6.3 as new-concept.",
+  "IM’s English-learner support for 6.2 is MLR2 Collect and Display, in the synthesis; 6.3’s is MLR8 Discussion Supports. Collect and Display is also one of the two synthesis routines the plan allows, so the crux language routine, run-routine (m4) and breakdown (m5) follow it.",
+  "Testable object: the alike-and-different chart, the class’s own words scribed as pairs compare the histogram and dot plot. IM says to “Record and display the language students use as they discuss how dot plots and histograms are alike and different.”",
+  "Goal: IM gives three learning goals. The cool-down (Rain in Miami) tests goal 2 (make a histogram from a frequency table) and goal 3 (what is a typical amount). The CLO is built on goal 3, interpret, which is the language goal and the unit progression’s use for Lesson 6. Goal 2 is in the cool-down’s first question and 6.3.",
+  "IM lists no misconceptions in this lesson, so every moment is Premo’s reading. m9 rests on IM’s access support (keeping track of counting the census data). m3 rests on IM’s answer to “exactly 70 pounds”: unknown, anywhere from 0 to 6.",
+  "Math checked: the warm-up dot plot has 40 dots from 68 to 162 pounds; grouped by twenties from 60 they are 6, 11, 14, 5, 3, 1, the 6.2 bars. At least 100 pounds: 14 + 5 + 3 + 1 = 23. From 120 to under 160: 5 + 3 = 8. 14 of 40 is 35%. One dog is at exactly 70 on the dot plot. 21 of the 40 weigh 100 pounds or less; 5 dogs are at 114, the tallest stack.",
+  "6.3: the 51 values sort into 29, 15, 3, 2, 0, 1, 0, 1 for the eight bins (total 51). Four states are over 15 million (Florida, New York, Texas, California). The middle value is 4.34 million (Kentucky). Cool-down: 1, 5, 1, 2, 3 months in the five bins (12 months).",
+  "IM’s lesson synthesis answers “10 kilograms up to almost 40 kilograms” for the smallest and largest dog, but the histogram’s last bar ends at 35, so the largest dog is under 35 kilograms. IM’s text is unchanged; Premo’s cards do not use that answer.",
+  "IM’s student summary describes the 40-dog dot plot with a value “20 kilograms” between 28.4 and 31.5; the histogram’s 30–35 bar needs it to be 30. Not used in Premo’s cards.",
+  "Timing: 6.2 is 10 minutes in IM. Three Reads, the release and the synthesis fit only if Three Reads is short and the five answers are taken quickly. A reviewer should check this."
+ ],
+ "crux": "6.2",
+ "cruxWhy": "6.2 is where students first read a histogram: the warm-up’s 40 dogs, now grouped into bars. They find a bar can’t say how many dogs weigh exactly 70 pounds. IM’s synthesis names bins and bar height as frequency. IM’s language support for 6.2 is Collect and Display, in the synthesis.",
+ "object": {
+  "name": "the alike-and-different chart",
+  "what": "The class’s own words, scribed in two columns as pairs compare the histogram and dot plot. For example: “both have a number line,” “you can’t see each dog.” The synthesis adds “bins” and “frequency” beside them."
+ },
+ "goal": "Students read a histogram to answer statistical questions in writing. A bar’s height is how many values are in its bin, and a histogram can’t show single values.",
+ "rigorCheck": "Does every student still say, in their own words, what one bar holds and what it hides before hearing “bins”?",
+ "watchFor": {
+  "6.1": "A question the dot plot can’t answer, like a dog’s breed.",
+  "6.2": "“6 dogs” for exactly 70 pounds: the first bar read as one weight.",
+  "6.3": "“29 million” as a typical population: a bar’s height read as a population."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "6.1",
+   "kind": "student-thinking",
+   "see": "A student’s first question reads: “What breed is the heaviest dog?”",
+   "means": "It is about the dogs, but the dot plot holds only weights. IM has partners decide if each question can be answered using the dot plot.",
+   "say": "Where on the dot plot would you find that answer?",
+   "dont": "Tell them it isn’t a statistical question.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to what the dot plot shows",
+    "Let them decide if the question can be answered",
+    "Didn’t rewrite the question for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "6.1",
+   "kind": "student-thinking",
+   "see": "A student writes: “A typical dog weighs 68 to 162 pounds.”",
+   "means": "They gave the spread, lightest to heaviest. Typical asks for one weight that many of the dogs are near.",
+   "say": "If you picked one dog, about what would it weigh?",
+   "dont": "Point to the tallest stack for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m3",
+   "activityId": "6.2",
+   "kind": "student-thinking",
+   "see": "For “exactly 70 pounds,” a student writes “6 dogs” and points to the first bar.",
+   "means": "They read the bar as dogs at one weight. The bar holds every dog from 60 up to 80 pounds, so it could be anywhere from 0 to 6.",
+   "say": "Which weights does the first bar hold?",
+   "dont": "Tell them the answer is unknown.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what weights the bar includes",
+    "Let the student decide if the bar can show one weight",
+    "Didn’t give the answer for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "6.2",
+   "kind": "run-routine",
+   "routine": "MLR2: Collect and Display",
+   "see": "Pairs start comparing the histogram and the dot plot. You have a marker and a blank chart with two columns, alike and different.",
+   "means": "Collect and Display (MLR 2) writes students’ own words where all can see them. IM asks you to highlight words about single values and groups of values.",
+   "say": "Talk about alike and different. I’m writing your words.",
+   "runSheet": [
+    {
+     "step": "During partner talk, listen to pairs compare the histogram and the dot plot."
+    },
+    {
+     "step": "Scribe their words as said in two columns: alike, and different."
+    },
+    {
+     "step": "Underline words about single values, groups of values, center and spread."
+    },
+    {
+     "step": "In the synthesis, write “bins” and “frequency” beside their words. Keep the chart up for later lessons."
+    }
+   ],
+   "dont": "Write IM’s three points about histograms before students have talked.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Record and display the language students use as they discuss how dot plots and histograms are alike and different.",
+   "rehearse": true,
+   "criteria": [
+    "Scribed while pairs were talking",
+    "Kept students’ words as said, under alike and different",
+    "Added the terms only beside students’ words"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "6.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "Pairs have talked for two minutes. Your chart says only “bars” and “dots.” Nobody has said what a bar holds.",
+   "means": "Collect and Display has slipped to how the graphs look. IM wants words about single values and groups of values on the chart.",
+   "say": "Which graph tells you one dog’s weight? How?",
+   "dont": "Read out IM’s three points to fill the chart.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Highlight language related to individual specific data values and groups of data values, center, and spread.",
+   "rehearse": true,
+   "criteria": [
+    "Turned pairs to what each graph can tell them",
+    "Scribed the new words as they came",
+    "Didn’t fill the chart with IM’s points"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "6.2",
+   "kind": "language",
+   "routine": "MLR2: Collect and Display",
+   "see": "A student says: “It’s the same dogs. The histogram is like the dot plot, but with boxes.”",
+   "means": "Same data is right. “Boxes” is how it looks; the idea is that a bar holds a group of weights, not one weight.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to the first bar. Which weights are in it?",
+     "move": "They trace the bar’s edges down to the number line and say the two weights. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They cover the matching dots on the dot plot with one hand, then point to the bar."
+    },
+    "developing": {
+     "say": "How many dogs are in this bar? Can you see each one?",
+     "move": "With the supports for their level, they tell a partner what one bar shows and what it hides. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point to a bar, then to the matching dots on the dot plot."
+    },
+    "expanding": {
+     "say": "Say what a bar shows that a dot doesn’t, and what it hides.",
+     "move": "They say a bar shows how many values are in a group, and that single values are lost. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point to a bar’s top, then across to its height on the scale."
+    }
+   },
+   "dont": "Correct “boxes” to “bins” before they say what a bar holds.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what one bar holds",
+    "Matched the way in to the student’s level",
+    "Didn’t swap the terms in for the student’s words"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "6.2",
+   "kind": "student-thinking",
+   "see": "For the heaviest dog, a student writes “180 pounds.”",
+   "means": "They read the right edge of the last bar. That bar holds dogs from 160 up to, but not including, 180 pounds.",
+   "say": "Does the last bar include 180?",
+   "dont": "Tell them the dot plot says 162.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m8",
+   "activityId": "6.3",
+   "kind": "student-thinking",
+   "see": "For a typical state population, a student says: “29 million. That’s the tallest bar.”",
+   "means": "They read the bar’s height as a population. The height counts states, 29 of them; the bar sits over 0 to 5 million.",
+   "say": "What does the 29 count: states or people?",
+   "dont": "Tell them a typical state has under 5 million people.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what the bar’s height counts",
+    "Had the student look where the bar sits on the number line",
+    "Didn’t give a typical population for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "6.3",
+   "kind": "student-thinking",
+   "see": "A student’s frequency column reads 27, 15, 3, 2, 0, 1, 0, 1. It adds to 49.",
+   "means": "Two states were missed in the 0–5 count. Scanning a list of 51 once for each bin loses values.",
+   "say": "How many values should your table hold altogether?",
+   "dont": "Recount the list for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Check to make sure students have developed a way to keep track of counting the 2010 census data."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "6.1",
+   "type": "build",
+   "says": "“About 114 pounds, because the largest percentage of the dots are at 114.”",
+   "why": "They look for where the most dots are.",
+   "shows": "They can name a typical value from a dot plot and say why.",
+   "from": "im",
+   "evidence": "About 114 pounds, because the largest percentage of the dots are at 114"
+  },
+  {
+   "activityId": "6.1",
+   "type": "almost",
+   "says": "“A typical dog weighs 68 to 162 pounds.”",
+   "why": "They give the lightest and heaviest dogs.",
+   "shows": "They read the ends of the data. Typical asks for one weight.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.1",
+   "type": "error",
+   "says": "“What breed is the heaviest dog?”",
+   "why": "They ask about the dogs, not the weights the dot plot holds.",
+   "shows": "They can ask about a group. The data decide which questions it answers.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.1",
+   "type": "stretch",
+   "says": "“About 100 pounds, because about half of the dogs are 100 pounds or lighter.”",
+   "why": "They find where the data split into two halves.",
+   "shows": "An early idea of a middle value, which later lessons call the median.",
+   "from": "im",
+   "evidence": "About 100 pounds, because about half of the dogs are 100 pounds or lighter, and half are heavier than 100 pounds."
+  },
+  {
+   "activityId": "6.2",
+   "type": "build",
+   "says": "“Unknown. It could be anywhere between 0 and 6.”",
+   "why": "They see the first bar holds a range of weights.",
+   "shows": "They know a histogram can’t show single values.",
+   "from": "im",
+   "evidence": "Unknown. It could be anywhere between 0 and 6."
+  },
+  {
+   "activityId": "6.2",
+   "type": "error",
+   "says": "“6 dogs weigh exactly 70. That’s the first bar.”",
+   "why": "They read a bar as dogs at one weight.",
+   "shows": "They read the bar’s height right. What the bar holds is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.2",
+   "type": "almost",
+   "says": "“The heaviest dog weighs 180 pounds.”",
+   "why": "They read the right edge of the last bar.",
+   "shows": "They found the last bar. The right end isn’t included.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.2",
+   "type": "language",
+   "says": "“The histogram is like the dot plot, but with boxes.”",
+   "why": "They see the same data in a new shape, ahead of the words for it.",
+   "shows": "They link the two displays. What a bar holds comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.2",
+   "type": "build",
+   "says": "“The dot plot shows each dog. The histogram groups them.”",
+   "why": "They compare what each display shows.",
+   "shows": "The difference IM’s synthesis names: single values and groups.",
+   "from": "im",
+   "evidence": "the dot plot shows individual data points and the histogram groups the data points together."
+  },
+  {
+   "activityId": "6.2",
+   "type": "stretch",
+   "says": "“Around 100 pounds. The largest percentage (35%) of the weights fall in the third bar.”",
+   "why": "They use the tallest bar and where it sits for typical.",
+   "shows": "They read center from a histogram, not a single value.",
+   "from": "im",
+   "evidence": "The largest percentage (35%) of the weights fall in the third bar (at least 100 pounds and less than 120 pounds)"
+  },
+  {
+   "activityId": "6.3",
+   "type": "error",
+   "says": "“A typical state population is 29 million. That’s the tallest bar.”",
+   "why": "They read the bar’s height as a population.",
+   "shows": "They found the tallest bar. Its height counts states.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.3",
+   "type": "error",
+   "says": "A frequency column that adds to 49.",
+   "why": "They scanned the list once for each bin and missed values.",
+   "shows": "They sorted most values into the right bins. A total check catches the rest.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.3",
+   "type": "build",
+   "says": "“Now it is easy to tell how many states had a population below 5 million.”",
+   "why": "They read the first bar’s height.",
+   "shows": "They see what a histogram makes easy that a crowded dot plot doesn’t.",
+   "from": "im",
+   "evidence": "Now it is easy (E) to tell how many states had a population below 5 million."
+  },
+  {
+   "activityId": "6.3",
+   "type": "almost",
+   "says": "“Which states are over 15 million? Easy now, with the histogram.”",
+   "why": "They expect the histogram to show more than the dot plot.",
+   "shows": "They rate questions by display. Neither one names the states.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.3",
+   "type": "stretch",
+   "says": "“A typical state population has fewer than 10 million.”",
+   "why": "They use where most of the bars are, not one value.",
+   "shows": "They describe center from a histogram with a range.",
+   "from": "im",
+   "evidence": "we can estimate that a typical state population has fewer than 10 million"
+  }
+ ],
+ "predict": {
+  "context": "Students see a histogram of the 40 dog weights from the warm-up. They answer five questions from the bars, then compare the histogram with the dot plot.",
+  "question": "How will students answer “How many dogs weigh exactly 70 pounds?” from the histogram?",
+  "countQuestion": "How many students will say the histogram can’t tell them?",
+  "countUnit": "students will say the histogram can’t show one exact weight.",
+  "tell": "If few do, they read each bar as one weight. Ask which weights the first bar holds: the second moment you’ll rehearse.",
+  "activityIds": [
+   "6.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR2: Collect and Display",
+  "phase": "synthesis",
+  "produceToday": [
+   "histogram",
+   "bin",
+   "frequency",
+   "group of values",
+   "single value"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "During partner talk, they point to a bar and say the two weights at its edges. You write their words under alike or different. They can work it out first in any language they share with a partner.",
+    "frame": "The bar from ___ to ___ has ___ values.",
+    "does": "They can point to bars and dots and say how many.",
+    "reaching": "Saying which values one bar holds, and that each dog can’t be seen.",
+    "stretch": "The bar from ___ to ___ has ___ values, but I can’t see each value."
+   },
+   "developing": {
+    "entry": "They tell a partner what one bar shows and what it hides. You add their words to the chart. They can work it out first in any language they share with a partner.",
+    "frame": "The histogram shows ___ values in the bin from ___ to ___, but not ___.",
+    "does": "They can say in short phrases that the two graphs show the same dogs.",
+    "reaching": "Saying what a histogram shows about a bin, and what it can’t show.",
+    "stretch": "A dot plot shows ___, but a histogram shows ___, so it is better when ___."
+   },
+   "expanding": {
+    "entry": "In the synthesis they say what the dot plot shows that the histogram can’t, then use “bin” and “frequency” to say it again. They can work it out first in any language they share with a partner.",
+    "frame": "The bin from ___ to ___ has a frequency of ___, so ___, but the histogram can’t show ___.",
+    "does": "They can explain that bars group the dogs and dots show each one.",
+    "reaching": "Saying what a bar holds with “bin” and “frequency,” and what is lost.",
+    "stretch": "A ___ is more useful than a ___ for this question, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "6.1",
+   "note": "Take two questions and one typical weight. Keep the dot plot up for 6.2."
+  },
+  {
+   "activityId": "6.3",
+   "note": "If time is short, each student in a group counts part of the list. Keep both sets of ratings and the synthesis."
+  },
+  {
+   "activityId": "6.2",
+   "note": "IM gives 10 minutes. Take the five answers quickly. Never cut the partner talk, the chart or the synthesis."
+  }
+ ],
+ "neverCut": [
+  "The exactly-70-pounds question",
+  "The alike-and-different chart, in students’ words",
+  "Naming bins and bar height as frequency in 6.2",
+  "Rating the questions again with the histogram in 6.3"
+ ],
+ "inClass": {
+  "launch": "Explain to students that they will now explore histograms, another way to represent numerical data.",
+  "launchFrom": "im",
+  "momentIds": [
+   "m3",
+   "m5",
+   "m6"
+  ],
+  "sequence": [
+   "A pair who said both graphs use a number line",
+   "A pair who said the dot plot shows each dog",
+   "A pair who said a bar shows how many dogs are in a group"
+  ]
+ },
+ "beforeClass": [
+  "Straightedges for 6.3 (IM).",
+  "Display the warm-up dot plot and the 6.2 histogram side by side.",
+  "For Collect and Display: a chart with two columns, alike and different, and no terms yet.",
+  "For 6.3: the dot plot, the table of 51 populations and the blank grid for each group.",
+  "Keep the chart up for upcoming lessons (IM)."
+ ]
+}

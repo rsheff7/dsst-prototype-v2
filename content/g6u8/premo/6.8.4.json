@@ -1,0 +1,391 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 4.3 (Homework Time), not 4.2. 4.3 is where students first describe a distribution as a whole: a value that describes the group, and how alike the values are. IM’s synthesis names center and spread there. 4.2 reinforces describing a dot plot they already know how to draw, so its purpose reads as mastery; 4.3 reads as new-concept.",
+  "IM’s only English-learner support in the lesson is MLR7 Compare and Connect, in the 4.3 synthesis: pairs display a summary statement with the frame “Based on this data set, spending ___ hours on homework each week is typical for 6th graders because…”, compare, agree or disagree, and revise. The run-routine (m6) and breakdown (m7) follow it. 4.2 has only an access support (sentence frames), not an English-learner support.",
+  "Testable object: the typical-hours sentence, each pair’s summary statement from IM’s support, written after the question about a good value. The synthesis tests it: is the value near the center, and does the sentence fit how spread out the times are?",
+  "Goal: IM gives two learning goals. The cool-down (Family Size) asks for a count and a percentage (goal 2), then a sentence that describes the distribution (goal 1). IM’s sample answer names a typical value and the spread. The CLO is built on goal 1.",
+  "IM’s own moments: describing only single values in 4.2 (m2, from IM’s monitoring note) and not recalling how to find a percentage (m4). Premo’s: frequencies that don’t add to 15 (m1), frequencies plotted as values (m3), the tallest stack called typical (m5), and the language moment (m8). The Compare and Connect moments (m6, m7) rest on IM’s support text.",
+  "Math checked from the page images: toppings 4, 5, 4, 2 for 0 to 3 (15). Homework dot plot 1, 5, 4, 3, 4, 2, 3, 0, 2, 1, 0 dots above 0 to 10 (25). 5 of 25 is 20%; 1 + 5 + 4 + 3 + 4 = 17 of 25 is 68%; 3 students at 6 hours; the 13th value is 3 hours, so IM’s 3–4 hours is the middle. Cool-down: 5, 7, 5, 2, 1 above 1 to 5 (20); 15 of 20 is 75%; the middle value is 2.",
+  "The 1-hour stack (5 dots) is the tallest on the homework plot, but the center is 3–4 hours. IM’s third question is built to catch the tallest-stack reading; m5 is Premo’s rehearsal of it.",
+  "IM’s support says “the the number of hours” and its lesson synthesis says “How do tell what is typical”. IM’s text is unchanged; Premo’s lines don’t quote them.",
+  "The question numbers are not in IM’s web text. Premo’s cards say what each question asks."
+ ],
+ "crux": "4.3",
+ "cruxWhy": "4.3 is where students first describe the whole group: a value that describes the homework times, and how alike they are. IM’s synthesis names these center and spread. IM’s language support for 4.3 is Compare and Connect, in the synthesis.",
+ "object": {
+  "name": "the typical-hours sentence",
+  "what": "Each pair’s summary statement: “Based on this data set, spending ___ hours on homework each week is typical for 6th graders because…” The synthesis compares them, adds “center” and “spread,” and pairs revise."
+ },
+ "goal": "Students describe a dot plot as a whole: a typical value near the center, and how spread out the values are. They give a reason from the dots.",
+ "rigorCheck": "Does every pair still write its own typical-hours sentence and test it against the dots before hearing center and spread?",
+ "watchFor": {
+  "4.1": "Frequencies that add to 14 or 16, not 15.",
+  "4.2": "“Four people ordered 0. Five ordered 1…” read back from the table.",
+  "4.3": "“1 hour is typical. It has the most dots.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "4.1",
+   "kind": "student-thinking",
+   "see": "A pair’s table reads 4, 5, 4 and 1. They have crossed out the responses as they tallied.",
+   "means": "They tallied by value, which is the task. They missed one 3, so the frequencies add to 14, not 15.",
+   "say": "How many customers were asked? Do your frequencies add up?",
+   "dont": "Point to the 3 they missed.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m2",
+   "activityId": "4.2",
+   "kind": "student-thinking",
+   "see": "A student’s observations: “Four people ordered 0. Five ordered 1. Four ordered 2. Two ordered 3.”",
+   "means": "They read the dot plot correctly, one value at a time. IM wants observations about the whole group too.",
+   "say": "What do most of the customers have in common?",
+   "dont": "Give them “almost all ordered 2 or fewer” as the answer.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "identify those who describe distributions not only in terms of individual categories or values (e.g. “four people did not order any toppings”) but also characterize them in broader terms",
+   "rehearse": true,
+   "criteria": [
+    "Asked about the whole group, not one stack",
+    "Left the student to find what most customers share",
+    "Didn’t write the summary sentence for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "4.2",
+   "kind": "student-thinking",
+   "see": "A student has drawn dots above 2, 4 and 5 on the number line: the frequencies from the table.",
+   "means": "They used the table, but plotted the frequency column as values. Each dot should be one customer, above their number of toppings.",
+   "say": "What does one dot stand for?",
+   "dont": "Redraw the dot plot for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what one dot stands for",
+    "Sent the student back to the table’s two columns",
+    "Didn’t redraw the dots for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "4.3",
+   "kind": "im-misconception",
+   "see": "On the question about 1 hour, a student writes “5%.”",
+   "means": "They counted the 5 dots but didn’t compare them with the whole group of 25.",
+   "say": "How many students in all? So 5 out of how many?",
+   "dont": "Do the division for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may not recall how to find a percentage. Remind them that a percentage can be found if we know the size of a part and that of a whole. If needed, prompt them to determine the size of the entire data set."
+  },
+  {
+   "id": "m5",
+   "activityId": "4.3",
+   "kind": "student-thinking",
+   "see": "On the question about 6 hours and 1 hour, a student writes: “1 hour is good. It has the most dots.”",
+   "means": "They read the tallest stack as typical. It is the most common value, but most students are above it.",
+   "say": "How many students spent more than 1 hour?",
+   "dont": "Tell them the answer is 3 or 4 hours.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Had the student count the dots above 1 hour",
+    "Let the student weigh the 5 dots against the rest",
+    "Didn’t give them a value for the center"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "4.3",
+   "kind": "run-routine",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Pairs have answered the question about a good value. Each pair has paper for a display.",
+   "means": "Compare and Connect puts the typical-hours sentences side by side. IM says to compare, agree or disagree with reasons from the data, and revise.",
+   "say": "Write your typical-hours sentence on your display. Then we compare.",
+   "runSheet": [
+    {
+     "step": "Pairs write their typical-hours sentence on a display with IM’s frame."
+    },
+    {
+     "step": "Post a handful of sentences with different values, chosen while you circulated."
+    },
+    {
+     "step": "Ask pairs to agree or disagree with one sentence, with a reason from the dots."
+    },
+    {
+     "step": "Give pairs 1–2 minutes to revise their sentence, then collect them for display.",
+     "minutes": 2
+    }
+   ],
+   "dont": "Skip the revision and collect the first drafts.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask pairs of students to prepare a display for a summary statement that generalizes the the number of hours spent on homework each week",
+   "rehearse": true,
+   "criteria": [
+    "Got every pair’s sentence onto a display",
+    "Had pairs agree or disagree with a reason from the dots",
+    "Kept the time to revise before collecting"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "4.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Pairs read their sentences aloud one after another: “3 hours,” “1 hour,” “4 hours.” Nobody responds to anyone.",
+   "means": "Showing isn’t comparing. The routine works when students agree or disagree with a sentence and give a reason from the dots.",
+   "say": "Who disagrees with the 1-hour sentence? Show us on the dots.",
+   "dont": "Thank each pair and call the next.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Give students opportunities to compare their statements with those shared and agree or disagree with each sentence, providing reasons for their agreement or disagreement supported by the data.",
+   "rehearse": true,
+   "criteria": [
+    "Stopped the read-aloud to compare two sentences",
+    "Asked for a reason from the dots",
+    "Didn’t move to the next pair without a response"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "4.3",
+   "kind": "language",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Writing the typical-hours sentence, a student says: “Most is 1. Like, the middle one is 3.”",
+   "means": "They see two different things: the tallest stack and the middle. They don’t yet have words to say which describes the whole group.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to the middle of the dots. How many hours?",
+     "move": "They point to the middle of the dots, then say or write the value in the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They cover the dots with two hands from each end until they meet, and point there."
+    },
+    "developing": {
+     "say": "Which describes the whole group: the tallest stack or the middle?",
+     "move": "With the supports for their level, they say a typical value and one reason from the dots. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They circle the middle of the dots and draw an arrow to the 1-hour stack."
+    },
+    "expanding": {
+     "say": "Say why 3 describes the group better than 1.",
+     "move": "They say the typical value is near the center, compare it with the tallest stack, and add the spread. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark the center and the two ends of the dots on the dot plot."
+    }
+   },
+   "dont": "Write the sentence for them with “center” in it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level which value describes the whole group",
+    "Matched the way in to the student’s level",
+    "Didn’t write the sentence for them"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "4.1",
+   "type": "build",
+   "says": "“Yes. The number of toppings is numerical, so a dot plot works.”",
+   "why": "They check the kind of data before choosing a display.",
+   "shows": "They use Lesson 1’s idea: dot plots show numerical data.",
+   "from": "im",
+   "evidence": "The data on the number of toppings are numerical, so a dot plot would be suitable to organize them."
+  },
+  {
+   "activityId": "4.1",
+   "type": "error",
+   "says": "Frequencies of 4, 5, 4 and 1, which add to 14.",
+   "why": "They missed a response while tallying.",
+   "shows": "They can tally by value. Checking the total against 15 is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.2",
+   "type": "error",
+   "says": "Dots above 2, 4 and 5 on the number line.",
+   "why": "They plotted the frequency column as values.",
+   "shows": "They use the table. Next: one dot is one customer.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.2",
+   "type": "almost",
+   "says": "“Four people ordered 0. Five ordered 1. Four ordered 2. Two ordered 3.”",
+   "why": "They read each stack in turn.",
+   "shows": "They read the dot plot correctly. Next: say something about the whole group.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.2",
+   "type": "build",
+   "says": "“Almost all customers ordered 2 or fewer toppings.”",
+   "why": "They look at where most of the dots are.",
+   "shows": "They describe the distribution as a whole, which 4.3 builds on.",
+   "from": "im",
+   "evidence": "almost all customers in the data set ordered 2 or fewer toppings"
+  },
+  {
+   "activityId": "4.2",
+   "type": "stretch",
+   "says": "“What is the largest number of toppings ordered? 3.”",
+   "why": "They ask a statistical question the dot plot can answer.",
+   "shows": "They connect Lesson 2’s statistical questions to a display.",
+   "from": "im",
+   "evidence": "What is the largest number of toppings ordered by the fifteen customers? (3)"
+  },
+  {
+   "activityId": "4.3",
+   "type": "error",
+   "says": "“5 out of 25. That’s 5%.”",
+   "why": "They found the part but didn’t compare it with the whole.",
+   "shows": "They counted the dots right. The percentage step is next.",
+   "from": "im",
+   "evidence": "Students may not recall how to find a percentage."
+  },
+  {
+   "activityId": "4.3",
+   "type": "error",
+   "says": "“1 hour is typical. It has the most dots.”",
+   "why": "They read the tallest stack as typical.",
+   "shows": "They can find the most common value. Next: where most students are.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.3",
+   "type": "build",
+   "says": "“About 3–4 hours. That’s the middle, with about the same number above and below.”",
+   "why": "They look for the middle of the whole group.",
+   "shows": "The idea IM’s synthesis names the center.",
+   "from": "im",
+   "evidence": "which is the middle of the set, with about the same number of values above and below"
+  },
+  {
+   "activityId": "4.3",
+   "type": "almost",
+   "says": "“I agree. Most students do between 1 and 4 hours.”",
+   "why": "They see the cluster and skip the dots at 0 and 8–9.",
+   "shows": "They describe where most values are. Next: how far the values reach.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.3",
+   "type": "build",
+   "says": "“I disagree. The times spread out from 0 to 9 hours.”",
+   "why": "They look at how far apart the values are.",
+   "shows": "The idea IM’s synthesis names the spread.",
+   "from": "im",
+   "evidence": "Most of the data spreads out from 0 to 9 hours."
+  },
+  {
+   "activityId": "4.3",
+   "type": "language",
+   "says": "“Most is 1. Like, the middle one is 3.”",
+   "why": "They see the tallest stack and the middle, ahead of the words for them.",
+   "shows": "They see two features. “Typical” and “center” are next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.3",
+   "type": "build",
+   "says": "“6 hours isn’t good. Only 3 students do that much.”",
+   "why": "They test a value against how many dots are near it.",
+   "shows": "They judge whether one value describes the group.",
+   "from": "im",
+   "evidence": "Only 3 students in the group reported spending this much time per week doing homework."
+  }
+ ],
+ "predict": {
+  "context": "Students have a dot plot of 25 students’ weekly homework hours. They find two percentages, judge whether 6 hours or 1 hour describes the group, and choose a good value.",
+  "question": "What value will pairs put in their typical-hours sentence, and what reason will they give?",
+  "countQuestion": "How many pairs will choose a value near the middle of the dots, with a reason from the dots?",
+  "countUnit": "pairs will choose a value near the middle, with a reason.",
+  "tell": "If few do, the tallest stack is winning. Ask how many students spent more than 1 hour: the third moment you’ll rehearse.",
+  "activityIds": [
+   "4.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR7: Compare and Connect",
+  "phase": "synthesis",
+  "produceToday": [
+   "typical",
+   "center",
+   "spread",
+   "most",
+   "alike",
+   "different"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In the synthesis they point to the middle of the dots on a display and say the value. You write it beside their sentence. They can work it out first in any language they share with a partner.",
+    "frame": "A typical ___ is about ___, because most dots are ___.",
+    "does": "They can point to the tallest stack and count its dots.",
+    "reaching": "Naming one value for the whole group, with a reason from the dots.",
+    "stretch": "The center is about ___, and the spread goes from ___ to ___."
+   },
+   "developing": {
+    "entry": "They tell a partner whether they agree with another pair’s sentence, and why, using the dots. They can work it out first in any language they share with a partner.",
+    "frame": "A typical ___ is about ___, because the center of the dots is ___.",
+    "does": "They can say in short phrases where most of the dots are.",
+    "reaching": "Saying a typical value near the center, and whether the values are alike.",
+    "stretch": "___ is not typical, because only ___ dots are there and most are ___."
+   },
+   "expanding": {
+    "entry": "They compare two sentences aloud: which value describes the group better, and what the spread says. They can work it out first in any language they share with a partner.",
+    "frame": "The center is about ___, so ___ is typical, but the spread from ___ to ___ shows the values are ___.",
+    "does": "They can explain their own value with a reason from the dots.",
+    "reaching": "Comparing a value at the center with the tallest stack, using “center” and “spread.”",
+    "stretch": "The values are not roughly the same, because ___, whereas ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "4.1",
+   "note": "Poll the dot plot question quickly. Keep the table: 4.2 uses it."
+  },
+  {
+   "activityId": "4.2",
+   "note": "Take two or three observations, including one about most customers. Keep the dot plot and one whole-group observation."
+  },
+  {
+   "activityId": "4.3",
+   "note": "IM gives 20 minutes, with at least 5 for discussion. If short, skip the percentage of students at 4 hours or fewer. Never cut the typical-hours sentence or the synthesis."
+  }
+ ],
+ "neverCut": [
+  "The question about 6 hours and 1 hour",
+  "Every pair writes the typical-hours sentence",
+  "Comparing and revising the sentences",
+  "Naming center and spread in 4.3"
+ ],
+ "inClass": {
+  "launch": "Ask students to read the question in the stem, “How many hours do you generally spend on homework each week?” Then, ask students to explain why this is a statistical question.",
+  "launchFrom": "im",
+  "momentIds": [
+   "m5",
+   "m7",
+   "m8"
+  ],
+  "sequence": [
+   "A pair whose sentence says 1 hour",
+   "A pair whose sentence says about 3–4 hours, the middle",
+   "A pair who says the times are not alike, from 0 to 9 hours"
+  ]
+ },
+ "beforeClass": [
+  "For 4.2: a completed toppings dot plot to display (IM).",
+  "For 4.3: display the homework dot plot. Calculators for students who want them (IM).",
+  "Paper for each pair’s typical-hours sentence display.",
+  "Board space beside the dot plot to post sentences.",
+  "For the lesson synthesis: IM’s dot plot of dog weights."
+ ]
+}
