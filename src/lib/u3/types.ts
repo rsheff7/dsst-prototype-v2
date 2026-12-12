@@ -110,7 +110,8 @@ export interface Unit {
   built: string[];
   narrative: Verbatim[];
   /** IM's progression of disciplinary language, by use. */
-  languageProgression: { use: LanguageUse; items: { text: Verbatim; lessons: string[] }[] }[];
+  /** `heading` is IM's own heading where it names more than one use (Grade 6 Unit 7: "Describe and interpret"). */
+  languageProgression: { use: LanguageUse; heading?: string; items: { text: Verbatim; lessons: string[] }[] }[];
   /** IM's terminology table. */
   terminology: Record<string, { receptive: string[]; productive: string[] }>;
   /** The unit's last sentence on language, not tied to one lesson. */

@@ -7,7 +7,7 @@ import { IMLines, MathText, noteFor } from '@/components/u3/MathText';
 import s from '@/components/u3/u3.module.css';
 import { ImCredit, PilotBanner } from '@/components/u3/U3Notice';
 
-const USE_LABEL: Record<string, string> = { interpret: 'Interpret', explain: 'Explain', justify: 'Justify', compare: 'Compare' };
+const useLabel = (u: { use: string; heading?: string }) => u.heading ?? u.use.charAt(0).toUpperCase() + u.use.slice(1);
 
 /**
  * Unit 3 at a glance: where each lesson sits, what to check before the unit,
@@ -45,7 +45,7 @@ export default function UnitView({
         </p>
         {UNIT.languageProgression.map((u) => (
           <div key={u.use}>
-            <b>{USE_LABEL[u.use] ?? u.use}</b>
+            <b>{useLabel(u)}</b>
             <ul style={{ margin: '4px 0 0', paddingLeft: 18 }}>
               {u.items.map((i) => (
                 <li key={i.text} className={i.lessons.some((c) => built.has(c)) ? undefined : s.muted}>
