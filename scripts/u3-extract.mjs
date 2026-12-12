@@ -184,7 +184,15 @@ function activity(block, purposes, tg) {
   const header = block.slice(1, firstHead < 0 ? undefined : firstHead).map((l) => (isHead(l) ? head(l) : l));
   const slotHead = firstHead < 0 ? '' : head(block[firstHead]);
   const slot = coolDown ? 'cool-down' : slotHead === 'Warm-up' ? 'warm-up' : slotHead === 'Optional activity' ? 'optional' : 'activity';
-  const body = block.slice(firstHead < 0 ? block.length : firstHead);
+  const whole = block.slice(firstHead < 0 ? block.length : firstHead);
+  // IM sometimes prints a Digital version of the activity, then the Print version the Teacher
+  // Guide uses (7.7.10's 10.3 has a launch, task and extension in each). Read only the print
+  // version; keep the digital launch's supports, which IM sometimes prints only there (6.6.18).
+  const dAt = whole.indexOf('Digital');
+  const pAt = whole.indexOf('Print');
+  const split = dAt >= 0 && pAt > dAt;
+  const body = split ? [...whole.slice(0, dAt), ...whole.slice(pAt)] : whole;
+  const digitalLaunch = split ? supports(content(section(whole.slice(dAt, pAt), 'Launch')), 'launch') : { ell: [], access: [] };
 
   const narrative = content(section(body, slotHead));
   // IM sometimes prints a digital version, then the print version the Teacher Guide uses (6.3.3's
@@ -197,9 +205,12 @@ function activity(block, purposes, tg) {
   const taskAt = facing.length > 1 ? facing[facing.length - 1] : -1;
   const launchAt = body.map((l, i) => (isHead(l) && head(l) === 'Launch' && i < taskAt ? i : -1)).filter((i) => i >= 0);
   const launchPart = (() => {
-    if (launchAt.length < 2) return supports(content(section(body, 'Launch')), 'launch');
-    const parts = launchAt.map((i) => supports(content(section(body.slice(i), 'Launch')), 'launch'));
     const once = (xs) => xs.filter((x, k) => xs.findIndex((y) => y.text === x.text) === k);
+    if (launchAt.length < 2) {
+      const p = supports(content(section(body, 'Launch')), 'launch');
+      return { ...p, ell: once([...digitalLaunch.ell, ...p.ell]), access: once([...digitalLaunch.access, ...p.access]) };
+    }
+    const parts = launchAt.map((i) => supports(content(section(body.slice(i), 'Launch')), 'launch'));
     return { ...parts[parts.length - 1], ell: once(parts.flatMap((q) => q.ell)), access: once(parts.flatMap((q) => q.access)) };
   })();
   const task = content(section(body.slice(facing.length > 1 ? facing[facing.length - 1] : 0), 'Student Facing'));
