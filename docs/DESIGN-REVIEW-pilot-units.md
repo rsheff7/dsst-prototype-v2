@@ -37,8 +37,10 @@ No console errors. ≤ and ≥ render correctly.
   - The welcome button names the grade (B13, part).
   - A6's lesson-level note: where IM marks every activity optional (6.5.15, 6.7.19, 7.8.20), Prep's
     lesson home, Quick Read and the Pathway say "Optional lesson" once (Robert's call, Dec 12).
+  - A9: the two 7.6 section headings carry IM's own `$px+q=r$` / `$p(x+q)=r$` form again and
+    render through MathText, so the equations show as maths. They still wrap to two lines at 375px,
+    with no overflow; the wording is IM's, so it was not shortened.
 - **Open:**
-  - A9, the 7.6 heading.
   - Everything in B is written up for Neil in `docs/FOR-NEIL-design-review-2026-12-12.md`.
 
 ## A. New to the pilot units

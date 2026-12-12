@@ -93,7 +93,10 @@ export default function UnitView({
 
       {UNIT.sections.map((sec) => (
         <section key={sec.title} className={s.section}>
-          <h2>{sec.title}</h2>
+          {/* MathText: 7.6's headings carry IM's $px+q=r$, which would otherwise read as plain letters. */}
+          <h2>
+            <MathText>{sec.title}</MathText>
+          </h2>
           {sec.lessons.map((c) =>
             built.has(c) ? (
               <Link key={c} href={href(c)} className={s.lesson}>
