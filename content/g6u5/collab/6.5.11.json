@@ -1,0 +1,146 @@
+{
+ "code": "6.5.11",
+ "status": "draft",
+ "reviewNotes": [
+  "Matched by Claude on 2026-12-12 for review. Each of Prep's 4B misconceptions (v13 pairs, by index) is linked to the Premo moment and pattern that describe the same student thinking. Prep's wording stays on screen; the moment adds what it means, what to say and what to avoid.",
+  "11.1 pair 0 (starting 496 ÷ 8 from scratch): m1 matches; no pattern. pat1 (“60, because 8 times 60 is 480”) is a start, matched to strategy 2 (start big).",
+  "11.2 pair 0 (Mai lost 2 ones) has no moment or pattern. Pair 1 ($67 r 3): m2 and pat2, with pat3 (“102 r 1”) as the same stop-at-a-remainder thinking.",
+  "11.3: pair 0 = m3 and pat5; pair 1 (0.4 for 1 ÷ 25) = m4 and pat6; pair 2 (10 ÷ 3) = m5 and pat9. Strategy 1 (2 ones are 20 tenths) = pat8.",
+  "11.3 More: m6 and m7 are about running Stronger and Clearer; m8 and pat11 are language with no Prep language pair; pat7 (“15 r 6”) has no Prep pair; pat10 (4/5 is 80%) is a stretch with no Prep strategy."
+ ],
+ "activities": {
+  "11.1": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m1",
+     "pattern": null,
+     "text": {
+      "pair": "Starting 496 ÷ 8 from scratch instead of",
+      "moment": "For 496 ÷ 8, a student starts dividing f"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 0,
+     "text": {
+      "strategy": "Use the first three answers: 50 + 10 + 2",
+      "pattern": "“50 and 10 and 2 is 62.”"
+     }
+    },
+    {
+     "strategy": 2,
+     "pattern": 1,
+     "text": {
+      "strategy": "Start big: 8 × 60 = 480, and 16 more is ",
+      "pattern": "“60, because 8 times 60 is 480.” Then st"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  },
+  "11.2": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": null,
+     "pattern": null,
+     "text": {
+      "pair": "Thinking Mai lost 2 ones because her dia"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m2",
+     "pattern": 2,
+     "also": [
+      3
+     ],
+     "text": {
+      "pair": "Stopping at a remainder: “$67 r 3” for t",
+      "moment": "For the $271 prize shared by 4 students,",
+      "pattern": "“$67 r 3” for the prize.",
+      "also": [
+       "“102 r 1” for 511 ÷ 5."
+      ]
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 2,
+     "pattern": 4,
+     "text": {
+      "strategy": "Money: $67 each and $3 left; $3 is 300 p",
+      "pattern": "“$3 is 300 pennies, so 75 pennies each.”"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  },
+  "11.3": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m3",
+     "pattern": 5,
+     "text": {
+      "pair": "Thinking the 0 after the remainder chang",
+      "moment": "For “Why does this 0 not change the valu",
+      "pattern": "“The 0 changes it. The 2 became 20.”"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m4",
+     "pattern": 6,
+     "text": {
+      "pair": "Writing 0.4 for 1 ÷ 25, missing the 0 in",
+      "moment": "For 1 ÷ 25, a student writes 0.4.",
+      "pattern": "“0.4” for 1 ÷ 25."
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m5",
+     "pattern": 9,
+     "text": {
+      "pair": "Thinking 10 ÷ 3 has gone wrong because t",
+      "moment": "On 10 ÷ 3, a student has written 3.333 a",
+      "pattern": "“3.333… I keep getting 1 left, so I did "
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 1,
+     "pattern": 8,
+     "text": {
+      "strategy": "Think in units: 2 ones are 20 tenths, an",
+      "pattern": "“20 tenths is 5 equal groups of 4 tenths"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m6",
+     "m7",
+     "m8"
+    ],
+    "patterns": [
+     7,
+     10,
+     11
+    ]
+   }
+  }
+ }
+}

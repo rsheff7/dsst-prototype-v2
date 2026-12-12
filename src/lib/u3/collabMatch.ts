@@ -28,6 +28,10 @@ import m6_5_6 from '../../../content/g6u5/collab/6.5.6.json';
 import m6_5_7 from '../../../content/g6u5/collab/6.5.7.json';
 import m6_5_2 from '../../../content/g6u5/collab/6.5.2.json';
 import m6_5_5 from '../../../content/g6u5/collab/6.5.5.json';
+import m6_5_10 from '../../../content/g6u5/collab/6.5.10.json';
+import m6_5_11 from '../../../content/g6u5/collab/6.5.11.json';
+import m6_5_8 from '../../../content/g6u5/collab/6.5.8.json';
+import m6_5_9 from '../../../content/g6u5/collab/6.5.9.json';
 
 export interface CollabMatchActivity {
   /** Prep's 4B misconception (v13 pair index) → Premo moment id and pattern index (into premo.patterns). */
@@ -74,6 +78,10 @@ const MATCHES: Record<string, CollabMatch> = {
   '6.5.7': m6_5_7 as unknown as CollabMatch,
   '6.5.2': m6_5_2 as unknown as CollabMatch,
   '6.5.5': m6_5_5 as unknown as CollabMatch,
+  '6.5.10': m6_5_10 as unknown as CollabMatch,
+  '6.5.11': m6_5_11 as unknown as CollabMatch,
+  '6.5.8': m6_5_8 as unknown as CollabMatch,
+  '6.5.9': m6_5_9 as unknown as CollabMatch,
 };
 
 export const getCollabMatch = (code: string): CollabMatch | null => MATCHES[code] ?? null;

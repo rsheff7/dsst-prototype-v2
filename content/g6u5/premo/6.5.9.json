@@ -1,0 +1,445 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux: 9.2 (Using the Partial Quotients Method to Calculate Quotients). It is where students first divide with numbers only and say what each number means as equal groups. 9.3 was the other candidate: it has the two-digit divisor (432 ÷ 16) closest to the cool-down (4,235 ÷ 11) and the unit progression’s “compare” verb. But 9.3 practises and evaluates the method 9.2 builds, and its own narrative calls it choosing a method.",
+  "Task purposes (Premo’s reading): 9.2 “new-representation” (the same equal groups, now as a vertical calculation with numbers only); 9.3 “mastery” (students choose a method and practise it). A reviewer could read 9.3 as new-concept because it adds the “how many 16s are in 432?” meaning; if so, the crux choice should be looked at again.",
+  "Testable object: “Elena’s groups”, the class’s explanation of Elena’s 657 ÷ 3 diagram in 9.2’s launch (3 equal groups of 200, then of 10, then 27 ones split into 3 groups of 9). IM gives the look-for. Andre’s four questions test it: each of his numbers is one of Elena’s groups. IM doesn’t name the object.",
+  "IM’s language support for 9.2 is Co-Craft Questions (MLR 5) at the launch, so the run-routine and breakdown moments use it. The planning view replaces it with Three Reads (D1) and builds Co-Craft’s move into read 3 (D1 option 3).",
+  "IM’s moments used: the blocks-or-cutouts support (9.1 misconception), the misaligned subtraction (9.2 misconception), IM’s look-for explanation of Elena’s diagram (9.2 launch), the “200 groups of 3” reading (9.3 narrative), and three of the partial quotients challenges IM lists in 9.3’s synthesis. Premo’s: “She lost a ten”, “It’s 219. You just divide”, 896 − 8 = 888 as the concrete form of IM’s misconception, “600 is 6 hundreds”, “You just put the numbers on top”, “94 r 7” as the concrete form of IM’s leftover, and the language moment’s by-level moves.",
+  "Nothing in IM’s text for this lesson looks wrong. One print detail: the 9.2 response says “The 200, 10, and 9 represents…” (singular verb); kept as printed.",
+  "Math checked: 9.1 372 = 300 + 60 + 12, 3 × 124 = 372; 378 = 300 + 60 + 18, 378 ÷ 3 = 126. 9.2 3 × 200 = 600, 657 − 600 = 57, 3 × 10 = 30, 57 − 30 = 27, 3 × 9 = 27, 200 + 10 + 9 = 219, 3 × 219 = 657; 4 × 200 = 800, 896 − 800 = 96, 4 × 20 = 80, 96 − 80 = 16, 4 × 4 = 16, 224 × 4 = 896; 655 ÷ 5 = 131. 9.3 9 × 100 = 900, 1,332 − 900 = 432, 9 × 40 = 360, 432 − 360 = 72, 9 × 8 = 72, 148; 5 × 223 = 1,115; 7 × 90 = 630, 665 − 630 = 35, 7 × 5 = 35, 95; 7 × 4 = 28, 35 − 28 = 7 (the “94 r 7” page); 16 × 20 = 320, 432 − 320 = 112, 16 × 5 = 80, 112 − 80 = 32, 16 × 2 = 32, 27; 432 − 16 = 416, 416 − 16 = 400. Cool-down 11 × 300 = 3,300, 4,235 − 3,300 = 935, 11 × 80 = 880, 935 − 880 = 55, 11 × 5 = 55, 385.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person. The vertical calculations are described in [diagram: …] lines."
+ ],
+ "crux": "9.2",
+ "cruxWhy": "9.2 is where students first divide with numbers only. IM: they “can also form equal-size groups using only numbers and by thinking in terms of partial quotients.” Its synthesis ties each of Andre’s numbers to Elena’s groups, and the cool-down asks for the same method with 11. IM’s language support for 9.2 is Co-Craft Questions (MLR 5) at the launch.",
+ "object": {
+  "name": "Elena’s groups",
+  "what": "The class’s explanation of Elena’s 657 ÷ 3 diagram at the start of 9.2. It has 3 equal groups of 200, then of 10, then 27 ones split into 3 groups of 9. Andre’s questions test it: each number he subtracts is one of those groups."
+ },
+ "goal": "Students divide whole numbers by putting equal groups together one place value at a time, with base-ten diagrams and with partial quotients. They explain what each number in the calculation means.",
+ "rigorCheck": "Does every pair still explain Elena’s groups for 657 ÷ 3, then find each of those groups in Andre’s numbers?",
+ "watchFor": {
+  "9.1": "“She lost a ten”: a student counts 6 tens in the groups and stops there.",
+  "9.2": "A pair answers “219” for Elena’s diagram with no groups: then Andre’s 600 means nothing.",
+  "9.3": "For 432 ÷ 16, a student takes out one 16 at a time."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "9.1",
+   "kind": "student-thinking",
+   "see": "A student says: “She lost a ten. 372 has 7 tens, and her groups only have 6.”",
+   "means": "They counted the tens carefully. They haven’t seen that the seventh ten was traded for 10 ones, which is where the extra ones came from.",
+   "say": "Count the ones in all three groups. Where did they come from?",
+   "dont": "Tell them she traded the ten.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent them to count the ones in the groups",
+    "Asked where the extra ones came from",
+    "Didn’t say the ten was traded"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "9.1",
+   "kind": "im-misconception",
+   "see": "A student stares at Elena’s two diagrams and says, “I don’t get what she did.”",
+   "means": "The pictures don’t show the moves. Moving real blocks into 3 groups, and trading a ten for 10 ones, shows them.",
+   "say": "Let’s build 372 with blocks and share it into 3 groups.",
+   "dont": "Explain her diagram to them step by step.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If students have difficulty making sense of Elena’s method, consider demonstrating her process with actual base-ten blocks or paper cutouts."
+  },
+  {
+   "id": "m2",
+   "activityId": "9.2",
+   "kind": "student-thinking",
+   "see": "Asked what Elena’s 657 ÷ 3 diagram shows, a student says: “It’s 219. You just divide.”",
+   "means": "They have the quotient. Elena’s groups are missing: 200 each from the 6 hundreds, then 10, then 9 from 27 ones. Without them, Andre’s numbers will mean nothing.",
+   "say": "Where in the diagram is the 200? Then the 10?",
+   "dont": "Explain Elena’s groups for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent them back to the diagram",
+    "Asked where each part of 219 came from",
+    "Didn’t explain the groups for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "9.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR5: Co-Craft Questions",
+   "see": "Andre’s work goes up with the questions covered. Students start calling out “219!” and nobody writes a question.",
+   "means": "Co-Craft Questions only works if students ask before they answer. Their questions about what the numbers mean are the point.",
+   "say": "No answers yet. Write one question you’d ask Andre.",
+   "dont": "Confirm 219 and reveal the questions.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "To allow students to get inside of a context before feeling pressure to produce answers",
+   "rehearse": true,
+   "criteria": [
+    "Held off answers",
+    "Asked for questions about Andre’s numbers",
+    "Didn’t reveal IM’s questions early"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "9.2",
+   "kind": "run-routine",
+   "routine": "MLR5: Co-Craft Questions",
+   "see": "Pairs have explained Elena’s 657 ÷ 3 diagram. Andre’s work is ready to display, questions covered.",
+   "means": "Co-Craft Questions has students ask what Andre’s numbers mean before IM’s questions appear. IM: highlight questions about what specific numbers mean or represent.",
+   "say": "What questions would you ask Andre about his numbers?",
+   "runSheet": [
+    {
+     "step": "Display Andre’s work for 657 ÷ 3, without the questions that follow."
+    },
+    {
+     "step": "Students write down questions they have for Andre."
+    },
+    {
+     "step": "Partners compare their questions, then a few share with the class."
+    },
+    {
+     "step": "Highlight questions about what specific numbers mean, like the 600 or the 30."
+    },
+    {
+     "step": "Reveal IM’s questions. Pairs work on them for 7–8 minutes.",
+     "minutes": 8
+    }
+   ],
+   "dont": "Show the questions with Andre’s work.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Display Andre’s division method without revealing the questions that follow. Ask students to write down questions they have for Andre.",
+   "rehearse": true,
+   "criteria": [
+    "Showed Andre’s work without the questions",
+    "Had partners compare questions before sharing",
+    "Highlighted questions about what a number means"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "9.2",
+   "kind": "im-misconception",
+   "see": "For 896 ÷ 4, a student writes 200 on top, then “896 − 8 = 888.”",
+   "means": "They know 4 × 2 is 8, but wrote it in the ones place. 4 groups of 200 is 800, so the 8 belongs under the hundreds.",
+   "say": "You wrote 200 on top. What is 4 groups of 200?",
+   "dont": "Rewrite the subtraction for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "When using the partial quotients method, students might make subtraction or multiplication errors because they did not line up the numbers appropriately.",
+   "rehearse": true,
+   "criteria": [
+    "Pointed to the 200 they wrote on top",
+    "Asked what 4 groups of it are",
+    "Didn’t rewrite the subtraction for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "9.2",
+   "kind": "language",
+   "routine": "MLR5: Co-Craft Questions",
+   "see": "A student points at Andre’s 200, 10 and 9: “You just put the numbers on top.”",
+   "means": "They follow Andre’s steps. The words for what each number means, groups of a partial quotient, aren’t there yet.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me one group. How much is in it?",
+     "move": "They point to one of Elena’s groups and the matching number in Andre’s work, then say it with the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "Circle the 600 in Andre’s work and the 2 hundreds in each of Elena’s 3 groups, and draw an arrow between them."
+    },
+    "developing": {
+     "say": "What does the 200 mean? Use “groups of.”",
+     "move": "With “I subtract ___ because it is ___ groups of ___, so ___ is a partial quotient,” they tell a partner about the 600. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "What does each number on top mean? Why add them?",
+     "move": "They explain all three steps in their own words, hear a partner’s version, and make theirs clearer once. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: what each number means",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "9.2",
+   "kind": "student-thinking",
+   "see": "A student says: “The 600 is 200 groups of 3, so 200 goes on top.”",
+   "means": "That is right too. It is the other meaning of division: how many 3s are in 600. IM uses it next, in 9.3.",
+   "say": "Is that the same 200 as Elena’s? How?",
+   "dont": "Tell them to say 3 groups of 200 instead.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "they could take out 600, ask “how many groups of 3 are in 600?” and write down a partial quotient of 200 to represent 200 groups of 3 (instead of 3 groups of 200)."
+  },
+  {
+   "id": "m8",
+   "activityId": "9.3",
+   "kind": "student-thinking",
+   "see": "For 432 ÷ 16, a student subtracts 16 at a time: 432 − 16 = 416, then 416 − 16 = 400, with a column of 1s on top.",
+   "means": "The method is right, and it will get there. Taking out bigger groups, like 10 groups of 16, makes it faster.",
+   "say": "Could you take out 10 groups of 16 at once?",
+   "dont": "Tell them to take out 320.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "I took out too little at a time, so it ended up taking a long time."
+  },
+  {
+   "id": "m9",
+   "activityId": "9.3",
+   "kind": "student-thinking",
+   "see": "For 665 ÷ 7, a student subtracts 630, then 28, and writes “94 r 7.”",
+   "means": "Each step is right. The 7 left over is one more group of 7, so it isn’t a remainder: the quotient is 95.",
+   "say": "Is your leftover enough for another group of 7?",
+   "dont": "Cross out the remainder and write 95.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "I thought I had placed everything into equal groups but I ended up with a leftover."
+  },
+  {
+   "id": "m10",
+   "activityId": "9.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Partners each say “148” for 1,332 ÷ 9 and move on. Nobody says how their methods differ.",
+   "means": "Showing isn’t comparing. IM asks partners what is similar and what is different about their approaches.",
+   "say": "You both got 148. How was your way different?",
+   "dont": "Move pairs on once the answers match.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "ask them to identify what is similar and what is different about the approaches used."
+  },
+  {
+   "id": "m12",
+   "activityId": "9.3",
+   "kind": "which-work-first",
+   "see": "On desks: a few students drew base-ten diagrams for 1,332 ÷ 9; most used partial quotients.",
+   "means": "IM starts with the diagrams’ challenges, then partial quotients’ challenges, so students see why partial quotients scale up.",
+   "say": "Who drew a diagram? What was hard about it?",
+   "dont": "Skip the diagrams because partial quotients are quicker.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Then, ask students who used base-ten diagrams to share the challenges of using this method to divide."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "9.1",
+   "type": "error",
+   "says": "“She lost a ten. 372 has 7 tens, and her groups only have 6.”",
+   "why": "They count the tens in the groups but not the ten traded for ones.",
+   "shows": "They read the base-ten units correctly. Seeing a ten as 10 ones is the next step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.1",
+   "type": "almost",
+   "says": "“Each group has 1 hundred, 2 tens and 4 ones, so 124.”",
+   "why": "They read the answer off the diagram without the trade.",
+   "shows": "They can read a group’s value. Saying where the extra ones came from finishes it.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.1",
+   "type": "build",
+   "says": "“She traded the last ten for 10 ones. With the 2 ones, that’s 12 ones, 4 in each group.”",
+   "why": "They follow each unit into the groups, and unbundle the one that won’t share.",
+   "shows": "Unbundling to divide, the idea 9.2 builds on.",
+   "from": "im",
+   "evidence": "She traded the remaining ten with 10 ones."
+  },
+  {
+   "activityId": "9.1",
+   "type": "stretch",
+   "says": "“She could have split all 7 tens into 70 ones instead.”",
+   "why": "They see any unit can be unbundled, not only the leftover one.",
+   "shows": "Choosing how to decompose a number to make it easy to divide.",
+   "from": "im",
+   "evidence": "She could have unbundled other larger units into smaller units—e.g., the 3 hundreds as 30 tens or all 7 tens as 70 ones—but it was not necessary."
+  },
+  {
+   "activityId": "9.2",
+   "type": "error",
+   "says": "896 − 8 = 888, with 200 on top.",
+   "why": "They wrote 4 × 2 in the ones place, not the hundreds.",
+   "shows": "They found the right partial quotient. Lining up like units is the fix.",
+   "from": "im",
+   "evidence": "Prompt students to compare the structure of Andre’s work with their own or to check if they have aligned like units in their vertical calculations."
+  },
+  {
+   "activityId": "9.2",
+   "type": "almost",
+   "says": "“The 600 is 6 hundreds.”",
+   "why": "They read the number by place value, not as groups.",
+   "shows": "Place value is solid. Seeing 600 as 3 groups of 200 is the next step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.2",
+   "type": "build",
+   "says": "“The 600 is 3 groups of 2 hundreds. The 30 is 3 groups of 1 ten.”",
+   "why": "They match each of Andre’s numbers to Elena’s groups.",
+   "shows": "Reading a partial quotients calculation as equal groups.",
+   "from": "im",
+   "evidence": "The 600 represents 3 groups of 2 hundreds."
+  },
+  {
+   "activityId": "9.2",
+   "type": "build",
+   "says": "For 896 ÷ 4: subtract 800, then 80, then 16. 200 + 20 + 4 = 224.",
+   "why": "They take out the amount in each place value, as Andre did.",
+   "shows": "Using partial quotients on a new problem.",
+   "from": "im",
+   "evidence": "Andre could calculate \\(896 \\div 4\\) like this."
+  },
+  {
+   "activityId": "9.2",
+   "type": "stretch",
+   "says": "“The 600 is 200 groups of 3.”",
+   "why": "They read the division as how many 3s, not how much in each group.",
+   "shows": "Both meanings of division, which 9.3 uses.",
+   "from": "im",
+   "evidence": "write down a partial quotient of 200 to represent 200 groups of 3 (instead of 3 groups of 200)."
+  },
+  {
+   "activityId": "9.2",
+   "type": "language",
+   "says": "“You just put the numbers on top.”",
+   "why": "The steps are clear to them. The words for what each number means come next.",
+   "shows": "They can follow Andre’s calculation from start to end.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.3",
+   "type": "build",
+   "says": "“9 groups of 100 leaves 432. 9 groups of 40 leaves 72. 72 is 9 groups of 8. So 148.”",
+   "why": "They take out friendly groups and add the partial quotients.",
+   "shows": "Partial quotients with a four-digit dividend.",
+   "from": "im",
+   "evidence": "First, I subtract 9 groups of 100, which leaves 432."
+  },
+  {
+   "activityId": "9.3",
+   "type": "almost",
+   "says": "432 − 16 = 416, 416 − 16 = 400, … with a 1 on top for each.",
+   "why": "They take out one group at a time.",
+   "shows": "The method is right. Taking out bigger groups is the next step.",
+   "from": "im",
+   "evidence": "I took out too little at a time, so it ended up taking a long time."
+  },
+  {
+   "activityId": "9.3",
+   "type": "almost",
+   "says": "“94 r 7” for 665 ÷ 7.",
+   "why": "They stopped with a leftover that is still a full group.",
+   "shows": "Each step is right. One more group of 7 makes 95.",
+   "from": "im",
+   "evidence": "I thought I had placed everything into equal groups but I ended up with a leftover."
+  },
+  {
+   "activityId": "9.3",
+   "type": "stretch",
+   "says": "“How many 16s are in 432? 20 sixteens is 320, 5 more is 80, 2 more is 32. 27.”",
+   "why": "They read 432 ÷ 16 as how many groups of 16.",
+   "shows": "Choosing the meaning of division that fits the numbers.",
+   "from": "im",
+   "evidence": "\\(432 \\div 16\\) can be viewed as “how many 16s are in 432?”"
+  }
+ ],
+ "predict": {
+  "context": "Pairs have explained Elena’s base-ten diagram for 657 ÷ 3. Now they see Andre’s written work for the same problem: he subtracts 600, then 30, then 27, and writes 200, 10 and 9 above. The first question asks what the 600 represents.",
+  "question": "What will most pairs write for what Andre’s 600 represents?",
+  "countQuestion": "How many pairs will say the 600 is 3 groups of 200?",
+  "countUnit": "pairs will say the 600 is 3 groups of 200.",
+  "tell": "If few do, they read 600 as 6 hundreds, not as groups. That starts with Elena’s groups at the launch: the second moment you’ll rehearse.",
+  "activityIds": [
+   "9.1",
+   "9.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR5: Co-Craft Questions",
+  "phase": "launch",
+  "produceToday": [
+   "partial quotient",
+   "groups of",
+   "quotient",
+   "remainder"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "When Andre’s work is shown without the questions, they point to one number and ask what it is, in words or by pointing. They can work it out first in any language they share with a partner.",
+    "frame": "I take out ___. That is ___ groups of ___.",
+    "does": "They can point to a number in Andre’s work and the matching blocks in Elena’s diagram.",
+    "reaching": "Saying a number Andre subtracts as groups: how many groups, and how much in each.",
+    "stretch": "I take out ___ first because it splits into ___ equal groups."
+   },
+   "developing": {
+    "entry": "They write one question about what a number in Andre’s work represents, then compare it with a partner’s. They can work it out first in any language they share with a partner.",
+    "frame": "I subtract ___ because it is ___ groups of ___, so ___ is a partial quotient.",
+    "does": "They can tell a partner, in short phrases, what Andre subtracted at each step.",
+    "reaching": "Saying what each subtracted number means, with “groups of” and “partial quotient.”",
+    "stretch": "The ___ at the bottom means there is no remainder, so the quotient is ___."
+   },
+   "expanding": {
+    "entry": "They write questions about how two of Andre’s numbers are related, like the 30 and the 10, and sharpen one with a partner. They can work it out first in any language they share with a partner.",
+    "frame": "First I take out ___, which is ___ groups of ___, then ___, until nothing is left, so the quotient is ___.",
+    "does": "They can explain Andre’s whole calculation in their own words.",
+    "reaching": "Connecting each step to Elena’s groups and saying why the partial quotients add to the quotient.",
+    "stretch": "Whereas the diagram shows ___ in each group, the partial quotients show the same ___ with numbers only."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "9.1",
+   "note": "Keep it short: one pair explains the traded ten, then move on. IM’s 378 ÷ 3 question can go."
+  },
+  {
+   "activityId": "9.2",
+   "note": "IM’s own cut: discuss 655 ÷ 5 only if time allows. Never cut Elena’s groups at the launch or matching Andre’s numbers to them."
+  },
+  {
+   "activityId": "9.3",
+   "note": "Do question 1 and 432 ÷ 16; the other two can go. Keep a short share of each method’s challenges."
+  }
+ ],
+ "neverCut": [
+  "Explaining Elena’s groups for 657 ÷ 3",
+  "What Andre’s 600 and 30 represent",
+  "Matching Andre’s steps to Elena’s groups",
+  "432 ÷ 16, before the cool-down"
+ ],
+ "inClass": {
+  "launch": "“This is Elena’s method for 657 ÷ 3. What does it show?”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m2",
+   "m5",
+   "m6"
+  ]
+ },
+ "beforeClass": [
+  "Have graph paper for every student, for lining up digits (IM).",
+  "Have base-ten blocks or paper cutouts ready for anyone who needs them (IM).",
+  "Be ready to display Elena’s 372 ÷ 3 diagrams, her 657 ÷ 3 diagram, and Andre’s work with the questions covered.",
+  "Know the answers: 124, 219, 224; 9.3: 148, 223, 95, 27; cool-down 385."
+ ]
+}

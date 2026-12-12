@@ -1,0 +1,375 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 11.3 (Using Long Division to Calculate Quotients). It is the lesson’s only required activity: 11.2 is optional in IM. It carries IM’s second goal (long division with a decimal quotient, explained orally), which the cool-down tests (22 ÷ 5 and 7 ÷ 8 by long division). IM’s English-learner support for 11.3 is Stronger and Clearer Each Time (MLR 1), in the synthesis, on Noah’s claim about 10 ÷ 3.",
+  "IM gives two goals. The CLO is built on goal 2 (long division, “explain (orally)”), the one the cool-down tests. Goal 1 (interpret methods in terms of “unbundling”) is carried by the testable object: the 20-tenths reason is the unbundling idea said about long division.",
+  "Testable object: the 20-tenths reason, each pair’s answer to “Lin put a 0 after the remainder of 2. Why? Why does this 0 not change the value of the quotient?” IM doesn’t name it. Question 3 (4 ÷ 5, 1 ÷ 25) and Noah’s 10 ÷ 3 test whether it holds, and the cool-down’s 7 ÷ 8 needs it three times.",
+  "Upstream: two rehearsed moments come before the crux, one in the warm-up (m1, IM’s “start from scratch” misconception) and one in optional 11.2 (m2, stopping at “$67 r 3”). If 11.2 is cut, m2 drops out and the crux keeps its four.",
+  "IM’s moments: m1 (warm-up misconception), m4 (IM’s synthesis point about 1 ÷ 25), m5 (IM’s repeating-decimal misconception), m6 and m7 (IM’s MLR1 routine and its listener prompts; m7’s say line is IM’s prompt, word for word). Premo’s: m2 ($67 r 3), m3 (the 0 “changes” 2 to 20), m8 (the language moment).",
+  "Doubt: IM’s answer to “Do you agree with him?” (Noah) is “Yes.” Long division still runs on 10 ÷ 3, giving 3.333…; what Noah gets right is that a remainder always comes back. The crux synthesis sounds line says that and doesn’t rule on “cannot use.” A reviewer should check the wording against IM’s intent. IM’s MLR1 support also ends “situations in which long division does not work”, with no full stop.",
+  "IM’s printed long division for 5 ÷ 4 (11.3 response, question 3a, Teacher Guide page 224) shows 10, minus 10, 8, minus 8 where the working is 10, minus 8, leaving 2, then 20. The quotient 1.25 is right. Nothing here repeats the printed rows. For corrections.json.",
+  "IM’s synthesis bullet says “Problems like \\(1 \\div 3\\)” though the task asks about 10 ÷ 3; both leave a remainder of 1 each time. IM’s MLR7 support for 11.2 has a typo: “what it different”. IM’s 11.2 answer prints “$67 dollars”.",
+  "Math checked: 11.1 400 ÷ 8 = 50, 80 ÷ 8 = 10, 16 ÷ 8 = 2, 50 + 10 + 2 = 62, 8 × 62 = 496. 11.2 62 ÷ 5: 5 tens, 1 ten left, 12 ones in 5 groups of 2 leaves 2 ones = 20 tenths, 4 tenths each: 12.4 (5 × 12.4 = 62). 511 ÷ 5: 500, 10, 1.0 → 100 + 2 + 0.2 = 102.2 (5 × 102.2 = 511). 271 ÷ 4 = 67 r 3; 300 cents ÷ 4 = 75; $67.75 (4 × 67.75 = 271). 11.3 126 ÷ 8 = 15.75 (8 × 15.75 = 126); 90 ÷ 12 = 7.5; 5 ÷ 4 = 1.25; 4 ÷ 5 = 0.8; 1 ÷ 8 = 0.125; 1 ÷ 25 = 0.04; 10 ÷ 3 = 3.333…, remainder 1 at every step. Cool-down 22 ÷ 5 = 4.4; 7 ÷ 8 = 0.875 (70 − 64 = 6, 60 − 56 = 4, 40 − 40 = 0). Lesson-synthesis check 3 ÷ 4 = 0.75 (30 tenths − 28 = 2 tenths, 20 hundredths ÷ 4 = 5).",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "11.3",
+ "cruxWhy": "11.3 is where students use long division on whole numbers whose quotient is a decimal, the skill the cool-down asks for. They explain why Lin writes a 0 after a remainder, then meet 1 ÷ 25 and 10 ÷ 3. IM’s language support for 11.3, Stronger and Clearer Each Time (MLR 1), revises the answer to Noah.",
+ "object": {
+  "name": "the 20-tenths reason",
+  "what": "Each pair’s answer to why Lin put a 0 after the remainder of 2: 2 ones are 20 tenths, so the value doesn’t change. 1 ÷ 25, Noah’s 10 ÷ 3 and the cool-down test it."
+ },
+ "goal": "Students use long division to divide whole numbers when the quotient is a decimal. They explain each step past the ones place: the remainder is unbundled into tenths, hundredths and so on.",
+ "rigorCheck": "Does every pair still write the 20-tenths reason before the class takes on 1 ÷ 25 and Noah’s claim about 10 ÷ 3?",
+ "watchFor": {
+  "11.1": "A student starts 496 ÷ 8 from scratch instead of using 50, 10 and 2.",
+  "11.2": "A student answers the prize question with “$67 r 3” and stops.",
+  "11.3": "A student says Lin’s 0 changes the value: “2 became 20.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "11.1",
+   "kind": "im-misconception",
+   "see": "For 496 ÷ 8, a student starts dividing from the 4 again and loses track.",
+   "means": "They know how to divide, but don’t see 496 as 400 + 80 + 16. The first three answers already add up to it.",
+   "say": "How could your first three answers help with this one?",
+   "dont": "Write 400 + 80 + 16 on the board for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may start from scratch when evaluating the final question.",
+   "rehearse": true,
+   "criteria": [
+    "Pointed back to the first three expressions",
+    "Let the student find how they add to 496",
+    "Didn’t split 496 for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "11.2",
+   "kind": "student-thinking",
+   "see": "For the $271 prize shared by 4 students, a student writes “$67 r 3” and puts the pencil down.",
+   "means": "The division to the ones is right. They don’t yet see that the 3 leftover dollars can be split into smaller units.",
+   "say": "Can the four students share the last $3? How?",
+   "dont": "Tell them each student gets 75 cents more.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked whether the $3 can still be shared",
+    "Let the student choose the smaller unit",
+    "Didn’t give the 75 cents"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "11.3",
+   "kind": "student-thinking",
+   "see": "For “Why does this 0 not change the value of the quotient?” a pair writes: “It does. The 2 became 20.”",
+   "means": "They read the 20 as 20 ones. On the right of Lin’s dotted line, the 0 is in the tenths place: 20 tenths, the same as 2 ones.",
+   "say": "20 what? Ones or tenths? Look at Lin’s dotted line.",
+   "dont": "Tell them it’s 20 tenths.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what unit the 20 is in",
+    "Pointed them to the dotted line between ones and tenths",
+    "Let the pair say 20 tenths themselves"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "11.3",
+   "kind": "student-thinking",
+   "see": "For 1 ÷ 25, a student writes 0.4.",
+   "means": "They found 4 groups of 25 in 100, but put the 4 in the tenths place. No 25s fit in 10 tenths, so the tenths digit is 0.",
+   "say": "How many 25s fit in 10 tenths?",
+   "dont": "Write the extra 0 into their quotient.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Problems like \\(1 \\div 25\\) are challenging because the first step is 0: there are zero groups of 25 in 1."
+  },
+  {
+   "id": "m5",
+   "activityId": "11.3",
+   "kind": "im-misconception",
+   "see": "On 10 ÷ 3, a student has written 3.333 and erases it: “I keep getting 1 left. I did it wrong.”",
+   "means": "Their long division is right. They expect every division to end; this one repeats.",
+   "say": "Compare with your partner. Same remainder each time?",
+   "dont": "Tell them to stop and round the answer.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may be perplexed by the repeating decimals in the last question and think that they have made a mistake."
+  },
+  {
+   "id": "m6",
+   "activityId": "11.3",
+   "kind": "run-routine",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "Every student has written an answer to Noah’s claim about 10 ÷ 3. The first partner round is about to start.",
+   "means": "Stronger and Clearer gives students rounds of feedback, so their written reasoning gets clearer each time. IM uses it for the answer to Noah.",
+   "say": "Find a partner. Ask one question about their answer.",
+   "runSheet": [
+    {
+     "step": "Each student writes an answer to Noah: do you agree or disagree, and why?"
+    },
+    {
+     "step": "Students meet 2–3 partners in a row to share and get feedback."
+    },
+    {
+     "step": "Listeners use IM’s prompts: “Can you explain why there is always a remainder?” and “What number always remains?”"
+    },
+    {
+     "step": "Students revise their writing based on the feedback.",
+     "minutes": 2
+    }
+   ],
+   "dont": "Skip the rounds and read one good answer to the class.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Give students time to meet with 2–3 partners to share and get feedback on their responses.",
+   "rehearse": true,
+   "criteria": [
+    "Started from each student’s own written answer",
+    "Gave listeners a prompt to ask",
+    "Left time to revise before the discussion"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "11.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "A listener hears their partner’s answer to Noah and says: “Yeah, I agree. Good.” Both sit back.",
+   "means": "Stronger and Clearer works when listeners press for detail. Agreement gives the writer nothing to add.",
+   "say": "What number always remains?",
+   "dont": "Let the round end on “I agree.”",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "Provide listeners with prompts that will help their partners strengthen their ideas and clarify their language",
+   "rehearse": true,
+   "criteria": [
+    "Gave the listener a question to ask, not a verdict",
+    "Pointed the question at the remainder",
+    "Didn’t end the round on agreement"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "11.3",
+   "kind": "language",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "Asked why Lin wrote the 0, a student says: “You bring down a zero.” Asked why, they say: “That’s what you do.”",
+   "means": "The step is right. The reason, that the remainder of 2 ones is 20 tenths, isn’t in words yet.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me the 2 ones as tenths. How many tenths?",
+     "move": "They trade 2 ones for tenths with blocks or a drawing, then say or write the tenths with their support. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They swap 2 ones pieces for 20 tenths pieces and point to them."
+    },
+    "developing": {
+     "say": "What is the remainder in tenths? Use your support.",
+     "move": "With their support, they tell a partner the remainder and what it is in tenths, then add it to their answer. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw a line in Lin’s work between the ones and the tenths and label each side."
+    },
+    "expanding": {
+     "say": "Why doesn’t that zero change 62 ÷ 5? Say it with tenths.",
+     "move": "They explain in their own words why the 0 stands for tenths, then make it clearer once after a partner’s question. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point to the 2 and the 0 on either side of Lin’s dotted line."
+    }
+   },
+   "dont": "Say the reason for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level for the remainder and its tenths",
+    "Matched the way in to the student’s level",
+    "Didn’t say the reason for them"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "11.1",
+   "type": "build",
+   "says": "“50 and 10 and 2 is 62.”",
+   "why": "They split 496 into the first three dividends.",
+   "shows": "Partial quotients, the idea IM wants drawn out: divide the parts, then add.",
+   "from": "im",
+   "evidence": "highlight how the quotients of \\((400\\div8) + (80\\div8) + (16\\div8)\\) can be used to find \\(496\\div8\\)"
+  },
+  {
+   "activityId": "11.1",
+   "type": "almost",
+   "says": "“60, because 8 times 60 is 480.” Then stuck on the 16.",
+   "why": "They found a big partial quotient first.",
+   "shows": "A good start; the leftover 16 is 2 more groups of 8.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.2",
+   "type": "error",
+   "says": "“$67 r 3” for the prize.",
+   "why": "In earlier lessons, a remainder was where division stopped.",
+   "shows": "They divided the dollars right. Unbundling dollars into cents is the step left.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.2",
+   "type": "almost",
+   "says": "“102 r 1” for 511 ÷ 5.",
+   "why": "They stopped at the ones place.",
+   "shows": "Their partial quotients, 100 and 2, are right. The 1 left can become 10 tenths.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.2",
+   "type": "build",
+   "says": "“$3 is 300 pennies, so 75 pennies each.”",
+   "why": "They unbundled dollars into a smaller unit they know.",
+   "shows": "The same move as ones into tenths, in money.",
+   "from": "im",
+   "evidence": "Since 300 pennies can be divided into 4 groups of 75 pennies"
+  },
+  {
+   "activityId": "11.3",
+   "type": "error",
+   "says": "“The 0 changes it. The 2 became 20.”",
+   "why": "They read 20 as 20 ones.",
+   "shows": "They track the digits well. Naming the place, tenths, is the step left.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.3",
+   "type": "error",
+   "says": "“0.4” for 1 ÷ 25.",
+   "why": "They found 4 groups of 25 in 100 but skipped the 0 in the tenths place.",
+   "shows": "They can divide 100 by 25. Tracking places past the decimal point is the step left.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.3",
+   "type": "almost",
+   "says": "“15 r 6” for 126 ÷ 8.",
+   "why": "They stopped where whole-number long division stops.",
+   "shows": "Every step to the ones is right. Writing a decimal point and a 0 keeps it going.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.3",
+   "type": "build",
+   "says": "“20 tenths is 5 equal groups of 4 tenths.”",
+   "why": "They read the 4 in Lin’s quotient as tenths.",
+   "shows": "Place value past the decimal point: the 20-tenths reason in their words.",
+   "from": "im",
+   "evidence": "20 tenths is 5 equal groups of 4 tenths"
+  },
+  {
+   "activityId": "11.3",
+   "type": "almost",
+   "says": "“3.333… I keep getting 1 left, so I did it wrong.”",
+   "why": "They expect every division to end.",
+   "shows": "Their long division is right. Some decimals repeat, which grade 7 takes up.",
+   "from": "im",
+   "evidence": "Students may be perplexed by the repeating decimals in the last question and think that they have made a mistake."
+  },
+  {
+   "activityId": "11.3",
+   "type": "stretch",
+   "says": "“\\(\\frac45\\) is 0.8, so \\(\\frac45\\) of something is 80% of it.”",
+   "why": "They link the decimal to the percentages of Unit 3.",
+   "shows": "One number, three names: a fraction, a decimal and a percentage.",
+   "from": "im",
+   "evidence": "the fact that \\(\\frac{4}{5} = 0.8\\) means that \\(\\frac{4}{5}\\) of a quantity is 80% of that quantity"
+  },
+  {
+   "activityId": "11.3",
+   "type": "language",
+   "says": "“You bring down a zero. That’s what you do.”",
+   "why": "The step is ahead of the words.",
+   "shows": "They know the move; “the remainder is 20 tenths” is the reason they can learn to say.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Pairs study Lin’s long division of 62 ÷ 5. After a remainder of 2, she draws a dotted line and a decimal point. She writes a 0 after the 2, then a 4 in the quotient.",
+  "question": "What will most pairs write for “Why does this 0 not change the value of the quotient?”",
+  "countQuestion": "How many pairs will say the 2 ones are 20 tenths?",
+  "countUnit": "pairs will say 20 tenths.",
+  "tell": "If few do, the 0 is a step to them, not a place value, and 1 ÷ 25 will break. That’s the first crux moment you’ll rehearse.",
+  "activityIds": [
+   "11.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR1: Stronger and Clearer Each Time",
+  "phase": "synthesis",
+  "produceToday": [
+   "remainder",
+   "tenths",
+   "decimal point",
+   "quotient"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "On read 2, they point to the remainder and the 0 in Lin’s work. In the partner rounds, they trade ones for tenths with blocks or a drawing, then say the tenths. They can work it out first in any language they share with a partner.",
+    "frame": "There is a remainder of ___. I write a decimal point and a ___.",
+    "does": "They can do the long division steps to the ones and point to the remainder.",
+    "reaching": "Saying what the remainder becomes in tenths.",
+    "stretch": "___ ones are ___ tenths, so each group gets ___ tenths."
+   },
+   "developing": {
+    "entry": "On read 3, they suggest a way to see the 2 ones as smaller pieces, such as tenths. In each round, they read their answer with their support and add one detail. They can work it out first in any language they share with a partner.",
+    "frame": "There was a remainder of ___, so I wrote a decimal point and a zero.",
+    "does": "They can tell a partner, in short phrases, which step comes next.",
+    "reaching": "Saying why the zero is there: the remainder in tenths.",
+    "stretch": "The quotient is ___ because ___ ones are the same as ___ tenths."
+   },
+   "expanding": {
+    "entry": "On read 3, they suggest a way that would work for any remainder, not only this one. In each round, they explain why the remainder comes back, then make it clearer once. They can work it out first in any language they share with a partner.",
+    "frame": "Because the remainder is ___, I ___, which means the quotient has ___.",
+    "does": "They can explain the steps of one long division in their own words.",
+    "reaching": "Explaining each zero they write as a smaller place value.",
+    "stretch": "The zero I wrote doesn’t change the value, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "11.2",
+   "note": "Optional in IM. If you cut it, show Mai’s diagram for 62 ÷ 5 during Lin’s first question, so students still see 2 ones as 20 tenths."
+  },
+  {
+   "activityId": "11.1",
+   "note": "Keep it short: four answers, then how 50, 10 and 2 make 62."
+  },
+  {
+   "activityId": "11.3",
+   "note": "Never cut Lin’s first question or the 1 ÷ 25 and 10 ÷ 3 discussion. If short, do 126 ÷ 8 only, and 4 ÷ 5 and 1 ÷ 25 from the third set."
+  }
+ ],
+ "neverCut": [
+  "Every pair’s reason for Lin’s 0",
+  "Modeling 5 ÷ 4 before the last sets",
+  "The 1 ÷ 25 and 10 ÷ 3 discussion",
+  "At least two partner rounds on Noah’s claim"
+ ],
+ "inClass": {
+  "launch": "“Look at Lin’s work. Why did she write a 0 after the 2?”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m3",
+   "m6",
+   "m8"
+  ]
+ },
+ "beforeClass": [
+  "Have graph paper ready for every pair, as IM suggests, to line up digits.",
+  "Have base-ten blocks or paper cut-outs of base-ten units ready, as IM suggests, for trading ones for tenths.",
+  "For Stronger and Clearer: post IM’s listener prompts, “Can you explain why there is always a remainder?” and “What number always remains?”",
+  "Know the answers: 12.4, 102.2, $67.75; 15.75, 7.5; 1.25, 0.8, 0.125, 0.04."
+ ]
+}

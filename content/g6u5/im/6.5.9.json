@@ -1,0 +1,333 @@
+{
+ "code": "6.5.9",
+ "title": "Using the Partial Quotients Method",
+ "section": "Dividing Decimals",
+ "goals": [
+  {
+   "text": "Comprehend that the phrase “partial quotients” (in spoken and written language) refers to decomposing a division problem.",
+   "modes": []
+  },
+  {
+   "text": "Divide whole numbers that result in a whole-number quotient, and explain the reasoning (using words and other representations).",
+   "modes": [
+    "other representations"
+   ]
+  },
+  {
+   "text": "Interpret different methods for computing the quotient of whole numbers, i.e., base-ten diagrams and partial quotients, and evaluate (orally) their usefulness.",
+   "modes": [
+    "orally"
+   ]
+  }
+ ],
+ "targets": [
+  "I can use the partial quotients method to find a quotient of two whole numbers when the quotient is a whole number."
+ ],
+ "narrative": [
+  "Prior to grade 6, students reasoned about division of whole numbers and decimals to the hundredths in different ways. In this first lesson on division, they revisit two methods for finding quotients of whole numbers without remainder: using base-ten diagrams and using partial quotients. Reviewing these strategies reinforces students’ understanding of the underlying principles of base-ten division—which are based on the structure of place value, the properties of operations, and the relationship between multiplication and division—and paves the way for understanding the long division algorithm. Here, partial quotients are presented as vertical calculations, which also foreshadows long division.",
+  "In a previous unit, students revisited the two meanings of division—as finding the number of equal-size groups and finding the size of each group. Division is likewise interpreted in both ways here (MP2). When using base-ten diagrams or dividing by a small whole-number divisor, it is often natural to think about finding the size of each group. When using partial quotients, it may be more intuitive to think of division as finding the number of groups (e.g., \\(432 \\div 16\\) can be viewed as “how many 16s are in 432?”)."
+ ],
+ "materials": [
+  "Graph paper"
+ ],
+ "preparation": [
+  "Students draw base-ten diagrams in this lesson. If drawing them is a challenge, consider giving students access to:",
+  "Commercially produced base-ten blocks, if available.",
+  "Paper copies of squares and rectangles (to represent base-ten units), cut up from copies of the blackline master of the second lesson in the unit.",
+  "Digital applet of base-ten representations https://ggbm.at/zqxRkhMh",
+  "Some students might find it helpful to use graph paper to help them align the digits as they divide using the partial quotients method. Consider having graph paper accessible throughout the lesson."
+ ],
+ "standards": {
+  "buildingOn": [
+   "5.NBT.B.6"
+  ],
+  "addressing": [],
+  "buildingTowards": []
+ },
+ "activities": [
+  {
+   "id": "9.1",
+   "slot": "warm-up",
+   "title": "Using Base-Ten Diagrams to Calculate Quotients",
+   "minutes": 5,
+   "purpose": null,
+   "purposeEvidence": null,
+   "routines": [
+    "Think Pair Share"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [
+     "5.NBT.B.6"
+    ],
+    "addressing": [],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "Prior to grade 6, students have solved division problems using their understanding of place value and the idea of creating equal-size groups. This warm-up relies on those concepts to prepare students for more-abstract work in later lessons. The divisor and dividend are chosen so that the hundreds in the dividend can be partitioned into equal groups but the tens cannot. The quotient, however, is a whole number. The key ideas that would enable students to ultimately divide a decimal by a decimal are present in this example:",
+    "A number can be decomposed to make the division convenient, e.g., 372 can be viewed as 300 + 60 + 12.",
+    "Place value, expressed in the form of base-ten diagrams, plays a very important role in division."
+   ],
+   "launch": [
+    "Arrange students in groups of 2. Display Elena’s method for all to see and use as a reference. Give students 1 minute of quiet think time and 2 minutes to discuss with a partner. Follow with a whole-class discussion."
+   ],
+   "task": [
+    "Elena used base-ten diagrams to find \\(372 \\div 3\\). She started by representing 372.",
+    "[image: Base ten diagram representing 372. 3 large squares labeled, 3 hundreds, 7 rectangles labeled, 7 tens, and 2 small squares labeled, 2 ones. ] [image: Expand image]",
+    "She made 3 groups, each with 1 hundred. Then, she put the tens and ones in each of the 3 groups. Here is her diagram for \\(372 \\div 3\\).",
+    "[image: 3 groups of base-ten blocks. Each group consists of 1 large square labeled, hundreds, 2 rectangles labeled, tens, and 4 small squares labeled, ones.] [image: Expand image]",
+    "Discuss with a partner: Elena’s diagram for 372 has 7 tens. The one for \\(372 \\div 3\\) has only 6 tens. Why?",
+    "Where did the extra ones (small squares) come from?"
+   ],
+   "response": [
+    "Answers vary. Sample reasoning: Elena first put the 3 hundreds into 3 groups, placing 1 hundred in each group. Then she put 6 of the 7 tens into 3 groups, giving 2 tens to each group. She traded the remaining ten with 10 ones. Combining these 10 ones with the original 2 ones, she then has 12 ones. Elena put the 12 ones into 3 groups, putting 4 ones in each group. Each group then has 124, so \\(372 \\div 3 = 124\\)."
+   ],
+   "misconceptions": [
+    "If students have difficulty making sense of Elena’s method, consider demonstrating her process with actual base-ten blocks or paper cutouts."
+   ],
+   "synthesis": [
+    "Highlight Elena’s process of separating base-ten units into equal groups. Discuss:",
+    "Which base-ten unit(s) did Elena unbundle or break up? (She unbundled a tens unit.)",
+    "Why? What did unbundling accomplish? (She had only 1 ten left and there are 3 equal groups. Unbundling as smaller units made it possible to place the 1 ten in the 3 groups.)",
+    "Is there another way that Elena could have made 3 equal groups out of the base-ten units? (She could have unbundled other larger units into smaller units—e.g., the 3 hundreds as 30 tens or all 7 tens as 70 ones—but it was not necessary.)",
+    "How might one find \\(378 \\div 3\\) using Elena’s method? (By thinking of 378 as 3 hundreds, 6 tens, and 18 ones and placing them into 3 equal groups.)"
+   ],
+   "extension": null,
+   "ell": [],
+   "access": []
+  },
+  {
+   "id": "9.2",
+   "slot": "activity",
+   "title": "Using the Partial Quotients Method to Calculate Quotients",
+   "minutes": 15,
+   "purpose": "new-representation",
+   "purposeEvidence": "They learn that, in addition to using base-ten diagrams, they can also form equal-size groups using only numbers and by thinking in terms of partial quotients.",
+   "routines": [
+    "MLR5: Co-Craft Questions"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [
+     "5.NBT.B.6"
+    ],
+    "addressing": [],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "Here, students continue to find quotients of whole numbers by thinking about equal-size groups and place value. They learn that, in addition to using base-ten diagrams, they can also form equal-size groups using only numbers and by thinking in terms of partial quotients. Just as they had used diagrams to place base-ten units—first hundreds, then tens, and then ones—into equal groups until all units are placed, they can distribute base-ten units of a number into equal groups until all of the units are placed."
+   ],
+   "launch": [
+    "Keep students in groups of 2. Display the following diagram for all to see, and explain that it shows Elena’s method of finding \\(657 \\div 3\\). Give students a minute to analyze the diagram, determine what the quotient is, and be prepared to explain what the diagram shows.",
+    "[image: Base ten diagrams.] [image: Expand image]",
+    "Give partners 1 minute to discuss their understanding of the diagram. Afterwards, consider asking a student to share with the class. Look for an explanation along the lines of the following:",
+    "First, use the 6 hundreds to make 3 equal groups of 200.",
+    "Then use 3 tens of the 5 tens to make 3 equal groups of 10.",
+    "Unbundle the remaining 2 tens into 20 ones, combine them with the 7 ones, and split the 27 ones into 3 equal groups of 9.",
+    "If time permits, invite other students to elaborate on the presented explanations or share alternative analyses.",
+    "Keep Elena’s method from the previous task displayed for students to reference. Give students 7–8 minutes to think about and discuss Andre’s method in the first question and to complete the activity.",
+    "Provide access to graph paper. Tell students that they may find the grid helpful for aligning the digits when finding partial quotients."
+   ],
+   "task": [
+    "Andre calculated \\(657 \\div 3\\) using a method that was different from Elena’s.",
+    "[image: Method of calculating 657 divided by 3, 4 steps.] [image: Expand image]",
+    "Description: <p>Method of calculating 657 divided by 3, 4 steps. First step, 1 row, 3, long division symbol with 657 inside. Second step, 4 rows. First row: 200. Second row. 3, long division symbol with 657 inside. Third row: minus 600. Horizontal line. Fourth row: 57. Third step, 10 rows. First row: 9. Second row: 10. Third row: 200. Fourth row: 3, long division symbol with 657 inside. Fifth row: minus 600. Horizontal line. Sixth row: 57. Seventh row: minus 30. Horizontal line. Eighth row: 27. Ninth row: minus 27. Horizontal line. Tenth row: 0. Fourth step: Same as third step, but with 219 at the top row.</p>",
+    "Andre subtracted 600 from 657. What does the 600 represent?",
+    "Andre wrote 10 above the 200, and then subtracted 30 from 57. How is the 30 related to the 10?",
+    "What do the numbers 200, 10, and 9 represent?",
+    "What is the meaning of the 0 at the bottom of Andre’s work?",
+    "How might Andre calculate \\(896 \\div 4\\)? Explain or show your reasoning."
+   ],
+   "response": [
+    "1.",
+    "The 600 represents 3 groups of 2 hundreds.",
+    "The 30 represents 3 tens that were distributed equally into 3 groups (1 ten in each).",
+    "The 200, 10, and 9 represents the contents of each group: 2 hundreds, 1 ten, and 9 ones.",
+    "The 0 means that after subtracting 3 times 219 from 657, there is no remainder.",
+    "2. Andre could calculate \\(896 \\div 4\\) like this.",
+    "[diagram: a partial quotients calculation of 896 divided by 4. 896 inside the division bar, 4 outside. Subtract 800, leaving 96. Subtract 80, leaving 16. Subtract 16, leaving 0. Above the bar, the partial quotients 200, 20 and 4 are stacked, and 224 is boxed at the top.]"
+   ],
+   "misconceptions": [
+    "When using the partial quotients method, students might make subtraction or multiplication errors because they did not line up the numbers appropriately. Prompt students to compare the structure of Andre’s work with their own or to check if they have aligned like units in their vertical calculations."
+   ],
+   "synthesis": [
+    "Make sure students understand how the steps in Elena’s method and Andre’s method correspond. Discuss:",
+    "Elena’s diagram shows 3 groups of 2 hundreds. Where in Andre’s method do we see the same value? (In the 600 subtracted from 657.)",
+    "Where in Elena’s work do we see the 30 that Andre subtracts from 57? (In the 3 groups of 1 ten.)",
+    "Do Andre and Elena both get the same answer? Why? (Yes, because they both distributed 657 into 3 equal groups.)",
+    "Tell students that Andre’s method is an example of the partial quotients method, in which we divide a part of the dividend at a time, obtaining part of the quotient each time. In this case, the first partial quotient is 200, next is 210 (from \\(200+10\\)), and last is the quotient 219 (from \\(200+10+9\\)). We can still view a division expression such as \\(657 \\div 3\\) as a question asking “How many are in each group if I divide 657 into 3 equal groups?”",
+    "With the partial quotients method, we can take any amount we choose out of 657 and place it into the 3 equal groups. It is often helpful to take out the amount in each place value and distribute it into groups. The values placed in each group are partial quotients. Once we have distributed all of 657, we can add the partial quotients to find \\(657 \\div 3\\).",
+    "If time allows, discuss how to find the value of \\(655 \\div 5\\) using the partial quotients method. Ask students what value might be reasonable to take out first, second, etc. (e.g., taking out 100 or 120 is a reasonable first move)."
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR5: Co-Craft Questions",
+     "phase": "launch",
+     "domains": [
+      "writing",
+      "conversing"
+     ],
+     "principles": [
+      "cultivate-conversation",
+      "maximize-meta-awareness"
+     ],
+     "text": "Writing, Conversing: MLR5 Co-Craft Questions. Display Andre’s division method without revealing the questions that follow. Ask students to write down questions they have for Andre. Invite students to compare their questions with a partner before sharing with the whole class. Highlight questions that ask about what specific numbers mean or represent in the given work. Finally, reveal the actual questions students are expected to work on. This will help students produce language related to representations of division.",
+     "principleLine": "Design Principle(s): Cultivate conversation; Maximize meta-awareness"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Internalize Comprehension",
+     "text": "Representation: Internalize Comprehension. Demonstrate and encourage students to use color coding and annotations to highlight connections between representations in a problem. For example, use color coding to highlight connections between the partial quotients in Andre’s and Elena’s method for calculating \\(657 \\div 3\\).",
+     "supports": [
+      "Visual-spatial processing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9.3",
+   "slot": "activity",
+   "title": "What’s the Quotient?",
+   "minutes": 15,
+   "purpose": "mastery",
+   "purposeEvidence": "In this lesson, students choose how to perform division—by drawing diagrams or by using the partial quotients method.",
+   "routines": [
+    "MLR7: Compare and Connect"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [
+     "5.NBT.B.6"
+    ],
+    "addressing": [],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this lesson, students choose how to perform division—by drawing diagrams or by using the partial quotients method. As they work with larger dividends and divisors, students observe the merits and potential drawbacks of each method. They see that base-ten diagrams are useful because they are concrete and help to visualize the meaning of division, but drawing all the pieces is cumbersome if the numbers are large. The partial quotients method relies on the same principles but will work for any numbers without the need for elaborate drawings. Students use these observations to decide on appropriate methods to use.",
+    "Earlier, when introducing Andre’s method and partial quotients, we had interpreted \\(657 \\div 3\\) as answering the question: “How much is in each group if 657 is divided into 3 equal groups?” For example, when Andre took out 600, we interpreted it as: “600 is 3 groups of 200.” This interpretation is helpful for making the connection to Elena’s base-ten diagrams, in which she divided base-ten units into 3 groups.",
+    "Note, however, that we can also interpret the division expression as asking: “How many groups of 3 are in 657?” This interpretation can likewise be represented using diagrams, though it would be highly impractical to draw 219 groups of 3. It is not impractical for students to think about partial quotients this way, however. For instance, they could take out 600, ask “how many groups of 3 are in 600?” and write down a partial quotient of 200 to represent 200 groups of 3 (instead of 3 groups of 200)."
+   ],
+   "launch": [
+    "Remind students that Elena drew base-ten diagrams to represent equal groups, while Andre took out smaller amounts from the dividend, found those quotients, and then combined the partial quotients together. Tell students that in this activity they choose a method to perform division. Encourage them to refer to Elena and Andre’s methods from the previous activities, or display Elena and Andre’s methods for all to see.",
+    "Keep students in groups of 2. Give students 2–3 minutes to discuss the first question with a partner and 8–10 minutes of quiet work time on the remaining questions. Provide access to graph paper."
+   ],
+   "task": [
+    "Find the quotient of \\(1,\\!332 \\div 9\\) using one of the methods you have seen so far. Show your reasoning.",
+    "Find each quotient and show your reasoning. Use the partial quotients method at least once.",
+    "\\(1,\\!115 \\div 5\\)",
+    "\\(665 \\div 7\\)",
+    "\\(432 \\div 16\\)"
+   ],
+   "response": [
+    "1. 148. Sample reasoning: First, I subtract 9 groups of 100, which leaves 432. Then, I subtract 9 groups of 40 and that leaves 72. I know that 72 is 9 groups of 8. So \\(1,\\!332 \\div 9\\) is \\(100 + 40 + 8\\), which equals 148.",
+    "[diagram: a partial quotients calculation of 1,332 divided by 9. 1,332 inside the division bar, 9 outside. Subtract 900, leaving 432. Subtract 360, leaving 72. Subtract 72, leaving 0. Above the bar, the partial quotients 100, 40 and 8 are stacked, and 148 is boxed at the top.]",
+    "2.",
+    "a.",
+    "[diagram: a partial quotients calculation of 1,115 divided by 5. 1,115 inside the division bar, 5 outside. Subtract 1,000, leaving 115. Subtract 100, leaving 15. Subtract 15, leaving 0. Above the bar, the partial quotients 200, 20 and 3 are stacked, and 223 is boxed at the top.]",
+    "b.",
+    "[diagram: a partial quotients calculation of 665 divided by 7. 665 inside the division bar, 7 outside. Subtract 630, leaving 35. Subtract 35, leaving 0. Above the bar, the partial quotients 90 and 5 are stacked, and 95 is boxed at the top.]",
+    "c.",
+    "[diagram: a partial quotients calculation of 432 divided by 16. 432 inside the division bar, 16 outside. Subtract 320, leaving 112. Subtract 80, leaving 32. Subtract 32, leaving 0. Above the bar, the partial quotients 20, 5 and 2 are stacked, and 27 is boxed at the top.]"
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Focus the discussion on showcasing the advantages and disadvantages of each method. Ask students to indicate which division method they preferred for the first two problems. Then, ask students who used base-ten diagrams to share the challenges of using this method to divide. Possible responses include:",
+    "When the divisor is large, it takes a long time to draw all of the equal groups.",
+    "When the dividend or divisor is large, it is difficult to tell how much I have used up or placed in groups and how much remains.",
+    "When the dividend or divisor is large, it is difficult to check my work, i.e., to see that all of the equal groups add up to the value of the dividend.",
+    "Ask students who used the partial quotients to name the challenges of using this method for division? Possible responses include:",
+    "I was not sure how to decide what amount to take out at each step.",
+    "Sometimes I could not find familiar numbers to take out.",
+    "I took out too little at a time, so it ended up taking a long time.",
+    "I thought I had placed everything into equal groups but I ended up with a leftover.",
+    "Show that many of the challenges of using base-ten diagrams are eliminated by using the partial quotients method and explain that in future lessons the partial quotients method will be refined to help deal with its challenges."
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR7: Compare and Connect",
+     "phase": "synthesis",
+     "domains": [
+      "speaking",
+      "listening",
+      "writing"
+     ],
+     "principles": [
+      "optimize-output",
+      "maximize-meta-awareness"
+     ],
+     "text": "Writing, Speaking, Listening: MLR7 Compare and Connect. As students discuss the first question with a partner, ask them to identify what is similar and what is different about the approaches used. Provide sentence frames to help students organize their thinking as they share their answer. For example, “In using ____________, first, I _________, next, I ___________, then, I ____________, and finally, I _____________.” Follow with a whole-class discussion centered around the advantages and disadvantages of each method. Consider charting the responses. Listen for comments noting the effects of a large dividend or divisor, leftover amounts, or decisions about what amount to take out. This will help students connect other students’ approaches to division to their own approach and decide which method is more efficient to use and why.",
+     "principleLine": "Design Principle(s): Optimize output (for comparison); Maximize meta-awareness"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Develop Language and Symbols",
+     "text": "Representation: Develop Language and Symbols. Use virtual or concrete manipulatives to connect symbols to concrete objects or values. For example, provide access to physical or virtual base-ten blocks as alternatives to drawing diagrams.",
+     "supports": [
+      "Conceptual processing"
+     ]
+    }
+   ]
+  }
+ ],
+ "lessonSynthesis": [
+  "Recall that one way to think of division is as a process of splitting a value into equal-size groups and finding the size of one group. We can represent the groups and contents of each group using base-ten diagrams. Let’s take \\(456 \\div 4\\) as an example. We start by representing 456 with drawings of 4 hundreds, 5 tens, and 6 ones.",
+  "How might we start dividing the pieces? (We can do it by place value. We draw 4 groups, put 1 hundred into each group, and then put 1 ten into each group.)",
+  "What happens if there’s a remainder, e.g., after putting 1 ten into each group, we still have 1 ten left? (We can unbundle the 1 ten into 10 ones.)",
+  "What does unbundling accomplish? (It allows us to have smaller units to divide. Here we combine the 10 ones and 6 ones, and then divide 16 ones into 4 groups of 4.)",
+  "How do we find the value of the quotient? (The value of all the pieces in each group is the quotient.)",
+  "We can also find quotients without drawing a diagram and by using the partial quotients method.",
+  "How is the partial quotient method similar to drawing base-ten diagrams? (We still pay attention to place value and think in terms of equal-size groups.)",
+  "How is it different than drawing diagrams? (With partial quotients, we use only numbers, and we don’t have to divide the entirety of each base-ten unit at once. We can decide the amount to divide each round, e.g., we could first divide 200 into 4 groups, then another 200 into 4 groups, etc.)",
+  "What might be the advantages of using base-ten diagrams? (It is concrete. It helps us visualize the number being divided.)",
+  "What are the advantages of using partial quotients to divide numbers? (There is no need to draw all the pieces being divided or all the groups. There is flexibility in how we divide.)",
+  "Do you have a preferred method for finding decimal quotients? Explain your reasoning."
+ ],
+ "coolDown": {
+  "id": "9.4",
+  "title": "Dividing by 11",
+  "minutes": 5,
+  "task": [
+   "Calculate \\(4,\\!235 \\div 11\\) using any method."
+  ],
+  "response": [
+   "385. Sample reasoning:",
+   "[diagram: a partial quotients calculation of 4,235 divided by 11. 4,235 inside the division bar, 11 outside. Subtract 3,300, leaving 935. Subtract 880, leaving 55. Subtract 55, leaving 0. Above the bar, the partial quotients 300, 80 and 5 are stacked, and 385 is boxed at the top.]"
+  ]
+ },
+ "summary": [
+  "We can find the quotient \\(345\\div 3\\) in different ways.",
+  "One way is to use a base-ten diagram to represent the hundreds, tens, and ones and to create equal-sized groups.",
+  "[image: Base-ten diagram representing 345. 3 large squares labeled, hundreds, 4 rectangles labeled, tens, 5 small squares labeled, ones.] [image: Expand image]",
+  "We can think of the division by 3 as splitting up 345 into 3 equal groups.",
+  "[image: 3 groups of base-ten blocks. Each group contains 1 large square, labeled hundreds, 1 rectangle labeled, tens, and five small squares labeled, ones.] [image: Expand image]",
+  "Each group has 1 hundred, 1 ten, and 5 ones, so \\(345 \\div 3 = 115\\). Notice that in order to split 345 into 3 equal groups, one of the tens had to be unbundled or decomposed into 10 ones.",
+  "Another way to divide 345 by 3 is by using the partial quotients method, in which we keep subtracting 3 groups of some amount from 345.",
+  "[image: 2 partial quotients methods of 345 divided by 3.] [image: Expand image]",
+  "Description: <p>2 partial quotients methods of 345 divided by 3. First calculation, 11 rows. First row: 115. Second row: 5. Third row: 10. Fourth row: 100. Fifth row: 3, long division symbol with 345 inside. Sixth row: minus 300, 3 groups of 100. Horizontal line. Seventh row: 45. Eighth row: minus 30, 3 groups of 10. Horizontal line. Ninth row: 15. Tenth row: minus 15, 3 groups of 5. Horizontal line. Eleventh row: 0. Second calculation, 11 rows. First row: 115. Second row: 50. Third row: 50. Fourth row: 15. Fifth row: 3, long division symbol with 345 inside. Sixth row: minus 45, 3 groups of 15. Horizontal line. Seventh row: 300. Eighth row: minus 150, 3 groups of 50. Horizontal line. Ninth row: 150. Tenth row: minus 150, 3 groups of 50. Horizontal line. Eleventh row: 0</p>",
+  "In the calculation on the left, first we subtract 3 groups of 100, then 3 groups of 10, and then 3 groups of 5. Adding up the partial quotients (\\(100+10+5\\)) gives us 115.",
+  "The calculation on the right shows a different amount per group subtracted each time (3 groups of 15, 3 groups of 50, and 3 more groups of 50), but the total amount in each of the 3 groups is still 115. There are other ways of calculating \\(345 \\div 3\\) using the partial quotients method.",
+  "Both the base-ten diagrams and partial quotients methods are effective. If, however, the dividend and divisor are large, as in \\(1,\\!248 \\div 26\\), then the base-ten diagrams will be time-consuming."
+ ],
+ "vocabulary": {
+  "receptive": [
+   "partial quotients"
+  ],
+  "productive": [
+   "remainder"
+  ]
+ },
+ "languageUses": [
+  "compare"
+ ],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/1/5/9/index.html",
+  "https://im.kendallhunt.com/MS/teachers/1/5/9/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 6 Unit 5 (CC BY), transcribed from page images"
+ ]
+}

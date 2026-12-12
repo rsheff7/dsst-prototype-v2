@@ -1,0 +1,119 @@
+{
+  "code": "6.5.11",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4): frame 1 “There was a remainder of ___, so I wrote a decimal point and a zero.” and frame 2 “___ ones are ___ tenths, and ___ tenths in ___ groups is ___ tenths.” Every strong sentence uses frame 1.",
+    "Math checked by hand: cool-down 22 ÷ 5 = 4 r 2, 20 tenths ÷ 5 = 4 tenths, 4.4; 7 ÷ 8: 70 tenths − 64 = 6 tenths, 60 hundredths − 56 = 4 hundredths, 40 thousandths − 40 = 0, so 0.875. 11.1 400 ÷ 8 = 50, 80 ÷ 8 = 10, 16 ÷ 8 = 2, 62; 8 × 60 = 480, 496 − 480 = 16. 11.2 62 ÷ 5 = 12.4; 511 − 500 = 11, 11 − 10 = 1, 10 tenths ÷ 5 = 2 tenths, 102.2; 271 ÷ 4 = 67 r 3, 300 ÷ 4 = 75, $67.75. 11.3 126 ÷ 8 = 15.75; 90 ÷ 12 = 7.5; 5 ÷ 4 = 1.25; 4 ÷ 5 = 0.8; 1 ÷ 8 = 0.125; 1 ÷ 25 = 0.04; 10 ÷ 3 = 3.333…",
+    "Pairs: the plan’s misconception and back-pocket lists line up one to one for every activity, so they are written out here in the same order.",
+    "11.1 is a warm-up: no strong sentence, so the card shows IM’s response (content review D).",
+    "11.3 is the crux: its reads come from the plan’s Three Reads, so none are authored for it.",
+    "Doubt: IM’s answer to Noah (11.3 question 4b) is “Yes.” The 11.3 stamp and the last synthesis prompt say the remainder always comes back and the quotient goes on, without ruling on “cannot use.”"
+  ],
+  "clo": {
+    "content": "Students will use long division to divide whole numbers when the quotient is a decimal, writing a decimal point and zeros to keep dividing.",
+    "language": "Students will explain, out loud, each step past the ones place, using “remainder,” “tenths,” “decimal point” and “quotient.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "For 22 ÷ 5, there was a remainder of 2, so I wrote a decimal point and a zero. 2 ones are 20 tenths, and 20 tenths in 5 groups is 4 tenths, so the quotient is 4.4. For 7 ÷ 8, no 8s fit in 7, so the quotient starts with 0 and a decimal point: 0.875.",
+    "mathChecked": true
+  },
+  "activities": {
+    "11.1": {
+      "stamp": "496 is 400 + 80 + 16, so 496 ÷ 8 is 50 + 10 + 2, which is 62. Dividing the parts and adding the quotients is how partial quotients work.",
+      "pairs": [
+        { "error": "Starting 496 ÷ 8 from scratch instead of using the first three answers (IM).", "bpq": "How could your first three answers help with this one?" }
+      ],
+      "reads": {
+        "r1": "Four division problems, done in our heads one at a time. There is no story.",
+        "r2": "Each one divides by 8: 400, 80, 16, then 496. We give each quotient and how we found it.",
+        "r3": "Use what we know about 4 ÷ 8 or 40 ÷ 8. For the last one, look back at the first three."
+      },
+      "monitor": {
+        "directionsCfs": "Find each quotient in your head. Signal when you have it and can explain: “First, I ___ because ___.”",
+        "grouping": "Whole class: display one expression at a time, 30 seconds of quiet think time each, then 1–2 students explain (IM).",
+        "strategies": "Who splits 496 into 400, 80 and 16 and adds 50, 10 and 2: share this one last. Who starts big with 8 × 60 = 480. Who starts from scratch."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you find 400 ÷ 8?",
+          "Who can restate that reasoning in a different way?",
+          "How did the first three help you find 496 ÷ 8?"
+        ],
+        "stamps": [
+          "496 ÷ 8 = (400 ÷ 8) + (80 ÷ 8) + (16 ÷ 8) = 50 + 10 + 2 = 62."
+        ]
+      },
+      "responses": [
+        "Ask: “How could your first three answers help with this one?” If they stall: “What do 400, 80 and 16 add up to?” Let the student add 50, 10 and 2."
+      ]
+    },
+    "11.2": {
+      "stamp": "When ones are left over, unbundle them into tenths and keep sharing. Mai’s 2 leftover ones are 20 tenths, 4 tenths in each group, so 62 ÷ 5 is 12.4.",
+      "strongSentence": "Partial quotients of 100 and 2 leave 1 for 511 ÷ 5. There was a remainder of 1, so I wrote a decimal point and a zero. 1 one is 10 tenths, and 10 tenths in 5 groups is 2 tenths. So the quotient is 102.2.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Thinking Mai lost 2 ones because her diagram shows only 10.", "bpq": "Count Mai’s tenths. What could 20 tenths be made from?" },
+        { "error": "Stopping at a remainder: “$67 r 3” for the $271 prize.", "bpq": "Can the four students share the last $3? How?" }
+      ],
+      "reads": {
+        "r1": "Mai drew base-ten pieces to share 62 into 5 equal groups. We explain her drawing, then share two more numbers.",
+        "r2": "62 is 6 tens and 2 ones. Each of Mai’s 5 groups has 1 ten, 2 ones and 4 tenths. Then 511 into 5 groups, and a $271 prize shared by 4.",
+        "r3": "Trade a leftover ten for ones and leftover ones for tenths, like Mai. Or use partial quotients. For the prize, think about cents."
+      },
+      "monitor": {
+        "directionsCfs": "When you have something left over, say what you trade it for: “I had ___ left, so I unbundled it into ___.”",
+        "grouping": "Pairs: 1 minute of quiet think time on Mai’s work, 2–3 minutes with a partner, a class pause, then 5–7 minutes for the last two questions (IM).",
+        "strategies": "Who draws diagrams for 511 ÷ 5 and who uses partial quotients (100, 2, 0.2): set one of each side by side. Who splits $3 into 300 pennies. Who stops at “$67 r 3.”"
+      },
+      "synthesis": {
+        "prompts": [
+          "How is 62 ÷ 5 like 657 ÷ 3?",
+          "How is it different?",
+          "What did you do with what was left over in 511 ÷ 5?",
+          "How did you share the last $3?"
+        ],
+        "stamps": [
+          "The method is the same: we unbundle one unit into ten of a smaller unit as needed.",
+          "What is new: a division of whole numbers can go past the ones place, so we write a decimal point and work with tenths."
+        ]
+      },
+      "responses": [
+        "Ask: “Count Mai’s tenths. What could 20 tenths be made from?” If they stall: “How many tenths make 1 one?” Let the student say Mai traded 2 ones for 20 tenths.",
+        "Ask: “Can the four students share the last $3? How?” If they stall: “How many pennies are in $3?” Let the student share 300 pennies and write $67.75."
+      ]
+    },
+    "11.3": {
+      "stamp": "Long division works the same past the ones place. At a remainder, write a decimal point and a 0, and think of the remainder as tenths: 2 ones are 20 tenths, so 62 ÷ 5 is 12.4.",
+      "strongSentence": "There was a remainder of 2 ones, so I wrote a decimal point and a zero. 2 ones are 20 tenths, and 20 tenths in 5 groups is 4 tenths. So the quotient is 12.4. For 1 ÷ 25, no 25s fit in 10 tenths, so the tenths digit is 0: 0.04.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Thinking the 0 after the remainder changes the value: “The 2 became 20.”", "bpq": "20 what? Ones or tenths?" },
+        { "error": "Writing 0.4 for 1 ÷ 25, missing the 0 in the tenths place.", "bpq": "How many 25s fit in 10 tenths?" },
+        { "error": "Thinking 10 ÷ 3 has gone wrong because the remainder keeps coming back (IM).", "bpq": "Compare with your partner. Same remainder each time?" }
+      ],
+      "monitor": {
+        "directionsCfs": "When you explain a step, name the remainder, say what it becomes in tenths, and say where the decimal point goes.",
+        "grouping": "Pairs: 7–8 minutes on Lin’s work and the next two problems, then a pause to review. Model 5 ÷ 4 for all to see, then pairs do the last two sets (IM).",
+        "strategies": "Who explains Lin’s 0 as 20 tenths. Who writes 0 and a decimal point first for 4 ÷ 5, 1 ÷ 8 and 1 ÷ 25. Who writes a second 0 for 1 ÷ 25. Who sees the remainder of 1 come back in 10 ÷ 3. Ask a few to show their work."
+      },
+      "synthesis": {
+        "prompts": [
+          "When you found 1 ÷ 8, what was your first step?",
+          "When you found 1 ÷ 25, what were your first few steps?",
+          "Why do we not write 0s in advance to the right of the decimal?",
+          "Noah says there will always be a remainder for 10 ÷ 3. What number always remains?"
+        ],
+        "stamps": [
+          "For 1 ÷ 25, no 25s fit in 1 or in 10 tenths, so we write 0.0, then find 4 groups of 25 in 100 hundredths: 0.04.",
+          "For 10 ÷ 3, a remainder of 1 comes back every time, so the quotient goes on and on: 3.333…"
+        ]
+      },
+      "responses": [
+        "Ask: “20 what? Ones or tenths?” Then: “Look at Lin’s dotted line.” If they stall: “Which side of the dotted line is the 0 on?” Let the pair say 20 tenths is the same as 2 ones.",
+        "Ask: “How many 25s fit in 10 tenths?” If they stall: “What goes in the tenths place?” Let the student rewrite the quotient as 0.04.",
+        "Ask: “Compare with your partner. Same remainder each time?” Then tell them some decimals do repeat (IM). Let the student say what always remains."
+      ]
+    }
+  }
+}

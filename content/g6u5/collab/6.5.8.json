@@ -1,0 +1,189 @@
+{
+ "code": "6.5.8",
+ "status": "draft",
+ "reviewNotes": [
+  "Matched by Claude on 2026-12-12 for review. Each of Prep's 4B misconceptions (v13 pairs, by index) is linked to the Premo moment and pattern that describe the same student thinking.",
+  "8.1: pair 0 (0.08) = m1 and pattern 0; pair 1 (starting 20 · 5.84 from scratch) has no Premo moment or pattern. Strategies: strategy 3 (use the first three) = pattern 1; strategy 4 (from 6) = pattern 2.",
+  "8.2: pair 0 (the rule, no reason) = m2 and pattern 3; pair 1 (41.4) = m3 and pattern 5; pair 2 (the algorithm) = m7, no pattern; pair 3 (6.25 over 2.50) = m8 and pattern 7; pair 4 (1, 6 and 5) = m10 and pattern 6. Strategies: strategy 0 (fractions) = pattern 4; strategy 3 (area diagram) = pattern 8; strategy 4 (estimate first) = pattern 9.",
+  "8.2 'more': m4 and pattern 10 are the language moment; m5, m6 and m12 are about running Clarify, Critique, Correct and choosing who shares.",
+  "8.3: pair 0 (0.576) = m9 and pattern 11; pair 1 (area times 3.28) has no Premo moment or pattern. Strategies: strategy 0 (whole numbers, then divide) = pattern 12; strategy 3 (playground) = pattern 13."
+ ],
+ "activities": {
+  "8.1": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m1",
+     "pattern": 0,
+     "text": {
+      "pair": "Dropping the zero in 20: “2 times 4 is 8",
+      "moment": "For \\(20 \\boldcdot (0.04)\\), a student s",
+      "pattern": "“\\(20 \\boldcdot (0.04)\\) is 0.08.”"
+     }
+    },
+    {
+     "pair": 1,
+     "pattern": null,
+     "text": {
+      "pair": "Starting \\(20 \\boldcdot (5.84)\\) from sc"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 3,
+     "pattern": 1,
+     "text": {
+      "strategy": "Use the first three: \\(20 \\boldcdot (5.8",
+      "pattern": "“\\(20 \\boldcdot (5.84)\\) is 100 + 16 + 0"
+     }
+    },
+    {
+     "strategy": 4,
+     "pattern": 2,
+     "text": {
+      "strategy": "From 6: \\(20 \\boldcdot 6 = 120\\), minus ",
+      "pattern": "“\\(20 \\boldcdot (5.84)\\) is a bit less t"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  },
+  "8.2": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m2",
+     "pattern": 3,
+     "text": {
+      "pair": "Giving the rule with no reason: “Move th",
+      "moment": "For question 1, a pair writes: “Move the",
+      "pattern": "“Move the dot 2 places. That’s the rule."
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m3",
+     "pattern": 5,
+     "text": {
+      "pair": "Moving the point for one factor only: \\(",
+      "moment": "For question 2, a student writes “\\(46 \\",
+      "pattern": "“\\(46 \\boldcdot 9 = 414\\), so \\((4.6) \\b"
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m7",
+     "pattern": null,
+     "text": {
+      "pair": "Not recalling the algorithm to multiply ",
+      "moment": "A pair has written 46 over 9 for questio"
+     }
+    },
+    {
+     "pair": 3,
+     "moment": "m8",
+     "pattern": 7,
+     "text": {
+      "pair": "Lining up the decimal points or adding z",
+      "moment": "For question 4, a student writes 6.25 ov",
+      "pattern": "6.25 over 2.50, with the decimal points "
+     }
+    },
+    {
+     "pair": 4,
+     "moment": "m10",
+     "pattern": 6,
+     "text": {
+      "pair": "Labeling the 16.5 side 1, 6 and 5 instea",
+      "moment": "On the 16.5 by 0.7 rectangle, a student ",
+      "pattern": "1, 6 and 5 in the boxes of the 16.5 by 0"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 4,
+     "text": {
+      "strategy": "Fractions: 2.5 is \\(\\frac{25}{10}\\) and ",
+      "pattern": "“2.5 is 25 tenths and 1.2 is 12 tenths, "
+     }
+    },
+    {
+     "strategy": 3,
+     "pattern": 8,
+     "text": {
+      "strategy": "Area diagram: 4 and 0.6 by 0.9 make 3.6 ",
+      "pattern": "“A is \\((0.6) \\boldcdot (0.9)\\), 0.54. B"
+     }
+    },
+    {
+     "strategy": 4,
+     "pattern": 9,
+     "text": {
+      "strategy": "Estimate first: 4.6 times 0.9 is a bit l",
+      "pattern": "“4.6 times 0.9 is a bit less than 4.6, s"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m4",
+     "m5",
+     "m6",
+     "m12"
+    ],
+    "patterns": [
+     10
+    ]
+   }
+  },
+  "8.3": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m9",
+     "pattern": 11,
+     "text": {
+      "pair": "Moving the point for the thousandths onl",
+      "moment": "For \\((0.008) \\boldcdot (7.2)\\), a stude",
+      "pattern": "“\\(8 \\boldcdot 72 = 576\\), so 0.576.”"
+     }
+    },
+    {
+     "pair": 1,
+     "pattern": null,
+     "text": {
+      "pair": "Multiplying the area, 232.05, by 3.28 in"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 12,
+     "text": {
+      "strategy": "Whole numbers, then divide: \\(56 \\boldcd",
+      "pattern": "“56 is 10 times 5.6 and 18 is 10 times 1"
+     }
+    },
+    {
+     "strategy": 3,
+     "pattern": 13,
+     "text": {
+      "strategy": "Playground: \\((18.2) \\boldcdot (12.75) =",
+      "pattern": "“18.2 meters is about 18 times 3.3 feet,"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  }
+ }
+}

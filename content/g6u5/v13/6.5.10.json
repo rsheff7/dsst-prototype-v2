@@ -1,0 +1,261 @@
+{
+  "code": "6.5.10",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Interpret the long division method, and compare and contrast it (orally) with other methods for computing the quotient of whole numbers.",
+    "Recognize and explain (orally) that long division is an efficient strategy for dividing numbers, especially with multi-digit dividends.",
+    "Use long division to divide whole numbers that result in a whole-number quotient, and multiply the quotient by the divisor to check the answer."
+  ],
+  "clo": {
+    "content": "Students will use long division to divide whole numbers, one digit at a time from the largest place, and check by multiplying the quotient by the divisor.",
+    "language": "Students will explain out loud where each digit of the quotient goes and what it stands for, using “long division,” “quotient” and “divisor.”"
+  },
+  "frames": [
+    "The ___ goes in the ___ place of the quotient because it stands for ___.",
+    "I check: the quotient times the divisor is ___, which is the ___."
+  ],
+  "lessonSynthesis": [
+    "Long division is another method for finding quotients. It follows similar lines of reasoning for dividing with base-ten diagrams or using the partial quotients method. All three methods rely on the structure of the base-ten number system.",
+    "How is dividing using long division similar to dividing by drawing base-ten diagrams? (Even though one method involves drawing and the other involves using only numbers, they rely on the same principle of dividing base-ten units into equal-sized groups. In both methods, when there is not enough of a unit to divide equally into groups, we can unbundle the unit into the next smaller base-ten units.)",
+    "How is long division similar to and different from the partial quotients method? (They are similar in that we divide in “installments,” but in the partial quotients method, we can decide on the size of each installment or each group being subtracted from the dividend. In long division, we follow a very specific order based on place value and we divide digit by digit—from left to right, and subtract as large a group as possible at any step. In long division, we also do not write out all the numbers in our calculations; we use one digit at a time and rely on its place in the base-ten system to convey its value.)",
+    "Which method for finding quotients do you think is the most efficient? (It depends on the numbers involved. If the numbers are large or long, drawing would be laborious and prone to error, and using partial quotients might mean a whole lot of steps. Long division might be simpler because we are reasoning with one digit and one place-value unit at a time.)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "125",
+        "[diagram: the long division of 1875 by 15. Quotient 125, its 1 over the 8. Under 1875: − 15, then 37; − 30, then 75; − 75, then 0.]"
+      ],
+      "strongSentence": "1 thousand is not enough for 15 groups, so I use 18 hundreds. The 1 goes in the hundreds place of the quotient because it stands for 1 hundred. I check: the quotient times the divisor is 125 × 15 = 1,875, which is the dividend.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": true,
+        "words": 46,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "10.1": {
+      "stamp": "Estimate a quotient from a product you know: 70 × 7 = 490, so 500 ÷ 7 is about 70; 150 × 9 = 1,350, so 1,394 ÷ 9 is about 150.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Sample responses:",
+          "70, because \\(7 \\boldcdot 7 = 49\\), so \\(70 \\boldcdot 7 = 490\\), which is almost 500.",
+          "150, because \\(100 \\boldcdot 9 = 900\\) and \\(50 \\boldcdot 9 = 450\\), so \\(150 \\boldcdot 9 = 1,350\\)."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "The ___ goes in the ___ place of the quotient because it stands for ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Use a nearby product: 7 × 7 = 49, so 70 × 7 = 490, almost 500. About 70 (IM).",
+        "Build up: 100 × 9 = 900 and 50 × 9 = 450, so 150 × 9 = 1,350. About 150 (IM).",
+        "Round the dividend: 1,394 is close to 1,350, a multiple of 9.",
+        "Refine: 1,394 − 1,350 = 44, almost 5 more nines, so a bit more than 150."
+      ],
+      "pairs": [
+        {
+          "error": "Calculating 500 ÷ 7 exactly instead of estimating (IM).",
+          "bpq": "Is there a number near 500 that 7 divides easily?"
+        },
+        {
+          "error": "Losing a place: about 15 for 1,394 ÷ 9.",
+          "bpq": "Is 9 times 15 anywhere near 1,394?"
+        }
+      ],
+      "reads": {
+        "r1": "Two division problems to estimate in our heads. No exact answers.",
+        "r2": "500 divided by 7, and 1,394 divided by 9.",
+        "r3": "Find a product near the dividend: 7 × 70 = 490, or 9 × 150 = 1,350. Or round the dividend to a friendlier number."
+      },
+      "monitor": {
+        "directionsCfs": "Estimate in your head, then signal. Be ready to say the fact you started from.",
+        "grouping": "Number Talk (IM): one problem at a time, 1 minute of quiet think time, a signal, then a whole-class discussion.",
+        "strategies": "Who rounds the dividend or divisor, and who starts with friendlier numbers (IM). Who calculates exactly. Who loses a place and says about 15."
+      },
+      "synthesis": {
+        "prompts": [
+          "What product did you start from? Why that one?",
+          "Did the dividend or the divisor change your strategy? How?",
+          "Did anyone estimate in a different way?",
+          "Is 9 times 15 near 1,394? What about 9 times 150?"
+        ],
+        "stamps": [
+          "70 × 7 = 490, almost 500, so 500 ÷ 7 is about 70.",
+          "150 × 9 = 1,350, so 1,394 ÷ 9 is a bit more than 150."
+        ]
+      },
+      "responses": [
+        "Ask: “Is there a number near 500 that 7 divides easily?” If they stall: “What is 7 times 70?” Let the student say 500 ÷ 7 is about 70.",
+        "Ask: “Is 9 times 15 anywhere near 1,394?” Then: “What about 9 times 150?” Let the student say about 150."
+      ]
+    },
+    "10.2": {
+      "stamp": "Long division finds the quotient one digit at a time, from the largest place. Each digit’s place shows its value: in 1,816 ÷ 4 the 4 stands for 4 hundreds.",
+      "exemplar": {
+        "imResponse": [
+          "1.",
+          "The \\(3 \\boldcdot 2\\) Lin subtracted from 6 represents \\(3 \\boldcdot 200\\) subtracted from 600, since the 6 and the 2 are both in the hundreds place. Similarly, the \\(3 \\boldcdot 1\\) Lin subtracted from 5 represents \\(3 \\boldcdot 10\\) subtracted from 5 tens (or 50). Lin’s work shows the same steps Andre took without writing out as many digits in the calculations.",
+          "The 2 represents two tens or 20. The 7 represents 7 ones. So Lin is adding 2 tens to 7 ones, and the result is 27.",
+          "2.",
+          "a.",
+          "[diagram: the long division of 846 by 3. Quotient 282. Under 846: − 6, then 24; − 24, then 6; − 6, then 0.]",
+          "b.",
+          "[diagram: the long division of 1,816 by 4. Quotient 454, its 4 over the 8. Under 1816: − 16, then 21; − 20, then 16; − 16, then 0.]",
+          "c.",
+          "[diagram: the long division of 768 by 12. Quotient 64, its 6 over the 6. Under 768: − 72, then 48; − 48, then 0.]"
+        ],
+        "strongSentence": "In long division of 1,816 by 4, 1 thousand is not enough for 4 groups, so I use 18 hundreds. The 4 goes in the hundreds place of the quotient because it stands for 4 hundreds. I check: the quotient times the divisor is 454 × 4 = 1,816, which is the dividend.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 53,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Read Lin’s steps by place: the 2 over the 6 means 200, and subtracting 6 means subtracting 600 (IM).",
+        "Match Lin to Andre: 3 · 2 is 3 · 200, 3 · 1 is 3 · 10, and both end with 3 · 9 (IM).",
+        "Long division digit by digit: 846 ÷ 3 = 282 (IM).",
+        "When the first digit is smaller than the divisor, unbundle: 18 hundreds ÷ 4 is 4 hundreds, so 1,816 ÷ 4 = 454 (IM).",
+        "Two digits at the start: 76 tens ÷ 12 is 6 tens, so 768 ÷ 12 = 64.",
+        "Check by multiplying the quotient by the divisor: 454 × 4 = 1,816 (IM’s task)."
+      ],
+      "pairs": [
+        {
+          "error": "Reading Lin’s 6 as 6 ones: “657 minus 6 is 651” (IM).",
+          "bpq": "After writing down the 2, Lin subtracted 6. Why?"
+        },
+        {
+          "error": "Adding the 7 to the remainder of 2 to get 9, instead of 27 (IM).",
+          "bpq": "What is the 2 worth: 2 ones or 2 tens?"
+        },
+        {
+          "error": "Writing the 4 of 1,816 ÷ 4 above the 1, in the thousands place (IM).",
+          "bpq": "What does a 4 in that place stand for?"
+        },
+        {
+          "error": "Language: “The 4 goes there,” with no place or value.",
+          "bpq": "Why there? What does the 4 stand for?"
+        }
+      ],
+      "reads": {
+        "r1": "Lin found a quotient a new way, different from Elena’s and Andre’s. We compare her method with theirs.",
+        "r2": "657 divided by 3. Lin writes 2, 1 and 9 above the 6, 5 and 7. She subtracts 6, then 3, then 27.",
+        "r3": "Multiply her quotient by 3 and see if it makes 657. Or compare her steps with Andre’s 200, 10 and 9."
+      },
+      "monitor": {
+        "directionsCfs": "Say where each digit goes, what it stands for, and how you checked: “The ___ goes in the ___ place of the quotient because it stands for ___.”",
+        "grouping": "Pairs (IM): 2–3 minutes of quiet think time on Lin’s method, then 3–4 minutes with a partner. A whole-class discussion, then the three quotients.",
+        "strategies": "On the first questions, listen for what Lin’s digits stand for. On 1,816 ÷ 4 and 768 ÷ 12, track where pairs write the first digit. Note who checks by multiplying. Share 846 ÷ 3 first, then 1,816 ÷ 4."
+      },
+      "synthesis": {
+        "prompts": [
+          "Did it matter where Lin wrote the 2? Why did she put it over the 6?",
+          "What error was made? Why does the placement of each digit matter?",
+          "If there is not enough thousands to divide into 4 groups, what can we do?",
+          "How can you check your quotient?"
+        ],
+        "stamps": [
+          "Start with the largest base-ten units and work toward smaller ones.",
+          "The place of each digit of the quotient shows its value: the 4 above the 8 stands for 4 hundreds."
+        ]
+      },
+      "responses": [
+        "Ask IM’s question: “After writing down the 2, Lin subtracted 6. Why?” If they stall: “What place is the 6 in?” Let the student say Lin took away 600.",
+        "Ask: “What is the 2 worth: 2 ones or 2 tens?” If they stall: “Lin subtracted 3 from 5. Were those ones or tens?” Let the student say 2 tens and 7 ones make 27.",
+        "Ask: “What does a 4 in that place stand for?” If they stall: “Multiply your quotient by 4. Do you get 1,816?” Let the student move the 4 above the 8.",
+        "Ask: “Why there? What does the 4 stand for?” If they stall: “If the 4 sits above the 1, what is it worth?” Let the student say it stands for 4 hundreds."
+      ]
+    },
+    "10.3": {
+      "stamp": "Zeros hold places in long division. 1 thousand is 10 hundreds, so 1001 ÷ 7 starts in the hundreds. Priya’s 906 ÷ 3 needs 0 tens: 302, not 320.",
+      "exemplar": {
+        "imResponse": [
+          "1.",
+          "a.",
+          "[diagram: the long division of 633 by 3. Quotient 211. Under 633: − 6, then 3; − 3, then 3; − 3, then 0.]",
+          "b.",
+          "[diagram: the long division of 1001 by 7. Quotient 143, its 1 over the first 0. Under 1001: − 7, then 30; − 28, then 21; − 21, then 0.]",
+          "c.",
+          "[diagram: the long division of 2996 by 14. Quotient 214, its 2 over the 9. Under 2996: − 28, then 19; − 14, then 56; − 56, then 0.]",
+          "2.",
+          "a. \\(320 \\boldcdot 3 = 960\\). Priya made a mistake. When the result of \\(906 \\div 3\\) is multiplied by 3, it should equal 906.",
+          "b. Priya made a mistake when she placed the 2 of the quotient in the tens place, above the 0 in 906. This would mean that she is taking away 3 times 20, or 60. Since there are only 6 ones remaining, she should have taken away 3 times 2, not 3 times 20. Instead of putting the 2 in the tens place of 906, she should have placed a 0 there and placed the 2 in the ones place (over the 6). The correct answer is 302."
+        ],
+        "strongSentence": "For 906 ÷ 3, Priya’s 2 is in the tens place, but 0 tens can’t make 3 groups. The 2 goes in the ones place of the quotient because it stands for 2 ones. I check: the quotient times the divisor is 302 × 3 = 906, which is the dividend.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 51,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Long division: 633 ÷ 3 = 211, 1001 ÷ 7 = 143 and 2996 ÷ 14 = 214 (IM).",
+        "Unbundle at the start: 1 thousand is 10 hundreds, so 10 hundreds ÷ 7 is 1 hundred.",
+        "Check Priya by multiplying: 320 × 3 = 960, not 906, so 320 is wrong (IM).",
+        "Fix Priya: 0 tens can’t make 3 groups, so write 0 in the tens place and 2 in the ones place: 302 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Stuck on 1001 ÷ 7 because 7 doesn’t go into 1.",
+          "bpq": "How many hundreds is 1 thousand?"
+        },
+        {
+          "error": "Writing 32 for 906 ÷ 3: nothing holds the tens place.",
+          "bpq": "How many tens are there to share after the 9 hundreds?"
+        },
+        {
+          "error": "Checking 320 × 3 = 960 but not finding where the mistake is (IM).",
+          "bpq": "What does the 2 in 320 stand for?"
+        }
+      ],
+      "reads": {
+        "r1": "We find three quotients, then check Priya’s long division and fix her mistake.",
+        "r2": "633 ÷ 3, 1001 ÷ 7 and 2996 ÷ 14. Priya wrote 320 for 906 ÷ 3; we multiply it by 3 to check.",
+        "r3": "Use long division, one digit at a time. Check by multiplying the quotient by the divisor, then ask what each digit of 320 stands for."
+      },
+      "monitor": {
+        "directionsCfs": "Find each quotient and check it by multiplying. Say what each digit stands for: “The ___ goes in the ___ place of the quotient because it stands for ___.”",
+        "grouping": "On their own: 6–7 minutes of quiet work time, then a whole-class discussion (IM). Graph paper on hand.",
+        "strategies": "Who unbundles 1 thousand into 10 hundreds for 1001 ÷ 7. Who checks Priya by multiplying (960). Who can say her 2 belongs in the ones place, with 0 tens."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you deal with the 0’s in 1,001?",
+          "What happens if you check Priya’s answer for 906 ÷ 3?",
+          "Checking told us Priya made a mistake. Did it tell us where?",
+          "What should go in the tens place of 906 ÷ 3? Why?"
+        ],
+        "stamps": [
+          "Checking by multiplying can tell you there is a mistake, not where it is.",
+          "A 0 in the quotient holds a place: 906 ÷ 3 is 302."
+        ]
+      },
+      "responses": [
+        "Ask: “How many hundreds is 1 thousand?” If they stall: “What did we do with 1,816 ÷ 4?” Let the student divide 10 hundreds by 7.",
+        "Ask: “How many tens are there to share after the 9 hundreds?” Let the student write 0 in the tens place, then 2 in the ones place.",
+        "Say: “Your check worked: it found a mistake.” Ask: “What does the 2 in 320 stand for?” Let the student say it stands for 2 tens, not 2 ones."
+      ]
+    }
+  }
+}

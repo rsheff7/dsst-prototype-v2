@@ -1,0 +1,415 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 10.2 (Lin Uses Long Division), the lesson’s one main activity: it introduces long division and carries IM’s first goal. 10.3 is optional (IM) and practice (“students continue to practice using long division”), so it can’t be the crux. IM’s language support for 10.2, Clarify, Critique, and Correct (MLR 3), sits in its closing discussion.",
+  "Testable object: the 1,816 ÷ 4 long division, where the first digit of the dividend is smaller than the divisor. IM’s synthesis draws attention to it, and IM’s MLR 3 support shows a calculation with the 4 above the 1 for pairs to critique. IM doesn’t name it.",
+  "IM’s moments used: calculating exactly in the number talk (10.1 misconception), “why not 651?” (10.2 launch), the 7 next to the remainder of 2 (10.2 task), the misplaced 4 and the MLR 3 run (10.2 support), the share order (10.2 synthesis), and checking that can’t say where the mistake is (10.3 synthesis). Premo’s: “about 15” for 1,394 ÷ 9, the language moment, “7 doesn’t go into 1” for 1001 ÷ 7, and “906 ÷ 3 = 32”.",
+  "Only the warm-up comes before the crux, so one rehearsed moment is upstream (m1) and five are at the crux.",
+  "IM’s 10.3 synthesis asks how to check “a division problem such as \\(1,\\!001 \\div 147\\)” and answers with 143 · 7 = 1,001. The task is 1001 ÷ 7; 147 looks like a typo (web page and print). Not repeated here. For corrections.json.",
+  "Math checked: 500 ÷ 7 = 71 r 3, 7 · 70 = 490; 1,394 ÷ 9 is about 154.9, 9 · 150 = 1,350, 1,394 − 1,350 = 44; 657 ÷ 3 = 219; 846 ÷ 3 = 282; 1,816 ÷ 4 = 454 (18 hundreds ÷ 4 = 4 r 2, 21 tens ÷ 4 = 5 r 1, 16 ÷ 4 = 4); 768 ÷ 12 = 64; 633 ÷ 3 = 211; 1001 ÷ 7 = 143; 2996 ÷ 14 = 214; 906 ÷ 3 = 302, 320 · 3 = 960, 32 · 3 = 96.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "10.2",
+ "cruxWhy": "10.2 is the lesson’s one main activity and introduces long division: “This activity introduces the use of long division to calculate a quotient of whole numbers.” Its synthesis turns on where each digit goes. IM’s language support, Clarify, Critique, and Correct (MLR 3), sits in 10.2’s closing discussion.",
+ "object": {
+  "name": "the 1,816 ÷ 4 long division",
+  "what": "Each pair’s long division of 1,816 by 4, where 1 thousand is not enough for 4 groups. Before pairs share it, the class critiques a calculation with the 4 written above the 1."
+ },
+ "goal": "Students use long division to divide whole numbers, and say what each digit of the quotient stands for by its place. They check by multiplying the quotient by the divisor.",
+ "rigorCheck": "Does every pair still do 1,816 ÷ 4 with long division, and critique the 4 written above the 1 before sharing?",
+ "watchFor": {
+  "10.1": "A student works out 500 ÷ 7 exactly instead of estimating.",
+  "10.2": "The 4 of 1,816 ÷ 4 written above the 1, in the thousands place.",
+  "10.3": "906 ÷ 3 written as 32: nothing holds the tens place."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "10.1",
+   "kind": "im-misconception",
+   "see": "Hands are up for 500 ÷ 7. One student is still dividing on paper: “71, and 3 left over…”",
+   "means": "They can divide, but the task asks for an estimate. A friendly number near 500, like 490, gets there in a few seconds.",
+   "say": "Is there a number near 500 that 7 divides easily?",
+   "dont": "Give them the estimate.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students might try to calculate exact answers and take longer to produce an answer. Encourage them to approximate the actual answer by rounding the dividend or divisor or starting with friendlier numbers.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for a friendlier number near the dividend",
+    "Kept it an estimate, not an exact answer",
+    "Didn’t give them the estimate"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "10.1",
+   "kind": "student-thinking",
+   "see": "For 1,394 ÷ 9, a student says: “About 15, because 9 times 15 is about 139.”",
+   "means": "They divided 139 tens but read the answer as ones. 15 tens is 150, and 150 · 9 = 1,350.",
+   "say": "Is 9 times 15 anywhere near 1,394?",
+   "dont": "Add the zero for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m9",
+   "activityId": "10.2",
+   "kind": "im-misconception",
+   "see": "Reading Lin’s second step, a student says: “657 minus 6 is 651, not 5.”",
+   "means": "They read Lin’s 6 as 6 ones. It sits in the hundreds place, so Lin took away 600, the part already shared into 3 groups.",
+   "say": "“After writing down the 2, Lin subtracted 6. Why?”",
+   "dont": "Tell them the 6 means 600.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "And why was the result of the subtraction not 651"
+  },
+  {
+   "id": "m4",
+   "activityId": "10.2",
+   "kind": "student-thinking",
+   "see": "On the third-step question, a student says: “Lin should add 7 and 2. That’s 9.”",
+   "means": "The 2 left over is 2 tens, not 2 ones. Writing the 7 beside it makes 27 ones, which 3 groups can share.",
+   "say": "What is the 2 worth: 2 ones or 2 tens?",
+   "dont": "Tell them it makes 27.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "In the third step, why do you think Lin wrote the 7 next to the remainder of 2 rather than adding 7 and 2 to get 9?",
+   "rehearse": true,
+   "criteria": [
+    "Asked what the 2 is worth",
+    "Pointed back to the place the 2 came from",
+    "Didn’t tell them it makes 27"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "10.2",
+   "kind": "student-thinking",
+   "see": "For 1,816 ÷ 4, a pair writes the first 4 of the quotient above the 1 of 1,816.",
+   "means": "They divided 18 by 4 correctly but put the 4 where thousands go. There it means 4 thousands, and 4 thousands times 4 is far more than 1,816.",
+   "say": "What does a 4 in that place stand for?",
+   "dont": "Move the 4 for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Display a calculation that shows incorrect placement of the 4 in the hundreds digit of the quotient above the 1 in the thousands digit of the dividend.",
+   "rehearse": true,
+   "criteria": [
+    "Asked what the 4 stands for in that place",
+    "Let them check it by multiplying by the divisor",
+    "Didn’t move the 4 for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "10.2",
+   "kind": "run-routine",
+   "routine": "MLR3: Clarify, Critique, and Correct",
+   "see": "Pairs have done 1,816 ÷ 4. Before anyone shares it, you uncover a calculation with the 4 above the 1.",
+   "means": "Clarify, Critique, Correct (MLR 3) gives students someone else’s flawed work to fix. IM says to look for students who name the place of each digit and the steps they used.",
+   "say": "Here is someone’s long division. What error was made?",
+   "runSheet": [
+    {
+     "step": "Before students share their answer to 1,816 ÷ 4, display the calculation with the 4 above the 1."
+    },
+    {
+     "step": "Pairs clarify and critique: “What error was made? Why does the placement of each digit matter?”"
+    },
+    {
+     "step": "Students write a brief response.",
+     "minutes": 2
+    },
+    {
+     "step": "Invite students who name the place of each digit, and the process they used, to share."
+    }
+   ],
+   "dont": "Skip the flawed calculation and go straight to pairs’ answers.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Give students 1–2 minutes to write a brief response.",
+   "rehearse": true,
+   "criteria": [
+    "Showed the flawed calculation before pairs shared their own",
+    "Had pairs say what error was made and why placement matters",
+    "Gave time to write a brief response"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "10.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "Pairs look at the 4 above the 1, then at you. You start moving the 4 on the board.",
+   "means": "The flawed calculation is there for students to fix. If you fix it, they only copy where the 4 goes, not why.",
+   "say": "What would you change? Decide with your partner first.",
+   "dont": "Correct the calculation for the class.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "for students to improve upon the written work by correcting errors and clarifying meaning.",
+   "rehearse": true,
+   "criteria": [
+    "Handed the flawed calculation back to the pairs",
+    "Gave partners time to decide together first",
+    "Didn’t move the 4 for the class"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "10.2",
+   "kind": "language",
+   "routine": "MLR3: Clarify, Critique, and Correct",
+   "see": "Critiquing the flawed calculation, a student points at the 8: “It’s wrong. The 4 goes there.”",
+   "means": "They know where the 4 belongs. The words for why, 4 hundreds in the hundreds place, aren’t there yet.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to the 4. Thousands or hundreds?",
+     "move": "They point to where the 4 belongs and to the place name, then say or write it with their supports. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write the 4 above the 8 and label it with the place name: hundreds."
+    },
+    "developing": {
+     "say": "Why there? What does the 4 stand for?",
+     "move": "With their supports, they tell a partner where the 4 goes and what it stands for, then check by multiplying. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "Why there? What would the 4 mean above the 1?",
+     "move": "They say where the 4 goes and why, then what the flawed place would mean. They make it clearer once with a partner. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say “4 hundreds” for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: where the 4 goes and what it stands for",
+    "Matched the way in to the student’s level",
+    "Didn’t say “4 hundreds” for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "10.2",
+   "kind": "which-work-first",
+   "see": "On desks: 846 ÷ 3, digit by digit, and 1,816 ÷ 4 and 768 ÷ 12, where the first digit is smaller than the divisor.",
+   "means": "IM says to have a student explain one problem’s steps, then turn to 1,816 ÷ 4 or 768 ÷ 12. The second is where unbundling comes in.",
+   "say": "Start us off. Walk us through 846 ÷ 3.",
+   "dont": "Start with 1,816 ÷ 4 and explain it yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Select a student to explain the steps for at least one of the division problems."
+  },
+  {
+   "id": "m10",
+   "activityId": "10.3",
+   "kind": "student-thinking",
+   "see": "For 1001 ÷ 7, a student has written nothing yet: “7 doesn’t go into 1, or 0, or 0.”",
+   "means": "1 thousand can’t make 7 groups, just as 1 thousand couldn’t make 4 in 10.2. Thought of as 10 hundreds, it can.",
+   "say": "How many hundreds is 1 thousand?",
+   "dont": "Write the 1 in the quotient for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m11",
+   "activityId": "10.3",
+   "kind": "im-misconception",
+   "see": "Checking Priya’s work, a student writes “320 × 3 = 960” and says: “It’s wrong, but I can’t tell where.”",
+   "means": "The check did its job: it found a mistake. As IM says, it can’t show where. Asking what each digit stands for can.",
+   "say": "What does the 2 in 320 stand for?",
+   "dont": "Point to the misplaced 2 for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "although checking an answer can tell you that you have made a mistake, it will not necessarily identify where the mistake is."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "10.1",
+   "type": "almost",
+   "says": "“500 ÷ 7 is 71 remainder 3.”",
+   "why": "They calculated exactly instead of estimating.",
+   "shows": "They can divide. Rounding to a friendlier number is the next step.",
+   "from": "im",
+   "evidence": "Students might try to calculate exact answers and take longer to produce an answer."
+  },
+  {
+   "activityId": "10.1",
+   "type": "build",
+   "says": "“About 70, because 7 × 7 = 49, so 70 × 7 = 490.”",
+   "why": "They used a multiplication fact they know and scaled it by 10.",
+   "shows": "Estimating a quotient from a nearby product.",
+   "from": "im",
+   "evidence": "which is almost 500."
+  },
+  {
+   "activityId": "10.1",
+   "type": "error",
+   "says": "“1,394 ÷ 9 is about 15.”",
+   "why": "They divided 139 tens and read the answer as ones.",
+   "shows": "Good number sense for 139 ÷ 9. Keeping track of the place is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.1",
+   "type": "stretch",
+   "says": "“A bit more than 150: 150 × 9 is 1,350, and 44 is almost 5 more nines.”",
+   "why": "They found a close product, then reasoned about what is left.",
+   "shows": "Refining an estimate, the thinking long division does step by step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.2",
+   "type": "build",
+   "says": "“The 2 is over the 6, so it means 200.”",
+   "why": "They read the digit’s value from its place.",
+   "shows": "The key idea of long division: placement conveys value.",
+   "from": "im",
+   "evidence": "Because the 6 represents 600, she was really dividing 600 by 3, which is 200."
+  },
+  {
+   "activityId": "10.2",
+   "type": "almost",
+   "says": "“Lin should add 7 and 2 to get 9.”",
+   "why": "They treat every digit as ones.",
+   "shows": "They follow Lin’s steps. The 2 being 2 tens is the next step.",
+   "from": "im",
+   "evidence": "rather than adding 7 and 2 to get 9?"
+  },
+  {
+   "activityId": "10.2",
+   "type": "build",
+   "says": "“Lin does Andre’s steps, with fewer digits.”",
+   "why": "They matched Lin’s 3 · 2 and 3 · 1 to Andre’s 3 · 200 and 3 · 10.",
+   "shows": "Long division as a shorter way to record partial quotients.",
+   "from": "im",
+   "evidence": "Lin’s work shows the same steps Andre took without writing out as many digits in the calculations."
+  },
+  {
+   "activityId": "10.2",
+   "type": "error",
+   "says": "The first 4 of the quotient written above the 1 of 1,816.",
+   "why": "They divided 18 by 4 and wrote the answer over the first digit they used.",
+   "shows": "Correct division of 18 by 4. What the place says is next.",
+   "from": "im",
+   "evidence": "Display a calculation that shows incorrect placement of the 4 in the hundreds digit of the quotient above the 1 in the thousands digit of the dividend."
+  },
+  {
+   "activityId": "10.2",
+   "type": "stretch",
+   "says": "“In partial quotients I can take any amount. Long division goes one place at a time, biggest first.”",
+   "why": "They compared the two methods, not just the answers.",
+   "shows": "IM’s comparison of the methods, from the launch discussion.",
+   "from": "im",
+   "evidence": "but in long division we do it digit by digit and in the order of place value—from the largest unit to the smallest."
+  },
+  {
+   "activityId": "10.2",
+   "type": "language",
+   "says": "“It’s wrong. The 4 goes there.”",
+   "why": "The idea is ahead of the words.",
+   "shows": "They know where the 4 belongs in 1,816 ÷ 4.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "error",
+   "says": "“906 ÷ 3 = 32.”",
+   "why": "They divided the 9 and the 6 and wrote nothing for the 0 tens.",
+   "shows": "Each division is right. A 0 holding the tens place is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "build",
+   "says": "“143 × 7 = 1,001, so my answer checks.”",
+   "why": "They multiplied the quotient by the divisor, as the task asks.",
+   "shows": "Checking a quotient with multiplication.",
+   "from": "im",
+   "evidence": "We can check by multiplying the quotient by the divisor."
+  }
+ ],
+ "predict": {
+  "context": "Pairs study Lin’s long division of 657 ÷ 3, step by step, and compare it with Andre’s partial quotients. Then they use long division for 846 ÷ 3, 1,816 ÷ 4 and 768 ÷ 12.",
+  "question": "Where will most pairs write the first digit of the quotient for 1,816 ÷ 4?",
+  "countQuestion": "How many pairs will write the 4 above the 8, in the hundreds place?",
+  "countUnit": "pairs will write the 4 above the 8, in the hundreds place.",
+  "tell": "If few do, pairs divide digit by digit without asking what each digit is worth. That shows first on Lin’s third step: the second moment you’ll rehearse.",
+  "activityIds": [
+   "10.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR3: Clarify, Critique, and Correct",
+  "phase": "synthesis",
+  "produceToday": [
+   "long division",
+   "quotient",
+   "divisor",
+   "hundreds place",
+   "stands for"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "On the flawed calculation, they point to the 4, then to the place it belongs over, and say or write it with their supports. They can work it out first in any language they share with a partner.",
+    "frame": "I write the ___ in the ___ place because it means ___.",
+    "does": "They can do each step of long division and point to where a digit goes.",
+    "reaching": "Saying what a digit stands for: “4 hundreds,” not just “4.”",
+    "stretch": "There are not enough ___, so I think of them as ___."
+   },
+   "developing": {
+    "entry": "They tell a partner what error was made and why the place matters, then write a brief response with their supports. They can work it out first in any language they share with a partner.",
+    "frame": "The ___ goes in the ___ place of the quotient because it stands for ___.",
+    "does": "They can say which digit is in the wrong place.",
+    "reaching": "Saying what the wrong place gives: a 4 above the 1 means 4 thousands.",
+    "stretch": "There are not enough ___ to share among ___ groups, so I unbundle them into ___."
+   },
+   "expanding": {
+    "entry": "They write a brief response naming the error, the place the 4 belongs in, and the check. They read it to another pair and make it clearer once. They can work it out first in any language they share with a partner.",
+    "frame": "The ___ belongs in the ___ place because ___; I checked by multiplying the quotient by the divisor.",
+    "does": "They can explain where the 4 goes and check by multiplying.",
+    "reaching": "Saying why placement matters for every digit: the value comes from the place.",
+    "stretch": "If the ___ were in the ___ place, it would mean ___, which is too ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "10.1",
+   "note": "Keep it short: two strategies for each problem. Skip the story problem for 1,394 ÷ 9 unless time permits, as IM says."
+  },
+  {
+   "activityId": "10.2",
+   "note": "IM’s extra example, 912 ÷ 4, is a choice: skip it if pairs read Lin’s method well. Never cut 1,816 ÷ 4 or the flawed calculation."
+  },
+  {
+   "activityId": "10.3",
+   "note": "IM marks it optional. If short of time, do only Priya’s 906 ÷ 3: check it by multiplying, then fix it."
+  }
+ ],
+ "neverCut": [
+  "Quiet think time on Lin’s method",
+  "What Lin’s 2 over the 6 stands for",
+  "1,816 ÷ 4, where 1 thousand can’t make 4 groups",
+  "Critiquing the 4 written above the 1"
+ ],
+ "inClass": {
+  "launch": "“Lin found 657 ÷ 3 a third way. Did it matter where she wrote the 2?”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m3",
+   "m5",
+   "m7"
+  ],
+  "sequence": [
+   "A student explains the steps of 846 ÷ 3",
+   "A pair explains 1,816 ÷ 4: 18 hundreds into 4 groups",
+   "A pair explains 768 ÷ 12: 76 tens into 12 groups"
+  ]
+ },
+ "beforeClass": [
+  "Graph paper for every student, to line up the digits (IM).",
+  "Display Elena’s and Andre’s methods for 657 ÷ 3 from Lesson 9, or have students’ work out (IM).",
+  "Write a 1,816 ÷ 4 long division with the 4 above the 1. Keep it covered until pairs have done 1,816 ÷ 4.",
+  "Know the answers: 282, 454 and 64; in 10.3, 211, 143, 214 and Priya’s correct answer, 302."
+ ]
+}

@@ -1,0 +1,629 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 10.2, as in Premo’s layer: the one main activity, where long division is introduced.",
+  "CLO: imGoal is IM goal 3, “Use long division to divide whole numbers that result in a whole-number quotient, and multiply the quotient by the divisor to check the answer”, copied verbatim. The cool-down (1,875 ÷ 15 by long division) tests it. Goal 1 (interpret and compare, orally) fits the crux too; the lesson synthesis carries its comparison. Goal 3 names no mode; “out loud” follows goals 1 and 2 and the MLR 3 talk.",
+  "Precise terms: “long division”, “quotient” and “divisor”. IM’s unit terminology for Lesson 10: receptive “long division”, productive “divisor”.",
+  "Numbers checked: exemplar 18 ÷ 4 = 4 r 2, 454 × 4 = 1,816. Posted sentence uses IM’s practice problem 465 ÷ 5: 46 ÷ 5 = 9 r 1, 15 ÷ 5 = 3, 93 × 5 = 465. Lesson synthesis check uses practice problem 924 ÷ 12: 92 ÷ 12 = 7 r 8, 84 ÷ 12 = 7, 77 × 12 = 924. Cool-down look-for: 18 ÷ 15 = 1 r 3, 37 ÷ 15 = 2 r 7, 75 ÷ 15 = 5, 125 × 15 = 1,875.",
+  "Routines at the crux (D1): Three Reads to launch, a frame at release, MLR1 Stronger and Clearer in the synthesis. IM’s Clarify, Critique, and Correct move (the 4 above the 1, “What error was made? Why does the placement of each digit matter?”) is the first round of Stronger and Clearer (D1 option 3), as in 6.3.10.",
+  "IM’s launch has its own whole-class discussion of Lin’s method between the two sets of questions; Three Reads sits before quiet think time, after students recall Elena’s and Andre’s methods.",
+  "Release talk moments are Premo’s: IM uses pairs but names no turn-taking.",
+  "NEW student work, Premo’s: “71, and 3 left over” (IM’s misconception, Premo’s numbers), “about 15”, “657 minus 6 is 651” (IM’s question), “add 7 and 2” (IM’s question), the misplaced 4 (IM’s MLR 3 calculation), “It’s wrong. The 4 goes there.”, “7 doesn’t go into 1”, and “I can’t tell where”.",
+  "The Premo run-routine (m5) and breakdown (m6) are left out of 10.2’s momentIds; the planning view’s own cards run the routines.",
+  "Non-crux activities carry no language supports (D7)."
+ ],
+ "story": "Lesson 10 is in the unit’s section on dividing decimals. Students meet long division: partial quotients recorded one digit at a time, with each digit’s place showing its value. Lesson 11 uses it for quotients that are decimals.",
+ "previous": "Lesson 9 found 657 ÷ 3 with base-ten diagrams (Elena) and partial quotients (Andre). Today Lin finds the same quotient with long division.",
+ "clo": {
+  "imGoal": "Use long division to divide whole numbers that result in a whole-number quotient, and multiply the quotient by the divisor to check the answer.",
+  "function": "explain",
+  "functions": [
+   "Explain",
+   "Justify/support"
+  ],
+  "demand": "Explain where each digit of the quotient goes and what it stands for, and check the quotient by multiplying it by the divisor.",
+  "mortar": [
+   "because",
+   "so",
+   "stands for",
+   "not enough",
+   "which means",
+   "instead of"
+  ],
+  "noticing": "Compare “the 4 goes over the 8” with “the 4 stands for 4 hundreds.” Which one says why?",
+  "board": {
+   "content": "We will use long division to divide whole numbers, and check by multiplying the quotient by the divisor.",
+   "language": "We will explain out loud where each digit of the “quotient” goes and what it stands for."
+  },
+  "mode": "out loud",
+  "precise": [
+   "long division",
+   "quotient",
+   "divisor"
+  ],
+  "informal": [
+   "goes into",
+   "bring down",
+   "the answer"
+  ],
+  "exemplar": "In long division of 1,816 by 4, 1 thousand is not enough for 4 groups, so I use 18 hundreds. The 4 goes in the hundreds place of the quotient because it stands for 4 hundreds. I check: the quotient times the divisor is 454 × 4 = 1,816, which is the dividend.",
+  "lookFor": "The long division shows 125 with the 1 above the 8: 1 thousand is not enough for 15 groups, so 18 hundreds. Checking 125 × 15 gives 1,875.",
+  "posted": {
+   "sentence": "In long division of 465 by 5, 4 hundreds is not enough for 5 groups, so I use 46 tens. The 9 goes in the tens place of the quotient because it stands for 9 tens. I check: 93 × 5 = 465."
+  },
+  "progressionNote": "IM’s unit overview lists “compare” for this lesson (long division with previously studied methods), IM’s first goal. The CLO is built on the third goal, which the cool-down tests."
+ },
+ "activities": [
+  {
+   "id": "10.1",
+   "strategies": [
+    "Use a nearby product: 7 × 7 = 49, so 70 × 7 = 490, almost 500. About 70 (IM).",
+    "Build up: 100 × 9 = 900 and 50 × 9 = 450, so 150 × 9 = 1,350. About 150 (IM).",
+    "Round the dividend: 1,394 is close to 1,350, a multiple of 9.",
+    "Refine: 1,394 − 1,350 = 44, almost 5 more nines, so a bit more than 150."
+   ],
+   "barriers": [
+    "“Estimate” and “mentally”: no paper, no exact answer.",
+    "Knowing which multiples of 7 and 9 are friendly."
+   ],
+   "misconceptions": [
+    "Calculating 500 ÷ 7 exactly instead of estimating (IM).",
+    "Losing a place: about 15 for 1,394 ÷ 9."
+   ],
+   "backPocket": [
+    "Is there a number near 500 that 7 divides easily?",
+    "Is 9 times 15 anywhere near 1,394?"
+   ],
+   "momentIds": [
+    "m1"
+   ],
+   "grouping": "Number Talk (IM): one problem at a time, with 1 minute of quiet think time. Students signal when they have an answer and a strategy. Then a whole-class discussion.",
+   "monitor": "Watch who rounds the dividend or divisor and who starts with friendlier numbers (IM). Note who calculates exactly. Record each strategy for all to see."
+  },
+  {
+   "id": "10.2",
+   "strategies": [
+    "Read Lin’s steps by place: the 2 over the 6 means 200, and subtracting 6 means subtracting 600 (IM).",
+    "Match Lin to Andre: 3 · 2 is 3 · 200, 3 · 1 is 3 · 10, and both end with 3 · 9 (IM).",
+    "Long division digit by digit: 846 ÷ 3 = 282 (IM).",
+    "When the first digit is smaller than the divisor, unbundle: 18 hundreds ÷ 4 is 4 hundreds, so 1,816 ÷ 4 = 454 (IM).",
+    "Two digits at the start: 76 tens ÷ 12 is 6 tens, so 768 ÷ 12 = 64.",
+    "Check by multiplying the quotient by the divisor: 454 × 4 = 1,816 (IM’s task)."
+   ],
+   "barriers": [
+    "Words: quotient, divisor, dividend, remainder, and “long division.”",
+    "Lin’s steps are annotated in a picture; reading them takes time (IM reads them aloud).",
+    "Saying it in everyday words: “The 4 goes there.” The idea is right; the place and its value come next."
+   ],
+   "misconceptions": [
+    "Reading Lin’s 6 as 6 ones: “657 minus 6 is 651” (IM).",
+    "Adding the 7 to the remainder of 2 to get 9, instead of 27 (IM).",
+    "Writing the 4 of 1,816 ÷ 4 above the 1, in the thousands place (IM).",
+    "Language: “The 4 goes there,” with no place or value."
+   ],
+   "backPocket": [
+    "After writing down the 2, Lin subtracted 6. Why?",
+    "What is the 2 worth: 2 ones or 2 tens?",
+    "What does a 4 in that place stand for?",
+    "Why there? What does the 4 stand for?"
+   ],
+   "momentIds": [
+    "m4",
+    "m3",
+    "m7"
+   ],
+   "grouping": "Pairs (IM): 2–3 minutes of quiet think time on Lin’s method, then 3–4 minutes with a partner on the first questions. A whole-class discussion, then long division on the three quotients.",
+   "monitor": "On the first questions, listen for what Lin’s digits stand for. On 1,816 ÷ 4 and 768 ÷ 12, track where pairs write the first digit. Note who checks by multiplying."
+  },
+  {
+   "id": "10.3",
+   "strategies": [
+    "Long division: 633 ÷ 3 = 211, 1001 ÷ 7 = 143 and 2996 ÷ 14 = 214 (IM).",
+    "Unbundle at the start: 1 thousand is 10 hundreds, so 10 hundreds ÷ 7 is 1 hundred.",
+    "Check Priya by multiplying: 320 × 3 = 960, not 906, so 320 is wrong (IM).",
+    "Fix Priya: 0 tens can’t make 3 groups, so write 0 in the tens place and 2 in the ones place: 302 (IM)."
+   ],
+   "barriers": [
+    "Zeros in the dividend and the quotient: what a 0 stands for in each place."
+   ],
+   "misconceptions": [
+    "Stuck on 1001 ÷ 7 because 7 doesn’t go into 1.",
+    "Writing 32 for 906 ÷ 3: nothing holds the tens place.",
+    "Checking 320 × 3 = 960 but not finding where the mistake is (IM)."
+   ],
+   "backPocket": [
+    "How many hundreds is 1 thousand?",
+    "How many tens are there to share after the 9 hundreds?",
+    "What does the 2 in 320 stand for?"
+   ],
+   "momentIds": [
+    "m10",
+    "m11"
+   ],
+   "grouping": "On their own: 6–7 minutes of quiet work time, then a whole-class discussion (IM). Graph paper on hand.",
+   "monitor": "Watch how students handle the 0s in 1001 and 906. Note who checks by multiplying, and who can say where Priya’s mistake is.",
+   "momentCriteria": {
+    "m10": [
+     "Asked how many hundreds 1 thousand is",
+     "Linked it to 1,816 ÷ 4 in 10.2",
+     "Didn’t write the 1 in the quotient for them"
+    ],
+    "m11": [
+     "Agreed the check found a mistake",
+     "Asked what a digit of 320 stands for",
+     "Didn’t point to the misplaced 2 for them"
+    ]
+   }
+  }
+ ],
+ "crux": {
+  "threeReads": [
+   {
+    "focus": "The situation",
+    "say": "Listen as I read. No numbers yet: what did Lin do?",
+    "listenFor": "Lin found a quotient a new way, different from Elena’s and Andre’s. We compare her method with theirs."
+   },
+   {
+    "focus": "Quantities and units",
+    "say": "Read it again. What numbers do you see? What place is each in?",
+    "listenFor": "657 divided by 3. Lin writes 2, 1 and 9 above the 6, 5 and 7. She subtracts 6, then 3, then 27."
+   },
+   {
+    "focus": "Ways to solve it",
+    "say": "Read it once more. How could we check Lin’s answer?",
+    "listenFor": "Multiply her quotient by 3 and see if it makes 657. Or compare her steps with Andre’s 200, 10 and 9."
+   }
+  ],
+  "release": {
+   "successCriteria": "Say where each digit of the quotient goes, what it stands for, and how you checked.",
+   "say": "Say where each digit goes, what it stands for, and how you checked.",
+   "talkMoments": [
+    "After the first questions, partners take turns saying what Lin’s 2 stands for, with the supports for their level.",
+    "Before the class shares 1,816 ÷ 4, partners say where the 4 goes and check by multiplying."
+   ],
+   "byBand": {
+    "emerging": {
+     "supports": [
+      "I write the ___ in the ___ place because it means ___.",
+      "___ times the divisor is ___, so the quotient is ___."
+     ],
+     "frame": "I write the ___ in the ___ place because it means ___.",
+     "stretch": "There are not enough ___, so I think of them as ___.",
+     "nonverbal": "They point to each digit of the quotient, then to the digit of the dividend it sits above."
+    },
+    "developing": {
+     "supports": [
+      "The ___ goes in the ___ place of the quotient because it stands for ___.",
+      "I check: the quotient times the divisor is ___, which is the ___."
+     ],
+     "frame": "The ___ goes in the ___ place of the quotient because it stands for ___.",
+     "stretch": "There are not enough ___ to share among ___ groups, so I unbundle them into ___.",
+     "nonverbal": "They write the place name under each digit of the quotient: hundreds, tens, ones."
+    },
+    "expanding": {
+     "supports": [
+      "The ___ belongs in the ___ place because ___; I checked by multiplying the quotient by the divisor."
+     ],
+     "bank": [
+      "long division",
+      "unbundle",
+      "stands for",
+      "not enough",
+      "which means",
+      "instead of"
+     ],
+     "frame": "The ___ belongs in the ___ place because ___; I checked by multiplying the quotient by the divisor.",
+     "stretch": "If the ___ were in the ___ place, it would mean ___, which is too ___.",
+     "nonverbal": "They write the full value of each digit of the quotient beside it, then circle the check."
+    }
+   }
+  },
+  "synthesis": {
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "steps": [
+    "Before pairs share 1,816 ÷ 4, show a calculation with the 4 above the 1 (IM’s Clarify, Critique, and Correct).",
+    "Pairs answer IM’s questions: what error was made, and why does the placement of each digit matter? Each writes a brief response.",
+    "Round 1: read it to a partner. The listener asks: “What does that digit stand for?” or “How did you check?” Then rewrite it, stronger and clearer.",
+    "Share 1–2 students who name the place of each digit and their steps. Write a short version of each for all to see.",
+    "End with IM’s two ideas: start with the largest units, and the place of each digit shows its value."
+   ],
+   "prompt": "What error was made? Why does the placement of each digit matter?",
+   "sounds": "The 4 was written above the 1, so it would mean 4 thousands. 1 thousand is not enough for 4 groups, so we use 18 hundreds. The 4 goes in the hundreds place of the quotient because it stands for 4 hundreds."
+  }
+ },
+ "lessonSynthesis": {
+  "ideas": [
+   "Long division finds a quotient one digit at a time, from the largest place: 657 ÷ 3 starts with 6 hundreds.",
+   "Where a digit sits tells its value: Lin’s 2 above the 6 means 200.",
+   "When there are not enough of a unit, unbundle it: 1 thousand and 8 hundreds are 18 hundreds.",
+   "Check by multiplying the quotient by the divisor: 454 × 4 is 1,816."
+  ],
+  "pointTo": "Point to the 10.2 board: the fixed 1,816 ÷ 4 and students’ words beside it. Then ask IM’s question: “How is long division similar to and different from the partial quotients method?”",
+  "check": {
+   "question": "In 924 ÷ 12, where does the first digit of the quotient go, and why? How can you check?",
+   "sounds": "9 hundreds is not enough for 12 groups, so I use 92 tens. The 7 goes in the tens place of the quotient because it stands for 7 tens. I check: 77 × 12 = 924."
+  }
+ },
+ "rehearsal": [
+  {
+   "id": "math:10.1",
+   "activityId": "10.1",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the number talk yourself",
+   "where": "Before class. Estimate the two quotients students start with, in your head.",
+   "show": [
+    "Estimate these quotients mentally.",
+    "\\(500 \\div 7\\)",
+    "\\(1,\\!394 \\div 9\\)"
+   ],
+   "ask": "Estimate each quotient in your head. What fact did you start from?",
+   "aim": "Know a quick estimate for each, and the fact behind it.",
+   "notes": [
+    "How students might solve it:",
+    "7 × 7 = 49, so 70 × 7 = 490: about 70 (IM).",
+    "100 × 9 = 900 and 50 × 9 = 450, so 150 × 9 = 1,350: about 150 (IM).",
+    "Watch for “about 15”: 139 tens read as ones."
+   ],
+   "checks": [
+    "Got about 70 for the first",
+    "Got about 150 for the second",
+    "Started from a product you know"
+   ]
+  },
+  {
+   "id": "m1",
+   "activityId": "10.1",
+   "kind": "moment",
+   "momentId": "m1",
+   "type": "student",
+   "name": "A student divides exactly",
+   "where": "About 1 minute into Activity 10.1. The first problem is up, and most hands are signaling.",
+   "show": [
+    "On the board: \\(500 \\div 7\\). Estimate mentally.",
+    "Their paper: 7 into 50 is 7, 7 into 10 is 1… “71, and 3 left over…”"
+   ],
+   "student": "A student is still dividing on paper: “71, and 3 left over…”",
+   "ask": "What do you say to this student?",
+   "aim": "The student estimates from a friendlier number near 500.",
+   "say": [
+    "Is there a number near 500 that 7 divides easily?"
+   ],
+   "avoid": "Giving them the estimate.",
+   "ifNot": "What is 7 times 70?",
+   "checks": [
+    "Asked for a friendlier number near the dividend",
+    "Kept it an estimate, not an exact answer",
+    "Didn’t give them the estimate"
+   ]
+  },
+  {
+   "id": "math:10.2",
+   "activityId": "10.2",
+   "kind": "math",
+   "type": "task",
+   "name": "Do Lin’s long division yourself",
+   "where": "Before class. Read Lin’s method, then do the three quotients students do.",
+   "show": [
+    "Lin has a method of calculating quotients that is different from Elena’s method and Andre’s method. Here is how she found the quotient of \\(657\\div 3\\):",
+    "Lin’s steps: 2 above the 6, subtract 6, leaving 0 5; 1 above the 5, subtract 3, leaving 2; bring down the 7 to make 27; 9 above the 7, subtract 27, leaving 0.",
+    "In the third step, why do you think Lin wrote the 7 next to the remainder of 2 rather than adding 7 and 2 to get 9?",
+    "Lin’s method is called long division. Use this method to find the following quotients. Check your answer by multiplying it by the divisor.",
+    "\\(846 \\div 3\\)",
+    "\\(1,\\!816 \\div 4\\)",
+    "\\(768 \\div 12\\)"
+   ],
+   "ask": "Do the three long divisions. Where does the first digit of each quotient go?",
+   "aim": "Know each quotient, where its first digit goes, and why.",
+   "notes": [
+    "How students might solve it:",
+    "846 ÷ 3: digit by digit, 282 (IM).",
+    "1,816 ÷ 4: 1 thousand can’t make 4 groups, so 18 hundreds. 454, with the 4 above the 8 (IM).",
+    "768 ÷ 12: 76 tens, so 64, with the 6 above the 6 (IM).",
+    "Lin’s 2 left over is 2 tens, so 2 tens and 7 ones make 27 (IM)."
+   ],
+   "checks": [
+    "Got 282, 454 and 64",
+    "Wrote the 4 of 454 above the 8",
+    "Said why Lin’s 2 and 7 make 27"
+   ]
+  },
+  {
+   "id": "launch:10.2",
+   "activityId": "10.2",
+   "kind": "rounds",
+   "type": "routine",
+   "routine": "MLR6: Three Reads",
+   "language": true,
+   "name": "Read Lin’s method three times",
+   "where": "About 2 minutes into Activity 10.2. Two students have explained how Elena and Andre found 657 ÷ 3. Lin’s method is displayed.",
+   "show": [
+    "Lin has a method of calculating quotients that is different from Elena’s method and Andre’s method. Here is how she found the quotient of \\(657\\div 3\\):",
+    "Lin’s steps: 2 above the 6, subtract 6; 1 above the 5, subtract 3, leaving 2; bring down the 7; 9 above the 7, subtract 27, leaving 0."
+   ],
+   "ask": "Read Lin’s method aloud. After each read, ask one question. Nobody solves yet.",
+   "aim": "Students know what Lin did and what each digit sits above.",
+   "rounds": [
+    {
+     "ask": "You’ve read it once. What do you ask?",
+     "aim": "Students say Lin found a quotient a new way, with no numbers."
+    },
+    {
+     "ask": "You’ve read it twice. What do you ask?",
+     "aim": "Students name the numbers and the place each digit sits in."
+    },
+    {
+     "ask": "You’ve read it three times. What do you ask?",
+     "aim": "Students suggest ways to check Lin’s answer, without solving."
+    }
+   ],
+   "checks": [
+    "Read 1: asked what Lin did, with no numbers",
+    "Read 2: asked what numbers they see and what place each is in",
+    "Read 3: asked how we could check Lin’s answer, and took ideas without solving"
+   ],
+   "why": "Three Reads makes sure students know what they’re asked to do. Here, the second read puts each digit’s place on the table before anyone divides. IM also says reading Lin’s method aloud helps.",
+   "runIt": [
+    "Read 1: read Lin’s method aloud. Ask what Lin did, with no numbers.",
+    "Read 2: read it again. Ask what numbers they see and what place each is in.",
+    "Read 3: read it once more. Ask how we could check Lin’s answer; take ideas without solving.",
+    "Then 2–3 minutes of quiet think time on Lin’s method, as IM says."
+   ]
+  },
+  {
+   "id": "release:10.2",
+   "activityId": "10.2",
+   "kind": "release",
+   "type": "send",
+   "routine": "MLR8: Discussion Supports",
+   "language": true,
+   "name": "Send pairs to work",
+   "where": "About 4 minutes into Activity 10.2. Three Reads just ended. Next come 2–3 minutes of quiet think time, then partner talk.",
+   "ask": "What do you tell the class to say about each digit?",
+   "aim": "Pairs know to say where each digit goes, what it stands for, and the check.",
+   "say": [
+    "Say where each digit goes, what it stands for, and how you checked."
+   ],
+   "notes": [
+    "Success criteria: Say where each digit of the quotient goes, what it stands for, and how you checked.",
+    "When partners talk: after the first questions, and before the class shares 1,816 ÷ 4.",
+    "They use the supports for their level, posted by level."
+   ],
+   "checks": [
+    "Named what every explanation needs: the place, what it stands for, and the check",
+    "Pointed to the supports for each level on the board",
+    "Told them when they’ll say it to a partner"
+   ],
+   "sounds": "In long division of 1,816 by 4, 1 thousand is not enough for 4 groups, so I use 18 hundreds. The 4 goes in the hundreds place of the quotient because it stands for 4 hundreds. I check: the quotient times the divisor is 454 × 4 = 1,816, which is the dividend.",
+   "why": "Naming the language before work starts means pairs practice it on Lin’s steps, not only at the end."
+  },
+  {
+   "id": "m4",
+   "activityId": "10.2",
+   "kind": "moment",
+   "momentId": "m4",
+   "type": "student",
+   "name": "A student adds the 7 and the 2",
+   "where": "About 8 minutes into Activity 10.2. Partners are discussing the first set of questions.",
+   "show": [
+    "Lin’s third step: 2 1 above 657; under it, 5, minus 3, leaving 2.",
+    "In the third step, why do you think Lin wrote the 7 next to the remainder of 2 rather than adding 7 and 2 to get 9?"
+   ],
+   "student": "A student says: “Lin should add 7 and 2. That’s 9.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student says the 2 is 2 tens, so the 7 makes 27 ones.",
+   "say": [
+    "What is the 2 worth: 2 ones or 2 tens?"
+   ],
+   "goingOn": "They follow Lin’s steps and treat every digit as ones. The 2 left over came from the tens.",
+   "avoid": "Telling them it makes 27.",
+   "ifNot": "Lin subtracted 3 from 5. Were those 5 ones or 5 tens?",
+   "checks": [
+    "Asked what the 2 is worth",
+    "Pointed back to the place the 2 came from",
+    "Didn’t tell them it makes 27"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "10.2",
+   "kind": "moment",
+   "momentId": "m3",
+   "type": "student",
+   "name": "A pair writes the 4 in the wrong place",
+   "where": "About 15 minutes into Activity 10.2. Pairs are using long division on the three quotients.",
+   "show": [
+    "\\(1,\\!816 \\div 4\\)",
+    "Their page: the first 4 of the quotient written above the 1 of 1,816; under it, 18 minus 16, leaving 2."
+   ],
+   "student": "A pair wrote the first 4 of the quotient above the 1 of 1,816.",
+   "ask": "What do you say to the pair?",
+   "aim": "The pair says what the 4 stands for and moves it themselves.",
+   "say": [
+    "What does a 4 in that place stand for?"
+   ],
+   "goingOn": "They divided 18 by 4 correctly. They wrote the 4 above the first digit they used, where it means 4 thousands.",
+   "avoid": "Moving the 4 for them.",
+   "ifNot": "Multiply your quotient by the divisor. Do you get 1,816?",
+   "checks": [
+    "Asked what the 4 stands for in that place",
+    "Let them check it by multiplying by the divisor",
+    "Didn’t move the 4 for them"
+   ]
+  },
+  {
+   "id": "synth:10.2",
+   "activityId": "10.2",
+   "kind": "synthesis",
+   "type": "routine",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "language": true,
+   "name": "Make the explanation stronger",
+   "where": "About 19 minutes into Activity 10.2. Pairs have done all three quotients. Nobody has shared 1,816 ÷ 4 yet.",
+   "show": [
+    "A calculation on the board: 1,816 ÷ 4 with the first 4 of the quotient above the 1 in the thousands place."
+   ],
+   "ask": "The flawed calculation is up. What do you ask pairs to do with it?",
+   "aim": "Students name the error, then make their own explanation stronger.",
+   "notes": [
+    "The error: the 4 stands for 4 hundreds, but above the 1 it means 4 thousands.",
+    "Look for students who name the place of each digit and the steps they used (IM).",
+    "Then ask, and let pairs find it:"
+   ],
+   "say": [
+    "What error was made? Why does the placement of each digit matter?",
+    "Decide with your partner first."
+   ],
+   "checks": [
+    "Showed the flawed calculation before pairs shared their own",
+    "Let pairs name the error and write a brief response",
+    "Ran a partner round, then had students rewrite"
+   ],
+   "sounds": "The 4 was written above the 1, so it would mean 4 thousands. 1 thousand is not enough for 4 groups, so we use 18 hundreds. The 4 goes in the hundreds place of the quotient because it stands for 4 hundreds.",
+   "avoid": "Moving the 4 on the board for the class yourself.",
+   "ifNot": "How many thousands are there to share among 4 groups?",
+   "why": "IM gives this flawed calculation with MLR3, Clarify, Critique, and Correct; Premo runs it through Stronger and Clearer. Students fix it, then sharpen their own through talk.",
+   "runIt": [
+    "Show the flawed calculation. Pairs say what error was made and why placement matters, then write a brief response.",
+    "Round 1: read it to a partner. The listener asks: “What does that digit stand for?” Rewrite it.",
+    "Share 1–2 students who name each digit’s place. Write a short version for all to see.",
+    "End with IM’s two ideas: largest units first, and each digit’s place shows its value."
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "10.2",
+   "kind": "levels",
+   "type": "language",
+   "momentId": "m7",
+   "language": true,
+   "name": "Help a student say why the 4 goes there",
+   "where": "About 21 minutes into Activity 10.2. Pairs are critiquing the flawed calculation.",
+   "show": [
+    "The flawed calculation: 1,816 ÷ 4 with the 4 above the 1.",
+    "The supports for each level are on the board."
+   ],
+   "student": "A student points at the 8: “It’s wrong. The 4 goes there.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student says the 4 goes in the hundreds place and stands for 4 hundreds.",
+   "goingOn": "They know where the 4 belongs. The words for why, 4 hundreds in the hundreds place, aren’t there yet.",
+   "ifNot": "If the 4 sits above the 1, what is it worth?",
+   "sounds": "The 4 was written above the 1, so it would mean 4 thousands. 1 thousand is not enough for 4 groups, so we use 18 hundreds. The 4 goes in the hundreds place of the quotient because it stands for 4 hundreds.",
+   "checks": [
+    "Asked every level the same question: where the 4 goes and what it stands for",
+    "Gave their level’s supports or a way in without words",
+    "Didn’t say “4 hundreds” for them"
+   ],
+   "say": [
+    "Why there? What does the 4 stand for?"
+   ]
+  },
+  {
+   "id": "math:10.3",
+   "activityId": "10.3",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the practice and fix Priya’s work",
+   "where": "Before class. Solve the task, in case you teach it.",
+   "show": [
+    "Find each quotient.",
+    "\\(633 \\div 3\\)",
+    "\\(1001 \\div 7\\)",
+    "\\(2996\\div14\\)",
+    "Here is Priya’s calculation of \\(906 \\div 3\\): 320 on top; under 906, minus 9, then 0 6, minus 6, then 0.",
+    "Priya wrote 320 for the value of \\(906 \\div 3\\). Check her answer by multiplying it by 3. What product do you get and what does it tell you about Priya’s answer?",
+    "Describe Priya’s mistake, then show the correct calculation and answer."
+   ],
+   "ask": "Find the three quotients. Then check Priya’s answer and fix it.",
+   "aim": "Know each quotient and exactly where Priya’s 2 went wrong.",
+   "notes": [
+    "How students might solve it:",
+    "633 ÷ 3 = 211, 1001 ÷ 7 = 143, 2996 ÷ 14 = 214 (IM).",
+    "1001 ÷ 7: 10 hundreds into 7 groups, so the 1 goes above the first 0.",
+    "Priya: 320 × 3 = 960, not 906. Her 2 is in the tens place; it belongs in the ones, with 0 tens: 302 (IM)."
+   ],
+   "checks": [
+    "Got 211, 143 and 214",
+    "Found 960 when checking Priya’s answer",
+    "Got 302 with a 0 in the tens place"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "10.3",
+   "kind": "moment",
+   "momentId": "m10",
+   "type": "student",
+   "name": "A student is stuck at the start",
+   "where": "About 2 minutes into Activity 10.3. Students are in quiet work time on the three quotients.",
+   "show": [
+    "\\(1001 \\div 7\\)",
+    "Their page: 1001 inside the division bar, nothing above it."
+   ],
+   "student": "A student says: “7 doesn’t go into 1, or 0, or 0.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student unbundles 1 thousand into hundreds and starts the division.",
+   "say": [
+    "How many hundreds is 1 thousand?"
+   ],
+   "goingOn": "They are dividing digit by digit, which is right. 1 thousand can’t make 7 groups, but 10 hundreds can.",
+   "avoid": "Writing the 1 in the quotient for them.",
+   "ifNot": "What did we do with 1,816 ÷ 4 when 1 thousand wasn’t enough?",
+   "checks": [
+    "Asked how many hundreds 1 thousand is",
+    "Linked it to 1,816 ÷ 4 in 10.2",
+    "Didn’t write the 1 in the quotient for them"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "10.3",
+   "kind": "moment",
+   "momentId": "m11",
+   "type": "student",
+   "name": "A student checks Priya but can’t find the mistake",
+   "where": "About 5 minutes into Activity 10.3. Students are working on Priya’s calculation.",
+   "show": [
+    "Priya’s calculation of 906 ÷ 3: 320 on top; under 906, minus 9, then 0 6, minus 6, then 0.",
+    "Their page: 320 × 3 = 960."
+   ],
+   "student": "A student says: “It’s wrong, but I can’t tell where.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student finds that Priya’s 2 sits in the tens place.",
+   "say": [
+    "What does the 2 in 320 stand for?"
+   ],
+   "goingOn": "Their check worked: it found a mistake. As IM says, checking can’t show where; each digit’s place can.",
+   "avoid": "Pointing to the misplaced 2 for them.",
+   "ifNot": "After the 9 hundreds, how many tens are left to share?",
+   "checks": [
+    "Agreed the check found a mistake",
+    "Asked what a digit of 320 stands for",
+    "Didn’t point to the misplaced 2 for them"
+   ]
+  }
+ ],
+ "beforeClass": [
+  "Graph paper for every student, to line up the digits (IM).",
+  "Display Elena’s and Andre’s methods for 657 ÷ 3 from Lesson 9 (IM).",
+  "For Three Reads in 10.2: display Lin’s method, step by step.",
+  "For the release: have the supports for your students’ levels ready to post or hand out.",
+  "For Stronger and Clearer: write a 1,816 ÷ 4 long division with the 4 above the 1. Keep it covered.",
+  "Know the answers: 282, 454 and 64; in 10.3, 211, 143, 214 and Priya’s correct answer, 302."
+ ],
+ "cuts": [
+  {
+   "activityId": "10.1",
+   "note": "Keep it short: two strategies for each problem. Skip the story problem for 1,394 ÷ 9 unless time permits (IM)."
+  },
+  {
+   "activityId": "10.2",
+   "note": "IM’s extra example, 912 ÷ 4, is a choice: skip it if pairs read Lin’s method well. Never cut 1,816 ÷ 4 or the flawed calculation."
+  },
+  {
+   "activityId": "10.3",
+   "note": "IM marks it optional. If short of time, do only Priya’s 906 ÷ 3: check it by multiplying, then fix it."
+  }
+ ]
+}

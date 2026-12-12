@@ -1,0 +1,429 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 8.2 (Calculating Products of Decimals), the lesson’s one required activity: 8.1 is a warm-up and 8.3 is optional. It carries the goal the cool-down tests (use an algorithm, explain the method) and IM’s only English-learner support at the crux, Clarify, Critique, Correct (MLR 3), at the launch of the class discussion.",
+  "Task purpose for 8.2 is “new-concept” (Premo’s reading): IM says students “extend their understanding of multiplication to include multiplication of any pair of decimals.” IM also calls it consolidation (“deepen and reinforce”), so “mastery” is arguable. 8.3 is “mastery”: IM says its goal is practice.",
+  "Testable object: the decimal-point reason, each pair’s written answer to question 1 (why \\((2.5) \\boldcdot (1.2)\\) is 3.00). Questions 2 and 3 and IM’s “41.4” statement test it. IM doesn’t name it.",
+  "IM’s moments used: not recalling the algorithm and lining up decimal points (8.2 misconceptions), explaining question 1 with fractions (8.2 launch), labeling 10, 6 and 0.5 (8.2 synthesis), the “41.4” statement (8.2 English-learner support), and the warm-up’s purpose. Premo’s: the 0.08 warm-up error, “that’s the rule,” the 0.576 error in 8.3, the language moment and its by-level moves.",
+  "IM’s practice problem 1b prints “2.16 (0.54 + 1.62 = 2.052)”. The product is 0.432 + 1.62 = 2.052. Not used here; for corrections.json.",
+  "Math checked: 8.1 20 · 5 = 100, 20 · 0.8 = 16, 20 · 0.04 = 0.8, 100 + 16 + 0.8 = 116.8, 120 − 3.2 = 116.8. 8.2 25 · 12 = 300, 2.5 · 1.2 = 3.00; 46 · 9 = 414, 4.14; 165 · 7 = 1,155, 11.55; 3.6 + 0.54 = 4.14; 7 + 4.2 + 0.35 = 11.55; 0.7 + 4.2 + 3.5 = 8.4 (the 1, 6, 5 labels); 6.25 · 2.5 = 15.625. 8.3 56 · 18 = 1,008, 10.08; 8 · 72 = 576, 0.0576; 18.2 · 12.75 = 232.05; 18.2 · 3.28 = 59.696; 12.75 · 3.28 = 41.82; 18 · 3.3 = 59.4. Cool-down 215 · 16 = 3,440, 0.344.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "8.2",
+ "cruxWhy": "8.2 is the lesson’s one required activity and carries the goal the cool-down tests: multiply two decimals with an algorithm and explain the method. IM’s narrative says students “extend their understanding of multiplication to include multiplication of any pair of decimals.” IM’s language support, Clarify, Critique, Correct (MLR 3), opens its class discussion.",
+ "object": {
+  "name": "the decimal-point reason",
+  "what": "Each pair’s written answer to question 1: why \\((2.5) \\boldcdot (1.2)\\) is 3.00, using tenths or fractions. Questions 2 and 3 test it, and so does IM’s wrong statement that \\((4.6) \\boldcdot (0.9)\\) is 41.4."
+ },
+ "goal": "Students multiply two decimals by multiplying whole numbers, then placing the decimal point. They explain out loud why the point goes there, and check with an area diagram.",
+ "rigorCheck": "Does every pair still write a decimal-point reason for question 1, and still critique the “41.4” statement?",
+ "watchFor": {
+  "8.1": "“\\(20 \\boldcdot (0.04)\\) is 0.08”: the zero in 20 gets lost.",
+  "8.2": "“Move the dot 2 places. That’s the rule.” A rule with no tenths in the reason.",
+  "8.3": "“0.576” for \\((0.008) \\boldcdot (7.2)\\): the tenths in 7.2 forgotten."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "8.1",
+   "kind": "student-thinking",
+   "see": "For \\(20 \\boldcdot (0.04)\\), a student signals and says: “2 times 4 is 8. Two decimal places, so 0.08.”",
+   "means": "They counted decimal places but dropped the zero in 20. 20 groups of 4 hundredths is 80 hundredths, which is 0.8.",
+   "say": "20 times 4 hundredths is how many hundredths?",
+   "dont": "Tell them to count the zero.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked about 20 groups of hundredths",
+    "Let the student find the number of hundredths",
+    "Didn’t give a rule about the zero"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "8.2",
+   "kind": "student-thinking",
+   "see": "For question 1, a pair writes: “Move the dot 2 places. That’s the rule.”",
+   "means": "They know where the point goes. Question 1 asks why, and the rule says nothing about place value: tenths times tenths make hundredths.",
+   "say": "What is 2.5 in tenths? And 1.2?",
+   "dont": "Accept the rule and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask students to explain the first question using fractions.",
+   "rehearse": true,
+   "criteria": [
+    "Asked the pair to name each factor in tenths",
+    "Pointed them to place value, not the rule",
+    "Didn’t accept the rule without a reason"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "8.2",
+   "kind": "student-thinking",
+   "see": "For question 2, a student writes “\\(46 \\boldcdot 9 = 414\\), so \\((4.6) \\boldcdot (0.9) = 41.4\\).”",
+   "means": "The whole-number product is right. They placed the point for one factor’s tenths, not both. 41.4 is far more than 4.6, so it can’t be right.",
+   "say": "Is 4.6 times 0.9 more or less than 4.6?",
+   "dont": "Move the decimal point for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Present an incorrect response that reflects a possible misunderstanding about decimal placement.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for an estimate before any rule",
+    "Let the student compare 41.4 with 4.6",
+    "Didn’t move the decimal point for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "8.2",
+   "kind": "im-misconception",
+   "see": "A pair has written 46 over 9 for question 2 and nothing under the line.",
+   "means": "The decimal thinking may be fine. Multiplying whole numbers with the algorithm is the block, and IM suggests reviewing it first.",
+   "say": "What is 9 times 6? Then 9 times 40?",
+   "dont": "Do the multiplication for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may not recall how to use the algorithm to multiply whole numbers."
+  },
+  {
+   "id": "m8",
+   "activityId": "8.2",
+   "kind": "im-misconception",
+   "see": "For question 4, a student writes 6.25 over 2.50, lining up the decimal points.",
+   "means": "It still works, because 2.50 is 2.5. But the extra zero carries through every partial product and invites careless errors.",
+   "say": "Does the 0 in 2.50 change the product?",
+   "dont": "Mark it wrong.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "They may even write extra zeros at the end of a factor so there are the same amount of decimal places in each factor."
+  },
+  {
+   "id": "m10",
+   "activityId": "8.2",
+   "kind": "student-thinking",
+   "see": "On the 16.5 by 0.7 rectangle, a student writes 1, 6 and 5 in the boxes.",
+   "means": "They split the digits, not the base-ten units. The 1 is a ten and the 5 is 5 tenths, so the sides are 10, 6 and 0.5.",
+   "say": "What is the 1 in 16.5 worth? The 5?",
+   "dont": "Fill in the boxes for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "How did you know how to label the lengths of A, B, and C on the 16.5 by 0.7 rectangle?"
+  },
+  {
+   "id": "m12",
+   "activityId": "8.2",
+   "kind": "which-work-first",
+   "see": "On desks: some pairs found 11.55 with an area diagram, some with fractions, some with a vertical calculation and the point moved.",
+   "means": "IM asks which method students prefer and why. Hearing the area diagram before the vertical calculation shows where each partial product comes from.",
+   "say": "Start us off. How did you find 16.5 times 0.7?",
+   "dont": "Show only the vertical calculation because it’s quickest.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask a few students to share how they vertically calculated the products in the last several questions or to display the solutions for all to see."
+  },
+  {
+   "id": "m4",
+   "activityId": "8.2",
+   "kind": "language",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "As pairs critique the “41.4” statement, a student says: “It’s wrong. It’s 4.14.”",
+   "means": "They have the right product. The reason, why the point moves two places, isn’t in words yet.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to the tenths. How many tenths in each?",
+     "move": "They point to the digit after each decimal point and say “tenths,” then say or write the product with the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "Point to the digit after each decimal point, then draw an arrow to show where the point goes in 414."
+    },
+    "developing": {
+     "say": "Why 4.14? Use tenths in your answer.",
+     "move": "With “___ is ___ ___ and ___ is ___ ___, so I multiply ___ by ___,” they tell a partner, then say where the point goes. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "What did the statement forget? Fix it with a reason.",
+     "move": "They say what the statement got wrong and why, hear a partner’s version, and make theirs clearer once. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the reason for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: why the point goes there",
+    "Matched the way in to the student’s level",
+    "Didn’t say the reason for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "8.2",
+   "kind": "run-routine",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "Pairs have finished questions 1 to 3. You show IM’s statement: “Since 46 times 9 is 414, then the product of 4.6 and 0.9 is 41.4.”",
+   "means": "Clarify, Critique, Correct gives students someone else’s wrong answer to fix. Fixing this one means saying why the point moves two places: the decimal-point reason.",
+   "say": "“What questions do you have about this statement?”",
+   "runSheet": [
+    {
+     "step": "After questions 1 to 3, show IM’s statement before pairs share their own products."
+    },
+    {
+     "step": "Pairs clarify and critique: “What questions do you have about this statement?” or “What errors do you notice?”"
+    },
+    {
+     "step": "Pairs write a correct response with a clear and correct mathematical explanation."
+    },
+    {
+     "step": "Two or three pairs read theirs. Ask how they knew where the decimal point goes."
+    }
+   ],
+   "dont": "Give the right answer before pairs critique the statement.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "Consider using this statement to open the discussion: “Since 46 times 9 is 414, then the product of 4.6 and 0.9 is 41.4.”",
+   "rehearse": true,
+   "criteria": [
+    "Showed IM’s statement before pairs shared their own answers",
+    "Had pairs find the error and write a correct response",
+    "Asked for the reason, not only the right product"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "8.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "Pairs call out “It’s 4.14!” and you write 4.14 on the board and move on.",
+   "means": "A right number isn’t a correct response. The routine asks pairs to improve the writing: why 41.4 is wrong and where the point goes.",
+   "say": "Why is 41.4 wrong? Write the reason with your partner.",
+   "dont": "Correct the statement for the class.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "for students to improve upon the written work by correcting errors and clarifying meaning.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for the reason, not just the number",
+    "Gave partners time to write it first",
+    "Didn’t correct the statement for the class"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "8.3",
+   "kind": "student-thinking",
+   "see": "For \\((0.008) \\boldcdot (7.2)\\), a student writes “\\(8 \\boldcdot 72 = 576\\), so 0.576.”",
+   "means": "The whole-number product is right. They moved the point three places for the thousandths and forgot the tenths in 7.2: four places, 0.0576.",
+   "say": "What unit is 0.008 in? And 7.2?",
+   "dont": "Count the places for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "8.1",
+   "type": "error",
+   "says": "“\\(20 \\boldcdot (0.04)\\) is 0.08.”",
+   "why": "They counted two decimal places and dropped the zero in 20.",
+   "shows": "They know 0.04 is hundredths. Counting 20 groups of them is the next step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "8.1",
+   "type": "build",
+   "says": "“\\(20 \\boldcdot (5.84)\\) is 100 + 16 + 0.8, so 116.8.”",
+   "why": "They used the first three answers as parts of the last one.",
+   "shows": "The structure the area diagrams use today: split a factor, multiply each part, add.",
+   "from": "im",
+   "evidence": "The purpose of this number talk is to have students see structure related to the distributive property in preparation for the problems using area diagrams they will solve in the lesson."
+  },
+  {
+   "activityId": "8.1",
+   "type": "stretch",
+   "says": "“\\(20 \\boldcdot (5.84)\\) is a bit less than \\(20 \\boldcdot 6\\): 120 minus 3.2 is 116.8.”",
+   "why": "They saw 5.84 as 0.16 less than 6.",
+   "shows": "Using the structure of the number to work it out mentally another way.",
+   "from": "premo"
+  },
+  {
+   "activityId": "8.2",
+   "type": "almost",
+   "says": "“Move the dot 2 places. That’s the rule.”",
+   "why": "They remember where the point goes from earlier lessons, but not why.",
+   "shows": "They can place the point. Naming tenths times tenths is the next step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "8.2",
+   "type": "build",
+   "says": "“2.5 is 25 tenths and 1.2 is 12 tenths, so 300 hundredths. That’s 3.00.”",
+   "why": "They wrote each factor as a whole number of tenths.",
+   "shows": "The decimal-point reason IM wants for question 1.",
+   "from": "im",
+   "evidence": "2.5 is 0.1 times 25, and 1.2 is 0.1 times 12"
+  },
+  {
+   "activityId": "8.2",
+   "type": "error",
+   "says": "“\\(46 \\boldcdot 9 = 414\\), so \\((4.6) \\boldcdot (0.9) = 41.4\\).”",
+   "why": "They moved the point for one factor’s tenths, not both.",
+   "shows": "They multiplied the whole numbers correctly.",
+   "from": "im",
+   "evidence": "Since 46 times 9 is 414, then the product of 4.6 and 0.9 is 41.4."
+  },
+  {
+   "activityId": "8.2",
+   "type": "error",
+   "says": "1, 6 and 5 in the boxes of the 16.5 by 0.7 rectangle.",
+   "why": "They split the digits, not the base-ten units.",
+   "shows": "They know to break 16.5 into parts. The value of each digit is next.",
+   "from": "im",
+   "evidence": "The three digits in the number represent 10, 6, and 0.5"
+  },
+  {
+   "activityId": "8.2",
+   "type": "almost",
+   "says": "6.25 over 2.50, with the decimal points lined up.",
+   "why": "Lining up decimal points is right for adding, so they carry it over.",
+   "shows": "They know 2.50 equals 2.5. Aligning to the right is simpler here.",
+   "from": "im",
+   "evidence": "They may even write extra zeros at the end of a factor so there are the same amount of decimal places in each factor."
+  },
+  {
+   "activityId": "8.2",
+   "type": "build",
+   "says": "“A is \\((0.6) \\boldcdot (0.9)\\), 0.54. B is \\(4 \\boldcdot (0.9)\\), 3.6. Together, 4.14.”",
+   "why": "They split 4.6 into base-ten units and found each partial product.",
+   "shows": "Checking a vertical calculation with an area diagram, IM’s question 3.",
+   "from": "im",
+   "evidence": "A: \\((0.6) \\boldcdot (0.9) = 0.54\\), B: \\(4 \\boldcdot (0.9) = 3.6\\)"
+  },
+  {
+   "activityId": "8.2",
+   "type": "stretch",
+   "says": "“4.6 times 0.9 is a bit less than 4.6, so 41.4 can’t be right.”",
+   "why": "They estimated before trusting the placement.",
+   "shows": "Checking a product’s size against its factors.",
+   "from": "premo"
+  },
+  {
+   "activityId": "8.2",
+   "type": "language",
+   "says": "“It’s wrong. It’s 4.14.”",
+   "why": "The idea is ahead of the words.",
+   "shows": "They know the right product and that the statement is wrong.",
+   "from": "premo"
+  },
+  {
+   "activityId": "8.3",
+   "type": "error",
+   "says": "“\\(8 \\boldcdot 72 = 576\\), so 0.576.”",
+   "why": "They moved the point for the thousandths in 0.008 only.",
+   "shows": "They multiplied the whole numbers correctly and know 0.008 is thousandths.",
+   "from": "premo"
+  },
+  {
+   "activityId": "8.3",
+   "type": "build",
+   "says": "“56 is 10 times 5.6 and 18 is 10 times 1.8, so divide 1,008 by 100.”",
+   "why": "They scaled each factor to a whole number and undid it at the end.",
+   "shows": "The decimal-point reason, used on a new product.",
+   "from": "im",
+   "evidence": "56 is 10 times 5.6 and 18 is 10 times 1.8, so 1,008 needs to be divided by 100."
+  },
+  {
+   "activityId": "8.3",
+   "type": "stretch",
+   "says": "“18.2 meters is about 18 times 3.3 feet, so the long side is about 60 feet.”",
+   "why": "They estimated the conversion to check 59.696.",
+   "shows": "Using the context to judge a long calculation, as IM’s narrative hopes.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Pairs see \\(25 \\boldcdot 12 = 300\\) worked out, and \\((2.5) \\boldcdot (1.2) = 3.00\\). They explain why the decimal point goes where it does. Then they multiply 4.6 by 0.9 and 16.5 by 0.7 the same way.",
+  "question": "What will most pairs write as their decimal-point reason for question 1?",
+  "countQuestion": "How many pairs will explain it with tenths or fractions, not only a rule?",
+  "countUnit": "pairs will explain it with tenths or fractions.",
+  "tell": "If few do, pairs know where the point goes but not why, and “41.4” will look fine to them. That starts in the warm-up, where the zero in 20 gets lost: the first moment you’ll rehearse.",
+  "activityIds": [
+   "8.1",
+   "8.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR3: Clarify, Critique, Correct",
+  "phase": "launch",
+  "produceToday": [
+   "product",
+   "decimal point",
+   "tenths",
+   "hundredths",
+   "whole numbers"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "When IM’s “41.4” statement is up, they point to the digit after each decimal point and say “tenths.” They say or write the product with the frame. They can work it out first in any language they share with a partner.",
+    "frame": "___ is ___ tenths, and ___ is ___ tenths.",
+    "does": "They can point to the tenths digit in each factor and say the whole-number product, like 414.",
+    "reaching": "Saying each factor in tenths, and that the product is in hundredths.",
+    "stretch": "Tenths times tenths are hundredths, so the product has ___ decimal places."
+   },
+   "developing": {
+    "entry": "They tell a partner what is wrong with the statement and why, using tenths, then write a correct response together. They can work it out first in any language they share with a partner.",
+    "frame": "___ is ___ ___ and ___ is ___ ___, so I multiply ___ by ___.",
+    "does": "They can say in short phrases how they got one product, like “46 times 9, then move it.”",
+    "reaching": "Saying each factor in tenths, and why that moves the decimal point two places.",
+    "stretch": "That can’t be right, because ___ times ___ is about ___, not ___."
+   },
+   "expanding": {
+    "entry": "They write a correct response to the statement with a reason, read it to another pair, and make it clearer once. They can work it out first in any language they share with a partner.",
+    "frame": "Since ___ is ___ and ___ is ___, I multiply ___ by ___ and then divide by ___, so the product is ___.",
+    "does": "They can explain their own product in their own words.",
+    "reaching": "Saying what the statement got wrong and why, with tenths and hundredths.",
+    "stretch": "The statement is wrong because ___; whereas it moves the decimal point ___ places, it should move ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "8.1",
+   "note": "Keep it short: one strategy for each problem. Make sure someone shares \\(20 \\boldcdot (5.84)\\) as the sum of the first three."
+  },
+  {
+   "activityId": "8.2",
+   "note": "Do only part a of question 3 if time is short. Never cut question 1’s reason or the critique of “41.4.”"
+  },
+  {
+   "activityId": "8.3",
+   "note": "Optional (IM): cut it first. If there is time, do only \\((5.6) \\boldcdot (1.8)\\)."
+  }
+ ],
+ "neverCut": [
+  "Question 1: why the point goes there",
+  "Critiquing IM’s “41.4” statement",
+  "One area diagram to check a product"
+ ],
+ "inClass": {
+  "launch": "“Explain why the point goes there. Use tenths.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m2",
+   "m3",
+   "m6"
+  ],
+  "sequence": [
+   "A pair who checked 11.55 with an area diagram",
+   "A pair who used fractions or tenths",
+   "A pair who used a vertical calculation and moved the point"
+  ]
+ },
+ "beforeClass": [
+  "Have graph paper ready for lining up digits (IM).",
+  "Write IM’s statement on chart paper, covered: “Since 46 times 9 is 414, then the product of 4.6 and 0.9 is 41.4.”",
+  "Draw the two blank area diagrams for question 3.",
+  "Know the answers: 4.14, 11.55, about 15.625 centimeters; cool-down 0.344."
+ ]
+}

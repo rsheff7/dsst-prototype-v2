@@ -1,0 +1,254 @@
+{
+  "code": "6.5.9",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Comprehend that the phrase “partial quotients” (in spoken and written language) refers to decomposing a division problem.",
+    "Divide whole numbers that result in a whole-number quotient, and explain the reasoning (using words and other representations).",
+    "Interpret different methods for computing the quotient of whole numbers, i.e., base-ten diagrams and partial quotients, and evaluate (orally) their usefulness."
+  ],
+  "clo": {
+    "content": "Students will divide whole numbers by putting equal groups together one place value at a time, with base-ten diagrams and with partial quotients.",
+    "language": "Students will explain out loud and in writing what each number in a partial quotients calculation means, using “partial quotient,” “groups of,” “quotient” and “remainder.”"
+  },
+  "frames": [
+    "I subtract ___ because it is ___ groups of ___, so ___ is a partial quotient.",
+    "I add the partial quotients, ___, to get the quotient, ___."
+  ],
+  "lessonSynthesis": [
+    "Recall that one way to think of division is as a process of splitting a value into equal-size groups and finding the size of one group. We can represent the groups and contents of each group using base-ten diagrams. Let’s take \\(456 \\div 4\\) as an example. We start by representing 456 with drawings of 4 hundreds, 5 tens, and 6 ones.",
+    "How might we start dividing the pieces? (We can do it by place value. We draw 4 groups, put 1 hundred into each group, and then put 1 ten into each group.)",
+    "What happens if there’s a remainder, e.g., after putting 1 ten into each group, we still have 1 ten left? (We can unbundle the 1 ten into 10 ones.)",
+    "What does unbundling accomplish? (It allows us to have smaller units to divide. Here we combine the 10 ones and 6 ones, and then divide 16 ones into 4 groups of 4.)",
+    "How do we find the value of the quotient? (The value of all the pieces in each group is the quotient.)",
+    "We can also find quotients without drawing a diagram and by using the partial quotients method.",
+    "How is the partial quotient method similar to drawing base-ten diagrams? (We still pay attention to place value and think in terms of equal-size groups.)",
+    "How is it different than drawing diagrams? (With partial quotients, we use only numbers, and we don’t have to divide the entirety of each base-ten unit at once. We can decide the amount to divide each round, e.g., we could first divide 200 into 4 groups, then another 200 into 4 groups, etc.)",
+    "What might be the advantages of using base-ten diagrams? (It is concrete. It helps us visualize the number being divided.)",
+    "What are the advantages of using partial quotients to divide numbers? (There is no need to draw all the pieces being divided or all the groups. There is flexibility in how we divide.)",
+    "Do you have a preferred method for finding decimal quotients? Explain your reasoning."
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "385. Sample reasoning:",
+        "[diagram: a partial quotients calculation of 4,235 divided by 11. 4,235 inside the division bar, 11 outside. Subtract 3,300, leaving 935. Subtract 880, leaving 55. Subtract 55, leaving 0. Above the bar, the partial quotients 300, 80 and 5 are stacked, and 385 is boxed at the top.]"
+      ],
+      "strongSentence": "I subtract 3,300 because it is 11 groups of 300, so 300 is a partial quotient. Then 880 is 11 groups of 80, and 55 is 11 groups of 5. I add the partial quotients, 300 + 80 + 5, to get the quotient, 385.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": true,
+        "words": 45,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "9.1": {
+      "stamp": "To divide with base-ten diagrams, share each unit into equal groups. Unbundle a unit that won’t share: Elena traded 1 ten for 10 ones, so 372 ÷ 3 = 124.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Sample reasoning: Elena first put the 3 hundreds into 3 groups, placing 1 hundred in each group. Then she put 6 of the 7 tens into 3 groups, giving 2 tens to each group. She traded the remaining ten with 10 ones. Combining these 10 ones with the original 2 ones, she then has 12 ones. Elena put the 12 ones into 3 groups, putting 4 ones in each group. Each group then has 124, so \\(372 \\div 3 = 124\\)."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "I subtract ___ because it is ___ groups of ___, so ___ is a partial quotient.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Elena’s way (IM): 1 hundred in each group, then 2 tens in each, trade the last ten for 10 ones, then 4 ones in each. 124.",
+        "Decompose 372 as 300 + 60 + 12 (IM): 100, 20 and 4 in each group.",
+        "Unbundle more than needed: the 3 hundreds as 30 tens, or all 7 tens as 70 ones (IM). It works but isn’t necessary."
+      ],
+      "pairs": [
+        {
+          "error": "Thinking Elena lost a ten, because her groups show 6 tens, not 7.",
+          "bpq": "Count the ones in all three groups. Where did they come from?"
+        },
+        {
+          "error": "Not making sense of Elena’s method from the pictures alone (IM: demonstrate with blocks or paper cutouts).",
+          "bpq": "Can you build 372 with blocks and share it into 3 groups?"
+        }
+      ],
+      "reads": {
+        "r1": "Elena divides 372 into 3 equal groups with base-ten diagrams. We explain what she did.",
+        "r2": "372 is 3 hundreds, 7 tens and 2 ones. Her 3 groups show only 6 tens in all, and more ones.",
+        "r3": "Follow each unit into the groups. Ask what happened to the ten that couldn’t be shared."
+      },
+      "monitor": {
+        "directionsCfs": "Say what Elena put in each group, and where the extra ones came from.",
+        "grouping": "Pairs (IM): 1 minute of quiet think time, 2 minutes to discuss with a partner, then a whole-class discussion.",
+        "strategies": "Who says the last ten was traded for 10 ones. Who sees 372 as 300 + 60 + 12. Have blocks or paper cutouts ready for anyone stuck (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which base-ten unit did Elena unbundle? Why?",
+          "What did unbundling accomplish?",
+          "Is there another way she could have made 3 equal groups?",
+          "How might you find 378 ÷ 3 with Elena’s method?"
+        ],
+        "stamps": [
+          "Elena unbundled the last ten into 10 ones so it could go into 3 equal groups.",
+          "Each group has 1 hundred, 2 tens and 4 ones: 372 ÷ 3 = 124."
+        ]
+      },
+      "responses": [
+        "Ask: “Count the ones in all three groups. Where did they come from?” If they stall: “Can 1 ten be shared equally into 3 groups as a ten?” Let the student find the traded ten.",
+        "Build 372 with blocks or paper cutouts (IM). Ask: “Can you share it into 3 groups?” Let the student move the pieces and trade the last ten."
+      ]
+    },
+    "9.2": {
+      "stamp": "In the partial quotients method, each number you subtract is groups of a partial quotient: 600 is 3 groups of 200. Add the partial quotients for the quotient: 200 + 10 + 9 = 219.",
+      "exemplar": {
+        "imResponse": [
+          "1.",
+          "The 600 represents 3 groups of 2 hundreds.",
+          "The 30 represents 3 tens that were distributed equally into 3 groups (1 ten in each).",
+          "The 200, 10, and 9 represents the contents of each group: 2 hundreds, 1 ten, and 9 ones.",
+          "The 0 means that after subtracting 3 times 219 from 657, there is no remainder.",
+          "2. Andre could calculate \\(896 \\div 4\\) like this.",
+          "[diagram: a partial quotients calculation of 896 divided by 4. 896 inside the division bar, 4 outside. Subtract 800, leaving 96. Subtract 80, leaving 16. Subtract 16, leaving 0. Above the bar, the partial quotients 200, 20 and 4 are stacked, and 224 is boxed at the top.]"
+        ],
+        "strongSentence": "I subtract 800 because it is 4 groups of 200, so 200 is a partial quotient. Then 80 is 4 groups of 20, and 16 is 4 groups of 4. I add the partial quotients, 200 + 20 + 4, to get the quotient, 224.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 45,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Elena’s 657 ÷ 3 (IM): 3 equal groups of 200, then of 10. Then unbundle 2 tens into 20 ones and split 27 ones into 3 groups of 9.",
+        "Andre’s numbers (IM): 600 is 3 groups of 2 hundreds, 30 is 3 groups of 1 ten, 27 is 3 groups of 9. 200 + 10 + 9 = 219.",
+        "896 ÷ 4 by place value (IM): subtract 800, then 80, then 16, so 200 + 20 + 4 = 224.",
+        "Read it as how many groups: 600 is 200 groups of 3 (IM’s 9.3 narrative)."
+      ],
+      "pairs": [
+        {
+          "error": "Lining up numbers wrong: 896 − 8 = 888 instead of 896 − 800 (IM: errors from misaligned numbers).",
+          "bpq": "You wrote 200 on top. What is 4 groups of 200?"
+        },
+        {
+          "error": "Reading the 600 as 6 hundreds, with no groups: not seeing it is 3 groups of 200.",
+          "bpq": "Where in Elena’s diagram do you see the 600?"
+        },
+        {
+          "error": "Seeing 200, 10 and 9 as numbers on top to add, not as what goes in each group.",
+          "bpq": "What is in each of the 3 groups after the first step?"
+        }
+      ],
+      "reads": {
+        "r1": "Andre is dividing, the same problem as Elena, in a different way: with numbers, not a diagram.",
+        "r2": "657 inside and 3 outside. 600, 30 and 27 are subtracted. 200, 10 and 9 are on top, then 219. A 0 at the bottom.",
+        "r3": "Questions about what a number means: “What does the 600 mean?” “Why is the 10 above the 200?” “What does the 0 mean?”"
+      },
+      "monitor": {
+        "directionsCfs": "Say what each number you subtract means, then add the partial quotients: “I subtract ___ because it is ___ groups of ___, so ___ is a partial quotient.”",
+        "grouping": "Pairs (IM): a minute on Elena’s 657 ÷ 3 diagram and 1 minute to discuss it, then 7–8 minutes on Andre’s method and 896 ÷ 4.",
+        "strategies": "What pairs say the 600, 30 and 27 represent: groups, or only digits. Like units lined up in the vertical work (IM). Who reads 600 as 200 groups of 3."
+      },
+      "synthesis": {
+        "prompts": [
+          "Elena’s diagram shows 3 groups of 2 hundreds. Where in Andre’s method do we see the same value?",
+          "Where in Elena’s work do we see the 30 that Andre subtracts from 57?",
+          "Do Andre and Elena both get the same answer? Why?",
+          "What does each number Andre subtracts mean? How do his partial quotients give 219?"
+        ],
+        "stamps": [
+          "Each number Andre subtracts is equal groups: 600 is 3 groups of 200, 30 is 3 groups of 10, 27 is 3 groups of 9.",
+          "The partial quotients add to the quotient: 200 + 10 + 9 = 219. The 0 means no remainder."
+        ]
+      },
+      "responses": [
+        "Ask: “You wrote 200 on top. What is 4 groups of 200?” If they stall: “Is the 8 you subtracted 8 ones or 8 hundreds?” Let the student line up the 800 and subtract again.",
+        "Ask: “Where in Elena’s diagram do you see the 600?” Let the student point to the 2 hundreds in each of the 3 groups and say it as groups.",
+        "Ask: “What is in each of the 3 groups after the first step?” Then: “And after the next step?” Let the student say why Andre adds the numbers on top."
+      ]
+    },
+    "9.3": {
+      "stamp": "Partial quotients work for any numbers, with no drawing: take out friendly groups until nothing is left. For 432 ÷ 16, 20 + 5 + 2 = 27.",
+      "exemplar": {
+        "imResponse": [
+          "1. 148. Sample reasoning: First, I subtract 9 groups of 100, which leaves 432. Then, I subtract 9 groups of 40 and that leaves 72. I know that 72 is 9 groups of 8. So \\(1,\\!332 \\div 9\\) is \\(100 + 40 + 8\\), which equals 148.",
+          "[diagram: a partial quotients calculation of 1,332 divided by 9. 1,332 inside the division bar, 9 outside. Subtract 900, leaving 432. Subtract 360, leaving 72. Subtract 72, leaving 0. Above the bar, the partial quotients 100, 40 and 8 are stacked, and 148 is boxed at the top.]",
+          "2.",
+          "a.",
+          "[diagram: a partial quotients calculation of 1,115 divided by 5. 1,115 inside the division bar, 5 outside. Subtract 1,000, leaving 115. Subtract 100, leaving 15. Subtract 15, leaving 0. Above the bar, the partial quotients 200, 20 and 3 are stacked, and 223 is boxed at the top.]",
+          "b.",
+          "[diagram: a partial quotients calculation of 665 divided by 7. 665 inside the division bar, 7 outside. Subtract 630, leaving 35. Subtract 35, leaving 0. Above the bar, the partial quotients 90 and 5 are stacked, and 95 is boxed at the top.]",
+          "c.",
+          "[diagram: a partial quotients calculation of 432 divided by 16. 432 inside the division bar, 16 outside. Subtract 320, leaving 112. Subtract 80, leaving 32. Subtract 32, leaving 0. Above the bar, the partial quotients 20, 5 and 2 are stacked, and 27 is boxed at the top.]"
+        ],
+        "strongSentence": "I subtract 900 because it is 9 groups of 100, so 100 is a partial quotient. Then 360 is 9 groups of 40, and 72 is 9 groups of 8. I add the partial quotients, 100 + 40 + 8, to get the quotient, 148.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 45,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "1,332 ÷ 9 (IM): subtract 900, then 360, then 72, so 100 + 40 + 8 = 148.",
+        "Place value groups (IM): 1,115 ÷ 5 is 200 + 20 + 3 = 223, and 665 ÷ 7 is 90 + 5 = 95.",
+        "432 ÷ 16 as how many 16s are in 432 (IM): 320 is 20 sixteens, 80 is 5, 32 is 2, so 27.",
+        "Base-ten diagrams for 1,332 ÷ 9: 9 groups to draw. Concrete, but slow."
+      ],
+      "pairs": [
+        {
+          "error": "Taking out too little at a time, like one 16 at a time (IM).",
+          "bpq": "Could you take out 10 groups of 16 at once?"
+        },
+        {
+          "error": "Stopping with a leftover that is still a full group: “94 r 7” for 665 ÷ 7 (IM: a leftover).",
+          "bpq": "Is your leftover enough for another group of 7?"
+        },
+        {
+          "error": "Not sure what amount to take out at each step (IM).",
+          "bpq": "What is 100 groups of 9? Is that less than 1,332?"
+        }
+      ],
+      "reads": {
+        "r1": "We find quotients of whole numbers, choosing base-ten diagrams or partial quotients.",
+        "r2": "First 1,332 ÷ 9, with any method we have seen. Then 1,115 ÷ 5, 665 ÷ 7 and 432 ÷ 16, with partial quotients at least once.",
+        "r3": "Take out a friendly number of groups at a time, like 100 or 10 groups. For 432 ÷ 16, ask how many 16s are in 432 (IM)."
+      },
+      "monitor": {
+        "directionsCfs": "Say what each number you subtract means, then add the partial quotients: “I subtract ___ because it is ___ groups of ___, so ___ is a partial quotient.”",
+        "grouping": "Pairs (IM): 2–3 minutes to discuss the first question with a partner, then 8–10 minutes of quiet work time. Graph paper available.",
+        "strategies": "Who draws diagrams and who uses partial quotients for the first two problems, for the synthesis (IM). The amounts students take out, and any leftovers."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which method did you prefer for the first two problems?",
+          "If you drew diagrams, what was hard about it?",
+          "If you used partial quotients, what was hard about it?",
+          "How did you decide what amount to take out first?"
+        ],
+        "stamps": [
+          "Diagrams are concrete, but slow with a large dividend or divisor.",
+          "Partial quotients work for any numbers: take out friendly groups, then add the partial quotients."
+        ]
+      },
+      "responses": [
+        "Say: “Your method works.” Ask: “Could you take out 10 groups of 16 at once?” If they stall: “How much is 10 groups of 16?” Let the student choose a bigger amount.",
+        "Ask: “Is your leftover enough for another group of 7?” Let the student take out one more 7 and fix the quotient themselves.",
+        "Ask: “What is 100 groups of 9? Is that less than 1,332?” Then: “What is left? How many groups of 9 fit in that?” Let the student keep going."
+      ]
+    }
+  }
+}

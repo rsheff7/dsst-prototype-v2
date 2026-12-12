@@ -1,0 +1,175 @@
+{
+ "code": "6.5.10",
+ "status": "draft",
+ "reviewNotes": [
+  "Matched by Claude on 2026-12-12 for review. Each of Prep's 4B misconceptions (v13 pairs, by index) is linked to the Premo moment and pattern that describe the same student thinking.",
+  "10.1: pair 0 (calculating exactly) = m1 and pattern 0; pair 1 (about 15) = m2 and pattern 2. Strategies: strategy 0 (nearby product) = pattern 1; strategy 3 (refine) = pattern 3.",
+  "10.2: pair 0 (651) = m9, no pattern; pair 1 (7 and 2 make 9) = m4 and pattern 5; pair 2 (the 4 above the 1) = m3 and pattern 7; pair 3 (language) = m7 and pattern 9. Strategies: strategy 0 (read by place) = pattern 4; strategy 1 (match Andre) = pattern 6.",
+  "10.2 'more': m5 and m6 run the routine and catch it slipping; m8 is the share order; pattern 8 (comparing partial quotients and long division) has no Prep strategy of its own.",
+  "10.3: pair 0 (stuck on 1001 ÷ 7) = m10, no pattern; pair 1 (32) = pattern 10, no moment; pair 2 (can't find where) = m11, no pattern. Strategy 2 (check by multiplying) = pattern 11."
+ ],
+ "activities": {
+  "10.1": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m1",
+     "pattern": 0,
+     "text": {
+      "pair": "Calculating 500 ÷ 7 exactly instead of e",
+      "moment": "Hands are up for 500 ÷ 7. One student is",
+      "pattern": "“500 ÷ 7 is 71 remainder 3.”"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m2",
+     "pattern": 2,
+     "text": {
+      "pair": "Losing a place: about 15 for 1,394 ÷ 9.",
+      "moment": "For 1,394 ÷ 9, a student says: “About 15",
+      "pattern": "“1,394 ÷ 9 is about 15.”"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 1,
+     "text": {
+      "strategy": "Use a nearby product: 7 × 7 = 49, so 70 ",
+      "pattern": "“About 70, because 7 × 7 = 49, so 70 × 7"
+     }
+    },
+    {
+     "strategy": 3,
+     "pattern": 3,
+     "text": {
+      "strategy": "Refine: 1,394 − 1,350 = 44, almost 5 mor",
+      "pattern": "“A bit more than 150: 150 × 9 is 1,350, "
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  },
+  "10.2": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m9",
+     "pattern": null,
+     "text": {
+      "pair": "Reading Lin’s 6 as 6 ones: “657 minus 6 ",
+      "moment": "Reading Lin’s second step, a student say"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m4",
+     "pattern": 5,
+     "text": {
+      "pair": "Adding the 7 to the remainder of 2 to ge",
+      "moment": "On the third-step question, a student sa",
+      "pattern": "“Lin should add 7 and 2 to get 9.”"
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m3",
+     "pattern": 7,
+     "text": {
+      "pair": "Writing the 4 of 1,816 ÷ 4 above the 1, ",
+      "moment": "For 1,816 ÷ 4, a pair writes the first 4",
+      "pattern": "The first 4 of the quotient written abov"
+     }
+    },
+    {
+     "pair": 3,
+     "moment": "m7",
+     "pattern": 9,
+     "text": {
+      "pair": "Language: “The 4 goes there,” with no pl",
+      "moment": "Critiquing the flawed calculation, a stu",
+      "pattern": "“It’s wrong. The 4 goes there.”"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 4,
+     "text": {
+      "strategy": "Read Lin’s steps by place: the 2 over th",
+      "pattern": "“The 2 is over the 6, so it means 200.”"
+     }
+    },
+    {
+     "strategy": 1,
+     "pattern": 6,
+     "text": {
+      "strategy": "Match Lin to Andre: 3 · 2 is 3 · 200, 3 ",
+      "pattern": "“Lin does Andre’s steps, with fewer digi"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m5",
+     "m6",
+     "m8"
+    ],
+    "patterns": [
+     8
+    ]
+   }
+  },
+  "10.3": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m10",
+     "pattern": null,
+     "text": {
+      "pair": "Stuck on 1001 ÷ 7 because 7 doesn’t go i",
+      "moment": "For 1001 ÷ 7, a student has written noth"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": null,
+     "pattern": 10,
+     "text": {
+      "pair": "Writing 32 for 906 ÷ 3: nothing holds th",
+      "pattern": "“906 ÷ 3 = 32.”"
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m11",
+     "pattern": null,
+     "text": {
+      "pair": "Checking 320 × 3 = 960 but not finding w",
+      "moment": "Checking Priya’s work, a student writes "
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 2,
+     "pattern": 11,
+     "text": {
+      "strategy": "Check Priya by multiplying: 320 × 3 = 96",
+      "pattern": "“143 × 7 = 1,001, so my answer checks.”"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  }
+ }
+}
