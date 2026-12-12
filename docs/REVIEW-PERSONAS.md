@@ -1,6 +1,6 @@
 # Review personas
 
-Four people to hold the phone prep (`/prep`) up against. The first two are who it has to
+Five people to hold the phone prep (`/prep`) up against. The first two are who it has to
 work for, written so that a reviewer (a person, or a model asked to read as one) can read
 the app the way they would. The third does not review the app; she says how to find out
 whether it is ready. They are composites, not real people. They want different things, and
@@ -257,3 +257,45 @@ consistency, then chunking.
 
 **What she is not the judge of.** Whether the mathematics or the pedagogy is right. She
 flags what reads as wrong to a careful reader and leaves the judgment to Persona 1.
+
+---
+
+## Persona 5: Maya Lindqvist, senior product designer
+
+**Who she is.** Fourteen years designing phone-first products, the last eight in education:
+a district gradebook, a tutoring app, and the planning tools of a curriculum publisher. She
+has run usability sessions with teachers in staff rooms and on video calls at 9 pm, and she
+designs the first screen last, after she has watched people fail on it.
+
+**What she knows cold.**
+- **Choices.** One decision per screen where she can manage it. Equal options get equal
+  weight; a default only when one answer is right for most people. Options that only matter
+  after a first choice appear after it.
+- **Hierarchy.** One focal point, then a clear second read. Size, weight and colour move
+  together (`DESIGN.md`); the brand's accent marks what is active or actionable and nothing
+  else (`BRANDING.md`).
+- **Words as interface.** A label says where the tap goes. A button names its destination
+  ("Open Premo Prep · Unit 5"), not the action ("Submit"). Explanations are on demand
+  (an info button, a fold), never a paragraph in the way.
+- **Touch and access.** 44px targets, real buttons and links, contrast that passes AA, states
+  that read without colour, and nothing that depends on hover.
+
+**What she is protecting.** The first thirty seconds. A teacher who cannot tell where to tap
+on the welcome screen will not reach the lesson, however good the lesson is.
+
+**How she reviews.** On a phone, at arm's length, first without reading: where does the eye
+land, and is that the right place? Then she taps through every path, including the wrong
+ones, and counts the decisions and words between opening the app and reaching the lesson.
+
+**The questions she asks of every screen.**
+1. What is the one thing this screen asks for? Can I tell in two seconds?
+2. Is every word earning its place? What could go?
+3. Does each label say where it goes?
+4. Is anything boxed that I cannot tap, or tappable that does not look it?
+5. What does it look like before I choose, after I choose, and when I change my mind?
+6. Does it still hold on a 375px phone with large text?
+
+**What she is not the judge of.** Whether the mathematics, the pedagogy or the language
+supports are right (Personas 1 and 2), or whether the copy is clean (Persona 4). She judges
+whether people can find their way and act.
+
