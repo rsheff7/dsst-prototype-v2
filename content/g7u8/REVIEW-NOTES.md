@@ -37,7 +37,7 @@ What follows needs a person: first the decisions, then the errors found in IM's 
 ## Decisions for a person
 
 ### Across the unit
-- **One rule for "exactly 2 MADs (or IQRs)" across 7.8.18–7.8.20.** IM's 18.3 launch says a difference of 2 or less is not evidence, and Premo's m6 follows it (sample 2 is exactly 2). But IM's 18.3 response 5, its activity synthesis, the 7.8.18 student summary ("at least two… apart… meaningful") and the 7.8.19 cool-down answer (median ≥ 60 or ≤ 36, exactly 2 IQRs) count exactly 2 as meaningful. IM's 7.8.19 lesson synthesis says "greater than twice". 7.8.19's look-for follows IM's cool-down answer. Pick one rule.
+- **Decided (Robert, 2026-12-12): exactly 2 MADs or IQRs is not a meaningful difference.** The 18.3 launch rule holds across 7.8.18–7.8.20. Premo's m6 already followed it. The 7.8.18 synthesis stamp now says every sample but sample 2 is more than 2 MADs away, and the 7.8.19 cool-down look-for asks for a median above 60 or below 36. IM's statements that count exactly 2 as meaningful are listed below as IM errors.
 - **The synthesis routine.** The plan's synthesis runs MLR2 or MLR1 where IM's crux routine is MLR8 (7.8.1, 7.8.5, 7.8.6, 7.8.20) or another routine. Keep Premo's routine or follow IM's?
 - **Three Reads squeezes IM's minutes at almost every crux** (1.2, 3.2, 4.2, 5.2, 6.3, 8.2, 9.3 and the 11–15 cruxes). The sharpest:
   - 7.8.2's 2.3: Three Reads, IM's 10-game demonstration and 5 minutes of partner work in 10 minutes. Play fewer games than IM's 10?
@@ -161,7 +161,7 @@ What follows needs a person: first the decisions, then the errors found in IM's 
 - Cool-down narrative "tend to product". Practice 5's answer "over 99%": a first-to-4 series at 0.75 a game is about 93% (check the problem's framing).
 
 ### 7.8.18
-- The "exactly 2 MADs" inconsistency above (18.3 response 5, the activity synthesis, the student summary).
+- Counting exactly 2 MADs as meaningful, against the launch rule: 18.3 response 5 ("more than 2 MADs" for every sample), the activity synthesis ("at least 2 MADs away") and the student summary ("at least two measures of variability apart… meaningful").
 - 18.3: Sample 8's web description lists 16 dots, the others 15; MADs worked from IM's descriptions run from about 2.1 to 4.0, against IM's "about 2.8" for all.
 - 18.4's box plot draws region 2's median near 0.46; the table says 0.47. Region 1's whisker described "from about 0 point 41 to 48".
 - 18.4 response 4 "0.17%"; 18.3 question 4 "the the".
@@ -170,7 +170,7 @@ What follows needs a person: first the decisions, then the errors found in IM's 
 - 19.2 response 2: Teacher A's mean 83 and MAD 5.4; the scores give 82.5 and 5.5 (verdict unchanged).
 - 19.3 response 2: the factory MAD 0.61; the seven counts give about 0.78 (verdict unchanged).
 - 19.2 discussion question 3 ("if symmetric, same answer?") is answered "Yes"; IM's own 1.6-MAD reasoning means the verdict would change. Premo follows the reasoning.
-- The cool-down answer counts exactly 2 IQRs as meaningful (see above).
+- The cool-down answer ("median greater than or equal to 60 (or less than or equal to 36)") counts exactly 2 IQRs as meaningful, against the 7.8.18 launch rule and IM's own lesson synthesis ("greater than twice").
 - 19.3 synthesis "so man should be used", "such a benefits".
 
 ### 7.8.20
