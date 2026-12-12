@@ -1,0 +1,400 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Lesson 19 is the unit’s Let’s Put it to Work lesson, and IM calls it an “optional culminating lesson.” It has no warm-up, no lesson synthesis, no cool-down, no student summary and no practice problems. Unlike 6.5.15, IM prints minutes: 19.1 is 15 and 19.2 is 30, both marked “Optional.” Premo plans it as one 45-minute day.",
+  "Crux is 19.2 (Design Your Own Image). It is where students generate their own list of ordered pairs, which is IM’s one goal. IM’s narrative says that while they do it they think about distances, signs in ordered pairs, reflections across an axis and distance from zero. IM’s only English-learner support in the lesson, MLR8 before the whole-class discussion, sits there and carries the goal’s “explain (orally) the reasoning.” 19.1 (recreate the cat) is a fair alternative, but IM calls it an introduction to the technology.",
+  "Testable object: the point list. Each student writes the cat’s point list in 19.1, shape by shape, and IM’s synthesis asks how the cat’s line of symmetry (not on an axis) affected the coordinates. In 19.2 they write their own list, and the graph, or a partner on paper, tests whether it draws what they meant.",
+  "IM gives one learning goal and no cool-down, so the CLO is built on that goal. Its verb for the language is “explain (orally).”",
+  "IM’s English-learner support for 19.2 is MLR8: Discussion Supports, before the whole-class discussion (phase synthesis), with IM’s four frames. The run-routine (m7) follows it; the breakdown (m8) is partners admiring each other’s pictures with no process. 19.2’s routines list names MLR8, so the breakdown is of a routine IM lists there.",
+  "IM’s moments: m1 (19.1, the program graphs exactly what is typed, IM’s narrative), m2 (19.1, line of symmetry not on the axis, IM’s synthesis), m3 (19.1, consecutive points are joined, IM’s launch), m4 (19.1 on paper, IM’s misconception), m7 and m8 (MLR 8, IM’s support). Premo’s: m5 (wrong sign when mirroring), m6 (a point on an axis counted in a quadrant), m9 (the language moment).",
+  "Invented example, flagged: IM’s 19.2 response is only “Answers vary,” so the crux moments use one student image, a house (IM suggests “a building”). Its points: walls (-4, -5), (-4, 1), (4, 1), (4, -5); roof top (0, 5). The same house is used everywhere in Premo’s layer, the plan and v13. A reviewer may prefer a different picture.",
+  "Math checked against IM’s printed cat (Teacher Guide printed page 310) and response tables (printed 311). The cat is symmetric about the line x = 1, not the y-axis: (-3, 4) and (5, 4) are each 4 units from it (1 − (−3) = 4; 5 − 1 = 4); (-2.5, 1) and (4.5, 1) are each 3.5 units from it; the eyes’ centers are (-0.5, -0.5) and (2.5, -0.5), each 1.5 units from it. Mirroring (5, 4) across the y-axis gives (-5, 4); a student who mirrors the left ear tip (-3, 4) across the y-axis gets (3, 4), the misconception in m2. Typing the ear tip with y first gives (4, -3), in quadrant IV.",
+  "House: (-4, 1) is in quadrant II; its mirror across the y-axis is (4, 1), quadrant I; across the x-axis it would be (-4, -1), quadrant III. (-4, -5) is in quadrant III and (4, -5) in quadrant IV; the bottom wall is 4 + 4 = 8 units long. (0, 5) is on the y-axis, in no quadrant. Lesson check: (-2, 6) mirrored across the y-axis is (2, 6).",
+  "Possible error in IM’s text, kept as written: the web image description for 19.1 gives two mouth points as “0 comma negative 3” and “negative 1 comma 2 point 5”; IM’s printed picture and response tables have (0, -3.5) and (-1, -2.5). Nothing here uses the description’s points.",
+  "The IM layer’s 19.1 task is the digital version (“Recreate this image in the applet”); the print version adds listing the pairs and comparing with a partner. Premo covers both.",
+  "Student responses were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "19.2",
+ "cruxWhy": "19.2 is where students make their own list of ordered pairs, IM’s goal. IM says they think about signs, distances and reflections across an axis there. Its MLR 8 support sits there.",
+ "object": {
+  "name": "the point list",
+  "what": "Each student’s list of ordered pairs, shape by shape, in drawing order. They write the cat’s in 19.1 and their own in 19.2, where the graph tests it."
+ },
+ "goal": "Students write lists of ordered pairs that draw an image in all four quadrants. They explain out loud how they chose a point: its quadrant, its signs, and how it mirrors another.",
+ "rigorCheck": "Does every student still write their own point list, with points in all four quadrants, and explain out loud how they chose one point?",
+ "watchFor": {
+  "19.1": "“The computer messed up my ear.” They typed (4, -3) for the ear tip at (-3, 4).",
+  "19.2": "“It’s the mirror of (-4, 1),” for (-4, -1): they changed the sign of the wrong coordinate."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "19.1",
+   "kind": "student-thinking",
+   "see": "A student types the left ear tip as x 4, y -3. Two long lines cross the cat’s face to the bottom right. “The computer messed up my ear.”",
+   "means": "They read the right two numbers off the grid. They typed the up-and-down number first, and the program graphs exactly what was typed.",
+   "say": "Which number goes across? Which did you type first?",
+   "dont": "Retype the point for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "the program graphs exactly what they enter and will not guess at what they might have meant if they input a point incorrectly.",
+   "rehearse": true,
+   "criteria": [
+    "Credited reading the right numbers off the grid",
+    "Asked which number goes across, and which came first",
+    "Didn’t retype the point for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "19.1",
+   "kind": "student-thinking",
+   "see": "A student copies the left half, then flips it: “It’s a mirror, so I took off the minus.” The right ear tip is at (3, 4), too close to the face.",
+   "means": "Using the mirror is a strong idea. The cat’s middle is the line where x is 1, not the y-axis, so taking off the minus lands short.",
+   "say": "Good idea, a mirror. Where is the middle of the cat?",
+   "dont": "Tell them the right ear tip is (5, 4).",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "highlight the fact that the image’s line of symmetry was not on the axis and ask them to share how this affected the coordinates.",
+   "rehearse": true,
+   "criteria": [
+    "Kept the mirror idea as right",
+    "Sent them to find the cat’s middle on the grid",
+    "Didn’t give them the ear tip’s coordinates"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "19.1",
+   "kind": "student-thinking",
+   "see": "A student types the head and both eyes into one table. A line runs from the chin up to an eye.",
+   "means": "Their points are right. The tool joins every point to the next, so each shape needs its own list.",
+   "say": "Which points should be joined? Which shouldn’t?",
+   "dont": "Split the table for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Consecutive points on the graph will now be connected by line segments."
+  },
+  {
+   "id": "m4",
+   "activityId": "19.1",
+   "kind": "im-misconception",
+   "see": "On paper, a student draws whiskers on the cat but adds no ordered pairs to the list.",
+   "means": "They finished the picture and like it. The task is the list: every new line needs its points.",
+   "say": "Where does a whisker start and end? List those points.",
+   "dont": "Write the whisker points for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students who are doing the activity on paper may not realize that they should continue listing ordered pairs when they get to the part about adding more details."
+  },
+  {
+   "id": "m5",
+   "activityId": "19.2",
+   "kind": "student-thinking",
+   "see": "A student drew the left wall of a house to (-4, 1). For the right wall they type (-4, -1): “I changed the sign.” The point lands below, on the left.",
+   "means": "They know mirroring changes a sign, the right idea. Across the y-axis the height stays; only the across number changes sign.",
+   "say": "Where should the point go: across, or down?",
+   "dont": "Tell them to change the first number.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Credited knowing that a mirror changes a sign",
+    "Asked which way the point should move",
+    "Didn’t say which coordinate to change"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "19.2",
+   "kind": "student-thinking",
+   "see": "A student counts the roof’s top, (0, 5), as one of the 4 points in quadrant I.",
+   "means": "They placed the point well. A point on an axis is in no quadrant, so they need another point there.",
+   "say": "Find (0, 5). Which quadrant is it in?",
+   "dont": "Count their points for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m7",
+   "activityId": "19.2",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Images are done. IM’s frames are on the board. The whole-class discussion comes next.",
+   "say": "Show your partner one point. Say how you chose it.",
+   "runSheet": [
+    {
+     "step": "Post IM’s frames: “First, I _____ because . . .”, “I noticed _____ so I . . .”, “How did you . . .?”, “A different step I used was _____ because . . .”"
+    },
+    {
+     "step": "Partners show their images. Each picks one point and says how they chose it, with a frame."
+    },
+    {
+     "step": "The listener asks “How did you . . .?” about a second point."
+    },
+    {
+     "step": "Listen for signs, quadrants and mirrors. Note one student who mirrored across each axis, for the discussion."
+    }
+   ],
+   "means": "Discussion Supports (MLR 8) gives every student frames and a partner before the class discussion. Students explain their process, not just show their picture.",
+   "dont": "Skip partner talk and go straight to the gallery walk.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Prior to the whole-class discussion, invite students to share their image and their process with a partner.",
+   "rehearse": true,
+   "criteria": [
+    "Posted IM’s frames before partners talked",
+    "Had each partner explain one point, not just show the image",
+    "Noted students who mirrored across each axis"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "19.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Partners trade screens. “It’s a house.” “Cool. I made a fish.” They turn back to their own images.",
+   "means": "Discussion Supports (MLR 8) has slipped: they shared the image but not the process. Nobody used a frame or asked “How did you . . .?”",
+   "say": "Ask your partner how they chose one point.",
+   "dont": "Explain their points for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "invite students to share their image and their process with a partner.",
+   "rehearse": true,
+   "criteria": [
+    "Stopped the pair when only pictures were shared",
+    "Sent the listener to ask about one point",
+    "Didn’t explain the points yourself"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "19.2",
+   "kind": "language",
+   "see": "In partner talk, a student points to (-4, 1) and (4, 1): “I just put a minus.”",
+   "routine": "MLR8: Discussion Supports",
+   "means": "They mirrored the wall across the y-axis correctly. They haven’t said which coordinate changed, or why the other one stayed.",
+   "byBand": {
+    "emerging": {
+     "say": "Which number has the minus? Show me both points.",
+     "move": "They point to the negative x-coordinate, then to each point’s side of the y-axis, then say one line with their level’s supports. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point to each point, then to its quadrant, then to the coordinate with the minus sign."
+    },
+    "developing": {
+     "say": "Which number has the minus? Why did that one change?",
+     "move": "They name the coordinate that changed and the quadrant, then say it with their level’s supports. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "Which number has the minus? Why that one, and not the other?",
+     "move": "They explain which coordinate changed, which stayed, and why: the same distance on the other side of the y-axis. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the rule for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question, which number changed",
+    "Gave their level’s way in: point, name, or explain",
+    "Didn’t state the rule for them"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "19.1",
+   "type": "error",
+   "says": "“The ear tip is (4, -3).”",
+   "why": "They typed the y-coordinate first.",
+   "shows": "They can read a point’s two numbers off the grid.",
+   "from": "im",
+   "evidence": "will not guess at what they might have meant if they input a point incorrectly."
+  },
+  {
+   "activityId": "19.1",
+   "type": "almost",
+   "says": "“There’s a line from the chin to the eye.”",
+   "why": "One list for every shape; the tool joins points in order.",
+   "shows": "Their points are right; only the grouping is off.",
+   "from": "im",
+   "evidence": "Consecutive points on the graph will now be connected by line segments."
+  },
+  {
+   "activityId": "19.1",
+   "type": "error",
+   "says": "“The right ear tip is (3, 4). It’s a mirror.”",
+   "why": "They mirror across the y-axis, but the cat’s middle is the line where x is 1.",
+   "shows": "They know a mirror keeps the height and switches sides.",
+   "from": "im",
+   "evidence": "the image’s line of symmetry was not on the axis"
+  },
+  {
+   "activityId": "19.1",
+   "type": "build",
+   "says": "“(-2.5, 1) is halfway between -3 and -2.”",
+   "why": "They place half-unit points between grid lines.",
+   "shows": "They read decimals on both axes, negatives included.",
+   "from": "premo"
+  },
+  {
+   "activityId": "19.1",
+   "type": "build",
+   "says": "“The ear tips are each 4 from the middle: (-3, 4) and (5, 4).”",
+   "why": "They count from the cat’s own line of symmetry.",
+   "shows": "They use distance to place mirrored points.",
+   "from": "im",
+   "evidence": "ask them to share how this affected the coordinates."
+  },
+  {
+   "activityId": "19.1",
+   "type": "stretch",
+   "says": "“Everything outside a frame around the cat is shaded.”",
+   "why": "They read each inequality as a region of the plane.",
+   "shows": "They connect inequalities to the coordinate plane.",
+   "from": "im",
+   "evidence": "There is a frame around the cat’s face and everything outside it is shaded."
+  },
+  {
+   "activityId": "19.1",
+   "type": "almost",
+   "says": "Whiskers drawn on paper, with no new ordered pairs on the list.",
+   "why": "They finished the picture, not the list.",
+   "shows": "They can see where details belong.",
+   "from": "im",
+   "evidence": "may not realize that they should continue listing ordered pairs when they get to the part about adding more details."
+  },
+  {
+   "activityId": "19.2",
+   "type": "error",
+   "says": "“(-4, -1) is the mirror of (-4, 1).”",
+   "why": "They changed the sign of the y-coordinate, not the x-coordinate.",
+   "shows": "They know mirroring changes a sign.",
+   "from": "premo"
+  },
+  {
+   "activityId": "19.2",
+   "type": "error",
+   "says": "“(0, 5) is in quadrant I.”",
+   "why": "A point on an axis is in no quadrant.",
+   "shows": "They can place the point on the grid.",
+   "from": "premo"
+  },
+  {
+   "activityId": "19.2",
+   "type": "build",
+   "says": "“In quadrant III both numbers are negative, like (-4, -5).”",
+   "why": "They use the signs to place points.",
+   "shows": "They link signs to quadrants.",
+   "from": "im",
+   "evidence": "signs in ordered pairs"
+  },
+  {
+   "activityId": "19.2",
+   "type": "build",
+   "says": "“(4, 1) across the y-axis is (-4, 1). Same height, opposite x.”",
+   "why": "They mirror by changing only the x-coordinate’s sign.",
+   "shows": "They know a reflection across an axis.",
+   "from": "im",
+   "evidence": "reflections across an axis"
+  },
+  {
+   "activityId": "19.2",
+   "type": "stretch",
+   "says": "“The bottom wall goes from (-4, -5) to (4, -5). That’s 4 and 4, so 8 units.”",
+   "why": "They add each point’s distance from the y-axis.",
+   "shows": "They find a length across zero.",
+   "from": "im",
+   "evidence": "distances on the coordinate plane"
+  },
+  {
+   "activityId": "19.2",
+   "type": "language",
+   "says": "“I just put a minus.”",
+   "why": "The idea is right; the words for which coordinate, and why, are missing.",
+   "shows": "They mirrored the point correctly.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Students have recreated IM’s cat. Now each designs an image with at least 4 points in each quadrant. Many draw one half, then mirror it across the y-axis.",
+  "question": "When students mirror a point across the y-axis, what will most do to its ordered pair?",
+  "countQuestion": "How many students will change the sign of only the x-coordinate?",
+  "countUnit": "students will change only the x-coordinate’s sign.",
+  "tell": "If few do, they know a sign changes but not which. That is the third moment you’ll rehearse.",
+  "activityIds": [
+   "19.1",
+   "19.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "ordered pair",
+   "x-coordinate",
+   "y-coordinate",
+   "quadrant",
+   "opposite"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In partner talk, they point to one point on their image, then to its quadrant and its negative number. They say one line with the frame. They can work it out first in any language they share with a partner.",
+    "frame": "The point ___ is in quadrant ___ because ___.",
+    "does": "They can point to a point and the quadrant it is in.",
+    "reaching": "Saying which coordinate is negative, and why.",
+    "stretch": "I noticed ___, so I ___."
+   },
+   "developing": {
+    "entry": "In partner talk, they name a point’s ordered pair and quadrant, and say which coordinate is negative. They can work it out first in any language they share with a partner.",
+    "frame": "The ordered pair ___ is in quadrant ___, so its ___ is negative.",
+    "does": "They can name a point’s quadrant and its negative coordinate.",
+    "reaching": "Explaining which sign changes when a point is mirrored.",
+    "stretch": "This point is ___ units from the ___, so its mirror point is ___."
+   },
+   "expanding": {
+    "entry": "In partner talk, they explain how they mirrored a point: which coordinate changed sign, which stayed, and why. They can work it out first in any language they share with a partner.",
+    "frame": "To mirror ___ across the ___, I kept the ___ and changed the sign of the ___, because ___.",
+    "does": "They can explain a mirrored point by its coordinates.",
+    "reaching": "Justifying the change by distance from the axis.",
+    "stretch": "If I mirrored across the other axis, the ___ would change instead, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "19.1",
+   "note": "If short of time, give the ear tips and a starting point, as IM’s support suggests, and skip the extra details. Keep the question about the cat’s line of symmetry: 19.2 builds on it."
+  },
+  {
+   "activityId": "19.2",
+   "note": "IM: the image can have more or less detail. If short of time, ask for a simpler image. Never cut the 4 points in each quadrant or the partner talk."
+  }
+ ],
+ "neverCut": [
+  "At least 4 points in each quadrant",
+  "The cat’s line of symmetry, in 19.1’s discussion",
+  "Partner talk with IM’s frames before discussion",
+  "Each student explains how they chose one point"
+ ],
+ "inClass": {
+  "launch": "“Now you design your own image. Be ready to explain any point you type.” First, we read the task three times.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m5",
+   "m8",
+   "m9"
+  ],
+  "sequence": [
+   "A student who mirrored a point across the y-axis",
+   "A student who mirrored a point across the x-axis",
+   "A student who had a point on an axis"
+  ]
+ },
+ "beforeClass": [
+  "Devices that run Desmos or other graphing technology, ideally one per student (IM). Graph paper as a backup.",
+  "Recreate the cat yourself in the graphing tool, so you can demonstrate the table and the Lines option.",
+  "A project checklist that chunks the steps, as IM’s support suggests: table, points, Lines, details.",
+  "Post IM’s four frames for partner talk: “First, I _____ because . . .”, “I noticed _____ so I . . .”, “How did you . . .?”, “A different step I used was _____ because . . .”"
+ ]
+}

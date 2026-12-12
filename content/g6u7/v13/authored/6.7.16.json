@@ -1,0 +1,109 @@
+{
+  "code": "6.7.16",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two.",
+    "Math checked by hand: cool-down 24 (1, 2, 3, 4, 6, 8, 12, 24) and 64 (1, 2, 4, 8, 16, 32, 64) share 1, 2, 4, 8, so 8; 16.1 6 = 2 × 3, 10 = 2 × 5, 4 divides neither; 16.2 48 and 64 share 1, 2, 4, 8, 16, and 48 ÷ 16 = 3, 64 ÷ 16 = 4; 16.3 21 and 6 share 1, 3, so 3; 28 and 12 share 1, 2, 4, so 4; 12 and 27 share 1, 3, so 3, and 12 ÷ 3 = 4, 27 ÷ 3 = 9; IM’s variant 18 and 63 share 1, 3, 9, so 9.",
+    "Pairs come from the plan: each activity has as many misconceptions as back-pocket questions, in matching order.",
+    "16.1 is a warm-up: no strong sentence, so its card shows IM’s response (content review D).",
+    "16.2’s strong sentence uses the second frame (“is a factor of … because it divides … evenly”) and not the term greatest common factor, which IM introduces in 16.3."
+  ],
+  "clo": {
+    "content": "Students will list all the factors of two whole numbers, find their common factors, and identify the greatest common factor.",
+    "language": "Students will explain, out loud and in writing, how to find the greatest common factor of two numbers, using “factor,” “common factor” and “greatest common factor.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "I listed the factors of 24 and of 64. The common factors are 1, 2, 4 and 8, so the greatest common factor is 8. To find it, list each number’s factors and choose the largest one in both lists.",
+    "mathChecked": true
+  },
+  "activities": {
+    "16.1": {
+      "stamp": "A factor of 6 is a height that makes a rectangle of 6 squares: 2 and 3 do, and 4 doesn’t. 2 is a factor of both 6 and 10.",
+      "reads": {
+        "r1": "There is no story here: four pairs of figures made of squares. We say how the pairs are alike and how they differ.",
+        "r2": "Each pair is a yellow figure of 6 squares and a blue figure of 10. The pairs are 2, 3, 4 and 5 squares tall.",
+        "r3": "Count the squares, compare the heights, and look for which figures are rectangles."
+      },
+      "monitor": {
+        "directionsCfs": "Give a signal when you have one thing alike and one thing different. Say it: “The pairs are alike because ___. They differ because ___.”",
+        "grouping": "Whole class: 1 minute of quiet think time, then share (IM).",
+        "strategies": "Who counts 6 and 10 squares. Who notices the heights go 2, 3, 4, 5. Who notices which figures are rectangles. Record their words on the figures."
+      },
+      "synthesis": {
+        "prompts": [
+          "2 and 3 are both factors of 6. How is this reflected in the diagram?",
+          "2 is a factor of both 6 and 10. How is this reflected in the diagram?",
+          "4 is not a factor of either 6 or 10. How is this reflected in the diagram?"
+        ],
+        "stamps": [
+          "A height that makes a rectangle of 6 squares is a factor of 6: 2 and 3.",
+          "The pair 2 squares tall is the only one where both figures are rectangles, so 2 is a factor of 6 and of 10."
+        ]
+      },
+      "responses": [
+        "Ask IM’s question: “2 and 3 are both factors of 6. How is this reflected in the diagram?” If not: “Which heights make a rectangle with all 6 yellow squares?” Let the student link the height to the factor.",
+        "Ask: “Which figures are rectangles? How tall is each?” Let the student say the rectangles are 2 and 3 tall for 6, and 2 and 5 tall for 10."
+      ]
+    },
+    "16.2": {
+      "stamp": "Diego’s combination bag counts, 1, 2, 4, 8 and 16, are the numbers that divide both 48 and 64. The largest, 16, gives 3 brownies and 4 cookies a bag.",
+      "strongSentence": "16 is a factor of 48 because it divides 48 evenly, and 16 is a factor of 64 because it divides 64 evenly. So Diego can make 16 bags, each with 3 brownies and 4 cookies.",
+      "mathChecked": true,
+      "reads": {
+        "r1": "Diego makes brownies and cookies for a bake sale. He wants to put all of them into bags that are the same.",
+        "r2": "48 brownies and 64 cookies. We find the number of bags and how many of each go in a bag, with none left over.",
+        "r3": "Try bag counts one at a time, use snap cubes, or list the ways in pairs, like 4 bags of 12 and 12 bags of 4."
+      },
+      "monitor": {
+        "directionsCfs": "Find every way, and check with your partner after each question. Say how you know: “___ is a factor of ___ because it divides ___ evenly.”",
+        "grouping": "Pairs: 10 minutes of work, checking in with a partner after each question (IM), then the whole class.",
+        "strategies": "Who draws bags, who makes an organized list, and who turns pairs around, like 4 bags of 12 and 12 bags of 4. Note who checks the combination bags against both 48 and 64."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you organize your list of bags? How do you know you found every way?",
+          "How many ways for the brownies? For the cookies?",
+          "Which bag counts work for both brownies and cookies? How do you know?",
+          "What is the largest number of combination bags? Why can’t it be more?"
+        ],
+        "stamps": [
+          "Factors come in pairs: 4 bags of 12 brownies or 12 bags of 4. There are 10 ways for 48 brownies and 7 for 64 cookies.",
+          "A combination bag count must divide both 48 and 64. There are 5 of them, and the largest is 16."
+        ]
+      },
+      "responses": [
+        "Ask: “Could 4 bags work, with none left over? How many in each?” If not: “Can you make 4 equal piles of 64 snap cubes?” Let the pair add 4 bags of 16 and 16 bags of 4.",
+        "Ask: “Check the cookies. Can 64 go into 3 bags evenly?” If not: “If you share 64 cookies among 3 bags, what happens?” Let the pair cross out 3 themselves.",
+        "Ask: “With 48 bags, how many cookies go in each?” Let the pair see that 64 doesn’t split evenly into 48 bags, and look for a bag count that works for both."
+      ]
+    },
+    "16.3": {
+      "stamp": "A common factor divides both numbers. The greatest common factor is the largest one: 3 for 21 and 6, 4 for 28 and 12, and 3 for the 12-by-27 bulletin board.",
+      "strongSentence": "I listed the factors of 21 and of 6. The common factors are 1 and 3, so the greatest common factor is 3. In the same way, the greatest common factor of 28 and 12 is 4, and of 12 and 27 is 3.",
+      "mathChecked": true,
+      "monitor": {
+        "directionsCfs": "Write your GCF draft first, then test it: “I listed the factors of ___ and of ___. The common factors are ___, so the greatest common factor is ___.”",
+        "grouping": "Pairs talk about what a common factor is (IM), then about 10 minutes of quiet work. Premo’s plan adds 2–3 Stronger and Clearer rounds on the GCF draft.",
+        "strategies": "Who lists factors in pairs, who circles the factors in both lists, and who builds rectangles on graph paper. Note who gives 21 for 21 and 6, who misses factors of 28, and who answers 12 inches."
+      },
+      "synthesis": {
+        "prompts": [
+          "How is the solution to the bulletin board problem related to greatest common factor?",
+          "What if the board were 18 inches tall and 63 inches wide?",
+          "What other details about greatest common factors are important?",
+          "What does “greatest common factor” mean? Show it with 28 and 12."
+        ],
+        "stamps": [
+          "The square’s side must divide both 12 and 27, so it is a common factor. The largest square is 3 inches, the greatest common factor.",
+          "The greatest common factor is the largest factor two numbers share: list each number’s factors, match them, and choose the largest."
+        ]
+      },
+      "responses": [
+        "Ask: “Is 21 a factor of 6? Which factors are in both lists?” If not: “Is 21 in your list of factors of 6?” Let the student find 3 and fix their GCF draft.",
+        "Ask: “Could 28 squares make a rectangle 4 squares tall?” If not: “Does 4 divide 28 with nothing left over?” Let the student add 4 and 7, and find 4.",
+        "Ask: “How many 12-inch squares fit across 27 inches?” Let the student see 3 inches left uncovered, and look for a side that divides both 12 and 27."
+      ]
+    }
+  }
+}

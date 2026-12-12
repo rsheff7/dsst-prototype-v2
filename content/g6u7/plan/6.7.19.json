@@ -1,0 +1,519 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "What was adapted: Lesson 19 is IM’s optional Let’s Put it to Work lesson. It has no warm-up, no lesson synthesis, no cool-down and no student summary. Both activities are marked optional but have minutes: 15 and 30. The plan keeps the usual shape: crux 19.2, with Three Reads, a release frame, and Collect and Display. Where IM has nothing, Premo wrote it: the lesson synthesis check stands in for a cool-down. The planning view’s “Do the cool-down” step has nothing of IM’s to show.",
+  "One day, 45 minutes, as IM’s minutes add up. Cards use “About N minutes into Activity X.Y” within IM’s times.",
+  "Crux is 19.2, as in Premo’s layer. CLO: imGoal is IM’s only goal, verbatim. Functions: Explain (the goal’s “explain (orally) the reasoning”) and Describe (naming a point by quadrant and signs). Lesson 19 is not in unit.json’s language progression, so there is no progressionNote.",
+  "Per D1: IM’s own 19.2 support is MLR 8 before the whole-class discussion, with IM’s four frames; the release card and the m7 partner talk carry it. The emerging stretch is IM’s own frame “I noticed _____ so I . . .”. Three Reads is DSST’s launch, not IM’s. MLR 2 Collect and Display in the synthesis builds on IM’s synthesis prompt and gallery walk.",
+  "Release: after Three Reads, at the start of 19.2. The CLO is about explaining the points, so students hear before they start that they will explain one.",
+  "19.2 momentIds: m5, m8, m9, within the cap of three. m6 (a point on an axis) is a back-pocket question. m7 (running MLR 8) is the release card’s talk moment.",
+  "19.2 depends on 19.1: students learn the table and the Lines option on the cat. If 19.1 is skipped, demonstrate them first (IM’s 19.1 launch).",
+  "Invented example: the house in 19.2 (walls (-4, -5), (-4, 1), (4, 1), (4, -5); roof top (0, 5)) is Premo’s, since IM’s 19.2 response is “Answers vary.” The posted sentence and the 19.1 cards use IM’s cat.",
+  "Math checked: see Premo’s notes. Posted sentence: (-3, -3) is in quadrant III; both coordinates are negative; it is the lower-left corner of the cat’s head in IM’s list. Lesson synthesis check: (-2, 6) is in quadrant II; mirrored across the y-axis it is (2, 6).",
+  "NEW (Premo-written, unreviewed): every student’s words and work on the cards, every ifNot, the goingOn lines, the frames by level and their nonverbal ways in, the Sounds like lines, and the whole lesson synthesis.",
+  "Non-crux activities carry no language supports (D7)."
+ ],
+ "story": "Lesson 19 is the unit’s optional project. Students recreate IM’s cat from ordered pairs in a graphing tool. Then each designs an image with at least 4 points in each quadrant, and explains how they chose its points.",
+ "previous": "In Lessons 11 to 15 students plotted points in all four quadrants, read signs and found distances. Today they use all of it to draw.",
+ "clo": {
+  "imGoal": "Generate a list of ordered pairs to create an image in the coordinate plane, and explain (orally) the reasoning.",
+  "function": "explain",
+  "functions": [
+   "Explain",
+   "Describe"
+  ],
+  "demand": "Explain how you chose an ordered pair: its quadrant, which coordinate is negative, and how it mirrors another point.",
+  "mortar": [
+   "because",
+   "so",
+   "the same",
+   "opposite",
+   "across",
+   "instead"
+  ],
+  "noticing": "Compare “I just put a minus” with “I changed the sign of the x-coordinate, because the point is across the y-axis.” What does the second tell a listener?",
+  "board": {
+   "content": "We will write lists of ordered pairs that draw an image in all four quadrants.",
+   "language": "We will explain, out loud, how we chose each “ordered pair,” using “quadrant,” “x-coordinate” and “y-coordinate.”"
+  },
+  "mode": "out loud",
+  "precise": [
+   "ordered pair",
+   "x-coordinate",
+   "y-coordinate",
+   "quadrant"
+  ],
+  "informal": [
+   "across",
+   "up and down",
+   "flip",
+   "put a minus"
+  ],
+  "exemplar": "The ordered pair (-4, 1) is in quadrant II, so its x-coordinate is negative. I noticed the right wall is at (4, 1), so I changed the sign of the x-coordinate and kept the y-coordinate.",
+  "lookFor": "Each explanation names a point by its ordered pair and quadrant, and says which coordinate is negative. For a mirrored point, it says which coordinate changed sign, which stayed the same, and why.",
+  "posted": {
+   "sentence": "The ordered pair (-3, -3) is in quadrant III, so its x-coordinate and its y-coordinate are both negative. It is the lower-left corner of the cat’s head."
+  }
+ },
+ "activities": [
+  {
+   "id": "19.1",
+   "strategies": [
+    "Read each point off the grid, across first, then up or down: the ear tips are (-3, 4) and (5, 4).",
+    "One list per shape, in drawing order, ending on its first point: the head, each eye, the nose and mouth (IM’s tables).",
+    "Use the cat’s symmetry: its middle is the line x = 1, so the ear tips are each 4 units from it."
+   ],
+   "barriers": [
+    "The graphing tool is new: a table, then the Lines option.",
+    "Half-unit points such as (4.5, 1) and (-0.5, -1) sit between grid lines.",
+    "The cat’s middle is not on the y-axis."
+   ],
+   "misconceptions": [
+    "Typing the y-coordinate first: (4, -3) for the ear tip at (-3, 4).",
+    "One list for every shape, so a line joins the chin to an eye.",
+    "Mirroring across the y-axis: (3, 4) for the right ear tip, not (5, 4)."
+   ],
+   "backPocket": [
+    "Which number goes across? Which did you type first?",
+    "Which points should be joined? Which shouldn’t?",
+    "Good idea, a mirror. Where is the middle of the cat?"
+   ],
+   "momentIds": [
+    "m1",
+    "m2"
+   ],
+   "grouping": "Individual, one device each if you can (IM). Demonstrate the table and the Lines option first. Then 10–12 minutes of quiet work and a whole-class discussion (IM).",
+   "monitor": "IM: if the tool fights them, have a peer show them how. Watch the ear tips and the half-unit points. Find a student who counted from the cat’s middle, for the discussion."
+  },
+  {
+   "id": "19.2",
+   "strategies": [
+    "Sketch the image on the grid first, with at least 4 points in each quadrant, then list each shape’s points in order.",
+    "Use signs to place points: in quadrant III both coordinates are negative, as in (-4, -5).",
+    "Mirror across the y-axis: keep the y-coordinate and change the sign of the x-coordinate, so (-4, 1) gives (4, 1).",
+    "Use distance: from (-4, -5) to (4, -5) is 4 units plus 4 units, so the wall is 8 units long."
+   ],
+   "barriers": [
+    "Planning a picture as points takes many tries; the graph shows exactly what was typed.",
+    "A point on an axis is in no quadrant.",
+    "Words such as “quadrant,” “x-coordinate,” “mirror” and “opposite.”"
+   ],
+   "misconceptions": [
+    "Changing the sign of the wrong coordinate: (-4, -1) to mirror (-4, 1) across the y-axis.",
+    "Counting a point on an axis, such as (0, 5), as in a quadrant.",
+    "Language: “I just put a minus,” with no word for which coordinate, or why."
+   ],
+   "backPocket": [
+    "Where should the point go: across, or down?",
+    "Find (0, 5). Which quadrant is it in?",
+    "Which number has the minus? Why did that one change?"
+   ],
+   "momentIds": [
+    "m5",
+    "m8",
+    "m9"
+   ],
+   "grouping": "Individual, on a device (IM), then partners. On paper: draw on graph paper, list the points, trade lists, and graph your partner’s (IM).",
+   "monitor": "Count each image’s points in each quadrant. Note who mirrors across the y-axis and who across the x-axis, and any point on an axis.",
+   "dependsOn": {
+    "activityId": "19.1",
+    "note": "Students learn the table and the Lines option on the cat. If you skip 19.1, demonstrate them first, as IM’s 19.1 launch does."
+   }
+  }
+ ],
+ "crux": {
+  "threeReads": [
+   {
+    "focus": "The situation",
+    "say": "Listen as I read. What will you make today?",
+    "listenFor": "An image of our own design, made from ordered pairs, like the cat."
+   },
+   {
+    "focus": "Quantities and units",
+    "say": "Read it again. What must your image include?",
+    "listenFor": "At least 4 points in each quadrant of the coordinate plane."
+   },
+   {
+    "focus": "Ways to solve",
+    "say": "Here is the last sentence. Read once more. How might you start?",
+    "listenFor": "Sketch the picture on the grid, then list each shape’s points in order. Mirror one half to make the other."
+   }
+  ],
+  "release": {
+   "successCriteria": "For a point in your list, say its quadrant and which coordinate is negative. For a mirrored point, say which coordinate changed, and why.",
+   "say": "Make your image with at least 4 points in each quadrant. Be ready to explain one point.",
+   "talkMoments": [
+    "Before the whole-class discussion, partners share their image and their process with IM’s frames: “First, I _____ because . . .” and “I noticed _____ so I . . .”",
+    "In the closing discussion, students say what they thought about while they figured out their ordered pairs."
+   ],
+   "byBand": {
+    "emerging": {
+     "supports": [
+      "The point ___ is in quadrant ___ because ___.",
+      "I noticed ___, so I ___."
+     ],
+     "frame": "The point ___ is in quadrant ___ because ___.",
+     "stretch": "I noticed ___, so I ___.",
+     "nonverbal": "They point to each point, then to its quadrant, then to the coordinate with the minus sign."
+    },
+    "developing": {
+     "supports": [
+      "The ordered pair ___ is in quadrant ___, so its ___ is negative.",
+      "I noticed ___, so I changed the sign of the ___."
+     ],
+     "frame": "The ordered pair ___ is in quadrant ___, so its ___ is negative.",
+     "stretch": "This point is ___ units from the ___, so its mirror point is ___.",
+     "nonverbal": "They trace from the point to each axis and circle the negative coordinate."
+    },
+    "expanding": {
+     "supports": [
+      "To mirror ___ across the ___, I kept the ___ and changed the sign of the ___, because ___."
+     ],
+     "bank": [
+      "because",
+      "so",
+      "the same",
+      "opposite",
+      "x-coordinate",
+      "y-coordinate"
+     ],
+     "frame": "To mirror ___ across the ___, I kept the ___ and changed the sign of the ___, because ___.",
+     "stretch": "If I mirrored across the other axis, the ___ would change instead, because ___.",
+     "nonverbal": "They point to a point and its mirror point, and cover the coordinate that stays the same."
+    }
+   }
+  },
+  "synthesis": {
+   "routine": "MLR2: Collect and Display",
+   "steps": [
+    "Ask what students thought about while they figured out their ordered pairs (IM). Scribe their words as said.",
+    "Beside their words, write the precise terms: “quadrant,” “x-coordinate,” “y-coordinate.”",
+    "Call a student who mirrored across the y-axis, then one who mirrored across the x-axis. Ask each which coordinate changed sign.",
+    "Do a gallery walk, as IM suggests. Leave the board up for the close of the lesson."
+   ],
+   "prompt": "What did you think about while you figured out the ordered pairs for your image?",
+   "sounds": "Across the y-axis, I kept the y-coordinate and changed the sign of the x-coordinate. The mirror point is the same distance on the other side."
+  }
+ },
+ "rehearsal": [
+  {
+   "id": "math:19.1",
+   "activityId": "19.1",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the cat task yourself",
+   "where": "Before class. Recreate IM’s cat in the graphing tool, or list its ordered pairs.",
+   "show": [
+    "Recreate this image in the applet by entering ordered pairs.",
+    "IM’s cat, on a grid from -6 to 6: two pointed ears, a square chin, two diamond eyes, a small nose and a mouth.",
+    "If you have time, consider adding more details to your image such as whiskers, the inside of the ears, a bow, or a body."
+   ],
+   "ask": "What are the cat’s ordered pairs? Where is its middle, and how does that change the coordinates?",
+   "aim": "Know the cat’s points, one list per shape, and its line of symmetry.",
+   "notes": [
+    "IM’s lists: the head from (0, 2) round to (0, 2); each eye a diamond; the nose and mouth.",
+    "Halves: (4.5, 1), (-2.5, 1), and the eyes’ points such as (-0.5, -1).",
+    "The cat’s middle is the line x = 1. The ear tips (-3, 4) and (5, 4) are each 4 units from it."
+   ],
+   "checks": [
+    "Found the ear tips at (-3, 4) and (5, 4)",
+    "Used one list for each shape, each ending on its first point",
+    "Found the cat’s line of symmetry, off the y-axis"
+   ]
+  },
+  {
+   "id": "m1",
+   "activityId": "19.1",
+   "kind": "moment",
+   "momentId": "m1",
+   "type": "student",
+   "name": "A student swaps a point’s numbers",
+   "where": "About 5 minutes into Activity 19.1. Students are typing the head’s points into the table.",
+   "show": [
+    "Their table: x is 4, y is -3, where the left ear tip should be.",
+    "Their graph: the left ear is gone. Two long lines cross the cat’s face to the bottom right."
+   ],
+   "student": "A student says: “The computer messed up my ear.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student finds the swapped point and fixes it.",
+   "say": [
+    "You read the right numbers. Which number goes across? Which did you type first?"
+   ],
+   "checks": [
+    "Credited reading the right numbers off the grid",
+    "Asked which number goes across, and which came first",
+    "Didn’t retype the point for them"
+   ],
+   "goingOn": "They read the right two numbers off the grid. They typed the up-and-down number first, and the program graphs exactly what was typed.",
+   "ifNot": "Put your finger on the ear tip. How far across from 0 is it?"
+  },
+  {
+   "id": "m2",
+   "activityId": "19.1",
+   "kind": "moment",
+   "momentId": "m2",
+   "type": "student",
+   "name": "A student mirrors the cat across the y-axis",
+   "where": "About 9 minutes into Activity 19.1. Students are adding the right half of the head.",
+   "show": [
+    "Their table: (-3, 4) for the left ear tip, (3, 4) for the right one.",
+    "Their graph: the right ear sits too close to the face."
+   ],
+   "student": "A student says: “It’s a mirror, so I took off the minus.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student finds the cat’s middle and counts from it.",
+   "say": [
+    "Good idea, a mirror. Where is the middle of the cat?"
+   ],
+   "checks": [
+    "Kept the mirror idea as right",
+    "Sent them to find the cat’s middle on the grid",
+    "Didn’t give them the ear tip’s coordinates"
+   ],
+   "goingOn": "Using the mirror is a strong idea. The cat’s middle is the line where x is 1, not the y-axis, so taking off the minus lands short.",
+   "ifNot": "Look at the nose. Which grid line runs through its middle?"
+  },
+  {
+   "id": "math:19.2",
+   "activityId": "19.2",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the design task yourself",
+   "where": "Before class. Design a small image with at least 4 points in each quadrant, then explain one point.",
+   "show": [
+    "Use graphing technology to create an image of your own design. You could draw a different animal, a vehicle, a building, or something else. Make sure your image includes at least 4 points in each quadrant of the coordinate plane.",
+    "If graphing technology is not available, create your image on graph paper, and then list the ordered pairs that make up your image. Trade lists with a partner but do not show them your image. Graph your partner’s ordered pairs and see if your images match."
+   ],
+   "ask": "Which points did you use in each quadrant? How did you get a mirrored point?",
+   "aim": "Know how signs place a point, and how a mirror changes one sign.",
+   "notes": [
+    "Signs: quadrant I both positive; II x negative; III both negative; IV y negative.",
+    "Across the y-axis, the x-coordinate changes sign; across the x-axis, the y-coordinate does.",
+    "A point on an axis, such as (0, 5), is in no quadrant."
+   ],
+   "checks": [
+    "Put at least 4 points in each quadrant, none on an axis",
+    "Mirrored a point by changing the sign of one coordinate only",
+    "Said for one point its quadrant and which coordinate is negative"
+   ]
+  },
+  {
+   "id": "launch:19.2",
+   "activityId": "19.2",
+   "kind": "rounds",
+   "type": "routine",
+   "routine": "MLR6: Three Reads",
+   "language": true,
+   "name": "Read the design task three times",
+   "where": "Start of Activity 19.2. The cat is done. The task is up, its last sentence covered.",
+   "show": [
+    "Use graphing technology to create an image of your own design. You could draw a different animal, a vehicle, a building, or something else."
+   ],
+   "ask": "Read the task aloud three times. After each read, ask one question. Nobody draws yet.",
+   "aim": "Students know what they make, the rule for quadrants, and how to start.",
+   "rounds": [
+    {
+     "ask": "You’ve read it once. What do you ask?",
+     "aim": "Students say they’ll design their own image from ordered pairs."
+    },
+    {
+     "ask": "You’ve read it twice. What do you ask?",
+     "aim": "Students name the rule: at least four points in each quadrant."
+    },
+    {
+     "ask": "You’ve shown the last sentence and read it three times. What do you ask?",
+     "aim": "Students suggest sketching first and mirroring one half."
+    }
+   ],
+   "notes": [
+    "If a student starts typing on the first read: “Hands off for now. What will you make?”"
+   ],
+   "checks": [
+    "Read 1: asked what they will make, with no numbers",
+    "Read 2: asked what the image must include",
+    "Read 3: showed the last sentence and took ideas without drawing"
+   ],
+   "why": "The task is open, so the quadrant rule is easy to miss. Reading first means every student plans for all four quadrants.",
+   "runIt": [
+    "Read 1: read the task aloud. Ask what they will make.",
+    "Read 2: read again. Ask what the image must include. Write the quadrant rule on the board.",
+    "Read 3: show the last sentence and read once more. Ask how they might start. Take ideas; nobody draws."
+   ]
+  },
+  {
+   "id": "release:19.2",
+   "activityId": "19.2",
+   "kind": "release",
+   "type": "send",
+   "routine": "MLR8: Discussion Supports",
+   "language": true,
+   "name": "Send students to work",
+   "where": "Start of Activity 19.2. The three reads are done. Next: students design their images.",
+   "show": [
+    "On the board: at least 4 points in each quadrant.",
+    "IM’s frames: “First, I _____ because . . .”, “I noticed _____ so I . . .”, “How did you . . .?”, “A different step I used was _____ because . . .”"
+   ],
+   "ask": "What must every explanation include? What do you tell the class?",
+   "aim": "Students know to name the quadrant, the negative coordinate, and any mirror.",
+   "say": [
+    "Make your image with at least 4 points in each quadrant. Be ready to explain one point."
+   ],
+   "notes": [
+    "Success criteria: for a point, say its quadrant and which coordinate is negative. For a mirrored point, say which coordinate changed, and why.",
+    "When partners talk: before the whole-class discussion, each shows one point and says how they chose it, with IM’s frames.",
+    "Then: in the closing discussion, students say what they thought about while figuring out their ordered pairs."
+   ],
+   "checks": [
+    "Named what each explanation needs: quadrant, negative coordinate, mirror",
+    "Pointed to the supports for each level on the board",
+    "Told them when they’ll talk with a partner"
+   ],
+   "sounds": "The ordered pair (-4, 1) is in quadrant II, so its x-coordinate is negative. I noticed the right wall is at (4, 1), so I changed the sign of the x-coordinate and kept the y-coordinate.",
+   "why": "IM’s goal asks students to explain their reasoning out loud. Naming the parts now means every student has something to say in partner talk."
+  },
+  {
+   "id": "m5",
+   "activityId": "19.2",
+   "kind": "moment",
+   "momentId": "m5",
+   "type": "student",
+   "name": "A student changes the wrong sign",
+   "where": "About 8 minutes into Activity 19.2. Students are mirroring one half of their images.",
+   "show": [
+    "Their house: the left wall runs up to (-4, 1).",
+    "Their table, for the right wall: (-4, -1). The point lands below, on the left."
+   ],
+   "student": "A student says: “I changed the sign, so it’s the mirror.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student finds which way the point must move, and which sign changes.",
+   "say": [
+    "You know a mirror changes a sign. Where should the point go: across, or down?"
+   ],
+   "checks": [
+    "Credited knowing that a mirror changes a sign",
+    "Asked which way the point should move",
+    "Didn’t say which coordinate to change"
+   ],
+   "goingOn": "They know mirroring changes a sign, the right idea. Across the y-axis the height stays; only the across number changes sign.",
+   "ifNot": "Which number tells how high the point is?"
+  },
+  {
+   "id": "m8",
+   "activityId": "19.2",
+   "kind": "moment",
+   "momentId": "m8",
+   "type": "student",
+   "name": "Partners only show their pictures",
+   "where": "About 20 minutes into Activity 19.2. Partners share before the whole-class discussion. IM’s frames are posted.",
+   "show": [
+    "IM’s frames: “First, I _____ because . . .”, “I noticed _____ so I . . .”, “How did you . . .?”"
+   ],
+   "student": "Partners trade screens. “It’s a house.” “Cool. I made a fish.” They turn back to their own images.",
+   "ask": "What do you say to this pair?",
+   "aim": "Each partner explains how they chose one point, with a frame.",
+   "say": [
+    "Ask your partner how they chose one point."
+   ],
+   "checks": [
+    "Stopped the pair when only pictures were shared",
+    "Sent the listener to ask about one point",
+    "Didn’t explain the points yourself"
+   ],
+   "goingOn": "They shared the image but not the process. Nobody used a frame or asked “How did you . . .?”",
+   "ifNot": "Which frame on the board fits the point you chose?"
+  },
+  {
+   "id": "m9",
+   "activityId": "19.2",
+   "kind": "levels",
+   "momentId": "m9",
+   "type": "language",
+   "language": true,
+   "name": "Help a student say which coordinate changed",
+   "where": "About 21 minutes into Activity 19.2. Partners are explaining points with IM’s frames.",
+   "show": [
+    "Their house: the left wall’s top at (-4, 1), the right wall’s top at (4, 1)."
+   ],
+   "student": "A student points to both corners and says: “I just put a minus.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student says which coordinate changed sign, which stayed, and why.",
+   "say": [
+    "Which number has the minus? Why did that one change?"
+   ],
+   "checks": [
+    "Asked every level the same question, which number changed",
+    "Gave their level’s supports or a way in without words",
+    "Didn’t state the rule for them"
+   ],
+   "goingOn": "They mirrored the wall across the y-axis correctly. They haven’t said which coordinate changed, or why the other one stayed.",
+   "avoid": "Saying the rule for them.",
+   "ifNot": "How far is each corner from the y-axis?",
+   "sounds": "The ordered pair (-4, 1) is in quadrant II, so its x-coordinate is negative. I noticed the right wall is at (4, 1), so I changed the sign of the x-coordinate and kept the y-coordinate."
+  },
+  {
+   "id": "synth:19.2",
+   "activityId": "19.2",
+   "kind": "synthesis",
+   "type": "routine",
+   "routine": "MLR2: Collect and Display",
+   "language": true,
+   "name": "Finish on the board",
+   "where": "About 24 minutes into Activity 19.2. Partners have talked with IM’s frames. Next: the whole-class discussion and gallery walk.",
+   "show": [
+    "On the board, students’ words: “I flipped it over,” “I made the first number negative,” “it was on the line, so it didn’t count.”"
+   ],
+   "ask": "Their words are up. What do you write beside them? What do you ask the class?",
+   "aim": "Students explain which coordinate changes sign for each axis.",
+   "notes": [
+    "Write beside their words: “quadrant,” “x-coordinate,” “y-coordinate.”",
+    "Call one student who mirrored across the y-axis, then one who mirrored across the x-axis."
+   ],
+   "say": [
+    "What did you think about while you figured out the ordered pairs for your image?",
+    "You mirrored across the x-axis. Which coordinate changed sign?"
+   ],
+   "checks": [
+    "Started with what students thought about, as IM asks",
+    "Wrote students’ own words, with the precise terms beside them",
+    "Let students compare the two mirrors, not you"
+   ],
+   "sounds": "Across the y-axis, I kept the y-coordinate and changed the sign of the x-coordinate. The mirror point is the same distance on the other side.",
+   "why": "IM asks students to share what they thought about while choosing points. Their own words on the board, next to the precise terms, become the class’s language.",
+   "runIt": [
+    "Ask what students thought about while figuring out their ordered pairs. Scribe their words.",
+    "Write “quadrant,” “x-coordinate” and “y-coordinate” beside them.",
+    "Hear a y-axis mirror, then an x-axis mirror. Ask which coordinate changed sign.",
+    "Gallery walk (IM). Leave the board up for the close of the lesson."
+   ]
+  }
+ ],
+ "beforeClass": [
+  "Devices that run Desmos (recommended) or other graphing technology, one per student if you can (IM). Graph paper as a backup.",
+  "Recreate the cat yourself, so you can demonstrate the table and the Lines option.",
+  "A project checklist that chunks the steps, as IM’s support suggests. Have the ear tips and a starting point ready for students who need them.",
+  "Post IM’s four frames for partner talk. Clear board space for Collect and Display (MLR 2)."
+ ],
+ "cuts": [
+  {
+   "activityId": "19.1",
+   "note": "If short of time, give the ear tips and a starting point, as IM’s support suggests, and skip the extra details. Keep the question about the cat’s line of symmetry: 19.2 builds on it."
+  },
+  {
+   "activityId": "19.2",
+   "note": "IM: the image can have more or less detail. If short of time, ask for a simpler image. Never cut the 4 points in each quadrant or the partner talk."
+  }
+ ],
+ "lessonSynthesis": {
+  "ideas": [
+   "An ordered pair gives across first, then up or down. The graph draws exactly what you type.",
+   "The signs tell the quadrant: in quadrant II the x-coordinate is negative and the y-coordinate is positive.",
+   "A mirror across the y-axis changes the sign of the x-coordinate; across the x-axis, the y-coordinate."
+  ],
+  "pointTo": "Point to the 19.2 board: students’ words about choosing points, and the two mirrors, across each axis.",
+  "check": {
+   "question": "A point is at (-2, 6). Where is its mirror point across the y-axis, and how do you know?",
+   "sounds": "The ordered pair (-2, 6) is in quadrant II, so its x-coordinate is negative. Across the y-axis I keep the y-coordinate and change the sign of the x-coordinate, so it is (2, 6)."
+  }
+ }
+}

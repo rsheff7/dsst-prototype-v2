@@ -1,0 +1,110 @@
+{
+  "code": "6.7.14",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two.",
+    "Math checked by hand: cool-down A (-3, -2) to B (6.5, -2) is 3 + 6.5 = 9.5, C (6.5, 2.5) to D (6.5, -4) is 2.5 + 4 = 6.5; 14.1 quadrant II is x negative, y positive; 14.2 A (4, 3), B (4, -3), C (3, -5), D (-4, -3), E (-5, 3), F (3, 5) is 5 + 5 = 10 from C, G (5, 3) is 5 + 5 = 10 from E, H (-4, 3) in quadrant II; 14.3 A (-1.5, 2), B (3.5, 2), C (3.5, -3), D (3.5, -4.5), E (-1.5, -4.5), B to C 2 + 3 = 5, D to B 4.5 + 2 = 6.5, D to E 3.5 + 1.5 = 5, A and C are 5 from (-1.5, -3), E is 2 from (0.5, -4.5), M (-1.5, 4.5) is 2.5 from A and 9 from E.",
+    "Pairs come from the plan: each activity has as many misconceptions as back-pocket questions, in matching order.",
+    "14.1 is a warm-up: no strong sentence, so its card shows IM’s response (content review D).",
+    "IM’s cool-down answers say “About 9.5 units” and “About 6.5 units”; the strong sentence gives 9.5 and 6.5, since every point sits on a half unit."
+  ],
+  "clo": {
+    "content": "Students will find the horizontal or vertical distance between two points that share a coordinate, including points on opposite sides of an axis.",
+    "language": "Students will explain, out loud and in writing, the distance between two points, using “x-coordinate,” “y-coordinate,” “absolute value” and “distance.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "A is 3 units from the y-axis and B is 6.5 units from it, so the distance between them is 9.5 units. C is 2.5 units from the x-axis and D is 4 units from it, so the distance between them is 6.5 units.",
+    "mathChecked": true
+  },
+  "activities": {
+    "14.1": {
+      "stamp": "The signs of a point’s coordinates tell its quadrant. x is positive in quadrants I and IV; y is positive in quadrants I and II.",
+      "reads": {
+        "r1": "There is no story here: each of us plots points in one quadrant and labels them, then the group looks for patterns.",
+        "r2": "Each point has two coordinates: left or right first, then up or down. Each quadrant has its own pair of signs.",
+        "r3": "Count from the origin, write the pair in order, then compare the signs with the others in your group."
+      },
+      "monitor": {
+        "directionsCfs": "Label each point with its coordinates, left or right first. Then say: “In quadrant ___, the x-coordinate is ___ and the y-coordinate is ___.”",
+        "grouping": "Groups of 4 (IM): each person takes a quadrant, 2 minutes to plot, 4 minutes to share patterns, then the whole class.",
+        "strategies": "Who writes each pair in order, left or right first. Who notices the signs repeat in their quadrant. Gather one pattern per quadrant to record."
+      },
+      "synthesis": {
+        "prompts": [
+          "What patterns did you notice in the coordinates of the points in your quadrant?",
+          "Did anyone else in your group notice the same pattern?",
+          "Why is the x-coordinate negative in quadrants II and III?",
+          "Why is the y-coordinate negative in quadrants III and IV?"
+        ],
+        "stamps": [
+          "Left of the y-axis, the x-coordinate is negative; right of it, positive.",
+          "Below the x-axis, the y-coordinate is negative; above it, positive."
+        ]
+      },
+      "responses": [
+        "Ask: “Which number tells left or right? Which comes first?” If they stall: “From the origin, which way did you move first?” Let the student rewrite the pair.",
+        "Ask: “Is a point on an axis inside any quadrant?” Let the student move the point into their quadrant."
+      ]
+    },
+    "14.2": {
+      "stamp": "Opposite x-coordinates put two points the same distance from the y-axis, one on each side. Opposite y-coordinates do the same for the x-axis. The points are reflections.",
+      "strongSentence": "F is 5 units from the x-axis and C is 5 units from it, so the distance between them is 10 units. F and C have the same x-coordinate, 3, and opposite y-coordinates.",
+      "mathChecked": true,
+      "reads": {
+        "r1": "There is no story: five points, A to E, on a coordinate grid. We write their coordinates and compare pairs of points.",
+        "r2": "For each pair we say how the coordinates are the same and different, and how far each point is from each axis.",
+        "r3": "Count from the origin to label each point. Then count squares to each axis, and look for opposite signs."
+      },
+      "monitor": {
+        "directionsCfs": "For each pair, say what is the same and what is opposite: “___ and ___ have the same ___-coordinate but opposite ___-coordinates.”",
+        "grouping": "Pairs (IM): quiet work and a partner check on questions 1 and 2, a pause to check A to E, then 4 minutes with a partner.",
+        "strategies": "Who counts squares to each axis. Who names same and opposite coordinates. Who gives 5 units or 10 units for F and C. Who changes both signs for H."
+      },
+      "synthesis": {
+        "prompts": [
+          "What did you notice about pairs of points whose x-coordinates had opposite signs?",
+          "What do opposite x-coordinates mean on the coordinate plane?",
+          "What about pairs whose y-coordinates had opposite signs?",
+          "How would you describe where H is compared with B?"
+        ],
+        "stamps": [
+          "Opposite x-coordinates: a reflection across the y-axis, like a mirror. Opposite y-coordinates: a reflection across the x-axis.",
+          "H has both of B’s signs changed, so it is across both axes, in quadrant II."
+        ]
+      },
+      "responses": [
+        "Say: “Start at C. Count the squares up to F. How many?” If not: “Where is the x-axis between C and F?” Let the student find 10 units.",
+        "Say: “Both coordinates change sign. What happens to -3?” If not: “Which point already sits at the place you wrote?” Let the student find H and its quadrant.",
+        "Ask: “Which axis runs up and down? Count across to it.” Let the student fix which axis each distance is from."
+      ]
+    },
+    "14.3": {
+      "stamp": "Two points that share a coordinate are on one horizontal or vertical line. On opposite sides of an axis, their distances from it add: D to B is 6.5 units.",
+      "strongSentence": "B is 2 units from the x-axis and D is 4.5 units from it, so the distance between them is 6.5 units. B and D have the same x-coordinate, 3.5, and are on opposite sides of the x-axis.",
+      "mathChecked": true,
+      "monitor": {
+        "directionsCfs": "For each distance, name the shared coordinate and each point’s distance from the axis: “___ is ___ units from the ___-axis and ___ is ___ units from it, so the distance between them is ___ units.”",
+        "grouping": "Pairs (IM): 5–6 minutes of quiet work, 3–4 minutes to check with a partner, then the whole class. Premo’s plan opens with Three Reads, Co-Craft Questions in read 3.",
+        "strategies": "Who labels the half units correctly. Who counts squares and who adds distances from the axis. Note who writes 2.5 units for D and B, and who lists B for the 5-unit question."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did finding lengths in this activity compare to the previous activity?",
+          "How did you find the distance between D and B?",
+          "Which points are 5 units from \\((\\text-1.5, \\text-3)\\)? Why isn’t B?",
+          "Were there any points of disagreement with your partner? How did you come to agreement?"
+        ],
+        "stamps": [
+          "B is 2 units above the x-axis and D is 4.5 below it, so they are 6.5 units apart.",
+          "Distance on the grid is straight across or up and down. B is 5 right and 5 up, so it is farther than 5 units."
+        ]
+      },
+      "responses": [
+        "Ask: “Where is the x-axis between B and D?” If not: “How many squares from B down to the x-axis?” Let the student find 6.5 units.",
+        "Ask: “Measure 5 units with your ruler. Does it reach B?” If not: “Is going across a square shorter or longer than its side?” Let the student take B off the list.",
+        "Ask: “Is A on a grid line, or between two?” Let the student fix the label to -1.5."
+      ]
+    }
+  }
+}

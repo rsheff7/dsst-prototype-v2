@@ -1,0 +1,393 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux: 14.3 (Finding Distances on a Coordinate Plane). It is where students find horizontal and vertical distances with no context, with half units and across an axis. IM’s learning target (“I can find horizontal and vertical distances between points on the coordinate plane”) and the whole cool-down (A to B, C to D, plotting half-unit points) test exactly this. 14.2 was the other candidate: it brings in opposite signs as reflections and first finds a distance across an axis (F and C, 10 units). A reviewer could argue for 14.2, but the cool-down asks nothing about reflections.",
+  "Task purposes (Premo’s reading): 14.2 and 14.3 both “new-concept”. 14.3 could be read as “mastery” (IM: students “continue to use strategies they have developed”), but its narrative says students “develop strategies” for non-integer coordinates, which is new.",
+  "Testable object: “the point labels”, each student’s coordinates for A to E in 14.3 (IM: \\(A = (\\text-1.5, 2)\\), \\(B = (3.5, 2)\\), \\(C = (3.5, \\text-3)\\), \\(D = (3.5, \\text-4.5)\\), \\(E = (\\text-1.5, \\text-4.5)\\)). Every later question tests them: which points share a coordinate, and how far apart they are. IM doesn’t name the object.",
+  "IM’s language support for 14.3 is Co-Craft Questions (MLR 5) at the launch: show only the first line with the grid, pairs write math questions about it. So the run-routine (m4) and breakdown (m5) moments use it; m5’s evidence is IM’s routine definition. The planning view replaces it with Three Reads (D1) and builds Co-Craft’s move into read 3 (D1 option 3), as in 6.7.8.",
+  "IM’s moments used: the diagonal misconception (m7, with IM’s ruler or tracing paper move), Co-Craft Questions (m4, m5). Premo’s: m1 (pair written in the wrong order), m2 (5 units for F and C), m3 (only one sign changed for H), m6 (4.5 take away 2 for D and B), m8 (language).",
+  "Upstream: m1 (writing a pair in the right order, which the point labels need) and m2 (adding the two distances from an axis, which D to B needs). Four rehearsed moments are at the crux.",
+  "IM’s 14.3 print task names the last point \\(M\\); the digital version names it \\(F\\). The IM layer took the print wording, so Premo says \\(M\\).",
+  "IM’s web image description for 14.2 puts E “2 units to the left” of D, which would be (-6, 3). The printed graph and IM’s answer have \\(E = (\\text-5, 3)\\). Premo uses (-5, 3). A reviewer should decide whether this needs a corrections note.",
+  "Math checked: 14.1 quadrant II has x negative, y positive. 14.2 A (4, 3), B (4, -3), C (3, -5), D (-4, -3), E (-5, 3); F (3, 5), each 5 from the x-axis, 10 apart; G (5, 3), each 5 from the y-axis, 10 apart; H (-4, 3), quadrant II. 14.3 B to C 5; D to B 2 + 4.5 = 6.5; D to E 1.5 + 3.5 = 5; A and C are 5 from (-1.5, -3), B is 5 right and 5 up, so about 7.1 on the slant; E is 2 from (0.5, -4.5), D is 3; M (-1.5, 4.5) is 2.5 above A and 9 above E. Cool-down 3 + 6.5 = 9.5; 2.5 + 4 = 6.5.",
+  "IM’s cool-down answers say “About 9.5 units” and “About 6.5 units”, though the points sit on half units. Premo’s look-fors say 9.5 and 6.5.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "14.3",
+ "cruxWhy": "14.3 is where students find horizontal and vertical distances with no context, with half units and across an axis. IM’s target and the cool-down ask exactly this. IM’s language support for 14.3 is Co-Craft Questions (MLR 5) at the launch.",
+ "object": {
+  "name": "the point labels",
+  "what": "Each student’s coordinates for A to E in 14.3, such as \\(A = (\\text-1.5, 2)\\). Every later question tests them: which points share a coordinate, and how far apart they are."
+ },
+ "goal": "Students find the horizontal or vertical distance between two points that share a coordinate, including across an axis and at half units. They explain it with each point’s distance from the axis.",
+ "rigorCheck": "Does every student still write the point labels for A to E, then use them to find each distance?",
+ "watchFor": {
+  "14.1": "A pair written in the wrong order: \\((5, \\text-3)\\) for a point 3 left and 5 up.",
+  "14.2": "“5 units” for the distance between F and C: one side of the x-axis only.",
+  "14.3": "B counted as 5 units from \\((\\text-1.5, \\text-3)\\): squares on a slant counted as units."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "14.1",
+   "kind": "student-thinking",
+   "see": "Assigned quadrant II, a student plots a point 3 left and 5 up, and labels it \\((5, \\text-3)\\).",
+   "means": "They counted both moves right but wrote them in the wrong order: up 5 first, then left 3. The left or right number comes first.",
+   "say": "Which number tells left or right? Which comes first?",
+   "dont": "Rewrite the pair for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent them back to the order of the pair",
+    "Kept their own moves from the origin",
+    "Didn’t rewrite the pair for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "14.2",
+   "kind": "student-thinking",
+   "see": "For the distance between F and C, a student writes “5 units,” the same as each point’s distance from the x-axis.",
+   "means": "They found each point’s distance from the x-axis. But F is above the axis and C is below, so the distance between them has both parts.",
+   "say": "Start at C. Count the squares up to F. How many?",
+   "dont": "Tell them to double it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent them to count from one point to the other",
+    "Kept the x-axis in view as the middle",
+    "Didn’t give them a doubling rule"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "14.2",
+   "kind": "student-thinking",
+   "see": "For point H, a student writes \\((\\text-4, \\text-3)\\) and says quadrant III.",
+   "means": "They changed the sign of the x-coordinate only, which gives D. Both coordinates of B change sign for H.",
+   "say": "Both coordinates change sign. What happens to -3?",
+   "dont": "Give them the quadrant.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m4",
+   "activityId": "14.3",
+   "kind": "run-routine",
+   "routine": "MLR5: Co-Craft Questions",
+   "see": "The grid with points A to E is up, with only “Label each point with its coordinates.” The questions are covered.",
+   "means": "Co-Craft Questions has pairs make sense of the grid before anyone answers. Questions about how far apart points are set up the task.",
+   "say": "What math questions could you ask about this grid?",
+   "runSheet": [
+    {
+     "step": "Display only the first line and the grid with A to E. Students are in pairs."
+    },
+    {
+     "step": "Pairs write math questions they could ask about the grid."
+    },
+    {
+     "step": "Two or three pairs share their questions. Write them up."
+    },
+    {
+     "step": "Highlight questions about horizontal and vertical distance, and any about slanted ones. Then reveal the task."
+    }
+   ],
+   "dont": "Show the distance questions with the grid.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Display only the first line of the first question with the coordinate grid and ask pairs of students to write possible mathematical questions about the coordinate grid.",
+   "rehearse": true,
+   "criteria": [
+    "Showed the grid with only the first line",
+    "Had pairs write questions before anyone shared",
+    "Pointed to questions about horizontal and vertical distance"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "14.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR5: Co-Craft Questions",
+   "see": "As the grid goes up, a student calls out: “A is negative one and a half, two!” Pairs start labeling. Nobody writes a question.",
+   "means": "Co-Craft Questions works when students ask before they answer. The labels come next; questions about distance come first.",
+   "say": "Hold the labels. What could we ask about these points?",
+   "dont": "Let the class label the points together now.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "To allow students to get inside of a context before feeling pressure to produce answers",
+   "rehearse": true,
+   "criteria": [
+    "Held off the labels for now",
+    "Asked for a question about the points",
+    "Didn’t let the class label them together"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "14.3",
+   "kind": "student-thinking",
+   "see": "For D and B, a student writes: “4.5 take away 2 is 2.5 units.”",
+   "means": "They used each point’s distance from the x-axis, a good start. But B is above the axis and D is below, so the two parts add.",
+   "say": "Where is the x-axis between B and D?",
+   "dont": "Tell them to add instead.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m7",
+   "activityId": "14.3",
+   "kind": "im-misconception",
+   "see": "For the points 5 units from \\((\\text-1.5, \\text-3)\\), a student lists A, B and C: “B is 5 squares away too, on a slant.”",
+   "means": "They counted squares on a slant as if each were 1 unit. Across a square is longer than its side, so B is more than 5 units away.",
+   "say": "Measure 5 units with your ruler. Does it reach B?",
+   "dont": "Tell them slanted distances don’t count.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may assume that a diagonal line across a number of squares has the same length. Ask students to use a ruler or tracing paper to compare the length of the diagonal distance in question against the horizontal or vertical distance the student claims is equal.",
+   "rehearse": true,
+   "criteria": [
+    "Had them measure with a ruler or tracing paper",
+    "Compared the slant with a straight 5 units",
+    "Didn’t rule out slanted distances for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "14.3",
+   "kind": "language",
+   "routine": "MLR5: Co-Craft Questions",
+   "see": "Asked how far apart D and B are, a student traces from B down to D: “From here, down past the line, to here. Six and a half.”",
+   "means": "The distance is right. The words aren’t there yet: the same x-coordinate, 2 units above the x-axis and 4.5 below it.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to B, then the x-axis, then D. Count each part.",
+     "move": "They count the squares from B to the x-axis, then from the x-axis to D, and say it with their support. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw an arrow from B to the x-axis and one from the x-axis to D, and write each length."
+    },
+    "developing": {
+     "say": "How far is each point from the x-axis? Use your support.",
+     "move": "With their support, they tell a partner each point’s distance from the x-axis, then the distance between them. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark where the x-axis crosses between B and D and label the two parts."
+    },
+    "expanding": {
+     "say": "Why do the two parts make the whole distance?",
+     "move": "They explain with “x-coordinate,” “y-coordinate” and “absolute value,” then make it clearer once after a partner’s question. They can work it out first in any language they share with a partner.",
+     "nonverbal": "On the grid, they label B’s and D’s y-coordinates and the length of each part."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level how far each point is from the x-axis",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "14.1",
+   "type": "error",
+   "says": "\\((5, \\text-3)\\) for a point 3 left and 5 up.",
+   "why": "The up or down move is written first.",
+   "shows": "They count moves from the origin. The order of the pair is the step left.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.1",
+   "type": "build",
+   "says": "“If the first coordinate is negative and the second coordinate is positive, then the point is in quadrant II.”",
+   "why": "They generalize from their own points.",
+   "shows": "The quadrant from the signs, which 14.2 builds on.",
+   "from": "im",
+   "evidence": "If the first coordinate is negative and the second coordinate is positive, then the point is in quadrant II."
+  },
+  {
+   "activityId": "14.2",
+   "type": "almost",
+   "says": "“5 units” for the distance between F and C.",
+   "why": "They give each point’s distance from the x-axis.",
+   "shows": "They have both parts. Putting them together is the step left.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.2",
+   "type": "error",
+   "says": "H is \\((\\text-4, \\text-3)\\), in quadrant III.",
+   "why": "Only the x-coordinate’s sign is changed.",
+   "shows": "They know how to change a sign. Changing both is the step left.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.2",
+   "type": "build",
+   "says": "“A and B have the same x-coordinate (4) but opposite y-coordinates (3 and -3).”",
+   "why": "They compare the pairs number by number.",
+   "shows": "Same and opposite coordinates: the words of the whole lesson.",
+   "from": "im",
+   "evidence": "have the same x-coordinate (4) but opposite y-coordinates (3 and -3)."
+  },
+  {
+   "activityId": "14.2",
+   "type": "stretch",
+   "says": "“G flips across the y-axis from E, like in a mirror.”",
+   "why": "They see opposite x-coordinates as a reflection.",
+   "shows": "IM’s word for it is “reflection,” used informally until grade 8.",
+   "from": "im",
+   "evidence": "the point flips across the \\(y\\)-axis."
+  },
+  {
+   "activityId": "14.2",
+   "type": "language",
+   "says": "“They’re the same, but one has a minus.”",
+   "why": "The idea is ahead of the words.",
+   "shows": "They see a shared coordinate and an opposite one. “x-coordinate” and “opposite” name them.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.3",
+   "type": "error",
+   "says": "“A, B and C are 5 units from \\((\\text-1.5, \\text-3)\\).”",
+   "why": "Squares on a slant are counted as units.",
+   "shows": "They count squares well. Only straight across or up and down gives the distance.",
+   "from": "im",
+   "evidence": "Some students may assume that a diagonal line across a number of squares has the same length."
+  },
+  {
+   "activityId": "14.3",
+   "type": "error",
+   "says": "“2.5 units” for D and B: 4.5 take away 2.",
+   "why": "They subtract the distances from the axis when the points are on opposite sides.",
+   "shows": "They use each point’s distance from the axis. Which side each is on is the step left.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.3",
+   "type": "almost",
+   "says": "A labeled \\((\\text-1, 2)\\) or \\((\\text-2, 2)\\).",
+   "why": "The half unit is moved to a grid line.",
+   "shows": "The signs and the order are right. Reading halves is the step left.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.3",
+   "type": "build",
+   "says": "“B is 2 above the x-axis and D is 4.5 below, so they’re 6.5 units apart.”",
+   "why": "They add each point’s distance from the axis it is crossed at.",
+   "shows": "The cool-down’s move: A to B crosses the y-axis the same way.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.3",
+   "type": "build",
+   "says": "“M is \\((\\text-1.5, 4.5)\\), straight up from A and E.”",
+   "why": "They keep the x-coordinate of A and E, so both distances are vertical.",
+   "shows": "Using a shared coordinate to place a point, not only to measure.",
+   "from": "im",
+   "evidence": "\\(M = (\\text-1.5, 4.5)\\)"
+  },
+  {
+   "activityId": "14.3",
+   "type": "stretch",
+   "says": "“Lots of points are 3 units from \\((\\text-5, 0)\\), not just four.”",
+   "why": "They measure 3 units in any direction, not only along the grid.",
+   "shows": "IM’s answer to the extension: Lin is right. Circles come in grade 7.",
+   "from": "im",
+   "evidence": "I can measure a length of 3 units from the point \\((\\text-5, 0)\\) in any direction."
+  },
+  {
+   "activityId": "14.3",
+   "type": "language",
+   "says": "“From here, down past the line, to here.”",
+   "why": "The idea is ahead of the words.",
+   "shows": "They see the two parts. “x-axis,” “above” and “below” name them.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Students label points A to E, some at half units. Then they find distances between pairs, and which points are 5 units from \\((\\text-1.5, \\text-3)\\).",
+  "question": "Using their point labels, which points will most students say are 5 units from \\((\\text-1.5, \\text-3)\\)?",
+  "countQuestion": "How many students will list only A and C?",
+  "countUnit": "students will list only A and C.",
+  "tell": "If few do, they counted squares on a slant instead of using the point labels. That is IM’s misconception, the fifth moment you’ll rehearse.",
+  "activityIds": [
+   "14.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR5: Co-Craft Questions",
+  "phase": "launch",
+  "produceToday": [
+   "x-coordinate",
+   "y-coordinate",
+   "distance",
+   "absolute value",
+   "above",
+   "below",
+   "units apart"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "When the grid goes up, they point to two points in a line and ask a question in words or by pointing, like “How far?” They can work it out first in any language they share with a partner.",
+    "frame": "___ is ___ units above. ___ is ___ units below. They are ___ units apart.",
+    "does": "They can point to a point on the grid and count the squares to an axis.",
+    "reaching": "Saying each point’s distance from the axis, and the distance between the points.",
+    "stretch": "___ and ___ have the same ___-coordinate, so they are ___ units apart."
+   },
+   "developing": {
+    "entry": "They write one question about two points with a partner, using “how far,” then ask it with “distance.” They can work it out first in any language they share with a partner.",
+    "frame": "___ is ___ units from the ___-axis and ___ is ___ units from it, so the distance between them is ___ units.",
+    "does": "They can tell a partner, in short phrases, where a point is and how far it is from an axis.",
+    "reaching": "Saying how the two distances from an axis make the distance between the points.",
+    "stretch": "The points are on opposite sides of the axis, so I add the absolute values of their ___-coordinates."
+   },
+   "expanding": {
+    "entry": "They write a question that needs the labels to answer, like “Which points are the same distance from A?”, and sharpen it with a partner. They can work it out first in any language they share with a partner.",
+    "frame": "Because ___ and ___ share the same ___-coordinate, the distance between them depends only on ___, so ___.",
+    "does": "They can explain in their own words how they labeled a point.",
+    "reaching": "Explaining why a shared coordinate makes the distance horizontal or vertical, and when to add.",
+    "stretch": "If the points are on opposite sides of an axis, I add their distances from it; otherwise, I ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "14.1",
+   "note": "Keep it short: a point or two per quadrant from each group, then IM’s four patterns."
+  },
+  {
+   "activityId": "14.2",
+   "note": "If time is short, do A to E, then F and C. G and H can go. Keep the pause to check the coordinates."
+  },
+  {
+   "activityId": "14.3",
+   "note": "The “Are you ready for more?” question can go. Never cut labeling A to E, D to B, or which points are 5 units away."
+  }
+ ],
+ "neverCut": [
+  "Every student writing the point labels for A to E",
+  "Finding the distance from D to B, across the x-axis",
+  "Which points are 5 units from \\((\\text-1.5, \\text-3)\\)",
+  "F and C in 14.2: one point on each side"
+ ],
+ "inClass": {
+  "launch": "“What math questions could you ask about this grid?”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m5",
+   "m7",
+   "m8"
+  ]
+ },
+ "beforeClass": [
+  "Have rulers or tracing paper ready for students who count squares on a slant (IM).",
+  "For 14.3: be ready to show the grid with A to E and only the first line, the questions covered.",
+  "Draw a coordinate grid, -7 to 7 across and -5 to 5 up, for the 14.2 and 14.3 discussions.",
+  "Know the answers: 14.2 \\(F = (3, 5)\\) and \\(G = (5, 3)\\), each 10 units away; H in quadrant II. 14.3 5, 6.5 and 5 units; A and C; E; \\(M = (\\text-1.5, 4.5)\\)."
+ ]
+}

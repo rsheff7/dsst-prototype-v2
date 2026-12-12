@@ -1,0 +1,264 @@
+{
+  "code": "6.7.16",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Comprehend (orally and in writing) the terms “factor,” “common factor,” and “greatest common factor.”",
+    "Explain (orally and in writing) how to determine the greatest common factor of two whole numbers less than 100.",
+    "List the factors of a number and identify common factors for two numbers in a real-world situation."
+  ],
+  "clo": {
+    "content": "Students will list all the factors of two whole numbers, find their common factors, and identify the greatest common factor.",
+    "language": "Students will explain, out loud and in writing, how to find the greatest common factor of two numbers, using “factor,” “common factor” and “greatest common factor.”"
+  },
+  "frames": [
+    "I listed the factors of ___ and of ___. The common factors are ___, so the greatest common factor is ___.",
+    "___ is a factor of ___ because it divides ___ evenly."
+  ],
+  "lessonSynthesis": [
+    "In this lesson, students learned about common factors of 2 whole numbers, as well as the greatest common factor. Discuss:",
+    "“What are some situations when finding greatest common factor is helpful?” (When forming the largest amount of equal mixed groups with no items left over, or when determining the largest side length of a square that can be used to tile a rectangle)",
+    "“Explain what greatest common factor means.” (It is the largest factor that numbers share.)",
+    "“How can we can determine the greatest common factor?” (List the factors of each number, circle the ones that are the same, and then find the largest number that is the same.)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "a. 8. The common factors of 24 and 64 are 1, 2, 4, and 8, and 8 is the greatest.",
+        "b. Answers vary. Sample response: The greatest common factor of 2 whole numbers is the largest number that divides evenly into both numbers. You can find the greatest common factor by listing the factors of each number and then finding the greatest one that is the same for both numbers."
+      ],
+      "strongSentence": "I listed the factors of 24 and of 64. The common factors are 1, 2, 4 and 8, so the greatest common factor is 8. To find it, list each number’s factors and choose the largest one in both lists.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": true,
+        "words": 40,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "16.1": {
+      "stamp": "A factor of 6 is a height that makes a rectangle of 6 squares: 2 and 3 do, and 4 doesn’t. 2 is a factor of both 6 and 10.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Sample responses:",
+          "Similarities:",
+          "Each pair has a blue figure and a yellow figure.",
+          "Each figure is made of small squares.",
+          "Each yellow figure is made up of 6 squares. Each blue figure is made up of 10 squares.",
+          "Differences:",
+          "Some pairs have rectangles some do not.",
+          "Some pairs have \"L\"-shaped figures and some do not.",
+          "The heights of each pair is going up by 1 every time: 2, 3, 4, 5",
+          "The first pair with a height of 2 is the only one with two rectangles.",
+          "The pair with the a height of 4 is the only one with not at least one rectangle."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "I listed the factors of ___ and of ___. The common factors are ___, so the greatest common factor is ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Count squares: every yellow figure has 6, every blue one has 10.",
+        "Compare heights: the pairs are 2, 3, 4 and 5 squares tall.",
+        "Spot rectangles: height 2 gives two rectangles, height 4 gives none.",
+        "Link height to factors: a rectangle of 6 squares, 2 tall, is 3 long."
+      ],
+      "pairs": [
+        {
+          "error": "Seeing the heights go up by 1 without linking them to factors of 6 and 10 (IM).",
+          "bpq": "2 and 3 are both factors of 6. How is this reflected in the diagram?"
+        },
+        {
+          "error": "Counting the squares but not noticing which figures are rectangles.",
+          "bpq": "Which figures are rectangles? How tall is each?"
+        }
+      ],
+      "reads": {
+        "r1": "There is no story here: four pairs of figures made of squares. We say how the pairs are alike and how they differ.",
+        "r2": "Each pair is a yellow figure of 6 squares and a blue figure of 10. The pairs are 2, 3, 4 and 5 squares tall.",
+        "r3": "Count the squares, compare the heights, and look for which figures are rectangles."
+      },
+      "monitor": {
+        "directionsCfs": "Give a signal when you have one thing alike and one thing different. Say it: “The pairs are alike because ___. They differ because ___.”",
+        "grouping": "Whole class: 1 minute of quiet think time, then share (IM).",
+        "strategies": "Who counts 6 and 10 squares. Who notices the heights go 2, 3, 4, 5. Who notices which figures are rectangles. Record their words on the figures."
+      },
+      "synthesis": {
+        "prompts": [
+          "2 and 3 are both factors of 6. How is this reflected in the diagram?",
+          "2 is a factor of both 6 and 10. How is this reflected in the diagram?",
+          "4 is not a factor of either 6 or 10. How is this reflected in the diagram?"
+        ],
+        "stamps": [
+          "A height that makes a rectangle of 6 squares is a factor of 6: 2 and 3.",
+          "The pair 2 squares tall is the only one where both figures are rectangles, so 2 is a factor of 6 and of 10."
+        ]
+      },
+      "responses": [
+        "Ask IM’s question: “2 and 3 are both factors of 6. How is this reflected in the diagram?” If not: “Which heights make a rectangle with all 6 yellow squares?” Let the student link the height to the factor.",
+        "Ask: “Which figures are rectangles? How tall is each?” Let the student say the rectangles are 2 and 3 tall for 6, and 2 and 5 tall for 10."
+      ]
+    },
+    "16.2": {
+      "stamp": "Diego’s combination bag counts, 1, 2, 4, 8 and 16, are the numbers that divide both 48 and 64. The largest, 16, gives 3 brownies and 4 cookies a bag.",
+      "exemplar": {
+        "imResponse": [
+          "a. Diego can make the following bags with brownies:",
+          "1 bag of 48 brownies or 48 bags containing 1 brownie",
+          "2 bags with 24 brownies or 24 bags with 2 brownies",
+          "3 bags with 16 brownies or 16 bags with 3 brownies",
+          "4 bags with 12 brownies or 12 bags with 4 brownies",
+          "6 bags with 8 brownies or 8 bags with 6 brownies",
+          "b. Diego can make the following bags with cookies:",
+          "1 bag of 64 cookies or 64 bags containing 1 cookie",
+          "2 bags with 32 cookies or 32 bags with 2 cookies",
+          "4 bags with 16 cookies or 16 bags with 4 cookies",
+          "8 bags with 8 cookies",
+          "c. Diego can make the following bags with both brownies and cookies:",
+          "1 bag with 48 brownies and 64 cookies",
+          "2 bags with 24 brownies and 32 cookies",
+          "4 bags with 12 brownies and 16 cookies",
+          "8 bags with 6 brownies and 8 cookies",
+          "16 bags with 3 brownies and 4 cookies",
+          "d. The largest amount of combination bags that Diego can make is 16 bags with 3 brownies and 4 cookies."
+        ],
+        "strongSentence": "16 is a factor of 48 because it divides 48 evenly, and 16 is a factor of 64 because it divides 64 evenly. So Diego can make 16 bags, each with 3 brownies and 4 cookies.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 36,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Try bag counts in order, 1, 2, 3, 4 and on, and check for leftovers.",
+        "Use snap cubes: split 48 or 64 cubes into equal groups.",
+        "Turn each pair around: 4 bags of 12 brownies, or 12 bags of 4.",
+        "Match the two lists: keep the bag counts that work for both 48 and 64."
+      ],
+      "pairs": [
+        {
+          "error": "Missing bag counts, such as 4 bags of 16 cookies (IM).",
+          "bpq": "Could 4 bags work, with none left over? How many in each?"
+        },
+        {
+          "error": "Counting 3 combination bags: 3 is a factor of 48, not of 64.",
+          "bpq": "Check the cookies. Can 64 go into 3 bags evenly?"
+        },
+        {
+          "error": "Calling 48 bags the most: 64 cookies don’t split evenly into 48 bags.",
+          "bpq": "With 48 bags, how many cookies go in each?"
+        }
+      ],
+      "reads": {
+        "r1": "Diego makes brownies and cookies for a bake sale. He wants to put all of them into bags that are the same.",
+        "r2": "48 brownies and 64 cookies. We find the number of bags and how many of each go in a bag, with none left over.",
+        "r3": "Try bag counts one at a time, use snap cubes, or list the ways in pairs, like 4 bags of 12 and 12 bags of 4."
+      },
+      "monitor": {
+        "directionsCfs": "Find every way, and check with your partner after each question. Say how you know: “___ is a factor of ___ because it divides ___ evenly.”",
+        "grouping": "Pairs: 10 minutes of work, checking in with a partner after each question (IM), then the whole class.",
+        "strategies": "Who draws bags, who makes an organized list, and who turns pairs around, like 4 bags of 12 and 12 bags of 4. Note who checks the combination bags against both 48 and 64."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you organize your list of bags? How do you know you found every way?",
+          "How many ways for the brownies? For the cookies?",
+          "Which bag counts work for both brownies and cookies? How do you know?",
+          "What is the largest number of combination bags? Why can’t it be more?"
+        ],
+        "stamps": [
+          "Factors come in pairs: 4 bags of 12 brownies or 12 bags of 4. There are 10 ways for 48 brownies and 7 for 64 cookies.",
+          "A combination bag count must divide both 48 and 64. There are 5 of them, and the largest is 16."
+        ]
+      },
+      "responses": [
+        "Ask: “Could 4 bags work, with none left over? How many in each?” If not: “Can you make 4 equal piles of 64 snap cubes?” Let the pair add 4 bags of 16 and 16 bags of 4.",
+        "Ask: “Check the cookies. Can 64 go into 3 bags evenly?” If not: “If you share 64 cookies among 3 bags, what happens?” Let the pair cross out 3 themselves.",
+        "Ask: “With 48 bags, how many cookies go in each?” Let the pair see that 64 doesn’t split evenly into 48 bags, and look for a bag count that works for both."
+      ]
+    },
+    "16.3": {
+      "stamp": "A common factor divides both numbers. The greatest common factor is the largest one: 3 for 21 and 6, 4 for 28 and 12, and 3 for the 12-by-27 bulletin board.",
+      "exemplar": {
+        "imResponse": [
+          "a. Answers vary. Possible response: The greatest common factor is the largest factor that numbers share.",
+          "b. The factors of 21 are 1, 3, 7, 21. The factors of 6 are 1, 2, 3, and 6. The greatest common factor is 3.",
+          "c. The factors of 28 are 1, 2, 4, 7, 14, 28. The factors of 12 are 1, 2, 3, 4, 6, and 12. The greatest common factor is 4.",
+          "d. i. The square is 3 inches wide. You could fit 4 squares by 9 squares within the rectangle.",
+          "ii. Explanations vary. Sample explanation: The side length of the square must divide 12 since the squares must stack vertically to reach exactly 12 inches. The side length of the square must also divide 27 since the squares must stack horizontally to reach exactly 27 inches. So the side length of the square in inches is a common factor of 12 and 27. That means the side length (in inches) of the largest such square is the greatest common factor of 12 and 27, which is 3."
+        ],
+        "strongSentence": "I listed the factors of 21 and of 6. The common factors are 1 and 3, so the greatest common factor is 3. In the same way, the greatest common factor of 28 and 12 is 4, and of 12 and 27 is 3.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 44,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "List factors in pairs: 1 and 28, 2 and 14, 4 and 7.",
+        "Circle the factors in both lists, then choose the largest.",
+        "Build rectangles on graph paper, 1, 2, 3, 4 and more squares tall, to find every factor.",
+        "Test square sizes on the board: the side must divide both 12 and 27."
+      ],
+      "pairs": [
+        {
+          "error": "Writing 21 as the greatest common factor of 21 and 6: the greatest factor, not a common one.",
+          "bpq": "Is 21 a factor of 6? Which factors are in both lists?"
+        },
+        {
+          "error": "Missing factors of 28, such as 4 and 7, and giving 2 for 28 and 12 (IM).",
+          "bpq": "Could 28 squares make a rectangle 4 squares tall?"
+        },
+        {
+          "error": "Answering 12 inches for the square: it fits the height but leaves 3 inches across.",
+          "bpq": "How many 12-inch squares fit across 27 inches?"
+        }
+      ],
+      "reads": {
+        "r1": "A new term, greatest common factor, and one example of it for two numbers.",
+        "r2": "30 and 18 are the two numbers. 6 is their greatest common factor.",
+        "r3": "Ideas such as dividing 30 and 18 by 6, or thinking about their factors. Nobody defines the term yet."
+      },
+      "monitor": {
+        "directionsCfs": "Write your GCF draft first, then test it: “I listed the factors of ___ and of ___. The common factors are ___, so the greatest common factor is ___.”",
+        "grouping": "Pairs talk about what a common factor is (IM), then about 10 minutes of quiet work. Premo’s plan adds 2–3 Stronger and Clearer rounds on the GCF draft.",
+        "strategies": "Who lists factors in pairs, who circles the factors in both lists, and who builds rectangles on graph paper. Note who gives 21 for 21 and 6, who misses factors of 28, and who answers 12 inches."
+      },
+      "synthesis": {
+        "prompts": [
+          "How is the solution to the bulletin board problem related to greatest common factor?",
+          "What if the board were 18 inches tall and 63 inches wide?",
+          "What other details about greatest common factors are important?",
+          "What does “greatest common factor” mean? Show it with 28 and 12."
+        ],
+        "stamps": [
+          "The square’s side must divide both 12 and 27, so it is a common factor. The largest square is 3 inches, the greatest common factor.",
+          "The greatest common factor is the largest factor two numbers share: list each number’s factors, match them, and choose the largest."
+        ]
+      },
+      "responses": [
+        "Ask: “Is 21 a factor of 6? Which factors are in both lists?” If not: “Is 21 in your list of factors of 6?” Let the student find 3 and fix their GCF draft.",
+        "Ask: “Could 28 squares make a rectangle 4 squares tall?” If not: “Does 4 divide 28 with nothing left over?” Let the student add 4 and 7, and find 4.",
+        "Ask: “How many 12-inch squares fit across 27 inches?” Let the student see 3 inches left uncovered, and look for a side that divides both 12 and 27."
+      ]
+    }
+  }
+}
