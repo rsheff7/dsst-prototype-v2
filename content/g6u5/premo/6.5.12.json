@@ -1,0 +1,436 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 6.3.7 and the 6.5.1 pilot.",
+  "Crux is 12.2, not 12.3. IM says 12.2’s goal is “to introduce a method for dividing a decimal number by a whole number,” the lesson’s title. It addresses 6.NS.B.3, the cool-down’s standard; 12.3 only builds towards 6.NS.B.2 and sets up Lesson 13. IM’s one English-learner support for 12.2 is Collect and Display (MLR 2) in the synthesis.",
+  "IM gives three learning goals; the cool-down tests goal 2 (question 1, 43.5 ÷ 3 by long division) and goal 3 (question 2, equivalent quotients). The crux and the CLO rest on goal 2, which the crux teaches. Goal 3 is carried by 12.3’s moments, patterns and the lesson synthesis.",
+  "Testable object: the four groups, the diagram each student completes for 53.8 ÷ 4. Questions 3 and 4 test it: the long division must give the same 13.45 (checked by multiplying by 4), and 77.4 ÷ 5 must be carried one place further the same way.",
+  "IM’s own moments used: the stop-at-the-remainder misconception in 12.2 (m3), the place value and decimal point sentence in 12.2’s narrative (m4), the two-column display in 12.2’s support (m5), the Number Talk build-up to 81.2 ÷ 4 (m2). Premo’s: 1.2 ÷ 4 = 3 (m1), the missing hundredths piece (m9), the nod at 13.45 (m10), the language moment (m7), and 12.3’s counting-zeros and 250 ÷ 0.1 moments (m11, m12, m13).",
+  "Math checked by hand: 80 ÷ 4 = 20, 12 ÷ 4 = 3, 1.2 ÷ 4 = 0.3, 81.2 ÷ 4 = 20.3; 53.8 ÷ 4 = 13.45 (1 ten, 3 ones, 4 tenths, 5 hundredths each; 13.45 × 4 = 53.8); 538 ÷ 4 = 134.5; 77.4 ÷ 5 = 15.48 (4 tenths left before the hundredths); 62 ÷ 5 = 12.4; 720,000 ÷ 300,000 = 2.4; 250 ÷ 0.1 = 2,500; 7.2 ÷ 0.3 = 24.",
+  "IM’s 12.3 answer to question 4 is printed “B, D, E, and F” though the options are lettered a to f; the letters are right (25 ÷ 1, 2.5 ÷ 0.1, 2,500 ÷ 100, 0.25 ÷ 0.01).",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "12.2",
+ "cruxWhy": "12.2 is where the lesson’s new method is taught. IM says its goal is “to introduce a method for dividing a decimal number by a whole number.” It addresses the cool-down’s standard; 12.3 builds towards the next lesson. IM’s language support, Collect and Display (MLR 2), sits in 12.2’s closing discussion.",
+ "object": {
+  "name": "the four groups",
+  "what": "The diagram each student finishes for 53.8 ÷ 4: every piece shared into 4 equal groups, the leftovers unbundled. Questions 3 and 4 test it: the long division must give the same 13.45."
+ },
+ "goal": "Students divide a decimal by a whole number with base-ten diagrams and long division. They explain how each unit is shared, and what they unbundle when some is left over.",
+ "rigorCheck": "Does every student still finish the four groups down to hundredths, and check the long division against them?",
+ "watchFor": {
+  "12.1": "“1.2 ÷ 4 is 3”: the tenths are lost.",
+  "12.2": "The four groups stop with 2 tenths left below: “13.4 r 2.”",
+  "12.3": "Picking 720,000 ÷ 300,000 by counting zeros, not asking how many times bigger."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "12.1",
+   "kind": "student-thinking",
+   "see": "For 1.2 ÷ 4, a student signals and says “3.”",
+   "means": "They divided 12 by 4 and lost the place value. 1.2 is 12 tenths, so each share is 3 tenths.",
+   "say": "How many tenths is 1.2? Share those into 4.",
+   "dont": "Tell them to put the decimal point back.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked them to name 1.2 in tenths",
+    "Let them share the tenths themselves",
+    "Didn’t move the decimal point for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "12.1",
+   "kind": "routine-breakdown",
+   "routine": "Number Talk",
+   "see": "For 81.2 ÷ 4, a student calls out “20.3,” and the class moves on without hearing how.",
+   "means": "The problems build to this one: 80 ÷ 4 and 1.2 ÷ 4. Splitting by place value is the move 12.2 uses.",
+   "say": "How did you get it? Which problem above helped?",
+   "dont": "Explain the split yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Problems are purposefully chosen to elicit different approaches, often in a way that builds from one problem to the next.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for the strategy, not only the answer",
+    "Pointed back to the problems above",
+    "Didn’t explain the split themselves"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "12.2",
+   "kind": "im-misconception",
+   "see": "A diagram shows 1 ten, 3 ones and 4 tenths in each group, 2 tenths left below, and “13.4 r 2.”",
+   "means": "They shared every piece correctly. They don’t yet see that 2 tenths can be unbundled and shared too.",
+   "say": "Can those 2 tenths be unbundled, like Elena’s ten?",
+   "dont": "Unbundle the tenths for them on their diagram.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may stop dividing when they reach a remainder rather than unbundling the remainder into smaller units. Remind them that they can continue to divide the remainder by unbundling and to refer to Elena’s worked-out example or those from earlier lessons, if needed.",
+   "rehearse": true,
+   "criteria": [
+    "Treated the sharing so far as right",
+    "Pointed them back to how Elena unbundled",
+    "Didn’t unbundle the tenths for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "12.2",
+   "kind": "student-thinking",
+   "see": "A student stops at the 2 tenths: “There’s no piece smaller than this.”",
+   "means": "Elena’s hundredths column starts empty. A hundredth is a piece they have to draw for the first time.",
+   "say": "If you cut one tenth into ten, what is each piece?",
+   "dont": "Draw the hundredths for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m4",
+   "activityId": "12.2",
+   "kind": "student-thinking",
+   "see": "A student’s long division gives 134.5 for 53.8 ÷ 4.",
+   "means": "They divided 538 by 4 and lost the decimal point. The check catches it: 134.5 × 4 is 538, not 53.8.",
+   "say": "Check it: multiply your answer by 4. Do you get 53.8?",
+   "dont": "Move the decimal point for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Here, students need to think even more carefully about place value and where the decimal point goes in the quotient."
+  },
+  {
+   "id": "m10",
+   "activityId": "12.2",
+   "kind": "teacher-move",
+   "see": "A student asks, “Is it 13.45?” and you are about to nod.",
+   "means": "Question 3 has its own check: multiply by 4. A nod takes that away.",
+   "say": "How could you check it yourself?",
+   "dont": "Say yes.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m7",
+   "activityId": "12.2",
+   "kind": "language",
+   "routine": "MLR2: Collect and Display",
+   "see": "A student points at the four groups: “It’s 13.4 and then the little ones.”",
+   "means": "They see the hundredths. The words for what was left over and what it became aren’t there yet.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me what was left. What did it become?",
+     "move": "They point to the 2 leftover tenths and the 20 hundredths, then say or write it with the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "Circle the 2 leftover tenths, draw an arrow to the hundredths, and have them write the number on the arrow."
+    },
+    "developing": {
+     "say": "What was left over, and what did you unbundle it into?",
+     "move": "With “I divided ___ into ___ equal groups, so each group gets ___,” they tell a partner, then say what they unbundled. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "Explain what each group gets, and why you unbundled.",
+     "move": "They explain the four groups in their own words, hear a partner’s version, and make theirs clearer once. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: what was left over and what it became",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "12.2",
+   "kind": "run-routine",
+   "routine": "MLR2: Collect and Display",
+   "see": "A student or two have shown their four groups and long division. The class did 62 ÷ 5 in Lesson 11.",
+   "means": "Collect and Display records students’ own words for what is alike and different, so the class can reuse them. IM says to listen for “decimal dividend” and “place value.”",
+   "say": "How is 53.8 ÷ 4 like 62 ÷ 5? How is it different?",
+   "runSheet": [
+    {
+     "step": "A student or two show their four groups and long division. Ask if others did it the same way, or disagree."
+    },
+    {
+     "step": "Draw two columns on the board: “similarities” and “differences.”"
+    },
+    {
+     "step": "Ask how 53.8 ÷ 4 is similar to 62 ÷ 5, then how it is different. Partners talk first."
+    },
+    {
+     "step": "Circulate and write students’ words in the right column, such as “decimal dividend” and “place value.”"
+    },
+    {
+     "step": "Leave the chart up for 12.3 and the cool-down."
+    }
+   ],
+   "dont": "Fill the columns with your own summary.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "create a two-column display with “similarities” and “differences” for the headers. Circulate through the groups and record student language in the appropriate column.",
+   "rehearse": true,
+   "criteria": [
+    "Set up the two columns before students talked",
+    "Wrote students’ own words in each column",
+    "Kept the chart up for the rest of the lesson"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "12.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "Students compare 53.8 ÷ 4 with 62 ÷ 5 aloud, but the two columns stay blank.",
+   "means": "Collect and Display keeps students’ words where the class can reuse them. Unwritten, the remainder and the new place value are gone by the cool-down.",
+   "say": "Say that again. I’m writing it down.",
+   "dont": "Sum it up at the end in your own words.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The teacher listens for, and scribes, the student output",
+   "rehearse": true,
+   "criteria": [
+    "Wrote students’ words as they said them",
+    "Put each idea in the right column",
+    "Didn’t replace their words with a summary"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "12.3",
+   "kind": "student-thinking",
+   "see": "For the calculation to the right, a student picks 720,000 ÷ 300,000: “Both got more zeros.”",
+   "means": "They counted zeros, not how many times each number grew. The dividend grew 10 times, the divisor 100 times: the quotient is 2.4.",
+   "say": "How many times bigger is each number than in 72,000 ÷ 3,000?",
+   "dont": "Count the zeros for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "notAnError": true
+  },
+  {
+   "id": "m12",
+   "activityId": "12.3",
+   "kind": "student-thinking",
+   "see": "A student marks 250 ÷ 0.1 as the same as 250 ÷ 10.",
+   "means": "Only the divisor changed, so the quotient changed: 250 ÷ 0.1 is 2,500. Both numbers have to change by the same factor.",
+   "say": "Were the dividend and divisor both multiplied by the same number?",
+   "dont": "Tell them which ones match.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "notAnError": true
+  },
+  {
+   "id": "m13",
+   "activityId": "12.3",
+   "kind": "student-thinking",
+   "see": "A reflection reads: “The quotient stays the same if you add the same number of zeros.”",
+   "means": "True for 72 ÷ 3 to 72,000 ÷ 3,000, and a fine start. It breaks for 2.5 ÷ 0.1, which has no zeros to add.",
+   "say": "Does that work for 2.5 ÷ 0.1? What changed there?",
+   "dont": "Correct the wording yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The goal of this discussion is to make sure students understand that the value of a quotient does not change when both the divisor and the dividend are multiplied by the same power of ten.",
+   "notAnError": true
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "12.1",
+   "type": "error",
+   "says": "“1.2 ÷ 4 = 3.”",
+   "why": "They divided 12 by 4 and dropped the decimal point.",
+   "shows": "They know 12 ÷ 4. Reading 1.2 as 12 tenths is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.1",
+   "type": "almost",
+   "says": "“81.2 ÷ 4 = 20.03.”",
+   "why": "They split 81.2 into 80 and 1.2, but put the 3 in the hundredths.",
+   "shows": "The split is right. The place of the 3 is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.1",
+   "type": "build",
+   "says": "“81.2 is 80 and 1.2, so 20 and 0.3: 20.3.”",
+   "why": "They split the dividend by place value and used the problems above.",
+   "shows": "The distributive property, the move 12.2 makes one unit at a time.",
+   "from": "im",
+   "evidence": "Students should recognize that since \\(81.2=80+1.2\\), we have \\(81.2\\div 4=(80\\div 4)+(1.2\\div 4)\\)."
+  },
+  {
+   "activityId": "12.2",
+   "type": "almost",
+   "says": "“13.4 r 2.”",
+   "why": "They stopped at the last place 53.8 has.",
+   "shows": "They shared every unit correctly. Unbundling the 2 tenths is the last step.",
+   "from": "im",
+   "evidence": "Some students may stop dividing when they reach a remainder rather than unbundling the remainder into smaller units."
+  },
+  {
+   "activityId": "12.2",
+   "type": "error",
+   "says": "“53.8 ÷ 4 = 134.5” in the long division.",
+   "why": "They divided 538 by 4 and lost the decimal point.",
+   "shows": "The long division steps are right. Multiplying back by 4 will show the slip.",
+   "from": "im",
+   "evidence": "Here, students need to think even more carefully about place value and where the decimal point goes in the quotient."
+  },
+  {
+   "activityId": "12.2",
+   "type": "build",
+   "says": "“Each group has 1 ten, 3 ones, 4 tenths and 5 hundredths: 13.45.”",
+   "why": "They read the value of one group off the four groups.",
+   "shows": "The lesson’s idea: the quotient is the value of one group.",
+   "from": "im",
+   "evidence": "13.45. Each group has 1 ten, 3 ones, 4 tenths, and 5 hundredths."
+  },
+  {
+   "activityId": "12.2",
+   "type": "build",
+   "says": "“13.45 × 4 = 53.8, so it checks.”",
+   "why": "They used multiplication to check the division, as question 3 asks.",
+   "shows": "Division and multiplication undo each other.",
+   "from": "im",
+   "evidence": "Check your answer by multiplying it by the divisor 4."
+  },
+  {
+   "activityId": "12.2",
+   "type": "almost",
+   "says": "For 77.4 ÷ 5: “15.4, with 4 left.”",
+   "why": "The same stop as “13.4 r 2,” one place later: 4 tenths not yet unbundled.",
+   "shows": "They shared the tens, ones and tenths correctly.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.2",
+   "type": "stretch",
+   "says": "“It’s like 62 ÷ 5, just one more place.”",
+   "why": "They connect today’s division with Lesson 11’s.",
+   "shows": "The synthesis idea: the same steps, with one more place value.",
+   "from": "im",
+   "evidence": "The quotient \\(53.8 \\div 4\\) goes to the hundredths place, so there is an extra step and an additional place value."
+  },
+  {
+   "activityId": "12.2",
+   "type": "language",
+   "says": "“It’s 13.4 and then the little ones.”",
+   "why": "The idea is ahead of the words.",
+   "shows": "They see the hundredths in each group.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.3",
+   "type": "error",
+   "says": "Picks 720,000 ÷ 300,000: “Both got more zeros.”",
+   "why": "They counted zeros, not how many times each number grew.",
+   "shows": "They see that changing both numbers can keep the quotient.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.3",
+   "type": "build",
+   "says": "“Each dividend and divisor is 10 times the one before, so the quotient stays 24.”",
+   "why": "They compare the calculations by how many times bigger each number is.",
+   "shows": "The idea of 12.3, in their words.",
+   "from": "im",
+   "evidence": "the value of a quotient does not change when both the divisor and the dividend are multiplied by the same power of ten."
+  },
+  {
+   "activityId": "12.3",
+   "type": "stretch",
+   "says": "“7.2 ÷ 0.3 goes to the left of 72 ÷ 3.”",
+   "why": "They divided both numbers by 10 and kept the quotient.",
+   "shows": "The move Lesson 13 uses to divide by a decimal.",
+   "from": "im",
+   "evidence": "This work prepares students to divide two decimals in the next lesson."
+  }
+ ],
+ "predict": {
+  "context": "Students see Elena start 53.8 ÷ 4 with base-ten pieces: 1 ten in each of 4 groups, the last ten unbundled into 10 ones. They finish sharing, write the value, then use long division.",
+  "question": "What will most students’ four groups look like when they stop?",
+  "countQuestion": "How many students will unbundle the last 2 tenths into hundredths without help?",
+  "countUnit": "students will unbundle the 2 tenths.",
+  "tell": "If few do, the four groups stopped where 53.8 stops: “13.4 r 2.” That is the third moment you’ll rehearse.",
+  "activityIds": [
+   "12.1",
+   "12.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR2: Collect and Display",
+  "phase": "synthesis",
+  "produceToday": [
+   "equal groups",
+   "unbundle",
+   "remainder",
+   "quotient"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "When the class compares 53.8 ÷ 4 with 62 ÷ 5, they point to what was left over in each and what it became. They say or write it for the chart. They can work it out first in any language they share with a partner.",
+    "frame": "There were ___ left, so I unbundled them into ___.",
+    "does": "They can point to the pieces in one group and say or write them, like 1 ten and 3 ones.",
+    "reaching": "Saying what was left over and what they unbundled it into.",
+    "stretch": "I unbundled the remainder because ___ is too few to share into ___ equal groups."
+   },
+   "developing": {
+    "entry": "They tell a partner what each group got and what they unbundled, then add one similarity or difference to the chart. They can work it out first in any language they share with a partner.",
+    "frame": "I divided ___ into ___ equal groups, so each group gets ___.",
+    "does": "They can tell a partner, in short phrases, what went into each group.",
+    "reaching": "Saying the whole division in order with the frame, down to the hundredths.",
+    "stretch": "First I shared the ___, then I unbundled the remainder into ___ until nothing was left."
+   },
+   "expanding": {
+    "entry": "They compare the two divisions aloud: where each had a remainder, what was unbundled, and why 53.8 ÷ 4 goes one place further. They can work it out first in any language they share with a partner.",
+    "frame": "When there is a remainder, I unbundle it into ___, which means the quotient ___.",
+    "does": "They can explain their own four groups in their own words.",
+    "reaching": "Comparing two divisions and saying why both need a new place value.",
+    "stretch": "The steps are the same as dividing whole numbers, except that ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "12.1",
+   "note": "Keep it short: answers for the first three, then strategies for 81.2 ÷ 4. Make sure someone splits it into 80 and 1.2."
+  },
+  {
+   "activityId": "12.2",
+   "note": "If time is short, do 77.4 ÷ 5 together. Never cut unbundling the 2 tenths, the check by multiplying, or the chart."
+  },
+  {
+   "activityId": "12.3",
+   "note": "Don’t cut it: the cool-down’s second question tests it. If time is short, take the written reflection out loud."
+  }
+ ],
+ "neverCut": [
+  "Unbundling the 2 tenths into hundredths",
+  "Checking 13.45 by multiplying by 4",
+  "The similarities and differences chart",
+  "12.3’s last question, before the cool-down"
+ ],
+ "inClass": {
+  "launch": "“Finish Elena’s four groups. Unbundle whatever is left over.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m3",
+   "m5",
+   "m6"
+  ],
+  "sequence": [
+   "A student who stopped at 2 tenths left, then unbundled them",
+   "A student whose long division matches the four groups, checked by multiplying by 4"
+  ]
+ },
+ "beforeClass": [
+  "Have graph paper ready for lining up digits in long division (IM).",
+  "For Collect and Display: board space for two columns, “similarities” and “differences.”",
+  "Know the answers. Warm-up: 20, 3, 0.3, 20.3. In 12.2: 53.8 ÷ 4 = 13.45 and 77.4 ÷ 5 = 15.48. In 12.3: 10 times, 10 times, equal; c; 7.2 ÷ 0.3; b, d, e, f."
+ ]
+}

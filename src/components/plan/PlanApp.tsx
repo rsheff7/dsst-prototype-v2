@@ -1402,7 +1402,7 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
     if (qs.length) out.push({ title: 'Questions for my coach', blocks: qs.map(([key, f]) => ({ kind: 'note', label: keyLabel(key), text: f.note.trim() || '(flagged, no question written)' })) });
     return out;
   };
-  const docMeta = () => [`Planning record · Grade 6 · Unit 3 · Lesson ${lessonNo}`, `${today()} · ${levelsLine(levels)} · Crux ${cruxId} · ${VERSION_FULL}`];
+  const docMeta = () => [`Planning record · Grade ${im.code.split('.')[0]} · Unit ${im.code.split('.')[1]} · Lesson ${lessonNo}`, `${today()} · ${levelsLine(levels)} · Crux ${cruxId} · ${VERSION_FULL}`];
   /** What the coach watches for in class (Step 6 screen), from the teacher's own plan; Premo's where they wrote nothing and have revealed it. */
   const checklist = (): Block[] => {
     const mineOr = (label: string, mine: string, premo?: string | null): Block[] =>
@@ -1774,7 +1774,7 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
           {Icon.back}
         </Link>
         <div className={cx(s.ttl, p.ttlOneLine)}>
-          <b>Grade 6 · Unit 3</b>
+          <b>Grade {im.code.split('.')[0]} · Unit {im.code.split('.')[1]}</b>
         </div>
         <span />
       </div>

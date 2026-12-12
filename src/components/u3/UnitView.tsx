@@ -80,7 +80,7 @@ export default function UnitView({
     <main className={s.unit}>
       <PilotBanner />
       <header style={{ display: 'grid', gap: 6 }}>
-        <span className={s.eyebrow}>Grade 6 · Unit 3 · IM 6–8 Math</span>
+        <span className={s.eyebrow}>Grade {UNIT.code.split('.')[0]} · Unit {UNIT.code.split('.')[1]} · IM 6–8 Math</span>
         <h1>{UNIT.title}</h1>
         <p className={s.muted}>
           {lessons.length} of {Object.keys(UNIT.lessonTitles).length} lessons built so far. Each opens {opens}.

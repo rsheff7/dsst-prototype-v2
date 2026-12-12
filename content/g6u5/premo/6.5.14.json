@@ -1,0 +1,483 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 14.3 (Distance between Hurdles), the lesson’s only activity IM doesn’t mark optional. 14.2 and 14.4 are optional; 14.1 is the warm-up. IM’s lesson narrative is about the hurdles alone, and the cool-down is a second hurdle race.",
+  "Testable object: the hurdle diagram, IM’s question 1 (“Draw a diagram that shows the hurdles on the race track. Label all known measurements.”). Question 2 tests it: a labeled diagram shows 9 gaps and the 82.26 m between the first and last hurdles. IM doesn’t name it.",
+  "IM’s English-learner support for 14.3 is Three Reads (MLR 6), in the launch. So the crux’s language routine is Three Reads, run before pairs draw.",
+  "IM’s moments used: estimating instead of computing (14.1 narrative), the 9 spaces misconception and the non-terminating decimal (14.3 misconceptions), labeling the diagram and sharing diagrams first (14.3 synthesis), 1.98 m versus about 2 m (14.3 synthesis), each half looks like a square (14.4 narrative and synthesis). Premo’s: the Three Reads breakdown wording, “82.36” as the slip behind a non-terminating quotient, 9.14 ÷ 3 for the strides, 0.945 ÷ 3.5 = 2.7, 115 with no meaning, the missing corner squares (3.474), the language moment.",
+  "Possible slips in IM, kept as written: 14.2’s Problem A responses say the “how much in each group” is “the length of the rope”; in item 1 the unknown piece length is the amount in each group and 5.75 m is the total. 14.2’s synthesis says “Speed is the ratio to distance to time” (“of” is meant). The cool-down response prints “race,so”. For corrections.json.",
+  "Math checked: 14.1 76.2 ÷ 15 = 5.08, 56.34 ÷ 48 = 1.17375, 124.3 ÷ 20 = 6.215. 14.2 5.75 ÷ 20 = 0.2875, 5.75 ÷ 0.05 = 115, 0.945 ÷ 3.5 = 0.27, 4.86 ÷ 0.27 = 18. 14.3 13.72 + 14.02 = 27.74, 110 − 27.74 = 82.26, 82.26 ÷ 9 = 9.14, 82.26 ÷ 10 = 8.226, 82.36 ÷ 9 = 9.1511…, 9.14 − 2.2 − 1 = 5.94, 5.94 ÷ 3 = 1.98, 9.14 ÷ 3 = 3.0466…. 14.4 23.77 ÷ 2 = 11.885, 1.37 + 8.23 + 1.37 = 10.97, 11.885 − 6.4 = 5.485, 2 × 23.77 × 0.05 = 2.377, 2 × 10.97 × 0.05 = 1.097, 4 × 0.05 × 0.05 = 0.01, total 3.484. Cool-down 80 − 12 − 15.5 = 52.5, 52.5 ÷ 7 = 7.5.",
+  "IM gives 14.3 20 minutes: 5–6 to draw, 5–6 for questions 2 and 3, then the discussion. The hurdle overview and Three Reads add a few minutes at the start; a reviewer should check it fits.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "14.3",
+ "cruxWhy": "14.3 is the lesson’s one required activity. IM’s lesson narrative is about it: students choose the operations for a hurdle race and use a diagram to make sense of it. The cool-down is another hurdle race. IM’s language support, Three Reads (MLR 6), sits in 14.3’s launch.",
+ "object": {
+  "name": "the hurdle diagram",
+  "what": "The labeled drawing each pair makes for question 1: start line, 10 hurdles, finish line, with 13.72 m, 14.02 m and 110 m marked. Question 2 tests it: does it show 9 gaps, and 82.26 m to share among them?"
+ },
+ "goal": "Students draw a labeled diagram of a sports measurement problem, choose the operations it needs, and calculate with decimals. They explain their method and say when an estimate is enough.",
+ "rigorCheck": "Does every pair still draw and label the hurdle diagram before calculating? Do they find the gaps, and hear whether 1.98 meters is sensible?",
+ "watchFor": {
+  "14.1": "A student long-divides 76.2 by 15 instead of choosing the closest estimate.",
+  "14.2": "A group writes 2.7 miles per hour for the tortoise: the decimal point is off.",
+  "14.3": "A pair divides 82.26 by 10: one gap per hurdle.",
+  "14.4": "“Each half is a square. It looks like one.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "14.1",
+   "kind": "student-thinking",
+   "see": "Time is called on the first expression. A student is still long-dividing 76.2 by 15 and hasn’t chosen.",
+   "means": "They trust only an exact answer. Choosing among 0.5, 5 and 50 needs only the size: 15 × 5 is 75.",
+   "say": "Which choice is closest? Is the real answer more or less?",
+   "dont": "Let them finish the long division, or tell them it’s 5.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "While some students may try to mentally evaluate each one precisely, encourage them to think about their answer in relation to the numbers in the expressions.",
+   "rehearse": true,
+   "criteria": [
+    "Asked them to compare the choices, not calculate",
+    "Asked if the real answer is greater or less",
+    "Didn’t let the long division stand in for an estimate"
+   ]
+  },
+  {
+   "id": "m15",
+   "activityId": "14.1",
+   "kind": "student-thinking",
+   "see": "A student chooses 50 for 76.2 ÷ 15.",
+   "means": "They saw a big number divided and chose a big answer. 15 × 50 is 750, far more than 76.2.",
+   "say": "What is 15 times 50? Is that close to 76.2?",
+   "dont": "Tell them the answer is 5.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m11",
+   "activityId": "14.2",
+   "kind": "student-thinking",
+   "see": "A group writes “0.945 ÷ 3.5 = 2.7 miles per hour.”",
+   "means": "The digits are right; the decimal point isn’t. Less than 1 mile in 3.5 hours is well under 1 mile per hour: 0.27.",
+   "say": "Less than a mile in 3.5 hours. Can it be 2.7?",
+   "dont": "Move the decimal point for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m12",
+   "activityId": "14.2",
+   "kind": "student-thinking",
+   "see": "A group has “5.75 ÷ 0.05 = 115” on its display but can’t say what 115 counts.",
+   "means": "This is “how many groups”: how many 0.05-meter pieces fit in 5.75 meters. IM asks each group to say which way of dividing it is.",
+   "say": "Is 115 a number of pieces or a length?",
+   "dont": "Tell them it’s 115 pieces.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "As each group presents, be sure they explain how they approached the problems and why these problems apply decimal division."
+  },
+  {
+   "id": "m2",
+   "activityId": "14.3",
+   "kind": "run-routine",
+   "routine": "MLR6: Three Reads",
+   "see": "The hurdle photo is up and pairs are together. The task is displayed with its questions covered.",
+   "means": "Three Reads makes sense of the race before anyone calculates. IM: first the situation, then the quantities, then possible strategies.",
+   "say": "Listen as I read. No numbers yet: what is happening?",
+   "runSheet": [
+    {
+     "step": "Read 1: read the four sentences aloud. Ask what is happening, with no numbers."
+    },
+    {
+     "step": "Read 2: read it again. Ask what can be counted or measured: the hurdles, the two end distances, the track."
+    },
+    {
+     "step": "Read 3: read it once more. Ask how they might find the distance between hurdles. Take ideas; nobody solves."
+    },
+    {
+     "step": "Uncover question 1. Pairs draw and label the diagram, then talk about their drawing (IM: about 5–6 minutes).",
+     "minutes": 6
+    }
+   ],
+   "dont": "Skip the reads because the story seems simple.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "In the first read, students read the problem with the goal of understanding the situation (e.g., equally-spaced hurdles on a race track).",
+   "rehearse": true,
+   "criteria": [
+    "Kept numbers out of the first read",
+    "Had students name every quantity on the second read",
+    "Took strategy ideas on the third read without solving"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "14.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR6: Three Reads",
+   "see": "On the first read, a student calls out “110 minus 13.72!” and pencils start moving.",
+   "means": "Calculating before the picture is clear is what Three Reads holds off. The diagram comes first, then the arithmetic.",
+   "say": "Hold that for the third read. What is happening on this track?",
+   "dont": "Let one quick calculation become the class’s plan.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "To ensure that students know what they are being asked to do",
+   "rehearse": true,
+   "criteria": [
+    "Held the calculation for later without dismissing it",
+    "Brought the class back to the situation",
+    "Didn’t let one student’s plan become everyone’s"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "14.3",
+   "kind": "student-thinking",
+   "see": "A pair’s diagram is a line with ten marks on it and no numbers.",
+   "means": "The hurdles are there, but 13.72, 14.02 and 110 aren’t. Without them the diagram can’t show what is left between the first and last hurdle.",
+   "say": "Where does 13.72 go on your diagram?",
+   "dont": "Label it for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If not mentioned by students, be sure to highlight proper labeling of the parts of the diagram.",
+   "rehearse": true,
+   "criteria": [
+    "Asked where a given measurement goes",
+    "Left every label to the pair",
+    "Didn’t label the diagram for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "14.3",
+   "kind": "im-misconception",
+   "see": "A pair writes “82.26 ÷ 10 = 8.226 meters.”",
+   "means": "The subtraction is right. Ten hurdles make only 9 gaps, so they divided by the hurdles, not the gaps.",
+   "say": "Count the spaces on your diagram. How many between 3 hurdles?",
+   "dont": "Tell them to divide by 9.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may not realize that there are only 9 spaces—not 10 spaces— between 10 hurdles, leading them to miscalculate the distance between hurdles.",
+   "rehearse": true,
+   "criteria": [
+    "Sent them to count the spaces on their own diagram",
+    "Used a smaller case, like 2 or 3 hurdles",
+    "Didn’t give them the number to divide by"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "14.3",
+   "kind": "language",
+   "routine": "MLR6: Three Reads",
+   "see": "A student runs a finger along the diagram: “You take the ends off and share it.”",
+   "means": "The method is right: subtract the two end distances, then divide by the gaps. The words for each step aren’t there yet.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me. What did you take away? Then what?",
+     "move": "They point to the two end distances, then the gaps, and say or write each step with the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "Mark the two end distances with an X and number the gaps on the diagram."
+    },
+    "developing": {
+     "say": "What did you subtract? What did you divide by, and why?",
+     "move": "With “First I subtract ___ from ___ to find ___,” they tell a partner the first step, then the second. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "Explain both steps. Why divide by that number?",
+     "move": "They explain both steps in their own words, hear a partner’s version, and make theirs clearer once. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: both steps and why",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "14.3",
+   "kind": "im-misconception",
+   "see": "A pair’s division won’t stop: “82.36 ÷ 9 = 9.1511…”",
+   "means": "IM chose numbers that divide evenly. A decimal that won’t end points back to a slip; here the subtraction, which gives 82.26.",
+   "say": "These numbers come out even. Check each step again.",
+   "dont": "Tell them to round it.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If students end up with a non-terminating decimal for their answer, ask them to revisit each step and see where an error might have occurred."
+  },
+  {
+   "id": "m8",
+   "activityId": "14.3",
+   "kind": "student-thinking",
+   "see": "For the strides, a student writes “9.14 ÷ 3 is about 3.05 meters.”",
+   "means": "They left out the jump. The runner leaves the ground 2.2 m before a hurdle and lands 1 m after, so the strides cover 5.94 m.",
+   "say": "Where does the runner take off? Where do they land?",
+   "dont": "Subtract the 2.2 and the 1 for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m9",
+   "activityId": "14.3",
+   "kind": "which-work-first",
+   "see": "On desks: lines with ten marks, some labeled and some not, and a few with the gaps numbered.",
+   "means": "IM starts the discussion with diagrams, then the gaps, the 82.26 m and the division. The diagram is what makes the division make sense.",
+   "say": "Start us off. What does your diagram show?",
+   "dont": "Start with the answer, 9.14, instead of a diagram.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Select one or more previously identified students to share their diagrams for the first question."
+  },
+  {
+   "id": "m10",
+   "activityId": "14.3",
+   "kind": "student-thinking",
+   "see": "A student says, “Each stride is exactly 1.98 meters.”",
+   "means": "The calculation is right. IM asks whether a runner controls strides to the centimeter; about 2 meters is the better answer.",
+   "say": "Would a runner really step to the centimeter?",
+   "dont": "Accept 1.98 without asking if it’s sensible.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Most likely not, because the runner is not going to control their strides and jumps to the nearest centimeter."
+  },
+  {
+   "id": "m13",
+   "activityId": "14.4",
+   "kind": "student-thinking",
+   "see": "A student says, “Each half is a square. Look at it.”",
+   "means": "IM says it does look like one. Only the numbers settle it: each half is 11.885 m long and 10.97 m wide.",
+   "say": "What do you look for to decide if you think a shape is a square?",
+   "dont": "Tell them it isn’t a square.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "Visually, it appears as if each half of the tennis court (divided by the net) is a square."
+  },
+  {
+   "id": "m14",
+   "activityId": "14.4",
+   "kind": "student-thinking",
+   "see": "A pair writes “2.377 + 1.097 = 3.474 square meters.”",
+   "means": "The four strips are right. The four small corner squares, 0.05 m by 0.05 m, are missing: 0.01 square meters more.",
+   "say": "Sketch one corner. Is every bit of new paint counted?",
+   "dont": "Add the 0.01 for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "14.1",
+   "type": "error",
+   "says": "“50” for 76.2 ÷ 15.",
+   "why": "A big number divided looks like a big answer.",
+   "shows": "They know the quotient is less than 76.2. Checking 15 × 50 is the next step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.1",
+   "type": "build",
+   "says": "“76.2 is close to 75, and 15 × 5 = 75, so 5.”",
+   "why": "They used a nearby product to size the quotient.",
+   "shows": "Estimating a quotient from the numbers in the expression.",
+   "from": "im",
+   "evidence": "encourage them to think about their answer in relation to the numbers in the expressions."
+  },
+  {
+   "activityId": "14.2",
+   "type": "almost",
+   "says": "“0.945 ÷ 3.5 = 2.7 miles per hour.”",
+   "why": "The division is right; the decimal point slipped when they made the divisor whole.",
+   "shows": "They can divide decimals. Checking the size of the answer is the last step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.2",
+   "type": "build",
+   "says": "“0.945 ÷ 3.5 is the same as 9.45 ÷ 35.”",
+   "why": "They multiplied both numbers by 10.",
+   "shows": "The method from the last lessons, used on a real problem.",
+   "from": "im",
+   "evidence": "multiplying both the divisor and the dividend by an appropriate power of 10"
+  },
+  {
+   "activityId": "14.3",
+   "type": "error",
+   "says": "“82.26 ÷ 10 = 8.226 meters.”",
+   "why": "Ten hurdles sound like ten spaces.",
+   "shows": "They found the distance between the first and last hurdles. Counting gaps is the new step.",
+   "from": "im",
+   "evidence": "Students may not realize that there are only 9 spaces—not 10 spaces— between 10 hurdles"
+  },
+  {
+   "activityId": "14.3",
+   "type": "almost",
+   "says": "“82.36 ÷ 9 = 9.1511…”",
+   "why": "A slip in the subtraction gives a number that doesn’t divide evenly.",
+   "shows": "The right method. Rechecking each step finds the slip.",
+   "from": "im",
+   "evidence": "A calculation error in dividing may lead to a quotient with a non-terminating decimal."
+  },
+  {
+   "activityId": "14.3",
+   "type": "build",
+   "says": "A line from start to finish with 10 marks, 13.72 m and 14.02 m at the ends, and 110 m across.",
+   "why": "They put every given measurement on the drawing.",
+   "shows": "A diagram that shows what is left between the first and last hurdles.",
+   "from": "im",
+   "evidence": "Draw a diagram that shows the hurdles on the race track. Label all known measurements."
+  },
+  {
+   "activityId": "14.3",
+   "type": "build",
+   "says": "“110 − 13.72 − 14.02 = 82.26, and 82.26 ÷ 9 = 9.14 meters.”",
+   "why": "They subtracted the ends, then shared what was left among 9 gaps.",
+   "shows": "Choosing the operations from the situation, the lesson’s goal.",
+   "from": "im",
+   "evidence": "the ten equally spaced hurdles divide the track into 9 equal parts between the first and last hurdles."
+  },
+  {
+   "activityId": "14.3",
+   "type": "error",
+   "says": "“9.14 ÷ 3 is about 3.05 meters a stride.”",
+   "why": "They left out the 2.2 m before and 1 m after each hurdle.",
+   "shows": "They know 3 strides share a gap. Reading the jump into the diagram is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.3",
+   "type": "stretch",
+   "says": "“1.98 meters, so really about 2. Nobody steps to the centimeter.”",
+   "why": "They asked whether an exact answer fits the situation.",
+   "shows": "Choosing when an estimate is the right answer, IM’s second goal.",
+   "from": "im",
+   "evidence": "About 2 meters would be a more appropriate answer."
+  },
+  {
+   "activityId": "14.3",
+   "type": "language",
+   "says": "“You take the ends off and share it.”",
+   "why": "The method is ahead of the words.",
+   "shows": "They know both steps: subtract, then divide.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.4",
+   "type": "error",
+   "says": "“Each half is a square. It looks like one.”",
+   "why": "By eye, each half is close to square.",
+   "shows": "They know a square has equal sides. Checking with the measurements is next.",
+   "from": "im",
+   "evidence": "Visually, it appears as if each half of the tennis court (divided by the net) is a square."
+  },
+  {
+   "activityId": "14.4",
+   "type": "build",
+   "says": "“23.77 ÷ 2 = 11.885, but the court is 10.97 wide, so no.”",
+   "why": "They halved the length and compared it with the width.",
+   "shows": "Using a calculation to test what a picture seems to show.",
+   "from": "im",
+   "evidence": "Since the tennis court is only 10.97 meters wide, it is not a square."
+  },
+  {
+   "activityId": "14.4",
+   "type": "almost",
+   "says": "“2.377 + 1.097 = 3.474 square meters.”",
+   "why": "They added the four strips and missed the four corners.",
+   "shows": "Area of thin strips with decimals. The corner squares finish it.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Pairs read about a 110-meter hurdle race with 10 equally spaced hurdles. The first is 13.72 m from the start line, the last 14.02 m from the finish. They draw and label a diagram, then find the spacing.",
+  "question": "What will most pairs’ hurdle diagrams look like?",
+  "countQuestion": "How many pairs’ hurdle diagrams will show 9 gaps between the 10 hurdles?",
+  "countUnit": "pairs will show 9 gaps.",
+  "tell": "If few do, the diagram was drawn but not read: pairs divide by 10. That is the fifth moment you’ll rehearse.",
+  "activityIds": [
+   "14.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR6: Three Reads",
+  "phase": "launch",
+  "produceToday": [
+   "subtract",
+   "divide",
+   "equally spaced",
+   "gaps",
+   "distance"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "On the second read, they point to each quantity in the problem and say or write it. They can work it out first in any language they share with a partner.",
+    "frame": "I subtract ___ and ___. Then I divide by ___.",
+    "does": "They can point to the numbers and say them, like 110 meters and 10 hurdles.",
+    "reaching": "Naming the two steps, subtract then divide, with the numbers for each.",
+    "stretch": "The diagram shows ___ gaps, not ___, so I divide by ___."
+   },
+   "developing": {
+    "entry": "On the second and third reads, they tell a partner one quantity and one step they might take. They can work it out first in any language they share with a partner.",
+    "frame": "First I subtract ___ from ___ to find ___.",
+    "does": "They can tell a partner, in short phrases, what they did first.",
+    "reaching": "Saying both steps with the frames, and why they divide by the gaps.",
+    "stretch": "Since the ___ are equally spaced, each gap is ___ divided by ___."
+   },
+   "expanding": {
+    "entry": "On the third read, they propose a plan aloud: what to subtract, what to divide by, and why. They can work it out first in any language they share with a partner.",
+    "frame": "I found ___ by subtracting ___, then divided by ___ because ___.",
+    "does": "They can explain their whole method in their own words.",
+    "reaching": "Explaining why the number of gaps, not hurdles, is the divisor.",
+    "stretch": "In general, equally spaced objects make one fewer gap than objects, which means I divide by ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "14.2",
+   "note": "Optional practice with no new math. Cut it first, and give its 15 minutes to 14.3."
+  },
+  {
+   "activityId": "14.4",
+   "note": "Optional, a second sports problem. Cut it next; keep the lesson synthesis and the cool-down."
+  },
+  {
+   "activityId": "14.1",
+   "note": "Keep it short: one quick share per expression, then move on."
+  },
+  {
+   "activityId": "14.3",
+   "note": "Never cut the diagram or the gap count. If short, discuss question 3 briefly, but still ask if 1.98 meters is sensible."
+  }
+ ],
+ "neverCut": [
+  "Three Reads before pairs draw",
+  "The labeled hurdle diagram before any calculation",
+  "Counting the gaps: 9, not 10",
+  "Asking whether 1.98 meters is a sensible answer"
+ ],
+ "inClass": {
+  "launch": "“Draw it first. Label every measurement you know.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m2",
+   "m4",
+   "m5"
+  ],
+  "sequence": [
+   "A pair whose diagram labels every given measurement",
+   "A pair who numbered the gaps and found 9",
+   "A pair who found 82.26 meters, then divided by 9"
+  ]
+ },
+ "beforeClass": [
+  "Find a photo or short video of a hurdle race to show (IM). Geometry toolkits out for drawing (IM).",
+  "For Three Reads: display the four sentences about the race with the questions covered.",
+  "Know the answers: 82.26 m between first and last hurdles, 9.14 m apart, 5.94 m of strides, 1.98 m, about 2 m a stride."
+ ]
+}

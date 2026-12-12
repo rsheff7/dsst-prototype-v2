@@ -1,0 +1,183 @@
+{
+  "code": "6.5.14",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4): frame 1 “First I subtract ___ from ___ to find ___.” and frame 2 “Then I divide ___ by ___ because there are ___ equal gaps.” The 14.3 and cool-down strong sentences use both; 14.4 uses frame 1.",
+    "No strong sentence for 14.1 (warm-up) or 14.2 (division only, no subtraction step, no gaps): neither fits the day’s frames without forcing them, so both take the fallback path and show IM’s own answers (as the v1.3.0 content review, section D, asked for warm-ups).",
+    "Math checked by hand: cool-down 80 − 12 − 15.5 = 52.5, 52.5 ÷ 7 = 7.5; 14.1 15 × 5 = 75, 15 × 50 = 750, 76.2 ÷ 15 = 5.08, 56.34 ÷ 48 = 1.17375, 124.3 ÷ 20 = 6.215; 14.2 5.75 ÷ 20 = 0.2875, 5.75 ÷ 0.05 = 115, 0.945 ÷ 3.5 = 0.27, 4.86 ÷ 0.27 = 18, 2.7 × 3.5 = 9.45; 14.3 110 − 13.72 − 14.02 = 82.26, 82.26 ÷ 9 = 9.14, 82.26 ÷ 10 = 8.226, 9.14 − 1 − 2.2 = 5.94, 5.94 ÷ 3 = 1.98; 14.4 23.77 ÷ 2 = 11.885, 11.885 − 6.4 = 5.485, 6.4 − 5.485 = 0.915, 2.377 + 1.097 + 0.01 = 3.484.",
+    "Pairs: the plan’s misconception and back-pocket lists line up one to one for every activity, so they are written out here in the same order.",
+    "14.3 is the crux: its reads come from the plan’s Three Reads, so none are authored for it."
+  ],
+  "clo": {
+    "content": "Students will draw labeled diagrams of sports measurements and add, subtract, multiply and divide decimals to find distances and areas.",
+    "language": "Students will explain in writing and out loud what they subtracted and divided and why, using “subtract,” “divide,” “equally spaced” and “gaps.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "About 50 meters shared among 7 gaps is about 7 meters. First I subtract 12 and 15.5 from 80 to find 52.5 meters between the first and last hurdles. Then I divide 52.5 by 7 because there are 7 equal gaps. The hurdles are 7.5 meters apart.",
+    "mathChecked": true
+  },
+  "activities": {
+    "14.1": {
+      "stamp": "Estimate a quotient from the size of the numbers: 76.2 ÷ 15 is about 5, because 15 × 5 = 75.",
+      "pairs": [
+        {
+          "error": "Working each quotient out exactly instead of choosing by size (IM).",
+          "bpq": "Which choice is closest? Is the real answer more or less?"
+        },
+        {
+          "error": "Choosing 50 for 76.2 ÷ 15 because a big number is being divided.",
+          "bpq": "What is 15 times 50? Is that close to 76.2?"
+        }
+      ],
+      "reads": {
+        "r1": "Three division expressions, each with three choices. We pick the closest estimate without working it out exactly.",
+        "r2": "76.2 ÷ 15 (0.5, 5, 50); 56.34 ÷ 48 (1, 10, 100); 124.3 ÷ 20 (6, 60, 600).",
+        "r3": "Find a nearby product, like 15 × 5 = 75, and say if the real answer is a bit more or less."
+      },
+      "monitor": {
+        "directionsCfs": "Choose the closest estimate and say why, using a nearby product. Is the real answer greater or less?",
+        "grouping": "On their own: one expression at a time, 1 minute of quiet think time each, then a signal and a brief discussion (IM).",
+        "strategies": "Who estimates from the numbers and who divides exactly (IM). Who can say whether the real answer is greater or less than the estimate."
+      },
+      "synthesis": {
+        "prompts": [
+          "Who can restate ___’s reasoning in a different way?",
+          "Is the real answer greater than or less than your estimate? How do you know?",
+          "Did anyone solve the problem in a different way?"
+        ],
+        "stamps": [
+          "A nearby product sizes a quotient: 15 × 5 = 75, so 76.2 ÷ 15 is a bit more than 5."
+        ]
+      },
+      "responses": [
+        "Ask: “Which choice is closest? Is the real answer more or less?” If they stall: “Could 15 groups of 50 fit in 76.2?” Let the student choose by size.",
+        "Ask: “What is 15 times 50? Is that close to 76.2?” Let the student see 750 is far too big and choose again."
+      ]
+    },
+    "14.2": {
+      "stamp": "Division answers real questions: how long each piece is, how many pieces fit, and how fast something goes.",
+      "pairs": [
+        {
+          "error": "Placing the decimal point wrong: 0.945 ÷ 3.5 = 2.7 miles per hour.",
+          "bpq": "Less than a mile in 3.5 hours. Can it be 2.7?"
+        },
+        {
+          "error": "Finding 115 but not saying what it counts.",
+          "bpq": "Is 115 a number of pieces or a length?"
+        }
+      ],
+      "reads": {
+        "r1": "Problem A: a rope is cut into pieces. Problem B: a tortoise moves at a constant speed.",
+        "r2": "A: 5.75 meters of rope, 20 equal pieces, or 0.05-meter pieces. B: 0.945 miles in 3.5 hours, then 4.86 miles.",
+        "r3": "Divide. Decide what each answer counts: a length, a number of pieces, miles per hour, or hours."
+      },
+      "monitor": {
+        "directionsCfs": "Show each division and say what the answer counts. Is it “how many groups” or “how many in each group”?",
+        "grouping": "Groups of 3–5, each assigned Problem A or B: 5–7 minutes to work and make a display, then a walk-around and presentations (IM).",
+        "strategies": "Listen for “how many in each group”, “how many groups” and “multiply by the same factor” (IM). Note who checks the size of each answer."
+      },
+      "synthesis": {
+        "prompts": [
+          "Does the problem use the ‘how many groups’ or ‘how many in each group’ interpretation of division? How do you know?",
+          "If you know the rate per one hour, how can you determine the time it will take to travel any given distance?",
+          "What methods did students use for calculating quotients of decimals?"
+        ],
+        "stamps": [
+          "5.75 ÷ 0.05 = 115 counts groups: 115 pieces. 5.75 ÷ 20 = 0.2875 is the length of each piece.",
+          "The tortoise goes 0.945 ÷ 3.5 = 0.27 miles per hour, so 4.86 miles takes 4.86 ÷ 0.27 = 18 hours."
+        ]
+      },
+      "responses": [
+        "Ask: “Less than a mile in 3.5 hours. Can it be 2.7?” If they stall: “How far would it go in 3.5 hours at 2.7 miles per hour?” Let the student fix the decimal point.",
+        "Ask: “Is 115 a number of pieces or a length?” Let the student say it is 115 pieces, each 0.05 meter."
+      ]
+    },
+    "14.3": {
+      "stamp": "Draw and label it first. Subtract the ends, then divide by the gaps: 10 hurdles make 9 gaps, so they are 82.26 ÷ 9 = 9.14 meters apart.",
+      "strongSentence": "First I subtract 13.72 and 14.02 from 110 to find 82.26 meters between the first and last hurdles. Then I divide 82.26 by 9 because there are 9 equal gaps. The hurdles are 9.14 meters apart.",
+      "mathChecked": true,
+      "pairs": [
+        {
+          "error": "Dividing by 10 instead of 9: 82.26 ÷ 10 = 8.226 meters (IM).",
+          "bpq": "Count the spaces on your diagram. How many between 3 hurdles?"
+        },
+        {
+          "error": "A slip in the subtraction that gives a quotient that won’t end, like 82.36 ÷ 9 (IM).",
+          "bpq": "These numbers come out even. Check each step again."
+        },
+        {
+          "error": "A diagram with the hurdles but no measurements.",
+          "bpq": "Where does 13.72 go on your diagram?"
+        },
+        {
+          "error": "Dividing the whole gap by 3 for the strides: 9.14 ÷ 3, about 3.05 meters.",
+          "bpq": "Where does the runner take off? Where do they land?"
+        }
+      ],
+      "monitor": {
+        "directionsCfs": "Draw and label it first. Then say what you subtract and why, and what you divide by and why: “First I subtract ___ from ___ to find ___.”",
+        "grouping": "Pairs (IM): about 5–6 minutes to draw and discuss the diagram, 5–6 minutes for the other two questions, then a whole-class discussion.",
+        "strategies": "In the first 2–3 minutes, check pairs have 82.26 meters and see 9 spaces between 10 hurdles (IM). Find labeled diagrams to share first (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "How many ‘gaps’ are there between the hurdles?",
+          "What is the distance from the first hurdle to the last hurdle?",
+          "What arithmetic operation is applied to the two numbers, 9 and 82.26? Why?",
+          "How far does the runner go in three strides? How do you know?"
+        ],
+        "stamps": [
+          "Subtract the ends, then divide by the gaps: 110 − 13.72 − 14.02 = 82.26, and 82.26 ÷ 9 = 9.14 meters.",
+          "1.98 meters is exact, but about 2 meters is the sensible answer for a stride."
+        ]
+      },
+      "responses": [
+        "Ask: “Count the spaces on your diagram. How many between 3 hurdles?” If they stall: “How many spaces are between 2 hurdles?” Let the student count 9 gaps and divide again.",
+        "Say: “These numbers come out even.” Ask the pair to check each step again. Let the student find the subtraction slip.",
+        "Ask: “Where does 13.72 go on your diagram?” If they stall: “Where is the start line on your drawing?” Let the pair label every measurement.",
+        "Ask: “Where does the runner take off? Where do they land?” Let the student take 2.2 and 1 off the gap before dividing by 3."
+      ]
+    },
+    "14.4": {
+      "stamp": "A picture can fool you: calculate. Half the court is 11.885 meters long and 10.97 meters wide, so it is not a square.",
+      "strongSentence": "Half the court is 23.77 ÷ 2 = 11.885 meters long. First I subtract 6.4 from 11.885 to find 5.485 meters from the service line to the baseline. So the service line is closer to the baseline.",
+      "mathChecked": true,
+      "pairs": [
+        {
+          "error": "Deciding each half is a square by looking (IM).",
+          "bpq": "What do you look for to decide if you think a shape is a square?"
+        },
+        {
+          "error": "Leaving out the four corner squares: 3.474 square meters.",
+          "bpq": "Sketch one corner. Is every bit of new paint counted?"
+        }
+      ],
+      "reads": {
+        "r1": "A tennis court is a rectangle split in half by a net. A painter paints lines in the wrong place.",
+        "r2": "23.77 m long; 1.37 m, 8.23 m and 1.37 m across; the service line 6.4 m from the net; lines 5 cm wide.",
+        "r3": "Halve the length and compare it with the width. Subtract to find the service line’s distance. Add up the new strips."
+      },
+      "monitor": {
+        "directionsCfs": "Answer each question with a calculation, not by looking. Say what you divided or subtracted, and why.",
+        "grouping": "Pairs (IM): 2 minutes of quiet time to read and think, 2 minutes with a partner, then 7–8 minutes to work.",
+        "strategies": "Who judges by eye and who calculates. Who counts all four strips and the four corners for the painter’s mistake."
+      },
+      "synthesis": {
+        "prompts": [
+          "What do you look for to decide if you think a shape is a square?",
+          "Can you tell by looking whether or not half of the full tennis court is a square?",
+          "Would you notice the painter’s mistake if you were playing on the mis-painted court?"
+        ],
+        "stamps": [
+          "Each half is 11.885 m by 10.97 m, not a square, and the service line is 5.485 m from the baseline.",
+          "The painter added 3.484 square meters: four strips and four small corners."
+        ]
+      },
+      "responses": [
+        "Ask: “What do you look for to decide if you think a shape is a square?” If they stall: “How long is half the court, and how wide?” Let the student compare 11.885 and 10.97.",
+        "Ask: “Sketch one corner. Is every bit of new paint counted?” Let the student find the four 0.05 m by 0.05 m corners."
+      ]
+    }
+  }
+}

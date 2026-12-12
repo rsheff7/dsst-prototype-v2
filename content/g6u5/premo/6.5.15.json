@@ -1,0 +1,391 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Lesson 15 is the unit’s Let’s Put It to Work project, and IM marks the whole lesson optional. It doesn’t fit the usual shape: no warm-up, no cool-down, no student summary, and both activities are “Optional” with no minutes. IM says the time estimates are “intentionally left blank” and the lesson “could take one or more class meetings.” Premo plans it as two days, following IM’s Part 1 (15.1) and Part 2 (15.2), as 6.3.17 was. Robert should confirm the two days.",
+  "Crux is 15.2. Both activities are application tasks. 15.2 carries goals 1 and 2: it is where students calculate surface areas with decimals and where IM’s discussion asks how accurate the measurements were and how that changes the way a result is recorded. It is also where the predictions from 15.1 are tested, and its English-learner support (MLR 8) sits in that discussion. 15.1 (measure, predict, fold) is a fair alternative; it has MLR 2, but no calculation of surface area.",
+  "Testable object: the box predictions. In 15.1, before folding, each group writes how Box 3’s surface area and the heights will compare with Box 1’s. 15.2 tests them with quotients, and IM’s frame asks whether “my measurements matched/did not match my predictions.” A group that predicts 2 times for surface area is not corrected on Day 1: that prediction is what 15.2 revises.",
+  "The CLO is built on goal 2 (sources of measurement error and an appropriate level of precision, orally). IM gives no cool-down, so no cool-down decides between goals. Goal 2 is the one with “orally,” and six of IM’s eight 15.2 discussion questions are about it. Goal 1 (surface area) is the crux’s math; goal 3 (measure and compare) is 15.1’s.",
+  "IM’s English-learner support for 15.2 is MLR8: Discussion Supports, before the whole-class discussion (phase synthesis), with IM’s frame “My measurements matched/did not match my predictions because __.” The run-routine (m4) follows it; the breakdown (m5) is a bare “It matched.”",
+  "IM’s moments: m1 (15.1 ruler, IM’s misconception), m2 (15.1 “2 times” prediction, from IM’s 15.2 synthesis), m3 (15.1 calculator digits, IM’s narrative), m4 and m5 (MLR 8, IM’s support), m6 (15.2 units, IM’s misconception), m9 (15.2 hundredths, IM’s synthesis). Premo’s: m7 (the language moment, using IM’s own over-precise 2.007) and m8 (six faces on an open-top box).",
+  "Numbers are IM’s sample for 6-, 8- and 12-inch paper. A class’s own measurements will differ; that is the point of the lesson.",
+  "Math checked: 6 inches is 15.24 cm, 8 inches 20.32 cm, 12 inches 30.48 cm, so IM’s 15.2, 20.3 and 30.5 cm. 20.3 ÷ 15.2 ≈ 1.336 (calculator 1.3355263); 30.5 ÷ 15.2 ≈ 2.007, IM’s 2.007. Open-top box, square base: Box 1 5.4 × 5.4 + 4 × 5.4 × 2.7 = 29.16 + 58.32 = 87.48 ≈ 87.5; Box 2 51.84 + 103.68 = 155.52 ≈ 156; Box 3 116.64 + 233.28 = 349.92 ≈ 350. Six faces for Box 1 would be 2 × 29.16 + 58.32 = 116.64. Quotients: 7.2 ÷ 5.4 ≈ 1.33; 3.6 ÷ 2.7 ≈ 1.33; 156 ÷ 87.5 ≈ 1.78; 10.8 ÷ 5.4 = 2; 5.4 ÷ 2.7 = 2; 350 ÷ 87.5 = 4. Box 4: 4 × 4 = 16.",
+  "Possible errors in IM’s text, kept as written: the 15.2 sample table prints Box 2’s paper as 20.8 cm, but 15.1’s sample gives 20.3 cm for the same 8-inch paper, and the table’s own quotient 1.34 fits 20.3 (20.8 ÷ 15.2 ≈ 1.37). Its note says “three significant digits in each case,” but the table has 1.3, 2, 2 and 4. IM’s 15.2 synthesis asks students to report “their measurements for the volume of the box”; the task measures length, height and surface area, not volume. Nothing here repeats 20.8 or “volume.”",
+  "Student responses were transcribed from the Teacher Guide page images by a model, not checked by a person.",
+  "The IM layer was built with a copy of u3-extract.mjs whose activity heading allows no minutes: IM prints “## 15.1: Folding Paper Boxes” with no “(N minutes),” and the script as written drops both activities. Its minutes are null."
+ ],
+ "crux": "15.2",
+ "cruxWhy": "15.2 is where students calculate surface areas with decimals and test their predictions. IM’s discussion asks how accurate the measurements were and how that changes the way a result is recorded. Its MLR 8 support sits there.",
+ "object": {
+  "name": "the box predictions",
+  "what": "Before folding, each group writes how Box 3’s surface area, and the heights of Boxes 2 and 3, will compare with Box 1’s. 15.2 tests them with quotients."
+ },
+ "goal": "Students use decimal operations to find the surface areas of paper boxes and compare them. They say out loud where measurement error comes from, and justify how precisely to report a result.",
+ "rigorCheck": "Does every group still write its box predictions before folding, and does every student say how precisely to report a quotient, and why?",
+ "watchFor": {
+  "15.1": "“Paper for Box 1: 16.2 cm.” The paper starts at the 1 cm mark, not 0.",
+  "15.2": "“2.007 isn’t 2, so our prediction was wrong.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "15.1",
+   "kind": "im-misconception",
+   "see": "A student lines the 6-inch paper up with the 1 cm mark and writes “Paper for Box 1: 16.2 cm.”",
+   "means": "They read the ruler to the tenth of a centimeter, which is the hard part. The paper started at 1, not 0, so every length is 1 cm too long.",
+   "say": "Where is 0 on your ruler? Where did your paper start?",
+   "dont": "Take away 1 for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Check that students are obtaining accurate measurements to the nearest tenth of a centimeter. Are they placing the ruler at the edge of a side? Are they starting at zero?",
+   "rehearse": true,
+   "criteria": [
+    "Kept their reading to the tenth as right",
+    "Sent them to the 0 mark on the ruler",
+    "Didn’t fix the number for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "15.1",
+   "kind": "student-thinking",
+   "see": "A group writes: “The surface area of Box 3 will be 2 times as large as that of Box 1. The paper is 2 times as long.”",
+   "means": "They used the paper quotient to predict, which is the right idea. Area multiplies two lengths, so it grows 4 times. 15.2 tests this prediction, so it stays.",
+   "say": "Write that down. What will you measure tomorrow to test it?",
+   "dont": "Tell them it will be 4 times.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may also say 2 times, because the height, length, and width are about 2 times as long as those of Box 1.",
+   "rehearse": true,
+   "criteria": [
+    "Credited using the paper quotient to predict",
+    "Asked how they will test it, not whether it’s right",
+    "Didn’t give them 4 times"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "15.1",
+   "kind": "student-thinking",
+   "see": "A student copies the calculator: “The paper for Box 2 is 1.3355263 times the paper for Box 1.”",
+   "means": "They divided the right way. The ruler gave only three digits, so the extra digits claim more than they measured.",
+   "say": "How many digits did your ruler give you? Which of these do you trust?",
+   "dont": "Round it to 1.34 for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If students report the quotient as a decimal, three digits (ones, tenths, hundredths) is appropriate because the measurements in the first problem have 3 digits."
+  },
+  {
+   "id": "m4",
+   "activityId": "15.2",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Groups have their quotients. IM’s frame is on the board. The whole-class discussion comes next.",
+   "say": "Before we share: tell your group if your predictions matched, and why.",
+   "runSheet": [
+    {
+     "step": "Post IM’s frame: “My measurements matched/did not match my predictions because __.”"
+    },
+    {
+     "step": "Groups take turns: each student says one prediction and its quotient with the frame."
+    },
+    {
+     "step": "Group members press with IM’s questions: “Why did you make that prediction?” “What evidence do you have to support your reasoning?”"
+    },
+    {
+     "step": "Listen for reasons. Note one group that predicted 2 times and one that predicted 4 times for the discussion."
+    }
+   ],
+   "means": "Discussion Supports (MLR 8) gives every student a frame and time to rehearse before the class discussion. IM says group members press for details, so explanations improve before they are shared.",
+   "dont": "Skip the group talk and go straight to the class discussion.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Before the whole-class discussion, give students time to converse with their group about their predictions for how the heights and surface area of the boxes compare to one another.",
+   "rehearse": true,
+   "criteria": [
+    "Posted the frame before groups talked",
+    "Had group members press with IM’s questions",
+    "Noted groups with different predictions to share"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "15.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "A group’s turn: “It matched.” “Yeah, ours too.” They move on with no “because.”",
+   "means": "Discussion Supports (MLR 8) has slipped: the frame’s “because” is the part that matters, and nobody pressed for it.",
+   "say": "Matched how closely? Finish the sentence: because…",
+   "dont": "Give the reason for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Invite group members to press for details in their peers’ explanations and challenging ideas",
+   "rehearse": true,
+   "criteria": [
+    "Stopped the group when the reason was missing",
+    "Asked for the “because,” with the frame",
+    "Didn’t supply the reason yourself"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "15.2",
+   "kind": "im-misconception",
+   "see": "A student fills in the first table and says: “Box 1’s surface area is 87.5 centimeters.”",
+   "means": "Their area is right: the bottom plus four sides. The unit isn’t: area is in square centimeters.",
+   "say": "Centimeters or square centimeters? How do you know?",
+   "dont": "Write “sq cm” in their table for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may neglect to attend to units of measurement when calculating area. Encourage them to attend to the units being used.",
+   "rehearse": true,
+   "criteria": [
+    "Kept their surface area as right",
+    "Asked which unit fits an area",
+    "Didn’t write the unit for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "15.2",
+   "kind": "student-thinking",
+   "see": "A student writes Box 1’s surface area as 116.64 square centimeters: two squares and four sides.",
+   "means": "They know surface area adds the faces. The box is open-top, so it has one square, not two.",
+   "say": "Look inside your box. How many faces does it have?",
+   "dont": "Take off a square for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m7",
+   "activityId": "15.2",
+   "kind": "language",
+   "see": "In group talk, a student says: “Box 3’s paper is 2.007 times Box 1’s, not 2. So our prediction was wrong.”",
+   "means": "They divided well and compared with the prediction. They haven’t yet weighed 2.007 against measurement error, so a close match reads as wrong.",
+   "byBand": {
+    "emerging": {
+     "say": "Is 2.007 close to 2? Show me why they differ.",
+     "move": "They point to the edge between two millimeter marks, then say one line with their level’s supports. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point to the quotient, then to the millimeter marks where the paper’s edge fell."
+    },
+    "developing": {
+     "say": "Is 2.007 close to 2? What made them differ?",
+     "move": "They name one source of measurement error, then say the quotient with their level’s supports. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "Is 2.007 close to 2? How would you report it, and why?",
+     "move": "They name the error and choose how many digits to report: about 2, not 2.007. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Tell them 2.007 rounds to 2.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question, whether it’s close",
+    "Gave their level’s way in: point, name, or report",
+    "Didn’t round it for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "15.2",
+   "kind": "student-thinking",
+   "see": "A table reads: “Box 1: 87.48 sq cm.”",
+   "means": "Their multiplying and adding are right. The measurements were good to a millimeter or two, so hundredths of a square centimeter are more precise than they can know.",
+   "say": "How accurate was your ruler? Which digits do you trust?",
+   "dont": "Cross out the 8 for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students might have done this, but it is overly precise and does not take into account the imprecision in measurements mentioned above."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "15.1",
+   "type": "error",
+   "says": "“Paper for Box 1: 16.2 cm.”",
+   "why": "The paper starts at the 1 cm mark, not 0.",
+   "shows": "They can read a ruler to the tenth of a centimeter.",
+   "from": "im",
+   "evidence": "Are they starting at zero?"
+  },
+  {
+   "activityId": "15.1",
+   "type": "build",
+   "says": "“20.3 ÷ 15.2 is about 1.3. In inches, 8 ÷ 6 is four thirds.”",
+   "why": "They compare by dividing, in centimeters or in inches.",
+   "shows": "They know a quotient tells how many times as long.",
+   "from": "im",
+   "evidence": "Alternatively, using the inch measurements, the paper for Box 2 is"
+  },
+  {
+   "activityId": "15.1",
+   "type": "almost",
+   "says": "“Box 2’s paper is 1.3355263 times Box 1’s.”",
+   "why": "They copy every digit the calculator shows.",
+   "shows": "They divided correctly; precision is the next step.",
+   "from": "im",
+   "evidence": "three digits (ones, tenths, hundredths) is appropriate because the measurements in the first problem have 3 digits."
+  },
+  {
+   "activityId": "15.1",
+   "type": "error",
+   "says": "“The paper is 2 times as long, so the surface area will be 2 times as large.”",
+   "why": "They expect area to grow like length.",
+   "shows": "They use the paper quotient to predict.",
+   "from": "im",
+   "evidence": "Some students may also say 2 times, because the height, length, and width are about 2 times as long as those of Box 1."
+  },
+  {
+   "activityId": "15.1",
+   "type": "stretch",
+   "says": "“4 times. It takes 4 of the small sheets to make the big one.”",
+   "why": "They picture the area, not just the side.",
+   "shows": "They see why area grows faster than length.",
+   "from": "im",
+   "evidence": "4 times because it takes 4 of the smaller sheet of paper to make one of the larger ones."
+  },
+  {
+   "activityId": "15.2",
+   "type": "build",
+   "says": "“The bottom is 5.4 × 5.4. Each side is 5.4 × 2.7, and there are four.”",
+   "why": "They add the five faces of an open-top box.",
+   "shows": "They can multiply and add decimals for a real shape.",
+   "from": "premo"
+  },
+  {
+   "activityId": "15.2",
+   "type": "error",
+   "says": "“Box 1’s surface area is 87.5 centimeters.”",
+   "why": "The number is an area; the unit is a length.",
+   "shows": "They found the surface area correctly.",
+   "from": "im",
+   "evidence": "Students may neglect to attend to units of measurement when calculating area."
+  },
+  {
+   "activityId": "15.2",
+   "type": "error",
+   "says": "“Box 1: 116.64 square centimeters.”",
+   "why": "Six faces counted; the box has no top.",
+   "shows": "They know surface area adds the faces.",
+   "from": "premo"
+  },
+  {
+   "activityId": "15.2",
+   "type": "almost",
+   "says": "“87.48 square centimeters.”",
+   "why": "They keep every digit of the calculation.",
+   "shows": "Their decimal multiplying and adding are right.",
+   "from": "im",
+   "evidence": "Some students might have done this, but it is overly precise and does not take into account the imprecision in measurements mentioned above."
+  },
+  {
+   "activityId": "15.2",
+   "type": "language",
+   "says": "“2.007 isn’t 2, so our prediction was wrong.”",
+   "why": "A close match reads as wrong when measurement error isn’t named.",
+   "shows": "They compare a quotient with their prediction.",
+   "from": "premo"
+  },
+  {
+   "activityId": "15.2",
+   "type": "build",
+   "says": "“Every length doubles, and area multiplies two lengths, so Box 3 has 4 times the surface area.”",
+   "why": "They explain the quotient of 4, not just find it.",
+   "shows": "They link the boxes’ lengths to their areas.",
+   "from": "im",
+   "evidence": "Because area is found by taking a product of length measurements and all measurements (length, width, height) of Box 3 are twice the corresponding measurements of Box 1, Box 3 will have 4 times as much surface area as Box 1."
+  },
+  {
+   "activityId": "15.2",
+   "type": "stretch",
+   "says": "“Box 4 will be 4 times as long and tall, and 16 times the surface area.”",
+   "why": "They extend the pattern to a box they haven’t made.",
+   "shows": "They can predict from structure, not only measure.",
+   "from": "im",
+   "evidence": "the surface area of Box 4 to be 16 times as large."
+  }
+ ],
+ "predict": {
+  "context": "Groups have measured their papers: 6-, 8- and 12-inch squares, about 15.2, 20.3 and 30.5 cm. Before folding, each group predicts how Box 3’s surface area will compare with Box 1’s.",
+  "question": "What will most groups predict for Box 3’s surface area?",
+  "countQuestion": "How many groups will predict about 4 times as large?",
+  "countUnit": "groups will predict about 4 times.",
+  "tell": "If few do, most expect area to grow like length. Keep the prediction for 15.2 to test: the second moment you’ll rehearse.",
+  "activityIds": [
+   "15.1",
+   "15.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "quotient",
+   "measurement error",
+   "nearest tenth",
+   "surface area"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In group talk, they point to a quotient and to their prediction, then to where the ruler was hard to read. They say one line with the frame. They can work it out first in any language they share with a partner.",
+    "frame": "The quotient is about ___, not exactly ___, because ___.",
+    "does": "They can point to a quotient and the prediction it tests.",
+    "reaching": "Saying the quotient is close, and why it isn’t exact.",
+    "stretch": "I report ___ because we measured to the nearest ___."
+   },
+   "developing": {
+    "entry": "In group talk, they say a quotient and their prediction, and name one source of measurement error, such as lining up the ruler. They can work it out first in any language they share with a partner.",
+    "frame": "The quotient is about ___, not exactly ___, because of measurement error: ___.",
+    "does": "They can say a quotient and name one source of error.",
+    "reaching": "Choosing how many digits to report, and saying why.",
+    "stretch": "My measurements matched my prediction because ___, even though the quotient was ___."
+   },
+   "expanding": {
+    "entry": "In group talk, they explain whether their predictions matched, name the error, and say how precisely to report the result. They can work it out first in any language they share with a partner.",
+    "frame": "Although the quotient is ___, it is close to ___ because ___; therefore, I report ___.",
+    "does": "They can explain a match and name sources of error.",
+    "reaching": "Justifying a level of precision from how they measured.",
+    "stretch": "Reporting ___ would be too precise because ___, so ___ is more honest."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "15.1",
+   "note": "If short of time, keep the measuring and the box predictions. Fold with the video, or hand out your pre-made boxes. Never skip the predictions: 15.2 tests them."
+  },
+  {
+   "activityId": "15.2",
+   "note": "This lesson runs over two days. Day 2 is 15.2. If short of time, skip the Box 4 question. Never cut the group talk or the question about how to record a result."
+  }
+ ],
+ "neverCut": [
+  "Box predictions written before anyone folds",
+  "Measuring from 0, to the nearest tenth",
+  "Group talk with IM’s frame before the discussion",
+  "“How does this influence the way you record a result?”"
+ ],
+ "inClass": {
+  "launch": "“Today we measure our boxes and test yesterday’s predictions. First, we read the task three times.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m6",
+   "m5",
+   "m7"
+  ],
+  "sequence": [
+   "A group that predicted 2 times the surface area",
+   "A group that predicted 4 times",
+   "A student who reported a surface area to hundredths"
+  ]
+ },
+ "beforeClass": [
+  "This lesson runs over two days. Day 1: 15.1, measure, predict and fold. Day 2: 15.2, measure, calculate and compare.",
+  "Choose at least three sizes of square paper, as IM says: 6 inches and 12 inches, plus one more, such as 8 inches. Have extra squares for each group.",
+  "Fold the boxes yourself first, and pre-make sample boxes from 6-, 8- and 12-inch paper. Have the video or the blackline master, 1 copy for every 2 students.",
+  "Metric rulers or tape measures marked in millimeters, one per student.",
+  "For Day 2: post IM’s frame, “My measurements matched/did not match my predictions because __,” and keep each group’s Day 1 predictions."
+ ]
+}

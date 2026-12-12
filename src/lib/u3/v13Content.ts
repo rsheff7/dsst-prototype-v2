@@ -31,6 +31,10 @@ import v6_5_10 from '../../../content/g6u5/v13/6.5.10.json';
 import v6_5_11 from '../../../content/g6u5/v13/6.5.11.json';
 import v6_5_8 from '../../../content/g6u5/v13/6.5.8.json';
 import v6_5_9 from '../../../content/g6u5/v13/6.5.9.json';
+import v6_5_14 from '../../../content/g6u5/v13/6.5.14.json';
+import v6_5_12 from '../../../content/g6u5/v13/6.5.12.json';
+import v6_5_13 from '../../../content/g6u5/v13/6.5.13.json';
+import v6_5_15 from '../../../content/g6u5/v13/6.5.15.json';
 
 const V13: Record<string, V13Lesson> = {
   '6.3.1': v1 as unknown as V13Lesson,
@@ -61,6 +65,10 @@ const V13: Record<string, V13Lesson> = {
   '6.5.11': v6_5_11 as unknown as V13Lesson,
   '6.5.8': v6_5_8 as unknown as V13Lesson,
   '6.5.9': v6_5_9 as unknown as V13Lesson,
+  '6.5.14': v6_5_14 as unknown as V13Lesson,
+  '6.5.12': v6_5_12 as unknown as V13Lesson,
+  '6.5.13': v6_5_13 as unknown as V13Lesson,
+  '6.5.15': v6_5_15 as unknown as V13Lesson,
 };
 
 export const getV13 = (code: string): V13Lesson | null => V13[code] ?? null;

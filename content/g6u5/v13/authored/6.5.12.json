@@ -1,0 +1,139 @@
+{
+  "code": "6.5.12",
+  "notes": [
+    "Draft, authored 2026-12-12 by Claude, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4): frame 1 “I divided ___ into ___ equal groups, so each group gets ___.” and frame 2 “There was a remainder of ___, so I unbundled it into ___.” Every strong sentence uses frame 1; the crux and cool-down ones use both.",
+    "Math checked by hand: 12.1 80 ÷ 4 = 20, 12 ÷ 4 = 3, 1.2 ÷ 4 = 0.3, 20 + 0.3 = 20.3; 12.2 53.8 ÷ 4 = 13.45 (2 tenths = 20 hundredths, 20 ÷ 4 = 5), 13.45 × 4 = 53.8, 538 ÷ 4 = 134.5, 134.5 × 4 = 538, 77.4 ÷ 5 = 15.48 (4 tenths = 40 hundredths, 40 ÷ 5 = 8); 12.3 72 ÷ 3 = 720 ÷ 30 = 7,200 ÷ 300 = 24, 720,000 ÷ 300,000 = 2.4, 250 ÷ 10 = 25, 250 ÷ 0.1 = 2,500, 2.5 ÷ 1 = 2.5, 2,500 ÷ 100 = 25, 2.5 ÷ 0.1 = 25; cool-down 43.5 ÷ 3 = 14.5 (1 ten left = 10 ones, 13 ones ÷ 3 = 4 r 1, 1 one = 10 tenths, 15 tenths ÷ 3 = 5), 100 ÷ 5 = 10 ÷ 0.5 = 1 ÷ 0.05 = 20.",
+    "Pairs: the plan’s misconception and back-pocket lists line up one to one for every activity, so they are written out here in the same order.",
+    "12.2 is the crux: its reads come from the plan’s Three Reads, so none are authored for it.",
+    "Doubt: the 12.3 strong sentence uses frame 1 with 250 ÷ 10 read as sharing 250 into 10 equal groups; the activity is about equivalent quotients, so a reviewer may prefer the fallback there."
+  ],
+  "clo": {
+    "content": "Students will divide a decimal by a whole number with base-ten diagrams and long division, and see that multiplying both numbers by 10 keeps the quotient.",
+    "language": "Students will explain out loud and with diagrams how they share each unit into equal groups and unbundle a remainder, using “equal groups,” “unbundle,” “remainder” and “quotient.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "I divided 43.5 into 3 equal groups, so each group gets 14.5. There was a remainder of 1 ten, so I unbundled it into 10 ones, then 1 one into 10 tenths. 100 ÷ 5, 10 ÷ 0.5 and 1 ÷ 0.05 all equal 20: each dividend and divisor is 10 times the next.",
+    "mathChecked": true
+  },
+  "activities": {
+    "12.1": {
+      "stamp": "Split a dividend by place value to divide it: 81.2 ÷ 4 is 80 ÷ 4 plus 1.2 ÷ 4, so 20 + 0.3 = 20.3.",
+      "strongSentence": "I divided 1.2 into 4 equal groups, so each group gets 0.3, because 12 tenths shared by 4 is 3 tenths. 81.2 is 80 + 1.2, so 81.2 ÷ 4 is 20 + 0.3 = 20.3.",
+      "mathChecked": true,
+      "pairs": [
+        {
+          "error": "Writing 3 for 1.2 ÷ 4: the tenths are lost.",
+          "bpq": "How many tenths is 1.2? Share those into 4."
+        },
+        {
+          "error": "Writing 20.03 for 81.2 ÷ 4: the 3 lands in the hundredths.",
+          "bpq": "Which problems above add up to 81.2?"
+        }
+      ],
+      "monitor": {
+        "directionsCfs": "Find each quotient in your head. Signal when you have an answer and a strategy (IM).",
+        "grouping": "On their own: 30 seconds of quiet think time per problem, then whole class (IM).",
+        "strategies": "Who splits 81.2 into 80 and 1.2 (IM), and who names 1.2 as 12 tenths. Who writes 3 or 20.03."
+      },
+      "synthesis": {
+        "prompts": [
+          "Who can restate ___’s reasoning in a different way?",
+          "How did 80 ÷ 4 and 1.2 ÷ 4 help with 81.2 ÷ 4?",
+          "Did anyone solve the problem in a different way?",
+          "Do you agree or disagree? Why?"
+        ],
+        "stamps": [
+          "1.2 is 12 tenths, so 1.2 ÷ 4 is 3 tenths: 0.3.",
+          "81.2 = 80 + 1.2, so 81.2 ÷ 4 = (80 ÷ 4) + (1.2 ÷ 4) = 20.3."
+        ]
+      },
+      "responses": [
+        "Ask: “How many tenths is 1.2? Share those into 4.” If they stall: “Can each of 4 shares be 3 when there’s only 1.2?” Let the student find 3 tenths.",
+        "Ask: “Which problems above add up to 81.2?” Then: “What is 1.2 ÷ 4?” Let the student see the 3 is 3 tenths: 20.3."
+      ]
+    },
+    "12.2": {
+      "stamp": "Divide a decimal by a whole number like two whole numbers: share each unit into equal groups, and unbundle any remainder into the next smaller unit. 53.8 ÷ 4 = 13.45.",
+      "strongSentence": "I divided 53.8 into 4 equal groups, so each group gets 13.45. There was a remainder of 2 tenths, so I unbundled it into 20 hundredths, 5 for each group. 13.45 × 4 = 53.8.",
+      "mathChecked": true,
+      "pairs": [
+        {
+          "error": "Stopping at the remainder: “13.4 r 2,” with the 2 tenths not unbundled (IM).",
+          "bpq": "Can those 2 tenths be unbundled, like Elena’s ten?"
+        },
+        {
+          "error": "Losing the decimal point in long division: 538 ÷ 4 = 134.5.",
+          "bpq": "Multiply your answer by 4. Do you get 53.8?"
+        },
+        {
+          "error": "Stopping 77.4 ÷ 5 at 15.4 with 4 tenths left.",
+          "bpq": "What can you unbundle the 4 tenths into?"
+        }
+      ],
+      "monitor": {
+        "directionsCfs": "Finish Elena’s four groups. Say what each group gets and what you unbundled: “There was a remainder of ___, so I unbundled it into ___.”",
+        "grouping": "On their own: 1–2 minutes to study Elena’s work, a short class discussion, then 8–9 minutes for the questions (IM).",
+        "strategies": "Who stops at 13.4 with 2 tenths left (IM), who unbundles into hundredths, and whose long division matches the four groups. Who checks by multiplying by 4."
+      },
+      "synthesis": {
+        "prompts": [
+          "Did anyone divide it the same way? Does anyone disagree?",
+          "How is 53.8 ÷ 4 similar to 62 ÷ 5 from a previous lesson?",
+          "How is 53.8 ÷ 4 different from 62 ÷ 5?",
+          "What did you do with the 2 tenths left over?"
+        ],
+        "stamps": [
+          "In both, there is a remainder at the last place, and we unbundle it into a new place value.",
+          "53.8 ÷ 4 goes one place further, to hundredths: 13.45. 62 ÷ 5 = 12.4 stops at tenths."
+        ]
+      },
+      "responses": [
+        "Say: “Your sharing is right so far.” Ask: “Can those 2 tenths be unbundled, like Elena’s ten?” Let the student draw 20 hundredths and share them.",
+        "Ask: “Multiply your answer by 4. Do you get 53.8?” Let the student see 134.5 × 4 is 538 and move the decimal point.",
+        "Ask: “What can you unbundle the 4 tenths into?” Let the student share 40 hundredths into 5 groups: 15.48."
+      ]
+    },
+    "12.3": {
+      "stamp": "Multiplying the dividend and the divisor by the same power of 10 doesn’t change the quotient: 72 ÷ 3, 720 ÷ 30 and 7,200 ÷ 300 are all 24.",
+      "strongSentence": "I divided 250 into 10 equal groups, so each group gets 25. 2,500 ÷ 100 and 2.5 ÷ 0.1 are also 25, because the dividend and divisor are multiplied by the same power of 10.",
+      "mathChecked": true,
+      "pairs": [
+        {
+          "error": "Counting zeros instead of factors: picking 720,000 ÷ 300,000.",
+          "bpq": "How many times bigger is each number than in 72,000 ÷ 3,000?"
+        },
+        {
+          "error": "Picking 250 ÷ 0.1, where only the divisor changed.",
+          "bpq": "Were the dividend and divisor both multiplied by the same number?"
+        },
+        {
+          "error": "Picking 2.5 ÷ 1 because the digits 2 and 5 are there.",
+          "bpq": "What is 2.5 ÷ 1? Is that 25?"
+        }
+      ],
+      "monitor": {
+        "directionsCfs": "Analyze the dividends, divisors and quotients, then answer the questions. Say how many times bigger each number is.",
+        "grouping": "On their own: 1–2 minutes to notice and wonder, 7–8 minutes of quiet work time, then whole class (IM).",
+        "strategies": "Who says “times as large” and who counts zeros. On the last question, who checks each expression and who uses powers of 10."
+      },
+      "synthesis": {
+        "prompts": [
+          "What happens to the value of the quotient when both the divisor and the dividend are multiplied by the same power of 10?",
+          "Why is \\(\\frac{25}{20} = \\frac{250}{200}\\)?",
+          "Which expressions have the same value as 250 ÷ 10? How do you know?"
+        ],
+        "stamps": [
+          "Multiplying both numbers by the same power of 10 keeps the quotient: 250 ÷ 10 = 2,500 ÷ 100 = 25.",
+          "Dividing both by 10 works too: 7.2 ÷ 0.3 = 72 ÷ 3 = 24."
+        ]
+      },
+      "responses": [
+        "Ask: “How many times bigger is each number than in 72,000 ÷ 3,000?” Let the student find the divisor grew 100 times, the dividend 10.",
+        "Ask: “Were the dividend and divisor both multiplied by the same number?” Let the student work out 250 ÷ 0.1 = 2,500.",
+        "Ask: “What is 2.5 ÷ 1? Is that 25?” Let the student see the value is 2.5, not 25."
+      ]
+    }
+  }
+}

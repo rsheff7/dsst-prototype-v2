@@ -1,0 +1,456 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 13.2, not 13.4. 13.2 is where the lesson’s new idea is first used: multiply the dividend and divisor by the same power of 10 so both are whole numbers. 13.1 sets it up with a decimal dividend; 13.3 is optional; 13.4 is practice (IM: “students practice calculating quotients of decimals by using any method they prefer”).",
+  "Testable object: the whole-number expression each student writes for 3 ÷ 0.12 in quiet time (300 ÷ 12). Question 2 (1.8 ÷ 0.004) and Diego’s claim (7.5 ÷ 1.25) test whether it came from multiplying both numbers by the same power of 10. IM doesn’t name it.",
+  "IM’s English-learner support for 13.2, Compare and Connect (MLR 7), starts after the 3 minutes of quiet time; the extractor files it at launch, so cruxLanguage.phase is launch. The run-routine (m7) and its breakdown (m8) follow IM’s support: displays, 2–3 partners, then connections as a class.",
+  "IM’s moments used: choosing 5.04 ÷ 70 or 504,000 ÷ 700 (13.1 synthesis), 300 ÷ 12 and 1,800 ÷ 4 if no student brings them up (13.2 launch), Sam’s 355 (13.4 English-learner support), 24.3 ÷ 170.1 (13.4 synthesis), digits out of line (13.4 misconception). Premo’s: 3 ÷ 0.12 = 0.25, 18 ÷ 4 = 4.5, “You just move the dot,” the 36 in Calculation A read as ones, and the language moment’s by-level moves.",
+  "13.3 synthesis (IM, web and print): “an equivalent fraction of 543/100, which then tells us that its value is 5.43.” Both calculations give 5.42 (542/100). Looks like a typo in IM. Not repeated here.",
+  "13.3 synthesis ends: “they will next look at quotients where both the divisor and the dividend are decimals.” 13.2 already did that, and 13.3’s own question 2 does too. Written around: nothing here repeats it.",
+  "13.1 narrative says “the numerator and denominator” for a division; the rest of the lesson says dividend and divisor. Not repeated here.",
+  "Cool-down print: the long division of 368 by 23 shows three extra rows (8, −8, 0) after 138 − 138. The quotient, 16, is right. Listed in the tg notes.",
+  "Math checked: 7 × 0.72 = 5.04; 5.04 ÷ 70 = 0.072; 504,000 ÷ 700 = 720; 300 ÷ 12 = 25; 20 × 0.12 = 2.4, 5 × 0.12 = 0.6; 3 ÷ 12 = 0.25; 30 ÷ 12 = 2.5; 1,800 ÷ 4 = 450; 18 ÷ 4 = 4.5; 750 ÷ 125 = 6; 900 × 5.42 = 4,878; 512 ÷ 64 = 8; 3 × 35.5 = 106.5; 1,065 ÷ 30 = 35.5; 7 × 84 = 588; 58.8 ÷ 7 = 8.4; 11 × 234 = 2,574; 243 × 7 = 1,701; 23 × 16 = 368.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "13.2",
+ "cruxWhy": "13.2 is where students first divide a decimal by a decimal. IM: multiply both numbers by a power of 10 and “work only with whole numbers.” IM’s language support for the lesson, Compare and Connect (MLR 7), is in 13.2.",
+ "object": {
+  "name": "the whole-number expression",
+  "what": "The whole-number division each student writes for 3 ÷ 0.12 in quiet time, such as 300 ÷ 12. Question 2 and Diego’s claim test it: are both numbers multiplied by the same power of 10?"
+ },
+ "goal": "Students divide a decimal by a decimal by multiplying both numbers by the same power of 10, then dividing whole numbers. They explain why the quotient stays the same.",
+ "rigorCheck": "Does every student still write a whole-number expression for 3 ÷ 0.12, test it on 1.8 ÷ 0.004 and Diego’s claim, and hear two ways compared?",
+ "watchFor": {
+  "13.1": "A student picks 5.04 ÷ 70: only the 7 was multiplied by 10.",
+  "13.2": "“3 ÷ 0.12 = 0.25”: the decimal point moved in 0.12 but not in 3.",
+  "13.3": "The 36 in Calculation A read as 36 ones, not 36 tenths.",
+  "13.4": "“106.5 ÷ 3 is 355”: 106.5 was multiplied by 10, but 3 wasn’t."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "13.1",
+   "kind": "student-thinking",
+   "see": "A student circles 5.04 ÷ 70: “70 is just 7 times 10.”",
+   "means": "They multiplied only the divisor by 10. That makes the quotient 10 times smaller: 0.072, not 0.72.",
+   "say": "What happened to 5.04? Did it change too?",
+   "dont": "Cross out the 5.04 ÷ 70 for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "because the dividend and divisors in each pair are not results of multiplying the 5.04 and 7 by the same factor or the same power of 10.",
+   "rehearse": true,
+   "criteria": [
+    "Asked about the dividend, not only the divisor",
+    "Sent them back to compare both numbers with 5.04 ÷ 7",
+    "Didn’t cross it out for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "13.2",
+   "kind": "routine-breakdown",
+   "routine": "Think Pair Share",
+   "see": "Partners start talking before anyone has written a way to find 3 ÷ 0.12.",
+   "means": "Think Pair Share starts with 3 minutes of quiet time. Without it, there is no whole-number expression to compare.",
+   "say": "Pencils first. Write one way on your own.",
+   "dont": "Let the first partner’s idea become both partners’ idea.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students have quiet time to think about a problem and work on it individually"
+  },
+  {
+   "id": "m3",
+   "activityId": "13.2",
+   "kind": "student-thinking",
+   "see": "A student writes “3 ÷ 0.12 = 0.25” and puts the pencil down.",
+   "means": "They moved the decimal point in 0.12 but not in 3, so they found 3 ÷ 12. Dividing 3 by a number less than 1 gives more than 3.",
+   "say": "About how many 0.12s fit in 1? In 3?",
+   "dont": "Tell them to move the decimal point in 3 too.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked a question about the size of the answer",
+    "Sent them back to what 3 ÷ 0.12 asks",
+    "Didn’t tell them to move the point in 3"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "13.2",
+   "kind": "run-routine",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Quiet time is over, and each student has at least one way to find 3 ÷ 0.12.",
+   "means": "Compare and Connect puts different ways side by side so students see what they share. IM says to amplify “multiply both numbers by 10” and “use whole numbers.”",
+   "say": "Show your way and a short explanation. Then find a different way.",
+   "runSheet": [
+    {
+     "step": "Each student makes a quick display of their way to find 3 ÷ 0.12, with a brief explanation.",
+     "minutes": 2
+    },
+    {
+     "step": "Students meet 2–3 partners and talk about how their ways connect.",
+     "minutes": 3
+    },
+    {
+     "step": "As a class, put two different ways side by side. Ask: “Both got 25. What do these two ways share?”",
+     "minutes": 2
+    },
+    {
+     "step": "Throughout, repeat and record IM’s phrases: “multiply both numbers by 10,” “move the decimal point,” “use whole numbers,” “create an equivalent expression.”"
+    }
+   ],
+   "dont": "Skip the partner meetings and have students read their displays aloud.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "ask them to create a visual display that shows their strategy and a brief explanation.",
+   "rehearse": true,
+   "criteria": [
+    "Got every student’s way and explanation onto a display",
+    "Sent students to find a way different from theirs",
+    "Kept the partner meetings instead of presentations"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "13.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Students show their displays one after another, and nobody says how two ways connect.",
+   "means": "Showing isn’t comparing. Compare and Connect works when students say how the counting-groups way and 300 ÷ 12 are alike.",
+   "say": "These two ways both got 25. What do they share?",
+   "dont": "Thank each student and call the next.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "as they identify, compare, and contrast different mathematical approaches, representations, and language.",
+   "rehearse": true,
+   "criteria": [
+    "Asked students to compare two displays",
+    "Pointed them to what the two ways share",
+    "Didn’t move to the next display without a connection"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "13.2",
+   "kind": "teacher-move",
+   "see": "In the class review of the first two questions, nobody has written 300 ÷ 12.",
+   "means": "IM says to bring up 300 ÷ 12 and 1,800 ÷ 4 yourself if no student does. Every later question leans on them.",
+   "say": "Here is 300 ÷ 12. How is it like 3 ÷ 0.12?",
+   "dont": "Move on because the answers, 25 and 450, are right.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If not brought up by a student, discuss the equivalent expressions"
+  },
+  {
+   "id": "m4",
+   "activityId": "13.2",
+   "kind": "student-thinking",
+   "see": "For 1.8 ÷ 0.004 a student writes “18 ÷ 4 = 4.5.”",
+   "means": "They made both numbers whole, but by different factors: 1.8 times 10, and 0.004 times 1,000. Only the same factor keeps the quotient.",
+   "say": "What did you multiply 1.8 by? And 0.004?",
+   "dont": "Add the two zeros to 18 for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what each number was multiplied by",
+    "Let the student find that the factors differ",
+    "Didn’t add the zeros for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "13.2",
+   "kind": "language",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Asked if Diego is right about 7.5 ÷ 1.25, a student says: “Yes. You just move the dot.”",
+   "means": "The idea is there. The words for it, multiplying the dividend and divisor by the same power of 10, aren’t yet.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me. Which numbers changed? By how much?",
+     "move": "They point to 7.5 and 1.25, then to 750 and 125, and say or write what both were multiplied by. They can work it out first in any language they share with a partner.",
+     "nonverbal": "Draw an arrow from 7.5 to 750 and from 1.25 to 125, with a blank above each arrow for them to fill."
+    },
+    "developing": {
+     "say": "Move it in which numbers? How far? Use the frame.",
+     "move": "With “I multiply the dividend and the divisor by ___, so ___ has the same quotient as ___,” they tell a partner, then write it. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "Why does moving both points keep the same quotient?",
+     "move": "They explain Diego’s claim with 7.5 ÷ 1.25 in their own words, hear a partner’s version, and make theirs clearer once. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: which numbers, and by how much",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "13.3",
+   "kind": "student-thinking",
+   "see": "Asked what the 36 in Calculation A means, a student says “36 ones.”",
+   "means": "They read the digits, not their places. The 3 is under the ones digit of 48.78 and the 6 under the tenths, so it is 36 tenths.",
+   "say": "Which place is the 6 in? So 36 what?",
+   "dont": "Tell them it means 36 tenths.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m10",
+   "activityId": "13.4",
+   "kind": "student-thinking",
+   "see": "A group has “355” for 106.5 ÷ 3.",
+   "means": "They multiplied 106.5 by 10 but not the 3: IM’s Sam. Multiplying both gives 1,065 ÷ 30, which keeps the quotient, 35.5.",
+   "say": "You multiplied 106.5 by 10. What about the 3?",
+   "dont": "Move the decimal point in their answer for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "is 355 because he multiplied 106.5 by 10 and then got his answer."
+  },
+  {
+   "id": "m11",
+   "activityId": "13.4",
+   "kind": "im-misconception",
+   "see": "A student’s long division for 2,574 ÷ 11 has digits drifting out of their columns.",
+   "means": "When digits slip, place value is lost and the quotient comes out the wrong size.",
+   "say": "Try it on graph paper, one digit in each box.",
+   "dont": "Redo the division for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students might have trouble calculating because their numbers are not aligned so the place-value associations are lost."
+  },
+  {
+   "id": "m12",
+   "activityId": "13.4",
+   "kind": "student-thinking",
+   "see": "For Mai’s bracelets a student writes 24.3 ÷ 170.1.",
+   "means": "They divided the smaller number by the larger. The question asks how many 24.3s fit in 170.1.",
+   "say": "Which number is the long string? Which is one bracelet?",
+   "dont": "Swap the numbers for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "No, because the question is asking how many pieces of string of length 24.3 are in the long string of length 170.1."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "13.1",
+   "type": "error",
+   "says": "“5.04 ÷ 70. It’s 7 times 10.”",
+   "why": "They multiplied only the divisor.",
+   "shows": "They know multiplying by 10 is involved. Doing it to both numbers is the step.",
+   "from": "im",
+   "evidence": "Students should see that"
+  },
+  {
+   "activityId": "13.1",
+   "type": "build",
+   "says": "“50.4 ÷ 70. Both are times 10.”",
+   "why": "They checked that both numbers got the same factor.",
+   "shows": "The idea 13.2 uses: the same factor on both keeps the quotient.",
+   "from": "im",
+   "evidence": "because 5.04 and 7 can be multiplied by 10 to get 50.4 and 70."
+  },
+  {
+   "activityId": "13.1",
+   "type": "stretch",
+   "says": "“504,000 is 5.04 groups of 100,000.”",
+   "why": "They see both numbers as groups of the same unit.",
+   "shows": "Why the same factor works: the unit cancels out.",
+   "from": "im",
+   "evidence": "504,000 is 5.04 groups of 100,000, and 700,000 is 7 groups of 100,000."
+  },
+  {
+   "activityId": "13.2",
+   "type": "error",
+   "says": "“3 ÷ 0.12 = 0.25.”",
+   "why": "They moved the decimal point in 0.12 only, so they found 3 ÷ 12.",
+   "shows": "They know a whole-number divisor is easier. Changing the dividend too is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.2",
+   "type": "error",
+   "says": "“1.8 ÷ 0.004 is 18 ÷ 4, so 4.5.”",
+   "why": "They made each number whole on its own, with different factors.",
+   "shows": "They can turn decimals into whole numbers. Using one factor for both is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.2",
+   "type": "build",
+   "says": "“300 ÷ 12 = 25. I multiplied both by 100.”",
+   "why": "They used the same power of 10 on both numbers.",
+   "shows": "The lesson’s new idea, used on their own.",
+   "from": "im",
+   "evidence": "We can multiply both 3 and 0.12 by 100 to get 300 and 12"
+  },
+  {
+   "activityId": "13.2",
+   "type": "almost",
+   "says": "“20 groups of 0.12 is 2.4, and 5 more is 0.6. So 25.”",
+   "why": "They counted groups of 0.12 in 3.",
+   "shows": "They know division asks how many groups. It works, but slowly.",
+   "from": "im",
+   "evidence": "These mean there are at least 20 groups of 0.12 in 3."
+  },
+  {
+   "activityId": "13.2",
+   "type": "stretch",
+   "says": "“3 ÷ 12 is 0.25. 0.12 is a hundredth of 12, so it’s 100 times bigger.”",
+   "why": "They related the two divisions instead of rewriting one.",
+   "shows": "How the size of the divisor changes the quotient.",
+   "from": "im",
+   "evidence": "Because the divisor 0.12 is a hundredth of 12, the quotient"
+  },
+  {
+   "activityId": "13.2",
+   "type": "language",
+   "says": "“You just move the dot.”",
+   "why": "The idea is ahead of the words.",
+   "shows": "They see that both decimal points move together.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.3",
+   "type": "error",
+   "says": "“The 36 means 36.”",
+   "why": "They read the digits, not the places under 48.78.",
+   "shows": "They can follow the steps. Naming each place is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.3",
+   "type": "build",
+   "says": "“Both are times 100, so it’s still 5.42.”",
+   "why": "They link Calculation B to Calculation A.",
+   "shows": "Two calculations of one quotient, and why they agree.",
+   "from": "im",
+   "evidence": "In Calculation B, both the divisor and dividend have been multiplied by 100 so that they are whole numbers."
+  },
+  {
+   "activityId": "13.4",
+   "type": "error",
+   "says": "“106.5 ÷ 3 is 355.”",
+   "why": "They multiplied 106.5 by 10 but not the 3.",
+   "shows": "Their long division is right. Changing both numbers is the step.",
+   "from": "im",
+   "evidence": "is 355 because he multiplied 106.5 by 10 and then got his answer."
+  },
+  {
+   "activityId": "13.4",
+   "type": "error",
+   "says": "“24.3 ÷ 170.1” for Mai’s bracelets.",
+   "why": "Smaller number first, or the order of the story.",
+   "shows": "They know it is division. Which number is the group is the step.",
+   "from": "im",
+   "evidence": "Could the answer be found by calculating the quotient of this expression"
+  },
+  {
+   "activityId": "13.4",
+   "type": "build",
+   "says": "“58.8 ÷ 0.7 is 588 ÷ 7, so 84.”",
+   "why": "They multiplied both numbers by 10, then divided whole numbers.",
+   "shows": "The crux idea, now a habit.",
+   "from": "im",
+   "evidence": "The quotient \\(58.8 \\div 0.7\\) has the same value as the quotient \\(588 \\div 7\\), which equals 84."
+  }
+ ],
+ "predict": {
+  "context": "After the warm-up, students get 3 minutes on their own to find 3 ÷ 0.12, in more than one way if they can. Then they work with a partner.",
+  "question": "What will most students write for 3 ÷ 0.12?",
+  "countQuestion": "How many students will multiply both 3 and 0.12 by 100?",
+  "countUnit": "students will multiply both numbers by 100.",
+  "tell": "If few do, the decimal point moved in 0.12 alone, or not at all. That is the second moment you’ll rehearse.",
+  "activityIds": [
+   "13.1",
+   "13.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR7: Compare and Connect",
+  "phase": "launch",
+  "produceToday": [
+   "dividend",
+   "divisor",
+   "quotient",
+   "power of 10",
+   "the same"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "When partners meet, they point to the two numbers they changed on another display and say or write what both were multiplied by. They can work it out first in any language they share with a partner.",
+    "frame": "I multiply both numbers by ___. ___ has the same quotient as ___.",
+    "does": "They can point to a number and its new form, like 0.12 and 12.",
+    "reaching": "Saying that both numbers get the same factor, so the quotient stays.",
+    "stretch": "I multiply the dividend and the divisor by the same ___, so the quotient stays ___."
+   },
+   "developing": {
+    "entry": "They tell a partner how another display made whole numbers, and whether theirs used the same factor. They can work it out first in any language they share with a partner.",
+    "frame": "I multiply the dividend and the divisor by ___, so ___ has the same quotient as ___.",
+    "does": "They can tell a partner, in short phrases, how they found one quotient.",
+    "reaching": "Naming the dividend, the divisor and the factor with the frame.",
+    "stretch": "I chose ___ because it makes the divisor a whole number, and the quotient stays the same because ___."
+   },
+   "expanding": {
+    "entry": "They compare another display with theirs aloud: what each did to the numbers, and why both got the same quotient. They can work it out first in any language they share with a partner.",
+    "frame": "I agree (or disagree) with ___, because multiplying the dividend and the divisor by ___ ___.",
+    "does": "They can explain their own way in their own words.",
+    "reaching": "Comparing two ways and saying why both keep the quotient, using “dividend” and “divisor.”",
+    "stretch": "Moving the decimal point ___ places in both numbers is the same as ___, which means ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "13.3",
+   "note": "Optional, with no new idea. Cut it first, and give its minutes to 13.2."
+  },
+  {
+   "activityId": "13.1",
+   "note": "IM’s own cut: if time is limited, students do only the second question."
+  },
+  {
+   "activityId": "13.2",
+   "note": "IM gives 13.2 15 minutes. Three Reads and Compare and Connect won’t both fit. Use 13.3’s minutes, and keep displays to one way each."
+  },
+  {
+   "activityId": "13.4",
+   "note": "If short, groups do two of the first three, then Mai’s bracelets. Never cut the bracelet question."
+  }
+ ],
+ "neverCut": [
+  "Quiet time in Think Pair Share before partners talk",
+  "Each student’s whole-number expression for 3 ÷ 0.12",
+  "Diego’s claim, checked with 7.5 ÷ 1.25",
+  "Comparing two ways as a class"
+ ],
+ "inClass": {
+  "launch": "“Find 3 ÷ 0.12 on your own first. Try more than one way.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m3",
+   "m7",
+   "m6"
+  ],
+  "sequence": [
+   "A student who counted groups of 0.12",
+   "A student who found 3 ÷ 12 and made it 100 times bigger",
+   "A student who wrote 300 ÷ 12"
+  ]
+ },
+ "beforeClass": [
+  "For Three Reads in 13.2: display the three questions, Diego’s claim included.",
+  "For Compare and Connect: a half sheet of paper per student for their display.",
+  "For 13.4: graph paper for anyone whose digits drift (IM).",
+  "Know the answers: 0.72, b and d; 25, 450, 6; 35.5, 84, 234, 7 bracelets."
+ ]
+}

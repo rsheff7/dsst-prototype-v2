@@ -1,0 +1,331 @@
+{
+  "code": "6.5.13",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Compare and contrast (orally and using other representations) division problems with whole-number and decimal divisors.",
+    "Divide whole numbers or decimals by decimals, and explain the reasoning (orally and using other representations), including choosing to divide a different expression that gets the same quotient.",
+    "Generate another division expression that has the same value as a given expression, and justify (orally) that they are equal."
+  ],
+  "clo": {
+    "content": "Students will divide a decimal by a decimal by multiplying the dividend and divisor by the same power of 10, then dividing whole numbers.",
+    "language": "Students will explain out loud, with their written division, why the quotient stays the same, using “dividend,” “divisor,” “quotient” and “power of 10.”"
+  },
+  "frames": [
+    "I multiply the dividend and the divisor by ___, so ___ has the same quotient as ___.",
+    "The quotient is ___, because ___."
+  ],
+  "lessonSynthesis": [
+    "In this lesson, we saw that we can divide decimals by decimals by first making the decimals whole numbers. As long as we multiply both numbers by the same number, the value of the quotient will not change.",
+    "What equivalent expression can we write to help us find \\(18.4 \\div 0.2\\)? (We can multiply both numbers by 10 to get \\(184 \\div 2\\), which is equivalent to the original expression.)",
+    "How might we find the quotient of \\(184 \\div 2\\)? (We can use any methods learned so far: base-ten diagrams, partial quotients, or long division.)",
+    "Do we always multiply the dividend and divisor by 10? For example, what number should we multiply to enable us to find \\(1.25 \\div 0.005\\)? (We can multiply by any power of 10. In this example, we should multiply both numbers by 1,000 to turn the 0.005 into 5, so that we can find \\(1,\\!250 \\div 5\\).)",
+    "Why is it helpful to multiply by a power of 10 instead of another number that is not a power of 10? (Because we are working with base-ten numbers, multiplying by a power of 10 allows us to easily “remove” the decimal point from a decimal so that we end up with a whole number.)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. Answers vary. Sample responses: \\(3.68 \\div 0.23\\) and \\(368 \\div 23\\).",
+        "2. 16. Sample reasoning:",
+        "[long division: 368 divided by 23, quotient 16. 23 is subtracted from 36, leaving 13; with the 8, 138. 138 is subtracted. The print then shows 8, minus 8, 0.]"
+      ],
+      "strongSentence": "I multiply the dividend and the divisor by 10, a power of 10, so 36.8 ÷ 2.3 has the same quotient as 368 ÷ 23. Dividing both by 10 gives 3.68 ÷ 0.23, with the same quotient too. The quotient is 16, because 23 × 16 = 368.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 48,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "13.1": {
+      "stamp": "Multiplying the dividend and divisor by the same factor keeps the quotient. 50.4 ÷ 70 and 504,000 ÷ 700,000 both equal 5.04 ÷ 7, which is 0.72.",
+      "exemplar": {
+        "imResponse": [
+          "1. 0.72. Student work should show long division.",
+          "2. B and D. Sample reasoning:",
+          "Long division can be used to divide 50.4 by 70 and still get 0.72.",
+          "\\(5.04 \\div 7 = 50.4 \\div 70\\) because 5.04 and 7 can be multiplied by 10 to get 50.4 and 70. Multiplying both numbers by the same non-zero factor does not change the quotient.",
+          "504,000 is 5.04 groups of 100,000, and 700,000 is 7 groups of 100,000. Since the unit of the groups is the same (100,000), examining how many times 7 goes into 5.04, which could simply be represented with \\(5.04 \\div 7\\), gives the answer."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "I multiply the dividend and the divisor by ___, so ___ has the same quotient as ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Long division: 5.04 ÷ 7 = 0.72 (IM).",
+        "Same factor on both: 50.4 ÷ 70 is both numbers times 10 (IM).",
+        "Groups of one unit: 504,000 is 5.04 groups of 100,000, and 700,000 is 7 groups of 100,000 (IM).",
+        "Check a choice by dividing: 50.4 ÷ 70 still gives 0.72 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Choosing 5.04 ÷ 70: only the divisor was multiplied by 10 (IM).",
+          "bpq": "What happened to 5.04? Did it change too?"
+        },
+        {
+          "error": "Choosing 504,000 ÷ 700: the two numbers got different factors (IM).",
+          "bpq": "What was 5.04 multiplied by? And 7?"
+        },
+        {
+          "error": "Expecting 5.04 ÷ 7 to be more than 1 (IM’s launch).",
+          "bpq": "Is 5.04 more or less than 7?"
+        }
+      ],
+      "reads": {
+        "r1": "We divide a decimal by a whole number, then find other divisions with the same answer.",
+        "r2": "5.04 ÷ 7, by long division. Four choices: 5.04 ÷ 70, 50.4 ÷ 70, 504,000 ÷ 700 and 504,000 ÷ 700,000. Select all that have the same value.",
+        "r3": "Find 0.72, then check each choice: were both numbers multiplied by the same factor? Or divide each one."
+      },
+      "monitor": {
+        "directionsCfs": "Say which choices have the same value, and what both numbers were multiplied by: “I multiply the dividend and the divisor by ___, so ___ has the same quotient as ___.”",
+        "grouping": "On their own: estimate first, more or less than 1, and signal. Then a few minutes to work, and a whole-class discussion (IM).",
+        "strategies": "Who checks both numbers for the same factor, and who looks only at the divisor. Who divides each choice to check. Pick students to explain why b and d are right and a and c are not (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Why are b and d correct?",
+          "Why are a and c not correct?",
+          "What was 5.04 multiplied by in d? And 7?",
+          "Who can say it in a different way?"
+        ],
+        "stamps": [
+          "50.4 ÷ 70 has the same value as 5.04 ÷ 7: both numbers are multiplied by 10.",
+          "5.04 ÷ 70 does not: only the divisor changed, so the quotient is 0.072."
+        ]
+      },
+      "responses": [
+        "Ask: “What happened to 5.04? Did it change too?” If they stall: “Which choice multiplies 5.04 and 7 by the same number?” Let the student find b.",
+        "Ask: “What was 5.04 multiplied by? And 7?” Let the student see 100,000 and 100, and say the factors differ.",
+        "Ask: “Is 5.04 more or less than 7?” Then: “So is each of 7 groups more or less than 1?” Let the student settle on less than 1."
+      ]
+    },
+    "13.2": {
+      "stamp": "To divide by a decimal, multiply the dividend and divisor by the same power of 10 to make whole numbers. 3 ÷ 0.12 has the same quotient as 300 ÷ 12: 25.",
+      "exemplar": {
+        "imResponse": [
+          "1. \\(3 \\div 0.12 = 25\\). Reasonings vary. Sample reasonings:",
+          "\\(10 \\boldcdot (0.12) = 1.2\\) and \\(20 \\boldcdot (0.12) = 2.4\\). These mean there are at least 20 groups of 0.12 in 3. The value 3 is 0.6 away from 2.4. There are 5 groups of 0.12 in 0.6 (i.e., \\(5 \\boldcdot (0.12) = 0.6\\). So in total, there are \\((20 + 5)\\) or 25 groups of 0.12 in 3.",
+          "\\(3 \\div 12\\) is \\(\\frac{1}{4}\\) or 0.25. Because the divisor 0.12 is a hundredth of 12, the quotient \\(3 \\div 0.12\\) must be 100 times 0.25, which is 25.",
+          "0.12 can be written as \\(\\frac{12}{100}\\), so the division can be written as \\(3 \\div \\frac{12}{100}\\), which equals \\(3 \\boldcdot \\frac{100}{12}\\) or \\(\\frac{300}{12}\\). The quotient is 25 because \\(300 \\div 12 = 25\\).",
+          "We can multiply both 3 and 0.12 by 100 to get 300 and 12, and then simply find \\(300 \\div 12\\). Multiplying both the dividend and divisor by the same number does not change the quotient. \\(300 \\div 12 = 25\\).",
+          "2. \\(1.8 \\div 0.004 = 450\\). Reasonings vary. Sample reasonings:",
+          "1.8 is \\(\\frac{18}{10}\\) and 0.004 is \\(\\frac{4}{1,\\!000}\\). The quotient \\(\\frac{18}{10} \\div \\frac{4}{1,\\!000}\\) can be found by multiplying \\(\\frac{18}{10} \\boldcdot \\frac{1,\\!000}{4}\\), which equals \\(\\frac{18,\\!000}{40}\\) or 450.",
+          "\\(1.8 \\div 0.004\\) is equivalent to \\(1,\\!800 \\div 4\\), which is 450.",
+          "3. Agree. Sample explanation: We can multiply both 7.5 and 1.25 in \\(7.5 \\div 1.25\\) by 100 to have a whole-number dividend and divisor. Multiplying both by 100 moves the decimal point 2 places to the right, so 7.5 becomes 750 and 1.25 becomes 125. Then, we can divide 750 by 125."
+        ],
+        "strongSentence": null,
+        "path": "im",
+        "gate": {
+          "imUsesFrame": true,
+          "imUsesDemands": true,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Same power of 10 on both: 3 ÷ 0.12 has the same quotient as 300 ÷ 12, which is 25 (IM).",
+        "Count groups: 20 groups of 0.12 is 2.4, and 5 more is 0.6, so 25 groups (IM).",
+        "Relate to 3 ÷ 12 = 0.25: 0.12 is a hundredth of 12, so the quotient is 100 times 0.25 (IM).",
+        "Fractions: 3 ÷ 12/100 = 3 · 100/12 = 300/12 = 25 (IM).",
+        "Question 2: 1.8 ÷ 0.004 has the same quotient as 1,800 ÷ 4, which is 450 (IM).",
+        "Diego: multiply 7.5 and 1.25 by 100, so 750 ÷ 125, which is 6 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Moving the decimal point in the divisor only: 3 ÷ 0.12 = 0.25.",
+          "bpq": "About how many 0.12s fit in 1? In 3?"
+        },
+        {
+          "error": "Making each number whole with a different factor: 1.8 ÷ 0.004 as 18 ÷ 4 = 4.5.",
+          "bpq": "What did you multiply 1.8 by? And 0.004?"
+        },
+        {
+          "error": "Expecting a quotient smaller than 3, because division “makes smaller.”",
+          "bpq": "Is 0.12 more or less than 1? So more or fewer than 3 groups?"
+        },
+        {
+          "error": "Language: “You just move the dot,” with no word for which numbers or how far.",
+          "bpq": "Move it in which numbers? How far?"
+        }
+      ],
+      "reads": {
+        "r1": "Find quotients of decimals, show our reasoning, and decide if Diego is right.",
+        "r2": "3 ÷ 0.12, 1.8 ÷ 0.004 and 7.5 ÷ 1.25. The first number is the dividend; the second is the divisor.",
+        "r3": "Count groups of 0.12 in 3, use 3 ÷ 12, or write an equivalent division with whole numbers."
+      },
+      "monitor": {
+        "directionsCfs": "Say what you multiplied both numbers by, and why the quotient stays the same: “I multiply the dividend and the divisor by ___, so ___ has the same quotient as ___.”",
+        "grouping": "Pairs (IM): 3 minutes of quiet time on 3 ÷ 0.12, then 2–3 minutes to discuss and 2–3 to do question 2 together. A brief class review, then Diego, then a class discussion.",
+        "strategies": "In quiet time, look at each whole-number expression: who multiplies both numbers, who moves one point, who counts groups of 0.12. Listen for 300 ÷ 12 and 1,800 ÷ 4; bring them up if no one does (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Write a division that looks like it might equal 3 ÷ 0.12 or 1.8 ÷ 0.004, with the decimal points moved.",
+          "Is it equivalent? How do you know?",
+          "What did 1,800 ÷ 4 do to both numbers that 18 ÷ 4 didn’t?",
+          "Which expression on the board has the same quotient as 1.8 ÷ 0.004? How do you know?"
+        ],
+        "stamps": [
+          "Multiply the dividend and divisor by the same power of 10: 1.8 ÷ 0.004 has the same quotient as 1,800 ÷ 4, which is 450.",
+          "Moving the decimal point the same number of places in both numbers is multiplying both by the same power of 10."
+        ]
+      },
+      "responses": [
+        "Ask: “About how many 0.12s fit in 1? In 3?” If they stall: “Is 0.12 more or less than 1?” Let the student see the quotient is more than 3.",
+        "Ask: “What did you multiply 1.8 by? And 0.004?” Let the student find 10 and 1,000, then choose one factor for both.",
+        "Ask: “Is 0.12 more or less than 1? So more or fewer than 3 groups?” Let the student say dividing by less than 1 gives more than 3.",
+        "Ask: “Move it in which numbers? How far?” Point to their level’s support. Let the student name the dividend, the divisor and the factor."
+      ]
+    },
+    "13.3": {
+      "stamp": "Two calculations, one quotient: Calculation B is Calculation A with both numbers times 100, so both give 5.42. In A, 36 means 36 tenths.",
+      "exemplar": {
+        "imResponse": [
+          "1. a. Answers vary. Sample response: Both calculations have the same quotient. They both have the same non-zero digits in the dividend and divisor. In Calculation A, the decimal point in the dividend stays. In Calculation B, both the divisor and dividend have been multiplied by 100 so that they are whole numbers. The decimal point in Calculation B is two places to the right of that in Calculation A.",
+          "b. The 3 is in the ones place and the 6 is in the tenths place, so 36 means 36 tenths. The 1 in 18 is in the tenths place, so it has the same value as 10 hundredths. The 8 is in the hundredth place. Together, they make 18 hundredths.",
+          "c. The 3600 represents 3600 tenths, and the 1800 represents 1800 hundredths.",
+          "d. Answers vary. Sample response:",
+          "We can multiply the number of groups and the total amount by 100. \\(9 \\boldcdot (5.42) = 48.78\\) and \\(900 \\boldcdot (5.42) = 4878\\).",
+          "900 is 100 times 9. So if 9 groups of 5.42 equal 48.78, then 900 groups of 5.42 equal 100 times 48.78, which is 4,878.",
+          "2. a. \\(51.2 = 10 \\boldcdot (5.12)\\) and \\(6.4 = 10 \\boldcdot (0.64)\\). Multiplying the dividend and the divisor by the same number (10) does not affect the value of the quotient.",
+          "b. Answers vary. Sample responses: \\(512 \\div 64\\) and \\(5,\\!120 \\div 640\\). The long division should show a quotient of 8."
+        ],
+        "strongSentence": "I multiply the dividend and the divisor by 100, so 48.78 ÷ 9 has the same quotient as 4,878 ÷ 900. The quotient is 5.42, because 900 × 5.42 = 4,878.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 31,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Same digits, different places: Calculation B is Calculation A with both numbers times 100 (IM).",
+        "Place value in A: the 3 of 36 is under the ones and the 6 under the tenths, so 36 tenths (IM).",
+        "Groups: 900 groups of 5.42 is 100 times 9 groups, so 4,878 (IM).",
+        "Question 2: 51.2 and 6.4 are 10 times 5.12 and 0.64; 512 ÷ 64 = 8 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Reading the 36 in Calculation A as 36 ones.",
+          "bpq": "Which place is the 6 in? So 36 what?"
+        },
+        {
+          "error": "Thinking Calculation B gives a different quotient because its numbers are bigger.",
+          "bpq": "What were both numbers multiplied by? Does the quotient change?"
+        }
+      ],
+      "reads": {
+        "r1": "Two people found the same division in two different ways. We compare their work.",
+        "r2": "Calculation A is 48.78 ÷ 9; Calculation B is 4,878 ÷ 900. Both get 5.42. Then 51.2 ÷ 6.4 and 5.12 ÷ 0.64.",
+        "r3": "Look at where each digit sits to name its place. Check what both numbers were multiplied by."
+      },
+      "monitor": {
+        "directionsCfs": "Say what each row stands for, and why both calculations give 5.42: “I multiply the dividend and the divisor by ___, so ___ has the same quotient as ___.”",
+        "grouping": "Pairs (IM): 5 minutes to discuss the first problem, then quiet work time for the second, then a whole-class discussion.",
+        "strategies": "Who names the place of each digit, not just the digits. Who sees B as A times 100. Who writes 512 ÷ 64 or 5,120 ÷ 640 for question 2 (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Why is the value of 48.78 ÷ 9 the same as the value of 4,878 ÷ 900?",
+          "What are some advantages of keeping the decimal, as in Calculation A?",
+          "What are some advantages of whole numbers, as in Calculation B?"
+        ],
+        "stamps": [
+          "Both numbers in Calculation B are 100 times those in A, so the quotient is still 5.42.",
+          "The 36 in Calculation A is 36 tenths, because its 6 is in the tenths place."
+        ]
+      },
+      "responses": [
+        "Ask: “Which place is the 6 in? So 36 what?” If they stall: “Which digit of 48.78 is right above the 6?” Let the student say 36 tenths.",
+        "Ask: “What were both numbers multiplied by? Does the quotient change?” Let the student compare the quotients in A and B."
+      ]
+    },
+    "13.4": {
+      "stamp": "Multiply both numbers by the same power of 10, then divide whole numbers. 58.8 ÷ 0.7 is 588 ÷ 7, and Mai can make 7 bracelets.",
+      "exemplar": {
+        "imResponse": [
+          "(Long division calculations for questions 1–3 are shown after question 3.)",
+          "1. 35.5.",
+          "2. 84. The dividend and divisor in \\(58.8 \\div 0.7\\) can each be multiplied by 10 to get 588 and 7. The quotient \\(58.8 \\div 0.7\\) has the same value as the quotient \\(588 \\div 7\\), which equals 84.",
+          "3. 234. The dividend and divisor can be multiplied by 10 to get 2,574 and 11. The quotient \\(257.4 \\div 1.1\\) has the same value as the quotient \\(2,\\!574 \\div 11\\), which equals 234.",
+          "[long division: 1. 106.5 divided by 3, quotient 35.5. 9 is subtracted from 10, leaving 1; with the 6, 16. 15 is subtracted, leaving 1; with the 5, 15. 15 is subtracted, leaving 0.]",
+          "[long division: 2. 588 divided by 7, quotient 84. 56 is subtracted from 58, leaving 2; with the 8, 28. 28 is subtracted, leaving 0.]",
+          "[long division: 3. 2,574 divided by 11, quotient 234. 22 is subtracted from 25, leaving 3; with the 7, 37. 33 is subtracted, leaving 4; with the 4, 44. 44 is subtracted, leaving 0.]",
+          "4. She can make 7 bracelets. \\(170.1 \\div 24.3\\) is equivalent to \\(1,\\!701 \\div 243\\), which is 7."
+        ],
+        "strongSentence": "I multiply the dividend and the divisor by 10, so 170.1 ÷ 24.3 has the same quotient as 1,701 ÷ 243. The quotient is 7, because 243 × 7 = 1,701. Mai can make 7 bracelets.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 36,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Long division with the decimal: 106.5 ÷ 3 = 35.5 (IM).",
+        "Multiply both by 10: 588 ÷ 7 = 84 and 2,574 ÷ 11 = 234 (IM).",
+        "Mai: 170.1 ÷ 24.3 has the same quotient as 1,701 ÷ 243, which is 7 bracelets (IM).",
+        "A ratio table for the bracelets works too; IM says to encourage division."
+      ],
+      "pairs": [
+        {
+          "error": "Multiplying only the dividend by 10: 106.5 ÷ 3 as 355 (IM’s Sam).",
+          "bpq": "You multiplied 106.5 by 10. What about the 3?"
+        },
+        {
+          "error": "Digits not aligned, so place value is lost (IM).",
+          "bpq": "Can you redo it on graph paper, one digit in each box?"
+        },
+        {
+          "error": "Dividing 24.3 by 170.1 for Mai’s bracelets (IM).",
+          "bpq": "Which number is the long string? Which is one bracelet?"
+        }
+      ],
+      "reads": {
+        "r1": "We find three quotients of decimals, then use division to answer a question about bracelets.",
+        "r2": "106.5 ÷ 3, 58.8 ÷ 0.7 and 257.4 ÷ 1.1. Mai has 170.1 cm of string; each bracelet takes 24.3 cm. How many bracelets?",
+        "r3": "Multiply both numbers by 10 to make whole numbers, then divide. For Mai, ask how many 24.3s are in 170.1."
+      },
+      "monitor": {
+        "directionsCfs": "Agree on each quotient as a group, and say what you multiplied both numbers by: “I multiply the dividend and the divisor by ___, so ___ has the same quotient as ___.”",
+        "grouping": "Groups of 3–5 (IM): 5–7 minutes on the first three, agreeing on answers; consult you on a disagreement. Then Mai’s bracelets and a class discussion.",
+        "strategies": "Look for groups whose members used different strategies on the same question, and pick one to share (IM). Note who divides 170.1 by 24.3 and who reverses it."
+      },
+      "synthesis": {
+        "prompts": [
+          "Each of you, explain your strategy and why you chose it.",
+          "Could the answer be found by calculating 24.3 ÷ 170.1?",
+          "What would 24.3 ÷ 170.1 represent in the bracelet problem?"
+        ],
+        "stamps": [
+          "170.1 ÷ 24.3 asks how many 24.3s are in 170.1. It has the same quotient as 1,701 ÷ 243: 7 bracelets.",
+          "24.3 ÷ 170.1 is a different question: what fraction of the string one bracelet uses."
+        ]
+      },
+      "responses": [
+        "Ask: “You multiplied 106.5 by 10. What about the 3?” If they stall: “Is 3 groups of 355 close to 106.5?” Let the group find 35.5.",
+        "Hand them graph paper: one digit in each box, decimal points in one column. Let the student redo it and compare.",
+        "Ask: “Which number is the long string? Which is one bracelet?” Then: “How many bracelets fit in the string?” Let the student write 170.1 ÷ 24.3."
+      ]
+    }
+  }
+}

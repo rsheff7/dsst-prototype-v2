@@ -152,7 +152,7 @@ function routines(header) {
   return out;
 }
 
-const ACT_HEAD = /^## (\d+\.\d+): (.+?) \((\d+) minutes\)$/;
+const ACT_HEAD = /^## (\d+\.\d+): (.+?)(?: \((\d+) minutes\))?$/; // the project lesson (6.5.15) prints no minutes
 
 function activity(block, purposes, tg) {
   const m = ACT_HEAD.exec(block[0]);
