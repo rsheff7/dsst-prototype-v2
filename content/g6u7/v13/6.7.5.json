@@ -8,7 +8,7 @@
   ],
   "clo": {
     "content": "Students will interpret a table of signed numbers that shows how an amount changed: positive when it increased, negative when it decreased.",
-    "language": "Students will interpret and justify, out loud and in writing, what a number in a table means in the situation, using “positive,” “negative,” “increase” and “decrease.”"
+    "language": "Students will interpret and justify, out loud and in writing, what a number in a table means, using “positive,” “negative,” “increase” and “decrease.”"
   },
   "frames": [
     "In this situation, ___ means ___ because ___.",
@@ -28,12 +28,12 @@
         "b. The number -147.95 means she spent $147.95 on baking supplies.",
         "c. She received more money than she spent. She received over $240 and spent under $150."
       ],
-      "strongSentence": "She received money for the four orders and the bakery sales, the positive amounts. In this situation, -147.95 means she spent $147.95 on baking supplies, because her money decreased. On May 5 she received more: 240.55 is related to 147.95 because she got $240.55 and spent less, $147.95.",
+      "strongSentence": "She received money for the four orders and the bakery sales, the positive amounts. In this situation, -147.95 means she spent $147.95 on baking supplies, because her money decreased. On May 5 she received more: she got $240.55 and spent $147.95, which is less.",
       "path": "generated",
       "gate": {
         "imUsesFrame": false,
         "imUsesDemands": false,
-        "words": 48,
+        "words": 44,
         "frameOk": true,
         "mathChecked": true
       }
@@ -53,14 +53,16 @@
           "Why there are negative numbers.",
           "Why there is a 0."
         ],
-        "strongSentence": "In this situation, -10.80 means I spent $10.80 on lunch, because my money decreased. 30.00 is positive because doing chores increased my money, and 0.00 means petting my dog didn’t change it.",
-        "path": "generated",
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "In this situation, ___ means ___ because ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
         "gate": {
           "imUsesFrame": false,
           "imUsesDemands": true,
-          "words": 32,
-          "frameOk": true,
-          "mathChecked": true
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
         }
       },
       "strategies": [
