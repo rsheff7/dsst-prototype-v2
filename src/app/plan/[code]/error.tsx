@@ -20,7 +20,7 @@ export default function PlanError({ reset }: { error: Error; reset: () => void }
         >
           Try again
         </button>
-        <Link href="/plan" style={{ color: 'var(--color-accent)', fontSize: 15, fontWeight: 600 }}>
+        <Link href="/plan" style={{ color: 'var(--color-brand-deep)', fontSize: 15, fontWeight: 600 }}>
           Back to lessons
         </Link>
       </div>

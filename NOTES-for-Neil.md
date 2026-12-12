@@ -119,3 +119,12 @@ Two things I left for you, because they need a design call rather than a mapping
 ## Release gate for Collab match files (Dec 11, 2026)
 
 Priya recommended that the release refuse Collab match files no person has signed off. `npm run check:release` does that (it runs `npm run check`, then `collab-match-check.mjs --release`). I didn't add it to `scripts/release.mjs`, since that's yours. Today it fails on all 17 files, which are drafts. If you add it, release will stay blocked until Robert's reviewers sign off each lesson (`status: "reviewed"`, `reviewedBy`, `reviewedOn`).
+
+## Prep is Cerulean (branch `fix-29-30`)
+
+Robert asked that Prep follow BRANDING.md's palette, so the placeholder green is gone. No layout changed.
+
+- `--color-accent` now points at `--color-brand-primary` (Cerulean): primary buttons, the opening tile, switches, focus rings and the current step. `--color-surface-accent` is a pale Cerulean tint, `#E6F3FB`; BRANDING.md doesn't name one, so change it if you have a better value.
+- `--act-ink` (links, "Why" / "How", routine tags) and the pressed state of primary buttons are Blue Chill, `--color-brand-deep`. The older `/u3` pages share these tokens and changed too.
+- **Contrast, for you to settle:** white on Cerulean is 3.6:1, under WCAG AA's 4.5:1 for normal text (3:1 for large). It affects button labels and the opening tile's small text. Blue Chill would be 5.6:1. Robert chose Cerulean, per the guide.
+- `--color-pathway` is still the old green. It's one of the categorical hues left for the theming pass (see the Collab section above).

@@ -12,8 +12,8 @@
   --line: var(--color-line);
   --act: var(--color-accent);
   --act-soft: var(--color-surface-accent);
-  /* Follows the accent, so a brand change carries through to button text. */
-  --act-ink: color-mix(in srgb, var(--color-accent) 80%, black);
+  /* Blue Chill: text-on-light accents and pressed states (BRANDING.md). */
+  --act-ink: var(--color-brand-deep);
   --crux: var(--color-crux-accent);
   --crux-soft: var(--color-crux-bg);
   --done: var(--color-demand-low-text);
@@ -88,6 +88,7 @@
 .btn { border: 1px solid var(--line); background: var(--surface); border-radius: 14px; min-height: 52px; padding: 12px 18px; font-weight: 700; font-size: 16px; display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; text-decoration: none; }
 .btn svg { width: 18px; height: 18px; fill: currentColor; stroke: none; flex: 0 0 auto; }
 .pri { background: var(--act); border-color: var(--act); color: var(--on-accent); }
+.pri:active:where(:not(:disabled)) { background: var(--act-ink); border-color: var(--act-ink); }
 .pri:disabled { opacity: 0.45; cursor: not-allowed; }
 .ghost { background: transparent; border-color: transparent; color: var(--act-ink); min-height: 40px; padding: 6px; }
 .sm { min-height: 40px; font-size: 14px; padding: 8px 14px; width: auto; }
