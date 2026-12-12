@@ -1,0 +1,320 @@
+{
+ "code": "7.7.9",
+ "title": "Drawing Triangles (Part 1)",
+ "section": "Drawing Polygons with Given Conditions",
+ "goals": [
+  {
+   "text": "Draw triangles with two given angle measures and one side length, and describe (orally) how many different triangles could be drawn with the given conditions.",
+   "modes": [
+    "orally"
+   ]
+  },
+  {
+   "text": "Use drawings to justify (in writing) whether two given angle measures and one side length determine one unique triangle.",
+   "modes": [
+    "in writing"
+   ]
+  }
+ ],
+ "targets": [
+  "Given two angle measures and one side length, I can draw different triangles with these measurements or show that these measurements determine one unique triangle or no triangle."
+ ],
+ "narrative": [
+  "In the previous lesson, students were given collections of triangles and noticed that they shared angle and side measures, and that sometimes there was more than one type of triangle with the same measures. In this lesson and the next, they build on that experience by drawing their own triangles with specified measures: a given angle, two given angles, and two given angles and a given side length. The purpose of the two lessons is to give students experience using various tools to draw triangles with given conditions, and to help them see that sometimes the given conditions allow only one possible triangle, sometimes more than one, and that sometimes none. Note that in grade 7, students are not expected to know that the angles within a triangle sum to \\(180^\\circ\\), although it is fine for them to use that information if they know it."
+ ],
+ "materials": [
+  "Geometry toolkits"
+ ],
+ "preparation": [],
+ "standards": {
+  "buildingOn": [],
+  "addressing": [
+   "7.G.A",
+   "7.G.A.2"
+  ],
+  "buildingTowards": []
+ },
+ "activities": [
+  {
+   "id": "9.1",
+   "slot": "warm-up",
+   "title": "Which One Doesn’t Belong: Triangles",
+   "minutes": 5,
+   "purpose": null,
+   "purposeEvidence": null,
+   "routines": [
+    "Which One Doesn’t Belong?"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.G.A"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "This warm-up prompts students to compare four images. It encourages students to explain their reasoning, hold mathematical conversations, and gives you the opportunity to hear how they use terminology and talk about characteristics of the images in comparison to one another. To allow all students to access the activity, each image has one obvious reason it does not belong. Encourage students to move past the obvious reasons (e.g., Figure A has 3 equal angles) and find reasons based on geometrical properties (e.g., Figure A is the only figure whose sides seem to have equal length). During the discussion, listen for important ideas and terminology that will be helpful in upcoming work of the lesson."
+   ],
+   "launch": [
+    "Arrange students in groups of 2–4. Display the image for all to see. Ask students to indicate when they have noticed one image that doesn’t belong and can explain why. Give students 2 minutes of quiet think time and then time to share their thinking with their group. After everyone has conferred in groups, ask the group to offer at least one reason each image doesn’t belong."
+   ],
+   "task": [
+    "Which one doesn’t belong?",
+    "[image: Four triangles, A, B, C, D.] [image: Expand image]",
+    "Description: <p>Four triangles, A, B, C, D. Triangle A has 3 60 degree angles and 2 sides with length 3. Triangle B has angles labeled 130 degrees, 20 degrees, and the side between them length 7. Triangle C has 2 sides length 9, angle 55 degrees. Triangle D has one angle marked 90 degrees.</p>"
+   ],
+   "response": [
+    "Answers vary. Sample responses:",
+    "Figure 1 doesn’t belong because:",
+    "All the angles are equal to each other.",
+    "All of the side lengths appear to be equal.",
+    "Figure 2 doesn’t belong because:",
+    "Only triangle with an obtuse angle.",
+    "Only triangle with two angle measurements given.",
+    "Figure 3 doesn’t belong because:",
+    "Only triangle with two sides equal to each other (but not three)",
+    "Only one angle measurement is given.",
+    "Figure 4 doesn’t belong because:",
+    "Only triangle with a right angle.",
+    "No side lengths are given."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Ask each group to share one reason why a particular image does not belong. Record and display the responses for all to see. After each response, poll the class if they agree or disagree. Since there is no single correct answer to the question of which one does not belong, attend to students’ explanations and ensure the reasons given are correct. During the discussion, ask students to explain the meaning of any terminology they use. Also, press students on unsubstantiated claims."
+   ],
+   "extension": null,
+   "ell": [],
+   "access": []
+  },
+  {
+   "id": "9.2",
+   "slot": "activity",
+   "title": "Does Your Triangle Match Theirs?",
+   "minutes": 15,
+   "purpose": "new-concept",
+   "purposeEvidence": "This activity transitions from students just noticing things about triangles already drawn to students drawing triangles themselves to test whether conditions result in unique triangles.",
+   "routines": [
+    "MLR8: Discussion Supports"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.G.A.2"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this activity, students continue the work from the previous lesson by creating triangles from given conditions and seeing if it will match a given triangle. This activity transitions from students just noticing things about triangles already drawn to students drawing triangles themselves to test whether conditions result in unique triangles.",
+    "As student work on the task, monitor for students who draw different triangles than each other."
+   ],
+   "launch": [
+    "Arrange students in groups of 2. Give students 3–5 minutes of quiet work time followed by time to check with their partner and discuss whether any of the triangles they drew are identical copies. Follow with whole-class discussion. Provide access to geometry toolkits, including rulers marked with centimeters and protractors.",
+    "Students using the digital version can create new triangles by dragging the vertices of the equilateral triangle in the applet. The measurements will be made for them, allowing them to focus on the new ideas."
+   ],
+   "task": [
+    "Three students have each drawn a triangle. For each description:",
+    "Draw a triangle with the given measurements.",
+    "Measure and label the other side lengths and angle measures in your triangle.",
+    "Decide whether the triangle you drew must be an identical copy of the triangle that the student drew. Explain your reasoning.",
+    "Jada’s triangle has one angle measuring \\(75^\\circ\\).",
+    "Andre’s triangle has one angle measuring \\(75^\\circ\\) and one angle measuring \\(45^\\circ\\).",
+    "Lin’s triangle has one angle measuring \\(75^\\circ\\), one angle measuring \\(45^\\circ\\), and one side measuring 5 cm."
+   ],
+   "response": [
+    "Answers vary. Sample response:",
+    "[diagram: three triangles. Jada’s Triangle: tall and narrow, angles \\(75^\\circ\\) and \\(75^\\circ\\) at the base and \\(30^\\circ\\) at the top; base 3.8, the two other sides 7.4 and 7.4. Andre’s Triangle: base 4.2 with \\(75^\\circ\\) at the left end and \\(45^\\circ\\) at the right end, \\(60^\\circ\\) at the top; left side 3.4, right side 4.6. Lin’s Triangle: base 5 with \\(75^\\circ\\) at the left end and \\(45^\\circ\\) at the right end, \\(60^\\circ\\) at the top; left side 4.1, right side 5.6.]",
+    "None of the triangles are guaranteed to be identical copies.",
+    "The description of Jada’s triangle is very vague. You can choose lots of other angles and side lengths.",
+    "The description of Andre’s triangle makes it so you can’t choose the third angle measure (so all the drawings will be scaled copies), but you can still choose different sizes for the side lengths.",
+    "The description of Lin’s triangle might seem unique at first glance, but actually you could make any of the three sides be the 5 cm length, so you can still draw more than 1 triangle given these conditions."
+   ],
+   "misconceptions": [
+    "Students may have trouble recognizing that Lin’s triangle could have the pieces described in different orders. They are likely to immediately think of the side being between the two angles and not visualize other arrangements. Remind students of the task from the previous day and some of the triangles they saw there."
+   ],
+   "synthesis": [
+    "Select previously identified students to share their triangles.",
+    "To highlight the fact that there could be different triangles drawn, ask:",
+    "“Did anybody draw a triangle that was identical to one drawn by their partner?”",
+    "“Do we know enough about Jada’s triangle to draw an identical copy of it? Andre’s triangle? Lin’s triangle?” (no)",
+    "If not mentioned by students, explain that it could be possible that we all drew identical copies for Lin’s triangle (because it is most straightforward to draw the 5 cm side in between the 75° and 45° angles). However, that does not mean that we were given enough information about Lin’s triangle to draw an identical copy of it. The problem did not say that we had to put the 5 cm side between those two angles.",
+    "Display the image of Lin’s triangle for all to see. Invite students to confirm that it matches the description of Lin’s triangle. Ask whether any student drew an identical copy of Lin’s triangle.",
+    "[image: Three triangles, varied attributes.] [image: Expand image]",
+    "Introduce the word “unique.” Explain to students that in all three cases, the information given is not enough to determine a unique triangle, not even for Lin’s triangle, because there is more than 1 way we can draw a triangle with those given conditions. Ask students “what information would Lin have to give us to make the triangle unique (so we knew our drawing would be an identical copy of her triangle)?”",
+    "Before moving on to the next activity, it would be helpful to model how Lin drew her triangle:",
+    "Draw the 5 cm segment.",
+    "Draw the \\(75^\\circ\\) angle on one end of the segment, with a very long ray.",
+    "Place a protractor along the ray.",
+    "Line up a ruler at the \\(45^\\circ\\) measure on the protractor.",
+    "Keeping the ruler and protractor together, slide them along the ray until the edge of the ruler intersects with the other end of the 5 cm segment.",
+    "Keeping the ruler in place on the paper, remove the protractor from underneath.",
+    "Draw a line along the ruler from the ray to the segment.",
+    "[image: An angle, a protractor, a ruler.] [image: Expand image]"
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR8: Discussion Supports",
+     "phase": "synthesis",
+     "domains": [
+      "speaking",
+      "listening"
+     ],
+     "principles": [
+      "optimize-output",
+      "maximize-meta-awareness"
+     ],
+     "text": "Speaking, Listening: MLR8 Discussion Supports. Use this routine to help students explain whether any of the triangles they drew are identical copies to Jada’s, Andre’s or Lin’s triangles. Provide sentence frames such as: “I noticed ___ so I …” ; “This triangle is/isn’t identical because….” These help students use mathematical language related to triangles (e.g., angle, side) to reason about whether their triangle is identical to a given triangle.",
+     "principleLine": "Design Principle(s): Optimize output (for explanation); Maximize meta-awareness"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Internalize Comprehension",
+     "text": "Representation: Internalize Comprehension. Begin the activity with concrete or familiar contexts: Remind students to be measuring with centimeters and demonstrate how to use a protractor to draw the given angle.",
+     "supports": [
+      "Conceptual processing",
+      "Memory"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9.3",
+   "slot": "activity",
+   "title": "How Many Can You Draw?",
+   "minutes": 15,
+   "purpose": "new-concept",
+   "purposeEvidence": "The purpose of this activity is to provide an opportunity for students to see the three main results for this unit: a situation in which only a unique triangle can be made, a situation in which it is impossible to create a triangle from the given conditions, and a situation in which multiple triangles can be created from the conditions.",
+   "routines": [
+    "MLR7: Compare and Connect"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.G.A.2"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this activity, students are asked to draw as many different triangles as they can with the given conditions. The purpose of this activity is to provide an opportunity for students to see the three main results for this unit: a situation in which only a unique triangle can be made, a situation in which it is impossible to create a triangle from the given conditions, and a situation in which multiple triangles can be created from the conditions.",
+    "Students are not expected to remember which conditions lead to which results, but should become more familiar with some methods for attempting to create different triangles. They will practice including various conditions into the triangles, including the conditions in different combinations, and recognizing when the resulting triangles are identical copies or not."
+   ],
+   "launch": [
+    "Keep students in same groups. Tell students they must try at least two different times to draw a triangle with the measurements given in each problem. Give students 5 minutes of quiet work time followed by time to discuss their different triangles with a partner. Follow with a whole-class discussion. Provide access to geometry toolkits."
+   ],
+   "task": [
+    "Draw as many different triangles as you can with each of these sets of measurements:",
+    "Two angles measure \\(60^\\circ\\), and one side measures 4 cm.",
+    "Two angles measure \\(90^\\circ\\), and one side measures 4 cm.",
+    "One angle measures \\(60^\\circ\\), one angle measures \\(90^\\circ\\), and one side measures 4 cm.",
+    "Which of these sets of measurements determine one unique triangle? Explain or show your reasoning."
+   ],
+   "response": [
+    "1. Answers vary. Sample responses:",
+    "a. Two orientations of the same triangle.",
+    "[diagram: two triangles with every side labeled 4 cm and every angle labeled \\(60^\\circ\\); the second is the first turned upside down.]",
+    "b. Two attempts to draw a triangle with two \\(90^\\circ\\) angles and a 4 cm side. There is no possible triangle with these conditions.",
+    "[diagram: first attempt, a 4 cm segment with a right angle at each end; the two rays go straight up side by side and never meet. Second attempt, a 4 cm segment with a right angle at its left end; the ray goes up, and a second right angle is drawn partway up that ray, so its new ray runs off to the right, side by side with the 4 cm segment, and never meets it.]",
+    "c. Three different triangles can be made with the conditions.",
+    "[diagram: three right triangles, each with a 4 cm side. First: the 4 cm side is between the \\(60^\\circ\\) angle and the right angle; the other sides are 6.9 cm and 8 cm, and the third angle is \\(30^\\circ\\). Second: the 4 cm side is between the right angle and a \\(30^\\circ\\) angle, across from the \\(60^\\circ\\) angle; the other sides are 2.3 cm and 4.6 cm. Third: the 4 cm side is across from the right angle, between the \\(60^\\circ\\) and \\(30^\\circ\\) angles; the other sides are 2 cm and 3.5 cm.]",
+    "2. Only the first set of measurements determine a unique triangle."
+   ],
+   "misconceptions": [
+    "Some students may draw two different orientations of the same triangle for the third set of conditions, with the 4 cm side in between the \\(60^\\circ\\) and \\(90^\\circ\\) angles. Prompt them to use tracing paper to check whether their two triangles are really different (not identical copies).",
+    "Some students may say the third set of measurements determines one unique triangle, because they assume the side length must go between the two given angle measures. Remind them of the discussion about Lin’s triangle in the previous activity."
+   ],
+   "synthesis": [
+    "Ask students to indicate how many different triangles (triangles that are not identical copies) they could draw for each set of conditions. Select students to share their drawings and reasoning about the uniqueness of each problem. Discuss methods students used to try to think about other triangles that might fit the conditions.",
+    "Consider asking some of the following questions:",
+    "“Which conditions produced a unique triangle?” (the first set of conditions)",
+    "“Were there conditions that produced more than one triangle?” (the third set of conditions)",
+    "“Were there conditions you could not draw a triangle for?” (the second set of conditions)",
+    "“Why could you not draw a triangle for the second set of conditions?” (because two sides are parallel and will never intersect)",
+    "If not mentioned by students, explain to students that for the third set of conditions it is possible that all students drew identical copies using the 4 cm length as the side between the \\(60^\\circ\\) and \\(90^\\circ\\) angles. Consider asking them to think of the previous activity and to try to draw the triangle the way Lin would.",
+    "In grade 7, students do not need to know that the angles within a triangle sum to \\(180^\\circ\\). Tell them that next year they will learn more about why these different conditions determine different numbers of triangles."
+   ],
+   "extension": {
+    "task": [
+     "[image: Nine toothpicks are arranged to make 3 equilateral triangles, their bases form a horizontal line.] [image: Expand image]",
+     "In the diagram, 9 toothpicks are used to make three equilateral triangles. Figure out a way to move only 3 of the toothpicks so that the diagram has exactly 5 equilateral triangles."
+    ],
+    "response": [
+     "[diagram: a large equilateral triangle made of the nine toothpicks, split into four small equilateral triangles by three toothpicks joining the midpoints of its sides.]",
+     "There are four small equilateral triangles and one large one."
+    ]
+   },
+   "ell": [
+    {
+     "routine": "MLR7: Compare and Connect",
+     "phase": "synthesis",
+     "domains": [
+      "speaking"
+     ],
+     "principles": [
+      "support-sense-making",
+      "maximize-meta-awareness"
+     ],
+     "text": "Speaking: MLR7 Compare and Connect. Use this routine to compare and contrast the different ways students reasoned about the uniqueness of the constructed triangles. Ask students to consider what is the same and what is different about the triangles produced for each condition. Draw students’ attention to the association between the conditions given and the ability to construct unique, many, or no triangles. In this discussion, model the language used to make sense of the conditions that resulted in the three different scenarios. These exchanges strengthen students’ mathematical language use and supports them to compare geometric shapes.",
+     "principleLine": "Design Principle(s): Maximize meta-awareness; Support sense-making"
+    }
+   ],
+   "access": [
+    {
+     "area": "Action and Expression",
+     "title": "Internalize Executive Functions",
+     "text": "Action and Expression: Internalize Executive Functions. Provide students with a printed graphic organizer to categorize the different triangles by condition.",
+     "supports": [
+      "Language",
+      "Organization"
+     ]
+    }
+   ]
+  }
+ ],
+ "lessonSynthesis": [
+  "Sometimes a set of conditions result in a unique triangle. What other results can come from a set of conditions? (It could be impossible or make multiple triangles.)",
+  "If you are given a side length and two angles, what would you do to try to get started making different triangles? (Draw a line segment with the given length and put the two angles on each end. Then I would try leaving one angle on one end, but using Lin’s method of using a protractor and sliding it along for the other angle to create a triangle. Finally, I would do something similar, but switch which angle is next to the given length.)"
+ ],
+ "coolDown": {
+  "id": "9.4",
+  "title": "Checking Diego’s Triangle",
+  "minutes": 5,
+  "task": [
+   "When asked to draw a triangle with two \\(45^\\circ\\) angles and a side length of 8 cm, Diego drew this triangle.",
+   "[diagram: a triangle with a horizontal base labeled 8 cm and an angle labeled \\(45^\\circ\\) at each end of the base; the two other sides meet at the top.]",
+   "1. Do you agree with Diego’s answer?",
+   "2. Is there a different triangle Diego could have drawn that would answer the question? Explain or show your reasoning."
+  ],
+  "response": [
+   "1. Yes, I agree that Diego’s triangle has two \\(45^\\circ\\) angles and a side length of 8 cm.",
+   "2. There is another possible triangle. Diego could keep one \\(45^\\circ\\) angle next to the 8 cm side, but move the other one across from the 8 cm side."
+  ]
+ },
+ "summary": [
+  "Sometimes, we are given two different angle measures and a side length, and it is impossible to draw a triangle. For example, there is no triangle with side length 2 and angle measures \\(120^\\circ\\) and \\(100^\\circ\\):",
+  "[image: Figure of a horizontal line segment with dashed line segments forming angles at each end.] [image: Expand image]",
+  "Description: <p>In the figure a horizontal line segment is drawn and labeled 2. On the left end of the line segment, a dashed line is drawn upward and to the left. The angle formed between the dashed line and the horizontal line is labeled 120 degrees. On the right end of the horizontal line, a dashed line is drawn upward and to the right. The angle formed between the dashed line and horizontal line is labeled 100 degrees.</p>",
+  "Sometimes, we are given two different angle measures and a side length between them, and we can draw a unique triangle. For example, if we draw a triangle with a side length of 4 between angles \\(90^\\circ\\) and \\(60^\\circ\\), there is only one way they can meet up and complete to a triangle:",
+  "[image: A segment 4 units long is drawn. A dotted line is drawn perpendicular to one end of the segment, a dotted line is drawn at a 60 degree angle to the other end of the segment. The dotted lines meet.] [image: Expand image]",
+  "Any triangle drawn with these three conditions will be identical to the one above, with the same side lengths and same angle measures."
+ ],
+ "vocabulary": {
+  "receptive": [
+   "unique triangle",
+   "parallel"
+  ],
+  "productive": []
+ },
+ "languageUses": [
+  "justify"
+ ],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/2/7/9/index.html",
+  "https://im.kendallhunt.com/MS/teachers/2/7/9/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 7 Unit 7 (CC BY), transcribed from page images"
+ ]
+}

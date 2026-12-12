@@ -1,0 +1,457 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Lesson 23 is the unit’s Let’s Put it to Work lesson and its last. It has a warm-up (23.1, 5 minutes) and two activities (23.2 and 23.3, 15 minutes each), but no lesson synthesis, no cool-down, no student summary and no practice problems. The plan’s lesson-synthesis check is Premo’s.",
+  "Crux is 23.2 (Two Ways to Calculate). 23.3 (Which Way?) is the culminating task and carries IM goal 1, but IM gives it no English-learner support and its only routine is Notice and Wonder, not an MLR, so the checker would not accept it as the crux. 23.2 carries IM goal 2 and IM’s only activity English-learner support (MLR7 Compare and Connect, in the synthesis). IM also says 23.2’s approach “will be useful for tackling the next activity.”",
+  "Goal: IM gives two learning goals and there is no cool-down to decide between them. The CLO is built on goal 2 (justify that two sequences of calculations give the same result), which is 23.2’s and matches unit.json’s language progression for Lesson 23 (justify: “whether different sequences of calculations give the same result”). Goal 1 is 23.3’s.",
+  "Testable object: each student’s pair of expressions with a variable for at least one situation, and the property that makes them equivalent. IM’s synthesis requires, for each situation, an approach that writes expressions with a variable and uses properties of operations.",
+  "MLR7 is IM’s support for 23.2, at the synthesis. The run-routine (m5) follows it: quiet think time on what is the same and different about the two ways for the last situation, partners share, amplify their language. The breakdown (m9) is partners trading answers (“1.6m”, “me too”) without comparing the two ways.",
+  "unit.json has no terminology for Lesson 23 and no productive terms. Precise terms are Premo’s, from IM’s text: “equivalent”, “variable” (“an expression with a variable”) and “distributive property” (23.1’s purpose and 23.2 and 23.3’s responses).",
+  "IM’s moments: Algebra Talk running long (m2, routine definition), the term “distributive property” (m3, 23.1 purpose), MLR 7 (m5) and its breakdown (m9), one number only (m6, 23.2 synthesis), the blank start (m10, 23.2 misconception), the stop at $100 (m12, 23.3 narrative). Premo’s: ¾(t − 21) accepted (m1), 2c + 15 (m4), 2m − 0.2 (m7), the language moment (m8), 0.8x − 30 for both orders (m11).",
+  "Math checked: 23.1, ¾t − 21 is equivalent (0.75 = ¾); ¾(t − 21) is ¾t − 15.75, not equivalent; 0.75(t − 28) is 0.75t − 21; t − 0.25t − 21 is 0.75t − 21. 23.2, 2(c + 15) is 2c + 30 (c = 10: 50 both ways); 0.1b + 0.05b is 0.15b, 3b/2 · 1/10 is 1.5b · 0.1, which is 0.15b ($100: 15 both ways); 0.8(2m) is 1.6m, 2m − 0.2(2m) is 2m − 0.4m, which is 1.6m, m/5 · 8 is 0.2m · 8, which is 1.6m (10 miles: 16 both ways). m4’s 2c + 15 differs from 2c + 30 by 15. m7’s 2m − 0.2 is not 1.6m (m = 10 gives 19.8).",
+  "23.3: 20% off first, 0.8x − 30; $30 off first, 0.8(x − 30), which is 0.8x − 24. The first is always $6 less. $100: 50 against 56. $50: 10 against 16. $200: 130 against 136. Mai and Han are wrong; Jada is right; Kiran is wrong unless the purchase is small: under $37.50, 0.8x − 30 is below zero, and IM notes a store probably won’t take $30 off under $30.",
+  "IM’s text: in the IM layer, each 23.2 situation’s heading runs into its first way on one line (“… in Celsius Double the temperature …”); the web page shows them on separate lines. IM’s 23.3 narrative says “these expression”. IM’s 23.2 misconception writes “celsius” in lower case. Kept as written.",
+  "Mode: IM goal 2 says “orally, in writing, and using other representations”; the checker reads it as “in writing”, as in 7.6.18. The CLO’s mode is “in writing”.",
+  "Expressions are written in plain text in this file (no TeX), with “−” for subtraction and ¾ for three fourths, so Collab shows them as they are."
+ ],
+ "crux": "23.2",
+ "cruxWhy": "23.2 is where students write two ways of calculating as expressions with a variable and show they are equivalent. 23.3 needs that move. IM’s language support for 23.2 is Compare and Connect, in the synthesis.",
+ "object": {
+  "name": "each student’s pair of expressions",
+  "what": "Each student’s two expressions with a variable for one situation, like 2c + 30 and 2(c + 15). Then the property that shows they are equivalent."
+ },
+ "goal": "Students write two ways of doing a real calculation as expressions with a variable. They use the distributive property or combining like terms to show the two ways are equivalent.",
+ "rigorCheck": "Does every student still write both ways with a variable and name why they are equivalent, not just test one number?",
+ "watchFor": {
+  "23.1": "Calling ¾(t − 21) equivalent because ¾ is 0.75: ¾ multiplied by t only.",
+  "23.2": "Writing “add 15, then double” as 2c + 15: the 15 never doubled.",
+  "23.3": "Writing Han’s way as 0.8x − 30, so both orders look the same."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "23.1",
+   "kind": "student-thinking",
+   "see": "On the second expression, a student signals: “¾(t − 21) is equivalent. ¾ is 0.75.”",
+   "means": "They checked the number in front but multiplied ¾ by t only. By the distributive property, ¾(t − 21) is ¾t − 15.75, not ¾t − 21.",
+   "say": "What does ¾ multiply in ¾(t − 21)?",
+   "dont": "Tell them it is not equivalent.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked the student what ¾ multiplies",
+    "Let them multiply ¾ by 21 themselves",
+    "Didn’t give them the answer to the problem"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "23.1",
+   "kind": "routine-breakdown",
+   "routine": "Algebra Talk",
+   "see": "Three minutes in, the class is still sharing ways to see ¾t − 21. Three expressions are left.",
+   "means": "The Algebra Talk is spending its time on the easiest one. IM says the teacher may gather only two or three strategies per problem.",
+   "say": "One more way for this one, then the next expression.",
+   "dont": "Hear every strategy for every expression.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "It may not be possible to share every possible strategy for the given limited time; the teacher may only gather two or three distinctive strategies per problem."
+  },
+  {
+   "id": "m3",
+   "activityId": "23.1",
+   "kind": "teacher-move",
+   "see": "Students explain 0.75(t − 28) as “you times it into both.” Nobody names the property.",
+   "means": "The idea is right, but the warm-up is also for recalling the words. IM names “distributive property” as the term to bring back.",
+   "say": "That’s right. What is that property called?",
+   "dont": "Leave it unnamed because the idea was right.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "to give them an opportunity to recall relevant terminology like “distributive property.”"
+  },
+  {
+   "id": "m4",
+   "activityId": "23.2",
+   "kind": "student-thinking",
+   "see": "For the temperature, a student writes 2c + 30 for the first way and 2c + 15 for the second: “Not equivalent.”",
+   "means": "They doubled c but not the 15. Adding 15, then doubling, doubles the whole sum: 2(c + 15), which is 2c + 30.",
+   "say": "Add 15 first, then double. What gets doubled?",
+   "dont": "Write the parentheses in for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the order of the steps",
+    "Let them write the parentheses themselves",
+    "Didn’t tell them the two ways are equivalent"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "23.2",
+   "kind": "run-routine",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Quiet work is ending. Most did the temperature or the tip. A few reached miles to kilometers.",
+   "means": "Compare and Connect (MLR 7) sets the two ways for the last situation side by side. IM asks what is the same and what is different.",
+   "say": "Let’s compare the two ways of changing miles to kilometers.",
+   "runSheet": [
+    {
+     "step": "Give quiet think time: what is the same and different about the two ways for the last situation (IM)."
+    },
+    {
+     "step": "Partners share what they noticed (IM)."
+    },
+    {
+     "step": "Call a student who wrote 0.8(2m), then one who wrote m/5 · 8."
+    },
+    {
+     "step": "Listen for and amplify the words students use for why the ways are equivalent (IM)."
+    },
+    {
+     "step": "Connect: 20% off an amount is 80% of it, so both ways are 1.6m (IM)."
+    }
+   ],
+   "dont": "Read out both answers and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Use this routine to prepare students for the whole-class discussion.",
+   "rehearse": true,
+   "criteria": [
+    "Gave quiet think time before partners talked",
+    "Asked what is the same and different about the two ways",
+    "Connected decreasing by 20% with multiplying by 0.8"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "23.2",
+   "kind": "student-thinking",
+   "see": "A student writes: “$100 bill. 10 + 5 is 15. 300 ÷ 2 ÷ 10 is 15. Equivalent.”",
+   "means": "Both ways give 15 for $100, which is right. But one bill doesn’t show every bill. IM wants expressions with a variable for each situation.",
+   "say": "Will it work for every bill? How could you show that?",
+   "dont": "Accept one number as the proof.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Be sure to include, for each situation, an approach that involves writing expressions that contain a variable and using properties of operations to show that they are equivalent."
+  },
+  {
+   "id": "m7",
+   "activityId": "23.2",
+   "kind": "student-thinking",
+   "see": "For miles to kilometers, a student writes 2m − 0.2 for “double it, then decrease the result by 20%.”",
+   "means": "They took away 0.2, not 20% of 2m. 20% of 2m is 0.2(2m), so the first way is 2m − 0.2(2m), which is 1.6m.",
+   "say": "20% of what? Write that part with m.",
+   "dont": "Write 0.8(2m) for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m8",
+   "activityId": "23.2",
+   "kind": "language",
+   "routine": "MLR7: Compare and Connect",
+   "see": "In the discussion, a student says of the miles: “They both come out the same. I tried 10.”",
+   "means": "10 miles gives 16 both ways, which is right. But one number doesn’t show every number. Written with m, both ways are 1.6m.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to each way. Show me what you wrote for m.",
+     "move": "They point to each expression and say it with “The first way is ___.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write each way under the other and circle the m in both."
+    },
+    "developing": {
+     "say": "What does m stand for? Say both ways with m.",
+     "move": "With the supports for their level, they say what m stands for, then both expressions. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write both expressions, then draw an arrow from each to 1.6m."
+    },
+    "expanding": {
+     "say": "Why does it work for any number of miles, not just 10?",
+     "move": "They explain that both expressions are equivalent to 1.6m, so they match for any m. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write both ways with m and show each step to 1.6m."
+    }
+   },
+   "dont": "Say “it works for any number” for them and move on.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level to say the ways with m",
+    "Matched the way in to the student’s level",
+    "Didn’t give the reason for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "23.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Partners trade answers: “I got 1.6m.” “Me too.” They sit back and wait.",
+   "means": "Compare and Connect (MLR 7) has slipped: the answers matched, but nobody compared how the two ways got there.",
+   "say": "Same answer. Now what is the same and different about the two ways?",
+   "dont": "Take the matching answers and start the discussion.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Give students quiet think time to consider what is the same and what is different about the two different ways of calculating the last situation.",
+   "rehearse": true,
+   "criteria": [
+    "Sent partners back to the two ways, not the answers",
+    "Asked what is the same and what is different",
+    "Didn’t start the discussion on matching answers alone"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "23.2",
+   "kind": "student-thinking",
+   "see": "Four minutes in, a student’s page is blank: “I don’t know what the temperature is.”",
+   "means": "With no number, they don’t know where to start. IM says to calculate with a few values first, then use the same steps for any value.",
+   "say": "Try 0 degrees, then 10, both ways. Then use a letter.",
+   "dont": "Give them the expressions.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "For students who have trouble getting started, ask them to first calculate using a few specific values."
+  },
+  {
+   "id": "m11",
+   "activityId": "23.3",
+   "kind": "student-thinking",
+   "see": "A student writes 0.8x − 30 for Jada’s way and 0.8x − 30 for Han’s: “Mai is right.”",
+   "means": "For Han’s way they took 20% off x but not off the 30. Han’s way is 0.8(x − 30), which is 0.8x − 24 by the distributive property.",
+   "say": "Han takes $30 off first. Then 20% off what?",
+   "dont": "Tell them Jada is right.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the order of Han’s steps",
+    "Let them use the distributive property themselves",
+    "Didn’t say which student is right"
+   ]
+  },
+  {
+   "id": "m12",
+   "activityId": "23.3",
+   "kind": "teacher-move",
+   "see": "A pair found $50 and $56 for a $100 purchase. They wrote “Jada” and stopped.",
+   "means": "They are right for $100, but one amount can’t rule out Kiran. IM says to ask for an expression with a variable for the purchase.",
+   "say": "Is that true for any amount? Write it with x for the purchase.",
+   "dont": "Accept one amount and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "consider asking them to try writing an expression using a variable to represent the purchase amount."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "23.1",
+   "type": "build",
+   "says": "“0.75(t − 28) is equivalent because of the distributive property.”",
+   "why": "They multiply 0.75 by each term: 0.75 times 28 is 21.",
+   "shows": "They can use the distributive property with decimals.",
+   "from": "im",
+   "evidence": "is equivalent because of the distributive property."
+  },
+  {
+   "activityId": "23.1",
+   "type": "error",
+   "says": "“¾(t − 21) is equivalent, because ¾ is 0.75.”",
+   "why": "They multiply ¾ by t but not by 21.",
+   "shows": "They know ¾ is 0.75. Distributing to every term is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "23.1",
+   "type": "build",
+   "says": "“t − 0.25t is 0.75t, so t − 0.25t − 21 is equivalent.”",
+   "why": "They combine t and −0.25t.",
+   "shows": "They can combine like terms.",
+   "from": "im",
+   "evidence": "is equivalent because if you combine"
+  },
+  {
+   "activityId": "23.2",
+   "type": "build",
+   "says": "2c + 30 and 2(c + 15)",
+   "why": "They write both ways with c for the temperature in Celsius.",
+   "shows": "They can turn steps into an expression with a variable.",
+   "from": "im",
+   "evidence": "These are equivalent because of the distributive property."
+  },
+  {
+   "activityId": "23.2",
+   "type": "error",
+   "says": "“2c + 15. Not equivalent.”",
+   "why": "They double c but not the 15.",
+   "shows": "They use a variable. Parentheses for “then double the result” are next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "23.2",
+   "type": "almost",
+   "says": "“A $100 bill gives $15 both ways, so they’re equivalent.”",
+   "why": "They test one number.",
+   "shows": "They check both ways. Showing it for every bill, with a variable, is next.",
+   "from": "im",
+   "evidence": "Be sure to include, for each situation, an approach that involves writing expressions that contain a variable and using properties of operations to show that they are equivalent."
+  },
+  {
+   "activityId": "23.2",
+   "type": "error",
+   "says": "2m − 0.2 for “decrease the result by 20%”",
+   "why": "They take away 0.2, not 20% of 2m.",
+   "shows": "They know 20% is 0.2. Taking 20% of the amount is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "23.2",
+   "type": "build",
+   "says": "“0.8(2m) is 1.6m, and m/5 · 8 is 1.6m too.”",
+   "why": "They rewrite each way until both are 1.6m.",
+   "shows": "They show equivalence for any number of miles.",
+   "from": "im",
+   "evidence": "After rearranging and multiplying, this is also equivalent to"
+  },
+  {
+   "activityId": "23.2",
+   "type": "stretch",
+   "says": "“Decreasing by 20% is the same as multiplying by 0.8.”",
+   "why": "They see 20% off as 80% of the amount.",
+   "shows": "They have the shortcut 23.3 needs.",
+   "from": "im",
+   "evidence": "emphasizing that 20% off an amount is the same as 80% of the amount."
+  },
+  {
+   "activityId": "23.2",
+   "type": "language",
+   "says": "“They both come out the same. I tried 10.”",
+   "why": "The work is ahead of the words for why two ways always match.",
+   "shows": "They see the two ways agree. Saying it with a variable is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "23.3",
+   "type": "build",
+   "says": "“On $100, 20% off first leaves $50. $30 off first leaves $56.”",
+   "why": "They try one purchase amount both ways.",
+   "shows": "They can apply both coupons in order.",
+   "from": "im",
+   "evidence": "So if your purchase was $100, it’s better to apply the 20% off coupon first."
+  },
+  {
+   "activityId": "23.3",
+   "type": "error",
+   "says": "“0.8(x − 30) is 0.8x − 30, so Mai is right.”",
+   "why": "They take 20% off x but not off the 30.",
+   "shows": "They write both orders with x. Distributing to the 30 is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "23.3",
+   "type": "stretch",
+   "says": "“0.8x − 30 against 0.8x − 24: always $6 less with 20% off first.”",
+   "why": "They compare the two expressions for any purchase.",
+   "shows": "They justify a choice for every amount, not one.",
+   "from": "im",
+   "evidence": "your resulting bill will always be $6 less if you use the 20% off coupon first."
+  },
+  {
+   "activityId": "23.3",
+   "type": "almost",
+   "says": "“Kiran is right: under $30, they won’t take $30 off.”",
+   "why": "They think about what the store allows.",
+   "shows": "They model the real situation. Comparing the two orders for other amounts is next.",
+   "from": "im",
+   "evidence": "Students may notice that if you spend less than $30, the store probably won’t let you take $30 off."
+  }
+ ],
+ "predict": {
+  "context": "Students write two ways of calculating for one or more situations, like Celsius to Fahrenheit, as expressions with a variable. Then the class compares the miles to kilometers ways.",
+  "question": "What will students write for “Add 15 to the temperature in Celsius, then double the result”?",
+  "countQuestion": "How many students will write both ways with a variable for at least one situation?",
+  "countUnit": "students will write both ways with a variable for at least one situation.",
+  "tell": "If few do, they are likely testing numbers or dropping parentheses, like 2c + 15. Ask what gets doubled: the first moment you’ll rehearse.",
+  "activityIds": [
+   "23.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR7: Compare and Connect",
+  "phase": "synthesis",
+  "produceToday": [
+   "equivalent",
+   "variable",
+   "distributive property",
+   "expression",
+   "stands for",
+   "if",
+   "because",
+   "so"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In the discussion, they point to each way and read its expression. They can work it out first in any language they share with a partner.",
+    "frame": "The first way is ___. The second way is ___. They are equivalent because ___.",
+    "does": "They can write one way as an expression.",
+    "reaching": "Saying both ways, one after the other, and that they match.",
+    "stretch": "Both ways give ___ for any ___ because ___."
+   },
+   "developing": {
+    "entry": "In the discussion, they say what the variable stands for and both expressions, with their supports. They can work it out first in any language they share with a partner.",
+    "frame": "If the variable ___ stands for ___, the first way is ___ and the second is ___.",
+    "does": "They can say what a variable stands for.",
+    "reaching": "Naming the property that makes the two expressions equivalent.",
+    "stretch": "This works for every number because the variable stands for any ___."
+   },
+   "expanding": {
+    "entry": "In the discussion, they explain why the two ways match and compare them with a classmate’s. They can work it out first in any language they share with a partner.",
+    "frame": "If the variable ___ stands for ___, the first way is ___ and the second is ___. These are equivalent by the ___ because ___.",
+    "does": "They can explain one step from one expression to the other.",
+    "reaching": "Justifying that the ways match for every value, not one number.",
+    "stretch": "Writing each way with a variable shows they match every time, not only for ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "23.1",
+   "note": "If short, gather one strategy per expression and save the time for ¾(t − 21). Keep the words “distributive property.”"
+  },
+  {
+   "activityId": "23.2",
+   "note": "Three Reads is tight in 15 minutes: one question per read. IM lets each student do 1, 2 or all situations. Never cut comparing the miles ways."
+  },
+  {
+   "activityId": "23.3",
+   "note": "If short, keep notice and wonder to two of each and ask IM’s “Does it matter?” Keep the expressions with x."
+  }
+ ],
+ "neverCut": [
+  "Writing both ways with a variable",
+  "Comparing the two ways for miles to kilometers",
+  "20% off is the same as 80% of the amount",
+  "The coupon expressions with x for the purchase"
+ ],
+ "inClass": {
+  "launch": "Pick a letter for the amount. Write each way as an expression, then show they match.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m4",
+   "m8",
+   "m9"
+  ],
+  "sequence": [
+   "A student who wrote 2c + 30 and 2(c + 15) for the temperature",
+   "A student who wrote 0.8(2m) for the first miles way",
+   "A student who wrote m/5 · 8 and got 1.6m"
+  ]
+ },
+ "beforeClass": [
+  "For the warm-up: the four expressions, to show one at a time (IM).",
+  "For the warm-up: sticky notes or mini whiteboards, for students who need them (IM).",
+  "For 23.2: calculators, for students who need them (IM).",
+  "For 23.2: decide who does 1, 2 or all three situations (IM).",
+  "For 23.2: space on the board beside the miles situation to write students’ words.",
+  "For 23.3: the image of the two coupons, for all to see (IM)."
+ ]
+}

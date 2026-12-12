@@ -1,0 +1,417 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 7.7.6 and 7.7.1.",
+  "Crux is 9.3 (How Many Can You Draw?). 9.2 is plausible: it is where Lin’s triangle first shows that two angles and a side need not fix one triangle. But 9.3 is where students meet all three results (one triangle, none, many) and must justify which set determines a unique triangle, and the cool-down asks the same of two 45-degree angles and an 8 cm side.",
+  "IM’s English-learner support for 9.3 is MLR7 Compare and Connect, in the synthesis, and IM lists the routine for 9.3. The run-routine (m8) follows IM’s support: compare the triangles drawn for each set and link the conditions to one, many or no triangles. m9 (comparing looks, not conditions) is Premo’s reading of it. Three Reads is in the plan as for every crux.",
+  "Testable object: Lin’s triangle drawings. In 9.2 every student draws a triangle with a 75-degree angle, a 45-degree angle and a 5 cm side, most with the side between the angles. 9.3’s third set (60, 90, 4 cm) tests whether they now move the side.",
+  "Goal: IM gives two goals. The cool-down (is there a different triangle with two 45-degree angles and an 8 cm side?) tests goal 2, justifying in writing whether two angles and a side determine one unique triangle. The CLO rests on goal 2. Goal 1 (draw, and describe orally how many) is the drawing in 9.2 and 9.3.",
+  "unit.json’s language progression names Lesson 9 for “justify: whether or not measurements determine identical copies,” which is the crux. Terminology for Lesson 9: unique triangle and parallel, both receptive; no productive terms. Precise terms are IM’s “unique triangle” and “identical copy,” and “side length” and “angle measure” from Lesson 6’s productive list.",
+  "IM’s own moments: moving past the obvious reason in the warm-up (m1); the side always between the angles in Lin’s triangle (m2); turned copies counted as different (m4); the third set called unique (m5); Compare and Connect (m8). Premo’s: Andre’s triangles called identical because the angles match (m3), the two 90-degree drawings blamed on measuring (m6), the language moment (m7) and the routine slipping (m9).",
+  "Math checked by hand. 9.2: Jada’s triangle is one angle only; Andre’s fixes the third angle at 60 degrees (180 − 75 − 45) but not the size; Lin’s 5 cm side can be any side. IM’s synthesis figure checks: Lin’s is 5 cm between 75 and 60 degrees, so the 45-degree angle is across from it; law of sines gives sides 6.1 and 6.8, as printed. 9.3: two 60-degree angles force a third 60, so every try is the same equilateral triangle with 4 cm sides; two 90-degree angles give parallel sides; 60 and 90 with a 4 cm side gives three triangles (4 cm next to both angles, legs 4 and 6.9, hypotenuse 8; 4 cm across from 60, other leg 2.3, hypotenuse 4.6; 4 cm across from 90, legs 2 and 3.5). Cool-down: 8 cm between the 45-degree angles gives legs about 5.7; 8 cm next to one and across from the other gives legs 8 and 8. Lesson-synthesis check (practice problem 2): 90 and 20 degrees with the 6-unit side between them gives one triangle.",
+  "IM’s text: 9.1’s figure labels the triangles A to D, but the printed responses call them Figure 1 to Figure 4. Premo uses the letters. The extension (toothpicks) needs no angle sum. In 9.2 IM’s figure of Andre’s triangle has a 6 cm side; any size fits.",
+  "Premo text writes “degrees” in words. IM’s questions are not numbered in the web text; Premo’s cards say what each set gives."
+ ],
+ "crux": "9.3",
+ "cruxWhy": "9.3 is where students draw each set of measurements more than once and justify which set determines a unique triangle. The cool-down asks the same. IM’s language support for 9.3 is Compare and Connect, in the synthesis.",
+ "object": {
+  "name": "Lin’s triangle drawings",
+  "what": "Each student’s triangle from 9.2 with a 75-degree angle, a 45-degree angle and a 5 cm side, most with the side between the angles. 9.3 asks whether the side must go there."
+ },
+ "goal": "Students draw triangles from two angles and a side, and find one triangle, more than one, or none. They justify, in writing, whether the measurements determine a unique triangle.",
+ "rigorCheck": "Does every student still draw Lin’s triangle, then draw the third set more than once and justify whether it determines a unique triangle?",
+ "watchFor": {
+  "9.1": "“A doesn’t belong. It has three equal angles.”",
+  "9.2": "“We both put the 5 cm side between the angles. So it’s a copy.”",
+  "9.3": "“The third set is unique. The 4 cm side goes between the angles.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "9.1",
+   "kind": "student-thinking",
+   "see": "A student says: “A doesn’t belong. It has three equal angles.” The group moves on to B.",
+   "means": "The reason is true, but it is the obvious one. IM wants reasons from geometric properties, like A’s sides looking equal.",
+   "say": "What else is true about A? Look at its sides.",
+   "dont": "Accept the first reason and move to the next figure.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Encourage students to move past the obvious reasons (e.g., Figure A has 3 equal angles) and find reasons based on geometrical properties"
+  },
+  {
+   "id": "m2",
+   "activityId": "9.2",
+   "kind": "im-misconception",
+   "see": "A pair compares Lin’s triangle. Both drew the 5 cm side between the 75-degree and 45-degree angles: “Ours match. So it’s an identical copy.”",
+   "means": "Their triangles are correct. They assume the side must go between the angles. The task never says so.",
+   "say": "Does the task say where the 5 cm side goes?",
+   "dont": "Show them IM’s picture of Lin’s triangle now.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may have trouble recognizing that Lin’s triangle could have the pieces described in different orders. They are likely to immediately think of the side being between the two angles and not visualize other arrangements.",
+   "rehearse": true,
+   "criteria": [
+    "Sent the pair back to what the task says",
+    "Asked where else the side could go",
+    "Didn’t reveal Lin’s triangle before the synthesis"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "9.2",
+   "kind": "student-thinking",
+   "see": "A student holds their Andre’s triangle beside their partner’s, which is much bigger: “Same angles, 75 and 45. They’re identical copies.”",
+   "means": "The angles do match, which is a good check. Identical copies must also have the same side lengths; these are scaled copies.",
+   "say": "Lay one on top of the other. Do they match exactly?",
+   "dont": "Tell them size matters and move on.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Had them lay one triangle on the other",
+    "Asked about side lengths as well as angles",
+    "Didn’t tell them the answer"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "9.3",
+   "kind": "im-misconception",
+   "see": "For the third set, a student shows two triangles: “I made two. This one points up, this one points down.”",
+   "means": "They are trying for different triangles, which is the task. A turned copy is still the same triangle.",
+   "say": "Trace one. Does it fit on the other?",
+   "dont": "Count both and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Prompt them to use tracing paper to check whether their two triangles are really different (not identical copies)."
+  },
+  {
+   "id": "m5",
+   "activityId": "9.3",
+   "kind": "im-misconception",
+   "see": "A student writes for the third set: “Unique. The 4 cm side goes between the 60 and the 90.”",
+   "means": "Their triangle fits the set. They assume the side goes between the angles, as many did with Lin’s triangle.",
+   "say": "Remember Lin’s triangle. Where else could the 4 cm side go?",
+   "dont": "Draw the other triangles for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may say the third set of measurements determines one unique triangle, because they assume the side length must go between the two given angle measures. Remind them of the discussion about Lin’s triangle in the previous activity.",
+   "rehearse": true,
+   "criteria": [
+    "Linked the third set back to Lin’s triangle",
+    "Asked where else the side could go",
+    "Didn’t draw the other triangles for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "9.3",
+   "kind": "student-thinking",
+   "see": "A student erases a second try at two 90-degree angles on a 4 cm side: “I keep messing up. The lines never meet.”",
+   "means": "They found the result: no triangle fits. They think it is their mistake.",
+   "say": "What if no triangle fits? What do the sides do?",
+   "dont": "Hand them a protractor and tell them to start over.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m7",
+   "activityId": "9.3",
+   "kind": "language",
+   "see": "In partner talk, a student holds up two drawings for the third set: “This one, this one. Different. So no.”",
+   "means": "They found more than one triangle, which is right. They need to say where the side goes in each, and so whether the set determines a unique triangle.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me the 4 cm side in each. Same place?",
+     "move": "They point to the side in each drawing and to the angles beside it. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point to the side in each drawing, then lay one on the other to show they don’t match."
+    },
+    "developing": {
+     "say": "Where is the side in each? Say it with the frame.",
+     "move": "With the supports for their level, they tell a partner where the side goes in each and whether the set is unique. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They trace one triangle and lay it on the other to show they are not identical copies."
+    },
+    "expanding": {
+     "say": "Justify it so someone who can’t see your drawings believes you.",
+     "move": "They justify why the third set makes more than one triangle, then say why the first set makes only one. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They sketch the third set’s triangles side by side and mark the side length in each."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level where the side goes in each drawing",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "9.3",
+   "kind": "run-routine",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Work time is over. You picked students’ drawings for each set, including two different triangles for the third set and a failed try at the second.",
+   "means": "Compare and Connect puts the drawings for each set side by side. IM links the conditions given to one, many or no triangles.",
+   "say": "What is the same and different about these triangles?",
+   "runSheet": [
+    {
+     "step": "Ask how many different triangles each student could draw for each set (IM)."
+    },
+    {
+     "step": "Display chosen drawings for each set side by side (IM)."
+    },
+    {
+     "step": "Ask what is the same and what is different about the triangles for each set (IM)."
+    },
+    {
+     "step": "Link each set’s conditions to its result: unique, many, or no triangles (IM)."
+    }
+   ],
+   "dont": "Tell the class which set is unique before they compare.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask students to consider what is the same and what is different about the triangles produced for each condition.",
+   "rehearse": true,
+   "criteria": [
+    "Showed the drawings for each set side by side",
+    "Asked what is the same and what is different",
+    "Linked each set’s conditions to its result"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "9.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Asked what is different about the third set’s triangles, students say: “That one’s skinny.” “That one’s bigger.” Nobody mentions where the side goes.",
+   "means": "They compare how the triangles look, which is a start. The routine works when they link the difference to the conditions: where the 4 cm side sits.",
+   "say": "Find the 4 cm side in each. Where is it?",
+   "dont": "Accept “they look different” and move on to the next set.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Draw students’ attention to the association between the conditions given and the ability to construct unique, many, or no triangles.",
+   "rehearse": true,
+   "criteria": [
+    "Moved students from looks to the conditions",
+    "Had them find the side in each triangle",
+    "Didn’t accept “they look different” as the reason"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "9.1",
+   "type": "build",
+   "says": "“B doesn’t belong. It’s the only triangle with an obtuse angle.”",
+   "why": "They sort the triangles by their angles.",
+   "shows": "They give a reason from a geometric property, as IM wants.",
+   "from": "im",
+   "evidence": "Only triangle with an obtuse angle."
+  },
+  {
+   "activityId": "9.1",
+   "type": "almost",
+   "says": "“A doesn’t belong. It has three equal angles.”",
+   "why": "They take the first reason they see.",
+   "shows": "They read the angle labels. Looking at the sides too is next.",
+   "from": "im",
+   "evidence": "Figure A has 3 equal angles"
+  },
+  {
+   "activityId": "9.2",
+   "type": "error",
+   "says": "“Lin’s is unique. We both put the 5 cm side between the angles.”",
+   "why": "They place the side between the angles without noticing it is a choice.",
+   "shows": "They can draw a triangle from three measures. Moving the side is next.",
+   "from": "im",
+   "evidence": "They are likely to immediately think of the side being between the two angles and not visualize other arrangements."
+  },
+  {
+   "activityId": "9.2",
+   "type": "error",
+   "says": "“Our Andre’s triangles have 75 and 45 degrees. They’re identical.”",
+   "why": "They check the angles and not the side lengths.",
+   "shows": "They compare angle measures. Checking side lengths too is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.2",
+   "type": "build",
+   "says": "“Jada’s is too vague. I can choose lots of other angles and sides.”",
+   "why": "They see one angle leaves the rest of the triangle open.",
+   "shows": "They test a description against more than one drawing.",
+   "from": "im",
+   "evidence": "The description of Jada’s triangle is very vague."
+  },
+  {
+   "activityId": "9.2",
+   "type": "build",
+   "says": "“Lin’s 5 cm side could be any of the three sides.”",
+   "why": "They read the conditions and see the side’s place is not given.",
+   "shows": "They see why Lin’s description does not fix one triangle, IM’s point.",
+   "from": "im",
+   "evidence": "actually you could make any of the three sides be the 5 cm length"
+  },
+  {
+   "activityId": "9.3",
+   "type": "build",
+   "says": "“Two 60-degree angles and a 4 cm side. I only get one triangle, just turned.”",
+   "why": "They try twice and get the same triangle each time.",
+   "shows": "They see this set determines a unique triangle.",
+   "from": "im",
+   "evidence": "Two orientations of the same triangle."
+  },
+  {
+   "activityId": "9.3",
+   "type": "almost",
+   "says": "“My two 90-degree tries never close. I must have measured wrong.”",
+   "why": "They expect every set to make a triangle.",
+   "shows": "They drew it carefully. Seeing that no triangle fits is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.3",
+   "type": "build",
+   "says": "“Two 90-degree angles can’t make a triangle. The sides are parallel and never meet.”",
+   "why": "They watch the two sides run side by side.",
+   "shows": "They can say why some conditions make no triangle.",
+   "from": "im",
+   "evidence": "because two sides are parallel and will never intersect"
+  },
+  {
+   "activityId": "9.3",
+   "type": "error",
+   "says": "“The third set is unique. The 4 cm side goes between the 60 and the 90.”",
+   "why": "They put the side between the angles, as with Lin’s triangle.",
+   "shows": "They can draw the set once. Moving the side is next.",
+   "from": "im",
+   "evidence": "because they assume the side length must go between the two given angle measures"
+  },
+  {
+   "activityId": "9.3",
+   "type": "error",
+   "says": "“I drew two different triangles. One points up, one points down.”",
+   "why": "They count a turned copy as a new triangle.",
+   "shows": "They look for more than one triangle. Checking with tracing paper is next.",
+   "from": "im",
+   "evidence": "Some students may draw two different orientations of the same triangle for the third set of conditions"
+  },
+  {
+   "activityId": "9.3",
+   "type": "build",
+   "says": "“I kept the 60 on the 4 cm side and slid the 90 along, like Lin’s method. Another triangle.”",
+   "why": "They use the protractor-and-ruler method from 9.2’s synthesis.",
+   "shows": "They have a method for finding other triangles, as IM wants.",
+   "from": "im",
+   "evidence": "try to draw the triangle the way Lin would"
+  },
+  {
+   "activityId": "9.3",
+   "type": "stretch",
+   "says": "“Three triangles: the 4 cm side next to both angles, across from the 60, or across from the 90.”",
+   "why": "They try every place the side can go.",
+   "shows": "They find all the triangles the conditions allow.",
+   "from": "im",
+   "evidence": "Three different triangles can be made with the conditions."
+  },
+  {
+   "activityId": "9.3",
+   "type": "language",
+   "says": "“This one, this one. Different. So no.”",
+   "why": "The reasoning is ahead of the words for it.",
+   "shows": "They know the set is not unique. Saying where the side goes is next.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Students draw triangles for three sets of measurements, each with two angles and a 4 cm side, then decide which sets determine a unique triangle.",
+  "question": "What will students say about the third set, a 60-degree angle, a 90-degree angle and a 4 cm side? Will they say why?",
+  "countQuestion": "How many students will draw more than one triangle for the third set, and say why?",
+  "countUnit": "students will draw more than one triangle for the third set, and say why.",
+  "tell": "If few do, students will put the 4 cm side between the angles and call it unique. Ask where else it could go: the first crux moment you’ll rehearse.",
+  "activityIds": [
+   "9.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR7: Compare and Connect",
+  "phase": "synthesis",
+  "produceToday": [
+   "unique triangle",
+   "identical copy",
+   "side length",
+   "angle measures",
+   "determine",
+   "between",
+   "across from",
+   "so",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In partner talk, they point to the side in each drawing. In the synthesis, they hold up their drawings for a set and show if they match. They can work it out first in any language they share with a partner.",
+    "frame": "I drew ___ different triangles, so the measurements ___ determine a unique triangle.",
+    "does": "They can draw a set more than once and show whether the triangles match.",
+    "reaching": "Saying how many triangles they drew, and so whether the set is unique.",
+    "stretch": "The side length is between the angles in one triangle, but ___ in the other."
+   },
+   "developing": {
+    "entry": "In partner talk, they justify one set with their supports. In the synthesis, they say what is the same and different about the triangles for a set. They can work it out first in any language they share with a partner.",
+    "frame": "These measurements ___ determine a unique triangle, because the side length ___.",
+    "does": "They can say whether a set is unique and point to where the side goes.",
+    "reaching": "Justifying with the conditions: where the side length can go, and so how many triangles.",
+    "stretch": "One set makes no triangle, because ___. Another makes more than one, because ___."
+   },
+   "expanding": {
+    "entry": "In the synthesis, they compare the triangles for a set aloud, then say how its conditions differ from another set’s. They can work it out first in any language they share with a partner.",
+    "frame": "The measurements determine ___ triangles, because the side length can be ___ the angle measures.",
+    "does": "They can justify in their own words why a set makes more than one triangle.",
+    "reaching": "Justifying all three sets, and linking each set’s conditions to one, many or no triangles.",
+    "stretch": "If the side length had to go between the two angles, the triangle would be ___, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "9.1",
+   "note": "If short, take one reason per figure. Keep it to 5 minutes."
+  },
+  {
+   "activityId": "9.2",
+   "note": "If short, give Jada’s triangle less time. Never cut Lin’s triangle, the reveal of IM’s picture, or Lin’s method."
+  },
+  {
+   "activityId": "9.3",
+   "note": "Three Reads adds about 2 minutes: keep each read to one question. Never cut the third set or the synthesis."
+  }
+ ],
+ "neverCut": [
+  "Every student draws Lin’s triangle",
+  "IM’s picture of Lin’s triangle shown",
+  "Lin’s method modeled before 9.3",
+  "The third set drawn at least twice",
+  "Each set justified, not only counted"
+ ],
+ "inClass": {
+  "launch": "Your drawings of Lin’s triangle matched. Must every set of measurements give one triangle?",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m5",
+   "m7",
+   "m9"
+  ],
+  "sequence": [
+   "A student whose first set gave the same triangle, turned",
+   "A student whose two 90-degree angles never met",
+   "A student with two or three different triangles for the third set"
+  ]
+ },
+ "beforeClass": [
+  "Geometry toolkits, with rulers marked in centimeters, protractors and tracing paper (IM).",
+  "IM’s picture of Jada’s, Andre’s and Lin’s triangles from 9.2’s synthesis, ready to display.",
+  "Practice Lin’s method once: protractor along the ray, ruler at 45 degrees, slide both (IM).",
+  "Optional: a printed graphic organizer to sort triangles by set (IM)."
+ ]
+}

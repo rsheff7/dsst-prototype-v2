@@ -1,0 +1,110 @@
+{
+  "code": "7.6.21",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two. Frame 1 (“The error is in the step ___. You should ___ instead of ___.”) is used for 21.2; frame 2 (“___ is equivalent to ___ because ___.”) for the cool-down and 21.3.",
+    "21.1 has no strong sentence, so it shows IM’s response (fallback), as the Unit 3 content review decided for warm-ups.",
+    "Checked by hand: 21.2, −3 times 4 is −12 and −3 times −9x is 27x, so 8 − 3(4 − 9x) is 8 − 12 + 27x, which is 27x − 4. 21.3, (8x − 9) − 12x + 5 and the original both come to −4x − 4. Cool-down: 4 + 16x − 12(1 + 2x) is 4 + 16x − 12 − 24x, which is −8x − 8; the original 16x − 12 − 24x + 4 is −8x − 8.",
+    "Pairs come from the plan’s misconceptions and back-pocket questions, in order (one to one in all three activities)."
+  ],
+  "clo": {
+    "content": "Students will write expressions with fewer terms that are equivalent to a given expression with negatives and parentheses.",
+    "language": "Students will explain in writing where a rewritten expression stops being equivalent, and how to fix that step."
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "4 + 16x − 12(1 + 2x) is equivalent to 16x − 12 − 24x + 4 because distributing −12 gives 4 + 16x − 12 − 24x. Both come to −8x − 8, so −8x − 8 is equivalent too.",
+    "mathChecked": true
+  },
+  "activities": {
+    "21.1": {
+      "stamp": "A minus in front of 2(3 + 7) subtracts the whole product. So 2 · 3 and 2 · 7 are both subtracted; the third statement adds 2 · 7.",
+      "reads": {
+        "r1": "We decide which of four statements are true.",
+        "r2": "Each statement starts with 4 − 2(3 + 7) and rewrites it a different way.",
+        "r3": "Select all the true statements. Be ready to explain your reasoning."
+      },
+      "monitor": {
+        "directionsCfs": "Select all the statements that are true (IM). Be ready to explain how you know.",
+        "grouping": "Pairs: 3 minutes of quiet work, then partner talk, then the whole class (IM).",
+        "strategies": "Who evaluates each side, and who reasons about operations and properties (IM). Who works left to right."
+      },
+      "synthesis": {
+        "prompts": [
+          "Why are the true statements true?",
+          "Who evaluated each side? Who used a property?",
+          "Why is the third statement false?",
+          "What gets subtracted from 4 on the left side?"
+        ],
+        "stamps": [
+          "The order of operations is just a convention, but we need to all follow one convention so that we can communicate mathematically (IM).",
+          "In the third statement, only 2 · 3 is subtracted and 2 · 7 is added, so the sides differ."
+        ]
+      },
+      "responses": [
+        "Ask: “Work out each side. Do you get the same number?” If they stall: “On the left, is 2 · 7 added or subtracted?” Let the student find that the sides don’t match.",
+        "Ask: “What gets subtracted from 4?” If they stall: “Which comes first here, subtracting or multiplying?” Let the student redo the left side."
+      ]
+    },
+    "21.2": {
+      "stamp": "8 − 3(4 − 9x) is equivalent to 27x − 4: the 3 multiplies both terms, and the whole product is subtracted. Only Jada is right.",
+      "strongSentence": "The error is in the step 8 − 12 − 27x. You should distribute −3 to each term, so you get 27x instead of −27x.",
+      "mathChecked": true,
+      "monitor": {
+        "directionsCfs": "Find the errors, then write to one student: “The error is in the step ___. You should ___ instead of ___.”",
+        "grouping": "Three Reads, 5 minutes of quiet work, then each student writes an error note and reads it to a partner, then the whole class (IM).",
+        "strategies": "Who tests values and who reasons with properties. Who agrees with Lin after testing x = 1. Whose note names a step and a fix."
+      },
+      "synthesis": {
+        "prompts": [
+          "Where does the work stop being equivalent?",
+          "Which way do you see it?",
+          "What value of x shows where it breaks?",
+          "How does adding the opposite help with the signs?"
+        ],
+        "stamps": [
+          "A handy approach is to rewrite subtraction operations as adding the opposite (IM).",
+          "The steps can be used to identify where the error occurs—where the expressions are no longer equal for a value of the variable (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “What does the 3 multiply? What is subtracted from 8?” Let the student find that multiplying comes before subtracting.",
+        "Ask: “Can 4 and 9x be combined? Why or why not?” Let the student find that only like terms combine.",
+        "Ask: “Try x as 2. Does Lin’s still match?” If they stall: “Do equivalent expressions match for one value, or for every value?” Let the student find that Lin’s doesn’t match.",
+        "Ask: “Negative times negative: what sign is the product?” Let the student find that −3 times −9x is 27x.",
+        "Ask: “Which step, and what instead? Use the frame.” If they stall: “Which of Noah’s lines is the first wrong one?” Let the student name the step and the fix."
+      ]
+    },
+    "21.3": {
+      "stamp": "Where parentheses go can change the expression. Grouping terms in order keeps it equivalent; parentheses after a minus or a multiplier change it.",
+      "strongSentence": "(8x − 9) − 12x + 5 is equivalent to 8x − 9 − 12x + 5 because the parentheses group terms that are already in order. Both come to −4x − 4.",
+      "mathChecked": true,
+      "reads": {
+        "r1": "Diego’s quiz expression was supposed to have one set of parentheses.",
+        "r2": "The expression is 8x − 9 − 12x + 5. Parentheses can go anywhere, even inside 8x.",
+        "r3": "Find places that keep it equivalent, and places that don’t."
+      },
+      "monitor": {
+        "directionsCfs": "Place the parentheses, then explain: “___ is equivalent to ___ because ___.”",
+        "grouping": "Pairs: both questions alone, then trade one expression with a partner, then the whole class (IM).",
+        "strategies": "Who breaks up a term, like 8(x − 9) (IM). Who calls 8x − (9 − 12x) + 5 equivalent."
+      },
+      "synthesis": {
+        "prompts": [
+          "How can you write the original expression in different ways with fewer terms?",
+          "Where did you place the parentheses to create an equivalent expression?",
+          "Share other ways you placed parentheses and the resulting expression with fewer terms.",
+          "Do both expressions give the same value when x is 1?"
+        ],
+        "stamps": [
+          "The original with fewer terms: −4x − 4, −4(x + 1) or 4(−x − 1) (IM).",
+          "8x − (9 − 12x) + 5 is 20x − 4: the minus now reaches −12x."
+        ]
+      },
+      "responses": [
+        "Ask: “Could the parentheses go between the 8 and the x?” Let the student try 8(x − 9) and test it.",
+        "Ask: “Put 1 in for x. Do both expressions give −8?” Let the student find that the minus now reaches −12x."
+      ]
+    }
+  }
+}

@@ -1,0 +1,471 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 22.3 (Seeing Structure and Factoring). Students write each expression with fewer terms by moving a common factor out of every term, ending with 3(x − 2) + 4(x − 2) − 5(x − 2) and the same with (5/2 x + 6½). The cool-down’s last item, 12(r + t) − 6(r + t) + 4(r + t) − 2(r + t), asks the same. 22.1 is the warm-up; 22.2 is the other activity.",
+  "22.2 was the other candidate: it is 15 minutes, carries IM goal 3, and the cool-down’s first two items are like its rows. But IM’s lesson narrative reads 22.2 as fluency (“demonstrate fluency in combining like terms”) and 22.3 as the new step (“apply the distributive property in more sophisticated ways”). Learning target 2 and the last idea of IM’s lesson summary are 22.3’s. So 22.2 is read as mastery, 22.3 as new-concept, and the checker requires the crux to carry the new mathematics.",
+  "IM’s English-learner support for 22.3 is MLR8 Discussion Supports, in the synthesis: frames, and partners rehearsing what they will say. The run-routine (m11) follows it; the breakdown (m13) is partners trading answers with no rehearsal, so the class hears only results.",
+  "Testable object: each student’s shorter expressions, above all for 3(x − 2) + 4(x − 2) − 5(x − 2). IM’s synthesis tests them: a student shares their process for each expression, and the teacher highlights the distributive property.",
+  "Goal: IM gives three learning goals. The cool-down (match each expression, show or explain your reasoning) tests goal 1 (explain how to write an equivalent expression with fewer terms) and goal 3 (identify and justify equivalent expressions). The CLO is built on goal 1: it is 22.3’s task word for word (“with fewer terms”), and unit.json’s progression gives Lesson 22 “explain”: “strategies for identifying and writing equivalent expressions”. Goal 2 is the lesson synthesis.",
+  "Language: unit.json lists “factor (an expression)” and “expand (an expression)” as productive and “associative property” as receptive for Lesson 22. Precise terms: “common factor” (IM’s 22.3 responses and launch), “distributive property” (IM’s synthesis) and “expand”.",
+  "IM gives anticipated misconceptions for 22.1 and 22.2 only. IM’s moments: 8 − 12 + (6 + 4) (m1), evaluating every expression (m2), partners not swapping roles (m3, Take Turns), the two row misconceptions (m4, m5), 12x − 12y with no match (m6), no one noticing multiples of 9 (m7), “they’re in parentheses” (m10, IM’s lesson summary), MLR8 (m11) and its breakdown (m13). Premo’s: 2x − 24 (m8), 2x − 2 (m9) and the language moment (m12).",
+  "Math checked: warm-up, 8 − 12 − (6 + 4) is 8 − 12 − 10, so −14. 8 − 12 − 6 − 4 and 8 − 4 − 12 − 6 are −14. 8 − 6 − 12 + 4 and 8 − 12 − 6 + 4 are −6. 8 − 12 + (6 + 4) is 6. So the second and fifth, as IM says.",
+  "22.2: (9x + 5y) + (3x + 7y) is 12x + 12y, so 12(x + y). (9x + 5y) − (3x + 7y) is 9x − 3x + 5y − 7y, which is 6x − 2y. (9x + 5y) − (3x − 7y) is 9x + 5y − 3x + 7y, which is 6x + 12y. 9x − 7y + 3x + 5y is 9x + 5y + 3x − 7y, which is 12x − 2y. 9x − 7y + 3x − 5y is 12x − 12y, so 12(x − y). 9x − 7y − 3x − 5y is 6x − 12y, so 6(x − 2y).",
+  "22.3: launch, 18 − 45 + 27 is (2 − 5 + 3) · 9, so 0. 3 · 15 + 4 · 15 − 5 · 15 is (3 + 4 − 5) · 15, so 2 · 15 or 30. 3x + 4x − 5x is 2x. 3(x − 2) + 4(x − 2) − 5(x − 2) is 2(x − 2), or 2x − 4. Expanded: 3x − 6 + 4x − 8 − 5x + 10 is 2x − 4; with −5 · −2 written −10 it becomes 2x − 24 (m8). 2(5/2 x + 6½) is 5x + 13.",
+  "Cool-down: 12r + t − 4r + 6t is 8r + 7t. (12r + 2t) − (4r + 10t) is 8r − 8t, so 8(r − t). 12 − 6 + 4 − 2 is 8, so the last is 8(r + t).",
+  "IM’s text: 22.2’s second misconception writes “9x+3x−7y−5y” with a Unicode minus inside the TeX, where IM elsewhere writes a hyphen. The meaning is right.",
+  "Mode: IM goal 1 says “orally and in writing”, so the CLO’s mode is “out loud and in writing”.",
+  "Equations and expressions are written in plain text in this file (no TeX), with “−” for negatives and subtraction, “·” for times and 5/2 and 6½ for IM’s fractions, so Collab shows them as they are."
+ ],
+ "crux": "22.3",
+ "cruxWhy": "22.3 is where students see that a whole expression like (x − 2) can be a common factor, and combine terms around it. The cool-down’s last item asks the same. IM’s language support for 22.3 is Discussion Supports, in the synthesis.",
+ "object": {
+  "name": "each student’s shorter expressions",
+  "what": "Each student’s expressions with fewer terms for the four questions, above all 3(x − 2) + 4(x − 2) − 5(x − 2), and how they got there. Partners hear them; the synthesis shares the process."
+ },
+ "goal": "Students write expressions with fewer terms by finding a common factor in every term, like (x − 2), and combining the other factors. They explain how they did it.",
+ "rigorCheck": "Does every student still write each expression with fewer terms and say the common factor they used?",
+ "watchFor": {
+  "22.1": "Choosing 8 − 12 + (6 + 4): “two minuses make a plus.”",
+  "22.2": "Matching (9x + 5y) − (3x + 7y) with 9x + 5y − 3x + 7y.",
+  "22.3": "Expanding 3(x − 2) + 4(x − 2) − 5(x − 2) and slipping a sign: 2x − 24."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "22.1",
+   "kind": "student-thinking",
+   "see": "In the poll, a student votes yes for 8 − 12 + (6 + 4): “Two minuses make a plus.”",
+   "means": "They think the minus in front of 12 also works on (6 + 4). The minus in front of the parentheses subtracts the 6 and the 4.",
+   "say": "What does the minus in front of the parentheses subtract?",
+   "dont": "Tell them which two are equal.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "might think the subtraction sign in front of 12 also applies to",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the parentheses in the original",
+    "Let them decide what is subtracted",
+    "Didn’t give them the two equal expressions"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "22.1",
+   "kind": "teacher-move",
+   "see": "The first student to explain worked out every expression: “They all came to −14 or −6.”",
+   "means": "Evaluating works here, but the lesson needs reasoning about the signs. IM says to ask if anyone reasoned without evaluating.",
+   "say": "Did anyone decide without working out each value?",
+   "dont": "Accept the values and move to the next expression.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If the first student reasoned by evaluating each expression, ask if anyone reasoned without evaluating each expression."
+  },
+  {
+   "id": "m3",
+   "activityId": "22.2",
+   "kind": "routine-breakdown",
+   "routine": "Take Turns",
+   "see": "In one pair, the same student has matched three expressions. Their partner nods along.",
+   "means": "Take Turns has slipped: one partner matches and explains, the other only watches. IM says partners swap roles for each expression.",
+   "say": "Whose turn is it to match this one?",
+   "dont": "Let the faster partner keep going.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "For the next expression in column A, the students swap roles."
+  },
+  {
+   "id": "m4",
+   "activityId": "22.2",
+   "kind": "student-thinking",
+   "see": "A student matches (9x + 5y) − (3x + 7y) with 9x + 5y − 3x + 7y: “The minus goes with the 3x.”",
+   "means": "They subtract only the first term in the parentheses. The subtraction sign applies to both terms, so 7y is subtracted too.",
+   "say": "Which terms does the subtraction sign apply to?",
+   "dont": "Write the minus in front of 7y for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "some students may not understand that the subtraction sign in front of the parentheses applies to both terms inside that set of parentheses.",
+   "rehearse": true,
+   "criteria": [
+    "Asked which terms the subtraction sign applies to",
+    "Let the student find that both terms are subtracted",
+    "Didn’t rewrite the expression for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "22.2",
+   "kind": "student-thinking",
+   "see": "A pair matches (9x + 5y) − (3x − 7y) with 9x − 3x + 5y − 7y: “Minus 7y stays minus.”",
+   "means": "They subtract 3x but keep −7y as it is. Subtracting −7y is adding 7y, so the match is 9x + 5y − 3x + 7y.",
+   "say": "What is subtracting −7y the same as?",
+   "dont": "Tell them two negatives make a positive.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may get the second row correct, but not realize how the third row relates to the fact that the product of two negative numbers is a positive number."
+  },
+  {
+   "id": "m6",
+   "activityId": "22.2",
+   "kind": "student-thinking",
+   "see": "A student writes 9x − 7y + 3x − 5y as 12x − 12y: “It’s not in column B.”",
+   "means": "Their expression is right, but column B has it as a product, 12(x − y). The distributive property can factor or expand.",
+   "say": "Could a column B expression be written another way?",
+   "dont": "Point to 12(x − y) for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students might write an expression with fewer terms but not recognize an equivalent form because the distributive property has been used to write a sum as a product."
+  },
+  {
+   "id": "m7",
+   "activityId": "22.3",
+   "kind": "teacher-move",
+   "see": "Students share ways to do 18 − 45 + 27, all left to right. Nobody mentions 9.",
+   "means": "The idea the activity needs hasn’t come up. IM says to ask if the three numbers have anything in common.",
+   "say": "Do the three numbers have anything in common?",
+   "dont": "Move on to the task without it.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If no student brings it up, ask if the three numbers have anything in common (they are all multiples of 9)."
+  },
+  {
+   "id": "m8",
+   "activityId": "22.3",
+   "kind": "student-thinking",
+   "see": "For 3(x − 2) + 4(x − 2) − 5(x − 2), a student writes 3x − 6 + 4x − 8 − 5x − 10, then 2x − 24.",
+   "means": "They expanded every term and slipped a sign: −5 times −2 is +10. They also missed that every term shares (x − 2).",
+   "say": "What do all three terms have in common?",
+   "dont": "Change the −10 to +10 for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Pointed the student to what every term shares",
+    "Let them write the shorter expression themselves",
+    "Didn’t correct the sign for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "22.3",
+   "kind": "student-thinking",
+   "see": "A student writes 2(x − 2), then expands it as 2x − 2.",
+   "means": "They multiplied only the x by 2. The 2 multiplies both terms, so it is 2x − 4.",
+   "say": "What does the 2 multiply in 2(x − 2)?",
+   "dont": "Write 2x − 4 for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m10",
+   "activityId": "22.3",
+   "kind": "student-thinking",
+   "see": "A student stops at 3(x − 2) + 4(x − 2) − 5(x − 2): “You can’t combine these. They’re in parentheses.”",
+   "means": "They think like terms must be one number or variable. IM says they can be longer expressions with a common factor.",
+   "say": "What did 18, 45 and 27 have in common?",
+   "dont": "Factor out (x − 2) for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The like terms that are combined do not have to be a single number or variable; they may be longer expressions as well."
+  },
+  {
+   "id": "m11",
+   "activityId": "22.3",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Quiet work is ending. Some students factored out (x − 2); others expanded every term.",
+   "means": "Discussion Supports (MLR 8) gives frames and has partners rehearse before the class hears them. IM’s frames are “I noticed that ___, so I ___.” and “First, I ___ because ___.”",
+   "say": "Tell your partner what you noticed first. Use a frame.",
+   "runSheet": [
+    {
+     "step": "Post IM’s frames: “I noticed that ___, so I ___.” and “First, I ___ because ___.”"
+    },
+    {
+     "step": "Partners share their expressions and rehearse what they will say to the class (IM)."
+    },
+    {
+     "step": "For each expression, invite a student to share their process (IM)."
+    },
+    {
+     "step": "For the (x − 2) expression, call one student who factored and one who expanded."
+    },
+    {
+     "step": "Highlight the use of the distributive property (IM)."
+    }
+   ],
+   "dont": "Ask for answers only and skip the rehearsal.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "When students share their answers with a partner, prompt them to rehearse what they will say when they share with the full group.",
+   "rehearse": true,
+   "criteria": [
+    "Posted the frames before partners talked",
+    "Had partners rehearse before anyone shared",
+    "Chose students who factored and who expanded"
+   ]
+  },
+  {
+   "id": "m12",
+   "activityId": "22.3",
+   "kind": "language",
+   "routine": "MLR8: Discussion Supports",
+   "see": "In the discussion, a student explains the last question: “I did 3 plus 4 minus 5. So it’s 2 of them.”",
+   "means": "The work is right, but “2 of them” hides what “them” is. Every term has the common factor (5/2 x + 6½).",
+   "byBand": {
+    "emerging": {
+     "say": "Point to what is in every term. What is it?",
+     "move": "They circle the common factor in each term and say it with “Every term has ___.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "They circle the common factor in each term in one color."
+    },
+    "developing": {
+     "say": "What is the common factor? How many of it are there?",
+     "move": "With the supports for their level, they name the common factor, then say how many of it there are. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They underline the number in front of each common factor, then write the total."
+    },
+    "expanding": {
+     "say": "Say what “them” is and why you can combine.",
+     "move": "They name the common factor and explain that the distributive property lets them combine the numbers in front. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw an arrow from each term to one set of parentheses with the combined number."
+    }
+   },
+   "dont": "Say “the common factor” for them and move on.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level to name what every term shares",
+    "Matched the way in to the student’s level",
+    "Didn’t name the common factor for them"
+   ]
+  },
+  {
+   "id": "m13",
+   "activityId": "22.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Partners trade answers: “2x − 4.” “Same.” In the discussion, a student reads out “2x − 4” and sits down.",
+   "means": "Discussion Supports (MLR 8) has slipped: no frame and no rehearsal, so the class hears results, not a process.",
+   "say": "Before you share, tell your partner what you noticed first.",
+   "dont": "Write the answer up and call the next expression.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "For each expression, invite a student to share their process for writing it with fewer terms.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for the process, not only the answer",
+    "Sent partners back to rehearse with a frame",
+    "Didn’t explain the process for them"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "22.1",
+   "type": "error",
+   "says": "8 − 12 + (6 + 4), chosen as equal.",
+   "why": "They think the two subtractions become addition.",
+   "shows": "They know a minus can change a sign. Which terms it applies to is next.",
+   "from": "im",
+   "evidence": "might think the subtraction sign in front of 12 also applies to"
+  },
+  {
+   "activityId": "22.1",
+   "type": "error",
+   "says": "8 − 6 − 12 + 4, chosen as equal.",
+   "why": "They subtract the 6 but add the 4.",
+   "shows": "They see the minus works on the 6. That it works on the 4 too is next.",
+   "from": "im",
+   "evidence": "might not understand that the subtraction sign outside the parentheses applies to the 4"
+  },
+  {
+   "activityId": "22.2",
+   "type": "error",
+   "says": "(9x + 5y) − (3x + 7y) matched with 9x + 5y − 3x + 7y.",
+   "why": "They subtract only the first term in the parentheses.",
+   "shows": "They can remove parentheses. Subtracting every term inside is next.",
+   "from": "im",
+   "evidence": "the subtraction sign in front of the parentheses applies to both terms inside that set of parentheses."
+  },
+  {
+   "activityId": "22.2",
+   "type": "error",
+   "says": "(9x + 5y) − (3x − 7y) matched with 9x − 3x + 5y − 7y.",
+   "why": "They subtract 3x but leave −7y as it was.",
+   "shows": "They apply the subtraction to the parentheses. Subtracting a negative is next.",
+   "from": "im",
+   "evidence": "the product of two negative numbers is a positive number."
+  },
+  {
+   "activityId": "22.2",
+   "type": "almost",
+   "says": "“9x − 7y + 3x − 5y is 12x − 12y. It’s not in column B.”",
+   "why": "Column B has it as a product, 12(x − y).",
+   "shows": "They combine like terms correctly. Factoring to find the match is next.",
+   "from": "im",
+   "evidence": "Students might write an expression with fewer terms but not recognize an equivalent form"
+  },
+  {
+   "activityId": "22.2",
+   "type": "build",
+   "says": "“12x − 12y is 12(x − y), so they match.”",
+   "why": "They use the distributive property to factor.",
+   "shows": "They know the distributive property works both ways.",
+   "from": "im",
+   "evidence": "the distributive property can be applied to either factor or expand an expression."
+  },
+  {
+   "activityId": "22.3",
+   "type": "build",
+   "says": "“18, 45 and 27 are all multiples of 9. 2 − 5 + 3 is 0, so it’s 0.”",
+   "why": "They see a common factor in every number.",
+   "shows": "They have the idea the task uses on expressions.",
+   "from": "im",
+   "evidence": "they are all multiples of 9"
+  },
+  {
+   "activityId": "22.3",
+   "type": "build",
+   "says": "(3 + 4 − 5)(x − 2), so 2(x − 2)",
+   "why": "They move the common factor out and combine the other factors.",
+   "shows": "They treat (x − 2) as one thing, like 15 or x.",
+   "from": "im",
+   "evidence": "out of each term and combine the other factors"
+  },
+  {
+   "activityId": "22.3",
+   "type": "build",
+   "says": "3x − 6 + 4x − 8 − 5x + 10, so 2x − 4",
+   "why": "They expand every term, then combine like terms.",
+   "shows": "They can expand with signs. Seeing the common factor first is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "22.3",
+   "type": "error",
+   "says": "3x − 6 + 4x − 8 − 5x − 10, so 2x − 24",
+   "why": "They write −5 times −2 as −10.",
+   "shows": "They expand every term. Keeping the sign of each product is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "22.3",
+   "type": "error",
+   "says": "2(x − 2), written out as 2x − 2.",
+   "why": "They multiply only the x by 2.",
+   "shows": "They find the common factor. Expanding both terms is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "22.3",
+   "type": "almost",
+   "says": "“You can’t combine these. They’re in parentheses.”",
+   "why": "They think like terms are one number or one variable.",
+   "shows": "They know only like terms combine. That a longer expression can be a factor is next.",
+   "from": "im",
+   "evidence": "The like terms that are combined do not have to be a single number or variable"
+  },
+  {
+   "activityId": "22.3",
+   "type": "stretch",
+   "says": "“It’s 2 of (5/2 x + 6½), so 5x + 13.”",
+   "why": "They factor first, then expand the shorter expression.",
+   "shows": "They choose when to factor and when to expand.",
+   "from": "premo"
+  },
+  {
+   "activityId": "22.3",
+   "type": "language",
+   "says": "“I did 3 plus 4 minus 5. So it’s 2 of them.”",
+   "why": "The work is ahead of the words for the common factor.",
+   "shows": "They combined the factors correctly. Naming the common factor is next.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Students write four expressions with fewer terms. Each has a repeated part: 15, x, (x − 2), then (5/2 x + 6½). Partners share, then the class shares each process.",
+  "question": "What will students write for 3(x − 2) + 4(x − 2) − 5(x − 2), and how will they get there?",
+  "countQuestion": "How many students will move the common factor (x − 2) out, without expanding first?",
+  "countUnit": "students will move the common factor (x − 2) out, without expanding first.",
+  "tell": "If few do, most will expand, and sign slips like 2x − 24 follow. Ask what all three terms have in common: the third moment you’ll rehearse.",
+  "activityIds": [
+   "22.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "common factor",
+   "distributive property",
+   "expand",
+   "factor",
+   "term",
+   "so",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "With a partner, then in the discussion, they point to the common factor and say it with the frame. They can work it out first in any language they share with a partner.",
+    "frame": "Every term has the common factor ___, so I combine ___ and get ___.",
+    "does": "They can point to the part every term shares.",
+    "reaching": "Naming the common factor, then how many of it there are.",
+    "stretch": "I noticed that ___, so I ___."
+   },
+   "developing": {
+    "entry": "They rehearse with a partner using their supports, then say the common factor and how they combined. They can work it out first in any language they share with a partner.",
+    "frame": "I noticed that every term has the common factor ___, so I used the distributive property to get ___.",
+    "does": "They can say a shorter expression they wrote.",
+    "reaching": "Saying why the numbers in front can be combined.",
+    "stretch": "If I expand each term instead, I get ___, which is the same because ___."
+   },
+   "expanding": {
+    "entry": "They rehearse with a partner, then explain their process and compare factoring with expanding. They can work it out first in any language they share with a partner.",
+    "frame": "First, I found the common factor ___ in every term, because ___. Using the distributive property, I got ___.",
+    "does": "They can explain how they used the distributive property.",
+    "reaching": "Choosing between factoring first and expanding, and saying why.",
+    "stretch": "Finding the common factor first is faster than expanding when ___, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "22.1",
+   "note": "If short, poll all five at once and discuss only 8 − 12 + (6 + 4) and one equal expression."
+  },
+  {
+   "activityId": "22.2",
+   "note": "If short, partners match four expressions. Keep both expressions that subtract parentheses and 9x − 7y + 3x − 5y."
+  },
+  {
+   "activityId": "22.3",
+   "note": "Three Reads is tight in 10 minutes: one question per read. If short, keep the launch to one strategy and 9. Never cut sharing the process for the (x − 2) expression."
+  }
+ ],
+ "neverCut": [
+  "Sharing how each expression got shorter",
+  "Finding the common factor before combining",
+  "Partners rehearsing what they will say",
+  "Which terms a subtraction sign applies to"
+ ],
+ "inClass": {
+  "launch": "Before you combine anything, find what every term has in common.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m8",
+   "m12",
+   "m13"
+  ],
+  "sequence": [
+   "A student who wrote 3 · 15 + 4 · 15 − 5 · 15 as 2 · 15",
+   "A student who expanded 3(x − 2) + 4(x − 2) − 5(x − 2)",
+   "A student who moved the common factor (x − 2) out"
+  ]
+ },
+ "beforeClass": [
+  "For the warm-up: the expression 8 − 12 − (6 + 4) and the five choices, for all to see (IM).",
+  "For 22.2: the sentence frames for matches and for the partner’s reply, for all to see (IM).",
+  "For 22.3: the expression 18 − 45 + 27, for all to see (IM).",
+  "For 22.3: IM’s frames “I noticed that ___, so I ___.” and “First, I ___ because ___.”, for all to see (IM).",
+  "For 22.3: space on the board beside each expression to write students’ words."
+ ]
+}

@@ -1,0 +1,420 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 7.7.6 and 7.7.1.",
+  "Crux is 8.2 (2 Sides and 1 Angle). 8.3 is plausible, since it is the same task with 2 angles and 1 side. But IM calls 8.2 “important” for seeing the angle need not sit between the two sides, 8.3 is IM’s repeat of it (purposes.json reads it as mastery), and the cool-down is a 2 sides and 1 angle task.",
+  "IM’s English-learner support for 8.2 is MLR2 Collect and Display, during partner talk (the extractor files it at the launch), and IM lists MLR2 for 8.2. The run-routine (m8) and its breakdown (m9) follow it. Three Reads is in the plan as for every crux.",
+  "Testable object: the triangle groups. In 8.2’s quiet work every student sorts the nine triangles into identical copies and counts the different triangles. Partner talk and the tracing in IM’s synthesis test the groups.",
+  "Goal: IM gives three goals. The cool-down asks whether Andre and Noah drew different triangles (goal 2, justify identical copies or different) and how to draw a different one (goal 3, which sides and angles are adjacent). The CLO rests on goal 2; goal 3 is the reason students give. Goal 1 (describe and compare) is the same-and-different question in every activity.",
+  "unit.json’s language progression has no entry for Lesson 8, so languageUses is []. The function, justify, comes from IM goal 2. unit.json’s other uses include “compare triangles in a set,” which is this lesson; it is the second function. Terminology for Lesson 8: “condition” and “different triangle” productive, none receptive.",
+  "IM’s own moments: Set 1 is one triangle turned (m1, IM’s synthesis); “the same shape” and scaled copies (m2, m3, IM’s two misconceptions); nine different triangles (m4); the angle always between the two sides (m5, IM’s activity narrative); only 2 different triangles in 8.3 (m10); Collect and Display (m8, m9). Premo’s: yellow and red counted as one (m6) and the language moment (m7).",
+  "Math checked by hand and read off the page images. 8.2: sides 5 and 7, angle 30 degrees. Blue: the angle between the 7 and 5 sides. Green: the angle next to the 5 side, opposite the 7. Yellow and red: the angle next to the 7 side, opposite the 5; since 7 × sin 30 = 3.5 is less than 5, and 5 is less than 7, two triangles fit (the ambiguous case), so yellow (larger) and red (smaller) are different. 4 different triangles, as IM says. 8.3: angles 40 and 80, so the third is 60. The 6 side between the angles, opposite 80, or opposite 40: 3 triangles. By the law of sines the first two have other sides about 4.5 and 6.8, and 3.9 and 5.3: close in size, as IM’s misconception says. Cool-down: both have the 60 degree angle between the 3 and 5 sides, so one triangle.",
+  "IM’s text: 8.1’s synthesis says the second set has 3 different triangles, but the print shows four triangles with angles 41, 56 and 83 degrees. The two on the left look close in size. Premo says only that they are different sizes and never gives the count.",
+  "Lesson-synthesis check uses practice problem 3 (sides 11 and 8, a 100 degree angle), without Tyler’s name. An obtuse angle can be between the two sides or opposite the 11 side, so two different triangles.",
+  "Premo text writes “degrees” in words and no TeX. IM’s questions are not numbered in the web text; Premo’s cards say what each asks."
+ ],
+ "crux": "8.2",
+ "cruxWhy": "8.2 is where students see that two sides and one angle can make different triangles. The angle need not sit between the sides. IM calls this task important for the drawing lessons. The cool-down asks the same with 3 cm, 5 cm and 60 degrees.",
+ "object": {
+  "name": "the triangle groups",
+  "what": "Each student’s sorting of 8.2’s nine triangles into identical copies, and their count of different triangles. Partner talk and tracing in the synthesis test the groups."
+ },
+ "goal": "Students justify whether triangles that share three measures are identical copies or different triangles. They see that changing which sides and angles are next to each other can make a different triangle.",
+ "rigorCheck": "Does every student still sort the nine triangles into groups, and justify each group by where the angle sits?",
+ "watchFor": {
+  "8.1": "“Set 1 is six different triangles. They point different ways.”",
+  "8.2": "“There are 9 different triangles.”",
+  "8.3": "“Only 2 different triangles. The small ones match.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "8.1",
+   "kind": "student-thinking",
+   "see": "A student looks at Set 1: “They’re all different. This one points up, that one points down.”",
+   "means": "They notice orientation, which is real. In this unit, a triangle turned or flipped is still an identical copy.",
+   "say": "Trace this one. Can you turn it onto that one?",
+   "dont": "Tell them the triangles are the same and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "All the triangles are identical copies, just in different orientations.",
+   "rehearse": true,
+   "criteria": [
+    "Asked about tracing and turning, not about looks",
+    "Had the student test one pair of triangles",
+    "Didn’t tell them the triangles were the same"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "8.1",
+   "kind": "im-misconception",
+   "see": "A student points at Set 2: “They’re all the same shape. They’re all triangles.”",
+   "means": "They group by the kind of shape. Identical copies must line up exactly, sides and corners.",
+   "say": "Could the small one lie exactly on the big one?",
+   "dont": "Agree they are the same because they look alike.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Just because they are all in the same category “triangles” doesn’t mean they are all the same shape.",
+   "rehearse": true,
+   "criteria": [
+    "Asked whether one would line up exactly on another",
+    "Pointed the student to the side lengths",
+    "Didn’t agree that looking alike makes them the same"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "8.1",
+   "kind": "im-misconception",
+   "see": "A student says of Set 2: “Same triangle, just bigger and smaller. Same angles.”",
+   "means": "They see the matching angles, which is right. Scaled copies with different side lengths are not identical copies.",
+   "say": "Same angles. Are the side lengths the same too?",
+   "dont": "Teach scaled copies; IM says it isn’t needed today.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "These triangles are scaled copies of each other, but that does not make them “the same” because their side lengths are still different."
+  },
+  {
+   "id": "m4",
+   "activityId": "8.2",
+   "kind": "im-misconception",
+   "see": "A student writes “9” and stops: “They’re all different. None of them are turned the same.”",
+   "means": "They count positions, not triangles. Some are identical copies turned or flipped.",
+   "say": "Trace one. Does it fit on any of the others?",
+   "dont": "Group the triangles for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may say that there are 9 different triangles, because they do not recognize that some of them are identical copies oriented differently."
+  },
+  {
+   "id": "m5",
+   "activityId": "8.2",
+   "kind": "student-thinking",
+   "see": "A pair sorts quickly: “These two have the 30 degrees between the 5 and the 7. The rest are drawn wrong.”",
+   "means": "They found the triangles with the angle between the sides. They expect the angle to go there every time.",
+   "say": "Where is the 30 degree angle in each triangle?",
+   "dont": "Tell them the angle can go anywhere.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "For example, when given two sides and an angle, many students will immediately think of putting the given angle between the two sides, but struggle with visualizing putting the angle anywhere else.",
+   "rehearse": true,
+   "criteria": [
+    "Sent the pair back to find the angle in each triangle",
+    "Treated the other triangles as real triangles",
+    "Didn’t tell them where the angle can go"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "8.2",
+   "kind": "student-thinking",
+   "see": "A pair writes “3 different triangles.” They have put the yellow and red ones, angle next to the 7, in one group.",
+   "means": "They sorted by order of the measures, which is right. Two of those triangles are larger and three smaller, so they don’t match.",
+   "say": "Trace a big one. Does it fit a small one?",
+   "dont": "Tell them the answer is 4.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m7",
+   "activityId": "8.2",
+   "kind": "language",
+   "see": "In partner talk, a student points at two triangles: “This one, the angle is here. That one, here. So different.”",
+   "means": "The reasoning is right. They need words for where the angle sits: between the two sides, or next to the unknown side.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me the two sides. Is the angle between them?",
+     "move": "They put one finger on each given side and point to the angle, then say same order or different order. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They trace one triangle and lay it on another to show it fits or doesn’t."
+    },
+    "developing": {
+     "say": "Where is the angle in each? Use the frame.",
+     "move": "With the supports for their level, they tell a partner where the angle sits in each triangle and whether they are identical copies. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They sort the triangles into groups and point to where the angle sits in each group."
+    },
+    "expanding": {
+     "say": "Justify it to someone who can’t see the triangles.",
+     "move": "They justify why two triangles are different by the order of the conditions, then say how to make another. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point to the angle and the two sides in turn, in order, for each group."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level where the angle sits",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "8.2",
+   "kind": "run-routine",
+   "routine": "MLR2: Collect and Display",
+   "see": "Quiet work is over and partners are explaining their groups to each other. A blank display is up, labeled with the lesson’s title.",
+   "means": "Collect and Display gathers students’ own words, gestures and diagrams for how the triangles differ. IM wants words for where the sides and angles sit.",
+   "say": "Tell your partner how your groups differ. I’ll write your words.",
+   "runSheet": [
+    {
+     "step": "As partners talk, listen for words, gestures and diagrams that describe how the triangles differ (IM)."
+    },
+    {
+     "step": "Capture words about where the sides and the angle sit, as well as words about turning (IM)."
+    },
+    {
+     "step": "Write students’ words on the display, and keep it up for 8.3 (IM)."
+    },
+    {
+     "step": "Remind students to borrow words from the display as they explain (IM)."
+    }
+   ],
+   "dont": "Write your own words on the display in place of theirs.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Capture student language that reflects a variety of ways to describe the differences between triangles and the relative position of sides and angles.",
+   "rehearse": true,
+   "criteria": [
+    "Wrote students’ own words, not a rewording",
+    "Collected words about where the angle sits",
+    "Reminded students to borrow from the display"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "8.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "The display fills up: “flipped,” “upside down,” “turned,” “bigger.” Nothing says where the 30 degree angle is.",
+   "means": "Students describe how the triangles sit on the page. The routine works when it also collects words for which sides the angle sits between.",
+   "say": "Where is the angle here? What words say that?",
+   "dont": "Write “between the two sides” on the display yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "As students discuss their explanations with a partner, listen for and collect vocabulary, gestures, and diagrams students use to identify and describe the similarities and differences between them.",
+   "rehearse": true,
+   "criteria": [
+    "Asked a pair where the angle sits",
+    "Collected their words for the angle’s position",
+    "Didn’t write the words for them"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "8.3",
+   "kind": "im-misconception",
+   "see": "A student counts the 8.3 set: “Only 2 different triangles. The tall ones, and all the small ones.”",
+   "means": "They spotted the tall pair. The two groups of smaller triangles differ only slightly in size.",
+   "say": "Where is the 80 degree angle compared with the 6 cm side?",
+   "dont": "Tell them there are 3.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may say there are only 2 different triangles in this set, because they do not notice the slight size difference between the smaller two groups of triangles."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "8.1",
+   "type": "build",
+   "says": "“Set 1 is all one triangle. Same sides, just turned.”",
+   "why": "They compare side lengths and ignore which way each triangle faces.",
+   "shows": "They use IM’s meaning of identical copies, with turns and flips allowed.",
+   "from": "im",
+   "evidence": "All of the side lengths and angles are the same size. These triangles are identical copies."
+  },
+  {
+   "activityId": "8.1",
+   "type": "error",
+   "says": "“Set 2 are all the same shape. They’re all triangles.”",
+   "why": "They group by the name of the shape, not by its measures.",
+   "shows": "They see what the triangles share. Checking side lengths is next.",
+   "from": "im",
+   "evidence": "Some students may say that all the triangles in the second set are “the same shape.”"
+  },
+  {
+   "activityId": "8.1",
+   "type": "almost",
+   "says": "“Set 2 is the same triangle, just bigger and smaller.”",
+   "why": "They see the angles match and the shape looks the same.",
+   "shows": "They compare angles. Seeing that different side lengths make different triangles is next.",
+   "from": "im",
+   "evidence": "These triangles are scaled copies of each other, but that does not make them “the same” because their side lengths are still different."
+  },
+  {
+   "activityId": "8.2",
+   "type": "error",
+   "says": "“There are 9 different triangles.”",
+   "why": "They count how each triangle sits on the page.",
+   "shows": "They see each triangle has the same two sides and angle. Tracing to compare is next.",
+   "from": "im",
+   "evidence": "Some students may say that there are 9 different triangles, because they do not recognize that some of them are identical copies oriented differently."
+  },
+  {
+   "activityId": "8.2",
+   "type": "error",
+   "says": "“Only these two are right. The 30 degrees has to be between the 5 and the 7.”",
+   "why": "They picture the given angle between the two given sides.",
+   "shows": "They find the triangles with the angle between the sides. Looking for it elsewhere is next.",
+   "from": "im",
+   "evidence": "many students will immediately think of putting the given angle between the two sides"
+  },
+  {
+   "activityId": "8.2",
+   "type": "almost",
+   "says": "“3 different triangles. These five all have the angle next to the 7.”",
+   "why": "They sort by order and stop before checking size.",
+   "shows": "They use where the angle sits. Checking each group by tracing is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "8.2",
+   "type": "build",
+   "says": "“I traced this one and flipped it. It fits on that one, so they’re the same triangle.”",
+   "why": "They test identical copies by moving a tracing.",
+   "shows": "They use IM’s test for identical copies.",
+   "from": "im",
+   "evidence": "Trace a few of the triangles from the set and show how you can turn, flip, or move some of them to line up while others cannot be lined up."
+  },
+  {
+   "activityId": "8.2",
+   "type": "build",
+   "says": "“In the blue ones the 30 degrees is between the 7 and the 5. In the green ones it’s next to the side with no number.”",
+   "why": "They look at which sides the angle sits between.",
+   "shows": "They use the order of the conditions, IM’s goal for today.",
+   "from": "im",
+   "evidence": "The triangles marked in blue have the common measurements in the order 7 cm,"
+  },
+  {
+   "activityId": "8.2",
+   "type": "stretch",
+   "says": "“The yellow and red ones have the same order, but they’re different sizes. Same order can still make two triangles.”",
+   "why": "They check size inside a group that shares an order.",
+   "shows": "They see order alone doesn’t always fix one triangle.",
+   "from": "im",
+   "evidence": "but the yellow triangles are larger and the red triangles are smaller."
+  },
+  {
+   "activityId": "8.2",
+   "type": "language",
+   "says": "“This one, the angle is here. That one, here. So different.”",
+   "why": "The reasoning is ahead of the words for it.",
+   "shows": "They know where the angle sits. Saying “between the two sides” is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "8.3",
+   "type": "error",
+   "says": "“Only 2 different triangles. The tall ones, and the small ones.”",
+   "why": "The two groups of smaller triangles are close in size.",
+   "shows": "They spot the tall pair. Checking where the 80 degree angle sits is next.",
+   "from": "im",
+   "evidence": "Some students may say there are only 2 different triangles in this set, because they do not notice the slight size difference between the smaller two groups of triangles."
+  },
+  {
+   "activityId": "8.3",
+   "type": "build",
+   "says": "“In these four, the 6 is between the 40 and the 80. In these, it’s next to the 80 only.”",
+   "why": "They carry 8.2’s way of sorting over to angles.",
+   "shows": "They use the order of the conditions to count different triangles.",
+   "from": "im",
+   "evidence": "These triangles have all the same conditions but in a different order, and they made different triangles as was seen in the previous activity."
+  },
+  {
+   "activityId": "8.3",
+   "type": "stretch",
+   "says": "“I measured the angle with no label. It’s the same in every triangle.”",
+   "why": "They use the protractor on the unlabeled angle.",
+   "shows": "They notice the third angle is set by the other two.",
+   "from": "im",
+   "evidence": "It’s the same size in every triangle."
+  }
+ ],
+ "predict": {
+  "context": "Students see nine triangles. Each has sides 5 and 7 and a 30 degree angle. They say what is the same and different, and how many different triangles there are.",
+  "question": "What will the triangle groups look like? How will students decide which triangles go together?",
+  "countQuestion": "How many students will find 4 different triangles and say where the angle sits in each?",
+  "countUnit": "students will find 4 different triangles and say where the angle sits in each.",
+  "tell": "If few do, students expect the angle between the two sides. Ask where the angle is in each triangle: the first crux moment you’ll rehearse.",
+  "activityIds": [
+   "8.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR2: Collect and Display",
+  "phase": "launch",
+  "produceToday": [
+   "identical copy",
+   "different triangle",
+   "condition",
+   "between",
+   "next to",
+   "order",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In partner talk, they point to the two sides and the angle in each triangle. They show a fit with a tracing. They can work it out first in any language they share with a partner.",
+    "frame": "The angle is ___ the two sides. They are ___.",
+    "does": "They can show with a tracing whether two triangles fit.",
+    "reaching": "Saying where the angle sits, and so whether the triangles are the same.",
+    "stretch": "The angle is ___ in this triangle, but ___ in that one, so they are ___."
+   },
+   "developing": {
+    "entry": "In partner talk, they justify one group with their supports. They borrow words from the display. They can work it out first in any language they share with a partner.",
+    "frame": "These ___ identical copies, because the conditions are in ___ order: the angle is ___.",
+    "does": "They can sort the triangles and point to where the angle sits.",
+    "reaching": "Justifying each group with the order of the conditions, in words.",
+    "stretch": "The order of the conditions is the same, but the sizes are ___, so ___."
+   },
+   "expanding": {
+    "entry": "In partner talk, they justify every group aloud, then say how the groups differ. They add their words to the display. They can work it out first in any language they share with a partner.",
+    "frame": "The conditions are the same, but the order is ___, so they ___ different triangles.",
+    "does": "They can justify in their own words why two triangles differ.",
+    "reaching": "Justifying all four groups, including two with the same order.",
+    "stretch": "To make a different triangle with the same conditions, I would move the ___ so it is ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "8.1",
+   "note": "If short, keep it to 5 minutes: one notice per set. Never cut “Set 1 is one triangle, turned.”"
+  },
+  {
+   "activityId": "8.2",
+   "note": "Three Reads is tight in 15 minutes: keep each read to one question. Never cut the quiet sort, partner talk or the tracing."
+  },
+  {
+   "activityId": "8.3",
+   "note": "If short, skip measuring the third angle. Keep the count and where the 6 cm side sits."
+  }
+ ],
+ "neverCut": [
+  "Every student sorts the nine triangles",
+  "Tracing a triangle onto another for all",
+  "Where the angle sits, in students’ words",
+  "Each group justified, not only counted"
+ ],
+ "inClass": {
+  "launch": "Every triangle here has sides 5 and 7 and a 30 degree angle. Is that only one triangle?",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m5",
+   "m7",
+   "m9"
+  ],
+  "sequence": [
+   "A student whose tracing fit two triangles that face different ways",
+   "A pair who found the angle between the sides, and next to the unknown side",
+   "A pair who split the yellow and red triangles by size"
+  ]
+ },
+ "beforeClass": [
+  "Geometry toolkits for every student, with tracing paper, a ruler and a protractor (IM).",
+  "Printed copies of 8.2’s triangles for students who want to cut out and rearrange them (IM).",
+  "A display for students’ words about how the triangles differ, kept up through 8.3 (IM).",
+  "8.2’s nine triangles ready to show, with a few traced on tracing paper for the synthesis (IM)."
+ ]
+}

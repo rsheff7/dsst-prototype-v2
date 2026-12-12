@@ -1,0 +1,258 @@
+{
+  "code": "7.6.22",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Explain (orally and in writing) how to write an equivalent expression with fewer terms.",
+    "Generalize (orally) about what strategies are useful and what mistakes are common when writing equivalent expressions with fewer terms.",
+    "Identify equivalent expressions, and justify (orally and in writing) that they are equivalent."
+  ],
+  "clo": {
+    "content": "Students will write expressions with fewer terms by finding a common factor in every term.",
+    "language": "Students will explain out loud and in writing how they did it, using common factor, distributive property and expand."
+  },
+  "frames": [
+    "I noticed that every term has the common factor ___, so I used the distributive property to get ___.",
+    "First, I ___ because ___."
+  ],
+  "lessonSynthesis": [
+    "Ask students to reflect on their work in this unit. They can share their response to one or more of these prompts either in writing or verbally with a partner.",
+    "“Describe something that you found confusing at first that you now understand well.”",
+    "“Think of a story problem that you would not have been able to solve before this unit that you can solve now.”",
+    "“What is a tool or strategy that you learned in this lesson that was particularly useful?”",
+    "“Describe a common mistake that people make when using the ideas we studied in this unit and how they can avoid that mistake.”",
+    "“Which is your favorite, and why? The distributive property, rewriting subtraction as adding the opposite, or the commutative property.”"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. \\(8r+7t\\)",
+        "2. \\(8(r-t)\\)",
+        "3. \\(8(r+t)\\)"
+      ],
+      "strongSentence": "12r + t − 4r + 6t is 8r + 7t, and (12r + 2t) − (4r + 10t) is 8r − 8t, or 8(r − t). For the last, I noticed that every term has the common factor (r + t), so I used the distributive property to get 8(r + t).",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 53,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "22.1": {
+      "stamp": "A subtraction sign in front of parentheses subtracts every number inside them.",
+      "exemplar": {
+        "imResponse": [
+          "2, 5"
+        ],
+        "strongSentence": "First, I looked at the minus in front of (6 + 4) because it subtracts the 6 and the 4. So 8 − 12 − 6 − 4 and 8 − 4 − 12 − 6 are equal to it.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 40,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Evaluate each expression and compare it with 8 − 12 − (6 + 4) (IM).",
+        "Reason about the operations: the minus in front of (6 + 4) subtracts the 6 and the 4 (IM).",
+        "Rewrite the order of the subtractions: 8 − 4 − 12 − 6 subtracts the same numbers (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Choosing 8 − 12 + (6 + 4): the two subtractions become addition (IM).",
+          "bpq": "What does the minus in front of the parentheses subtract?"
+        },
+        {
+          "error": "Choosing 8 − 6 − 12 + 4: subtracting the 6 but adding the 4 (IM).",
+          "bpq": "Is the 4 subtracted or added in the original?"
+        },
+        {
+          "error": "Every student evaluates each expression; no one reasons about the signs.",
+          "bpq": "Did anyone decide without working out each value?"
+        }
+      ],
+      "reads": {
+        "r1": "We decide which expressions are equal to 8 − 12 − (6 + 4).",
+        "r2": "Five choices; some add the 4, one adds (6 + 4).",
+        "r3": "Select all that are equal, and be ready to say why."
+      },
+      "monitor": {
+        "directionsCfs": "Select all expressions that are equal to 8 − 12 − (6 + 4). Try to reason without working out each value (IM).",
+        "grouping": "Whole class: 2 minutes of quiet think time, then a whole-class discussion with a poll for each expression (IM).",
+        "strategies": "Who evaluates each expression and who reasons about operations and properties (IM). Who chooses 8 − 12 + (6 + 4)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Is this expression equal to the given one? How do you know?",
+          "Did anyone decide without working out each value?",
+          "What does the minus in front of the parentheses subtract?",
+          "Why is the 4 always subtracted?"
+        ],
+        "stamps": [
+          "The subtraction sign outside the parentheses applies to the 4, so 4 is always subtracted (IM).",
+          "Subtractions in front of parentheses don’t become addition."
+        ]
+      },
+      "responses": [
+        "Ask: “What does the minus in front of the parentheses subtract?” If they stall: “In the original, is the 4 added or subtracted?” Let the student decide.",
+        "Ask: “Is the 4 subtracted or added in the original?” Let the student compare the two expressions.",
+        "Ask: “Did anyone decide without working out each value?” Let students reason about the signs."
+      ]
+    },
+    "22.2": {
+      "stamp": "A subtraction sign in front of parentheses applies to every term inside. The distributive property can factor or expand.",
+      "exemplar": {
+        "imResponse": [
+          "The correct pairings:",
+          "| A | B",
+          "| \\((9x+5y) + (3x+7y)\\) | \\(12(x+y)\\)",
+          "| \\((9x+5y) - (3x+7y)\\) | \\(9x-3x+5y-7y\\)",
+          "| \\((9x+5y) - (3x-7y)\\) | \\(9x+5y-3x+7y\\)",
+          "| \\(9x-7y+3x+5y\\) | \\(9x+5y+3x-7y\\)",
+          "| \\(9x-7y+3x-5y\\) | \\(12(x-y)\\)",
+          "| \\(9x-7y-3x-5y\\) | \\(6(x-2y)\\)"
+        ],
+        "strongSentence": "9x − 7y + 3x − 5y is 12x − 12y. I noticed that every term has the common factor 12, so I used the distributive property to get 12(x − y).",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 32,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Rewrite subtraction as adding the opposite, then reorder the terms (IM).",
+        "Write column A with fewer terms, then factor: 12x − 12y is 12(x − y) (IM).",
+        "Expand or rewrite a column B expression to compare it with column A (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Matching (9x + 5y) − (3x + 7y) with 9x + 5y − 3x + 7y: subtracting only the 3x (IM).",
+          "bpq": "Which terms does the subtraction sign apply to?"
+        },
+        {
+          "error": "Matching (9x + 5y) − (3x − 7y) with 9x − 3x + 5y − 7y: not subtracting the −7y (IM).",
+          "bpq": "What is subtracting −7y the same as?"
+        },
+        {
+          "error": "Writing 12x − 12y and finding no match, because column B has 12(x − y) (IM).",
+          "bpq": "Could a column B expression be written another way?"
+        },
+        {
+          "error": "One partner matches every expression while the other watches.",
+          "bpq": "Whose turn is it to match this one?"
+        }
+      ],
+      "reads": {
+        "r1": "We match each expression in column A with an equivalent one in column B.",
+        "r2": "Two subtract parentheses; column B has sums and products.",
+        "r3": "Take turns: one matches and explains, the partner agrees or disagrees."
+      },
+      "monitor": {
+        "directionsCfs": "Take turns: match a column A expression with one in column B and explain why. Your partner listens and agrees or disagrees (IM).",
+        "grouping": "Partners take turns: one matches and explains, the other listens and agrees or disagrees; they swap for each expression (IM).",
+        "strategies": "Which terms students say a subtraction sign applies to (IM). Who writes 12x − 12y and stops. Who rewrites subtraction as adding the opposite."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which term(s) does the subtraction sign apply to in each expression? How do you know?",
+          "Were there any expressions you wrote with fewer terms but couldn’t match?",
+          "What were some ways you handled subtraction with parentheses? Without parentheses?",
+          "Describe any difficulties you experienced and how you resolved them."
+        ],
+        "stamps": [
+          "The subtraction sign in front of the parentheses applies to both terms inside (IM).",
+          "The distributive property can be applied to either factor or expand an expression (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Which terms does the subtraction sign apply to?” If they stall: “What is being subtracted: 3x, or all of (3x + 7y)?” Let the student find the match.",
+        "Ask: “What is subtracting −7y the same as?” Let the student rewrite it as adding 7y.",
+        "Ask: “Could a column B expression be written another way?” Let the student factor or expand to find the match.",
+        "Ask: “Whose turn is it to match this one?” Let the other partner match and explain."
+      ]
+    },
+    "22.3": {
+      "stamp": "When every term has a common factor, even a longer expression like (x − 2), move it out and combine the other factors.",
+      "exemplar": {
+        "imResponse": [
+          "1. \\(2 \\boldcdot 15\\) or 30. Explanations vary. Sample response: Move the common factor 15 out of each term and combine the other factors: \\(3 \\boldcdot 15 + 4 \\boldcdot 15 - 5 \\boldcdot 15 = (3+4-5) \\boldcdot 15 = 2 \\boldcdot 15 = 30\\).",
+          "2. \\(2x\\). Explanations vary. Sample response: Move the common factor \\(x\\) out of each term and combine the other factors: \\(3x+4x-5x = (3+4-5)x = 2x\\).",
+          "3. \\(2(x-2)\\) or \\(2x-4\\). Explanations vary. Sample response: Move the common factor \\((x-2)\\) out of each term and combine the other factors: \\(3(x-2)+4(x-2)-5(x-2) = (3+4-5)(x-2) = 2(x-2)\\).",
+          "4. \\(2\\left(\\frac{5}{2}x+6\\frac{1}{2}\\right)\\) or \\(5x+13\\). Explanations vary. Sample response: Move the common factor \\(\\left(\\frac{5}{2}x+6\\frac{1}{2}\\right)\\) out of each term and combine the other factors: \\(3\\left(\\frac{5}{2}x+6\\frac{1}{2}\\right)+4\\left(\\frac{5}{2}x+6\\frac{1}{2}\\right)-5\\left(\\frac{5}{2}x+6\\frac{1}{2}\\right) = (3+4-5)\\left(\\frac{5}{2}x+6\\frac{1}{2}\\right) = 2\\left(\\frac{5}{2}x+6\\frac{1}{2}\\right) = 5x+13\\)."
+        ],
+        "strongSentence": "I noticed that every term has the common factor (x − 2), so I used the distributive property to get 2(x − 2). If I expand it, I get 2x − 4.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 32,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "In the launch, see 18, 45 and 27 as multiples of 9: (2 − 5 + 3) · 9 (IM).",
+        "Move the common factor out of each term and combine the other factors (IM).",
+        "Expand every term, then combine like terms.",
+        "Factor first, then expand the shorter expression: 2(5/2 x + 6½) is 5x + 13 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Expanding 3(x − 2) + 4(x − 2) − 5(x − 2) and writing −5 times −2 as −10: 2x − 24.",
+          "bpq": "What do all three terms have in common?"
+        },
+        {
+          "error": "Writing 2(x − 2) out as 2x − 2: multiplying only the x.",
+          "bpq": "What does the 2 multiply in 2(x − 2)?"
+        },
+        {
+          "error": "Saying terms in parentheses can’t be combined (IM: like terms may be longer expressions).",
+          "bpq": "What did 18, 45 and 27 have in common?"
+        },
+        {
+          "error": "Explaining the last question as “it’s 2 of them,” without naming the common factor.",
+          "bpq": "What is the common factor? How many of it are there?"
+        }
+      ],
+      "reads": {
+        "r1": "The same expression with fewer terms, and our reasoning (IM).",
+        "r2": "15, then x, then (x − 2), then (5/2 x + 6½), in every term.",
+        "r3": "Every term has a common factor, like the 9 in 18 − 45 + 27."
+      },
+      "monitor": {
+        "directionsCfs": "Write each expression with fewer terms: “I noticed that every term has the common factor ___, so I used the distributive property to get ___.”",
+        "grouping": "Launch with 18 − 45 + 27, Three Reads, 5 minutes of quiet work, partners share, then a whole-class discussion (IM).",
+        "strategies": "Who identifies common factors or rearranges terms (IM). Who expands every term and slips a sign. Who stops at the parentheses."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you write this expression with fewer terms?",
+          "What did every term have in common?",
+          "How is 3(x − 2) + 4(x − 2) − 5(x − 2) like 3x + 4x − 5x?",
+          "Where did you use the distributive property?"
+        ],
+        "stamps": [
+          "Like terms can be longer expressions: terms can be combined in any sum where there is a common factor in all the terms (IM).",
+          "Move the common factor out of each term and combine the other factors."
+        ]
+      },
+      "responses": [
+        "Ask: “What do all three terms have in common?” If they stall: “How many (x − 2)s are there altogether?” Let the student write the shorter expression.",
+        "Ask: “What does the 2 multiply in 2(x − 2)?” Let the student expand both terms.",
+        "Ask: “What did 18, 45 and 27 have in common?” Let the student find the common factor (x − 2).",
+        "Ask: “What is the common factor? How many of it are there?” If they stall: “What part is the same in all three terms?” Let the student name it."
+      ]
+    }
+  }
+}

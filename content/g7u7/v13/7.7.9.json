@@ -1,0 +1,255 @@
+{
+  "code": "7.7.9",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Draw triangles with two given angle measures and one side length, and describe (orally) how many different triangles could be drawn with the given conditions.",
+    "Use drawings to justify (in writing) whether two given angle measures and one side length determine one unique triangle."
+  ],
+  "clo": {
+    "content": "Students will draw triangles from two angles and a side, and find one triangle, more than one, or none.",
+    "language": "Students will justify, in writing, whether two angles and a side determine a unique triangle, using their drawings."
+  },
+  "frames": [
+    "These measurements ___ determine a unique triangle, because the side length ___.",
+    "I drew ___ different triangles. They ___ identical copies, so ___."
+  ],
+  "lessonSynthesis": [
+    "Sometimes a set of conditions result in a unique triangle. What other results can come from a set of conditions? (It could be impossible or make multiple triangles.)",
+    "If you are given a side length and two angles, what would you do to try to get started making different triangles? (Draw a line segment with the given length and put the two angles on each end. Then I would try leaving one angle on one end, but using Lin’s method of using a protractor and sliding it along for the other angle to create a triangle. Finally, I would do something similar, but switch which angle is next to the given length.)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. Yes, I agree that Diego’s triangle has two \\(45^\\circ\\) angles and a side length of 8 cm.",
+        "2. There is another possible triangle. Diego could keep one \\(45^\\circ\\) angle next to the 8 cm side, but move the other one across from the 8 cm side."
+      ],
+      "strongSentence": "Yes, Diego’s triangle has two 45-degree angles and an 8 cm side. But these measurements do not determine a unique triangle, because the side length could also go next to one 45-degree angle and across from the other.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 38,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "9.1": {
+      "stamp": "We can tell triangles apart by their angles and side lengths, not only by how they look.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Sample responses:",
+          "Figure 1 doesn’t belong because:",
+          "All the angles are equal to each other.",
+          "All of the side lengths appear to be equal.",
+          "Figure 2 doesn’t belong because:",
+          "Only triangle with an obtuse angle.",
+          "Only triangle with two angle measurements given.",
+          "Figure 3 doesn’t belong because:",
+          "Only triangle with two sides equal to each other (but not three)",
+          "Only one angle measurement is given.",
+          "Figure 4 doesn’t belong because:",
+          "Only triangle with a right angle.",
+          "No side lengths are given."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "These measurements ___ determine a unique triangle, because the side length ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Give a reason from angles: B is the only triangle with an obtuse angle (IM).",
+        "Look past the angles to the sides: A is the only one whose sides seem equal (IM).",
+        "Compare which measures each figure gives: B gives two angles, D gives no side lengths (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Stopping at the obvious reason, like A’s three equal angles (IM).",
+          "bpq": "What else is true about A? Look at its sides."
+        },
+        {
+          "error": "Making a claim about a figure without showing what on it proves it (IM).",
+          "bpq": "How do you know? What on the figure shows it?"
+        }
+      ],
+      "reads": {
+        "r1": "We look at four triangles and find a reason each one doesn’t belong.",
+        "r2": "Some triangles show angle measures, some show side lengths, and D shows only a right angle.",
+        "r3": "Look past the first reason to properties: obtuse or right angles, equal sides, which measures are given."
+      },
+      "monitor": {
+        "directionsCfs": "Signal when you have a reason one doesn’t belong. Be ready to explain it (IM).",
+        "grouping": "Groups of 2–4: 2 minutes of quiet think time, share in groups, then each group gives a reason for each figure (IM).",
+        "strategies": "Who moves past the obvious reasons to geometric properties (IM). Who makes a claim without checking the figure."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which one doesn’t belong? Why?",
+          "Do you agree or disagree?",
+          "What does that word mean?",
+          "How do you know? What on the figure shows it?"
+        ],
+        "stamps": [
+          "B is the only triangle with an obtuse angle; D is the only one with a right angle (IM).",
+          "A’s angles are all equal, and its sides appear to be equal (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “What else is true about A? Look at its sides.” If they stall, point to A’s two labeled sides. Let the student find a second reason.",
+        "Ask: “How do you know? What on the figure shows it?” If they stall: “Which label tells you?” Let the student check their claim."
+      ]
+    },
+    "9.2": {
+      "stamp": "Two angles and a side may not fix a triangle: unless we know where the side goes, we can draw more than one.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Sample response:",
+          "[diagram: three triangles. Jada’s Triangle: tall and narrow, angles \\(75^\\circ\\) and \\(75^\\circ\\) at the base and \\(30^\\circ\\) at the top; base 3.8, the two other sides 7.4 and 7.4. Andre’s Triangle: base 4.2 with \\(75^\\circ\\) at the left end and \\(45^\\circ\\) at the right end, \\(60^\\circ\\) at the top; left side 3.4, right side 4.6. Lin’s Triangle: base 5 with \\(75^\\circ\\) at the left end and \\(45^\\circ\\) at the right end, \\(60^\\circ\\) at the top; left side 4.1, right side 5.6.]",
+          "None of the triangles are guaranteed to be identical copies.",
+          "The description of Jada’s triangle is very vague. You can choose lots of other angles and side lengths.",
+          "The description of Andre’s triangle makes it so you can’t choose the third angle measure (so all the drawings will be scaled copies), but you can still choose different sizes for the side lengths.",
+          "The description of Lin’s triangle might seem unique at first glance, but actually you could make any of the three sides be the 5 cm length, so you can still draw more than 1 triangle given these conditions."
+        ],
+        "strongSentence": "For Lin’s triangle, these measurements do not determine a unique triangle, because the side length can be any of the three sides. I drew two different triangles. They are not identical copies, so mine need not match Lin’s.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 38,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Draw a 75-degree angle with a protractor and close it with any third side, for Jada’s triangle.",
+        "Draw the 75-degree and 45-degree angles at the two ends of a segment, for Andre’s triangle (IM).",
+        "Draw the 5 cm side between the 75-degree and 45-degree angles, for Lin’s triangle (IM).",
+        "Make the 5 cm side a different side of Lin’s triangle (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Assuming Lin’s 5 cm side must go between the two angles (IM).",
+          "bpq": "Does the task say where the 5 cm side goes?"
+        },
+        {
+          "error": "Calling two triangles identical because the angles match, though the sides differ.",
+          "bpq": "Lay one on top of the other. Do they match exactly?"
+        }
+      ],
+      "reads": {
+        "r1": "Three students each drew a triangle. We draw one from each description and decide if ours must be an identical copy.",
+        "r2": "Jada gives one angle, 75 degrees. Andre gives two, 75 and 45. Lin gives those two angles and a 5 cm side.",
+        "r3": "Draw each with a protractor and ruler, measure the rest, then compare with a partner’s drawing."
+      },
+      "monitor": {
+        "directionsCfs": "Measure in centimeters. For each triangle, say whether yours must be an identical copy, and why (IM).",
+        "grouping": "Pairs: 3–5 minutes of quiet work, check with a partner for identical copies, then the whole class (IM).",
+        "strategies": "Who draws different triangles than their partner (IM). Who puts Lin’s 5 cm side only between the angles."
+      },
+      "synthesis": {
+        "prompts": [
+          "Did anybody draw a triangle that was identical to one drawn by their partner?",
+          "Do we know enough about Jada’s triangle to draw an identical copy of it? Andre’s triangle? Lin’s triangle?",
+          "Does IM’s picture of Lin’s triangle match the description?",
+          "What information would Lin have to give us to make the triangle unique?"
+        ],
+        "stamps": [
+          "None of the three descriptions is enough to draw an identical copy (IM).",
+          "Lin’s triangle is not unique: the problem did not say the 5 cm side had to go between the two angles (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Does the task say where the 5 cm side goes?” If they stall: “Read Lin’s description again. Does it say between?” Let the student try another place.",
+        "Ask: “Lay one on top of the other. Do they match exactly?” If they stall: “Measure one side in each.” Let the student decide."
+      ]
+    },
+    "9.3": {
+      "stamp": "Some conditions determine a unique triangle, some make more than one, and some make none.",
+      "exemplar": {
+        "imResponse": [
+          "1. Answers vary. Sample responses:",
+          "a. Two orientations of the same triangle.",
+          "[diagram: two triangles with every side labeled 4 cm and every angle labeled \\(60^\\circ\\); the second is the first turned upside down.]",
+          "b. Two attempts to draw a triangle with two \\(90^\\circ\\) angles and a 4 cm side. There is no possible triangle with these conditions.",
+          "[diagram: first attempt, a 4 cm segment with a right angle at each end; the two rays go straight up side by side and never meet. Second attempt, a 4 cm segment with a right angle at its left end; the ray goes up, and a second right angle is drawn partway up that ray, so its new ray runs off to the right, side by side with the 4 cm segment, and never meets it.]",
+          "c. Three different triangles can be made with the conditions.",
+          "[diagram: three right triangles, each with a 4 cm side. First: the 4 cm side is between the \\(60^\\circ\\) angle and the right angle; the other sides are 6.9 cm and 8 cm, and the third angle is \\(30^\\circ\\). Second: the 4 cm side is between the right angle and a \\(30^\\circ\\) angle, across from the \\(60^\\circ\\) angle; the other sides are 2.3 cm and 4.6 cm. Third: the 4 cm side is across from the right angle, between the \\(60^\\circ\\) and \\(30^\\circ\\) angles; the other sides are 2 cm and 3.5 cm.]",
+          "2. Only the first set of measurements determine a unique triangle."
+        ],
+        "strongSentence": "The first set makes one triangle, just turned, so it determines a unique triangle. For the third set, these measurements do not determine a unique triangle, because the side length can go in three places. The second set makes no triangle: the sides are parallel.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 45,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Draw a 4 cm side with a 60-degree angle at each end; every try gives the same triangle, turned (IM).",
+        "Draw two 90-degree angles on a 4 cm side and see the sides never meet (IM).",
+        "Keep one angle on the 4 cm side and slide the other along, the way Lin would (IM).",
+        "Trace one triangle and lay it on another to check if they are different (IM).",
+        "Find three triangles for the third set: the side next to both angles, across from 60 degrees, or across from 90 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Saying the third set is unique, because the 4 cm side must go between the angles (IM).",
+          "bpq": "Remember Lin’s triangle. Where else could the 4 cm side go?"
+        },
+        {
+          "error": "Counting two turned copies of one triangle as different triangles (IM).",
+          "bpq": "Trace one. Does it fit on the other?"
+        },
+        {
+          "error": "Thinking the two 90-degree drawings failed because of a measuring mistake.",
+          "bpq": "What if no triangle fits? What do the sides do?"
+        },
+        {
+          "error": "Saying “different, so no” without where the side goes or how many triangles.",
+          "bpq": "Where is the side in each? Is it unique?"
+        }
+      ],
+      "reads": {
+        "r1": "Draw as many different triangles as we can for each set, then decide which sets give one unique triangle.",
+        "r2": "Each set gives two angles and a 4 cm side: two 60s, two 90s, or a 60 and a 90. It doesn’t say where the side goes.",
+        "r3": "Move where the side goes, like Lin’s triangle: between the angles, or across from one. Try at least twice."
+      },
+      "monitor": {
+        "directionsCfs": "Try each set at least two times. Justify: “These measurements ___ determine a unique triangle, because the side length ___.”",
+        "grouping": "Same pairs: Three Reads, try each set at least two times, 5 minutes of quiet work, a partner, then the whole class (IM).",
+        "strategies": "How many different triangles each student draws for each set (IM). Who puts the side only between the angles. Who says only “different.”"
+      },
+      "synthesis": {
+        "prompts": [
+          "Which conditions produced a unique triangle?",
+          "Were there conditions that produced more than one triangle?",
+          "Were there conditions you could not draw a triangle for?",
+          "Why could you not draw a triangle for the second set of conditions?"
+        ],
+        "stamps": [
+          "The first set produced a unique triangle; the third produced more than one; the second produced none (IM).",
+          "Two 90-degree angles make two sides that are parallel and will never intersect (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Remember Lin’s triangle. Where else could the 4 cm side go?” If they stall: “Could the right angle be across from it?” Let the student draw it.",
+        "Ask: “Trace one. Does it fit on the other?” If they stall, help them line up the tracing. Let the student decide.",
+        "Ask: “What if no triangle fits? What do the sides do?” If they stall: “Will those two sides ever meet?” Let the student say why.",
+        "Ask: “Where is the side in each? Is it unique?” If they stall: “Is the 4 cm side in the same place?” Let the student say it with the frame."
+      ]
+    }
+  }
+}

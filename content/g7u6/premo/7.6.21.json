@@ -1,0 +1,419 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 21.2 (Seeing it Differently). IM’s narrative says the lesson’s goal is the common error of mishandling the subtraction in an expression like 8 − 3(4 + 9x), and 21.2 is where students analyze it. The cool-down’s first choice, 4 + 16x − 12(1 + 2x), is the same move: a multiple of a sum taken away. 21.3 is IM’s continued practice (purpose read as mastery); 21.2 is where the new work is.",
+  "IM’s English-learner support for 21.2 is MLR3 Clarify, Critique, Correct, placed in the launch: each student writes to the student who made an error, then reads it to a partner. The run-routine (m7) follows it. m8 (you fix the flawed work for the class) is the catalog’s MLR3 breakdown.",
+  "Testable object: each student’s error note, written to Noah, Lin or Andre: the step where the work stops being equivalent, and how to fix it. IM’s task asks students to find and describe the errors; IM’s MLR3 support asks for the written explanation and the fix.",
+  "Goal: IM gives three goals. The cool-down (select all the expressions equivalent to 16x − 12 − 24x + 4, and explain) tests goal 3: write expressions with fewer terms equivalent to one with negative coefficients and parentheses. Goal 1 (critique in writing) is what the crux practices; goal 2 (parentheses placement, orally) is 21.3.",
+  "unit.json has no language-progression entry for Lesson 21. Its one productive term is “distribute”. The function is from IM’s goals: explain (the cool-down’s “Explain or show your reasoning”), with Interact/critique as the second function from goal 1. Premo added “equivalent” and “term” as precise terms; IM’s task and summary use both.",
+  "IM’s own moments: statement 3 (m1, IM’s synthesis), the order-of-operations slip (m2, IM’s synthesis), Noah (m3), Andre (m5) and Lin’s first step (pattern 3), all from IM’s sample response; breaking up 8x (m9, IM’s misconception); the MLR3 moments (m7, m8). Premo’s: testing only x as 1 and agreeing with Lin (m4), the note with no step (m6), and calling 8x − (9 − 12x) + 5 equivalent (m10).",
+  "Math checked. 21.1: 4 − 2(3 + 7) = −16; statement 1 gives 4 − 6 − 14 = −16; statement 2 gives 4 + (−6) + (−14) = −16; statement 3 gives 4 − 6 + 14 = 12; statement 4 gives 4 − 20 = −16. Working left to right gives 2 · 10 = 20. 21.2: 8 − 3(4 − 9x) = 8 − 12 + 27x = 27x − 4, so only Jada is right. At x = 1: original 23, Noah −25, Lin 23, Jada 23, Andre −31. At x = 0: original −4, Lin 0, Andre −4. At x = 2: original 50, Noah −70, Lin 46, Jada 50, Andre −58. 21.3: the original is −4x − 4; at x = 1 it is −8. 8x − (9 − 12x) + 5 = 20x − 4, which is 16 at x = 1. IM’s six non-equivalent answers all check. Cool-down: the original is −8x − 8; choice 1 is −8x − 8; choice 2 is 40x − 16; choice 3 is −8x + 8; choice 5 is −8x + 28. IM’s answer (1 and 4) is right.",
+  "IM’s text: the narrative names 8 − 3(4 + 9x), but the task uses 8 − 3(4 − 9x) (print and web). IM’s 21.2 sample response names one error for Lin (“combined 4 and 9x”); her last step, 8 + 15x to 23x, adds unlike terms too. The 21.1 synthesis reads “the distributive property is applies” and “we can tell its false”. None of these changes the mathematics used here.",
+  "Testing values: x = 1 makes Lin’s 23x match the original, and x = 0 makes Andre’s match. m4 is built on that; a reviewer should check it reads as Premo’s, not IM’s.",
+  "Timing: 21.2 is 10 minutes in IM (5 minutes of quiet work, then the discussion). Three Reads and the MLR3 drafting add to it; the cut reads the stem and the four claims only. A reviewer should check it fits.",
+  "IM’s web text does not number the task questions or statements. Premo’s cards say what each asks.",
+  "Expressions are written in plain text in this file (−, ·), so Collab shows them as they are."
+ ],
+ "crux": "21.2",
+ "cruxWhy": "21.2 is where students meet the lesson’s error: mishandling the subtraction in 8 − 3(4 − 9x). The cool-down asks the same thing. IM’s language support for 21.2 is Clarify, Critique, Correct, at the launch.",
+ "object": {
+  "name": "each student’s error note",
+  "what": "Each student writes to Noah, Lin or Andre: the step where the work stops being equivalent, and how to fix it. A partner and the synthesis test it."
+ },
+ "goal": "Students rewrite expressions with negative numbers and parentheses as equivalent expressions with fewer terms. They explain in writing where a wrong rewrite stops being equivalent, and how to fix it.",
+ "rigorCheck": "Does every student still write an error note that names the step and the fix, and read it to a partner?",
+ "watchFor": {
+  "21.1": "Marking statement 3 true: “You distribute the 2 to the 3 and the 7.”",
+  "21.2": "Agreeing with Lin after testing only x as 1, where her 23x happens to match.",
+  "21.3": "Putting parentheses only around whole terms, never between the 8 and the x."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "21.1",
+   "kind": "student-thinking",
+   "see": "A student marks statement 3 true: “You distribute the 2 to the 3 and the 7.”",
+   "means": "They distribute, but miss that all of 2(3 + 7) is taken from 4. The 2 · 7 must be subtracted too.",
+   "say": "Work out each side. Do you get the same number?",
+   "dont": "Tell them it’s false.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Then, spend some time on why statement 3 is false.",
+   "rehearse": true,
+   "criteria": [
+    "Asked the student to evaluate both sides",
+    "Let them find that the sides don’t match",
+    "Didn’t say which statements are true"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "21.1",
+   "kind": "student-thinking",
+   "see": "A student works out the left side: “4 − 2 is 2, and 2 times 10 is 20.”",
+   "means": "They work left to right. Multiplying comes first, so 2(3 + 7) is found, then taken from 4. It is Noah’s error, with numbers.",
+   "say": "What gets subtracted from 4?",
+   "dont": "Recite the order of operations for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The order of operations is just a convention, but we need to all follow one convention so that we can communicate mathematically.",
+   "rehearse": true,
+   "criteria": [
+    "Asked what is subtracted from the 4",
+    "Let the student redo the left side",
+    "Didn’t recite a rule for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "21.2",
+   "kind": "student-thinking",
+   "see": "A student agrees with Noah: “Left to right, like reading. 8 − 3 is 5.”",
+   "means": "Multiplying comes first. The 3 multiplies 4 − 9x, and that product is taken from 8.",
+   "say": "What does the 3 multiply? What is subtracted from 8?",
+   "dont": "Tell them Noah is wrong.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Noah subtracted before multiplying."
+  },
+  {
+   "id": "m4",
+   "activityId": "21.2",
+   "kind": "student-thinking",
+   "see": "A student tests x as 1: “The original gives 23 and Lin gives 23. Lin is right.”",
+   "means": "One value can match by chance. Lin’s 23x is 23 only when x is 1. With x as 2, she gets 46 and the original gives 50.",
+   "say": "Try x as 2. Does Lin’s still match?",
+   "dont": "Tell them testing values doesn’t work.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked the student to test another value",
+    "Let them find that Lin’s doesn’t match",
+    "Kept testing values as a fair strategy"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "21.2",
+   "kind": "student-thinking",
+   "see": "A student agrees with Andre: “Minus 3 times minus 9x is minus 27x.”",
+   "means": "−3 times −9x is positive 27x. Andre kept a minus in front of 27x.",
+   "say": "Negative times negative: what sign is the product?",
+   "dont": "Fix the sign for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Andre multiplied -3 and -9 and got -27."
+  },
+  {
+   "id": "m6",
+   "activityId": "21.2",
+   "kind": "language",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "A student’s note to Noah reads: “Noah, you did it wrong. The answer is 27x − 4.”",
+   "means": "The verdict is right, but the note names no step and no fix. Noah can’t learn from it.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to Noah’s wrong line. What should he do there?",
+     "move": "They point to Noah’s second line, say “multiply first,” then use the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They circle the wrong line and draw arrows from the multiplier to each term in the parentheses."
+    },
+    "developing": {
+     "say": "Use the frame. Which step, and what instead?",
+     "move": "With the supports for their level, they name Noah’s wrong step and what he should do instead. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They circle the wrong step and write the right step beside it."
+    },
+    "expanding": {
+     "say": "Name the step, why, and how to fix it.",
+     "move": "They write the step, why it isn’t equivalent, and the fix, then read it to a partner. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw a box for the multiplying and fill in each product."
+    }
+   },
+   "dont": "Write the note for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level for the step and the fix",
+    "Matched the way in to the student’s level",
+    "Didn’t write the note for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "21.2",
+   "kind": "run-routine",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "Students have decided whom they agree with. Each now picks one error to write about.",
+   "means": "Clarify, Critique, Correct (MLR 3) has students write to the student who made the error, then read it to a partner for feedback.",
+   "say": "Pick one error. Write the step and the fix.",
+   "runSheet": [
+    {
+     "step": "Ask each student to pick one error: Noah’s, Lin’s or Andre’s."
+    },
+    {
+     "step": "Give 3–5 minutes to write to that student: the error, and how to fix it."
+    },
+    {
+     "step": "Partners read their notes to each other."
+    },
+    {
+     "step": "Partners give feedback: “Can you say that another way?” or “Can you try to explain this using an example?”"
+    }
+   ],
+   "dont": "Explain the errors to the class before students write.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask students to select one of the errors they notice, and to produce a written explanation, intended for the student who made the error (Noah, Lin, Jada, or Andre), that describes the error that was made, and how to fix it.",
+   "rehearse": true,
+   "criteria": [
+    "Had every student write before any sharing",
+    "Asked for the step and the fix in each note",
+    "Didn’t explain the errors first"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "21.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "Notes are half done. You write the right steps for 8 − 3(4 − 9x) on the board, and students copy them.",
+   "means": "Clarify, Critique, Correct (MLR 3) has slipped: you did the correcting. Students need to find and fix the error themselves.",
+   "say": "Who found where Noah’s work breaks? Read your note.",
+   "dont": "Finish the correction yourself so the class can move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "This activity provides students with the opportunity to improve upon the written work of another by correcting errors and clarifying meaning.",
+   "rehearse": true,
+   "criteria": [
+    "Stopped and handed the correcting back",
+    "Had a student read their note",
+    "Didn’t finish the correction yourself"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "21.3",
+   "kind": "student-thinking",
+   "see": "A student writes (8x − 9) − 12x + 5: “That’s the only place they can go.”",
+   "means": "They put parentheses only around whole terms. They don’t see they can break up a term, as in 8(x − 9).",
+   "say": "Could the parentheses go between the 8 and the x?",
+   "dont": "Show them 8(x − 9) yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may not realize that they can break up a term and place a parentheses, for example, between the 8 and \\(x\\) in the term \\(8x\\)."
+  },
+  {
+   "id": "m10",
+   "activityId": "21.3",
+   "kind": "student-thinking",
+   "see": "A partner gets 8x − (9 − 12x) + 5: “Still equivalent. I only grouped them.”",
+   "means": "The subtraction now reaches −12x too, so it becomes +12x. The new expression is 20x − 4, not −4x − 4.",
+   "say": "Put 1 in for x. Do both expressions give −8?",
+   "dont": "Tell them it isn’t equivalent.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "21.1",
+   "type": "build",
+   "says": "“The left side is −16. Statement 1 is −16 too, so it’s true.”",
+   "why": "They evaluate each side and compare.",
+   "shows": "They can check two expressions with numbers. It is the start of testing values with x.",
+   "from": "im",
+   "evidence": "Look for students who evaluate each side and students who reason about operations and properties."
+  },
+  {
+   "activityId": "21.1",
+   "type": "error",
+   "says": "“3 is true. You distribute the 2 to the 3 and the 7.”",
+   "why": "They distribute, but drop the subtraction from the second product.",
+   "shows": "They know the 2 multiplies both numbers. What is subtracted comes next.",
+   "from": "im",
+   "evidence": "Then, spend some time on why statement 3 is false."
+  },
+  {
+   "activityId": "21.2",
+   "type": "error",
+   "says": "“Noah’s right. 8 − 3 is 5, then 5 times 4 − 9x.”",
+   "why": "They work left to right and subtract before multiplying.",
+   "shows": "They can distribute. The order of operations is the gap.",
+   "from": "im",
+   "evidence": "Noah subtracted before multiplying."
+  },
+  {
+   "activityId": "21.2",
+   "type": "error",
+   "says": "“4 − 9x is −5x, so Lin’s first step is fine.”",
+   "why": "They combine a number with an x term.",
+   "shows": "They know to start inside the parentheses. Only like terms combine; Lin also adds 8 and 15x.",
+   "from": "im",
+   "evidence": "Lin combined 4 and \\(9x\\)."
+  },
+  {
+   "activityId": "21.2",
+   "type": "error",
+   "says": "“Andre’s right. Minus 3 times minus 9x is minus 27x.”",
+   "why": "They keep the minus sign they see instead of multiplying the signs.",
+   "shows": "They distribute to each term. The sign of the product is what slips.",
+   "from": "im",
+   "evidence": "Andre multiplied -3 and -9 and got -27."
+  },
+  {
+   "activityId": "21.2",
+   "type": "build",
+   "says": "“I tried x as 2. Jada gets 50 and so does the original.”",
+   "why": "They test values to check equivalence.",
+   "shows": "They use what equivalent means: the same value for any x.",
+   "from": "im",
+   "evidence": "I tried some values of \\(x\\) and Jada’s expression always evaluates to the same number as the original expression."
+  },
+  {
+   "activityId": "21.2",
+   "type": "almost",
+   "says": "“I tried 1 for x. Lin gets 23 and so does the original, so Lin’s right.”",
+   "why": "One value matched by chance: 23x is 23 when x is 1.",
+   "shows": "Testing is a good strategy. A second value would catch it.",
+   "from": "premo"
+  },
+  {
+   "activityId": "21.2",
+   "type": "build",
+   "says": "“Noah’s first line gives 23 when x is 1, but his second gives −25. That’s where it breaks.”",
+   "why": "They test each step to find where the values stop matching.",
+   "shows": "They can locate the error, not just spot that one exists.",
+   "from": "im",
+   "evidence": "the steps can be used to identify where the error occurs"
+  },
+  {
+   "activityId": "21.2",
+   "type": "stretch",
+   "says": "“8 + (−3)(4 + (−9x)). So −3 times −9x is 27x.”",
+   "why": "They rewrite subtraction as adding the opposite before distributing.",
+   "shows": "They use properties to avoid sign errors.",
+   "from": "im",
+   "evidence": "A handy approach is to rewrite subtraction operations as adding the opposite."
+  },
+  {
+   "activityId": "21.2",
+   "type": "language",
+   "says": "“Noah, you did it wrong. The answer is 27x − 4.”",
+   "why": "The verdict is ahead of the words for the step and the fix.",
+   "shows": "They found the right answer. Naming the step and the fix is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "21.3",
+   "type": "almost",
+   "says": "“(8x − 9) − 12x + 5. That’s the only place they can go.”",
+   "why": "They put parentheses only around whole terms.",
+   "shows": "Their expression is equivalent. Breaking up a term, as in 8(x − 9), is next.",
+   "from": "im",
+   "evidence": "Students may not realize that they can break up a term and place a parentheses, for example, between the 8 and \\(x\\) in the term \\(8x\\)."
+  },
+  {
+   "activityId": "21.3",
+   "type": "error",
+   "says": "“8x − (9 − 12x) + 5 is still equivalent. I only grouped them.”",
+   "why": "They miss that the subtraction now reaches −12x.",
+   "shows": "They can place parentheses. Checking with a value would show 20x − 4.",
+   "from": "premo"
+  },
+  {
+   "activityId": "21.3",
+   "type": "build",
+   "says": "“The original is −4x − 4. That’s also −4(x + 1).”",
+   "why": "They combine like terms, then factor.",
+   "shows": "They can write one expression several equivalent ways.",
+   "from": "im",
+   "evidence": "How can you write the original expression in different ways with fewer terms?"
+  }
+ ],
+ "predict": {
+  "context": "Students read four students’ work on 8 − 3(4 − 9x) and decide whom they agree with. Then each writes to one student who made an error.",
+  "question": "What will students’ error notes say about Noah, Lin and Andre?",
+  "countQuestion": "How many students will write an error note that names the step and the fix?",
+  "countUnit": "students will write an error note that names the step and the fix.",
+  "tell": "If few do, notes stop at “you did it wrong.” Ask which line stops being equal: the language moment you’ll rehearse.",
+  "activityIds": [
+   "21.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR3: Clarify, Critique, Correct",
+  "phase": "launch",
+  "produceToday": [
+   "distribute",
+   "equivalent",
+   "term",
+   "because",
+   "should",
+   "instead of"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "They point to the wrong line, then write a short note with the frame. They read it to a partner. They can work it out first in any language they share with a partner.",
+    "frame": "___ is not equivalent to ___ because ___.",
+    "does": "They can find whom they agree with by working out each line.",
+    "reaching": "Naming the line where the work stops being equivalent.",
+    "stretch": "The error is in the step ___. You should ___ instead of ___."
+   },
+   "developing": {
+    "entry": "They write the step and the fix with their supports, then read it to a partner. They can work it out first in any language they share with a partner.",
+    "frame": "The error is in the step ___. You should ___ instead of ___.",
+    "does": "They can name what went wrong, such as subtracting first.",
+    "reaching": "Saying the fix: what to do at that step instead.",
+    "stretch": "You need to distribute ___ to each term, so ___ is equivalent to ___."
+   },
+   "expanding": {
+    "entry": "They write the step, why it isn’t equivalent, and the fix. They read it to a partner and revise from the feedback. They can work it out first in any language they share with a partner.",
+    "frame": "The error is in the step ___. ___ is not equivalent to ___ because ___. To fix it, ___.",
+    "does": "They can find the step and fix it.",
+    "reaching": "Explaining why the step isn’t equivalent, with a property or a tested value.",
+    "stretch": "Your answer matches when ___, but not when ___, so they are not equivalent."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "21.1",
+   "note": "If short, discuss only statement 3. Keep why the 2 · 7 must be subtracted."
+  },
+  {
+   "activityId": "21.2",
+   "note": "Three Reads is tight in 10 minutes: read the stem and the four claims only, one question per read. Never cut the error notes."
+  },
+  {
+   "activityId": "21.3",
+   "note": "If short, do the first question as a class and give pairs the second. Keep the partner trade."
+  }
+ ],
+ "neverCut": [
+  "Writing an error note: the step and the fix",
+  "Reading the note to a partner for feedback",
+  "Finding the line that stops being equal",
+  "Why statement 3 in the warm-up is false"
+ ],
+ "inClass": {
+  "launch": "Find the step where it stops being equal. Then tell that student how to fix it.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m4",
+   "m6",
+   "m8"
+  ],
+  "sequence": [
+   "A student who found an error by testing values",
+   "A student who found the step where Andre’s sign changed",
+   "A student who rewrote subtraction as adding the opposite"
+  ]
+ },
+ "beforeClass": [
+  "Index cards, so students can cover nearby expressions (IM).",
+  "For 21.2: the four students’ work up, with space beside each step for notes.",
+  "For the 21.2 synthesis, if you use it: IM’s box for multiplying −3(4 − 9x)."
+ ]
+}
