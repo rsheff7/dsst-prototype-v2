@@ -6,6 +6,7 @@
 import type { ImLesson, PremoLesson, Routine, U3Lesson, Unit } from './types';
 import unitJson from '../../../content/u3/unit.json';
 import unit65Json from '../../../content/g6u5/unit.json';
+import unit66Json from '../../../content/g6u6/unit.json';
 import routinesJson from '../../../content/routines.json';
 import im1 from '../../../content/u3/im/6.3.1.json';
 import im2 from '../../../content/u3/im/6.3.2.json';
@@ -144,7 +145,7 @@ export const UNIT = unitJson as unknown as Unit;
 /** Every unit in the app, by code ("6.3"). Unit 3 stays the default where none is named. */
 export const UNITS: Record<string, Unit> = {
   '6.3': UNIT,
-  '6.5': unit65Json as unknown as Unit,
+  '6.5': unit65Json as unknown as Unit, '6.6': unit66Json as unknown as Unit,
 };
 /** The unit a lesson code ("6.5.4") belongs to. */
 export const unitCodeOf = (code: string) => code.split('.').slice(0, 2).join('.');

@@ -53,7 +53,7 @@ const inSources = (texts, s) => texts.some((t) => t.includes(norm(s)));
 // ---------------------------------------------------------------------------
 // IM layer
 // ---------------------------------------------------------------------------
-const imFiles = fs.readdirSync(path.join(ROOT, 'im')).filter((f) => f.endsWith('.json'));
+const imFiles = fs.existsSync(path.join(ROOT, 'im')) ? fs.readdirSync(path.join(ROOT, 'im')).filter((f) => f.endsWith('.json')) : [];
 const imByCode = new Map();
 for (const f of imFiles) {
   const l = json(path.join(ROOT, 'im', f));
