@@ -1,0 +1,412 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 4.3 (Situations, Diagrams, and Equations), not 4.2. 4.3 is where students use a tape diagram to find the unknown amount and say what the solution means, which is IM goal 2 and the cool-down (a diagram with 4x + 17 = 23: find the solution and explain). 4.2 is longer and new, but it only asks for diagrams; IM says there is no requirement to write an equation or solve yet. A reviewer could argue for 4.2.",
+  "Testable object: each pair’s five tape diagrams, made in 4.2. 4.3 tests them: pairs match each diagram’s story to an equation and solve with it. If a diagram is wrong (9 equal parts for the skating rink, or Andre’s drawn like the others), the match and the solution go wrong too. So two rehearsed moments are in 4.2.",
+  "IM’s English-learner support for 4.3 is MLR3 Clarify, Critique, Correct, in the synthesis: IM’s incorrect match, 30 = 9x + 7 with the markers story. The run-routine (m5) follows it; the breakdown (m6) is the catalog’s “you fix the flawed work for the class.”",
+  "Goal: IM gives three learning goals. The cool-down tests goal 2: explain (orally and in writing) how to use a tape diagram to find the unknown. Goal 1 (coordinate diagrams, equations and stories) is 4.2 and the matching in 4.3; goal 3 (interpret the solution) is 4.3’s last question.",
+  "unit.json has no language-progression entry for Lesson 4, so languageUses is empty. Its productive terms are “unknown amount” and “relationship”; both are in the supports. The function, explain, comes from goal 2.",
+  "IM’s own moments: the variable press (m3, IM’s 4.2 narrative), Andre’s 30 as the coefficient (m4, IM’s synthesis answer), and the incorrect match run and breakdown (m5, m6). IM lists no misconceptions in this lesson. Premo’s: x is 5 in the warm-up (m1), 9 equal parts for the skating rink (m2), 30 ÷ 2 = 15 for the brownies (m7), the language moment (m8), and “no answer” for 23 ÷ 9 (m9).",
+  "Math checked: warm-up, x = 4 in all four (4 + 1 = 5; 2 × 5 = 10; 3 × 5 = 15; 100 × 5 = 500). 2x + 1 = 10 would give 4.5. 7x + 9 = 30: 21 ÷ 7 = 3 (markers, skates). 30 = 9x + 7: 23 ÷ 9 = 2 5/9, about 2.56 (ribbon, bricks). 30x + 7 = 9: 2 ÷ 30 = 1/15 (brownies). Cool-down: 23 − 17 = 6, 6 ÷ 4 = 1 1/2.",
+  "IM’s text: the Teacher Guide’s 4.3 answer writes the second equation as 9x + 7 = 30; the task writes 30 = 9x + 7. The 4.3 extension gives no fares or distance in the task; the sample answer supplies them, and its last step (a tip makes $9.75 cost more than $11) needs a tip over $1.25. The MLR3 support reads “the unknown value represent by the variable” (no “ed”).",
+  "The five situations and three questions are not numbered in IM’s web text. Premo names each story by its context: markers, ribbon, bricks, skating rink, brownies.",
+  "Timing: 4.3 is 10 minutes. Three Reads, 5 minutes of work and the incorrect match leave little room; the cut note keeps Three Reads to about a minute."
+ ],
+ "crux": "4.3",
+ "cruxWhy": "4.3 is where students use their tape diagrams to find an unknown amount and say what it means in the story. That is IM’s second goal, and the cool-down asks the same with a new diagram. IM’s language support for 4.3 is Clarify, Critique, Correct, in the synthesis.",
+ "object": {
+  "name": "the five tape diagrams",
+  "what": "Each pair’s diagrams from 4.2, one for each story: equal parts, one extra part and a total. In 4.3 pairs match each story to an equation and solve it with the diagram."
+ },
+ "goal": "Students use a tape diagram to find the unknown amount in an equation like 7x + 9 = 30. They explain how out loud and in writing, and say what the solution means in the story.",
+ "rigorCheck": "Does every pair still draw its own five tape diagrams, and use them to solve and to say what each solution means?",
+ "watchFor": {
+  "4.1": "“x is 5” for 2(x + 1) = 10.",
+  "4.2": "Skating rink drawn as 9 equal parts and an extra 7.",
+  "4.3": "“30 divided by 2 is 15 for each student.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "4.1",
+   "kind": "student-thinking",
+   "see": "On the second equation, 2(x + 1) = 10, a student signals and says: “x is 5. 2 times 5 is 10.”",
+   "means": "They found that the part in the brackets is 5, a real step. Then they stopped at x + 1 instead of x.",
+   "say": "Which has to equal 5: x, or x + 1?",
+   "dont": "Tell them x is 4.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m2",
+   "activityId": "4.2",
+   "kind": "student-thinking",
+   "see": "For the skating rink, a pair draws 9 boxes marked x, one box marked 7, and a bracket for 30.",
+   "means": "They drew the shape of the story before, the bricks. Here the $9 group rate is paid once, and the fee is paid for each of 7 pairs.",
+   "say": "What is paid once? What is paid 7 times?",
+   "dont": "Redraw the diagram for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the pair back to the words of the story",
+    "Let them find which amount is paid for each pair",
+    "Didn’t redraw the diagram for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "4.2",
+   "kind": "student-thinking",
+   "see": "A student labels the bricks diagram with 9 boxes marked x and says: “x is the bricks.”",
+   "means": "The diagram is right. But x stands for a number we don’t know yet: the weight of one brick, in pounds.",
+   "say": "What number about the bricks don’t we know?",
+   "dont": "Write “weight of one brick” on the diagram for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Press students to explain what any variables used to label the diagram represent in the situation."
+  },
+  {
+   "id": "m4",
+   "activityId": "4.2",
+   "kind": "student-thinking",
+   "see": "For Andre’s brownies, a pair draws 9 boxes marked x, one box marked 7, and a bracket for 30.",
+   "means": "They followed the pattern of the first four stories. Here 9 pans is the total, and the 30 students share what is left, so 30 counts the equal parts.",
+   "say": "How many pans does Andre start with? Who shares the rest?",
+   "dont": "Tell them 30 goes on the boxes.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "It’s the only one where 30 is the coefficient of \\(x\\) rather than the total.",
+   "rehearse": true,
+   "criteria": [
+    "Asked what Andre starts with",
+    "Let the pair find who shares the pans",
+    "Didn’t tell them where the 30 goes"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "4.3",
+   "kind": "run-routine",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "Pairs have matched and solved. Before anyone shares, you show 30 = 9x + 7 beside the markers story.",
+   "means": "Clarify, Critique, Correct (MLR 3) gives students someone else’s flawed match to fix. This one puts 9 packs of markers in Diego’s story, where there are 7.",
+   "say": "What’s wrong with this match for the markers story?",
+   "runSheet": [
+    {
+     "step": "Show IM’s incorrect match: 30 = 9x + 7 beside the markers story."
+    },
+    {
+     "step": "Pairs clarify: what does x stand for, and how many packs are there?"
+    },
+    {
+     "step": "Pairs critique the error, then write the correct match."
+    },
+    {
+     "step": "Press for details: x is the markers in each pack, not just “x.”"
+    }
+   ],
+   "dont": "Skip the incorrect match and go straight to pairs’ answers.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Present an incorrect match of an equation with a situation and/or diagram",
+   "rehearse": true,
+   "criteria": [
+    "Showed the incorrect match before pairs shared their own",
+    "Had pairs say what x stands for and how many packs there are",
+    "Pressed for markers in each pack, not just x"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "4.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "A pair calls out: “The 9 should be 7.” You start rewriting the equation on the board.",
+   "means": "The flawed match is there for students to fix. If you fix it, the class copies, and no one has said why it is 7.",
+   "say": "Why 7? Show us in the story, then you fix it.",
+   "dont": "Correct the match for the class.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "for students to improve upon the written work by correcting errors and clarifying meaning.",
+   "rehearse": true,
+   "criteria": [
+    "Handed the fix back to the pair",
+    "Asked for the reason from the story",
+    "Didn’t rewrite the equation for the class"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "4.3",
+   "kind": "student-thinking",
+   "see": "For the brownies, a pair writes: “9 take away 7 is 2. 30 divided by 2 is 15. Each student gets 15.”",
+   "means": "They took away the 7 donated pans, which is right. Then they divided the bigger number by the smaller, out of habit.",
+   "say": "Andre keeps 2 pans. Can each student get 15 pans?",
+   "dont": "Tell them to divide 2 by 30.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked the pair to check 15 against the story",
+    "Let them decide what to divide by what",
+    "Didn’t give them the division"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "4.3",
+   "kind": "language",
+   "see": "In partner talk, a student points at the markers diagram and says: “x is 3.”",
+   "means": "The solution is right. They need to say how the diagram gave it, and what 3 is in the story: 3 markers in each pack.",
+   "byBand": {
+    "emerging": {
+     "say": "3 what? Point to it. What did you take away?",
+     "move": "They point to the 9, then to the 7 equal parts, and say “3 markers.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "On their diagram, they cross out the 9 and write 3 in each of the 7 boxes."
+    },
+    "developing": {
+     "say": "3 what? Tell your partner how, with your supports.",
+     "move": "With the supports for their level, they say what they took away and what they divided by, then what 3 means. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write the equation under the diagram and draw arrows from each number to its part."
+    },
+    "expanding": {
+     "say": "How did the diagram show you 3? What does 3 mean?",
+     "move": "They explain each step on the diagram and in the equation, then say what the solution means in the story. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write each step twice, side by side: once on the diagram, once on the equation."
+    }
+   },
+   "dont": "Say “3 markers in each pack” for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what 3 is in the story",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "4.3",
+   "kind": "student-thinking",
+   "see": "For the ribbon, a student writes 30 − 7 = 23, then stops: “23 divided by 9 doesn’t work. There’s no answer.”",
+   "means": "They solved it right up to the last step. They expect a whole number, but a piece of ribbon can be part of a foot long.",
+   "say": "Can a piece of ribbon be part of a foot long?",
+   "dont": "Tell them the answer is 2 and 5 ninths.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "4.1",
+   "type": "build",
+   "says": "“2 times something is 10, so the something is 5.”",
+   "why": "They see x + 1 as one quantity.",
+   "shows": "They use the structure of the equation, not only trial and error.",
+   "from": "im",
+   "evidence": "noticing that the equation is 2 times something is 10, so the something must be a 5"
+  },
+  {
+   "activityId": "4.1",
+   "type": "almost",
+   "says": "“x is 5.”",
+   "why": "They found what x + 1 is and stopped there.",
+   "shows": "They see the brackets as one part. One more step gives x.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.1",
+   "type": "stretch",
+   "says": "“They all have the same solution. x + 1 has to equal 5 every time.”",
+   "why": "They compare the four equations.",
+   "shows": "They can say why each equation has the same solution.",
+   "from": "im",
+   "evidence": "is a solution to each equation because \\(x+1\\) has to equal 5."
+  },
+  {
+   "activityId": "4.2",
+   "type": "build",
+   "says": "Markers: 7 boxes marked x, one box marked 9, a bracket for 30.",
+   "why": "They draw the equal parts, the extra part and the total.",
+   "shows": "They can show a story with equal parts and one more part.",
+   "from": "im",
+   "evidence": "7 same-sized boxes each marked \\(x\\), one box marked 9, bracket showing total is 30"
+  },
+  {
+   "activityId": "4.2",
+   "type": "error",
+   "says": "Skating rink: 9 boxes marked x, one box marked 7, a bracket for 30.",
+   "why": "They place the numbers by habit, not by what each counts.",
+   "shows": "They know the diagram’s shape. Which amount repeats is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.2",
+   "type": "error",
+   "says": "Andre’s brownies: 9 boxes marked x, one box marked 7, a bracket for 30.",
+   "why": "They follow the pattern of the first four stories.",
+   "shows": "They see the shared numbers. Here 30 counts the equal parts.",
+   "from": "im",
+   "evidence": "It’s the only one where 30 is the coefficient of \\(x\\) rather than the total."
+  },
+  {
+   "activityId": "4.2",
+   "type": "build",
+   "says": "“The markers and the skates have the same diagram.”",
+   "why": "They compare the equal parts, the extra part and the total.",
+   "shows": "They can tell from a story when two diagrams match.",
+   "from": "im",
+   "evidence": "Same number of equal parts, same amount for unequal parts, same amount for the total."
+  },
+  {
+   "activityId": "4.2",
+   "type": "stretch",
+   "says": "“Andre’s needs 30 tiny boxes. That’s too many to draw.”",
+   "why": "They see the limit of drawing a diagram.",
+   "shows": "They are ready for a quicker way than drawing every time.",
+   "from": "im",
+   "evidence": "You would have to divide the diagram into 30 equal pieces."
+  },
+  {
+   "activityId": "4.3",
+   "type": "build",
+   "says": "“I subtracted the 9 extra markers and then divided the remaining 21 markers by 7.”",
+   "why": "They take away the extra part, then share the rest among the equal parts.",
+   "shows": "They use the diagram to find the unknown amount.",
+   "from": "im",
+   "evidence": "I subtracted the 9 extra markers and then divided the remaining 21 markers by 7."
+  },
+  {
+   "activityId": "4.3",
+   "type": "stretch",
+   "says": "“7 times what, plus 9, is 30? 7 times 3 is 21, and 21 plus 9 is 30.”",
+   "why": "They reason about the equation without the diagram.",
+   "shows": "They use the structure of the equation to find the solution.",
+   "from": "im",
+   "evidence": "a student using the structure of the equation to reason about the solution."
+  },
+  {
+   "activityId": "4.3",
+   "type": "error",
+   "says": "The markers story matched with 30 = 9x + 7.",
+   "why": "They match by the numbers that appear, not by what each number counts.",
+   "shows": "They see 7, 9 and 30 in both. The number of packs is next.",
+   "from": "im",
+   "evidence": "Present an incorrect match of an equation with a situation and/or diagram"
+  },
+  {
+   "activityId": "4.3",
+   "type": "error",
+   "says": "“9 take away 7 is 2. 30 divided by 2 is 15 for each student.”",
+   "why": "They divide the bigger number by the smaller, out of habit.",
+   "shows": "They took away the donated pans. Sharing 2 pans among 30 is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.3",
+   "type": "almost",
+   "says": "“23 divided by 9 doesn’t work. There’s no answer.”",
+   "why": "They expect a whole-number solution.",
+   "shows": "Their steps are right. A length can be part of a foot.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.3",
+   "type": "language",
+   "says": "“x is 3.”",
+   "why": "The answer is ahead of the words for it.",
+   "shows": "They solved it. Saying how, and what 3 means in the story, is next.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Pairs have drawn five tape diagrams, one for each story. Now they match each story to one of three equations, solve it, and say what the solution means.",
+  "question": "What will pairs’ solutions look like for the brownies and the ribbon?",
+  "countQuestion": "How many pairs will match all five stories and say what each solution means?",
+  "countUnit": "pairs will match all five stories and say what each solution means.",
+  "tell": "If few do, their tape diagrams may not show which number counts the equal parts. Check the brownies: the fourth moment you’ll rehearse.",
+  "activityIds": [
+   "4.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR3: Clarify, Critique, Correct",
+  "phase": "synthesis",
+  "produceToday": [
+   "unknown amount",
+   "solution",
+   "relationship",
+   "took away",
+   "divided",
+   "so"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "On the second read, they point to the equal parts, the extra part and the total on their diagram. In partner talk, they show what they took away and what they divided by. They can work it out first in any language they share with a partner.",
+    "frame": "I took away ___, then divided by ___.",
+    "does": "They can find the extra part and the equal parts on a diagram.",
+    "reaching": "Saying the two steps they used on the diagram, and what the solution counts.",
+    "stretch": "I took away ___ from ___, so ___ equal parts make ___."
+   },
+   "developing": {
+    "entry": "After the third read, they tell a partner which diagram goes with which equation. In partner talk, they explain one solution with their supports. They can work it out first in any language they share with a partner.",
+    "frame": "I took away ___ from ___, then divided the ___ left by ___, so the unknown amount is ___.",
+    "does": "They can solve with the diagram and say the number.",
+    "reaching": "Explaining both steps, then saying what the solution means in the story.",
+    "stretch": "This equation matches the story because ___ equal parts of ___ and ___ more make ___."
+   },
+   "expanding": {
+    "entry": "In partner talk, they explain each step on the diagram and in the equation, then say what the solution means. In the synthesis, they say what is wrong with the incorrect match. They can work it out first in any language they share with a partner.",
+    "frame": "On the diagram, ___ equal parts and ___ make ___, so I ___; the solution is ___, which means ___.",
+    "does": "They can explain how the diagram gave the solution.",
+    "reaching": "Connecting each step on the diagram to the equation, and saying what the solution means.",
+    "stretch": "The equation shows the same relationship as the diagram: ___ is the unknown amount and ___ is ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "4.1",
+   "note": "If short, take two strategies for the second equation, then go to why all four have the same solution."
+  },
+  {
+   "activityId": "4.2",
+   "note": "If short, use IM’s option: each pair draws 3 of the 5 stories, always including Andre’s brownies."
+  },
+  {
+   "activityId": "4.3",
+   "note": "Keep Three Reads to about a minute: one quick question after each read. Never cut the incorrect match or what each solution means."
+  }
+ ],
+ "neverCut": [
+  "Each pair draws its own tape diagrams",
+  "Andre’s brownies, the story that differs",
+  "Saying what x stands for in each story",
+  "Fixing IM’s incorrect match before pairs share",
+  "What each solution means in its story"
+ ],
+ "inClass": {
+  "launch": "Your diagrams from the last activity will help you match and solve.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m7",
+   "m8",
+   "m6"
+  ],
+  "sequence": [
+   "A pair who solved on the diagram: took away the extra part, then divided",
+   "A pair who reasoned about the equation: 7 times what, plus 9, is 30",
+   "A pair who said what the brownies solution means: 1/15 of a pan"
+  ]
+ },
+ "beforeClass": [
+  "For the warm-up: the four equations, to show one at a time and leave up (IM).",
+  "Sticky notes or mini whiteboards for students who need them in the warm-up (IM).",
+  "For 4.3: the three equations and the three questions for all to see.",
+  "For the synthesis: IM’s incorrect match, 30 = 9x + 7 beside the markers story, ready to show.",
+  "A way to show a pair’s diagram and the equation side by side (IM)."
+ ]
+}

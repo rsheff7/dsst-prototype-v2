@@ -1,0 +1,416 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 5.3 (More Situations, Diagrams, and Equations): students match each story to (x + 3) × 5 = 20 or 3(x + 5) = 20, use their diagrams to solve, and say what each solution means. The cool-down asks the same of 4(x + 7) = 38 with its diagram. 5.2 was the other choice: it is longer (15 minutes) and new, but it asks only for diagrams, and the cool-down tests solving with one.",
+  "Testable object: the tape diagrams each pair draws in 5.2. IM’s 5.3 says “Use your diagrams to help you reason,” so 5.3 tests them. The two upstream rehearsals (m2, m3) are in 5.2: a diagram with the 5 added once, and an x that stands for the wrong amount.",
+  "IM’s English-learner support for 5.3 is MLR2 Collect and Display, printed at the launch. The run-routine (m5) follows it: collect students’ descriptions of each story beside its equation, then borrow them to say what each solution means. The breakdown (m8) is the catalog’s “students’ words go unrecorded.” Three Reads is added at the crux, as the planning view requires; IM gives 5.3 only 10 minutes, so the cut note keeps each read short.",
+  "Goal: IM gives three learning goals. The cool-down (find the solution from the diagram and explain your reasoning) tests goal 2: explain how to use a tape diagram to find the unknown in p(x + q) = r. Goal 3 (what the solution means) is in 5.3’s third question and the language moment; goal 1 (coordinate diagrams, equations and stories) is 5.2 and 5.3’s matching.",
+  "unit.json has no language-progression entry and no terminology for Lesson 5, so languageUses is empty. The function, explain, comes from goal 2. The unit’s “languageAlso” line names interpreting solutions to equations, which 5.3’s third question asks.",
+  "IM gives no misconceptions for any activity in this lesson. IM’s own moments: what x stands for (m3, IM’s 5.2 narrative), and the MLR2 run sheet and breakdown (m5, m8). Premo’s: “x is 5” in the warm-up (m1), the 5 drawn once in the running story (m2), the art class’s supply fee read as one fee (m4), taking away 5 before dividing (m6), the language moment (m7), stuck at 20 ÷ 3 (m9), and Clare’s miles this week (m10).",
+  "Math checked. Warm-up: each equation has x − 1 = 5, so x = 6. 5.2: gift bags and art class are 5 parts of x + 3, total 20; triangle and running are 3 parts of x + 5, total 20 (read by position from the printed diagrams A and B). 5.3: 20 ÷ 5 = 4, 4 − 3 = 1; 20 ÷ 3 = 6 2/3, 6 2/3 − 5 = 1 2/3. Checks: 5 × (1 + 3) = 20; 3 × (1 2/3 + 5) = 3 × 6 2/3 = 20. Wrong order: 20 − 5 = 15, 15 ÷ 3 = 5, and 3 × (5 + 5) = 30, not 20. Extension: 42 × 2 = 84 seat-minutes, 3.5 × 24 = 84, so Han and his sister 24 each, dad 36, grandmother 42. Cool-down: 38 ÷ 4 = 9 1/2, x = 2 1/2; wrong order gives 31 ÷ 4 = 7.75.",
+  "The art class story reads “charges each student $3 to attend plus a fee for supplies.” IM’s diagram and answer ($1) read the supply fee as one for each student. A student who reads it as one fee for the class draws 5 × 3 + x = 20 and gets $5. m4 treats that as a reading to ask about, not an error; a reviewer should decide how hard to push.",
+  "IM’s text: the 5.3 synthesis example reads “I divided the number of gift bags by 5”; it is the 20 pencils that are divided by 5. The 5.2 synthesis question reads “what quantity to represent with variable” (no “a”). IM’s MLR2 support is printed at the launch but describes the sharing of matches. Premo quotes IM as written.",
+  "The three questions in 5.3 and the four stories in 5.2 are not numbered in IM’s web text. Premo’s cards say the gift bags, the triangle, the art class and the running story."
+ ],
+ "crux": "5.3",
+ "cruxWhy": "5.3 is where students use their tape diagrams to solve equations like 3(x + 5) = 20 and say what each solution means. The cool-down asks the same of 4(x + 7) = 38. IM’s language support for 5.3 is Collect and Display.",
+ "object": {
+  "name": "the tape diagrams",
+  "what": "Each pair’s tape diagram for each of the four stories, drawn in 5.2. In 5.3 they match each diagram to an equation and use it to find the solution."
+ },
+ "goal": "Students use a tape diagram to find the unknown in an equation like 3(x + 5) = 20. They explain the steps out loud and in writing, and say what the solution means.",
+ "rigorCheck": "Does every pair still use its own tape diagrams to solve, and say what each solution means in its story?",
+ "watchFor": {
+  "5.1": "“x is 5” for 500 = 100(x − 1): the value of x − 1, not x.",
+  "5.2": "The running story drawn with Clare’s 5 extra miles once, not in each part.",
+  "5.3": "“Take away 5, then divide by 3, so x is 5.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "5.1",
+   "kind": "student-thinking",
+   "see": "For 500 = 100(x − 1), a student says: “x is 5. 100 times 5 is 500.”",
+   "means": "They found the value of the group, x − 1, and stopped. The same slip at the crux gives x + 3 instead of x.",
+   "say": "Is 5 the value of x, or of x − 1?",
+   "dont": "Tell them x is 6.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m2",
+   "activityId": "5.2",
+   "kind": "student-thinking",
+   "see": "For the running story, a pair draws 3 boxes labeled x, one box labeled 5, and 20 under them all.",
+   "means": "They add Clare’s 5 extra miles once. But Elena ran three times Clare’s whole week, so each of the 3 parts is x + 5.",
+   "say": "What did Clare run this week? Where is that on your diagram?",
+   "dont": "Redraw it for them as three boxes of x + 5.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the pair back to the story",
+    "Let them find what each part stands for",
+    "Didn’t redraw the diagram for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "5.2",
+   "kind": "student-thinking",
+   "see": "A pair has 3 equal parts of x + 5 for the triangle. Asked what x stands for, a student says: “x is the side.”",
+   "means": "The diagram is right, but x is the inches Noah adds to each side. Each part, x + 5, is the new side.",
+   "say": "What was each side before? What does Noah add?",
+   "dont": "Tell them x is the inches added.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Press students to explain what any variables used to label the diagram represent in the situation.",
+   "rehearse": true,
+   "criteria": [
+    "Asked about the side before and the change",
+    "Let the student say what x stands for",
+    "Didn’t name the variable for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "5.2",
+   "kind": "student-thinking",
+   "see": "For the art class, a student draws 5 boxes of 3 and one box labeled x: “The supply fee is one fee.”",
+   "means": "They read the fee as one for the whole class. IM reads it as one for each student, so each part is x + 3.",
+   "say": "Does each student pay for supplies, or the class once?",
+   "dont": "Tell them their diagram is wrong.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m5",
+   "activityId": "5.3",
+   "kind": "run-routine",
+   "routine": "MLR2: Collect and Display",
+   "see": "Both equations are up, with space beside each. Pairs have their tape diagrams from 5.2.",
+   "means": "Collect and Display (MLR 2) keeps students’ own descriptions of each story beside its equation. Later they borrow those words to say what each solution means.",
+   "say": "Tell me the story in your words. I’ll write it here.",
+   "runSheet": [
+    {
+     "step": "Before work time, tell pairs you will collect how they describe each story."
+    },
+    {
+     "step": "As pairs share matches, write each description beside its equation, in the student’s words."
+    },
+    {
+     "step": "Keep IM’s kind of description: “5 gift bags, x pencils, adds 3 more, 20 pencils.”"
+    },
+    {
+     "step": "After matching, ask students to borrow words from the display to say what each solution means."
+    }
+   ],
+   "dont": "Write the matches yourself as situation numbers.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "As students share their ideas about how the equations match the situations, listen for and collect students’ description of the situation",
+   "rehearse": true,
+   "criteria": [
+    "Wrote students’ descriptions beside each equation",
+    "Kept the students’ own words",
+    "Asked students to borrow words from the display"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "5.3",
+   "kind": "student-thinking",
+   "see": "For 3(x + 5) = 20, a pair writes: “20 − 5 = 15, 15 ÷ 3 = 5, so x = 5.”",
+   "means": "They undo the 5 before the 3 equal parts. But the 5 is in each part, so 20 splits into 3 parts first. Their x gives 30, not 20.",
+   "say": "Show me on your diagram where the 5 goes.",
+   "dont": "Tell them to divide by 3 first.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the pair back to their diagram",
+    "Let them find the 5 is in each part",
+    "Didn’t tell them to divide first"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "5.3",
+   "kind": "language",
+   "see": "In partner talk, a student points at the triangle diagram and says: “It’s 1 and 2 thirds.”",
+   "means": "The solution is right. They need to say what it means in the story: Noah adds 1 2/3 inches to each side.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to x on the diagram. What is it in the story?",
+     "move": "They point to x in one part and say “more inches” or “added.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "On the triangle diagram, they shade x in each part and write “inches added” beside it."
+    },
+    "developing": {
+     "say": "What does the solution mean? Say it with the frame.",
+     "move": "With the supports for their level, they tell a partner what 1 2/3 means for Noah’s triangle. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write the solution beside x on the diagram, with its unit."
+    },
+    "expanding": {
+     "say": "Explain how you got it, then say what it means.",
+     "move": "They explain the steps on the diagram, then say what 1 2/3 means and check it in the story. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They label every part of the diagram with what it stands for in the story."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what the solution means in the story",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "5.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "A student says: “It’s 5 gift bags, and each has x pencils and 3 more.” Beside the equation, the display shows only “1 and 3.”",
+   "means": "The student’s words go unrecorded, so there is nothing to borrow later. IM wants the description beside the equation.",
+   "say": "Say that again slowly. I’m writing your words.",
+   "dont": "Write only the situation numbers and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "listen for and collect students’ description of the situation",
+   "rehearse": true,
+   "criteria": [
+    "Wrote the student’s words beside the equation",
+    "Kept their words, not a tidy version",
+    "Didn’t write only the match"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "5.3",
+   "kind": "student-thinking",
+   "see": "A student stops at 3(x + 5) = 20: “3 doesn’t go into 20.”",
+   "means": "They expect whole numbers. Each of the 3 parts is 20 ÷ 3, or 6 2/3, and that is fine.",
+   "say": "How could you share 20 into 3 equal parts?",
+   "dont": "Tell them the part is 6 2/3.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m10",
+   "activityId": "5.3",
+   "kind": "student-thinking",
+   "see": "For the running story, a pair writes: “Clare ran 1 2/3 miles this week.”",
+   "means": "x is Clare’s miles last week. This week she ran x + 5, or 6 2/3 miles.",
+   "say": "Is x this week’s miles or last week’s?",
+   "dont": "Correct the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "5.1",
+   "type": "build",
+   "says": "“2 times something is 10, so the something is 5.”",
+   "why": "They see x − 1 as one group.",
+   "shows": "They use the structure of the equation, which the crux needs.",
+   "from": "im",
+   "evidence": "noticing that the equation is 2 times something is 10, so the something must be a 5"
+  },
+  {
+   "activityId": "5.1",
+   "type": "almost",
+   "says": "“x is 5.”",
+   "why": "They found the value of x − 1 and stopped.",
+   "shows": "They see the group. One more step gives x.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.2",
+   "type": "build",
+   "says": "Five boxes, each labeled x + 3, with 20 under them all.",
+   "why": "They see 5 bags, each with x pencils and 3 more.",
+   "shows": "They draw equal parts that each hold a sum.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.2",
+   "type": "error",
+   "says": "3 boxes labeled x, one box labeled 5, and 20 under them all.",
+   "why": "They add Clare’s 5 extra miles once.",
+   "shows": "They see three times and the 5 more. Putting the 5 in each part is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.2",
+   "type": "error",
+   "says": "“x is the side of the triangle.”",
+   "why": "The side is the length they know best.",
+   "shows": "Their diagram may be right. Saying what x stands for is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.2",
+   "type": "almost",
+   "says": "5 boxes of 3 and one box labeled x: “The supply fee is one fee.”",
+   "why": "They read the fee as one for the whole class.",
+   "shows": "They see 5 students at $3. Whether each student pays the fee is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.2",
+   "type": "stretch",
+   "says": "“The gift bags and the art class have the same diagram.”",
+   "why": "They compare the number of equal parts and the total.",
+   "shows": "They see one diagram can fit different stories.",
+   "from": "im",
+   "evidence": "Same number of equal parts, same amount for the total."
+  },
+  {
+   "activityId": "5.3",
+   "type": "build",
+   "says": "“20 pencils in 5 bags is 4 a bag. Take away Tyler’s 3: 1 pencil.”",
+   "why": "They split the total into equal parts, then undo the added amount.",
+   "shows": "They use the diagram to solve.",
+   "from": "im",
+   "evidence": "I divided the number of gift bags by 5, leaving me with 4 pencils per gift bag."
+  },
+  {
+   "activityId": "5.3",
+   "type": "build",
+   "says": "“3 times something is 20, so x + 5 is 6 2/3.”",
+   "why": "They treat x + 5 as one group, as in the warm-up.",
+   "shows": "They use the structure of the equation.",
+   "from": "im",
+   "evidence": "a student using the structure of the equation to reason about the solution."
+  },
+  {
+   "activityId": "5.3",
+   "type": "stretch",
+   "says": "“Both have 20 in all, but the bags have 5 equal parts and the triangle has 3.”",
+   "why": "They match by the number of equal parts.",
+   "shows": "They connect the diagram to the number outside the parentheses.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.3",
+   "type": "error",
+   "says": "“20 − 5 = 15, 15 ÷ 3 = 5, so x = 5.”",
+   "why": "They undo the 5 before splitting into 3 parts.",
+   "shows": "They know to undo steps. The diagram shows the 5 is in each part.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.3",
+   "type": "error",
+   "says": "“Clare ran 1 2/3 miles this week.”",
+   "why": "They forget x is last week’s miles.",
+   "shows": "They solved it. Saying what x stands for is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.3",
+   "type": "almost",
+   "says": "“3 doesn’t go into 20.”",
+   "why": "They expect each part to be a whole number.",
+   "shows": "They know to split 20 into 3 parts. A fraction is the next step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.3",
+   "type": "language",
+   "says": "“It’s 1 and 2 thirds.”",
+   "why": "The answer is ahead of the words for what it means.",
+   "shows": "They solved it. “Noah adds 1 2/3 inches to each side” is next.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Pairs drew a tape diagram for each of four stories. Now they match the stories to (x + 3) × 5 = 20 and 3(x + 5) = 20, solve each, and say what it means.",
+  "question": "What will pairs do first to solve 3(x + 5) = 20?",
+  "countQuestion": "How many pairs will find x is 1 2/3 for 3(x + 5) = 20?",
+  "countUnit": "pairs will find x is 1 2/3 for 3(x + 5) = 20.",
+  "tell": "If few do, pairs took away 5 before dividing by 3 and got 5. Ask where the 5 goes on their diagram: the fourth moment you’ll rehearse.",
+  "activityIds": [
+   "5.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR2: Collect and Display",
+  "phase": "launch",
+  "produceToday": [
+   "tape diagram",
+   "equal parts",
+   "solution",
+   "each part",
+   "so",
+   "because",
+   "means"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "As pairs match, they point to a story and its equation and say a word or phrase you write on the display. They can work it out first in any language they share with a partner.",
+    "frame": "There are ___ equal parts, so each part is ___.",
+    "does": "They can match a story to its diagram by counting equal parts.",
+    "reaching": "Saying what one part is worth, and what x is in the story.",
+    "stretch": "Each part is ___, so ___ is ___ take away ___."
+   },
+   "developing": {
+    "entry": "As pairs match, they describe each story in a short phrase you collect, like IM’s phrase for the gift bags. They can work it out first in any language they share with a partner.",
+    "frame": "The tape diagram has ___ equal parts that make ___, so each part is ___. Then ___ is ___.",
+    "does": "They can find one part by dividing the total.",
+    "reaching": "Explaining each step on the diagram, then saying what the solution means in the story.",
+    "stretch": "In the equation, ___ times ___ is ___, so ___ plus ___ is ___."
+   },
+   "expanding": {
+    "entry": "In partner talk, they explain both solutions with the diagram and the equation, then borrow words from the display to say what each means. They can work it out first in any language they share with a partner.",
+    "frame": "I divided ___ by ___ because the diagram has ___ equal parts. Each part is ___, so ___. The solution means ___.",
+    "does": "They can find both solutions and say what x stands for.",
+    "reaching": "Explaining why the total splits into equal parts first, and what each solution means.",
+    "stretch": "Taking away ___ first doesn’t work, because ___ is added to each part, not once."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "5.1",
+   "note": "If short, gather one strategy per equation, as IM suggests, and ask why all four have the same solution."
+  },
+  {
+   "activityId": "5.2",
+   "note": "If short, pairs draw the gift bags and the running story, then the class shares all four. Never cut saying what x stands for."
+  },
+  {
+   "activityId": "5.3",
+   "note": "IM gives 5.3 only 10 minutes. Keep each read under a minute, or do reads 1 and 2 together. Skip the extension."
+  }
+ ],
+ "neverCut": [
+  "Each pair draws its own tape diagrams",
+  "Saying what x stands for in each story",
+  "Using the diagram to find each solution",
+  "Saying what each solution means in its story"
+ ],
+ "inClass": {
+  "launch": "Use your diagrams from the last activity. Match each story, solve, then say what the solution means.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m6",
+   "m7",
+   "m8"
+  ],
+  "sequence": [
+   "A pair who reasoned with the diagram, for each equation",
+   "A pair who reasoned only with the equation, for each equation",
+   "A pair who said what each solution means in its story"
+  ]
+ },
+ "beforeClass": [
+  "For the warm-up: the four equations, to display one at a time (IM).",
+  "For 5.2: a display of important terms and tape diagram examples from earlier lessons (IM).",
+  "For 5.3: both equations for all to see, with space beside each for students’ descriptions of the stories.",
+  "For 5.3: each pair keeps its tape diagrams from 5.2 at hand."
+ ]
+}

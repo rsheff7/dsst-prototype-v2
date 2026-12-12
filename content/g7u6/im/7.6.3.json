@@ -1,0 +1,336 @@
+{
+ "code": "7.6.3",
+ "title": "Reasoning about Equations with Tape Diagrams",
+ "section": "Representing Situations of the Form px+q=r and p(x+q)=r",
+ "goals": [
+  {
+   "text": "Coordinate tape diagrams and equations of the form $px+q=r$ or $p(x+q)=r$.",
+   "modes": []
+  },
+  {
+   "text": "Create a tape diagram to represent an equation of the form $px+q=r$ or $p(x+q)=r$, and use it to solve the equation.",
+   "modes": []
+  },
+  {
+   "text": "Identify equivalent equations, and justify (using words and other representations) that they are equivalent.",
+   "modes": [
+    "other representations"
+   ]
+  }
+ ],
+ "targets": [
+  "I can match equations and tape diagrams that represent the same situation.",
+  "If I have an equation, I can draw a tape diagram that shows the same relationship."
+ ],
+ "narrative": [
+  "The purpose of this lesson is to make connections between a tape diagram and an equation of the form \\(px+q = r\\) or \\(p(x+q) = r.\\) Students match tape diagrams to corresponding equations and sort them into categories, and then they draw tape diagrams to represent equations. They use the tape diagram and the equation to reason about a solution, but it is expected that students reason using any method that makes sense to them. It’s not yet time to teach particular methods for solving particular types of equations."
+ ],
+ "materials": [],
+ "preparation": [],
+ "standards": {
+  "buildingOn": [
+   "6.EE.A.4"
+  ],
+  "addressing": [
+   "7.EE.B.3"
+  ],
+  "buildingTowards": [
+   "7.EE.B.4"
+  ]
+ },
+ "activities": [
+  {
+   "id": "3.1",
+   "slot": "warm-up",
+   "title": "Find Equivalent Expressions",
+   "minutes": 10,
+   "purpose": null,
+   "purposeEvidence": null,
+   "routines": [
+    "Think Pair Share"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [
+     "6.EE.A.4"
+    ],
+    "addressing": [],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "Students learned all about the distributive property in grade 6, including how to use the distributive property to rewrite expressions like \\(6(2x-3)\\) and \\(12a+8a\\). This is an opportunity for students to remember what the distributive property is all about before they will be expected to use it in the process of solving equations of the form \\(p(x+q)=r\\) later in this unit. If this activity indicates that students remember little of the distributive property from grade 6, heavier interventions may be needed.",
+    "Look for students who:",
+    "Rule out expressions by testing values",
+    "Use the term distributive property"
+   ],
+   "launch": [
+    "Ask students to think of anything they know about equivalent expressions. Ask if they can:",
+    "Explain why \\(2x\\) and \\(2+x\\) are not equivalent. (These expressions are equal when \\(x\\) is 2, but not equal for other values of \\(x\\). Multiplying 2 by a number usually gives a different result than adding that number to 2.)",
+    "Explain why \\(3+x\\) and \\(x+3\\) are equivalent. (These expressions are equal no matter the value of \\(x\\). Also, addition is commutative.)",
+    "Think of another example of two equivalent expressions. (Examples: \\(2x\\) and \\(x \\boldcdot 2\\), \\(a+a+a\\), and \\(3a\\).)",
+    "Explain what this term means. (Equivalent expressions are equal no matter the value assigned to the variable.)",
+    "Describe ways to decide whether expressions are equivalent.",
+    "(Test some values, draw diagrams for different values, analyze them for properties of the operations involved.)",
+    "Arrange students in groups of 2. Give 3 minutes of quiet work time and then invite students to share their responses with their partner, followed by a whole-class discussion."
+   ],
+   "task": [
+    "Select all the expressions that are equivalent to \\(7(2-3n)\\). Explain how you know each expression you select is equivalent.",
+    "\\(9-10n\\)",
+    "\\(14-3n\\)",
+    "\\(14-21n\\)",
+    "\\((2-3n) \\boldcdot 7\\)",
+    "\\(7 \\boldcdot 2 \\boldcdot (\\text- 3n)\\)"
+   ],
+   "response": [
+    "\\(14-21n\\) is equivalent because of the distributive property. \\((2-3n) \\boldcdot 7\\) is equivalent because multiplication is commutative."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Select a student who tested values to explain how they know two expressions are not equivalent. For example, \\(9-10n\\) is not equivalent to \\(7(2-3n)\\), because if we use 0 in place of \\(n\\), \\(9-10\\boldcdot0\\) is 9 but \\(7(2-3 \\boldcdot n)\\) is 14. If no one brings this up, demonstrate an example.",
+    "Select a student who used the term distributive property to explain why \\(7(2-3n)\\) is equivalent to \\(14-21n\\) to explain what they mean by that term. In general, an expression of the form \\(a(b+c)\\) is equivalent to \\(ab+ac.\\)"
+   ],
+   "extension": null,
+   "ell": [],
+   "access": []
+  },
+  {
+   "id": "3.2",
+   "slot": "activity",
+   "title": "Matching Equations to Tape Diagrams",
+   "minutes": 15,
+   "purpose": "new-representation",
+   "purposeEvidence": "In this activity, the tape diagrams and equations use the same numbers, so students must attend to the meaning of the operations in the equations and to the structure of the tape diagrams.",
+   "routines": [
+    "MLR2: Collect and Display",
+    "Take Turns"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [],
+    "buildingTowards": [
+     "7.EE.B.4"
+    ]
+   },
+   "narrative": [
+    "In this activity, the tape diagrams and equations use the same numbers, so students must attend to the meaning of the operations in the equations and to the structure of the tape diagrams.",
+    "Look for students who have sensible ways to distinguish diagram A from diagram C, and also diagram D from diagram E. These correspond to using categories to sort the equations like “multiply by 2” vs. “multiply by 5.” Also look for students who categorize equations by “parentheses” vs. “no parentheses.” These categories correspond to distinguishing A, B, and C from D and E."
+   ],
+   "launch": [
+    "Keep students in the same groups. Tell them that, in this activity, they will match some diagrams, like the ones they saw in previous lessons, to corresponding equations. Then, they sort the list of equations into categories of their choosing. When they sort the equations, they should work with their partner to come up with categories, and then take turns sorting each equation into one of their categories, explaining why they are doing so. If necessary, demonstrate this protocol before students start working.",
+    "Give students 5 minutes to work with their partner followed by a whole-class discussion."
+   ],
+   "task": [
+    "[image: Five tape diagrams, A, B, C, D, E.] [image: Expand image]",
+    "Description: <p>Five tape diagrams, A, B, C, D, E. Diagram A, 3 parts, 5, x, x, total 19. Diagram B, 3 parts, x, x, 5, total 19. Diagram C, 6 parts, 2, x, x, x, x, x, total 19. Diagram D, 2 parts, x + 5, x + 5, total 19. Diagram E, 5 parts, x + 2, x + 2, x + 2, x + 2, x + 2, total 19.</p>",
+    "Match each equation to one of the tape diagrams. Be prepared to explain how the equation matches the diagram.",
+    "Sort the equations into categories of your choosing. Explain the criteria for each category.",
+    "\\(2x+5=19\\)",
+    "\\(2+5x=19\\)",
+    "\\(2(x+5)=19\\)",
+    "\\(5(x+2)=19\\)",
+    "\\(19=5+2x\\)",
+    "\\((x+5) \\boldcdot 2=19\\)",
+    "\\(19=(x+2) \\boldcdot 5\\)",
+    "\\(19 \\div 2 = x+5\\)",
+    "\\(19-2=5x\\)"
+   ],
+   "response": [
+    "B or A \\(2x+5=19\\)",
+    "C \\(2+5x=19\\)",
+    "D \\(2(x+5)=19\\)",
+    "E \\(5(x+2)=19\\)",
+    "A or B \\(19=5+2x\\)",
+    "D \\((x+5) \\boldcdot 2=19\\)",
+    "E \\(19=(x+2) \\boldcdot 5\\)",
+    "D \\(19 \\div 2 = x+5\\)",
+    "C \\(19-2=5x\\)",
+    "For the second question, answers vary. Likely categories include:",
+    "Equation contains parentheses vs. no parentheses",
+    "19 on the left side vs. the right side of the =",
+    "Multiply by 2 vs. multiply by 5"
+   ],
+   "misconceptions": [
+    "If students don’t know where to begin, encourage them to describe the diagrams and equations in words. For example, diagram E could be described “two groups of \\(x+5\\) equal 19,” and so could the equation \\(2(x+5)=19.\\)"
+   ],
+   "synthesis": [
+    "Select a student who used the categories “multiply by 2” vs. “multiply by 5” to share their reasoning. Ask them to explain how we can see these categories in the corresponding diagrams. How did they categorize \\(19 \\div 2 = x+5\\) which contains no multiplication?",
+    "Select a student to share their reasoning who used the categories “parentheses” vs. “no parentheses.” Did they have any misgivings about \\(19 \\div 2 = x+5\\)? It contains no parentheses, but the corresponding diagram D also matches \\(2(x+5)=19,\\) which has parentheses.",
+    "If students express uncertainty about \\(2x+5=19\\), spend some time here. Some students are likely to match it to exactly one diagram and some students match it to both A and B. The point isn’t that one of these is right; it is to have the conversation about the idea of expressions or equations being identical vs. equivalent. Equivalent expressions or equivalent equations can have different literal interpretations, but when matching equations to tape diagrams, all that matters for the purposes of solving is that the equations are equivalent."
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR2: Collect and Display",
+     "phase": "launch",
+     "domains": [
+      "speaking",
+      "representing"
+     ],
+     "principles": [
+      "support-sense-making",
+      "maximize-meta-awareness"
+     ],
+     "text": "Speaking, Representing: MLR2 Collect and Display. As students explain how the equation matches the diagram, listen for and collect students’ descriptions of the equation (e.g.,“two groups of \\(x+5\\) equal 19”). Display collected language next to the corresponding tape diagram and equation for all to see. Invite students to borrow language from the displayed examples while sorting into categories, after the matching is complete. This will help students make connection between language, diagrams, and equations.",
+     "principleLine": "Design Principle(s): Support sense-making; Maximize meta-awareness"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Internalize Comprehension",
+     "text": "Representation: Internalize Comprehension. Demonstrate and encourage students to use color coding and annotations to highlight connections between representations in a problem. For example, use the same color to highlight the variable in the tape diagram to the same variable in the matching equation. Give students time to compare their color coding and annotations during their partner discussion.",
+     "supports": [
+      "Visual-spatial processing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3.3",
+   "slot": "activity",
+   "title": "Drawing Tape Diagrams to Represent Equations",
+   "minutes": 10,
+   "purpose": "new-representation",
+   "purposeEvidence": "This activity is parallel to one in the previous lesson, except that students are creating a tape diagram after interpreting an equation rather than interpreting a story.",
+   "routines": [
+    "Anticipate, Monitor, Select, Sequence, Connect",
+    "MLR1: Stronger and Clearer Each Time"
+   ],
+   "fivePractices": true,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.EE.B.3"
+    ],
+    "buildingTowards": [
+     "7.EE.B.4"
+    ]
+   },
+   "narrative": [
+    "This activity is parallel to one in the previous lesson, except that students are creating a tape diagram after interpreting an equation rather than interpreting a story. The intention is for students to reason in any way that makes sense to them about the equations and diagrams to figure out the solution to each equation. Do not demonstrate any equation solving procedures yet.",
+    "For each equation, monitor for a student who used their diagram to reason about a solution and a student who used the structure of the equation to reason about a solution."
+   ],
+   "launch": [
+    "Give students 5 minutes of quiet work time followed by a whole-class discussion."
+   ],
+   "task": [
+    "\\(114 = 3x + 18\\)",
+    "\\(114 = 3(y + 18)\\)",
+    "Draw a tape diagram to match each equation.",
+    "Use any method to find values for \\(x\\) and \\(y\\) that make the equations true."
+   ],
+   "response": [
+    "1.",
+    "[diagram: a tape diagram of 4 parts, \\(x\\), \\(x\\), \\(x\\) and 18; the whole is labeled 114]",
+    "[diagram: a tape diagram of 3 equal parts, each labeled \\(y+18\\); the whole is labeled 114]",
+    "2. \\(x=32\\) and \\(y=20\\) Strategies vary."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "For each equation, select a student who used their diagram to reason about a solution and a student who used the structure of the equation to reason about a solution. Ask these students to explain how they arrived at a solution. Display the diagram and the equation side by side as students are explaining, and draw connections between the two representations.",
+    "Do not demonstrate any equation-solving procedures yet."
+   ],
+   "extension": {
+    "task": [
+     "To make a Koch snowflake:",
+     "Start with an equilateral triangle that has side lengths of 1. This is step 1.",
+     "Replace the middle third of each line segment with a small equilateral triangle with the middle third of the segment forming the base. This is step 2.",
+     "Do the same to each of the line segments. This is step 3.",
+     "Keep repeating this process.",
+     "[image: Three figures.] [image: Expand image]",
+     "Description: <p>Three figures. First, an equilateral triangle. Second, the same equilateral triangle, but each lateral edge is divided into thirds and the middle third forms the base of an equilateral triangle. Third, the second image, but each lateral edge is divided into thirds and the middle third forms the base of an equilateral triangle.</p>",
+     "What is the perimeter after step 2? Step 3?",
+     "What happens to the perimeter, or the length of line traced along the outside of the figure, as the process continues?"
+    ],
+    "response": [
+     "1. 4, \\(5\\frac{1}{3}\\)",
+     "2. The perimeter increases as the process continues."
+    ]
+   },
+   "ell": [
+    {
+     "routine": "MLR1: Stronger and Clearer Each Time",
+     "phase": "launch",
+     "domains": [
+      "speaking",
+      "representing"
+     ],
+     "principles": [
+      "support-sense-making"
+     ],
+     "text": "Speaking, Representing: MLR1 Stronger and Clearer Each Time. Use this routine to give students a structured opportunity to refine their tape diagrams. Ask students to meet with 2–3 partners to get feedback on their diagram of one or both equations. Listeners should press for details from the equations (e.g., “Where is the ___ from the equation in your diagram?”). This will help students use language to describe connections between the diagrams and the equations.",
+     "principleLine": "Design Principle(s): Support sense-making"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Develop Language and Symbols",
+     "text": "Representation: Develop Language and Symbols. Display or provide charts with symbols and meanings. For example, display a blank template of a tape diagram labeling the different parts with generalizations for what content will go inside. In addition, consider using a previous example situation or equation to make connections to the blank template.",
+     "supports": [
+      "Conceptual processing",
+      "Memory"
+     ]
+    }
+   ]
+  }
+ ],
+ "lessonSynthesis": [
+  "Display one or more tape diagrams students encountered or created during the lesson, along with their corresponding equations. Ask, “What are some ways that tape diagrams represent equations?” Responses to highlight:",
+  "Multiplication in the equation is represented with multiple copies of the same piece in the diagram.",
+  "The total amount is shown in both the equation and the diagram.",
+  "An unknown amount is represented with a variable.",
+  "Either the equation or the diagram can be used to reason about a solution to the equation."
+ ],
+ "coolDown": {
+  "id": "3.4",
+  "title": "Three of These Equations Belong Together",
+  "minutes": 5,
+  "task": [
+   "Here is a diagram.",
+   "[diagram: a tape diagram of 4 parts, 6, \\(x\\), \\(x\\) and \\(x\\); the whole is labeled 30]",
+   "1. Circle the equation that the diagram does not match.",
+   "\\(6+3x=30\\)",
+   "\\(3(x+6)=30\\)",
+   "\\(3x=30-6\\)",
+   "\\(30=3x+6\\)",
+   "2. Draw a diagram that matches the equation you circled."
+  ],
+  "response": [
+   "1. \\(3(x+6)=30\\) does not match.",
+   "2. Sample diagram:",
+   "[diagram: a tape diagram of 3 equal parts, each labeled \\(x+6\\); the whole is labeled 30]"
+  ]
+ },
+ "summary": [
+  "We have seen how tape diagrams represent relationships between quantities. Because of the meaning and properties of addition and multiplication, more than one equation can often be used to represent a single tape diagram.",
+  "Let’s take a look at two tape diagrams.",
+  "[image: Tape diagram, one large part labeled 26, four small equal parts labeled x, total 46.] [image: Expand image]",
+  "We can describe this diagram with several different equations. Here are some of them:",
+  "\\(26 + 4x=46\\), because the parts add up to the whole.",
+  "\\(4x+26=46\\), because addition is commutative.",
+  "\\(46=4x+26\\), because if two quantities are equal, it doesn’t matter how we arrange them around the equal sign.",
+  "\\(4x=46-26\\), because one part (the part made up of 4 \\(x\\)’s) is the difference between the whole and the other part.",
+  "[image: Tape diagram, four equal parts labeled, x + 9, total 76.] [image: Expand image]",
+  "For this diagram:",
+  "\\(4(x+9)=76\\), because multiplication means having multiple groups of the same size.",
+  "\\((x+9)\\boldcdot 4=76\\), because multiplication is commutative.",
+  "\\(76\\div4=x+9\\), because division tells us the size of each equal part."
+ ],
+ "vocabulary": {
+  "receptive": [
+   "equivalent expressions",
+   "commutative (property)"
+  ],
+  "productive": []
+ },
+ "languageUses": [
+  "compare"
+ ],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/2/6/3/index.html",
+  "https://im.kendallhunt.com/MS/teachers/2/6/3/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 7 Unit 6 (CC BY), transcribed from page images"
+ ]
+}

@@ -1,0 +1,270 @@
+{
+  "code": "7.6.2",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Draw and label a tape diagram to represent relationships between quantities in a situation.",
+    "Explain (orally and in writing) how to use a tape diagram to determine the value of an unknown quantity in a situation.",
+    "Interpret a tape diagram that represents a relationship of the form $px+q=r$ or $p(x+q)=r$."
+  ],
+  "clo": {
+    "content": "Students will use tape diagrams to show stories and find unknown amounts in them.",
+    "language": "Students will explain, out loud and in writing, what each part of a diagram represents and how they found the unknown amount."
+  },
+  "frames": [
+    "The total represents ___. Each equal part represents ___, so each part is ___.",
+    "___ represents ___, so I ___ to find it."
+  ],
+  "lessonSynthesis": [
+    "Display one or more of the tape diagrams students encountered or created during the lesson. Ask, “What are some ways that tape diagrams give information about a story?” Responses to highlight:",
+    "A total amount is indicated.",
+    "Pieces that represent equal amounts are the same length (or roughly the same length, if sketching by hand).",
+    "Pieces that represent different amounts are not the same length.",
+    "Pieces are labeled with either their amounts, a variable representing an unknown amount, or an expression like \\(x+1\\) to mean “1 more than the unknown amount.”"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. C. When she ate 1 apple from each bag, there were \\(x-1\\) apples left in each bag.",
+        "2. \\(x\\) represents the number of apples in 1 bag before Lin ate any apples.",
+        "3. Each of the 4 pieces of the diagram represents 7 apples, because \\(28 \\div 4=7\\). If \\(x-1=7\\), then \\(x\\) is 8."
+      ],
+      "strongSentence": "Diagram C represents the story. Each equal part represents the apples left in one bag, so each part is 7. x represents the apples in a bag at first, so I add 1 to find it: 8.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 37,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "2.1": {
+      "stamp": "Pieces with the same letter have the same value, even when we don’t know it. A brace shows the total of all the pieces under it.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Sample responses:",
+          "1. Things students may notice or wonder:",
+          "There are two diagrams of rectangles with pieces labeled \\(a\\), \\(b\\), \\(c\\), \\(x\\), \\(y\\), and \\(z\\).",
+          "The \\(c\\) and \\(z\\) appear at the top of the diagrams.",
+          "Each diagrams consist of a large rectangle partitioned into smaller rectangles.",
+          "In the first diagram, the rectangle contains 4 \\((a+b)\\)’s.",
+          "In the second diagram, the rectangle contains 4 \\(x\\)’s and 1 \\(y\\).",
+          "What do the diagrams represent?",
+          "What do the pieces of the diagrams represent?",
+          "Do all of the \\(x\\)’s represent the same value? All the \\(y\\)’s? All the \\(z\\)’s?",
+          "Are longer pieces “worth” more?",
+          "2. In the first diagram, if \\(a=1\\) and \\(b=4\\), and we assume that \\(c\\) is the total, then \\(c=(1+4) \\boldcdot 4=20\\). In the second diagram, if \\(x=2\\) and \\(y=1\\), and we assume that \\(z\\) is the total, then \\(z=4 \\boldcdot 2+1=9\\)."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "The total represents ___. Each equal part represents ___, so each part is ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Read the brace: c is the total of all four a + b pieces (IM).",
+        "Choose values, then find the total: a is 1 and b is 4, so c is 5 × 4, or 20 (IM).",
+        "Give every x the same value: x is 2 and y is 1, so z is 4 × 2 + 1, or 9 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Giving the four x pieces different values.",
+          "bpq": "Are all the pieces labeled x the same length?"
+        },
+        {
+          "error": "Reading c as one a + b piece, not the total.",
+          "bpq": "What does the brace above c cover?"
+        }
+      ],
+      "reads": {
+        "r1": "Two tape diagrams made of pieces, with letters on the pieces and a letter over each whole tape.",
+        "r2": "The first has four a + b pieces under c. The second has four x pieces and a longer y piece under z.",
+        "r3": "Say what we notice and wonder. Then choose values for the letters and say how we decided."
+      },
+      "monitor": {
+        "directionsCfs": "Choose values for every letter, then be ready to say how you decided (IM).",
+        "grouping": "Pairs: 1 minute of quiet think time, 1 minute with a partner, the whole class, then 1 more minute for the values (IM).",
+        "strategies": "Who gives every x the same value, and who doesn’t (IM). Who reads c and z as the totals of the whole tape."
+      },
+      "synthesis": {
+        "prompts": [
+          "What did you notice? What did you wonder?",
+          "Do you agree? Did anyone think about it a different way?",
+          "What values did you choose for a, b and c? How did you decide?",
+          "Can the pieces labeled x have different values?"
+        ],
+        "stamps": [
+          "c is the total of all four pieces: if a is 1 and b is 4, c is 20 (IM).",
+          "All the pieces labeled with the same letter in one diagram have the same value (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Are all the pieces labeled x the same length?” If they stall: “If all four pieces are the same size, can they hold different amounts?” Let the student give every x one value.",
+        "Ask: “What does the brace above c cover?” If they stall: “How many a + b pieces are under the brace?” Let the student find the total of all four."
+      ]
+    },
+    "2.2": {
+      "stamp": "Each part of a tape diagram matches part of the story. The letter stands for an unknown amount in the story: in the sticker story, y is what each volunteer got at first.",
+      "exemplar": {
+        "imResponse": [
+          "1. Answers vary. Unknown amounts that students may find include the remaining number of flyers (27) and the number of flyers given to each of the 3 remaining volunteers (9). The whole rectangle represents the 50 flyers that Mai made. She split them up into five parts: 5, 18, and 3 equal parts for the rest. The 3 equal parts are shown by 3 same-sized boxes. \\(x\\) represents the number of flyers for each of the 3 remaining volunteers. \\(3 \\boldcdot x\\) is the number of flyers remaining after Mai gave out 5 and 18. That part has to represent 27 flyers, since 23 of them \\((5+18)\\) have already been given out. So each \\(x\\) represents 9 flyers.",
+          "2. Answers vary. Unknown amounts that students may find include the total number of stickers each student receives (6) and the number they received at first (4). The whole rectangle represents the 30 stickers. They are divided into 5 equal parts since the 5 volunteers each got the same number of stickers. They each got some (\\(y\\)) and then each got 2 more, so each one got \\(y+2\\) stickers. We can find \\(y\\) by thinking that 30 divides into 5 groups of 6. If each volunteer received 6 stickers in total, they got 4 before the extra 2 were added. Another way to think about \\(y\\) is to first take away the 10 extra stickers that were given out. Then 5 groups of 4 would make up the remaining 20 stickers. So \\(y\\) represents 4 stickers.",
+          "3. Answers vary. Unknown amounts that students may find include the number of flyers each student has in the end (8), the number they received at first (10), and the total number of flyers (50). The whole rectangle represents 40 flyers. They are divided into 5 equal parts since the 5 volunteers each got the same number of flyers. They each got some (\\(w\\)) and then each gave back 2, so each one has \\(w-2\\) flyers. We can find \\(w\\) by thinking that 40 divides into 5 groups of 8. If each volunteer has 8 flyers, they got 10 before the 2 were taken away. So there were originally 50 flyers, which is the 40 that the volunteers have, plus the 10 that Mai took back."
+        ],
+        "strongSentence": "The total represents the 30 stickers. Each equal part represents one volunteer’s stickers, so each part is 6. y represents the stickers each got at first, so I take away 2 to find it: 4.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 35,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Match each part to the story: 5 and 18 are the first two volunteers, the three x’s are the rest (IM).",
+        "Flyers: 50 − 23 = 27 flyers left, split 3 ways, so each x is 9 (IM).",
+        "Stickers: 30 is 5 groups of 6, and each got 2 extra, so y is 4 (IM).",
+        "Stickers, another way: take away the 10 extra stickers, then 20 split 5 ways is 4 (IM).",
+        "Flyers taken back: 40 is 5 groups of 8, add back the 2, so w is 10 and Mai had 50 (IM).",
+        "An equation, like 5 groups of y + 2 make 30. Fine, but not today’s focus (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Giving the three x’s different values that add to 27 (IM).",
+          "bpq": "Why must each x stand for the same number?"
+        },
+        {
+          "error": "Saying y is 6, the stickers in a whole part, not y + 2 (IM).",
+          "bpq": "Point to y in one box. Is that 6?"
+        },
+        {
+          "error": "Taking 2 away again for the last flyers: each part is 8, so w is 6.",
+          "bpq": "w − 2 is 8. Is w more or less than 8?"
+        },
+        {
+          "error": "Calling the sticker diagram wrong because the stickers came in two handouts (IM).",
+          "bpq": "Your diagram works too. Where are your 2s in this one?"
+        },
+        {
+          "error": "Saying “y is the stickers” without saying which stickers.",
+          "bpq": "Which stickers: the first handout or all of them?"
+        },
+        {
+          "error": "Reading out the numbers on the tape without saying what the letter stands for.",
+          "bpq": "What quantity does the variable represent in the story? How do you know?"
+        }
+      ],
+      "reads": {
+        "r1": "Mai made flyers for her club’s volunteers. She gave some to two volunteers and shared the rest equally among three.",
+        "r2": "Flyers in all, 50. Flyers to the first two volunteers, 5 and 18. Flyers for each of the other three: unknown.",
+        "r3": "Explain why the diagram represents the story, and find any unknown amounts, taking turns (IM)."
+      },
+      "monitor": {
+        "directionsCfs": "For each diagram: “The total represents ___. Each equal part represents ___, so each part is ___.” Then say what the letter stands for.",
+        "grouping": "Groups of 3 (some 2s): take turns explaining each diagram, then find the unknowns together (IM).",
+        "strategies": "What each group says the letter stands for in each story. Who finds y by 30 ÷ 5 and who takes away the 10 extra stickers first (IM). Who stops at y is 6."
+      },
+      "synthesis": {
+        "prompts": [
+          "How does the diagram represent the story? How did you reason about the unknown amounts?",
+          "What quantity does the variable represent in the story? How do you know?",
+          "Why don’t we see the number 3 in the first diagram to show the 3 remaining volunteers?",
+          "What is wrong with the statement “So y is 6”? What does y represent?"
+        ],
+        "stamps": [
+          "Each x is the flyers for one of the last three volunteers: 27 flyers split 3 ways is 9 (IM).",
+          "Each part y + 2 is one volunteer’s 6 stickers. y represents the stickers each got at first, so y is 4 (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Why must each x stand for the same number?” If they stall: “What word in the story tells you how Mai shared the rest?” Let the student find 9 for each x.",
+        "Ask: “Point to y in one box. Is that 6?” If they stall: “In one box, which part is y and which part is the 2?” Let the student say y is the stickers at first.",
+        "Ask: “w − 2 is 8. Is w more or less than 8?” Let the student say each volunteer had 2 more at first.",
+        "Ask: “Your diagram works too. Where are your 2s in this one?” Let the student find the 2 in every part.",
+        "Ask: “Which stickers: the first handout or all of them?” Let the student say y represents the stickers each got at first.",
+        "Ask: “What quantity does the variable represent in the story? How do you know?” If they stall: “Who gets the flyers in each x box?” Let the group name it."
+      ]
+    },
+    "2.3": {
+      "stamp": "To draw a story, show the total, a piece for each part, and equal pieces for equal shares. Choose a letter and say what it stands for.",
+      "exemplar": {
+        "imResponse": [
+          "1.",
+          "[diagram: a tape diagram of 4 equal parts, each labeled \\(3+x\\), with a brace above labeled 44]",
+          "or equivalent.",
+          "Answers vary. Unknown amounts that students may find include the number of stickers in each bag (8) and the total number of items in each bag (11). Dividing 44 into 4 equal parts gives 11 items for each bag, which means 3 erasers and 8 stickers in each. Another way is to subtract the 12 erasers from 44, giving 32 items left. 32 stickers split evenly among 4 bags is 8 in each bag.",
+          "2.",
+          "[diagram: a tape diagram of a long part labeled 24 and 4 equal shorter parts, each labeled \\(x\\), with a brace above labeled 60]",
+          "or equivalent.",
+          "Answers vary. Unknown amounts that students may find include the number of balloons they need to blow up today (36) and the number that each of the four family members blows up (9). The number of balloons left to blow up is found by \\(60-24\\) or 36. Splitting those up equally among four people is \\(36 \\div 4\\) or 9 each.",
+          "3.",
+          "[diagram: a tape diagram of 4 equal parts, each labeled \\(x-1\\), with a brace below labeled 28]",
+          "or equivalent.",
+          "Answers vary. Unknown amounts that students may find include the number of bars left in each box (7), the number of bars originally in each box (8), and the total number of bars there were in the four boxes (32). Dividing 28 into 4 equal parts gives 7 bars left in each box. Adding 1 to each gives 8 in each box originally for a total of \\(8 \\boldcdot 4\\) or 32 bars."
+        ],
+        "strongSentence": "The total represents the 44 items. Each equal part represents one bag, 3 erasers and x stickers, so each part is 11. x represents the stickers in a bag, so I take away 3 to find it: 8.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 38,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Gift bags: 4 equal parts of 3 + x, total 44, so 11 items a bag and 8 stickers (IM).",
+        "Gift bags, another way: take away the 12 erasers, then 32 split into 4 bags is 8 (IM).",
+        "Balloons: a part for 24 and 4 equal parts of x, total 60, so 36 left and 9 each (IM).",
+        "Fruit bars: 4 equal parts of x − 1, total 28, so 7 left a box, 8 at first, 32 in all (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Leaving out yesterday’s 24 balloons: 60 split 4 ways, 15 each.",
+          "bpq": "Where are yesterday’s 24 balloons in your diagram?"
+        },
+        {
+          "error": "Labeling the fruit bar parts x + 1 because Noah ate one.",
+          "bpq": "Did each box gain a bar or lose one?"
+        }
+      ],
+      "reads": {
+        "r1": "Noah’s family gets ready for a party: gift bags, balloons and fruit bars. We draw a diagram for each.",
+        "r2": "Gift bags: 3 erasers and x stickers in each of 4 bags, 44 items. Balloons: 60 in all, 24 done, 4 people share the rest. Fruit bars: 4 boxes, 1 eaten from each, 28 left.",
+        "r3": "Draw a tape diagram for each story, then describe how to find the unknown amounts. In the last two, choose a letter."
+      },
+      "monitor": {
+        "directionsCfs": "Draw each story, then say what your letter stands for: “___ represents ___, so I ___ to find it.”",
+        "grouping": "Same groups: each student draws all three and compares, or each takes one story and explains it (IM).",
+        "strategies": "How groups chose a letter in the balloon and fruit bar stories (IM). Who gives the 24 its own piece, and who labels the fruit bars x − 1."
+      },
+      "synthesis": {
+        "prompts": [
+          "Did your group disagree about a diagram? How did you resolve it?",
+          "How did you decide which unknown quantity to find in each story?",
+          "How are these three diagrams alike? How are they different?"
+        ],
+        "stamps": [
+          "Gift bags: 4 equal parts of 3 + x make 44, so x is 8. Balloons: 60 − 24 is 36, so 9 each (IM).",
+          "Fruit bars: 4 equal parts of x − 1 make 28, so 7 left and 8 at first in each box (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Where are yesterday’s 24 balloons in your diagram?” If they stall: “Are all 60 balloons still left to blow up today?” Let the student add a piece for the 24.",
+        "Ask: “Did each box gain a bar or lose one?” If they stall: “What does x stand for: the bars at first, or the bars left?” Let the student fix the label."
+      ]
+    }
+  }
+}

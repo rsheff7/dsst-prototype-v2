@@ -1,0 +1,616 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 5.3, as in Premo’s layer. IM’s English-learner support for 5.3 is MLR2 Collect and Display, printed at the launch; the synthesis runs it too (decision D1), so students’ descriptions of the stories stay beside the equations. Three Reads is added at the crux, as the planning view requires.",
+  "CLO: imGoal is IM goal 2, copied verbatim. It is the goal the cool-down tests (find the solution from the diagram and explain your reasoning). IM’s mode for goal 2 is orally and in writing, so the board says “out loud and in writing.” Goal 3 (what the solution means) is in the second developing support and the language card.",
+  "unit.json has no language-progression entry and no terminology for Lesson 5. The function, explain, comes from goal 2. Precise terms are Premo’s: “tape diagram” (IM’s task and goals), “equal parts” (IM’s 5.2 synthesis) and “solution” (IM’s task, goals and lesson synthesis).",
+  "Frames say “The tape diagram has ___ equal parts that make ___” so they fit the gift bags, the triangle, the cool-down and the baskets in IM’s student summary. The expanding stretch names the crux error: taking away the added amount before splitting into parts.",
+  "Exemplar checked: 20 ÷ 3 = 6 2/3, 6 2/3 − 5 = 1 2/3, and 3 × 6 2/3 = 20. Posted sentence uses IM’s baskets from the student lesson summary (10(x + 2) = 140: 14 a basket, 12 before). The lesson-synthesis check uses IM’s store teams from the same summary (2(y + 10) = 140: 70, then 60). No cool-down numbers in the check.",
+  "Three Reads lines are Premo’s: IM gives no reads for 5.3. Read 1 is the task without numbers; read 2 the quantities in the four stories; read 3 the three questions.",
+  "NEW student work, Premo’s: “x is 5” in the warm-up (m1), the 5 drawn once (m2), taking away 5 first (m6), “It’s 1 and 2 thirds” (m7). “x is the side” (m3) rests on IM’s 5.2 narrative; the unrecorded description (m8) on IM’s MLR2 support.",
+  "Non-crux activities carry no language supports (D7).",
+  "Timing: 5.3 is 10 minutes in IM: 5 minutes of work, then a whole-class discussion. Three Reads and Collect and Display add to it; the cut note keeps each read short. A reviewer should check it fits."
+ ],
+ "story": "Lesson 5 is Lesson 4 with parentheses: equal groups that each hold a sum, like p(x + q) = r. Lesson 6 sorts the two kinds of stories.",
+ "previous": "In Lesson 4, students matched stories, tape diagrams and equations like px + q = r. Today each equal part holds a sum: x + 3, or x + 5.",
+ "clo": {
+  "imGoal": "Explain (orally and in writing) how to use a tape diagram to determine the value of an unknown quantity in an equation of the form $p(x+q)=r$.",
+  "function": "explain",
+  "functions": [
+   "Explain"
+  ],
+  "demand": "Explain how the tape diagram gives one part, and how that part gives the unknown. Then say what the solution means.",
+  "mortar": [
+   "so",
+   "because",
+   "each",
+   "then",
+   "means"
+  ],
+  "noticing": "Compare “It’s 1 and 2 thirds” with “Noah adds 1 2/3 inches to each side.” Which one tells a listener what the solution means?",
+  "board": {
+   "content": "We will use tape diagrams to find unknown amounts in stories with equal groups, like gift bags of pencils.",
+   "language": "We will explain, out loud and in writing, how a “tape diagram” shows the “solution” to an equation."
+  },
+  "mode": "out loud and in writing",
+  "precise": [
+   "tape diagram",
+   "equal parts",
+   "solution"
+  ],
+  "informal": [
+   "boxes",
+   "the answer",
+   "split it",
+   "each one",
+   "the extra"
+  ],
+  "exemplar": "The tape diagram has 3 equal parts that make 20, so each part is 6 2/3. Then x + 5 is 6 2/3, so x is 1 2/3: Noah adds 1 2/3 inches to each side.",
+  "lookFor": "x is 2 1/2, explained with the diagram. 38 in 4 equal parts is 9 1/2 each, so x + 7 is 9 1/2 and x is 2 1/2.",
+  "posted": {
+   "sentence": "The tape diagram has 10 equal parts that make 140, so each part is 14. Then x + 2 is 14, so x is 12. The solution means 12 toys were in each basket before."
+  }
+ },
+ "activities": [
+  {
+   "id": "5.1",
+   "strategies": [
+    "Solve the first one: 6 − 1 is 5, so x is 6 (IM).",
+    "See the structure: 2 times something is 10, so the something, x − 1, is 5 (IM).",
+    "Use the distributive property: 2x − 2 = 10, and reason from there (IM).",
+    "Trial and error: try 6 in 2(x − 1) = 10 (IM)."
+   ],
+   "barriers": [
+    "Solving mentally, with nothing written down.",
+    "The last equation is written the other way round: 500 = 100(x − 1)."
+   ],
+   "misconceptions": [
+    "Giving 5 as x: the value of x − 1, not x."
+   ],
+   "backPocket": [
+    "Is 5 the value of x, or of x − 1?"
+   ],
+   "momentIds": [
+    "m1"
+   ],
+   "grouping": "Whole class: 30 seconds of quiet think time for each equation, a signal, then a whole-class discussion (IM).",
+   "monitor": "Gather two or three strategies per equation, and save time for why all four have the same solution (IM).",
+   "momentCriteria": {
+    "m1": [
+     "Asked which value 5 belongs to",
+     "Let the student find x from x minus 1",
+     "Didn’t tell them x is 6"
+    ]
+   }
+  },
+  {
+   "id": "5.2",
+   "strategies": [
+    "Gift bags: 5 equal parts, each x + 3, with 20 in all (IM).",
+    "Triangle: 3 equal parts, each x + 5, with 20 in all (IM).",
+    "Art class: choose x for the supply fee; 5 equal parts, each x + 3 (IM).",
+    "Running: choose x for Clare’s miles last week; 3 equal parts, each x + 5 (IM).",
+    "Notice which stories share a diagram: same number of equal parts, same total (IM)."
+   ],
+   "barriers": [
+    "Words: “equilateral,” “perimeter,” “fee for supplies,” “three times as far.”",
+    "Two stories have no x: students decide what the variable stands for (IM).",
+    "The art class story can be read as one supply fee for the class."
+   ],
+   "misconceptions": [
+    "Drawing 3 boxes of x and one box of 5 for the running story: the 5 added once, not in each part.",
+    "Saying x is the side of Noah’s triangle, not the inches added to each side.",
+    "Reading the art class’s supply fee as one fee for the class, not one for each student."
+   ],
+   "backPocket": [
+    "What did Clare run this week? Where is that on your diagram?",
+    "What was each side before? What does Noah add?",
+    "Does each student pay for supplies, or the class once?"
+   ],
+   "momentIds": [
+    "m2",
+    "m3"
+   ],
+   "grouping": "Pairs: 5–10 minutes to work alone or with a partner, then a whole-class discussion (IM).",
+   "monitor": "For each story, find one student with a correct diagram. Press students to say what each variable stands for in the story (IM)."
+  },
+  {
+   "id": "5.3",
+   "strategies": [
+    "Match by the diagram: 5 equal parts go with the 5 in (x + 3) × 5 = 20 (IM).",
+    "Use the diagram: 20 in 5 equal parts is 4 each; take away 3, so 1 (IM).",
+    "Use the structure: 3 times something is 20, so x + 5 is 6 2/3 and x is 1 2/3 (IM).",
+    "Say what each solution means: 1 pencil, 1 2/3 inches, $1, 1 2/3 miles (IM)."
+   ],
+   "barriers": [
+    "20 ÷ 3 is not a whole number.",
+    "Each equation fits two stories, and x means something different in each.",
+    "Only 10 minutes for matching, solving and saying what each solution means (IM)."
+   ],
+   "misconceptions": [
+    "Taking away 5 before dividing by 3, so x is 5.",
+    "Giving the solution without saying what it means in the story.",
+    "Reading x as Clare’s miles this week, not last week.",
+    "Stopping at 20 ÷ 3 because 3 doesn’t go into 20."
+   ],
+   "backPocket": [
+    "Show me on your diagram where the 5 goes.",
+    "What does 1 2/3 mean for Noah’s triangle?",
+    "Is x this week’s miles or last week’s?",
+    "How could you share 20 into 3 equal parts?"
+   ],
+   "momentIds": [
+    "m6",
+    "m7",
+    "m8"
+   ],
+   "grouping": "Same pairs: Three Reads, 5 minutes to work alone or with a partner, then a whole-class discussion (IM).",
+   "monitor": "For each equation, find a student who reasons with the diagram and one who reasons with the structure of the equation (IM). Note who says what each solution means."
+  }
+ ],
+ "crux": {
+  "threeReads": [
+   {
+    "focus": "The situation",
+    "say": "Listen as I read. What is this task about? No numbers yet.",
+    "listenFor": "The four stories from the last activity, and two equations. Each story goes with one of them (IM)."
+   },
+   {
+    "focus": "What can be counted or measured",
+    "say": "Read it again. In each story, what can be counted or measured?",
+    "listenFor": "Pencils in a bag, inches on a side, dollars for supplies, miles run. Each story has 20 in all."
+   },
+   {
+    "focus": "The questions",
+    "say": "Read once more, with the questions. What will you do first?",
+    "listenFor": "Match each story to an equation, use the diagrams to find each solution, then say what it means (IM)."
+   }
+  ],
+  "release": {
+   "successCriteria": "Match each story to an equation. Use your tape diagram to find each solution, and say what it means in the story.",
+   "say": "Use your diagram. Then say what x means in the story.",
+   "talkMoments": [
+    "After matching, partners explain one solution with their diagram, using the supports for their level.",
+    "Before the discussion, partners say what each solution means in its story."
+   ],
+   "byBand": {
+    "emerging": {
+     "supports": [
+      "There are ___ equal parts, so each part is ___.",
+      "___ is ___ in the story."
+     ],
+     "frame": "There are ___ equal parts, so each part is ___.",
+     "stretch": "Each part is ___, so ___ is ___ take away ___.",
+     "nonverbal": "On their diagram, they write the value of one part inside each box, then circle x."
+    },
+    "developing": {
+     "supports": [
+      "The tape diagram has ___ equal parts that make ___, so each part is ___. Then ___ is ___.",
+      "The solution ___ means ___ in the story."
+     ],
+     "frame": "The tape diagram has ___ equal parts that make ___, so each part is ___. Then ___ is ___.",
+     "stretch": "In the equation, ___ times ___ is ___, so ___ plus ___ is ___.",
+     "nonverbal": "They write the value of one part in each box of the diagram, then the value of x below it."
+    },
+    "expanding": {
+     "supports": [
+      "I divided ___ by ___ because the diagram has ___ equal parts. Each part is ___, so ___. The solution means ___."
+     ],
+     "bank": [
+      "tape diagram",
+      "equal parts",
+      "solution",
+      "each part",
+      "so",
+      "because",
+      "then",
+      "means"
+     ],
+     "frame": "I divided ___ by ___ because the diagram has ___ equal parts. Each part is ___, so ___. The solution means ___.",
+     "stretch": "Taking away ___ first doesn’t work, because ___ is added to each part, not once.",
+     "nonverbal": "They put the diagram beside the equation and draw a line from each part to its place in the equation."
+    }
+   }
+  },
+  "synthesis": {
+   "routine": "MLR2: Collect and Display",
+   "steps": [
+    "As pairs share matches, write each pair’s description of the story beside its equation, in their words.",
+    "For each equation, invite one pair who reasoned with the diagram and one who reasoned only with the equation (IM).",
+    "Display the diagram and the equation side by side. Connect each step on one to the other (IM).",
+    "Add the precise words beside students’ words: “equal parts,” “tape diagram,” “solution.”",
+    "Ask pairs to borrow words from the display to say what each solution means (IM)."
+   ],
+   "prompt": "How did you use your diagram to find the solution? What does it mean in the story?",
+   "sounds": "The tape diagram has 5 equal parts that make 20, so each part is 4. Then x + 3 is 4, so x is 1: there was 1 pencil in each bag."
+  }
+ },
+ "lessonSynthesis": {
+  "ideas": [
+   "Some stories have equal groups that each hold a sum: 5 bags of x + 3 pencils, or 3 sides of x + 5 inches.",
+   "A tape diagram shows the equal parts and the total, and so does an equation like 3(x + 5) = 20.",
+   "To find x, split the total into the equal parts first, then undo the amount added to each part.",
+   "A solution means something in its story: 1 pencil in each bag at first (IM)."
+  ],
+  "pointTo": "Point to the display of stories beside their equations. Then ask IM’s three questions about one of them.",
+  "check": {
+   "question": "A store adds 10 workers to each of 2 teams, for 140 workers in all. How many were on each team before? Explain with a tape diagram.",
+   "sounds": "The tape diagram has 2 equal parts that make 140, so each part is 70. Then y + 10 is 70, so y is 60: there were 60 workers on each team before."
+  }
+ },
+ "beforeClass": [
+  "For the warm-up: the four equations, to display one at a time (IM).",
+  "For 5.2: a display of important terms and tape diagram examples from earlier lessons (IM).",
+  "For 5.3: both equations for all to see, with space beside each for students’ descriptions of the stories.",
+  "For the release: have the supports for your students’ levels ready to post or hand out.",
+  "For 5.3: each pair keeps its tape diagrams from 5.2 at hand."
+ ],
+ "cuts": [
+  {
+   "activityId": "5.1",
+   "note": "If short, gather one strategy per equation, as IM suggests, and ask why all four have the same solution."
+  },
+  {
+   "activityId": "5.2",
+   "note": "If short, pairs draw the gift bags and the running story, then the class shares all four. Never cut saying what x stands for."
+  },
+  {
+   "activityId": "5.3",
+   "note": "IM gives 5.3 only 10 minutes. Keep each read under a minute, or do reads 1 and 2 together. Skip the extension."
+  }
+ ],
+ "rehearsal": [
+  {
+   "id": "math:5.1",
+   "activityId": "5.1",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the warm-up yourself",
+   "where": "Before class. Try the equations students solve mentally.",
+   "show": [
+    "Solve each equation mentally.",
+    "\\(x -1 = 5 \\)",
+    "\\(2(x-1) = 10 \\)",
+    "\\(3(x-1) = 15 \\)",
+    "\\(500 = 100(x-1)\\)"
+   ],
+   "ask": "Solve each one in your head. Then say why all four have the same solution.",
+   "aim": "Know each solution, and why x minus 1 is 5 in each one.",
+   "notes": [
+    "IM: 6 for all four, because in each one x − 1 has to equal 5.",
+    "IM’s strategies: trial and error, “2 times something is 10,” or the distributive property."
+   ],
+   "checks": [
+    "Got 6 for all four equations",
+    "Said why x minus 1 is 5 in each one",
+    "Named two strategies for the second equation"
+   ]
+  },
+  {
+   "id": "m1",
+   "activityId": "5.1",
+   "kind": "moment",
+   "momentId": "m1",
+   "type": "student",
+   "name": "A student stops at the value of the group",
+   "where": "About 6 minutes into Activity 5.1. The class is sharing strategies for the last equation.",
+   "show": [
+    "500 = 100(x − 1)",
+    "Their answer: “x is 5.”"
+   ],
+   "student": "A student says: “x is 5. 100 times 5 is 500.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student sees 5 is the value of x minus 1, then finds x.",
+   "say": [
+    "Is 5 the value of x, or of x − 1?"
+   ],
+   "goingOn": "They found the value of the group, x − 1, and stopped. The same slip at the crux gives x + 3 instead of x.",
+   "avoid": "Telling them x is 6.",
+   "ifNot": "If x is 5, what is x − 1?",
+   "checks": [
+    "Asked which value 5 belongs to",
+    "Let the student find x from x minus 1",
+    "Didn’t tell them x is 6"
+   ]
+  },
+  {
+   "id": "math:5.2",
+   "activityId": "5.2",
+   "kind": "math",
+   "type": "task",
+   "name": "Draw the four tape diagrams yourself",
+   "where": "Before class. Draw the diagrams students draw today.",
+   "show": [
+    "Draw a tape diagram to represent each situation. For some of the situations, you need to decide what to represent with a variable.",
+    "Each of 5 gift bags contains \\(x\\) pencils. Tyler adds 3 more pencils to each bag. Altogether, the gift bags contain 20 pencils.",
+    "Noah drew an equilateral triangle with sides of length 5 inches. He wants to increase the length of each side by \\(x\\) inches so the triangle is still equilateral and has a perimeter of 20 inches.",
+    "An art class charges each student $3 to attend plus a fee for supplies. Today, $20 was collected for the 5 students attending the class.",
+    "Elena ran 20 miles this week, which was three times as far as Clare ran this week. Clare ran 5 more miles this week than she did last week."
+   ],
+   "ask": "Draw a tape diagram for each story. Say what x stands for in each. Which stories share a diagram?",
+   "aim": "Know all four diagrams, and which stories share one.",
+   "notes": [
+    "IM: 5 equal parts of x + 3, with 20 in all, for the gift bags and the art class.",
+    "IM: 3 equal parts of x + 5, with 20 in all, for the triangle and the running story."
+   ],
+   "checks": [
+    "Drew 5 equal parts of x + 3 for the gift bags and the art class",
+    "Drew 3 equal parts of x + 5 for the triangle and the running story",
+    "Said x is each student’s supply fee and Clare’s miles last week"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "5.2",
+   "kind": "moment",
+   "momentId": "m2",
+   "type": "student",
+   "name": "A pair adds the 5 miles once",
+   "where": "About 6 minutes into Activity 5.2. Pairs are drawing the running story.",
+   "show": [
+    "Elena ran 20 miles this week, which was three times as far as Clare ran this week. Clare ran 5 more miles this week than she did last week.",
+    "Their diagram: 3 boxes labeled x, one box labeled 5, and 20 under them all."
+   ],
+   "student": "A pair says: “Three times Clare, plus the 5.”",
+   "ask": "What do you say to this pair?",
+   "aim": "The pair puts Clare’s 5 extra miles in each of the three parts.",
+   "say": [
+    "What did Clare run this week? Where is that on your diagram?"
+   ],
+   "goingOn": "They add Clare’s 5 extra miles once. But Elena ran three times Clare’s whole week, so each of the 3 parts is x + 5.",
+   "avoid": "Redrawing it for them as three boxes of x + 5.",
+   "ifNot": "If Clare ran x miles last week, how far did she run this week?",
+   "checks": [
+    "Sent the pair back to the story",
+    "Let them find what each part stands for",
+    "Didn’t redraw the diagram for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "5.2",
+   "kind": "moment",
+   "momentId": "m3",
+   "type": "student",
+   "name": "A student says what x stands for",
+   "where": "About 9 minutes into Activity 5.2. Pairs are explaining their triangle diagrams.",
+   "show": [
+    "Noah drew an equilateral triangle with sides of length 5 inches. He wants to increase the length of each side by \\(x\\) inches so the triangle is still equilateral and has a perimeter of 20 inches.",
+    "Their diagram: 3 equal parts, each x + 5, and 20 under them all."
+   ],
+   "student": "Asked what x stands for, a student says: “x is the side.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student says x is the inches Noah adds to each side.",
+   "say": [
+    "What was each side before? What does Noah add?"
+   ],
+   "goingOn": "The diagram is right, but x is the inches Noah adds to each side. Each part, x + 5, is the new side.",
+   "avoid": "Telling them x is the inches added.",
+   "ifNot": "Is the 5 the side before Noah changes it, or after?",
+   "checks": [
+    "Asked about the side before and the change",
+    "Let the student say what x stands for",
+    "Didn’t name the variable for them"
+   ]
+  },
+  {
+   "id": "math:5.3",
+   "activityId": "5.3",
+   "kind": "math",
+   "type": "task",
+   "name": "Match and solve the equations yourself",
+   "where": "Before class. Solve the task students do at the crux.",
+   "show": [
+    "Each situation in the previous activity is represented by one of the equations.",
+    "\\((x+3) \\boldcdot 5 = 20\\)",
+    "\\(3(x+5)=20\\)",
+    "Match each situation to an equation.",
+    "Find the solution to each equation. Use your diagrams to help you reason.",
+    "What does each solution tell you about its situation?"
+   ],
+   "ask": "Match the four stories, solve both equations with a diagram, and say what each solution means.",
+   "aim": "Know both solutions, and what each means in all four stories.",
+   "notes": [
+    "IM: (x + 3) × 5 = 20 for the gift bags and the art class, x is 1. 3(x + 5) = 20 for the triangle and the running story, x is 1 2/3.",
+    "IM: 1 pencil in each bag at first. Noah adds 1 2/3 inches to each side. The supply fee is $1. Clare ran 1 2/3 miles last week."
+   ],
+   "checks": [
+    "Matched the gift bags and the art class to the equation with 5 parts",
+    "Got 1 and 1 2/3 for the two equations",
+    "Said what x means in each of the four stories"
+   ]
+  },
+  {
+   "id": "launch:5.3",
+   "activityId": "5.3",
+   "kind": "rounds",
+   "type": "routine",
+   "routine": "MLR6: Three Reads",
+   "language": true,
+   "name": "Read the task three times",
+   "where": "Start of Activity 5.3. Pairs from 5.2 sit together with their tape diagrams.",
+   "show": [
+    "Each situation in the previous activity is represented by one of the equations.",
+    "\\((x+3) \\boldcdot 5 = 20\\)",
+    "\\(3(x+5)=20\\)"
+   ],
+   "ask": "Read the task aloud three times. Ask one question after each read. Nobody solves yet.",
+   "aim": "Students know the stories, the quantities and the questions before solving.",
+   "rounds": [
+    {
+     "ask": "You’ve read it once. What do you ask?",
+     "aim": "Students say the task matches stories to equations, with no numbers."
+    },
+    {
+     "ask": "You’ve read it twice. What do you ask?",
+     "aim": "Students name what is counted or measured in each story."
+    },
+    {
+     "ask": "You’ve read it three times. What do you ask?",
+     "aim": "Students say they will match, solve, then say what each solution means."
+    }
+   ],
+   "checks": [
+    "Read 1: asked what it is about, without numbers",
+    "Read 2: asked what can be counted or measured",
+    "Read 3: asked what they will do first"
+   ],
+   "why": "IM gives 5.3 only 10 minutes. Three short reads make sure students know the four stories and the three questions before they solve.",
+   "runIt": [
+    "Read 1: read the task aloud. Ask what it is about, without numbers.",
+    "Read 2: read it again. Ask what is counted or measured in each story.",
+    "Read 3: show the three questions and read once more. Ask what they will do first.",
+    "Keep each read under a minute. Then start 5 minutes of work."
+   ]
+  },
+  {
+   "id": "release:5.3",
+   "activityId": "5.3",
+   "kind": "release",
+   "type": "send",
+   "routine": "MLR8: Discussion Supports",
+   "language": true,
+   "name": "Send pairs to solve with their diagrams",
+   "where": "About 2 minutes into Activity 5.3. Three Reads just ended. Next come 5 minutes of work, alone or with a partner.",
+   "ask": "What must every pair match, solve and say? What do you tell the class?",
+   "aim": "Pairs solve with their diagrams and say what each solution means.",
+   "say": [
+    "Use your diagram. Then say what x means in the story."
+   ],
+   "notes": [
+    "Success criteria: Match each story to an equation. Use your tape diagram to find each solution, and say what it means in the story.",
+    "When partners talk: after matching, and before the discussion.",
+    "They use the supports for their level, posted by level."
+   ],
+   "checks": [
+    "Said to use the diagrams from 5.2",
+    "Pointed to the supports for each level on the board",
+    "Told pairs to say what each solution means"
+   ],
+   "sounds": "The tape diagram has 3 equal parts that make 20, so each part is 6 2/3. Then x + 5 is 6 2/3, so x is 1 2/3: Noah adds 1 2/3 inches to each side.",
+   "why": "The task asks students to use their diagrams, and to say what each solution means. Saying both now heads off bare answers like “x is 1 2/3.”"
+  },
+  {
+   "id": "m6",
+   "activityId": "5.3",
+   "kind": "moment",
+   "momentId": "m6",
+   "type": "student",
+   "name": "A pair takes away the 5 first",
+   "where": "About 4 minutes into Activity 5.3. Pairs are solving the second equation.",
+   "show": [
+    "3(x + 5) = 20",
+    "Their page: “20 − 5 = 15, 15 ÷ 3 = 5, so x = 5.”"
+   ],
+   "student": "A pair says: “x is 5. We took away the 5, then divided by 3.”",
+   "ask": "What do you say to this pair?",
+   "aim": "The pair sees the 5 is in each part and splits 20 first.",
+   "say": [
+    "Show me on your diagram where the 5 goes."
+   ],
+   "goingOn": "They undo the 5 before the 3 equal parts. But the 5 is in each part, so 20 splits into 3 parts first. Their x gives 30, not 20.",
+   "avoid": "Telling them to divide by 3 first.",
+   "ifNot": "How many times does the 5 appear in your diagram?",
+   "checks": [
+    "Sent the pair back to their diagram",
+    "Let them find the 5 is in each part",
+    "Didn’t tell them to divide first"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "5.3",
+   "kind": "levels",
+   "type": "language",
+   "momentId": "m7",
+   "language": true,
+   "name": "Help a student say what the solution means",
+   "where": "About 6 minutes into Activity 5.3. Partners are explaining their solutions.",
+   "show": [
+    "3(x + 5) = 20",
+    "Their page: “x is 1 2/3.”",
+    "The supports for each level are on the board."
+   ],
+   "student": "A student points at the triangle diagram and says: “It’s 1 and 2 thirds.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student says what 1 2/3 means for Noah’s triangle.",
+   "say": [
+    "What does the solution mean? Say it with the frame."
+   ],
+   "goingOn": "The solution is right. They need to say what it means in the story: Noah adds 1 2/3 inches to each side.",
+   "ifNot": "What does Noah add to each side of the triangle?",
+   "sounds": "The solution 1 2/3 means Noah adds 1 2/3 inches to each side in the story.",
+   "checks": [
+    "Asked every level what the solution means",
+    "Gave their level’s supports or a way in without words",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "5.3",
+   "kind": "moment",
+   "momentId": "m8",
+   "type": "decision",
+   "name": "Write the student’s words on the display",
+   "where": "About 7 minutes into Activity 5.3. Pairs are sharing their matches with the class.",
+   "show": [
+    "(x + 3) × 5 = 20",
+    "The display beside it: “1 and 3.”"
+   ],
+   "student": "A student says: “It’s 5 gift bags, and each has x pencils and 3 more.”",
+   "ask": "What do you write, and what do you say?",
+   "aim": "The student’s words go on the display beside the equation.",
+   "say": [
+    "Say that again slowly. I’m writing your words."
+   ],
+   "why": "Collect and Display keeps students’ own words for all to use. IM asks students to borrow them to say what each solution means.",
+   "avoid": "Writing only the situation numbers and moving on.",
+   "checks": [
+    "Wrote the student’s words beside the equation",
+    "Kept their words, not a tidy version",
+    "Didn’t write only the match"
+   ]
+  },
+  {
+   "id": "synth:5.3",
+   "activityId": "5.3",
+   "kind": "synthesis",
+   "type": "routine",
+   "routine": "MLR2: Collect and Display",
+   "language": true,
+   "name": "Connect the diagram and the equation",
+   "where": "About 8 minutes into Activity 5.3. Pairs have matched and solved. Students’ descriptions are beside each equation.",
+   "show": [
+    "(x + 3) × 5 = 20 · 5 gift bags, x pencils, adds 3 more, 20 pencils",
+    "3(x + 5) = 20"
+   ],
+   "ask": "Pairs share how they solved. What do you display, and what do you ask?",
+   "aim": "Students connect each step on the diagram to the equation.",
+   "notes": [
+    "IM: for each equation, one student who reasoned with the diagram and one who reasoned only with the equation.",
+    "IM: no need yet for “doing the same thing to each side.”"
+   ],
+   "say": [
+    "How did you use your diagram to find the solution? What does it mean in the story?",
+    "Where is that step in the equation?"
+   ],
+   "checks": [
+    "Invited one diagram and one equation explanation",
+    "Showed the diagram and the equation side by side",
+    "Asked what each solution means in the story"
+   ],
+   "sounds": "The tape diagram has 5 equal parts that make 20, so each part is 4. Then x + 3 is 4, so x is 1: there was 1 pencil in each bag.",
+   "avoid": "Solving it yourself on the board before students share.",
+   "ifNot": "Where is the 3 in the diagram, and where is it in the equation?",
+   "why": "IM puts the diagram and the equation side by side so students see the same steps on both. The display keeps their words for saying what each solution means.",
+   "runIt": [
+    "Write each pair’s description of the story beside its equation, in their words.",
+    "For each equation, invite one diagram explanation and one equation explanation.",
+    "Show the diagram and the equation side by side; connect each step.",
+    "Add “equal parts,” “tape diagram,” “solution” beside students’ words. Ask what each solution means."
+   ]
+  }
+ ]
+}

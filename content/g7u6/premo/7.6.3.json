@@ -1,0 +1,421 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 3.2 (Matching Equations to Tape Diagrams). It is the longer of the two activities and the one the cool-down tests: pick the equation a tape diagram does not match. 3.1 is the warm-up; 3.3 draws diagrams from equations.",
+  "IM’s English-learner support for 3.2 is MLR2 Collect and Display, at the launch. The run-routine (m3) follows IM’s support; the breakdown (m6) is the catalog’s “students’ words go unrecorded.”",
+  "Testable object: each pair’s matches, with a reason for each. The sort and IM’s synthesis test the reasons, above all on 19 ÷ 2 = x + 5, which has no multiplication or parentheses.",
+  "Goal: IM gives three learning goals. The cool-down (circle the equation the diagram does not match, then draw its diagram) tests goal 1: coordinate tape diagrams and equations. Goal 3 (equivalent equations) is in 3.2’s synthesis; goal 2 is 3.3.",
+  "unit.json’s language progression lists Lesson 3 under compare: “tape diagrams with corresponding equations.” So the function is compare. There are no productive terms; “groups of”, “equivalent” and “total” are Premo’s choices from IM’s text.",
+  "IM’s own moments: describing in words (m4, IM’s misconception), 2x + 5 = 19 matched to one diagram only (m8, IM’s synthesis), Collect and Display (m3) and its breakdown (m6). Premo’s: 14 − 3n (m1), 7 · 2 · (−3n) (m2), 2(x + 5) = 19 matched to A by its numbers (m5), the language moment (m7), and the two 3.3 errors (m9, m10).",
+  "Math checked: 7(2 − 3n) = 14 − 21n; at n = 1 both give −7, 14 − 3n gives 11, 9 − 10n gives −1, 7 · 2 · (−3n) gives −42. Diagrams: A and B are 5 + 2x = 19; C is 2 + 5x = 19 and 19 − 2 = 5x; D is 2(x + 5) = 19, (x + 5) · 2 = 19 and 19 ÷ 2 = x + 5; E is 5(x + 2) = 19 and 19 = (x + 2) · 5. 3.3: 3x + 18 = 114 gives x = 32; 3(y + 18) = 114 gives y + 18 = 38, y = 20. y = 32 fails: 3 × 50 = 150. Cool-down: 6 + 3x = 30, 3x = 30 − 6 and 30 = 3x + 6 match (x = 8); 3(x + 6) = 30 does not (it gives x = 4).",
+  "IM’s text: 3.2’s anticipated misconception says “diagram E could be described ‘two groups of x + 5 equal 19’”. That is diagram D (E is five groups of x + 2). Premo says diagram D. 3.1’s synthesis reads “7(2 − 3 · n) is 14” where the 0 has been put in for n: 7(2 − 3 · 0) is 14.",
+  "Equations are written in plain text in this file (no TeX), so Collab shows them as they are."
+ ],
+ "crux": "3.2",
+ "cruxWhy": "3.2 is where students connect tape diagrams with equations of both forms. The numbers are the same in every diagram, so a match has to rest on what the operations mean. The cool-down asks the same of one diagram. IM’s language support for 3.2 is Collect and Display, at the launch.",
+ "object": {
+  "name": "each pair’s matches",
+  "what": "Each pair’s match of the nine equations to the five diagrams, with a reason for each. The sort and the synthesis test the reasons, above all on 19 ÷ 2 = x + 5."
+ },
+ "goal": "Students match tape diagrams and equations like 2(x + 5) = 19 and 2x + 5 = 19. They compare what each shows and say why two equations can match one diagram.",
+ "rigorCheck": "Does every pair still match all nine equations themselves, and say what in each equation matches the diagram?",
+ "watchFor": {
+  "3.1": "Choosing 14 − 3n: “7 times 2 is 14.”",
+  "3.2": "Matching 2(x + 5) = 19 to diagram A because it has a 5 and two x’s.",
+  "3.3": "Drawing 114 = 3(y + 18) as three y’s and one 18."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "3.1",
+   "kind": "student-thinking",
+   "see": "A student selects 14 − 3n and says: “7 times 2 is 14, and then it’s minus 3n.”",
+   "means": "They multiply only the first term. The 7 multiplies all of 2 − 3n, so it multiplies the 3n too.",
+   "say": "Try n as 1 in both. Do you get the same number?",
+   "dont": "Draw arrows from the 7 to each term for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked the student to test a value in both",
+    "Let them find that the two expressions differ",
+    "Didn’t draw the distributing arrows for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "3.1",
+   "kind": "student-thinking",
+   "see": "A student selects 7 · 2 · (−3n): “It has the 7, the 2 and the 3n. It’s just all multiplied.”",
+   "means": "They see the same numbers and miss that the subtraction became multiplication. 7 · 2 · (−3n) is −42n, not 14 − 21n.",
+   "say": "What does each one give when n is 1?",
+   "dont": "Tell them it’s wrong because of the dots.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m3",
+   "activityId": "3.2",
+   "kind": "run-routine",
+   "routine": "MLR2: Collect and Display",
+   "see": "Pairs start matching. The five diagrams are up, with space beside each one, and you have a marker in hand.",
+   "means": "Collect and Display (MLR 2) puts students’ own words for each match on the board. IM says to collect how students describe the equations, display them beside the diagram, and invite borrowing while sorting.",
+   "say": "As you explain your matches, I’m writing your words up here.",
+   "runSheet": [
+    {
+     "step": "While pairs match, listen for how they describe an equation, such as “two groups of x + 5 equal 19.”"
+    },
+    {
+     "step": "Write their words beside the matching diagram and equation, as they say them."
+    },
+    {
+     "step": "When matching is done, point to the words and invite pairs to borrow them while sorting."
+    },
+    {
+     "step": "In the synthesis, point to a phrase when a student uses that idea."
+    }
+   ],
+   "dont": "Write your own tidy description instead of their words.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "As students explain how the equation matches the diagram, listen for and collect students’ descriptions of the equation",
+   "rehearse": true,
+   "criteria": [
+    "Started writing as soon as pairs started explaining",
+    "Put each description beside its diagram",
+    "Recorded students’ own words, not a tidied version"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "3.2",
+   "kind": "im-misconception",
+   "see": "A pair stares at the five diagrams. One says: “I don’t get it. They all have 19.”",
+   "means": "They look for a number that tells the diagrams apart and find none. Saying a diagram in words shows what is different.",
+   "say": "Describe this diagram in words. What do you see?",
+   "dont": "Do the first match for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If students don’t know where to begin, encourage them to describe the diagrams and equations in words."
+  },
+  {
+   "id": "m5",
+   "activityId": "3.2",
+   "kind": "student-thinking",
+   "see": "A pair writes A next to 2(x + 5) = 19: “A has a 5 and two x’s, and so does this.”",
+   "means": "They match by the numbers they see, not by what the operations do. The 2 means 2 equal groups of x + 5, which is diagram D.",
+   "say": "What does the 2 in this equation tell you to do?",
+   "dont": "Tell them it’s D.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what the 2 in the equation does",
+    "Let the pair find the diagram with equal groups",
+    "Didn’t give them the letter"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "3.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "Matching is almost done. The space beside the diagrams is still blank. You’ve been at desks helping with diagram C.",
+   "means": "Collect and Display (MLR 2) has slipped: nothing students said is written down, so pairs have no words to borrow while sorting.",
+   "say": "Say that again? I want it beside diagram D.",
+   "dont": "Fill the board later with your own phrases.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The teacher listens for, and scribes, the student output",
+   "rehearse": true,
+   "criteria": [
+    "Wrote down a student’s words while they were still talking",
+    "Got descriptions up before pairs started sorting",
+    "Didn’t fill the board later with your own phrases"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "3.2",
+   "kind": "language",
+   "routine": "MLR2: Collect and Display",
+   "see": "In partner talk, a student points from 19 ÷ 2 = x + 5 to a diagram and says: “That one. It has the 5.”",
+   "means": "The match may be right, but nobody can check it. They need to say what in the equation matches what in the diagram.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to the 19 in both. Now the 2.",
+     "move": "They point to the total and the groups in each, then say “both show ___.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "They circle the matching parts in the diagram and the equation in the same color."
+    },
+    "developing": {
+     "say": "What does the diagram show? What does the equation show?",
+     "move": "With the supports for their level, they tell a partner what the diagram shows and what the equation shows. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw an arrow from each part of the equation to its part of the diagram."
+    },
+    "expanding": {
+     "say": "Explain the match. Which other equation goes there too?",
+     "move": "They explain the match, then name an equivalent equation for the same diagram and say why. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write the equation under the diagram and label each piece."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what in the equation matches the diagram",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "3.2",
+   "kind": "student-thinking",
+   "see": "Partners disagree: “2x + 5 = 19 is A, not B. B has the 5 at the end.” “No, it’s both.”",
+   "means": "The equation lists the parts in A’s order, so one partner sees only A. The parts and the total are the same in B, so the equations are equivalent.",
+   "say": "Does moving the 5 to the end change the total?",
+   "dont": "Settle it by telling them both are right.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students are likely to match it to exactly one diagram and some students match it to both A and B."
+  },
+  {
+   "id": "m9",
+   "activityId": "3.3",
+   "kind": "student-thinking",
+   "see": "A student draws 114 = 3(y + 18) as three parts labeled y and one part labeled 18, total 114.",
+   "means": "They drew the first equation again. The parentheses mean 3 equal groups, each y + 18, so the 18 is in every group.",
+   "say": "Where are the parentheses in your diagram?",
+   "dont": "Redraw it for them as three parts of y + 18.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked about the parentheses in the equation",
+    "Let the student redraw the diagram",
+    "Didn’t draw the three groups for them"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "3.3",
+   "kind": "student-thinking",
+   "see": "A student writes “y = 32” under the second diagram: “Same as x. Take away 18, then divide by 3.”",
+   "means": "They solved it like the first equation. In 3(y + 18), the 18 is in each of 3 groups, so 32 gives a total of 150, not 114.",
+   "say": "Is the 18 in every group, or only once?",
+   "dont": "Tell them to divide by 3 first.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "3.1",
+   "type": "build",
+   "says": "“If n is 0, 9 − 10n is 9, but 7(2 − 3n) is 14.”",
+   "why": "They test a value in both expressions.",
+   "shows": "They can rule out an expression that isn’t equivalent.",
+   "from": "im",
+   "evidence": "Rule out expressions by testing values"
+  },
+  {
+   "activityId": "3.1",
+   "type": "error",
+   "says": "“14 − 3n, because 7 times 2 is 14.”",
+   "why": "They multiply the first term only.",
+   "shows": "They know the 7 multiplies. Testing a value shows it multiplies the 3n too.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.1",
+   "type": "build",
+   "says": "“14 − 21n. That’s the distributive property.”",
+   "why": "They multiply each term inside the parentheses by 7.",
+   "shows": "They remember the distributive property from grade 6.",
+   "from": "im",
+   "evidence": "Use the term distributive property"
+  },
+  {
+   "activityId": "3.2",
+   "type": "error",
+   "says": "“2(x + 5) = 19 goes with A. A has a 5 and two x’s.”",
+   "why": "They match by the numbers they see.",
+   "shows": "They look for each number in the diagram. What the 2 does comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.2",
+   "type": "error",
+   "says": "“2x + 5 = 19 is only A. B has the 5 at the end.”",
+   "why": "They read the equation as a picture of the parts in order.",
+   "shows": "They link each term to a part. Equivalent equations come next.",
+   "from": "im",
+   "evidence": "Some students are likely to match it to exactly one diagram"
+  },
+  {
+   "activityId": "3.2",
+   "type": "build",
+   "says": "“Multiply by 2 or multiply by 5.”",
+   "why": "They sort by how many groups or copies each equation has.",
+   "shows": "They tell A from C, and D from E.",
+   "from": "im",
+   "evidence": "These correspond to using categories to sort the equations like “multiply by 2” vs. “multiply by 5.”"
+  },
+  {
+   "activityId": "3.2",
+   "type": "build",
+   "says": "“Parentheses or no parentheses.”",
+   "why": "They sort by the form of the equation.",
+   "shows": "They tell A, B and C from D and E.",
+   "from": "im",
+   "evidence": "Also look for students who categorize equations by “parentheses” vs. “no parentheses.”"
+  },
+  {
+   "activityId": "3.2",
+   "type": "build",
+   "says": "“Diagram D is two groups of x + 5, and they make 19.”",
+   "why": "They say the diagram in words before matching.",
+   "shows": "They read a diagram as groups and a total.",
+   "from": "im",
+   "evidence": "encourage them to describe the diagrams and equations in words."
+  },
+  {
+   "activityId": "3.2",
+   "type": "language",
+   "says": "“That one. It has the 5.”",
+   "why": "The match is ahead of the words for it.",
+   "shows": "They found a match. Saying what matches what is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.2",
+   "type": "stretch",
+   "says": "“19 ÷ 2 = x + 5 is D too. Each part is half of 19.”",
+   "why": "They read division as the size of each equal part.",
+   "shows": "They match an equation with no multiplication to equal groups.",
+   "from": "im",
+   "evidence": "It contains no parentheses, but the corresponding diagram D also matches"
+  },
+  {
+   "activityId": "3.2",
+   "type": "error",
+   "says": "“19 − 2 = 5x doesn’t match any diagram. None of them subtract.”",
+   "why": "They look for a diagram that shows the operation.",
+   "shows": "They expect each operation in a picture. Taking a part from the total is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.2",
+   "type": "stretch",
+   "says": "“They aren’t the same equation, but they’re equivalent, so both match.”",
+   "why": "They tell identical equations from equivalent ones.",
+   "shows": "They are ready for the unit’s equivalent equations.",
+   "from": "im",
+   "evidence": "all that matters for the purposes of solving is that the equations are equivalent."
+  },
+  {
+   "activityId": "3.3",
+   "type": "build",
+   "says": "“Take the 18 off 114. That leaves 96 for the three x’s.”",
+   "why": "They use the diagram to reason about a solution.",
+   "shows": "They use parts and a total to find an unknown.",
+   "from": "im",
+   "evidence": "a student who used their diagram to reason about a solution"
+  },
+  {
+   "activityId": "3.3",
+   "type": "error",
+   "says": "Three parts labeled y and one part labeled 18, total 114.",
+   "why": "They draw the second equation like the first.",
+   "shows": "They can draw px + q. What parentheses do in a diagram is next.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Pairs match nine equations to five tape diagrams, A to E. Every diagram has a total of 19. Then they sort the equations into categories of their choosing.",
+  "question": "What will pairs say makes an equation match a diagram?",
+  "countQuestion": "How many pairs will match all nine equations correctly?",
+  "countUnit": "pairs will match all nine equations correctly.",
+  "tell": "If few do, pairs are matching by the numbers they see, like 2(x + 5) = 19 to A. Ask what the 2 does: the third moment you’ll rehearse.",
+  "activityIds": [
+   "3.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR2: Collect and Display",
+  "phase": "launch",
+  "produceToday": [
+   "groups of",
+   "equivalent",
+   "total",
+   "matches",
+   "because",
+   "both"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "During matching, they point to the parts of a diagram and the equation that match. In partner talk, they say what both show. They can work it out first in any language they share with a partner.",
+    "frame": "Diagram ___ matches ___ because both show ___.",
+    "does": "They can find a diagram and an equation that match.",
+    "reaching": "Saying what the diagram and the equation both show: the groups and the total.",
+    "stretch": "Diagram ___ matches ___ because both show ___ groups of ___ with a total of ___."
+   },
+   "developing": {
+    "entry": "During matching, they explain each match to a partner with their supports. They borrow words from the board while sorting. They can work it out first in any language they share with a partner.",
+    "frame": "Diagram ___ matches ___ because the diagram shows ___ and the equation shows ___.",
+    "does": "They can say which diagram an equation matches.",
+    "reaching": "Comparing what the diagram shows with what the equation shows, part by part.",
+    "stretch": "I sorted ___ with ___ because both ___, but ___ is different because ___."
+   },
+   "expanding": {
+    "entry": "In partner talk, they explain each match and name a second equation for the same diagram. They can work it out first in any language they share with a partner.",
+    "frame": "Diagram ___ matches ___ because ___. It also matches ___, because the equations are equivalent.",
+    "does": "They can explain how an equation matches a diagram.",
+    "reaching": "Explaining why two equations that look different match the same diagram.",
+    "stretch": "___ and ___ are not the same equation, but they are equivalent because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "3.1",
+   "note": "If short, test only 9 − 10n and 14 − 21n as a class. Keep the distributive property."
+  },
+  {
+   "activityId": "3.3",
+   "note": "If short, draw and discuss only 114 = 3(y + 18), the form students find harder."
+  },
+  {
+   "activityId": "3.2",
+   "note": "Three Reads is tight in 15 minutes: one question per read. If short, share one way of sorting. Never cut 19 ÷ 2 = x + 5."
+  }
+ ],
+ "neverCut": [
+  "Saying what matches, not just the letter",
+  "Collecting students’ words beside each diagram",
+  "Talking about 19 ÷ 2 = x + 5",
+  "Drawing a diagram for 3(y + 18)"
+ ],
+ "inClass": {
+  "launch": "Every diagram has a total of 19. Say what in the equation matches the diagram, not just the letter.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m5",
+   "m6",
+   "m7"
+  ],
+  "sequence": [
+   "A pair who sorted by multiply by 2 or multiply by 5",
+   "A pair who sorted by parentheses or no parentheses",
+   "Pairs who disagree about 2x + 5 = 19 and diagrams A and B"
+  ]
+ },
+ "beforeClass": [
+  "For the warm-up: the expression 7(2 − 3n) and the five choices, for all to see.",
+  "For 3.2: the five tape diagrams for all to see, with space beside each one to write students’ words (IM).",
+  "For 3.2: if needed, demonstrate taking turns with a partner before pairs start sorting (IM).",
+  "For 3.3: a blank tape diagram with its parts labeled, for students who want one (IM)."
+ ]
+}

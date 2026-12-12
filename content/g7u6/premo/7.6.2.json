@@ -1,0 +1,421 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 2.2 (Every Picture Tells a Story). Students explain how a given tape diagram represents a story and find the unknown amounts. 2.3 asks them to draw diagrams, but IM gives 2.3 no routine and no English-learner support, so it can’t carry the crux’s language routine. The cool-down asks students to pick the diagram for a story, say what x represents, and find it: 2.2’s work.",
+  "IM’s English-learner support for 2.2 is MLR3 Clarify, Critique, Correct, at the synthesis, and IM lists MLR3 as 2.2’s routine. The run-routine (m7) follows IM’s support; the breakdown (m8) is a group that finds nothing wrong because the arithmetic is right.",
+  "Testable object: what the letter stands for. IM’s synthesis asks “What quantity does the variable represent in the story?”; IM’s MLR3 statement (“So y is 6”) gets it wrong; the cool-down’s second question asks it of x.",
+  "Goal: IM gives three learning goals. The cool-down tests goal 2 (explain how to find the unknown, question 3) and goal 3 (interpret the diagram, questions 1 and 2). The CLO uses goal 2, the one with IM’s mode (orally and in writing). Goal 1 (draw a diagram) is 2.3’s work.",
+  "unit.json lists Lesson 2 under Compare: “stories with corresponding tape diagrams”, so languageUses is compare. The terminology table gives “unknown amount” as receptive only; there are no productive terms. Premo keeps IM’s goal verb, explain.",
+  "IM’s own moments: different values for one letter (m1, from IM’s warm-up synthesis; m4, IM’s first misconception), the five-y-then-five-2 diagram (m5, IM’s second misconception), the IM question in m3, and IM’s MLR3 statement (m7, m8). Premo’s: c read as one piece (m2), “y is the stickers” (m6), the missing 24 (m9) and x + 1 for the fruit bars (m10).",
+  "Math checked: warm-up a = 1, b = 4: c = 5 × 4 = 20; x = 2, y = 1: z = 4 × 2 + 1 = 9. Story 1: 50 − 5 − 18 = 27, 27 ÷ 3 = 9. Story 2: 30 ÷ 5 = 6, 6 − 2 = 4; or 30 − 10 = 20, 20 ÷ 5 = 4. Story 3: 40 ÷ 5 = 8, 8 + 2 = 10, 5 × 10 = 50. 2.3: 44 ÷ 4 = 11, 11 − 3 = 8, or 44 − 12 = 32, 32 ÷ 4 = 8; 60 − 24 = 36, 36 ÷ 4 = 9; 28 ÷ 4 = 7, 7 + 1 = 8, 4 × 8 = 32. Cool-down: C; 28 ÷ 4 = 7, x − 1 = 7, x = 8. m1: 1 + 2 + 3 + 4 + 5 = 15.",
+  "m7 and m8: IM’s statement “Mai gave 6 stickers to each of the volunteers” is true (each got 6 in all). Only “So y is 6” is wrong. The moments say so, so a teacher doesn’t call the whole statement wrong.",
+  "IM’s text: 2.2’s responses 2 and 3 say “each student” where the story’s people are volunteers; the warm-up response reads “Each diagrams consist of”; 2.2’s task reads “three stories with a diagram that represents it”. The warm-up image’s alt text reads “Two tape diagramx”. The task lines are not numbered in IM’s web text; Premo’s cards say which story they mean (flyers, stickers, flyers taken back)."
+ ],
+ "crux": "2.2",
+ "cruxWhy": "2.2 is where students first explain how a tape diagram represents a story: the total, the parts and the letter. They use it to find the unknown amounts. The cool-down asks the same of Lin’s apples. IM’s language support for 2.2 is Clarify, Critique, Correct, at the synthesis.",
+ "object": {
+  "name": "what the letter stands for",
+  "what": "Each group’s statement of what x, y or w represents in Mai’s stories, such as the stickers each volunteer got at first. The flawed statement “So y is 6” tests it."
+ },
+ "goal": "Students explain what the parts of a tape diagram represent in a story, and how they use the diagram to find an unknown amount. They explain it out loud and in writing.",
+ "rigorCheck": "Does every group still say what the letter stands for in each story, and test it against the statement that y is 6?",
+ "watchFor": {
+  "2.1": "Different values for the four x pieces: “x is 1, 2, 3 and 4.”",
+  "2.2": "“30 divided by 5 is 6, so y is 6.”",
+  "2.3": "No piece for yesterday’s 24 balloons: “60 split 4 ways, 15 each.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "2.1",
+   "kind": "student-thinking",
+   "see": "For the second diagram, a student writes: “x is 1, 2, 3 and 4, and y is 5, so z is 15.”",
+   "means": "They see four pieces that each need a value. Pieces with the same letter and the same length have the same value, even when we don’t know it.",
+   "say": "Are all the pieces labeled x the same length?",
+   "dont": "Tell them all the x’s are equal.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If the idea that pieces labeled with the same variable represent the same value does not arise in the discussion, make that idea explicit.",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the lengths and the labels",
+    "Let the student decide what the same letter means",
+    "Didn’t state the rule for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "2.1",
+   "kind": "student-thinking",
+   "see": "For the first diagram, a student writes: “a is 1, b is 4, so c is 5.”",
+   "means": "They add up one piece. The brace above c covers all four a + b pieces, so c is the total of the four.",
+   "say": "What does the brace above c cover?",
+   "dont": "Tell them c is 20.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m3",
+   "activityId": "2.2",
+   "kind": "student-thinking",
+   "see": "The first student explains the flyer diagram: “There’s 5, 18 and three x’s. It adds up to 50.”",
+   "means": "They match the numbers on the tape to the story. They haven’t said what x stands for: the flyers each of the last three volunteers got.",
+   "say": "What quantity does the variable represent in the story? How do you know?",
+   "dont": "Say what x stands for yourself.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "The goals here are to make sure students understand how parts of the diagram match the information about the story",
+   "rehearse": true,
+   "criteria": [
+    "Asked what the letter stands for in Mai’s story",
+    "Let the group answer before moving on",
+    "Didn’t name the quantity for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "2.2",
+   "kind": "im-misconception",
+   "see": "A group writes for the flyer story: “The three x’s are 10, 10 and 7. That makes 27.”",
+   "means": "They found the 27 flyers left, a real step. Each x is one volunteer’s share, and Mai divided them equally, so every x is the same.",
+   "say": "Why must each x stand for the same number?",
+   "dont": "Tell them each x is 9.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may not realize that when a variable is assigned to represent a quantity in a situation, it has the same value each time it appears.",
+   "rehearse": true,
+   "criteria": [
+    "Asked why every x is the same number",
+    "Pointed the group to “equally” or the same-size boxes",
+    "Didn’t give them the 9"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "2.2",
+   "kind": "im-misconception",
+   "see": "A student says: “This diagram is wrong. It should be five y boxes, then five boxes of 2.”",
+   "means": "Their diagram fits the story too, as IM says. Today’s work is to read this one: each box is one volunteer’s stickers, y and 2 more.",
+   "say": "Your diagram works too. Where are your 2s in this one?",
+   "dont": "Tell them their diagram is wrong.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Tell students that such a representation would indeed correctly describe the actions in the situation"
+  },
+  {
+   "id": "m6",
+   "activityId": "2.2",
+   "kind": "language",
+   "see": "In group talk about the sticker story, a student says: “y is the stickers. It’s 4.”",
+   "means": "The 4 is right. They need to say which stickers: what each volunteer got at first, before the 2 more.",
+   "byBand": {
+    "emerging": {
+     "say": "Which stickers? Point to y, then to the 2.",
+     "move": "They point to y in one box, then to the 2, and say “y, first stickers, 4.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "On one box of the diagram, they circle y and write “first” above it."
+    },
+    "developing": {
+     "say": "Which stickers does y represent? Say it with the frame.",
+     "move": "With the supports for their level, they tell the group what y represents and how they found 4. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw one volunteer’s stickers as two groups, y and 2 more, and label each."
+    },
+    "expanding": {
+     "say": "Say what y represents. Then say why it isn’t 6.",
+     "move": "They say what y represents, explain how they found 4, then say why each whole box is 6. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write one box as y plus 2 and mark which part is the first handout."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level which stickers y stands for",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "2.2",
+   "kind": "run-routine",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "Groups have shared all three stories. You uncover IM’s flawed statement about the stickers.",
+   "means": "Clarify, Critique, Correct (MLR 3) gives students someone else’s flawed statement to fix. This one says y is 6. The division is right, but 6 is y + 2.",
+   "say": "Here’s a statement about the stickers. What’s wrong with it?",
+   "runSheet": [
+    {
+     "step": "After groups share the sticker story, show the statement: “Mai gave 6 stickers to each of the volunteers because 30 divided by 5 is 6. So y is 6.”"
+    },
+    {
+     "step": "Groups find the error: which part of the statement is wrong, and why?"
+    },
+    {
+     "step": "Each student writes a correct statement that says what y represents."
+    },
+    {
+     "step": "A few read theirs aloud. Ask: “In the second diagram, where are the five volunteers represented?”"
+    }
+   ],
+   "dont": "Skip the statement and tell the class y is 4.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Prompt students to identify the error, and then write a correct statement.",
+   "rehearse": true,
+   "criteria": [
+    "Showed the statement after groups shared the sticker story",
+    "Had each student write a correct statement",
+    "Asked what y represents, not only its value"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "2.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "A group reads the statement and says: “Nothing’s wrong. 30 divided by 5 is 6.”",
+   "means": "Their division is right, and each volunteer did get 6 in all. The error is what y stands for: the stickers before the 2 more.",
+   "say": "Point to y in one box. Is that 6?",
+   "dont": "Correct the statement for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "understand the importance of defining the variable in context of the situation.",
+   "rehearse": true,
+   "criteria": [
+    "Agreed that the division is right",
+    "Sent the group to y in one box of the diagram",
+    "Didn’t fix the statement for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "2.3",
+   "kind": "student-thinking",
+   "see": "For the balloons, a student draws four equal x parts with 60 over them: “15 each.”",
+   "means": "They see four people sharing equally. Yesterday’s 24 balloons are part of the 60 and need their own piece.",
+   "say": "Where are yesterday’s 24 balloons in your diagram?",
+   "dont": "Draw the 24 piece for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m10",
+   "activityId": "2.3",
+   "kind": "student-thinking",
+   "see": "For the fruit bars, a student labels four parts “x + 1” with 28 over them.",
+   "means": "They see 1 bar for each box. But Noah ate it, so each box now has 1 less than at first: x − 1.",
+   "say": "Did each box gain a bar or lose one?",
+   "dont": "Tell them to change the plus to a minus.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "2.1",
+   "type": "build",
+   "says": "“All the x’s are the same length, so they’re the same number.”",
+   "why": "They read length and label together.",
+   "shows": "They know how a tape diagram shows equal amounts.",
+   "from": "im",
+   "evidence": "Two pieces drawn to be the same length are understood to represent the same value."
+  },
+  {
+   "activityId": "2.1",
+   "type": "error",
+   "says": "“x is 1, 2, 3 and 4.”",
+   "why": "Each piece seems to need its own number.",
+   "shows": "They choose values and add them. Same letter, same value is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.1",
+   "type": "almost",
+   "says": "“a is 1 and b is 4, so c is 5.”",
+   "why": "They add one a + b piece and stop.",
+   "shows": "They add the labels in a piece. The brace over all four pieces is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.2",
+   "type": "build",
+   "says": "“The 5 and the 18 are the first two volunteers. The three x’s are the other three.”",
+   "why": "They match each part of the tape to a part of the story.",
+   "shows": "They can explain how the diagram represents the story.",
+   "from": "im",
+   "evidence": "She split them up into five parts: 5, 18, and 3 equal parts for the rest."
+  },
+  {
+   "activityId": "2.2",
+   "type": "build",
+   "says": "“50 take away 23 is 27. 27 split 3 ways is 9.”",
+   "why": "They take away the known parts, then share the rest equally.",
+   "shows": "They use the diagram to find an unknown amount.",
+   "from": "im",
+   "evidence": "So each \\(x\\) represents 9 flyers."
+  },
+  {
+   "activityId": "2.2",
+   "type": "error",
+   "says": "“The three x’s are 10, 10 and 7.”",
+   "why": "They find the 27 left but share it unequally.",
+   "shows": "They find what is left. Same letter, same value is next.",
+   "from": "im",
+   "evidence": "it has the same value each time it appears."
+  },
+  {
+   "activityId": "2.2",
+   "type": "error",
+   "says": "“30 divided by 5 is 6, so y is 6.”",
+   "why": "They find one volunteer’s stickers and stop.",
+   "shows": "They split the total into equal parts. What y stands for in the box is next.",
+   "from": "im",
+   "evidence": "Mai gave 6 stickers to each of the volunteers because 30 divided by 5 is 6."
+  },
+  {
+   "activityId": "2.2",
+   "type": "error",
+   "says": "“Each part is 8, so w is 6.”",
+   "why": "The label says minus 2, so they take 2 away again.",
+   "shows": "They split 40 into 5 equal parts. What w − 2 means is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.2",
+   "type": "build",
+   "says": "“Take away the 10 extra stickers first. Then 20 split 5 ways is 4.”",
+   "why": "They remove the extra 2 from all five boxes at once.",
+   "shows": "They see a second way to find y from the diagram.",
+   "from": "im",
+   "evidence": "Another way to think about \\(y\\) is to first take away the 10 extra stickers that were given out."
+  },
+  {
+   "activityId": "2.2",
+   "type": "language",
+   "says": "“y is the stickers. It’s 4.”",
+   "why": "The value is ahead of the words for what y represents.",
+   "shows": "They found y. Saying which stickers, the ones at first, is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.2",
+   "type": "stretch",
+   "says": "“5 groups of y + 2 make 30.”",
+   "why": "They describe the diagram with an equation.",
+   "shows": "They are ready for Lesson 3’s equations. IM says not to focus on them today.",
+   "from": "im",
+   "evidence": "While some students might come up with equations to describe the diagram and solve for the unknown"
+  },
+  {
+   "activityId": "2.3",
+   "type": "error",
+   "says": "Four equal x parts under 60: “15 each.”",
+   "why": "They draw the sharing and leave out what was already done.",
+   "shows": "They show equal shares. A piece for yesterday’s 24 is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.3",
+   "type": "error",
+   "says": "Four parts labeled x + 1, with 28 over them.",
+   "why": "They see 1 bar per box and write plus.",
+   "shows": "They show 4 equal boxes. Whether a bar was added or eaten is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.3",
+   "type": "build",
+   "says": "“Take away the 12 erasers. 32 stickers in 4 bags is 8 each.”",
+   "why": "They remove the known part, then share the rest.",
+   "shows": "They find the unknown amount a second way.",
+   "from": "im",
+   "evidence": "Another way is to subtract the 12 erasers from 44, giving 32 items left."
+  }
+ ],
+ "predict": {
+  "context": "Groups explain three of Mai’s tape diagrams and find the unknown amounts. In the sticker diagram, five equal parts each read y + 2, and the total is 30.",
+  "question": "What will groups say y stands for in the sticker story?",
+  "countQuestion": "How many groups will say y is the stickers each volunteer got at first?",
+  "countUnit": "groups will say y is the stickers each volunteer got at first.",
+  "tell": "If few do, groups will say y is 6. Send them to y in one box: the last moment you’ll rehearse.",
+  "activityIds": [
+   "2.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR3: Clarify, Critique, Correct",
+  "phase": "synthesis",
+  "produceToday": [
+   "represents",
+   "equal parts",
+   "total",
+   "at first",
+   "so",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In the reads, they point to the total and to each part. In group talk, they point to a part and say what it represents. They can work it out first in any language they share with a partner.",
+    "frame": "The total is ___. There are ___ equal parts, so each part is ___.",
+    "does": "They can match a number on the tape to a number in the story.",
+    "reaching": "Saying what a letter represents in the story, not only its value.",
+    "stretch": "Each part is ___, and the letter represents ___, so the letter is ___."
+   },
+   "developing": {
+    "entry": "In group talk, they explain one diagram with their supports. In the synthesis, they fix the statement about y with a partner. They can work it out first in any language they share with a partner.",
+    "frame": "The total represents ___. Each equal part represents ___, so each part is ___.",
+    "does": "They can find the unknown amount in a story.",
+    "reaching": "Saying what the letter represents and how they found it, in one explanation.",
+    "stretch": "___ is not ___, because each part represents ___, but the letter represents ___."
+   },
+   "expanding": {
+    "entry": "They explain a diagram to their group, then rewrite the statement about y and say why it was wrong. They can work it out first in any language they share with a partner.",
+    "frame": "___ represents ___ because ___. To find it, I ___, then ___.",
+    "does": "They can explain how a diagram matches a story.",
+    "reaching": "Explaining why y is not 6: each whole part is y plus 2.",
+    "stretch": "I could also find ___ by first ___, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "2.3",
+   "note": "If short, give each student in a group a different story to draw and explain, as IM suggests."
+  },
+  {
+   "activityId": "2.1",
+   "note": "If short, take two notices, then go to the values. Never cut: same letter, same value."
+  },
+  {
+   "activityId": "2.2",
+   "note": "If short, run the three reads on the flyer story only. Never cut the statement about y."
+  }
+ ],
+ "neverCut": [
+  "Same letter means the same value",
+  "Each student explains one diagram",
+  "Saying what the letter stands for",
+  "Fixing the statement that y is 6"
+ ],
+ "inClass": {
+  "launch": "For each diagram, two jobs: explain why it represents the story, and find the unknown amounts.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m4",
+   "m6",
+   "m8"
+  ],
+  "sequence": [
+   "One group explains the flyer diagram and how they found each x",
+   "One group explains the sticker diagram, then one other way to find y",
+   "One group explains the last flyer diagram and the flyers Mai had at first"
+  ]
+ },
+ "beforeClass": [
+  "For the warm-up: IM’s two tape diagrams for all to see, with room to write values on them.",
+  "For 2.2: the three stories and diagrams for all to see. If you can, point to flyers hanging in school (IM).",
+  "For the synthesis: IM’s flawed statement about y, written out and covered until groups have shared.",
+  "For 2.3: a blank tape diagram template for students who need one (IM)."
+ ]
+}

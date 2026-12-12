@@ -1,0 +1,256 @@
+{
+  "code": "7.6.3",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Coordinate tape diagrams and equations of the form $px+q=r$ or $p(x+q)=r$.",
+    "Create a tape diagram to represent an equation of the form $px+q=r$ or $p(x+q)=r$, and use it to solve the equation.",
+    "Identify equivalent equations, and justify (using words and other representations) that they are equivalent."
+  ],
+  "clo": {
+    "content": "Students will match equations to tape diagrams, and find equations that match the same diagram.",
+    "language": "Students will compare diagrams and equations out loud and in writing, using groups of, total and equivalent."
+  },
+  "frames": [
+    "Diagram ___ matches ___ because the diagram shows ___ and the equation shows ___.",
+    "___ and ___ are equivalent, so both match diagram ___."
+  ],
+  "lessonSynthesis": [
+    "Display one or more tape diagrams students encountered or created during the lesson, along with their corresponding equations. Ask, “What are some ways that tape diagrams represent equations?” Responses to highlight:",
+    "Multiplication in the equation is represented with multiple copies of the same piece in the diagram.",
+    "The total amount is shown in both the equation and the diagram.",
+    "An unknown amount is represented with a variable.",
+    "Either the equation or the diagram can be used to reason about a solution to the equation."
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. \\(3(x+6)=30\\) does not match.",
+        "2. Sample diagram:",
+        "[diagram: a tape diagram of 3 equal parts, each labeled \\(x+6\\); the whole is labeled 30]"
+      ],
+      "strongSentence": "My diagram matches 3(x + 6) = 30 because the diagram shows 3 groups of x + 6 with a total of 30, and the equation shows 3 times x + 6. The given diagram shows 6 and 3 groups of x, so it matches the other three equations.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 49,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "3.1": {
+      "stamp": "Equivalent expressions are equal whatever value the variable has. 7(2 − 3n) is equivalent to 14 − 21n: the 7 multiplies both terms.",
+      "exemplar": {
+        "imResponse": [
+          "\\(14-21n\\) is equivalent because of the distributive property. \\((2-3n) \\boldcdot 7\\) is equivalent because multiplication is commutative."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "Diagram ___ matches ___ because the diagram shows ___ and the equation shows ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Distribute the 7 to both terms: 7 times 2 and 7 times 3n (IM).",
+        "Test a value: with n as 0, 9 − 10n is 9 but 7(2 − 3n) is 14 (IM).",
+        "Use the commutative property: (2 − 3n) · 7 is the same product in the other order (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Multiplying only the first term, and choosing 14 − 3n.",
+          "bpq": "Try n as 1 in both. Do you get the same number?"
+        },
+        {
+          "error": "Choosing 7 · 2 · (−3n) because it has the same numbers.",
+          "bpq": "What does each one give when n is 1?"
+        }
+      ],
+      "reads": {
+        "r1": "We look at five expressions and pick the ones equivalent to 7(2 − 3n).",
+        "r2": "One expression with parentheses, and five choices. Equivalent means equal for every value of n.",
+        "r3": "Select all that are equivalent, and explain how you know each one is."
+      },
+      "monitor": {
+        "directionsCfs": "Select all the equivalent expressions, and explain how you know each one is equivalent (IM).",
+        "grouping": "Pairs: 3 minutes of quiet work, share with a partner, then the whole class (IM).",
+        "strategies": "Who rules out expressions by testing values (IM). Who uses the term distributive property (IM). Who picks 14 − 3n."
+      },
+      "synthesis": {
+        "prompts": [
+          "How do you know 9 − 10n is not equivalent to 7(2 − 3n)?",
+          "Who tested a value? What did you get?",
+          "Why is 7(2 − 3n) equivalent to 14 − 21n?",
+          "What does the distributive property say?"
+        ],
+        "stamps": [
+          "Testing one value can show two expressions are not equivalent: with n as 0, 9 − 10n is 9 but 7(2 − 3n) is 14 (IM).",
+          "An expression of the form a(b + c) is equivalent to ab + ac (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Try n as 1 in both. Do you get the same number?” If they stall: “What is 7 groups of 3n?” Let the student find that the 7 multiplies both terms.",
+        "Ask: “What does each one give when n is 1?” Let the student compare −7 with −42 and decide."
+      ]
+    },
+    "3.2": {
+      "stamp": "A tape diagram can match more than one equation. Equations that look different, like 2(x + 5) = 19 and 19 ÷ 2 = x + 5, match the same diagram when they are equivalent.",
+      "exemplar": {
+        "imResponse": [
+          "B or A \\(2x+5=19\\)",
+          "C \\(2+5x=19\\)",
+          "D \\(2(x+5)=19\\)",
+          "E \\(5(x+2)=19\\)",
+          "A or B \\(19=5+2x\\)",
+          "D \\((x+5) \\boldcdot 2=19\\)",
+          "E \\(19=(x+2) \\boldcdot 5\\)",
+          "D \\(19 \\div 2 = x+5\\)",
+          "C \\(19-2=5x\\)",
+          "For the second question, answers vary. Likely categories include:",
+          "Equation contains parentheses vs. no parentheses",
+          "19 on the left side vs. the right side of the =",
+          "Multiply by 2 vs. multiply by 5"
+        ],
+        "strongSentence": "Diagram D matches 2(x + 5) = 19 because the diagram shows 2 groups of x + 5 and the equation shows 2 times x + 5, with a total of 19. 19 ÷ 2 = x + 5 and (x + 5) · 2 = 19 are equivalent, so both match diagram D.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 54,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Describe each diagram in words, such as “two groups of x + 5 equal 19” (IM).",
+        "Find the multiplier: 2 or 5 copies of x, or 2 or 5 groups (IM).",
+        "Read 19 ÷ 2 = x + 5 as the size of each of 2 equal parts: diagram D (IM).",
+        "Sort by parentheses or none, by 19 on the left or right, or by multiply by 2 or by 5 (IM).",
+        "Match 2x + 5 = 19 to both A and B: the order of the parts doesn’t change the total (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Matching by the numbers present: 2(x + 5) = 19 to diagram A, which has a 5 and two x’s.",
+          "bpq": "What does the 2 in this equation tell you to do?"
+        },
+        {
+          "error": "Not knowing where to begin with the diagrams (IM).",
+          "bpq": "Describe this diagram in words. What do you see?"
+        },
+        {
+          "error": "Saying 2x + 5 = 19 matches only one of A and B (IM).",
+          "bpq": "Does moving the 5 to the end change the total?"
+        },
+        {
+          "error": "Pointing at a diagram and saying “that one” without saying what matches.",
+          "bpq": "What does the diagram show? What does the equation show?"
+        },
+        {
+          "error": "Saying 19 − 2 = 5x matches no diagram, because no diagram shows subtraction.",
+          "bpq": "If you take the 2 away from diagram C, what is left?"
+        }
+      ],
+      "reads": {
+        "r1": "Match each equation to a tape diagram, then sort the equations into categories (IM).",
+        "r2": "Every diagram has a total of 19. Some parts are x, some are numbers, some are x + 5 or x + 2.",
+        "r3": "Partners agree on categories, then take turns sorting each equation and saying why (IM)."
+      },
+      "monitor": {
+        "directionsCfs": "Explain each match: “Diagram ___ matches ___ because the diagram shows ___ and the equation shows ___.” Then sort and explain each category.",
+        "grouping": "Same pairs: Three Reads, 5 minutes of partner work taking turns, then the whole class (IM).",
+        "strategies": "Who tells diagram A from C and D from E, like multiply by 2 vs. multiply by 5 (IM). Who sorts by parentheses (IM). Who matches by the numbers alone."
+      },
+      "synthesis": {
+        "prompts": [
+          "How can we see your categories in the diagrams?",
+          "How did you categorize 19 ÷ 2 = x + 5, which has no multiplication?",
+          "Did anyone have misgivings about 19 ÷ 2 = x + 5 and parentheses?",
+          "Does 2x + 5 = 19 match A, B or both?"
+        ],
+        "stamps": [
+          "Multiplication shows as equal groups in the diagram: D is 2 groups of x + 5, E is 5 groups of x + 2.",
+          "Equivalent expressions or equivalent equations can have different literal interpretations (IM). So both 2x + 5 = 19 and 19 = 5 + 2x match A and B."
+        ]
+      },
+      "responses": [
+        "Ask: “What does the 2 in this equation tell you to do?” If they stall: “How many equal groups does this equation have?” Let the pair find diagram D.",
+        "Ask: “Describe this diagram in words. What do you see?” If they stall, point to the parts, then the total. Let the student choose a match.",
+        "Ask: “Does moving the 5 to the end change the total?” Let the partners decide whether both A and B match.",
+        "Ask: “What does the diagram show? What does the equation show?” If they stall: “How many equal parts does diagram D have?” Let the student say what matches.",
+        "Ask: “If you take the 2 away from diagram C, what is left?” Let the student match 19 − 2 = 5x to C."
+      ]
+    },
+    "3.3": {
+      "stamp": "In 3x + 18, only x is in each of 3 equal parts. In 3(y + 18), each of the 3 equal parts is y + 18, so the 18 is there 3 times.",
+      "exemplar": {
+        "imResponse": [
+          "1.",
+          "[diagram: a tape diagram of 4 parts, \\(x\\), \\(x\\), \\(x\\) and 18; the whole is labeled 114]",
+          "[diagram: a tape diagram of 3 equal parts, each labeled \\(y+18\\); the whole is labeled 114]",
+          "2. \\(x=32\\) and \\(y=20\\) Strategies vary."
+        ],
+        "strongSentence": "The second diagram matches 114 = 3(y + 18) because the diagram shows 3 groups of y + 18 and the equation shows 3 times y + 18. One group is 38, so y is 20. The first diagram gives x as 32.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 43,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Draw three equal parts of x and a part of 18, with 114 in all (IM).",
+        "Draw three equal parts, each y + 18, with 114 in all (IM).",
+        "Use the diagram: take the 18 off the total, then split the rest into 3 equal parts (IM).",
+        "Use the structure of the equation: 3 groups of y + 18 make 114, so one group is 38."
+      ],
+      "pairs": [
+        {
+          "error": "Drawing 114 = 3(y + 18) like the first equation: three y’s and one 18.",
+          "bpq": "Where are the parentheses in your diagram?"
+        },
+        {
+          "error": "Finding y the same way as x and getting 32.",
+          "bpq": "Is the 18 in every group, or only once?"
+        }
+      ],
+      "reads": {
+        "r1": "We draw a tape diagram for each of two equations, then find the unknowns.",
+        "r2": "Two equations, each with a total of 114. One has parentheses; one doesn’t.",
+        "r3": "Draw a diagram for each, then use any method to find x and y."
+      },
+      "monitor": {
+        "directionsCfs": "Draw a tape diagram for each equation, then use any method to find x and y (IM).",
+        "grouping": "5 minutes of quiet work, then the whole class (IM).",
+        "strategies": "For each equation, who used their diagram to reason about a solution, and who used the structure of the equation (IM). Who draws both diagrams the same."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you find x? How did you find y?",
+          "Where do you see the 18 in each diagram?",
+          "Where do you see your steps in the diagram?",
+          "How are the two diagrams different?"
+        ],
+        "stamps": [
+          "x is 32 and y is 20 (IM).",
+          "Either the diagram or the equation can be used to reason about a solution (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Where are the parentheses in your diagram?” If they stall: “What is being multiplied by 3 in this equation?” Let the student redraw it.",
+        "Ask: “Is the 18 in every group, or only once?” Let the student check 32 in the diagram and find y again."
+      ]
+    }
+  }
+}
