@@ -1,0 +1,259 @@
+{
+  "code": "6.8.10",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Calculate and interpret (orally and in writing) distances between data points and the mean of the data set.",
+    "Interpret diagrams that represent the mean as a “balance point” for both symmetrical and non-symmetrical distributions.",
+    "Represent the mean of a data set on a dot plot and interpret it in the context of the situation."
+  ],
+  "clo": {
+    "content": "Students will see the mean as a balance point, then compare travel times by their means and distances from the mean.",
+    "language": "Students will interpret, out loud and in writing, distances from the mean, and what they say about variability."
+  },
+  "frames": [
+    "The sums of distances from the mean are larger for ___, so ___ has more variability.",
+    "The sum of distances to the left of ___ is ___, and to the right it is ___, so ___."
+  ],
+  "lessonSynthesis": [
+    "In this lesson, we learn that the mean can be interpreted as the balance point of a distribution.",
+    "“How does the mean balance the distribution of a data set?”",
+    "“How can a dot plot help us make sense of this interpretation?”",
+    "“Could another value—besides the mean—balance a data distribution? How can we tell?”",
+    "We also learn that the mean is used as a measure of center of a distribution, or a number that summarizes the center of a distribution.",
+    "“Why might it make sense for the mean to be a number that describes the center of a distribution?”",
+    "“In earlier lessons, we had used an estimate of the center of a distribution to describe what is typical or characteristic of a group. Why might it make sense to use the mean to describe a typical feature of a group?”"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. Jada's mean is 5, since \\(\\frac{4+4+4+6+6+6}{6}=\\frac{30}{6}=5\\). Diego's mean is 6, since \\(\\frac{4+5+5+6+8+8}{6}=\\frac{36}{6}=6\\). Lin's mean is 4, since \\(\\frac{1+1+2+2+9+9}{6}=\\frac{24}{6}=4\\). On average, Diego sent the most text messages per day, and Lin sent the fewest text messages per day.",
+        "2. Answers vary. Sample response: Lin's data had the highest variability. All data points lie far away from the mean; the sum of the differences is the largest."
+      ],
+      "strongSentence": "Jada’s mean is 5, Diego’s is 6 and Lin’s is 4, so on average Diego sent the most texts and Lin the fewest. The sums of distances from the mean are larger for Lin, so Lin has more variability.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": true,
+        "words": 39,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "10.1": {
+      "stamp": "To find a mean, we add the values and divide by how many values there are. The number of terms on top matches the denominator.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Sample responses:",
+          "\\(\\frac{8+8+4+4}{4}\\) doesn't belong because it is the only expression where each number in the numerator is a multiple of the denominator.",
+          "\\(\\frac{9+9+5+5}{4}\\) doesn't belong because it is the only expression with a value of 7.",
+          "\\(\\frac{10+10+4}{4}\\) doesn't belong because it is the only expression where the number of terms in the numerator is not the same as the value of the denominator.",
+          "\\(\\frac{6+6+6+6+6}{5}\\) doesn't belong because it is the only expression with 5 as the denominator."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "The sums of distances from the mean are larger for ___, so ___ has more variability.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Find each value: three expressions are 6, one is 7 (IM).",
+        "Compare the number of terms on top with the denominator (IM).",
+        "Look at the denominators: only one divides by 5 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Saying every expression finds a mean, without counting the terms.",
+          "bpq": "How many numbers are added? What do you divide by?"
+        }
+      ],
+      "reads": {
+        "r1": "Four fractions, each a sum divided by a number. We find one that doesn’t belong.",
+        "r2": "Three divide by 4, one by 5. Three have four terms on top; one has three.",
+        "r3": "Find each value, compare the terms with the denominator, and give a reason for each."
+      },
+      "monitor": {
+        "directionsCfs": "Find a reason each expression doesn’t belong. Be ready to explain it to your group (IM).",
+        "grouping": "Groups of 2–4: 1 minute of quiet think time, then share in the group and find a reason for each expression (IM).",
+        "strategies": "Who finds the values (6, 6, 7, 6). Who compares the number of terms with the denominator (IM). Listen for ideas about finding a mean (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which expression doesn’t belong? Why?",
+          "Do you agree or disagree? Why?",
+          "Which expressions show how you would find the mean of a data set?",
+          "How many terms are on top? What is the denominator?"
+        ],
+        "stamps": [
+          "A mean is a sum divided by the number of values (IM).",
+          "The number of terms in the numerator is the same as the denominator (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “How many numbers are added? What do you divide by?” Let the student say whether the expression shows a mean."
+      ]
+    },
+    "10.2": {
+      "stamp": "The mean is a balance point: the sum of distances to its left equals the sum to its right. Only the mean makes the two sums equal.",
+      "exemplar": {
+        "imResponse": [
+          "1.",
+          "[diagram: a dot plot, “travel time in minutes,” 7 to 22 by ones. One dot each at 7, 9, 12, 13 and 14, and a triangle at 11.]",
+          "2. a.",
+          "| time in minutes | distance from 11 | left of 11 or right of 11?",
+          "| 12 | 1 | right",
+          "| 7 | 4 | left",
+          "| 13 | 2 | right",
+          "| 9 | 2 | left",
+          "| 14 | 3 | right",
+          "b. The sum of the distances to the left of 11 is \\(4+2=6\\). The sum of the distances to the right of 11 is \\(1+2+3=6\\). The two sums are equal.",
+          "3. a.",
+          "| time in minutes | distance from 10 | left of 11 or right of 10?",
+          "| 12 | 2 | right",
+          "| 7 | 3 | left",
+          "| 13 | 3 | right",
+          "| 9 | 1 | left",
+          "| 14 | 4 | right",
+          "b. The sum of the distances to the left of 10 is \\(3+1=4\\). The sum of the distances to the right of 10 is \\(2+3+4=9\\). The two sums are not equal.",
+          "4. The sum of distances to the left of the mean is equal to the sum of distances to the right of the mean, so the mean balances the data values that are larger and those that are smaller. If a number is not the mean of the data set, then the sum of distances to the left and the sum of the distances to the right of it are not equal."
+        ],
+        "strongSentence": "The sum of distances to the left of 11 is 6, and to the right it is 6, so 11 is a balance point. The sum of distances to the left of 10 is 4, and to the right it is 9, so 10 is not.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 46,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Plot the five times and mark 11 with a triangle (IM).",
+        "Count spaces on the dot plot to find each distance from 11.",
+        "Add the distances on each side and compare the sums (IM).",
+        "Test 10 and see that only the mean makes the sums equal (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Writing negative distances for points left of the mean (IM).",
+          "bpq": "How many minutes away from 11 is 7?"
+        },
+        {
+          "error": "Judging balance by counting dots on each side, not by distances.",
+          "bpq": "What did the two sums of distances show?"
+        }
+      ],
+      "reads": {
+        "r1": "Diego’s walks to school, in minutes, over 5 days. The mean is 11. We plot them and look at the mean.",
+        "r2": "Each time’s distance from 11, and whether it is left or right. Then the same from 10.",
+        "r3": "Add the distances on each side, compare the sums, and explain why the mean is a balance point."
+      },
+      "monitor": {
+        "directionsCfs": "Find each distance from 11 and add each side: “The sum of distances to the left of ___ is ___, and to the right it is ___, so ___.”",
+        "grouping": "Pairs: 5 minutes on the first two questions together, 5 minutes of quiet work on the last two, then the whole class (IM).",
+        "strategies": "Check in during the first 3–5 minutes on how students find each distance from 11 (IM). Who writes negative distances. Who explains balance by the sums, not the dots (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "How are the sums of distances to the mean (11 minutes) and the sums of distances to another point other than the mean (e.g., 10 minutes) different?",
+          "If you choose another point or location on the number line, would it produce equal sums of distances to the left and to the right?",
+          "Can you include details about the sum of the distances from the balancing point that are important?",
+          "What did you mean when you said . . .?"
+        ],
+        "stamps": [
+          "Only the mean could produce an equal sum of distances (IM).",
+          "The mean is used as a measure of center of a distribution because it balances the values in a data set (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “How many minutes away from 11 is 7?” If they stall: “How many spaces do you count from 7 to 11 on the dot plot?” Let the student write the distance.",
+        "Ask: “What did the two sums of distances show?” If they stall: “Which side’s distances add up to more?” Let the student rewrite the explanation."
+      ]
+    },
+    "10.3": {
+      "stamp": "Equal sums on each side show where the mean is. The size of the sums shows the variability: larger distances from the mean mean more variability.",
+      "exemplar": {
+        "imResponse": [
+          "1. a. Andre’s data set has a larger mean, since Andre's mean is 14 minutes, and Diego’s mean is 11 minutes. In the context of this problem, this implies Andre's average travel time is longer than Diego’s average.",
+          "b. The sum of distances to the left and right of the mean for Diego’s data set is \\((11-7)+(11-9)+(12-11)+(13-11)+(14-11)=4+2+1+2+3=12\\). The sum of distances for Andre’s data set is \\(2(14-12)+(14-13)+(16-14)+(17-14)=2 \\boldcdot 2+1+2+3=10\\). Diego’s sum is greater than Andre’s implying that the variability in of Diego’s travel times is greater.",
+          "2. a. The mean is \\(\\frac{8+11+11+18+22}{5}=\\frac{70}{5}=14\\)",
+          "b.",
+          "| time in minutes | distance from the mean | left or right of the mean?",
+          "| 22 | 8 | right",
+          "| 18 | 4 | right",
+          "| 11 | 3 | left",
+          "| 8 | 6 | left",
+          "| 11 | 3 | left",
+          "c. Sum of distances to the left: \\(3+3+6=12\\). Sum of distances to the right: \\(8+4=12\\).",
+          "d. Answers vary. Sample response: Lin’s average travel time is the same as Andre’s (both have a mean of 14 minutes), and these are both greater than Diego’s. The sum of the distances of data points from Lin's mean is much larger than Andre’s and Diego’s sums. I think this implies that Lin’s travel times are much more varied than Andre’s and Diego’s travel times."
+        ],
+        "strongSentence": "Andre’s mean is 14 and Diego’s is 11, so on average Andre’s trips take longer. The sums of distances from the mean are larger for Lin than for Andre, so Lin has more variability, though both means are 14.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 39,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Read each dot plot by position, counting both dots in a stack.",
+        "Compare the triangles: a larger mean means a longer average trip (IM).",
+        "Add the distances from the mean, then compare the totals (IM).",
+        "Compare Lin and Andre: same mean, larger distances, more variability (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Reading Lin’s equal sums as times close to the mean.",
+          "bpq": "Andre’s sums are equal too. How do the two sizes compare?"
+        },
+        {
+          "error": "Saying the same mean means the same travel times.",
+          "bpq": "Both means are 14. Are their dot plots the same?"
+        },
+        {
+          "error": "Counting the two dots at 11 once when finding Lin’s mean.",
+          "bpq": "How many dots are on Lin’s dot plot?"
+        }
+      ],
+      "reads": {
+        "r1": "How long Diego’s and Andre’s trips to school took, in minutes. Each dot is one trip.",
+        "r2": "Each triangle marks a mean: 11 for Diego, 14 for Andre. We can measure how far each dot is from its triangle.",
+        "r3": "Which mean is larger, and what that says about the trips. Whose sums of distances are larger, and what that says about variation."
+      },
+      "monitor": {
+        "directionsCfs": "Find each mean and sum, then say what they tell us: “The sums of distances from the mean are larger for ___, so ___ has more variability.”",
+        "grouping": "Pairs: Co-craft Questions and Three Reads, 5 minutes of quiet work on Diego and Andre, 2–3 minutes with a partner, then Lin’s questions together (IM).",
+        "strategies": "Who needs prompts to find a mean or the sums (IM). Who reads Lin’s equal sums as close together. Who tells the mean apart from the distances (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "How do the data points in Lin’s dot plot compare to those in Andre’s?",
+          "How do their means compare? How do their sums of distances from the mean compare?",
+          "What do the sums of distances tell us about the travel times?",
+          "If more than half of Lin’s data points are far from the mean of 14 minutes, is the mean still a good description of her typical travel time? Why or why not?"
+        ],
+        "stamps": [
+          "Larger distances from the mean suggest greater variability in the travel times (IM).",
+          "Lin and Andre have the same average travel time, 14 minutes, but Lin’s times are much more varied (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Andre’s sums are equal too. How do the two sizes compare?” If they stall: “How far is Lin’s trip of 22 minutes from her mean?” Let the student say who varies more.",
+        "Ask: “Both means are 14. Are their dot plots the same?” Then: “How far from 14 are Lin’s dots?” Let the student describe the difference.",
+        "Ask: “How many dots are on Lin’s dot plot?” Let the student find the mean again with all five trips."
+      ]
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "code": "6.8.11",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two. Frame 1 (“The largest MAD matches the dot plot with the ___ spread because ___.”) is used for 11.3; frame 2 (“A MAD of ___ means the values are typically ___ away from the mean, so ___.”) for the cool-down, which has no dot plot.",
+    "11.1, 11.2 and 11.4 have no strong sentence, so they show IM’s response (fallback). 11.1 is a warm-up, as the Unit 3 content review decided; 11.2 comes before IM names the MAD, so a MAD frame there would teach it early; 11.4’s results vary and its average is from 22, not from a mean.",
+    "Checked by hand: each player’s 12 scores sum to 60, mean 5. Distances sum to 24, 18 and 12, so MADs 2, 1.5 and 1. Cool-down: Jada 4, 4, 4, 6, 6, 6, mean 5, MAD 1; Diego 4, 5, 5, 6, 8, 8, mean 6, MAD 8/6 ≈ 1.33; Lin 1, 1, 2, 2, 9, 9, mean 4, MAD 20/6 ≈ 3.33.",
+    "Pairs come from the plan’s misconceptions and back-pocket questions, in order (one to one in all four activities)."
+  ],
+  "clo": {
+    "content": "Students will find the mean absolute deviation (MAD) of a data set as the average distance of the values from the mean.",
+    "language": "Students will interpret, out loud and in writing, what a MAD tells us about the spread of data, using spread, distance from the mean and variability."
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "Lin’s data set has the largest MAD and Jada’s the smallest. Jada’s MAD is 1, Diego’s about 1.33 and Lin’s about 3.33. A MAD of 3.33 means the values are typically 3.33 texts away from the mean, so Lin’s texts vary the most.",
+    "mathChecked": true
+  },
+  "activities": {
+    "11.1": {
+      "stamp": "All three players have a mean of 5: on average, each makes half of the 10 attempts. Elena’s high scores are balanced by her low ones.",
+      "reads": {
+        "r1": "Elena, Jada and Lin record how many free throws they make out of 10, for 12 school days.",
+        "r2": "We find each player’s mean number of baskets, compare the means, and say what they tell us.",
+        "r3": "Predict first. Then each group member finds one player’s mean and shares it."
+      },
+      "monitor": {
+        "directionsCfs": "Predict the largest and smallest mean. Then find one player’s mean: add the 12 scores and divide by 12 (IM).",
+        "grouping": "Groups of 3: 1 minute of quiet think time and a poll, then each member finds one player’s mean and shares in the group (IM).",
+        "strategies": "Record the poll without comment (IM). Who adds all 12 scores and divides by 12. Who notices all three means are 5."
+      },
+      "synthesis": {
+        "prompts": [
+          "What is the mean for each player’s data set?",
+          "Do you agree or disagree? What does the mean tell us in this context?",
+          "How can Elena’s mean be the same as the others when she has more high scores?"
+        ],
+        "stamps": [
+          "The means show that all three students make, on average, half of their 10 attempts (IM).",
+          "The same mean does not mean the same scores."
+        ]
+      },
+      "responses": [
+        "Record the prediction without comment (IM). After they calculate, ask: “Which of Elena’s scores pull her mean down?” Let the student find the 1, 2 and 3s."
+      ]
+    },
+    "11.2": {
+      "stamp": "Three players with the same mean can differ in spread. Lin’s scores stay near 5, from 3 to 7; Elena’s spread from 1 to 9. The mean alone doesn’t show consistency.",
+      "reads": {
+        "r1": "Dot plots of the baskets Elena, Jada and Lin made over 12 school days.",
+        "r2": "Mark each mean with a triangle, then describe the shape and spread of each plot.",
+        "r3": "Discuss who plays well, who plays consistently, and whom you would choose, and why."
+      },
+      "monitor": {
+        "directionsCfs": "Mark the mean on each plot. Describe each plot’s shape and spread. Then talk about playing well and playing consistently (IM).",
+        "grouping": "Groups of 3–4: 6–7 minutes on the questions, then a whole-class discussion (IM).",
+        "strategies": "Collect students’ words about playing “well” and “consistently” on a display (IM). Who describes spread by where the dots start and stop. Who calls a flat plot consistent."
+      },
+      "synthesis": {
+        "prompts": [
+          "Would you say that all three students play equally well? Equally consistently?",
+          "How might we use the given data to quantify ‘playing well’ and ‘playing consistently?’",
+          "Is there a way to describe variability and consistency precisely, with a number?"
+        ],
+        "stamps": [
+          "The center of the distribution is not always the only consideration; the variability or spread can also influence how we understand the data (IM).",
+          "We can describe variability with a number, which we look at next (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Same mean. Do the three dot plots look the same?” If they stall: “Who had the best day, and who had the worst?” Let the group describe the spread.",
+        "Ask: “On a bad day, how many did Elena make? A good day?” If they stall: “Whose scores stay closest to the triangle?” Let the student decide who is most consistent."
+      ]
+    },
+    "11.3": {
+      "stamp": "The MAD is the average distance of the values from the mean. Every value counts, zeros too. A larger MAD means more variability: Elena’s 2 goes with the widest spread, Lin’s 1 with the narrowest.",
+      "strongSentence": "The largest MAD matches the dot plot with the widest spread because Elena’s scores are farthest from 5: her MAD is 2, Jada’s 1.5 and Lin’s 1. Lin’s scores stay closest to the mean.",
+      "mathChecked": true,
+      "monitor": {
+        "directionsCfs": "Every box gets a distance, even 0. Then average them. For question 4: “The largest MAD matches the dot plot with the ___ spread because ___.”",
+        "grouping": "Pairs: Three Reads, 4–5 minutes together on Elena’s row, 4–5 minutes of quiet time on Jada, Lin and question 4, then the whole class (IM).",
+        "strategies": "Who fills all 12 distances, zeros included, and none negative. Who divides by 12. Who says the MAD is 0 (IM). Note a pair with Elena’s MAD of 2 and a student who links the MAD to the spread."
+      },
+      "synthesis": {
+        "prompts": [
+          "What can we say about a data set whose data points have very small distances from the mean?",
+          "What about a data set with points that show large distances from the mean?",
+          "Does a data set with smaller distances show less or more variability?",
+          "What do MAD values of 2, 1.5, and 1 mean in this context?"
+        ],
+        "stamps": [
+          "Finding how far away, on average, the data points are from the mean is a way to describe the variability of a distribution (IM).",
+          "The largest MAD value corresponds to the dot plot with the widest spread (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “How far is 1 from 5? How far is 9?” If they stall: “When could every distance from the mean be 0?” Let the student fill the row.",
+        "Ask: “How many days did Elena play? How many distances are there?” Let the student recount the boxes and divide again.",
+        "Ask: “Whose mean tells us how well they play?” Then: “So what does a small MAD tell us about Lin?” Let the student say it.",
+        "Ask: “More what? How far are Elena’s dots from the mean?” If they stall: “Whose dots stay closest to the triangle, and whose MAD is smallest?” Let the student write the reason."
+      ]
+    },
+    "11.4": {
+      "stamp": "The player with the least average distance from 22 has sums closest to 22. A large average distance means many values far from the target, like a large MAD.",
+      "reads": {
+        "r1": "A card game: draw 3 cards and add them. The target is 22.",
+        "r2": "Record each sum and its distance from 22, for five rounds, then average the distances.",
+        "r3": "The lowest average distance from 22 wins. Say each distance with the game’s sentence."
+      },
+      "monitor": {
+        "directionsCfs": "Each round: “My sum deviated from 22 by ____.” Every distance is positive (IM).",
+        "grouping": "Groups of 2–3 with a deck of cards, 4–6 rounds, after one example round the class watches (IM).",
+        "strategies": "Who writes a negative distance. Who averages over all five rounds. Who uses the game’s sentence (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Whose average distance from 22 is the smallest? Who won the game?",
+          "How can average distance from a number be used to summarize variability?"
+        ],
+        "stamps": [
+          "A data set with a large MAD has many values that vary from what we could consider a typical member of the group (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “How far is 18 from 22 on a number line?” If they stall: “How many steps from 18 up to 22?” Let the student fix the distance."
+      ]
+    }
+  }
+}

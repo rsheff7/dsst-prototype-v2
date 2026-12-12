@@ -1,0 +1,426 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 11.3 (Shooting Hoops, Part 3). It is where IM names the mean absolute deviation (MAD) and every student computes one from distances. Question 4 links each MAD to the spread on a dot plot, and the cool-down asks for exactly that: predict which data set has the largest MAD, then compute it.",
+  "The crux-language rule also points to 11.3. IM’s support for 11.3 is MLR8 Discussion Supports in the synthesis, with IM’s own frame (“The largest (or smallest) mean absolute deviation value matches with the dot plot with the _____ spread because . . .”). 11.2’s support is MLR2 in the launch, and 11.2 has no MAD yet.",
+  "Purposes: 11.2 is read as new-concept (variability, with the same mean), 11.3 as formalize-definition (the term MAD and how to compute it), 11.4 as mastery (IM: use it if students need more concrete experience with distance from the mean).",
+  "Testable object: the distance rows, the “distance from 5” row of each table and the MAD it gives (Elena 2, Jada 1.5, Lin 1). Question 4 tests them against the dot plots; IM’s synthesis asks what 2, 1.5 and 1 mean.",
+  "Goal: IM gives three goals. The cool-down tests goal 1 (calculate the MAD and interpret it) and goal 3 (the MAD measures spread). The CLO is built on goal 1. IM’s unit progression lists Lesson 11 under interpret (dot plots); unit.json gives the lesson productive terms “symmetrical” and “mean” and receptive terms MAD and measure of spread.",
+  "IM’s own moments: predictions recorded without questions in the warm-up (m1), the MAD as 0 because the mean balances (m4), the Discussion Supports run sheet and its slip (m6, m7, from IM’s support text). Premo’s: m2, m3, m5, m8, m9, m10.",
+  "Math checked: each player’s 12 values sum to 60, mean 5. Distances sum to 24, 18 and 12, so MADs 2, 1.5 and 1, as IM gives. Dot plots read by position match the lists: Elena 1 to 9, Jada 2 to 8, Lin 3 to 7. Cool-down: Jada mean 5, MAD 1; Diego mean 6, MAD 8 ÷ 6 ≈ 1.33; Lin mean 4, MAD 20 ÷ 6 ≈ 3.33. IM’s extension sample (six 0s, six 10s) has mean 5 and MAD 5.",
+  "m3 (a flat dot plot read as consistent) and m5 (the two zero distances left out, 24 ÷ 10 = 2.4) are Premo’s predictions, not IM’s.",
+  "IM’s 11.1 synthesis line “when she more high scores” is missing a word (has). Not quoted anywhere here.",
+  "IM’s 11.3 launch reminds students they found distances from the mean “in the last lesson”; that is Lesson 10."
+ ],
+ "crux": "11.3",
+ "cruxWhy": "11.3 is where IM names the MAD and each student finds it from a row of distances. Its last question links the MAD to the spread on the dot plot, which the cool-down tests. IM’s language support for 11.3 is Discussion Supports, in the synthesis.",
+ "object": {
+  "name": "the distance rows",
+  "what": "Each student’s “distance from 5” row for Elena, Jada and Lin, and the MAD each row gives: 2, 1.5 and 1. Question 4 and the synthesis test them against the dot plots."
+ },
+ "goal": "Students find the MAD as the average distance of the values from the mean. They interpret it: a larger MAD means the data are more spread out.",
+ "rigorCheck": "Does every student still fill the distance rows, zeros included, and say what each MAD tells us about the dot plot’s spread?",
+ "watchFor": {
+  "11.1": "“Elena has the highest mean. She got 7, 8 and 9.”",
+  "11.2": "“They all play the same. The means are all 5.”",
+  "11.3": "A distance row added to 24, then divided by 10, not 12.",
+  "11.4": "A distance from 22 written as −4."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "11.1",
+   "kind": "teacher-move",
+   "see": "In the poll, most hands go up for Elena as the largest mean. A student says: “She got 7, 8 and 9.”",
+   "means": "IM calls this a reasonable idea. The means turn out equal, and that surprise is what the lesson builds on.",
+   "say": "We’ll record that, and check it when we calculate.",
+   "dont": "Tell them all three means are 5.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Record and display their predictions without further questions until they have calculated and compared the mean of their individual data sets."
+  },
+  {
+   "id": "m2",
+   "activityId": "11.2",
+   "kind": "student-thinking",
+   "see": "A group answers both questions in one line: “They all play the same. The means are all 5.”",
+   "means": "They used the mean well; it says how well each plays. Consistency is about the spread of the dots, which the mean doesn’t show.",
+   "say": "Same mean. Do the three dot plots look the same?",
+   "dont": "Tell them Lin is the most consistent.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Agreed the means are the same before asking more",
+    "Sent the group back to the three dot plots",
+    "Didn’t name the most consistent player for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "11.2",
+   "kind": "student-thinking",
+   "see": "A student says: “Elena is the most consistent. Her dots are all about the same height.”",
+   "means": "They read evenness of the stacks as consistency. Consistent means her scores stay close to 5, and Elena’s run from 1 to 9.",
+   "say": "On a bad day, how many did Elena make? A good day?",
+   "dont": "Tell them tall stacks mean consistent.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked about Elena’s lowest and highest days",
+    "Tied consistent to scores staying close to the mean",
+    "Didn’t give them a rule about stack heights"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "11.3",
+   "kind": "im-misconception",
+   "see": "A student stops before the table: “The MAD is 0. Last lesson the left and right distances were equal.”",
+   "means": "They remember the mean as a balance point, which is right. But distances are always positive, so they add up; nothing cancels.",
+   "say": "How far is 1 from 5? How far is 9?",
+   "dont": "Tell them the MAD isn’t zero.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Remind them that distances are always positive, so finding the average of these distances to the mean can only be zero if all the data points are exactly at the mean.",
+   "rehearse": true,
+   "criteria": [
+    "Agreed the mean is still the balance point",
+    "Had the student find two distances, both positive",
+    "Didn’t just tell them the MAD isn’t zero"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "11.3",
+   "kind": "student-thinking",
+   "see": "A student writes Elena’s MAD as 2.4. They added the distances to 24, then divided by 10, the boxes that weren’t 0.",
+   "means": "They found every distance and added them right. A score of 5 is 0 from the mean, but it is still one of the 12 days.",
+   "say": "How many days did Elena play? How many distances are there?",
+   "dont": "Change the 10 to 12 for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m6",
+   "activityId": "11.3",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Pairs have MADs of 2, 1.5 and 1. You bring the class together, with the three dot plots and MADs displayed.",
+   "means": "Discussion Supports give students IM’s frame to explain their reasoning. IM says it helps them connect the dot plots with the numbers.",
+   "say": "Which MAD matches which dot plot? Use the frame.",
+   "runSheet": [
+    {
+     "step": "Post IM’s frame: “The largest (or smallest) mean absolute deviation value matches with the dot plot with the _____ spread because . . .”"
+    },
+    {
+     "step": "Ask which MAD matches which dot plot. Give pairs a minute to say it to each other with the frame."
+    },
+    {
+     "step": "Call one student for the largest MAD. Ask them to point to the dot plot as they speak."
+    },
+    {
+     "step": "Call another for the smallest MAD. Then ask IM’s question: what do 2, 1.5 and 1 mean here?"
+    }
+   ],
+   "dont": "Say the match yourself while you point.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "To provide a support as students explain their reasoning, invite students to use the sentence frame:",
+   "rehearse": true,
+   "criteria": [
+    "Posted the frame before anyone shared",
+    "Had students point to the dot plot as they spoke",
+    "Asked for both the largest and the smallest MAD"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "11.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "A student says: “The largest MAD matches the widest spread because it’s the biggest.” You nod and call the next hand.",
+   "means": "The frame is filled, but the “because” repeats the match. The link IM wants is the distances: Elena’s dots sit farther from 5.",
+   "say": "Biggest what? Show me where the big distances are.",
+   "dont": "Accept the frame and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "This will help students produce explanations connecting visual and numeric representations of data distribution.",
+   "rehearse": true,
+   "criteria": [
+    "Pressed on the “because” before calling another student",
+    "Had the student point to dots far from the mean",
+    "Didn’t finish the reason for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "11.3",
+   "kind": "language",
+   "routine": "MLR8: Discussion Supports",
+   "see": "On question 4, a student writes: “Elena is 2. Her dots are more.”",
+   "means": "They matched the largest MAD to Elena’s plot, which is right. “More” stands in for farther from the mean, more spread out.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to Elena’s dot farthest from 5. Near or far?",
+     "move": "They point to the dots at 1 and 9, then finish the frame with “wide” or “far.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "They stretch their hands apart for Elena’s plot, close together for Lin’s."
+    },
+    "developing": {
+     "say": "More what? How far are Elena’s dots from the mean?",
+     "move": "With the supports for their level, they tell a partner which MAD matches which plot, and why. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point to the MAD of 2, then trace Elena’s plot from 1 to 9."
+    },
+    "expanding": {
+     "say": "Same mean, different MADs. What does each MAD tell us?",
+     "move": "They say the match for the largest and smallest MAD, then what the MAD says about each player. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They line up the three plots by width, then by MAD."
+    }
+   },
+   "dont": "Write the sentence for them to copy.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level about distance from the mean",
+    "Matched the way in to the student’s level",
+    "Didn’t write the sentence for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "11.3",
+   "kind": "student-thinking",
+   "see": "A student says: “Lin has the smallest MAD, so she plays the worst.”",
+   "means": "They read the MAD as a score. All three means are 5; a small MAD means Lin’s scores stay close to 5.",
+   "say": "Whose mean tells us how well they play?",
+   "dont": "Tell them a small MAD is good.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m10",
+   "activityId": "11.4",
+   "kind": "student-thinking",
+   "see": "A student draws 8, 4 and 6 for a sum of 18, and writes the distance from 22 as −4.",
+   "means": "They subtracted 22 from their sum. A distance is how far apart two numbers are, so it is never negative.",
+   "say": "How far is 18 from 22 on a number line?",
+   "dont": "Cross out the minus sign for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "11.1",
+   "type": "almost",
+   "says": "“Elena will have the highest mean. She got 7, 8 and 9.”",
+   "why": "They notice her high scores before they calculate.",
+   "shows": "They expect high values to pull the mean up. Next: her low scores pull it down.",
+   "from": "im",
+   "evidence": "In their predictions, students may think that Elena will have the highest mean, because she has a few very high scores (7, 8, and 9 points)."
+  },
+  {
+   "activityId": "11.1",
+   "type": "build",
+   "says": "“All three students make, on average, half of the 10 attempts.”",
+   "why": "They interpret the mean of 5 in the context.",
+   "shows": "They can say what a mean tells us, which 11.2 builds on.",
+   "from": "im",
+   "evidence": "The means show that all three students make, on average, half of the 10 attempts to get the basketball in the hoop."
+  },
+  {
+   "activityId": "11.2",
+   "type": "almost",
+   "says": "“They all play the same. The means are all 5.”",
+   "why": "They answer both questions with the center only.",
+   "shows": "They use the mean for how well each plays. Next: the spread.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.2",
+   "type": "error",
+   "says": "“Elena is the most consistent. Her dots are all about the same height.”",
+   "why": "They read even stacks as steady scores.",
+   "shows": "They look at the whole plot. Next: how far the dots sit from 5.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.2",
+   "type": "build",
+   "says": "“Lin’s data set has the narrowest spread, spanning from 3 to 7.”",
+   "why": "They describe spread by where the dots start and stop.",
+   "shows": "They see spread on the plot, which the MAD will measure.",
+   "from": "im",
+   "evidence": "Lin’s data set has the narrowest spread, spanning from 3 to 7."
+  },
+  {
+   "activityId": "11.2",
+   "type": "stretch",
+   "says": "“Jada’s data set is not symmetric.”",
+   "why": "They describe the shape as well as the spread.",
+   "shows": "They use the unit’s word “symmetric” to describe a distribution.",
+   "from": "im",
+   "evidence": "Jada’s data set is not symmetric."
+  },
+  {
+   "activityId": "11.3",
+   "type": "error",
+   "says": "“The MAD is 0. The left and right distances balance.”",
+   "why": "They carry the balance point from the last lesson into the average.",
+   "shows": "They know the mean balances the data. Next: distances are never negative.",
+   "from": "im",
+   "evidence": "think that the MAD should always be zero since the left and right distances should be equal"
+  },
+  {
+   "activityId": "11.3",
+   "type": "error",
+   "says": "Elena’s MAD: 2.4. The distances add to 24, divided by 10.",
+   "why": "They left out the two days that are 0 from the mean.",
+   "shows": "They found and added every distance. Next: every day counts.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.3",
+   "type": "build",
+   "says": "“The largest MAD value corresponds to the dot plot with the widest spread.”",
+   "why": "They link the number to the picture.",
+   "shows": "The link IM’s question 4 and the cool-down ask for.",
+   "from": "im",
+   "evidence": "The largest MAD value corresponds to the dot plot with the widest spread."
+  },
+  {
+   "activityId": "11.3",
+   "type": "almost",
+   "says": "“Lin has the smallest MAD, so she plays the worst.”",
+   "why": "They read the MAD as a score, like the mean.",
+   "shows": "They can order the MADs. Next: what a small MAD means.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.3",
+   "type": "language",
+   "says": "“Elena is 2. Her dots are more.”",
+   "why": "The match is ahead of the words for spread.",
+   "shows": "They link the largest MAD to Elena’s plot. “Spread” and “distance from the mean” come next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.3",
+   "type": "stretch",
+   "says": "“0, 0, 0, 0, 0, 0, 10, 10, 10, 10, 10, 10”",
+   "why": "They push every value as far from 5 as it can go.",
+   "shows": "They use what makes a MAD large to build a data set.",
+   "from": "im",
+   "evidence": "0, 0, 0, 0, 0, 0, 10, 10, 10, 10, 10, 10"
+  },
+  {
+   "activityId": "11.4",
+   "type": "error",
+   "says": "Sum 18, distance from 22: −4.",
+   "why": "They subtract 22 from the sum every time.",
+   "shows": "They found the difference. Next: a distance is never negative.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.4",
+   "type": "build",
+   "says": "“My sum deviated from 22 by 3.”",
+   "why": "They use the game’s sentence for each round.",
+   "shows": "They say a distance from a number, which the MAD averages.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Pairs fill a “distance from 5” row for each player’s 12 scores and average each row. Then they compare the MADs with the three dot plots.",
+  "question": "What will students’ distance rows and MADs look like?",
+  "countQuestion": "How many students will divide by 12, counting the distances of 0?",
+  "countUnit": "students will divide by 12.",
+  "tell": "If few do, MADs like 2.4 will come out. Ask how many days Elena played. Also watch for a MAD of 0: the first moment you’ll rehearse at the crux.",
+  "activityIds": [
+   "11.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "MAD",
+   "spread",
+   "distance from the mean",
+   "variability",
+   "mean",
+   "symmetrical"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In the synthesis they point to the dot plot that matches each MAD, then finish the frame with a partner. They can work it out first in any language they share with a partner.",
+    "frame": "The ___ MAD matches the dot plot with the ___ spread.",
+    "does": "They can point to the dots far from and near the mean.",
+    "reaching": "Saying the largest MAD goes with the widest spread.",
+    "stretch": "The ___ MAD matches the ___ spread because the dots are ___ from the mean."
+   },
+   "developing": {
+    "entry": "They tell a partner which MAD matches which dot plot, and why, using IM’s frame. They can work it out first in any language they share with a partner.",
+    "frame": "The largest MAD matches the dot plot with the ___ spread because ___.",
+    "does": "They can say in short phrases which plot is more spread out.",
+    "reaching": "Saying why: the distances from the mean are larger.",
+    "stretch": "The ___ MAD matches the ___ spread because the distances from the mean are ___, so there is ___ variability."
+   },
+   "expanding": {
+    "entry": "In the synthesis they explain the largest and smallest MAD, then say what a MAD tells us about the player. They can work it out first in any language they share with a partner.",
+    "frame": "The ___ MAD matches the dot plot with the ___ spread because ___, so ___.",
+    "does": "They can explain that the MAD averages distances from the mean.",
+    "reaching": "Interpreting the MAD as how far values typically are from the mean.",
+    "stretch": "Both have the same mean, whereas the ___ MAD shows ___ variability, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "11.4",
+   "note": "Optional. Use it only if students need more concrete work with distance from the mean (IM). Cut it first."
+  },
+  {
+   "activityId": "11.1",
+   "note": "Split the three players across each group, as IM does. Skip revisiting the predictions if time is short."
+  },
+  {
+   "activityId": "11.2",
+   "note": "Keep the triangles and the question about consistency. Take two interpretations, not every group’s."
+  },
+  {
+   "activityId": "11.3",
+   "note": "Never cut the distance rows or question 4. The cool-down asks students to predict and compute MADs."
+  }
+ ],
+ "neverCut": [
+  "Every distance in the row, zeros included",
+  "Dividing by all 12 days",
+  "Matching each MAD to its dot plot",
+  "What MADs of 2, 1.5 and 1 mean"
+ ],
+ "inClass": {
+  "launch": "Explain that the distance between each point and the mean can tell us something else about a distribution.",
+  "launchFrom": "im",
+  "momentIds": [
+   "m4",
+   "m8",
+   "m7"
+  ],
+  "sequence": [
+   "A pair who found Elena’s MAD of 2",
+   "A student who matched the largest MAD to the widest spread",
+   "A student who said what a MAD of 1 means for Lin"
+  ]
+ },
+ "beforeClass": [
+  "Display the three players’ data sets for the warm-up poll (IM).",
+  "The three dot plots, ready to display, with room to mark a triangle at the mean (IM).",
+  "If you teach the optional Game of 22, one standard deck of 52 playing cards for every 2–3 students (IM).",
+  "A display for terms: add mean absolute deviation (MAD) and keep it up all unit (IM).",
+  "For Discussion Supports: IM’s frame, written large to post in the 11.3 synthesis."
+ ]
+}

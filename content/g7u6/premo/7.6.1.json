@@ -1,0 +1,410 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 1.2 (Entrance Fees), the lesson’s only required activity: 1.1 is the warm-up and 1.3 is optional. Students find a pattern that is not proportional, use it for two unknown values and say the rule. The cool-down asks the same of a popcorn table.",
+  "IM’s English-learner support for 1.2 is MLR6 Three Reads, at the launch. The run-routine (m3) follows IM’s three reads; the breakdown (m4) is the catalog’s “calculating on the first read.”",
+  "Testable object: the fee rule. IM’s third question asks for it; IM’s second misconception says to check a rule against all of the information given. The bus questions rest on it, and the class tests it on the car, the car and the van.",
+  "Goal: IM gives three learning goals. The cool-down (a good price for 60 ounces, explain your reasoning) tests goal 1: find an unknown value in a relationship that is not proportional and explain the method. Goal 3 (justify not proportional, orally) is in 1.2’s synthesis and the warm-up; goal 2 is the rule.",
+  "unit.json has no language-progression entry and no terminology for Lesson 1, so languageUses is empty. The function, explain, comes from goal 1.",
+  "IM’s own moments: 48 ounces in the warm-up (m1, IM’s narrative), any reasonable number (m5) and $3 per person for $90 (m6), both IM’s misconceptions. Premo’s: “I just made them up” (m2), the language moment (m7), constant increase read as proportional (m8), and 1 slice in 8.75 seconds (m9).",
+  "Math checked: fee = 8 + 3 × people. 2 → 14, 4 → 20, 8 → 32, 30 → 98, 38 → 122. $3 per person alone gives 6, 12, 24, 90: it fails every vehicle. Fee per person: 7, 5, 4, so not proportional. Warm-up: $0.60 per ounce gives 12, 21, 28.8. Toast: 35 seconds per batch of up to 4; 20 slices is 5 batches, 175 seconds; 280 seconds is 8 batches, 32 slices. Extension: 11 (one less than 12), then 23, 35… Cool-down: $4 plus $0.20 per ounce fits 6, 8, 11, 13.6, and gives $16 for 60 ounces.",
+  "m9: 35 ÷ 4 = 8.75 seconds a slice gives the right answers to both toast questions (175 and 32) only because 20 and 32 are multiples of 4. The sample table shows why it is wrong (1 slice still takes 35 seconds).",
+  "IM’s text: 1.2’s second misconception reads “ask them to check that whether it works”; 1.3’s second question reads “how many slices do think they can make?” (no “you”); the lesson narrative reads “In this lesson, is not expected that…”. IM’s answer to question 3 says “$3 for each passenger”; the rule counts every person in the vehicle, driver too. Premo says “each person”.",
+  "The three questions in 1.2 are not numbered in IM’s web text. Premo’s cards say what each asks: the bus with 30 people, the bus charged $122, and the rule."
+ ],
+ "crux": "1.2",
+ "cruxWhy": "1.2 is where students meet a relationship that is not proportional but has a pattern: $8 plus $3 for each person. They extend it to two unknown values and say the rule. The cool-down asks the same of a popcorn table. IM’s language support for 1.2 is Three Reads, at the launch.",
+ "object": {
+  "name": "the fee rule",
+  "what": "Each pair’s answer to the last question: the rule the park uses to decide a vehicle’s fee. Their bus answers rest on it, and it must work for the car with 2 people, the car with 4 and the van with 8."
+ },
+ "goal": "Students find unknown values in a relationship that is not proportional, like a fee of $8 plus $3 for each person. They explain the method out loud and in writing.",
+ "rigorCheck": "Does every pair still find the pattern themselves, write a fee rule, and check it on all three vehicles?",
+ "watchFor": {
+  "1.1": "Stuck on 48 ounces: “10 doesn’t go into 48.”",
+  "1.2": "“$3 per person, so 30 people cost $90.”",
+  "1.3": "“1 slice takes 8.75 seconds.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "1.1",
+   "kind": "student-thinking",
+   "see": "A student fills in $12 for 20 ounces and $21 for 35 ounces, then stops at 48: “10 doesn’t go into 48.”",
+   "means": "They scale from row to row, which works for 20 and 35. For 48, the price of 1 ounce is the easier way.",
+   "say": "What would 1 ounce cost at this rate?",
+   "dont": "Tell them the price is $28.80.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "This approach is less straightforward for 48 ounces, and some students may shift to thinking in terms of unit rates.",
+   "rehearse": true,
+   "criteria": [
+    "Asked about the price of 1 ounce",
+    "Let the student find the 48-ounce price",
+    "Didn’t give them the price"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "1.1",
+   "kind": "student-thinking",
+   "see": "In the discussion, a student says: “My prices aren’t proportional because I just made them up.”",
+   "means": "They chose prices that aren’t proportional, but they can’t yet say how the numbers show it. Price per ounce is the test.",
+   "say": "How can you tell from your numbers?",
+   "dont": "Accept “I made them up” and move on.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to their own prices",
+    "Asked how the numbers show it",
+    "Didn’t accept “made them up” as the reason"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "1.2",
+   "kind": "run-routine",
+   "routine": "MLR6: Three Reads",
+   "see": "The park problem is up, the three questions covered. Pairs from the warm-up are together.",
+   "means": "Three Reads (MLR 6) makes sure students know the situation and its two quantities before anyone calculates. IM ends with organizing the information and guessing what each person costs.",
+   "say": "What is this situation about? No numbers yet.",
+   "runSheet": [
+    {
+     "step": "Read 1: read the situation aloud. Ask what it is about, without numbers."
+    },
+    {
+     "step": "Read 2: read it again. Ask what can be counted or measured. Amplify number of people and entrance fee in dollars."
+    },
+    {
+     "step": "Read 3: show the questions and read once more. Ask how to organize the information: a list, table or diagram."
+    },
+    {
+     "step": "Take ideas for how much the park charges for each person. Then start 2 minutes of quiet work."
+    }
+   ],
+   "dont": "Skip to the questions and let pairs start calculating.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Use the first read to orient students to the situation. Ask students to describe what the situation is about without using numbers",
+   "rehearse": true,
+   "criteria": [
+    "Kept the first read free of numbers",
+    "Named the two quantities after the second read",
+    "Asked how to organize the information before work time"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "1.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR6: Three Reads",
+   "see": "On the first read, a pair is already dividing: “14 divided by 2 is 7. It’s $7 a person!”",
+   "means": "They jump to calculating before they know what is asked. The $7 a person also hides the pattern: it fits only the first car.",
+   "say": "Hold the numbers. What is happening at this park?",
+   "dont": "Tell them $7 is wrong and keep reading.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "To ensure that students know what they are being asked to do",
+   "rehearse": true,
+   "criteria": [
+    "Paused the calculating without judging it",
+    "Brought the class back to the situation",
+    "Didn’t say whether $7 a person was right"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "1.2",
+   "kind": "im-misconception",
+   "see": "A student writes “$100” for the bus and says: “That seems fair for a bus.”",
+   "means": "The warm-up let them choose any realistic price. Here the three vehicles set a pattern, and the bus fee has to follow it.",
+   "say": "What do the car, the car and the van tell you?",
+   "dont": "Give them the $3 for each person.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may misunderstand that the first two questions require noticing and extending a pattern, and (because of the warm-up) think that any reasonable number is acceptable."
+  },
+  {
+   "id": "m6",
+   "activityId": "1.2",
+   "kind": "im-misconception",
+   "see": "A pair writes: “Each person costs $3, so 30 people cost $90.”",
+   "means": "They found the $3 for each additional person, a real step. Their fee rule leaves out the $8, so it fails the first car.",
+   "say": "Does $3 per person work for the car with 2 people?",
+   "dont": "Tell them to add $8.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "they may notice that each additional person costs $3, but then reason that 30 people must cost $90. Whatever their rule, ask them to check that whether it works for all of the information given.",
+   "rehearse": true,
+   "criteria": [
+    "Asked the pair to test their rule on a vehicle",
+    "Let them find what the rule leaves out",
+    "Didn’t give them the $8"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "1.2",
+   "kind": "language",
+   "see": "In partner talk, a student points at the van and says: “It goes up 3 each. So it’s 98.”",
+   "means": "The pattern is right, and so is $98. They need to say what goes up, by what, and for each what: each additional person costs $3.",
+   "byBand": {
+    "emerging": {
+     "say": "What goes up by 3? Point to it.",
+     "move": "They point to people, then to dollars, and say “each additional person, $3.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "On the vehicles, they draw an arrow from 4 people to 8 people and write “+4 people, +$12.”"
+    },
+    "developing": {
+     "say": "Each additional what costs what? Say it with the frame.",
+     "move": "With the supports for their level, they tell a partner what each additional person costs and what they added to get the bus fee. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They make a table of people and fees and mark the jumps between rows."
+    },
+    "expanding": {
+     "say": "Explain how you got 98, then give the park’s rule.",
+     "move": "They explain the steps from the van to the bus, then state the fee rule and test it on one car. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write the fee for each vehicle as a sum: dollars for the vehicle plus dollars for the people."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what goes up, and by how much",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "1.2",
+   "kind": "student-thinking",
+   "see": "In the synthesis, a student says: “It’s proportional. The fee goes up by the same amount for each person.”",
+   "means": "They see the constant $3, which is real. But a proportional fee would be the same per person for every vehicle, and here it is not.",
+   "say": "What does each person pay in the first car? In the van?",
+   "dont": "Tell them it isn’t proportional.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m9",
+   "activityId": "1.3",
+   "kind": "student-thinking",
+   "see": "A student divides 35 by 4 and writes: “1 slice takes 8.75 seconds.”",
+   "means": "They treat toast as proportional to slices. Their answers to both questions come out right, but only because 20 and 32 are multiples of 4.",
+   "say": "How long does the toaster take to make just 1 slice?",
+   "dont": "Tell them their answers are right and move on.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "1.1",
+   "type": "build",
+   "says": "“10 to 20 ounces is double, so $6 becomes $12.”",
+   "why": "They move from row to row with a scale factor.",
+   "shows": "They use proportional relationships from Unit 2.",
+   "from": "im",
+   "evidence": "For 20 ounces and 35 ounces, students might move from row to row and think in terms of scale factors."
+  },
+  {
+   "activityId": "1.1",
+   "type": "almost",
+   "says": "“48 ounces is about $29.”",
+   "why": "Scaling from 10 ounces doesn’t land on 48, so they estimate.",
+   "shows": "They keep the price in proportion. The price of 1 ounce makes it exact.",
+   "from": "premo"
+  },
+  {
+   "activityId": "1.1",
+   "type": "build",
+   "says": "“Each size costs a different amount per ounce.”",
+   "why": "They compare price per ounce across the sizes.",
+   "shows": "They can justify that a relationship is not proportional.",
+   "from": "im",
+   "evidence": "“each size costs a different amount per ounce.”"
+  },
+  {
+   "activityId": "1.2",
+   "type": "error",
+   "says": "“$3 per person, so 30 people cost $90.”",
+   "why": "They found the change for each additional person but not the starting amount.",
+   "shows": "They see the $3 for each person. Checking the rule on each vehicle is next.",
+   "from": "im",
+   "evidence": "they may notice that each additional person costs $3, but then reason that 30 people must cost $90."
+  },
+  {
+   "activityId": "1.2",
+   "type": "error",
+   "says": "“$100 for the bus. That seems fair.”",
+   "why": "In the warm-up, any realistic price was fine.",
+   "shows": "They think about what is reasonable. The pattern in the three vehicles comes next.",
+   "from": "im",
+   "evidence": "(because of the warm-up) think that any reasonable number is acceptable."
+  },
+  {
+   "activityId": "1.2",
+   "type": "build",
+   "says": "“From 4 to 8 people is 4 more people and $12 more. That’s $3 each.”",
+   "why": "They compare the changes in people and in dollars.",
+   "shows": "They find what each additional person costs.",
+   "from": "im",
+   "evidence": "From 4 people to 8 people, there are 4 additional people that cost 12 additional dollars."
+  },
+  {
+   "activityId": "1.2",
+   "type": "build",
+   "says": "A table: 2, 4, 8 people beside $14, $20, $32, with rows for 30 people and $122.",
+   "why": "They organize the information before they look for the pattern.",
+   "shows": "They choose a representation that shows the jumps between rows.",
+   "from": "im",
+   "evidence": "Watch for students who organize the given information in a table or another visual representation"
+  },
+  {
+   "activityId": "1.2",
+   "type": "almost",
+   "says": "“Each person adds $3, and there’s something extra.”",
+   "why": "They see the $3 pattern and that the fee has more in it.",
+   "shows": "They are close to the fee rule. The car with 2 people gives the extra: $8.",
+   "from": "premo"
+  },
+  {
+   "activityId": "1.2",
+   "type": "language",
+   "says": "“It goes up 3 each. So it’s 98.”",
+   "why": "The pattern is ahead of the words for it.",
+   "shows": "They found the $3 and the bus fee. “Each additional person costs $3” is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "1.2",
+   "type": "stretch",
+   "says": "“3 times the number of people plus 8.”",
+   "why": "They state the rule for any number of people.",
+   "shows": "They are ready for the unit’s expressions and equations.",
+   "from": "im",
+   "evidence": "3 times the number of people plus 8"
+  },
+  {
+   "activityId": "1.2",
+   "type": "stretch",
+   "says": "“14 divided by 2 is 7, but 20 divided by 4 is 5, so it’s not proportional.”",
+   "why": "They compare the fee per person for two vehicles.",
+   "shows": "They justify that the relationship is not proportional.",
+   "from": "im",
+   "evidence": "If the entrance fee were in proportion to the number of people, each quotient would be equal."
+  },
+  {
+   "activityId": "1.2",
+   "type": "error",
+   "says": "“It’s proportional. It goes up by the same amount each time.”",
+   "why": "They link a constant change with proportional.",
+   "shows": "They see the constant $3. Fee per person for each vehicle is the test.",
+   "from": "premo"
+  },
+  {
+   "activityId": "1.3",
+   "type": "build",
+   "says": "“Every 4 slices take 35 more seconds.”",
+   "why": "They see the toaster works in batches of 4.",
+   "shows": "They describe a pattern that is not proportional.",
+   "from": "premo"
+  },
+  {
+   "activityId": "1.3",
+   "type": "error",
+   "says": "“1 slice takes 8.75 seconds.”",
+   "why": "They treat time as proportional to slices.",
+   "shows": "They can find a rate per 1. The toaster’s batches are the next thing to see.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Students know the fees for three vehicles: 2 people, 4 people and 8 people. They find the fee for a bus with 30 people, the people in a bus charged $122, and the park’s rule.",
+  "question": "What will pairs’ fee rules say?",
+  "countQuestion": "How many pairs will write a fee rule that works for all three vehicles?",
+  "countUnit": "pairs will write a fee rule that works for all three vehicles.",
+  "tell": "If few do, pairs will say $3 per person, so the bus costs $90. Ask them to test it on a car: the fifth moment you’ll rehearse.",
+  "activityIds": [
+   "1.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR6: Three Reads",
+  "phase": "launch",
+  "produceToday": [
+   "rule",
+   "each additional",
+   "not proportional",
+   "so",
+   "plus",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "After the second read, they point to people and to dollars. In partner talk, they point to two vehicles and say what changed. They can work it out first in any language they share with a partner.",
+    "frame": "Each additional ___ costs ___, so I added ___.",
+    "does": "They can find what changes from one vehicle to the next.",
+    "reaching": "Saying what each additional person costs, and what they added to find the bus fee.",
+    "stretch": "Each additional ___ costs ___, so ___ more ___ cost ___ more."
+   },
+   "developing": {
+    "entry": "After the third read, they tell a partner how they would organize the information. In partner talk, they explain the bus fee with their supports. They can work it out first in any language they share with a partner.",
+    "frame": "Each additional ___ costs ___, so from ___ to ___ I added ___.",
+    "does": "They can say that each person adds $3.",
+    "reaching": "Explaining each step from a known vehicle to the bus, then stating the fee rule.",
+    "stretch": "It is not proportional, because ___ divided by ___ is ___, but ___ divided by ___ is ___."
+   },
+   "expanding": {
+    "entry": "In partner talk, they explain both bus answers and state the fee rule, then test it on one car. They can work it out first in any language they share with a partner.",
+    "frame": "I found ___ by ___, because each additional ___ costs ___. The rule is ___.",
+    "does": "They can explain how they found the bus fee.",
+    "reaching": "Stating a fee rule that works for every vehicle, and saying why it is not proportional.",
+    "stretch": "My rule works for every ___ given: for example, ___ plus ___ times ___ is ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "1.3",
+   "note": "Optional in IM. Skip it if 1.2 runs long; the cool-down tests 1.2’s idea."
+  },
+  {
+   "activityId": "1.1",
+   "note": "If short, fill in only the proportional column as a class and ask for one price that isn’t."
+  },
+  {
+   "activityId": "1.2",
+   "note": "If short, share one strategy for the bus questions. Never cut checking the fee rule on all three vehicles."
+  }
+ ],
+ "neverCut": [
+  "Saying how numbers show not proportional",
+  "Three Reads before anyone calculates",
+  "Each pair writes its own fee rule",
+  "Checking the rule on all three vehicles"
+ ],
+ "inClass": {
+  "launch": "Unlike the warm-up, this park’s fees have a pattern. Part of the work is to find it.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m4",
+   "m6",
+   "m7"
+  ],
+  "sequence": [
+   "A pair who organized the information in a table",
+   "A pair who went from the van to the bus by adding",
+   "A pair who stated the fee rule and checked it"
+  ]
+ },
+ "beforeClass": [
+  "For the warm-up: the popcorn table with the 10-ounce row filled in, for all to see.",
+  "For 1.2: the park problem for all to see, with the three questions covered until the third read.",
+  "For the synthesis: IM’s table of people and fees, blank for 30 people and $122, to display if no pair made one (IM).",
+  "For 1.3: a two-column table for students who want one, for slices and seconds (IM)."
+ ]
+}

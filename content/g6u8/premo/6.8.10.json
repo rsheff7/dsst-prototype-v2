@@ -1,0 +1,399 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 10.3 (Travel Times, Part 2), not 10.2. Both read as new-concept. 10.2 shows the mean balances the distances; 10.3 uses the size of those distances to describe variability, and compares means in context. The cool-down (Text Messages) asks exactly 10.3’s two questions: which mean, what it tells us, and which data set varies most.",
+  "IM’s English-learner support for 10.3 is MLR5 Co-craft Questions, at the launch. The run-routine (m6) and breakdown (m7) follow it. 10.2’s support is MLR1 in the synthesis; it would have carried a 10.2 crux.",
+  "Testable object: the balance-point explanation. Each student writes it for 10.2’s last question (why the mean is a balance point) and makes it stronger with MLR1. 10.3 tests it: Lin’s sums balance at 12 and 12, yet her times are the most spread out. Balance says where the center is, not how close the points are.",
+  "Goal: IM gives three learning goals. The cool-down tests goal 1 (calculate and interpret distances from the mean) in question 2, and goal 3 (interpret the mean in context) in question 1. The plan’s CLO is built on goal 1; goal 3 is in the content line.",
+  "IM’s own moments: negative distances (m2) and the Co-craft Questions moments (m6, m7, from IM’s support). Premo’s: counting dots, not distances (m3), the language moment (m4), equal sums read as close together (m5), the warm-up (m1), and counting the two dots at 11 once (m8).",
+  "Math checked from the page images. Diego: 7, 9, 12, 13, 14; mean 11; distances left 4 and 2 (sum 6), right 1, 2, 3 (sum 6). From 10: left 3 and 1 (sum 4), right 2, 3, 4 (sum 9). Andre: 12, 12, 13, 16, 17; mean 14; left 2, 2, 1 (sum 5), right 2, 3 (sum 5); total 10. Diego’s total is 12. Lin: 8, 11, 11, 18, 22; mean 14; left 6, 3, 3 (sum 12), right 4, 8 (sum 12); total 24.",
+  "Cool-down checked: Jada 30 ÷ 6 = 5, Diego 36 ÷ 6 = 6, Lin 24 ÷ 6 = 4. Total distances from the mean: Jada 6, Diego 8, Lin 20. Lin varies most.",
+  "IM’s warm-up synthesis says each expression “(other than C)” could show a mean. In the printed order, the third expression is \\(\\frac{9+9+5+5}{4}\\), which is a mean of four numbers. The one whose terms don’t match its denominator is the second, \\(\\frac{10+10+4}{4}\\). Premo’s cards describe the expression, not a letter.",
+  "IM’s 10.3 synthesis says Lin’s points are “within 6–8 minutes of the mean.” Her distances are 8, 4, 3, 6 and 3. Premo’s cards use the distances, not that phrase.",
+  "IM’s question numbers are not in the web text. Premo’s cards say what each question asks."
+ ],
+ "crux": "10.3",
+ "cruxWhy": "10.3 is where the size of the distances from the mean starts to describe variability. Lin and Andre share a mean of 14, but Lin’s distances are far larger. The cool-down asks the same two things: what a mean tells us, and which data set varies most. IM’s language support for 10.3 is Co-craft Questions, at the launch.",
+ "object": {
+  "name": "the balance-point explanation",
+  "what": "Each student’s written answer to 10.2’s last question: why the mean is a balance point for Diego’s data. In 10.3, Lin’s sums balance too, at 12 and 12, though her times are spread out. The explanation either says what balance shows, or breaks."
+ },
+ "goal": "Students find each point’s distance from the mean and use the sums. Equal sums on each side show the balance point; larger distances show more variability.",
+ "rigorCheck": "Does every student still write their own balance-point explanation, then test it on Lin’s sums before the class compares Lin and Andre?",
+ "watchFor": {
+  "10.1": "“They all find a mean. You add them and divide.”",
+  "10.2": "Distances left of 11 written as −4 and −2.",
+  "10.3": "“Lin’s sums are equal, so her times are close to 14.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "10.1",
+   "kind": "student-thinking",
+   "see": "A student says: “None of them doesn’t belong. They all find a mean. You add them and divide.”",
+   "means": "They link the fraction to a mean. A mean of three numbers divides by 3; one expression adds three numbers and divides by 4.",
+   "say": "How many numbers are added? What do you divide by?",
+   "dont": "Point to the expression with three terms for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m2",
+   "activityId": "10.2",
+   "kind": "im-misconception",
+   "see": "In the table, a student writes −4 beside 7 and −2 beside 9, and “left” in the last column.",
+   "means": "They remember numbers left of 0 being negative. A distance answers “how far?”, and that is never negative.",
+   "say": "How many minutes away from 11 is 7?",
+   "dont": "Cross out the minus signs for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students might write negative values for distances between the mean and points to the left of the mean.",
+   "rehearse": true,
+   "criteria": [
+    "Asked how far, in minutes, not what number",
+    "Let the student count the spaces on the dot plot",
+    "Didn’t erase the minus signs for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "10.2",
+   "kind": "student-thinking",
+   "see": "For the last question, a student writes: “11 doesn’t balance. There are three dots on the right and two on the left.”",
+   "means": "They balance by counting points. The balance is in the distances: 4 and 2 on the left, 1, 2 and 3 on the right.",
+   "say": "What did the two sums of distances show?",
+   "dont": "Tell them the dots don’t matter, only the distances.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the two sums they found",
+    "Let them compare the sums, not the dots",
+    "Didn’t rewrite the explanation for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "10.3",
+   "kind": "language",
+   "routine": "MLR5: Co-craft Questions",
+   "see": "On the question about Lin and Andre, a student says: “Lin’s times are more all over the place. Andre’s are more together.”",
+   "means": "The idea is right: Lin’s points are farther from the mean. They need “distances from the mean” and “variability” to say it.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to Lin’s farthest dot. Now Andre’s. Whose is farther?",
+     "move": "They point to each dot and the triangle, and say “far” or “close.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "They hold their hands wide for Lin’s dot plot and close together for Andre’s."
+    },
+    "developing": {
+     "say": "Whose sums of distances are larger? What does that show?",
+     "move": "With the supports for their level, they tell a partner the two totals and which shows more variability. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw arrows from the triangle to each of Lin’s dots, then Andre’s, and circle the longer set."
+    },
+    "expanding": {
+     "say": "Say it with “mean” and “variability.” What is the same, what differs?",
+     "move": "They say both means, then the sums, and explain which has more variability and why. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write each student’s total distance under the dot plot, and underline the larger one."
+    }
+   },
+   "dont": "Say “variability” for them before they try the words.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level to compare the distances from the mean",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "10.3",
+   "kind": "student-thinking",
+   "see": "A student finds Lin’s sums, 12 and 12, and writes: “They’re equal, so it balances. Lin’s times are close to 14.”",
+   "means": "Their balance-point explanation says equal sums mean the points are close. Equal sums say where the center is; the size of the sums says how spread out.",
+   "say": "Andre’s sums are equal too. How do the two sizes compare?",
+   "dont": "Tell them Lin’s times vary more.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Pointed the student to Andre’s sums beside Lin’s",
+    "Asked about the size of the sums, not whether they match",
+    "Didn’t say which has more variability for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "10.3",
+   "kind": "run-routine",
+   "routine": "MLR5: Co-craft Questions",
+   "see": "Pairs are seated. Only Diego’s and Andre’s dot plots and the first sentence of the task are up. The questions are hidden.",
+   "means": "Co-craft Questions (MLR 5) has students ask the questions before they see IM’s. Questions about the triangles and the spread set up the comparison.",
+   "say": "What mathematical questions could you ask about these dot plots?",
+   "runSheet": [
+    {
+     "step": "Show only the two dot plots and the first sentence. Keep the questions covered."
+    },
+    {
+     "step": "Students write a list of mathematical questions about what they see."
+    },
+    {
+     "step": "Partners share their questions, then choose two or three for the class."
+    },
+    {
+     "step": "Listen for “mean,” “spread” and “center.” Point to where each is on the dot plots."
+    },
+    {
+     "step": "Reveal IM’s questions and start the 5 minutes of quiet work."
+    }
+   ],
+   "dont": "Show IM’s questions before students write their own.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask students to write a list of mathematical questions that could be asked about what they see.",
+   "rehearse": true,
+   "criteria": [
+    "Kept IM’s questions covered until students wrote their own",
+    "Had partners share before the class",
+    "Pointed to the mean and the spread on the dot plots"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "10.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR5: Co-craft Questions",
+   "see": "Pairs share: “Why does Diego walk?” “Does Andre live farther away?” Nobody asks about the triangles or how spread out the dots are.",
+   "means": "The questions are about the boys, not the data. Students need a nudge toward what the dot plots show.",
+   "say": "What do the triangles show? What could you ask about them?",
+   "dont": "Read out IM’s questions to move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Listen for questions that use the terms ‘mean’, ‘spread’, or ‘center’",
+   "rehearse": true,
+   "criteria": [
+    "Pointed students to the triangles and the dots",
+    "Let pairs write one more question themselves",
+    "Didn’t supply IM’s questions as the class’s"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "10.3",
+   "kind": "student-thinking",
+   "see": "For Lin’s mean, a student adds 8, 11, 18 and 22 and divides by 4.",
+   "means": "They read the stack at 11 as one value. Lin has five trips: two of them took 11 minutes.",
+   "say": "How many dots are on Lin’s dot plot?",
+   "dont": "Write the five values for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "10.1",
+   "type": "build",
+   "says": "“The third one is 7. The others are all 6.”",
+   "why": "They work out the value of each expression.",
+   "shows": "They can find each quotient. Next: what each expression says about a mean.",
+   "from": "im",
+   "evidence": "doesn't belong because it is the only expression with a value of 7."
+  },
+  {
+   "activityId": "10.1",
+   "type": "almost",
+   "says": "“They all find a mean. You add them and divide.”",
+   "why": "They link a sum over a number to finding a mean.",
+   "shows": "They know the mean is a sum divided. Next: divide by how many numbers there are.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.2",
+   "type": "error",
+   "says": "Writes −4 and −2 for the distances from 7 and 9 to 11.",
+   "why": "Numbers left of 0 were negative in an earlier unit.",
+   "shows": "They know 7 and 9 are left of the mean. Next: distance is how far, always positive.",
+   "from": "im",
+   "evidence": "Some students might write negative values for distances between the mean and points to the left of the mean."
+  },
+  {
+   "activityId": "10.2",
+   "type": "error",
+   "says": "“It doesn’t balance. Three dots on the right, two on the left.”",
+   "why": "They picture balance as the same number of points.",
+   "shows": "They look at both sides of the mean. Next: compare the sums of distances.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.2",
+   "type": "build",
+   "says": "“Both sums are 6. The two sums are equal.”",
+   "why": "They add the distances on each side of 11.",
+   "shows": "They found the balance in the distances.",
+   "from": "im",
+   "evidence": "The two sums are equal."
+  },
+  {
+   "activityId": "10.2",
+   "type": "stretch",
+   "says": "“From 10 the sums are 4 and 9. Only the mean makes them equal.”",
+   "why": "They test another point and generalize.",
+   "shows": "They see why the mean, and only the mean, is the balance point.",
+   "from": "im",
+   "evidence": "Highlight the idea that only the mean could produce an equal sum of distances."
+  },
+  {
+   "activityId": "10.2",
+   "type": "almost",
+   "says": "“The mean is a balance point because it’s in the middle.”",
+   "why": "They sense balance but don’t name the distances.",
+   "shows": "They place the mean at the center. Next: the sums of distances on each side.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "build",
+   "says": "“Andre’s mean is bigger, so his trips take longer on average.”",
+   "why": "They read the mean in the context of travel time.",
+   "shows": "They interpret a mean in context, as the cool-down asks.",
+   "from": "im",
+   "evidence": "this implies Andre's average travel time is longer than Diego’s average."
+  },
+  {
+   "activityId": "10.3",
+   "type": "error",
+   "says": "“Lin’s sums are equal, 12 and 12, so her times are close to 14.”",
+   "why": "Their balance-point explanation ties equal sums to points being close.",
+   "shows": "They know equal sums mark the mean. Next: the size of the sums.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "error",
+   "says": "Adds 8, 11, 18 and 22 and divides by 4 for Lin’s mean.",
+   "why": "They read the stack of two dots at 11 as one value.",
+   "shows": "They know how to find a mean. Next: count every dot.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "almost",
+   "says": "“Lin and Andre have the same mean, so their trips are the same.”",
+   "why": "They let the mean stand for the whole data set.",
+   "shows": "They compare means correctly. Next: how far the points are from the mean.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "language",
+   "says": "“Lin’s times are more all over the place.”",
+   "why": "The idea is ahead of the words for it.",
+   "shows": "They see Lin’s spread. “Distances from the mean” and “variability” are next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "stretch",
+   "says": "“Same mean, but Lin’s travel times are much more varied than Andre’s.”",
+   "why": "They use the sums of distances to describe variability.",
+   "shows": "They separate the center from the spread.",
+   "from": "im",
+   "evidence": "Lin’s travel times are much more varied than Andre’s."
+  },
+  {
+   "activityId": "10.3",
+   "type": "stretch",
+   "says": "“Is 14 still a good typical time for Lin? Most of her trips aren’t near it.”",
+   "why": "They question whether the mean describes a spread-out data set.",
+   "shows": "They are ready for other measures of center.",
+   "from": "im",
+   "evidence": "is the mean still a good description of her typical travel time?"
+  }
+ ],
+ "predict": {
+  "context": "Students find the mean of Lin’s five trips from a dot plot, each trip’s distance from the mean, and the sums on each side. Then they compare Lin with Andre, whose mean is also 14.",
+  "question": "What will students say Lin’s sums of distances tell about her travel times?",
+  "countQuestion": "How many students will say Lin’s times vary more than Andre’s, because her sums are larger?",
+  "countUnit": "students will say Lin’s times vary more.",
+  "tell": "If few do, students will read Lin’s equal sums as times close to 14. Ask them to compare the sizes with Andre’s: the fourth moment you’ll rehearse.",
+  "activityIds": [
+   "10.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR5: Co-craft Questions",
+  "phase": "launch",
+  "produceToday": [
+   "mean",
+   "variability",
+   "distance from the mean",
+   "sum",
+   "on average",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In Co-craft Questions, they point to a triangle or a dot and ask “how far?” or “which is bigger?” They can work it out first in any language they share with a partner.",
+    "frame": "___ has the larger sum of distances, so ___ has more ___.",
+    "does": "They can point to the dots that are far from the triangle.",
+    "reaching": "Saying whose sum of distances is larger, and calling that more variability.",
+    "stretch": "___ and ___ have the same mean, but ___ has more variability because ___."
+   },
+   "developing": {
+    "entry": "In Co-craft Questions, they write one question with “mean” and one about how far the dots are. In the work, they use their supports. They can work it out first in any language they share with a partner.",
+    "frame": "The sums of distances from the mean are larger for ___, so ___ has more variability.",
+    "does": "They can say whose mean is larger and what that means for the trips.",
+    "reaching": "Using the sums of distances from the mean to say who has more variability.",
+    "stretch": "Both means are ___, but the sums of distances are ___ and ___, so ___ has more variability."
+   },
+   "expanding": {
+    "entry": "In Co-craft Questions, they ask a question that compares the means and the spread. In the work, they explain both. They can work it out first in any language they share with a partner.",
+    "frame": "On average, ___, because the mean is ___; but ___ has more variability, because its points are ___ from the mean.",
+    "does": "They can compare the means and say what a larger mean tells us.",
+    "reaching": "Explaining that equal sums show the balance point, and larger sums show more variability.",
+    "stretch": "Even though the sums on each side are equal, ___ has more variability, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "10.1",
+   "note": "If short, take one reason for each expression and go straight to which ones show a mean."
+  },
+  {
+   "activityId": "10.2",
+   "note": "If short, skip the dot plot drawing and display IM’s. Never cut the sums from 11 and from 10, or the last question."
+  },
+  {
+   "activityId": "10.3",
+   "note": "If short, have pairs split Diego and Andre, then do Lin together. Never cut comparing Lin with Andre."
+  }
+ ],
+ "neverCut": [
+  "Each student’s balance-point explanation, in writing",
+  "The sums from 11 and from 10",
+  "Lin’s mean, distances and sums",
+  "Comparing Lin and Andre: same mean, different spread"
+ ],
+ "inClass": {
+  "launch": "What mathematical questions could you ask about these dot plots?",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m4",
+   "m5",
+   "m7"
+  ],
+  "sequence": [
+   "A pair who says Andre’s larger mean means longer trips on average",
+   "A pair who read Lin’s equal sums as close to 14",
+   "A pair who compared the sizes of Lin’s and Andre’s sums"
+  ]
+ },
+ "beforeClass": [
+  "Draw or project IM’s dot plot of Diego’s times with the distances from 11 labeled, for the 10.2 synthesis (IM).",
+  "For Co-craft Questions: Diego’s and Andre’s dot plots and the task’s first sentence, with the questions covered.",
+  "For the 10.3 synthesis: Lin’s and Andre’s dot plots, one above the other (IM)."
+ ]
+}

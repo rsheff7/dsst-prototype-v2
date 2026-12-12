@@ -203,6 +203,8 @@ const planFiles = fs.existsSync(planDir) ? fs.readdirSync(planDir).filter((f) =>
 const SYNTH = ['MLR1: Stronger and Clearer Each Time', 'MLR2: Collect and Display'];
 /** LaTeX to plain for comparing numbers: \(16\frac{2}{3}\) → "16 2/3"; IM's brace-less \(3\frac 14\) → "3 1/4". */
 const plainMath = (s) => (s ?? '').replace(/\\\(|\\\)/g, ' ').replace(/\\frac\s*(\d)\s*(\d)(?!\d)/g, '\\frac{$1}{$2}').replace(/(\d)\\frac\{([^}]*)\}\{([^}]*)\}/g, '$1 $2/$3').replace(/\\frac\{([^}]*)\}\{([^}]*)\}/g, '$1/$2').replace(/,(?=\d{3})/g, '');
+// Negative numbers, sign kept: IM writes them \text{-}4, \text-4 or -4; Premo also uses −4. A minus after a digit or bracket, or straight after a letter, is subtraction.
+const negatives = (s) => new Set([...plainMath((s ?? '').replace(/\\frac\s+\{/g, '\\frac{').replace(/\bnegative (?=\d)/gi, '-')).replace(/\\text\{?-\}?/g, '-').replace(/−/g, '-').matchAll(/(?<![\d)\]}]\s*|[A-Za-z])-\s?(\d+(?:\.\d+)?)/g)].map((m) => m[1]));
 const wordsIn = (s) => (s ?? '').replace(/\\\(|\\\)/g, ' ').split(/\s+/).filter(Boolean).length;
 for (const f of planFiles) {
   const code = f.replace(/\.json$/, '');
@@ -411,6 +413,9 @@ for (const f of planFiles) {
       const ima = im.activities.find((x) => x.id === c.activityId);
       const imNums = new Set((plainMath([...(ima?.task ?? []), ...(ima?.response ?? [])].join(' ')).match(/\d+(?:\.\d+)?/g) ?? []));
       for (const ch of c.checks ?? []) for (const n of plainMath(ch).match(/\d+(?:\.\d+)?/g) ?? []) if (Number(n) > 2 && !imNums.has(n)) err(cat, `check number ${n} isn’t in IM’s task or answers`);
+      // Signs (a warning, since a check may name a number between IM's): a negative number in a check should appear as a negative in IM's task or answers (the digit test above ignores the sign).
+      const imNeg = negatives([...(ima?.task ?? []), ...(ima?.response ?? [])].join(' '));
+      for (const ch of c.checks ?? []) for (const n of negatives(ch)) if (!imNeg.has(n)) warn(cat, `check number -${n} isn’t a negative in IM’s task or answers: check the sign`);
     }
     const COMMON = /^(Another|That|This|It|He|She|We|You|Who|Which|What|Stronger|Clearer|Everyone|Someone|Nobody|Either|Neither|Your|My|Our)$/;
     // Names by pattern: a capitalized word acting as a student ("X says", "X’s table") that IM's lesson doesn't use.
