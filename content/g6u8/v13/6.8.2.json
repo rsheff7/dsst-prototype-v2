@@ -1,0 +1,307 @@
+{
+  "code": "6.8.2",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Justify (orally) whether a question is “statistical” based on whether variability is expected in the data that could be collected.",
+    "Match survey questions to data sets representing possible responses and justify (in writing) why they match."
+  ],
+  "clo": {
+    "content": "Students will match survey questions to data, then decide which questions are statistical questions.",
+    "language": "Students will justify, out loud, whether a question is a statistical question, using variability in the data."
+  },
+  "frames": [
+    "The question about ___ is ___ statistical question because we expect ___ in the data.",
+    "To answer it, we would collect ___, and we expect the values to ___."
+  ],
+  "lessonSynthesis": [
+    "In addition to looking at numerical and categorical data more closely, we also think about whether the data we are studying show variability, and the kinds of questions the data sets could help us answer.",
+    "“What does it mean to say that data have variability?” (Not all the data values are the same.)",
+    "“When might we expect data to have variability?” (When the question we are trying to answer is about a feature or a characteristic of a group that has different members, and each member having different features or characteristics.)",
+    "“When might we expect data to have no variability?” (When the question we are trying to answer is about an individual, or about a feature that all group members have in common.)",
+    "“Give some examples of data that would show variability and some that would not show variability.”",
+    "“What is a statistical question?” (A question that can be answered using data that are expected to have variability.)",
+    "“Give some examples of statistical and non-statistical questions.” “What kinds of data are needed to answer them?”",
+    "“How might you collect the data?”",
+    "“What units of measurement are involved?”"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. Question A is a statistical question. Sample reasoning: The temperature in Miami in December changes from day to day and from year to year.",
+        "Question B is not a statistical question. Water freezes at sea level at 32 degrees Fahrenheit. This is a known fact.",
+        "2. To answer Question A (about the warmest temperature), find the temperature records for the past ten years and look for the highest value in degrees Fahrenheit."
+      ],
+      "strongSentence": "The question about the warmest December temperature is a statistical question because we expect variability in the data: temperatures change from day to day and year to year. The question about when water freezes is not: it is a known fact, 32 degrees Fahrenheit at sea level. We would collect ten years of December records and find the highest.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 59,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "2.1": {
+      "stamp": "A dot plot shows each data value as a dot above a number line. We can read the longest, the shortest and the most common value from it.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. There may or may not be one most common pencil length, depending on the distribution of the data."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "The question about ___ is ___ statistical question because we expect ___ in the data.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Find the longest and shortest dots, then subtract.",
+        "Count up the axis from the shortest length to the longest, in quarters (IM).",
+        "Find the most common length: the tallest stack of dots, or a tie."
+      ],
+      "pairs": [
+        {
+          "error": "Struggling to subtract the shortest length from the longest (IM).",
+          "bpq": "Could you count up the axis from the shortest pencil?"
+        },
+        {
+          "error": "Saying there is no answer when two lengths tie for most common.",
+          "bpq": "Which lengths have the most dots? Can two lengths tie?"
+        }
+      ],
+      "reads": {
+        "r1": "We measure our pencils and put a dot for each one on a class dot plot.",
+        "r2": "Lengths to the nearest quarter inch. Three questions: longest minus shortest, the most common length, and most common minus shortest.",
+        "r3": "Subtract, or count up the axis from the shorter length. Look for the tallest stack of dots."
+      },
+      "monitor": {
+        "directionsCfs": "Measure to the nearest quarter inch, put your dot on the class dot plot, then answer the three questions (IM).",
+        "grouping": "Pairs: measure and plot on the class dot plot, 1 minute of quiet work, partners share, then the whole class (IM).",
+        "strategies": "Who subtracts, and who counts up the axis from the shortest (IM). Who notices a tie for the most common length."
+      },
+      "synthesis": {
+        "prompts": [
+          "What is the difference between the longest and shortest pencils? How did you find it?",
+          "Did anyone find the difference in a different way?",
+          "What is the most common length? Is there only one?",
+          "Who can restate that reasoning in a different way?"
+        ],
+        "stamps": [
+          "The axis of a dot plot lets us count up from one value to another (IM).",
+          "There may or may not be one most common value (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Could you count up the axis from the shortest pencil?” If they stall: “How many quarter inches is it from the shortest dot to the next whole inch?” Let the student count on.",
+        "Ask: “Which lengths have the most dots? Can two lengths tie?” Let the student give both lengths if they tie."
+      ]
+    },
+    "2.2": {
+      "stamp": "Some questions get answers that differ from person to person. Others get the same answer from everyone, like data sets B and D. Data in which not every value is the same have variability.",
+      "exemplar": {
+        "imResponse": [
+          "1.",
+          "Question 1: C, because the numbers in the other data sets are unlikely or impossible (they are too large or too small, are greater than 10, or all the same). When we flip a coin the chance of getting a head is one-half, and the numbers in the data are around 5, which is half of 10.",
+          "Question 2: E, because the numbers make sense for the number of books read in a year. It is unlikely that they all read the same number of books or that some read 0 books.",
+          "Question 3: D, because all students being interviewed were sixth-grade students.",
+          "Question 4: A, because 0–3 make sense for the number of pets people might have.",
+          "Question 5: B, because the number of inches in a foot is always 12, regardless of who answers the question.",
+          "2. Answers vary. Sample response: Everyone surveyed gave the same answer for these 2 questions."
+        ],
+        "strongSentence": "Question 1 matches data set C. To answer it, we would collect ten students’ counts of heads, and we expect the values to vary but stay at 10 or less. Books match E and pets match A. Grade and inches in a foot match D and B: no variability.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 49,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Rule out data sets with impossible values: no one gets 11 heads in 10 flips (IM).",
+        "Match by what makes sense: 0 to 3 pets, a range of books read in a year (IM).",
+        "Notice two data sets where every value is the same: all 6s and all 12s (IM).",
+        "Use what is likely: about 5 heads in 10 flips (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Matching coin flips to data set E, which has 11 and 16 (IM).",
+          "bpq": "Could anyone get 11 heads in 10 flips?"
+        },
+        {
+          "error": "Saying questions 3 and 5 are easy, not that every answer is the same.",
+          "bpq": "Look at data sets B and D. What do you notice?"
+        }
+      ],
+      "reads": {
+        "r1": "Ten sixth graders answered five survey questions. We match each question to the data set its answers could be.",
+        "r2": "Five data sets of ten values each. Five questions: coin flips, books, grade, dogs and cats, inches in a foot.",
+        "r3": "Look for values that are impossible or unlikely for a question, and for data sets where every value is the same."
+      },
+      "monitor": {
+        "directionsCfs": "For each match, say why the data fit: “To answer it, we would collect ___, and we expect the values to ___.”",
+        "grouping": "Pairs: 5 minutes of quiet work and 1–2 minutes to share with a partner, then the whole class (IM).",
+        "strategies": "Who rules out a data set by an impossible value, like 11 heads (IM). Who notices B and D have all the same value. Note different reasonable explanations for one match (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which data set did you match to the coin flips? Why not E?",
+          "Did anyone make the same match for a different reason?",
+          "How are the questions about grade and inches in a foot different from the others?",
+          "What do you notice about all the values in data sets B and D?"
+        ],
+        "stamps": [
+          "We use the term variability to describe data sets in which not every data value is the same (IM).",
+          "Data sets B and D show no variability (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Could anyone get 11 heads in 10 flips?” If they stall: “What is the most heads anyone could get in 10 flips?” Let the student choose a data set again.",
+        "Ask: “Look at data sets B and D. What do you notice?” If they stall: “How many different values are in data set D?” Let the student say every answer is the same."
+      ]
+    },
+    "2.3": {
+      "stamp": "A statistical question is one we answer using data that we expect to have variability. A question about one person, or something everyone shares, is not statistical.",
+      "exemplar": {
+        "imResponse": [
+          "1. No answer required. Sample explanations:",
+          "The statistical questions are all about a group (a group of cars, or a group of students). Their answers would require some work to figure out (counting, comparing, calculating, etc.)",
+          "The non-statistical questions are all about an individual. Their answers seem to be pretty straightforward and can be easily found.",
+          "To answer statistical questions some research and data collection would be needed (e.g., counting the number of cars of each color; asking each student in the school if they have a cell phone or if they prefer fiction or nonfiction). To answer the non-statistical questions one could simply ask the principal, Elena, or Diego the relevant question.",
+          "A statistical question requires gathering and studying data to answer.",
+          "2. a. Cups of water: Yes. Yes.",
+          "b. Where math teacher lives: No. No.",
+          "c. Preparation time: Yes. Yes.",
+          "d. Recess time: No. No.",
+          "e. What month it is: No. No."
+        ],
+        "strongSentence": "The question about cups of water is a statistical question because we expect variability in the data: classmates drink different amounts. The question about recess is not a statistical question because we expect no variability in the data: every sixth grader has the same recess.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 45,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Compare the lists: statistical questions are about a group, the others about one person (IM).",
+        "Say how you’d answer: count cars, ask every student, or just ask one person (IM).",
+        "Ask whether the data would vary: cups of water yes, recess no (IM).",
+        "Test hard cases by the data needed: measure everyone to find the tallest (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Calling a question statistical because answering it needs counting, like minutes of recess (IM).",
+          "bpq": "If you asked every sixth grader, would their answers differ?"
+        },
+        {
+          "error": "Defining a statistical question as one with different answers, with no data or variability.",
+          "bpq": "What data would you collect? Do you expect variability?"
+        },
+        {
+          "error": "Calling the tallest person in the class not statistical because you can just look (IM).",
+          "bpq": "What if two classmates look the same height?"
+        }
+      ],
+      "reads": {
+        "r1": "Cars, cell phones and kinds of books, at a school. Some ask about the school, some about one person.",
+        "r2": "The colors of all the cars, or of one car. Whether every student has a cell phone, or one student does.",
+        "r3": "Count the cars in the lot, or ask every student. For the others, just ask the principal, Elena or Diego."
+      },
+      "monitor": {
+        "directionsCfs": "For each question, say the data you’d collect and whether it varies: “The question about ___ is ___ statistical question because we expect ___ in the data.”",
+        "grouping": "Groups of 3–4: Three Reads on the two lists, 1–2 minutes of quiet study, 4–5 minutes of group talk, a class pause, then the five questions (IM).",
+        "strategies": "Who tells the two kinds apart by the data needed to answer them (IM). Who says statistical means counting. Who says “different answers” but not data or variability."
+      },
+      "synthesis": {
+        "prompts": [
+          "What language might you add or change to make this statement more accurate?",
+          "Why is the question about recess not statistical, even though we count minutes?",
+          "Is “Who is the tallest person in the class?” a statistical question?",
+          "Is “How long is the longest river in the United States?” a statistical question? Was it ever?"
+        ],
+        "stamps": [
+          "A question is statistical if we need data to answer it, and the data are expected to have variability (IM).",
+          "To tell statistical questions from non-statistical ones, look at the context and what it takes to answer them (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “If you asked every sixth grader, would their answers differ?” If they stall: “Does every sixth grader at our school have the same recess?” Let the student decide Yes or No.",
+        "Ask: “What data would you collect? Do you expect variability?” If they stall: “Who would you ask to find the most common car color?” Let the student say the data and whether it varies.",
+        "Ask: “What if two classmates look the same height?” Then: “How would you find out?” Let the student say we would measure everyone."
+      ]
+    },
+    "2.4": {
+      "stamp": "A survey question collects data; a statistical question is what the data answer. A question with one answer can still be statistical if finding it takes data that vary.",
+      "exemplar": {
+        "imResponse": [
+          "Statistical questions: A, C, D, E, F, I, J, K",
+          "Not statistical questions: B, G, H, L"
+        ],
+        "strongSentence": "The question about a typical number of students per class is a statistical question because we expect variability in the data: classes have different sizes. The question about who lives farthest from school is a statistical question too, because we expect variability in how far each student lives.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 48,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Ask whether the question could be answered by collecting data, and whether the data would vary (IM).",
+        "Take turns: one partner sorts a card and explains, the other agrees or says why not (IM).",
+        "Ask what you would collect to find the one answer: how far each student lives (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Calling a question not statistical because it has one answer, like a typical class size (IM).",
+          "bpq": "What would you need to collect to find that one answer?"
+        },
+        {
+          "error": "Mixing up a survey question, like “How old are you?”, with a statistical question (IM).",
+          "bpq": "Is this the question you ask people, or the question the data answer?"
+        }
+      ],
+      "reads": {
+        "r1": "We sort question cards into three piles: statistical, not statistical, and unsure.",
+        "r2": "Twelve cards, A to L. We compare piles with another pair until no cards are left unsure, then record the letters.",
+        "r3": "Ask whether the question could be answered by collecting data, and whether that data would vary."
+      },
+      "monitor": {
+        "directionsCfs": "Take turns: pick a card and say “___ is a statistical question because . . .” or “___ is not a statistical question because . . .” (IM).",
+        "grouping": "Pairs sort the cards for 4–5 minutes, then 3–4 minutes with another pair, then the whole class (IM).",
+        "strategies": "Who asks what data a question needs (IM). Who counts possible answers instead. Note the cards pairs find hard to sort (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Do you all agree with the list of the statistical questions?",
+          "If not, which ones are harder to tell apart? Why?",
+          "Now that you have seen more examples, what new insights do you have?",
+          "Can a question stop being statistical once its answer is known?"
+        ],
+        "stamps": [
+          "A question that was once statistical, like the tallest mountain, may not be once its answer is a known fact (IM).",
+          "A survey question is what we use to collect data; a statistical question is what we try to answer with it (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “What would you need to collect to find that one answer?” If they stall: “Do all the classes in our school have the same number of students?” Let the student move the card.",
+        "Ask: “Is this the question you ask people, or the question the data answer?” Let the student name the data and the question it answers."
+      ]
+    }
+  }
+}

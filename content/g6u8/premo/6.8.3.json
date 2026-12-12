@@ -1,0 +1,449 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 3.3 (Been There, Done That!), not 3.2. In 3.2 the class makes one dot plot together; in 3.3 each student builds frequency tables and two dot plots on their own, and IM names frequency and distribution. Its last question, why a dot plot fits Priya’s data, is IM’s goal 3 and the cool-down’s first question.",
+  "The crux-language rule also points to 3.3. IM’s support for 3.3 is MLR2 Collect and Display in the synthesis, which the planning view’s synthesis needs. 3.2’s support is MLR8 Discussion Supports, which cannot run the synthesis.",
+  "Purposes: 3.2 is read as new-representation (choosing a dot plot for messy data), 3.3 as formalize-definition (the term frequency), 3.4 as mastery (IM: neither task is new). 3.3’s narrative also says drawing dot plots is not new; the new idea is frequency and distribution.",
+  "Testable object: the two dot plots, built from the frequency tables. The descriptions in question 4 and the justification in question 5 are read off them, and the synthesis compares them with bar graphs.",
+  "Goal: IM gives three learning goals. The cool-down tests goal 3 (would a dot plot fit Noah’s home states?) and goal 2 (read a dot plot of ages in months). The plan’s CLO is built on goal 3, which carries the language demand: justify, in writing.",
+  "IM’s own moments: the repeated estimate stacked above, not beside (m2, from IM’s launch), dots of different sizes or leaning columns (m4), losing count of the sports (m10). The Collect and Display moments (m6, m7) rest on IM’s support text. Premo’s: m1, m3, m5, m8, m9, m11.",
+  "IM’s 3.3 synthesis compares bar graphs and dot plots before students draw a bar graph in 3.4, which is optional. Students know bar graphs from grade 3 (3.MD.B.3); the readiness check’s bar graph item tests it.",
+  "Math checked: men’s team frequencies 10, 1, 0, 1, 0 for 0 to 4 prior competitions; women’s 3, 4, 2, 3, 0; 12 players each. Only 2 of 12 men are returning; 9 of 12 women are, three-quarters. Combined: 13, 5, 2, 4 of 24. Kiran’s 30 responses: track and field 7, swimming 5, gymnastics 5, volleyball 4, diving 3, basketball, rowing and soccer 2 each. Cool-down dot plot read by position: 16 dots from 18 to 32 months, 8 of them above 25 to 32.",
+  "IM’s web alt text for 3.3’s blank dot plots says “number of prior Olympics” and titles both “2016 Men's Team USA Basketball Players,” the women’s included. The print says “number of prior competitions.” Premo’s cards follow the print.",
+  "IM’s 3.4 misconception says students “might loose track of their counting” (lose). Quoted as IM wrote it.",
+  "3.2’s answers depend on the class’s own estimates. IM’s sample is “a lot of guesses near 60”; the real count, 82, comes in IM’s synthesis."
+ ],
+ "crux": "3.3",
+ "cruxWhy": "3.3 is where each student turns a list into frequency tables and two dot plots, and IM names frequency and distribution. Its last question and synthesis ask when a dot plot fits, which the cool-down tests. IM’s language support for 3.3 is Collect and Display, in the synthesis.",
+ "object": {
+  "name": "the two dot plots",
+  "what": "Each student’s dot plots of prior competitions for the men’s and women’s teams, built from their frequency tables. One dot per player, stacked above 0 to 4. Question 4’s descriptions and question 5’s reason are read off them."
+ },
+ "goal": "Students make dot plots from frequency tables and read what they show. They justify in writing whether a dot plot fits a data set: numerical data, yes; categorical data need a bar graph.",
+ "rigorCheck": "Does every student still draw both dot plots from their own frequency tables, and say why a dot plot fits Priya’s data?",
+ "watchFor": {
+  "3.1": "“How many caps does Clare have?” called a statistical question.",
+  "3.2": "A repeated estimate stuck beside the first dot, not above it.",
+  "3.3": "A dot plot with one dot for each value that occurs, not one per player.",
+  "3.4": "“Yes, a dot plot works. Put the sports along the line.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "3.1",
+   "kind": "student-thinking",
+   "see": "A student shares: “How many caps does Clare have?” and says it is statistical.",
+   "means": "They asked about the collection, which is the task. The question has one answer, Clare’s count, so the data don’t vary.",
+   "say": "How many different answers could that question get?",
+   "dont": "Tell them it isn’t statistical.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m2",
+   "activityId": "3.2",
+   "kind": "student-thinking",
+   "see": "A student’s estimate already has a dot on the number line. They press their dot sticker just to the right of it.",
+   "means": "Side by side, the second dot sits over a bigger number. On a dot plot, the same estimate stacks straight up.",
+   "say": "Same estimate as that dot? Then where does yours go?",
+   "dont": "Move the sticker for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If more than one person made the same estimate, the second person should put theirs higher up on the board in the same horizontal position.",
+   "rehearse": true,
+   "criteria": [
+    "Pointed to the number the dot now sits above",
+    "Let the student decide to stack it",
+    "Didn’t move the sticker for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "3.2",
+   "kind": "student-thinking",
+   "see": "For the last question, a student writes: “There are 60 caps in the jar.”",
+   "means": "They answered how many caps are in the jar, which has one answer. The statistical question asks for the class’s common estimate.",
+   "say": "Is that the jar’s count, or what our class guessed?",
+   "dont": "Rewrite the answer for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked whose numbers the dot plot shows",
+    "Sent the student back to the statistical question",
+    "Didn’t rewrite the answer for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "3.3",
+   "kind": "im-misconception",
+   "see": "On a student’s men’s plot, the ten dots above 0 are different sizes and lean right. The top ones sit nearer to 1.",
+   "means": "A leaning column reads as other values. Same-size dots, stacked straight up, keep each dot above its number.",
+   "say": "Which number is your top dot above?",
+   "dont": "Redraw the column for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "When drawing dot plots, some students might use dots of different sizes or neglect to stack the dots in a straight column."
+  },
+  {
+   "id": "m5",
+   "activityId": "3.3",
+   "kind": "student-thinking",
+   "see": "A student’s men’s dot plot has three dots: one above 0, one above 1 and one above 3.",
+   "means": "They marked which values occur. A dot plot shows every player, so the frequency is how many dots stack above a value.",
+   "say": "How many players had 0 prior competitions? Where are they?",
+   "dont": "Add the missing dots yourself.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to their frequency table",
+    "Asked where every player is on the plot",
+    "Didn’t add the dots for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "3.3",
+   "kind": "run-routine",
+   "routine": "MLR2: Collect and Display",
+   "see": "Groups have shared what their dot plots show. You turn to bar graphs and dot plots, with a blank two-column organizer up.",
+   "means": "Collect and Display (MLR 2) writes students’ own words where all can see them. IM says to collect them in a graphic organizer for later.",
+   "say": "How are bar graphs and dot plots alike? I’m writing your words.",
+   "runSheet": [
+    {
+     "step": "Head two columns “dot plot” and “bar graph.” Leave the rows for alike and different blank."
+    },
+    {
+     "step": "Ask how bar graphs and dot plots are alike, then how they differ. Scribe students’ words as said."
+    },
+    {
+     "step": "Ask if a dot plot could show the first letters of the players’ last names. Scribe the reasons."
+    },
+    {
+     "step": "Write “numerical data” and “categorical data” beside the words that fit them. Keep the organizer up."
+    }
+   ],
+   "dont": "Fill the organizer with IM’s answers before students speak.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "During the discussion about similarities and differences between bar graphs and dot plots, collect students’ responses in a graphic organizer and display it for students to reference later.",
+   "rehearse": true,
+   "criteria": [
+    "Asked before writing anything in the organizer",
+    "Scribed students’ words as said, alike and different",
+    "Added the kinds of data beside their words, not instead"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "3.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "Two students say both graphs have stacks. The “different” row is still empty, and you are about to move on.",
+   "means": "Collect and Display has slipped. The organizer shows only what is alike, so nothing on it says when a dot plot fits.",
+   "say": "Look under the line. What’s written under each one?",
+   "dont": "Write the difference in the organizer yourself to move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "This will help students recognize language related to dot plots, assisting them with making decisions about appropriate use for different data contexts.",
+   "rehearse": true,
+   "criteria": [
+    "Turned students to the horizontal line of each graph",
+    "Scribed their words in the different row",
+    "Didn’t fill the row to move things along"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "3.3",
+   "kind": "language",
+   "routine": "MLR2: Collect and Display",
+   "see": "For the last question, a student writes: “A dot plot is good because you can see it.”",
+   "means": "They know a dot plot shows data clearly. The reason it fits is the data: numbers, each with a place on a number line.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to one value. Is it a number or a word?",
+     "move": "They point to a number in Priya’s list, then to the same number under the plot, and finish the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They put a finger on a dot, then slide it down to its number on the line."
+    },
+    "developing": {
+     "say": "What kind of data did Priya collect? So why a number line?",
+     "move": "With the supports for their level, they tell a partner why each value has a place on the line. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point to a value in Priya’s list, then to its dot on the plot."
+    },
+    "expanding": {
+     "say": "Would a dot plot work for their last names? Why not?",
+     "move": "They justify the dot plot with the kind of data, then say why first letters would need a bar graph. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point along the number line, then sketch one bar for a letter."
+    }
+   },
+   "dont": "Give them the reason to copy down.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level about the kind of data, not how the plot looks",
+    "Matched the way in to the student’s level",
+    "Didn’t give them the reason to copy"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "3.3",
+   "kind": "student-thinking",
+   "see": "A student says: “Most women had 4 competitions. The tallest stack has 4 dots.”",
+   "means": "They read the height of the stack as the value. The four dots sit above 1: four players had one prior competition.",
+   "say": "What number is under that stack?",
+   "dont": "Tell them the answer is 1.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m10",
+   "activityId": "3.4",
+   "kind": "im-misconception",
+   "see": "A student’s frequencies add to 28. Two track and field answers were never counted.",
+   "means": "With 30 answers in no order, it is easy to skip one. Checking off each answer keeps the count honest.",
+   "say": "How can you check you counted every response?",
+   "dont": "Count the list for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "When determining the frequencies of different sports students might loose track of their counting."
+  },
+  {
+   "id": "m11",
+   "activityId": "3.4",
+   "kind": "student-thinking",
+   "see": "On the last question, a student writes: “Yes. Put each sport on the line and stack the dots.”",
+   "means": "They see that both displays stack. But a number line orders numbers; sports have no place on it, so their order would mean nothing.",
+   "say": "What number would go under swimming?",
+   "dont": "Tell them dot plots are only for numbers.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "3.1",
+   "type": "build",
+   "says": "“What is the most common bottle-cap color in the collection?”",
+   "why": "They ask about many caps, whose colors vary.",
+   "shows": "They can write a question that expects variable data.",
+   "from": "im",
+   "evidence": "What is the most common bottle-cap color in the collection?"
+  },
+  {
+   "activityId": "3.1",
+   "type": "almost",
+   "says": "“How many caps does Clare have?”",
+   "why": "They ask about the collection, but the question has one answer.",
+   "shows": "They can ask about data. Next: a question whose answers vary.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.2",
+   "type": "build",
+   "says": "“The dots are mostly grouped around a certain number.”",
+   "why": "They read where the estimates cluster.",
+   "shows": "They see the shape of the data, which a list of sticky notes hid.",
+   "from": "im",
+   "evidence": "The dots are mostly grouped around a certain number."
+  },
+  {
+   "activityId": "3.2",
+   "type": "almost",
+   "says": "“There are 60 caps in the jar.”",
+   "why": "They answer the first question, the jar’s count, not the class’s estimate.",
+   "shows": "They can read the plot. Next: whose data it shows.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.2",
+   "type": "stretch",
+   "says": "“Where does the real answer fit on the dot plot?”",
+   "why": "They want to place the true count among the guesses.",
+   "shows": "They treat the plot as a number line, where any value has a place.",
+   "from": "im",
+   "evidence": "Where does the real answer fit on the dot plot?"
+  },
+  {
+   "activityId": "3.3",
+   "type": "error",
+   "says": "Dots of different sizes, in a column that leans toward 1.",
+   "why": "They drew the right number of dots without lining them up.",
+   "shows": "They counted every player. Straight stacks keep each dot above its value.",
+   "from": "im",
+   "evidence": "some students might use dots of different sizes or neglect to stack the dots in a straight column"
+  },
+  {
+   "activityId": "3.3",
+   "type": "error",
+   "says": "Three dots on the men’s plot: one above 0, one above 1, one above 3.",
+   "why": "They marked which values occur, not how often.",
+   "shows": "They know which values are in the data. The frequency is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.3",
+   "type": "build",
+   "says": "“Only 2 of the 12 are returning athletes.”",
+   "why": "They read the stacks away from 0 and count them.",
+   "shows": "They can use the plot to describe the team.",
+   "from": "im",
+   "evidence": "Only 2 of the 12 are returning athletes."
+  },
+  {
+   "activityId": "3.3",
+   "type": "almost",
+   "says": "“Most women had 4 competitions. The tallest stack has 4.”",
+   "why": "They read the height of the stack as the value.",
+   "shows": "They find the tallest stack. Next: the number under it.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.3",
+   "type": "language",
+   "says": "“A dot plot is good because you can see it.”",
+   "why": "The reason is ahead of the words for the kind of data.",
+   "shows": "They know a dot plot shows data clearly. “Numerical data” and “number line” come next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.3",
+   "type": "build",
+   "says": "“Priya's data are numerical, so they can be organized along a number line.”",
+   "why": "They justify the display by the kind of data.",
+   "shows": "The reason IM’s goal 3 and the cool-down ask for.",
+   "from": "im",
+   "evidence": "Priya's data are numerical, so they can be organized along a number line with a dot plot."
+  },
+  {
+   "activityId": "3.3",
+   "type": "stretch",
+   "says": "“About half of the basketball players did not play in a previous competition.”",
+   "why": "They combine both teams into one plot and describe it.",
+   "shows": "They describe a whole distribution, not one stack.",
+   "from": "im",
+   "evidence": "About half of the basketball players did not play in a previous competition."
+  },
+  {
+   "activityId": "3.4",
+   "type": "error",
+   "says": "Frequencies that add to 28, not 30.",
+   "why": "They lost track while counting a long, unordered list.",
+   "shows": "They can sort answers by category. Checking off each one comes next.",
+   "from": "im",
+   "evidence": "students might loose track of their counting"
+  },
+  {
+   "activityId": "3.4",
+   "type": "almost",
+   "says": "“Yes. Put each sport on the line and stack the dots.”",
+   "why": "They see that bars and stacks both show frequency.",
+   "shows": "They link the two displays. Next: what a number line needs.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.4",
+   "type": "stretch",
+   "says": "“A dot plot is built on a number line and is to be used with numerical data.”",
+   "why": "They justify the choice of display by the kind of data.",
+   "shows": "The reason, said for categorical data.",
+   "from": "im",
+   "evidence": "A dot plot is built on a number line and is to be used with numerical data."
+  }
+ ],
+ "predict": {
+  "context": "Students organize two teams’ prior competitions into frequency tables and draw a dot plot for each team. Then they say what the plots show, and why a dot plot fits.",
+  "question": "What will students’ two dot plots look like above each value?",
+  "countQuestion": "How many students will stack one dot per player, with ten above 0 on the men’s plot?",
+  "countUnit": "students will draw one dot per player.",
+  "tell": "If few do, the plots show which values occur, not how often. Ask how many players had 0: the third moment you’ll rehearse.",
+  "activityIds": [
+   "3.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR2: Collect and Display",
+  "phase": "synthesis",
+  "produceToday": [
+   "dot plot",
+   "numerical data",
+   "categorical data",
+   "bar graph",
+   "frequency",
+   "distribution"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In the synthesis they point to the numbers under a dot plot and the labels under a bar graph. You write their words in the organizer. They can work it out first in any language they share with a partner.",
+    "frame": "A ___ fits ___ because the data are ___.",
+    "does": "They can point to a dot and the number it sits above.",
+    "reaching": "Saying a dot plot fits because the data are numbers.",
+    "stretch": "A dot plot fits ___ because the data are numbers, so the frequency is the number of ___."
+   },
+   "developing": {
+    "entry": "They tell a partner why a dot plot fits Priya’s data, then one way bar graphs differ. You scribe it in the organizer. They can work it out first in any language they share with a partner.",
+    "frame": "A dot plot is appropriate for ___ because the data are ___, so ___.",
+    "does": "They can say in short phrases what a dot plot shows.",
+    "reaching": "Saying why a dot plot fits numerical data but not categorical data.",
+    "stretch": "A dot plot fits ___ because the data are numerical data, whereas a bar graph fits ___ because ___."
+   },
+   "expanding": {
+    "entry": "In the synthesis they say how the two horizontal lines differ, then justify which display fits first letters of last names. They can work it out first in any language they share with a partner.",
+    "frame": "A ___ is appropriate for ___ because the data are ___, so ___, not ___.",
+    "does": "They can explain what the stacks on a dot plot show.",
+    "reaching": "Justifying the display with numerical data, categorical data and the number line.",
+    "stretch": "A dot plot would not work for ___, because they are categorical data, so their order means nothing."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "3.4",
+   "note": "Optional. Teach it only if your class struggled with the bar graph item on the readiness check (IM). Cut it first."
+  },
+  {
+   "activityId": "3.1",
+   "note": "Take two or three questions and one that isn’t statistical, then move to the jar."
+  },
+  {
+   "activityId": "3.2",
+   "note": "IM gives 15 minutes. If the stickers run long, answer the last question together from the plot. Keep the reveal of 82."
+  },
+  {
+   "activityId": "3.3",
+   "note": "Never cut drawing both dot plots or the last question. The cool-down asks students to read a dot plot and judge when one fits."
+  }
+ ],
+ "neverCut": [
+  "One dot per player, stacked above its value",
+  "Both teams’ dot plots, drawn by students",
+  "Why a dot plot fits Priya’s data",
+  "The organizer: bar graphs against dot plots"
+ ],
+ "inClass": {
+  "launch": "Explain that the term frequency associated with a particular item represents the number of times an item occurs in the data set.",
+  "launchFrom": "im",
+  "momentIds": [
+   "m5",
+   "m8",
+   "m7"
+  ],
+  "sequence": [
+   "A student who described the men’s team from the plot",
+   "A student who described the women’s team",
+   "A student who said why a dot plot fits Priya’s data"
+  ]
+ },
+ "beforeClass": [
+  "One sticky note and one dot sticker for each student (IM).",
+  "Display IM’s photo of the jar and the three questions about it. The real count is 82 (IM).",
+  "Wall or board space for a number line, long enough for every dot sticker.",
+  "Straightedges for drawing dot plots, and graph paper for students who need it (IM).",
+  "For Collect and Display: a blank two-column organizer, “dot plot” and “bar graph,” with rows for alike and different."
+ ]
+}

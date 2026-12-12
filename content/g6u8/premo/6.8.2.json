@@ -1,0 +1,417 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 2.3 (What Makes a Statistical Question?), not 2.2. 2.2 names variability; 2.3 uses it to define a statistical question, and the cool-down (Questions about Temperature) asks exactly that. Both read as new-concept, so the purpose rule allows either.",
+  "IM’s English-learner support for 2.3 is MLR3 Clarify, Critique, Correct, in the synthesis, with IM’s flawed definition (“more than one answer is possible”). The run-routine (m6) and breakdown (m7) follow it. 2.2’s support is MLR5 at the launch; it could also have carried the crux, but the cool-down tests 2.3.",
+  "Testable object: the rough definition. IM’s launch has groups “generate a rough definition of statistical questions” before the class pause; the five questions and IM’s flawed definition then test it.",
+  "Goal: IM gives two learning goals. The cool-down tests goal 1, justifying orally whether a question is statistical from expected variability. The plan’s CLO is built on goal 1. Goal 2 (matching survey questions to data sets) is 2.2.",
+  "IM’s own moments: the subtraction in the warm-up (m1), coin flips matched to data set E (m2), counting read as statistical (m5), the tallest person (m8, from IM’s synthesis), and one answer read as not statistical (m9). Premo’s: questions 3 and 5 called “easy” (m3) and the language moment (m4). The MLR3 moments (m6, m7) rest on IM’s support and the routine’s definition.",
+  "m7’s test case, “Does Elena have a cell phone?”, is IM’s own non-example. It has two possible answers, yes or no, yet IM calls it non-statistical, so it breaks the flawed definition.",
+  "Math checked: data set A has values 0 to 3 (four 0s, four 1s, one 2, one 3); B is ten 12s; C runs 3 to 8, centered near 5 or 6; D is ten 6s; E runs 2 to 16, with 11 and 16. Only C fits 10 coin flips: A is too low to be likely, E has values over 10. Matches: 1 C, 2 E, 3 D, 4 A, 5 B, as IM says.",
+  "2.4’s twelve question cards are on IM’s blackline master, which is not in the sources. IM’s answer gives only letters (statistical A, C, D, E, F, I, J, K; not B, G, H, L). Premo names only cards IM’s text quotes: the typical number of students per class.",
+  "The 2.3 questions are not lettered in IM’s web text; the Teacher Guide letters them a–e. Premo’s cards say what each question asks.",
+  "IM’s 2.3 answer calls recess “No. No.” That assumes one school with one recess schedule for all sixth graders. A class may argue it; Premo follows IM.",
+  "2.1’s answers depend on the class’s own pencils, so no card names a length."
+ ],
+ "crux": "2.3",
+ "cruxWhy": "2.3 is where students define a statistical question: they compare examples and non-examples, then test the idea on five questions. The cool-down asks the same thing about two temperature questions. 2.2 builds the word variability that the definition needs. IM’s language support for 2.3 is Clarify, Critique, Correct, in the synthesis.",
+ "object": {
+  "name": "the rough definition",
+  "what": "Each group’s first definition of a statistical question, written after studying the three examples and three non-examples, and recorded in the two-column table. The five questions and IM’s flawed definition then test it."
+ },
+ "goal": "Students say whether a question is a statistical question and justify it: we need data to answer it, and we expect variability in the data.",
+ "rigorCheck": "Does every group still write its own rough definition and test it on the five questions before the class fixes IM’s?",
+ "watchFor": {
+  "2.1": "Stuck subtracting the shortest pencil length from the longest, in quarter inches.",
+  "2.2": "Coin flips matched to data set E, which has 11 and 16.",
+  "2.3": "“Recess is statistical. You have to count the minutes.”",
+  "2.4": "“A typical class size has only one answer, so it’s not statistical.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "2.1",
+   "kind": "im-misconception",
+   "see": "A student has found the longest and shortest pencils on the dot plot. They stare at the two mixed numbers and write nothing.",
+   "means": "They know the difference is longest minus shortest. Subtracting quarters in mixed numbers is the hard part, and the axis can do it for them.",
+   "say": "Could you count up the axis from the shortest pencil?",
+   "dont": "Do the subtraction with them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may struggle with subtracting the shortest pencil length from the longest. Ask if they could use the horizontal axis to find the difference (e.g., by adding up from the shorter length to the longer one)."
+  },
+  {
+   "id": "m2",
+   "activityId": "2.2",
+   "kind": "im-misconception",
+   "see": "A student writes: “Question 1: E. Those look like numbers of heads.”",
+   "means": "They matched by how the numbers look. Data set E has 11 and 16, and nobody gets more than 10 heads in 10 flips.",
+   "say": "Could anyone get 11 heads in 10 flips?",
+   "dont": "Tell them the answer is data set C.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "they may not notice that a data set with “11” as a data value cannot be a response to the first question about flipping a coin 10 times.",
+   "rehearse": true,
+   "criteria": [
+    "Pointed the student to one value in data set E",
+    "Asked whether that value is possible for the question",
+    "Didn’t give them the matching data set"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "2.2",
+   "kind": "student-thinking",
+   "see": "On the last question, a student writes: “Questions 3 and 5 are easy. Everybody knows the answer.”",
+   "means": "They sense the answer doesn’t depend on who is asked. The data show it: every value in B and D is the same.",
+   "say": "Look at data sets B and D. What do you notice?",
+   "dont": "Say “no variability” for them before the class discussion.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the values in B and D",
+    "Asked what the ten answers have in common",
+    "Didn’t name variability before the discussion"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "2.3",
+   "kind": "language",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "In the group talk, a student says: “Statistical is when people say different stuff. Not statistical is one answer.”",
+   "means": "The idea is close: answers that vary. It is IM’s flawed definition, though. They need “data” and “variability” to say what they mean.",
+   "byBand": {
+    "emerging": {
+     "say": "Who would you ask? Same answers, or different?",
+     "move": "They point to a question, then to the people they would ask, and say “same” or “different.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "For each question, they spread their hands for answers that vary, or hold up one finger for one answer."
+    },
+    "developing": {
+     "say": "What data would you collect? Do you expect variability?",
+     "move": "With the supports for their level, they tell a partner the data they would collect for one question, and whether it would vary. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They sketch a few dots for one question: all at one value, or spread out."
+    },
+    "expanding": {
+     "say": "Say it with “data” and “variability.” What would you collect?",
+     "move": "They restate their rough definition with data and variability, then test it on the question about the principal’s car. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write a short made-up data set for one example and one non-example, and point to the one that varies."
+    }
+   },
+   "dont": "Give them IM’s definition before groups share.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what data they would collect",
+    "Matched the way in to the student’s level",
+    "Didn’t give the definition before groups shared"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "2.3",
+   "kind": "im-misconception",
+   "see": "On the recess question, a student writes “Yes. Yes.” and says: “You have to count the minutes, so it’s statistical.”",
+   "means": "They link statistical to counting. The starting point is whether the data would vary, and every sixth grader here has the same recess.",
+   "say": "If you asked every sixth grader, would their answers differ?",
+   "dont": "Tell them recess is not statistical.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students might think that if the response to a question requires counting or some kind of analysis then the question is statistical.",
+   "rehearse": true,
+   "criteria": [
+    "Asked about the answers from many students, not the counting",
+    "Let the student decide whether the data would vary",
+    "Didn’t give the Yes or No for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "2.3",
+   "kind": "run-routine",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "Groups have answered the five questions, and you have polled the class. IM’s flawed definition is on chart paper, still covered.",
+   "means": "Clarify, Critique, Correct (MLR 3) gives students someone else’s flawed writing to fix. IM’s line says “more than one answer is possible.” Improved responses use “variability” and say what it means.",
+   "say": "What language might you add or change to make this statement more accurate?",
+   "runSheet": [
+    {
+     "step": "After the poll, uncover IM’s flawed definition: “A statistical question is one in which more than one answer is possible…”"
+    },
+    {
+     "step": "Ask what language they might add or change to make it more accurate. Groups talk first."
+    },
+    {
+     "step": "Listen for “data” and “variability,” and for what variability means."
+    },
+    {
+     "step": "Two or three groups read their fix. Write the strongest beside the two-column table."
+    }
+   ],
+   "dont": "Skip the flawed definition and read out the correct one.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "Invite students to offer a correct response by asking “What language might you add or change to make this statement more accurate?”",
+   "rehearse": true,
+   "criteria": [
+    "Showed the flawed definition after the poll",
+    "Had groups fix it before anyone shared",
+    "Listened for data and variability in their fixes"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "2.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "Groups read the flawed definition and nod: “That’s right.” Nobody changes it, and you start rewriting it on the board.",
+   "means": "The line sounds right, so groups accept it. One of IM’s non-examples breaks it: a yes-or-no question has two possible answers.",
+   "say": "Does Elena have a cell phone? How many answers are possible?",
+   "dont": "Correct the definition for the class.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "for students to improve upon the written work by correcting errors and clarifying meaning.",
+   "rehearse": true,
+   "criteria": [
+    "Tested the flawed line on one of IM’s non-examples",
+    "Handed the fixing back to the groups",
+    "Didn’t rewrite the definition for the class"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "2.3",
+   "kind": "student-thinking",
+   "see": "In the synthesis, a student says: “Who is the tallest person isn’t statistical. You can just look.”",
+   "means": "They picture one answer that is easy to see. In many classes heights are close, and finding the tallest means measuring everyone.",
+   "say": "What if two classmates look the same height?",
+   "dont": "Tell them it is statistical because heights vary.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "“Who is the tallest person in the class?” may appear to be non-statistical, either because we might be able to visually tell who is tallest (so data seem unnecessary)"
+  },
+  {
+   "id": "m9",
+   "activityId": "2.4",
+   "kind": "im-misconception",
+   "see": "Sorting the card about a typical number of students per class, a student says: “Not statistical. There’s only one answer.”",
+   "means": "They count possible answers. Finding that one answer means collecting class sizes, and those vary.",
+   "say": "What would you need to collect to find that one answer?",
+   "dont": "Move the card to the statistical pile for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "students may mistakenly think that the number of possible answers to a question is what defines a statistical question."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "2.1",
+   "type": "build",
+   "says": "“There’s a tie. Two lengths have the most dots.”",
+   "why": "They read the tallest stacks on the dot plot.",
+   "shows": "They use the dot plot’s structure to find the most common value.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.1",
+   "type": "error",
+   "says": "Stuck subtracting the shortest length from the longest.",
+   "why": "Mixed numbers in quarters make the subtraction hard.",
+   "shows": "They know the difference is longest minus shortest. Counting up the axis gets them there.",
+   "from": "im",
+   "evidence": "Some students may struggle with subtracting the shortest pencil length from the longest."
+  },
+  {
+   "activityId": "2.2",
+   "type": "error",
+   "says": "“Question 1 is E. Those look like numbers of heads.”",
+   "why": "They match by how the numbers look, not by what is possible.",
+   "shows": "They look for a data set that fits. Next: values that are impossible, like 11 heads in 10 flips.",
+   "from": "im",
+   "evidence": "they may not notice that a data set with “11” as a data value cannot be a response to the first question about flipping a coin 10 times."
+  },
+  {
+   "activityId": "2.2",
+   "type": "build",
+   "says": "“Question 5 is B. There are always 12 inches in a foot.”",
+   "why": "They ask whether the answer depends on who answers.",
+   "shows": "The idea behind no variability, in their own words.",
+   "from": "im",
+   "evidence": "Question 5: B, because the number of inches in a foot is always 12, regardless of who answers the question."
+  },
+  {
+   "activityId": "2.2",
+   "type": "almost",
+   "says": "“Questions 3 and 5 are easy. Everybody knows the answer.”",
+   "why": "They sense the answers don’t depend on who is asked.",
+   "shows": "They see what sets these questions apart. The data come next: all ten values the same.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.2",
+   "type": "stretch",
+   "says": "“The numbers in C are around 5, which is half of 10.”",
+   "why": "They use what is likely, not only what is possible.",
+   "shows": "They reason about where the data cluster before the unit names it.",
+   "from": "im",
+   "evidence": "the numbers in the data are around 5, which is half of 10."
+  },
+  {
+   "activityId": "2.3",
+   "type": "build",
+   "says": "“The statistical questions are all about a group.”",
+   "why": "They compare the two lists of questions.",
+   "shows": "A first rough definition. Variability in the group’s answers is next.",
+   "from": "im",
+   "evidence": "The statistical questions are all about a group (a group of cars, or a group of students)."
+  },
+  {
+   "activityId": "2.3",
+   "type": "error",
+   "says": "“Recess is statistical. You have to count the minutes.”",
+   "why": "They link statistical to counting or working something out.",
+   "shows": "They know statistical questions take work to answer. The test is whether the data vary.",
+   "from": "im",
+   "evidence": "Students might think that if the response to a question requires counting or some kind of analysis then the question is statistical."
+  },
+  {
+   "activityId": "2.3",
+   "type": "language",
+   "says": "“Statistical is when people say different stuff.”",
+   "why": "The idea is ahead of the words for it.",
+   "shows": "They sense answers that vary. “Data” and “variability” are next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.3",
+   "type": "almost",
+   "says": "“A statistical question has more than one possible answer.”",
+   "why": "They count possible answers, not the data needed.",
+   "shows": "They connect statistical to different answers. Variability in the data is the precise idea.",
+   "from": "im",
+   "evidence": "A statistical question is one in which more than one answer is possible and a non-statistical question has only one possible answer."
+  },
+  {
+   "activityId": "2.3",
+   "type": "build",
+   "says": "“You’d have to count the cars of each color, or ask every student.”",
+   "why": "They describe the data needed to answer each question.",
+   "shows": "They connect a question to the data they would collect.",
+   "from": "im",
+   "evidence": "counting the number of cars of each color; asking each student in the school if they have a cell phone or if they prefer fiction or nonfiction"
+  },
+  {
+   "activityId": "2.3",
+   "type": "stretch",
+   "says": "“The tallest person is statistical. You’d have to measure everyone.”",
+   "why": "They think about how the answer would be found, not how it looks.",
+   "shows": "They test a hard case by the data it needs.",
+   "from": "im",
+   "evidence": "because data may need to be collected in order to answer the question by measuring the heights of students."
+  },
+  {
+   "activityId": "2.4",
+   "type": "error",
+   "says": "“A typical class size has one answer, so it’s not statistical.”",
+   "why": "They count possible answers to the question.",
+   "shows": "They look for a single result. Next: the data it takes to find it.",
+   "from": "im",
+   "evidence": "students may mistakenly think that the number of possible answers to a question is what defines a statistical question."
+  },
+  {
+   "activityId": "2.4",
+   "type": "stretch",
+   "says": "“I agree with Han. You’d ask each student how far away they live.”",
+   "why": "They look past the one answer to the data behind it.",
+   "shows": "They can tell the question asked from the data collected.",
+   "from": "im",
+   "evidence": "We would have to ask each student how far away from school they live, and we can expect their responses to have variability."
+  }
+ ],
+ "predict": {
+  "context": "Students study three statistical questions and three that are not, and write a rough definition in groups. Then, for five new questions, they decide whether variability is expected and whether each is statistical.",
+  "question": "What will groups’ rough definitions say makes a question statistical?",
+  "countQuestion": "How many groups will define it by data that vary, not by counting or by “many answers”?",
+  "countUnit": "groups will define it by data that vary.",
+  "tell": "If few do, the question about recess will be called statistical because you count minutes. Ask whether the answers would differ: the fourth moment you’ll rehearse.",
+  "activityIds": [
+   "2.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR3: Clarify, Critique, Correct",
+  "phase": "synthesis",
+  "produceToday": [
+   "statistical question",
+   "variability",
+   "data",
+   "expect",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In the group talk, they point to each example and say “one person” or “a group.” On the five questions, they say “same” or “different.” They can work it out first in any language they share with a partner.",
+    "frame": "The question about ___ is ___ statistical question because the data ___ variability.",
+    "does": "They can say whether a question is about one person or a group.",
+    "reaching": "Saying whether the answers would be the same or different, and calling that variability.",
+    "stretch": "The question about ___ is ___ statistical question because we would ask ___, and their answers would be ___."
+   },
+   "developing": {
+    "entry": "In the group talk, they tell a partner the data they would collect for one example. In the fix, they add “data” or “variability” to IM’s line with their supports. They can work it out first in any language they share with a partner.",
+    "frame": "The question about ___ is ___ statistical question because we expect ___ in the data.",
+    "does": "They can say that statistical questions get different answers.",
+    "reaching": "Saying the data they would collect, and whether variability is expected in it.",
+    "stretch": "The question about ___ is not a statistical question, even though ___, because ___."
+   },
+   "expanding": {
+    "entry": "In the fix, they rewrite IM’s line with data and variability, then test it on one non-example. They can work it out first in any language they share with a partner.",
+    "frame": "The question about ___ is ___ statistical question because to answer it we would collect ___, and we expect ___.",
+    "does": "They can explain that statistical questions need data from many people.",
+    "reaching": "Defining a statistical question by the data and its variability, not by how many answers are possible.",
+    "stretch": "It might seem ___, but it is ___ statistical question, because the data about ___ would ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "2.4",
+   "note": "Optional in IM. Skip it if 2.3 runs long; the cool-down tests 2.3’s idea."
+  },
+  {
+   "activityId": "2.1",
+   "note": "If short, plot the pencils and ask only for the longest minus the shortest."
+  },
+  {
+   "activityId": "2.2",
+   "note": "If short, match the five questions in pairs and keep the talk on questions 3 and 5. Never cut naming variability."
+  }
+ ],
+ "neverCut": [
+  "Naming variability with data sets B and D",
+  "Each group’s rough definition, in their words",
+  "The five questions: variability, then statistical",
+  "Fixing IM’s flawed definition"
+ ],
+ "inClass": {
+  "launch": "Study the two lists. How are the three statistical questions alike?",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m4",
+   "m5",
+   "m7"
+  ],
+  "sequence": [
+   "A group whose rough definition says “about a group”",
+   "A group who said statistical questions need counting",
+   "A group who said the data would vary"
+  ]
+ },
+ "beforeClass": [
+  "Draw a large class dot plot: pencil length (inches), 0 to 8 by quarters. Dot stickers and rulers (IM).",
+  "For 2.3: a two-column table to record what students notice about the two kinds of question (IM).",
+  "For Clarify, Critique, Correct: IM’s flawed definition on chart paper, covered until the synthesis.",
+  "For 2.4: one set of question cards from IM’s blackline master for every 2 students (IM)."
+ ]
+}

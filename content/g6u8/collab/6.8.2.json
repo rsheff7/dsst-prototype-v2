@@ -1,0 +1,203 @@
+{
+ "code": "6.8.2",
+ "status": "draft",
+ "reviewNotes": [
+  "Matched by Claude on 2026-12-12 for review. Each of Prep's 4B misconceptions (v13 pairs, by index) is linked to the Premo moment and pattern that describe the same student thinking. Prep's 4A strategies (v13 strategies, by index) are matched to the build, stretch and almost patterns that describe the same approach.",
+  "2.1 pair 0 (stuck subtracting) = m1 and the error pattern 1; pair 1 (a tie for most common) has no moment or pattern. Strategy 2 (most common, or a tie) = pattern 0.",
+  "2.2 pair 0 (coin flips to E) = m2 and pattern 2; pair 1 (questions 3 and 5 'easy') = m3 and the almost pattern 4. Strategy 2 (every value the same) = pattern 3; strategy 3 (about 5 heads) = the stretch pattern 5.",
+  "2.3 pair 0 (counting means statistical) = m5 and pattern 7; pair 1 (different answers, no data or variability) = the language moment m4, the language pattern 8, and also the almost pattern 9 (IM's flawed definition); pair 2 (tallest person) = m8, no pattern. Strategy 0 (about a group) = pattern 6; strategy 1 (how you'd answer) = pattern 10; strategy 3 (hard cases by the data needed) = the stretch pattern 11. The Clarify, Critique, Correct run sheet (m6) and its breakdown (m7) are under More.",
+  "2.4 pair 0 (one answer means not statistical) = m9 and pattern 12; pair 1 (survey question vs statistical question) has no moment or pattern. Strategy 2 (what you'd collect to find the one answer) = the stretch pattern 13 (Han)."
+ ],
+ "activities": {
+  "2.1": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m1",
+     "pattern": 1,
+     "text": {
+      "pair": "Struggling to subtract the shortest leng",
+      "moment": "A student has found the longest and shor",
+      "pattern": "Stuck subtracting the shortest length fr"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": null,
+     "pattern": null,
+     "text": {
+      "pair": "Saying there is no answer when two lengt"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 2,
+     "pattern": 0,
+     "text": {
+      "strategy": "Find the most common length: the tallest",
+      "pattern": "“There’s a tie. Two lengths have the mos"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  },
+  "2.2": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m2",
+     "pattern": 2,
+     "text": {
+      "pair": "Matching coin flips to data set E, which",
+      "moment": "A student writes: “Question 1: E. Those ",
+      "pattern": "“Question 1 is E. Those look like number"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m3",
+     "pattern": 4,
+     "text": {
+      "pair": "Saying questions 3 and 5 are easy, not t",
+      "moment": "On the last question, a student writes: ",
+      "pattern": "“Questions 3 and 5 are easy. Everybody k"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 2,
+     "pattern": 3,
+     "text": {
+      "strategy": "Notice two data sets where every value i",
+      "pattern": "“Question 5 is B. There are always 12 in"
+     }
+    },
+    {
+     "strategy": 3,
+     "pattern": 5,
+     "text": {
+      "strategy": "Use what is likely: about 5 heads in 10 ",
+      "pattern": "“The numbers in C are around 5, which is"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  },
+  "2.3": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m5",
+     "pattern": 7,
+     "text": {
+      "pair": "Calling a question statistical because a",
+      "moment": "On the recess question, a student writes",
+      "pattern": "“Recess is statistical. You have to coun"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m4",
+     "pattern": 8,
+     "also": [
+      9
+     ],
+     "text": {
+      "pair": "Defining a statistical question as one w",
+      "moment": "In the group talk, a student says: “Stat",
+      "pattern": "“Statistical is when people say differen",
+      "also": [
+       "“A statistical question has more than on"
+      ]
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m8",
+     "pattern": null,
+     "text": {
+      "pair": "Calling the tallest person in the class ",
+      "moment": "In the synthesis, a student says: “Who i"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 6,
+     "text": {
+      "strategy": "Compare the lists: statistical questions",
+      "pattern": "“The statistical questions are all about"
+     }
+    },
+    {
+     "strategy": 1,
+     "pattern": 10,
+     "text": {
+      "strategy": "Say how you’d answer: count cars, ask ev",
+      "pattern": "“You’d have to count the cars of each co"
+     }
+    },
+    {
+     "strategy": 3,
+     "pattern": 11,
+     "text": {
+      "strategy": "Test hard cases by the data needed: meas",
+      "pattern": "“The tallest person is statistical. You’"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m6",
+     "m7"
+    ],
+    "patterns": []
+   }
+  },
+  "2.4": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m9",
+     "pattern": 12,
+     "text": {
+      "pair": "Calling a question not statistical becau",
+      "moment": "Sorting the card about a typical number ",
+      "pattern": "“A typical class size has one answer, so"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": null,
+     "pattern": null,
+     "text": {
+      "pair": "Mixing up a survey question, like “How o"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 2,
+     "pattern": 13,
+     "text": {
+      "strategy": "Ask what you would collect to find the o",
+      "pattern": "“I agree with Han. You’d ask each studen"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  }
+ }
+}
