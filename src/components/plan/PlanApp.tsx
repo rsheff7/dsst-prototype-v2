@@ -14,17 +14,16 @@
  * Lesson content is read-only (IM, Premo and plan layers, plus content/u3/v13). The teacher's
  * work is PlanState (src/types/plan.ts), saved only through src/lib/persistence/planStore.ts.
  */
-import { unitCodeOf } from '@/lib/u3/content';
+import { unitCodeOf } from '@/lib/u3/codes';
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import Link from 'next/link';
 import type { U3Lesson } from '@/lib/u3/types';
 import type { PlanLesson, RehearsalCard } from '@/lib/u3/planTypes';
-import type { V13Activity, V13Exemplar } from '@/lib/u3/v13Types';
+import type { V13Activity, V13Exemplar, V13Lesson } from '@/lib/u3/v13Types';
 import type { WidaLevel } from '@/lib/eld/types';
 import { bandForLevel } from '@/lib/eld/types';
 import { HOME_FALLBACK, HOME_FIRST, LEVELS, TIER_WORDS, levelName, tierOf } from '@/lib/prep/levelTiers';
 import { findRoutine, routineTitle } from '@/lib/u3/routines';
-import { getV13 } from '@/lib/u3/v13Content';
 import { planToPathway } from '@/lib/u3/toPathway';
 import { ImagesCtx, IMLines, MathText, type TableFill } from '@/components/u3/MathText';
 import { SECTIONS, sectionOfActCard, sectionOfSlot, sectionOfStep, type Section } from '@/lib/sections';
@@ -169,7 +168,9 @@ function ExemplarView({ ex }: { ex: V13Exemplar }) {
   );
 }
 
-export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: PlanLesson }) {
+// v13 comes in as a prop from the server page: importing v13Content here would send every lesson's
+// v13 file to the browser.
+export default function PlanApp({ lesson, plan, v13 }: { lesson: U3Lesson; plan: PlanLesson; v13: V13Lesson | null }) {
   const code = lesson.im.code;
   const cruxId = lesson.premo.crux;
   const [initial, setInitial] = useState<PlanState | null>(null);
@@ -184,14 +185,13 @@ export default function PlanApp({ lesson, plan }: { lesson: U3Lesson; plan: Plan
     };
   }, [code, cruxId]);
   if (!initial) return <main style={{ maxWidth: 560, margin: '0 auto', padding: 24, color: 'var(--color-ink-muted)' }}>Loading your plan…</main>;
-  return <Planner lesson={lesson} plan={plan} initial={initial} />;
+  return <Planner lesson={lesson} plan={plan} v13={v13} initial={initial} />;
 }
 
-function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson; initial: PlanState }) {
+function Planner({ lesson, plan, v13, initial }: { lesson: U3Lesson; plan: PlanLesson; v13: V13Lesson | null; initial: PlanState }) {
   const { im, premo } = lesson;
   const code = im.code;
   const cruxId = premo.crux;
-  const v13 = getV13(code);
   const [st, setSt] = useState<PlanState>(initial);
   const [sheet, setSheet] = useState<string | null>(null);
   const [toast, setToast] = useState<string | null>(null);

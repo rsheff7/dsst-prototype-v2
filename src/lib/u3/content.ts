@@ -617,8 +617,7 @@ export const UNITS: Record<string, Unit> = {
   '6.3': UNIT,
   '6.5': unit65Json as unknown as Unit, '6.6': unit66Json as unknown as Unit, '6.7': unit67Json as unknown as Unit, '6.8': unit68Json as unknown as Unit, '7.6': unit76Json as unknown as Unit, '7.7': unit77Json as unknown as Unit, '7.8': unit78Json as unknown as Unit,
 };
-/** The unit a lesson code ("6.5.4") belongs to. */
-export const unitCodeOf = (code: string) => code.split('.').slice(0, 2).join('.');
+export { unitCodeOf } from './codes';
 export const getUnit = (code: string | null | undefined): Unit => (code && UNITS[code]) || UNIT;
 export const ROUTINES = (routinesJson as unknown as { routines: Routine[] }).routines;
 

@@ -28,6 +28,11 @@ All on branch `pilot-units`, after merging `main` at 2026.50.5:
 - `src/components/welcome/Welcome.tsx`: the Open button names the grade.
 - New `src/components/tools/OptionalLessonNote.tsx`, used at the top of `QuickRead` and `LessonPathway`; and a line in `PlanApp`'s lesson home: "Optional lesson" where IM marks every activity optional (6.5.15, 6.7.19, 7.8.20).
 - `scripts/u3-extract.mjs`: a tg activity may carry `taskAdd: [{ after?, lines }]`, Premo lines added to IM's task (7.8.19's card text, 7.7.11's blackline-master note). Re-extracting every built lesson changed no other file.
+- Page size (Dec 12): the content modules (`content.ts`, `planContent.ts`, `v13Content.ts`, `collabMatch.ts`) import every lesson's files, so any browser page that imported them shipped all 148 lessons (2.7–3.3 MB). Now:
+  - `/`, `/plan`, `/collab`, `/u3` and the three `[code]` routes are server pages. They look up the unit or lesson and pass only that to a client component (`PlanLesson.tsx`, `CollabLesson.tsx`, `U3Lesson.tsx` beside each route).
+  - `PlanApp` takes `v13` as a prop instead of calling `getV13`. It imports `unitCodeOf` from the new `src/lib/u3/codes.ts`, which has no content attached.
+  - `UnitView` takes `unit` (required) and `hrefBase: string` in place of `href: (code) => string`, so a server page can pass them.
+  - Rule for new client code: don't import the four content modules in a `'use client'` file; take the data as props from the page.
 - `scripts/u3-check.mjs`: the "closing check reuses the cool-down's numbers" rule ignores `[diagram:]` and `[image:]` lines.
 
 ## Blocker

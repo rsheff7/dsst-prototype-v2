@@ -1,7 +1,6 @@
 'use client';
 
 import Link from 'next/link';
-import { UNIT as UNIT3 } from '@/lib/u3/content';
 import type { Unit } from '@/lib/u3/types';
 import { IMLines, MathText, noteFor } from '@/components/u3/MathText';
 import s from '@/components/u3/u3.module.css';
@@ -17,21 +16,22 @@ const useLabel = (u: { use: string; heading?: string }) => u.heading ?? u.use.ch
  */
 export default function UnitView({
   lessons,
-  href,
+  hrefBase,
   go,
   foldLanguage = false,
   opens = 'a prep for the night before',
-  unit: UNIT = UNIT3,
+  unit: UNIT,
 }: {
   lessons: string[];
-  href: (code: string) => string;
+  /** Where a built lesson links: `${hrefBase}/${code}`. A string, so a server page can pass it. */
+  hrefBase: string;
   go: string;
   /** Show "How the language grows" as a closed accordion (the planning view). */
   foldLanguage?: boolean;
   /** What each lesson link opens, for the line under the title. */
   opens?: string;
-  /** The unit to show; Unit 3 when none is given. */
-  unit?: Unit;
+  /** The unit to show. Passed in, so this component doesn't pull every unit's content into the browser. */
+  unit: Unit;
 }) {
   // Only this unit's lessons: callers may pass every unit's built lessons.
   lessons = lessons.filter((c) => c in UNIT.lessonTitles);
@@ -99,7 +99,7 @@ export default function UnitView({
           </h2>
           {sec.lessons.map((c) =>
             built.has(c) ? (
-              <Link key={c} href={href(c)} className={s.lesson}>
+              <Link key={c} href={`${hrefBase}/${c}`} className={s.lesson}>
                 <span className={s.code}>{c}</span>
                 <span>{UNIT.lessonTitles[c]}</span>
                 <span className={s.go}>{go}</span>
