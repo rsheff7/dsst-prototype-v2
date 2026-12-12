@@ -26,6 +26,7 @@ All on branch `pilot-units`, after merging `main` at 2026.50.5:
   - Readiness items render figures and sort by the lesson that needs them.
   - Activity titles render maths.
 - `src/components/welcome/Welcome.tsx`: the Open button names the grade.
+- New `src/components/tools/OptionalLessonNote.tsx`, used at the top of `QuickRead` and `LessonPathway`; and a line in `PlanApp`'s lesson home: "Optional lesson" where IM marks every activity optional (6.5.15, 6.7.19, 7.8.20).
 - `scripts/u3-extract.mjs`: a tg activity may carry `taskAdd: [{ after?, lines }]`, Premo lines added to IM's task (7.8.19's card text, 7.7.11's blackline-master note). Re-extracting every built lesson changed no other file.
 - `scripts/u3-check.mjs`: the "closing check reuses the cool-down's numbers" rule ignores `[diagram:]` and `[image:]` lines.
 

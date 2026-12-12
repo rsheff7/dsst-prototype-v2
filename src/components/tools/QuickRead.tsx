@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import OptionalLessonNote from './OptionalLessonNote';
 import { LessonData, WristbandTile, WristbandActivity, WristbandLegendEntry, Activity } from '@/lib/types';
 import { MLRS } from '@/lib/mlrs';
 import MlrChip from '@/components/shared/MlrChip';
@@ -45,6 +46,7 @@ export default function QuickRead({ lesson }: Props) {
     <div className={`pt-12 pb-12 quickread-root quickread-${mode}`}>
       <ToolInfo toolId="quickread" />
       <div className="h-6 qr-print-hide" />
+      <OptionalLessonNote lesson={lesson} />
 
 {/* Toolbar (screen only) */}
       <div className="qr-print-hide mb-5 flex items-center justify-between gap-3 flex-wrap">

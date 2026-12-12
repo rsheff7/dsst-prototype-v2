@@ -1830,6 +1830,12 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
             <span>About {total} min</span>
             <span>{STEPS.length} steps</span>
           </div>
+          {im.activities.length > 0 && im.activities.every((a) => a.slot === 'optional') && (
+            // 6.5.15, 6.7.19, 7.8.20: IM marks every activity optional. Said once here, not left to the tags.
+            <p>
+              <b>Optional lesson.</b> IM marks every activity in this lesson optional. Choose the ones that fit your time.
+            </p>
+          )}
           <span className={p.widaNote}>Select WIDA levels for your class.</span>
           <button type="button" className={p.widaTrigger} onClick={() => setSheet('wida')}>
             <span className={p.widaLabel}>WIDA</span>

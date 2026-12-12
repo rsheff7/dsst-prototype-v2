@@ -35,8 +35,9 @@ No console errors. ≤ and ≥ render correctly.
   - A7: Collab keeps the extension's line breaks.
   - A8: readiness items render their figures and sort by the lesson that first needs them.
   - The welcome button names the grade (B13, part).
+  - A6's lesson-level note: where IM marks every activity optional (6.5.15, 6.7.19, 7.8.20), Prep's
+    lesson home, Quick Read and the Pathway say "Optional lesson" once (Robert's call, Dec 12).
 - **Open:**
-  - A6's lesson-level "optional lesson" banner (a content call).
   - A9, the 7.6 heading.
   - Everything in B is written up for Neil in `docs/FOR-NEIL-design-review-2026-12-12.md`.
 

@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, type ReactNode } from 'react';
+import OptionalLessonNote from './OptionalLessonNote';
 import { LessonData, Activity, FrictionPoint, ToolId } from '@/lib/types';
 import ToolInfo from '@/components/shared/ToolInfo';
 import MlrChip from '@/components/shared/MlrChip';
@@ -527,6 +528,7 @@ export default function LessonPathway({ lesson, onNavigate, teacherView }: Props
         <>
           <ToolInfo toolId="pathway" />
           <div className="h-6" />
+          <OptionalLessonNote lesson={lesson} />
         </>
       )}
 
