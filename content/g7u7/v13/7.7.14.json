@@ -1,0 +1,240 @@
+{
+  "code": "7.7.14",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Calculate the surface area of a prism, and explain (in writing) the solution method.",
+    "Comprehend that surface area and volume are two different attributes of three-dimensional objects and are measured in different units.",
+    "Interpret different methods for calculating the surface area of a prism, and evaluate (orally and in writing) their usefulness."
+  ],
+  "clo": {
+    "content": "Students will find the surface area of prisms, using the faces, the base and the height.",
+    "language": "Students will explain in writing how they found a prism’s surface area, and why the long rectangle works."
+  },
+  "frames": [
+    "The long rectangle is ___ by ___, because its length wraps around the ___ of the base.",
+    "To find the surface area, I add the areas of the two ___ to the area of the ___."
+  ],
+  "lessonSynthesis": [
+    "“What is surface area?” (The total area of all the exposed faces of an object.)",
+    "“What are some methods for calculating surface area of prisms?” (Find the area of each face and add them for the total. Find groups of faces that have the same area and save some computation. Find the area of the bases and add that to the area of a “long rectangle.”)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "The surface area is 270 \\(\\text{cm}^2\\). Possible strategy: The area of the base is 27 \\(\\text{cm}^2\\). The perimeter of the base is 24 cm, so the combined area of the sides is 216 \\(\\text{cm}^2\\), because \\(24 \\boldcdot 9 = 216\\). Therefore the total surface area is 270 \\(\\text{cm}^2\\), because \\(27 \\boldcdot 2 + 216 = 270\\)."
+      ],
+      "strongSentence": "The long rectangle is 24 cm by 9 cm, because its length wraps around the perimeter of the base, so its area is 216 square cm. To find the surface area, I add the areas of the two bases, 27 square cm each, to the area of the long rectangle: 270 square cm.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": true,
+        "words": 53,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "14.1": {
+      "stamp": "Length is measured in units, area in square units and volume in cubic units.",
+      "exemplar": {
+        "imResponse": [
+          "1. Answers vary. Sample responses: You could measure the length of each of the edges of the object. You could measure the volume of the object. You could find the area of the faces.",
+          "2. Answers vary. Sample responses: Lengths could be measured in inches or centimeters. Volume could be measured in cubic inches, cubic centimeters, or milliliters. Area could be measured in square inches or square centimeters."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "The long rectangle is ___ by ___, because its length wraps around the ___ of the base.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Name lengths to measure: the edges, in inches or centimeters (IM).",
+        "Name the area of the faces, in square units, and the volume, in cubic units or milliliters (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Giving the area of a face in inches, the unit for length.",
+          "bpq": "What would you count to cover a face?"
+        },
+        {
+          "error": "Choosing units far too large for the object, such as miles or yards (IM).",
+          "bpq": "Would you measure this prism in miles? Why not?"
+        }
+      ],
+      "reads": {
+        "r1": "We look at the teacher’s prism and list what we could measure about it.",
+        "r2": "The prism has edges, flat faces and space inside; each can be measured.",
+        "r3": "For each thing we could measure, choose a unit that fits the size of the object."
+      },
+      "monitor": {
+        "directionsCfs": "List what you could measure about the prism, and a unit for each (IM).",
+        "grouping": "Pairs: 1 minute of quiet think time, talk with a partner, then the whole class (IM).",
+        "strategies": "Who names edges, the area of the faces and the volume (IM). Who gives area in inches."
+      },
+      "synthesis": {
+        "prompts": [
+          "What could you measure about the prism? What unit would you use?",
+          "What units do not make sense to use for this prism? Why?",
+          "What would you count to cover a face?"
+        ],
+        "stamps": [
+          "Lengths could be measured in inches or centimeters (IM).",
+          "Area could be measured in square inches or square centimeters; volume in cubic inches, cubic centimeters or milliliters (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “What would you count to cover a face?” If they stall: “Lines, or squares?” Let the student name the unit.",
+        "Ask: “Would you measure this prism in miles? Why not?” If they stall, hold up a ruler. Let the student choose a unit."
+      ]
+    },
+    "14.2": {
+      "stamp": "The side faces of a prism unfold into one long rectangle: the perimeter of the base by the height of the prism.",
+      "exemplar": {
+        "imResponse": [
+          "1. I agree with all three of them. Noah’s method will work, but is not the most efficient. Elena’s method is an improvement because we don’t have to do the same calculation multiple times. Andre’s method is more complicated to think about, but it should also work.",
+          "2. The height of the rectangle will be the same as the height of the prism, 11 inches. The length of the rectangle must wrap around the entire base, so it will be the same as the perimeter of the base, 24 inches.",
+          "3. Noah’s method will always work for any prism. Elena’s method only works when each line segment in the base is the same length, so it will not work for all figures. Andre’s method will work for all prisms because the long rectangle can fold around any base.",
+          "4. Answers vary. Sample response: I prefer Andre’s method because it is not too difficult once you understand it and only needs two areas (the base and the long rectangle)."
+        ],
+        "strongSentence": "The long rectangle is 11 inches by 24 inches, because its length wraps around the perimeter of the base. Elena’s method only works when the rectangles are identical, but Noah’s and Andre’s work for any prism.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 36,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Noah: find the areas of all 14 faces and add them (IM).",
+        "Elena: find one rectangle’s area, multiply by 12, then add the 2 bases (IM).",
+        "Andre: unfold the side faces into one rectangle, as tall as the prism and as long as the perimeter of the base (IM).",
+        "Test each method on any prism: Noah’s and Andre’s always work; Elena’s needs identical rectangles (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Sizing Andre’s rectangle by counting faces: 12 by 11.",
+          "bpq": "How wide is each of those 12 strips?"
+        },
+        {
+          "error": "Thinking Elena’s method works for every prism (IM).",
+          "bpq": "Draw a base with sides of different lengths. Are its rectangles copies?"
+        },
+        {
+          "error": "Thinking Andre’s method fails for a solid with a hole (IM).",
+          "bpq": "What faces would the hole add? Could you unfold those too?"
+        },
+        {
+          "error": "Saying “it goes all around,” with no words for the perimeter or the height.",
+          "bpq": "What is 24? What is the other side? Use the frame."
+        },
+        {
+          "error": "Partners giving praise, not questions, so nobody rewrites.",
+          "bpq": "Ask your partner: where does the 24 come from?"
+        }
+      ],
+      "reads": {
+        "r1": "Decide whether we agree with Noah, Elena or Andre about finding the surface area of the teacher’s prism.",
+        "r2": "14 faces: 12 rectangles and 2 plus-sign bases. Each edge of the base is 2 inches, and the prism is 11 inches tall.",
+        "r3": "Add every face, multiply one rectangle by 12, or unfold the sides into one large rectangle. No computing yet."
+      },
+      "monitor": {
+        "directionsCfs": "Size Andre’s rectangle and say why: “The long rectangle is ___ by ___, because its length wraps around the ___ of the base.”",
+        "grouping": "Pairs, with the prism on display: Three Reads, then each method in turn, quiet work, partner rounds and the whole class (IM).",
+        "strategies": "Students who understand the methods and can say whether they work for other prisms (IM). Who counts faces for the length."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which of the students’ methods will work for finding the surface area of this particular prism?",
+          "Which of the students’ methods will work for finding the surface area of any prism?",
+          "Which of the students’ methods will work for finding the surface area of other three-dimensional figures that are not prisms?",
+          "How big is Andre’s rectangle, and why? Write it, then make it stronger."
+        ],
+        "stamps": [
+          "The length of the “1 big rectangle” is equal to the perimeter of the base; its width is the height of the prism (IM).",
+          "Noah’s method always works; Elena’s needs identical rectangles; Andre’s works for any prism (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “How wide is each of those 12 strips?” If they stall, point to one edge of the base. Let the student find the length.",
+        "Ask: “Draw a base with sides of different lengths. Are its rectangles copies?” If they stall, sketch the base with them. Let the student decide.",
+        "Ask: “What faces would the hole add? Could you unfold those too?” If they stall: “Is a solid with a hole a prism?” Let the student adapt the method.",
+        "Ask: “What is 24? What is the other side? Use the frame.” If they stall, trace the base on the net. Let the student say it.",
+        "Ask: “Ask your partner: where does the 24 come from?” If they stall, give listeners IM’s prompts. Let the writer revise."
+      ]
+    },
+    "14.3": {
+      "stamp": "Surface area is two bases plus the long rectangle, or every face added; both ways give the same total.",
+      "exemplar": {
+        "imResponse": [
+          "1. No answer required.",
+          "2. The surface area is 234 \\(\\text{cm}^2\\). Explanations vary. Sample responses:",
+          "Adding the areas of all the faces: There are two pentagonal bases that can each be decomposed into two rectangles (3 cm by 5 cm, and 4 cm by 2 cm) and a right triangle (base 4 cm and height 3 cm). Each pentagon has an area of 29 \\(\\text{cm}^2\\), since \\(15 + 8 + 6 = 29\\). There are five rectangular faces, each with a side that is 8 cm. Their combined area is 176 \\(\\text{cm}^2\\), since \\((3 \\boldcdot 8) + (5 \\boldcdot 8) + (7 \\boldcdot 8) + (2 \\boldcdot 8) + (5 \\boldcdot 8) = 24 + 40 + 56 + 16 + 40 = 176\\). The sum of the areas of the bases and the rectangles is 234 \\(\\text{cm}^2\\), since \\(2(29) + 176 = 58 + 176 = 234\\).",
+          "Using the perimeter of the base: There are two pentagonal bases that have an area of 29 \\(\\text{cm}^2\\), since \\(15 + 8 + 6 = 29\\). The perimeter of the pentagonal base is 22 cm, since \\(2 + 5 + 3 + 5 + 7 = 22\\). All the rectangular faces, if unfolded, make a long rectangle that is 22 cm by 8 cm, so its area is 176 \\(\\text{cm}^2\\), \\(22 \\boldcdot 8 = 176\\). The sum of the areas of the two bases and the long rectangle is 234 \\(\\text{cm}^2\\), since \\(2(29) + 176 = 58 + 176 = 234\\)."
+        ],
+        "strongSentence": "To find the surface area, I add the areas of the two bases, 29 square cm each, to the area of the long rectangle. The long rectangle is 22 cm by 8 cm, because its length wraps around the perimeter of the base, so the surface area is 58 + 176 = 234 square cm.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 55,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Add the areas of all the faces: two pentagons of 29 square cm and five rectangles of 176 in all (IM).",
+        "Use the perimeter of the base: a 22 cm by 8 cm rectangle, plus two bases (IM).",
+        "Find the base’s area by decomposing it into two rectangles and a right triangle (IM).",
+        "Extension: the fanned-out deck keeps its volume, 108 cubic centimeters (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Adding one base, not two: 29 plus 176.",
+          "bpq": "Point to every face. Which ones have you counted?"
+        },
+        {
+          "error": "Thinking every measurement in the picture is needed (IM).",
+          "bpq": "Which numbers did your partner’s method use?"
+        }
+      ],
+      "reads": {
+        "r1": "Partners each use one method to find the surface area of a prism, then trade and check.",
+        "r2": "The pentagon base has sides 7, 2, 5, 3 and 5 cm; the prism is 8 cm deep.",
+        "r3": "Add every face, or use the perimeter for one long rectangle and add the two bases."
+      },
+      "monitor": {
+        "directionsCfs": "Show your method so others can follow it: “To find the surface area, I add the areas of the two ___ to the area of the ___.”",
+        "grouping": "Pairs, one method each: 1–2 minutes of quiet work, trade and check, then the whole class (IM).",
+        "strategies": "Students who find similarities and differences between the two methods (IM). Who adds only one base."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you find the area of the base?",
+          "How many different shapes did you need to calculate the area of when using the second method (using perimeter of base)?",
+          "Do you need to know all of the measurements in the picture to solve for surface area?",
+          "What would make you change methods?"
+        ],
+        "stamps": [
+          "The first method needs the areas of 6 different shapes; the second needs only two: the long rectangle and the base (IM).",
+          "You just need to know the perimeter and area of the base and the height of the figure (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Point to every face. Which ones have you counted?” If they stall, show the net from 14.2. Let the student add the missing base.",
+        "Ask: “Which numbers did your partner’s method use?” If they stall: “What did the perimeter method need to know?” Let the student decide."
+      ]
+    }
+  }
+}

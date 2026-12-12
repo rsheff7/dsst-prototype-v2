@@ -1,0 +1,283 @@
+{
+  "code": "7.8.13",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Calculate the mean or median of various samples, and compare them with the mean or median of the population.",
+    "Comprehend that the term “representative” (in spoken and written language) refers to a sample with a distribution that closely resembles the population’s shape, center, and spread.",
+    "Given dot plots, determine whether a sample is representative of the population, and explain (orally and in writing) the reasoning."
+  ],
+  "clo": {
+    "content": "Students will compare samples with their population and decide whether each sample is representative.",
+    "language": "Students will justify, out loud and in writing, whether a sample is representative, using center, shape and spread."
+  },
+  "frames": [
+    "___ is representative because its distribution has a similar ___ to the population.",
+    "___ is not representative because its ___ is different from the population’s."
+  ],
+  "lessonSynthesis": [
+    "Consider asking these discussion questions:",
+    "“What does it mean for a sample to be representative of the population?” (The sample has a similar center, shape, and spread as the population data.)",
+    "“Why might it be important to get a representative sample rather than a more convenient sample?” (If we are going to answer questions about the entire population, it is useful if the sample looks similar to the population data. If not, we may miss some important information.)",
+    "“Usually, a sample is used because we can’t get data for the entire population. How do we know if the sample is representative of the population if we don’t know the population?” (It is OK for students to struggle with this answer at this point. In the next lesson, we’ll explore ways to make our best attempt at getting a representative sample.)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. Answers vary. Sample response: It might be good to keep it so that students can see the wide range of reviews possible for the lasagna. It might be good to change it because there are a lot more 0 and 5 star ratings than ones in the middle, so maybe there should be more of those ratings shown.",
+        "2. It is not representative since the shape of the distributions are not similar."
+      ],
+      "strongSentence": "The first page is not representative because its shape is different from the population’s: most of the 40 reviews are 0 or 5 stars.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": true,
+        "words": 24,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "13.1": {
+      "stamp": "Dividing by 10 moves the decimal point one place left; dividing by 100 moves it two.",
+      "exemplar": {
+        "imResponse": [
+          "3,400 Possible Strategies: Rewriting as a fraction and reducing.",
+          "3.40 Possible Strategies: Long division.",
+          "3.4 Possible Strategies: Regrouping.",
+          "0.034 Possible Strategies: Moving the decimal an appropriate number of places to the left."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "___ is representative because its distribution has a similar ___ to the population.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Move the decimal point one place left for each zero in 10 or 100 (IM).",
+        "Rewrite as a fraction and reduce, or use long division (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Moving the decimal point one place when dividing by 100.",
+          "bpq": "What is 0.34 times 100?"
+        }
+      ],
+      "reads": {
+        "r1": "Four division problems, done in your head, one at a time.",
+        "r2": "Each divides 34, 340, 34,000 or 3.4 by 10 or 100.",
+        "r3": "Find each value, and a strategy you can explain."
+      },
+      "monitor": {
+        "directionsCfs": "Find each quotient in your head. Signal when you have an answer and a strategy.",
+        "grouping": "Whole class: 30 seconds of quiet think time for each problem, then share strategies (IM).",
+        "strategies": "Who moves the decimal point. Who rewrites as a fraction. Who uses long division."
+      },
+      "synthesis": {
+        "prompts": [
+          "Did anyone have the same strategy but would explain it differently?",
+          "Did anyone solve the problem in a different way?"
+        ],
+        "stamps": [
+          "0.034: moving the decimal an appropriate number of places to the left (IM).",
+          "These quotients help later today, when you find the mean of a sample."
+        ]
+      },
+      "responses": [
+        "Ask: “What is 0.34 times 100?” Let the student check the quotient by multiplying back."
+      ]
+    },
+    "13.2": {
+      "stamp": "Different samples give different means and medians. With one very high value, the median fits better.",
+      "exemplar": {
+        "imResponse": [
+          "1. a. Mean: $200. Median: $200.",
+          "b. Mean: $616.67. Median: $400.",
+          "c. Mean: $395. Median: $400.",
+          "2. Mean: $379. Median: $315.",
+          "3. Answers vary. Sample response: The mean oil paintings were close, but not exact. The other means were not very close. The sample medians were not very close for any of the samples."
+        ],
+        "strongSentence": "The gallery show sample is not representative because its mean is different from the population’s: $616.67, not $379.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 18,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Find each sample’s mean or median and compare it with all ten: mean $379, median $315 (IM).",
+        "Notice the samples far off hold the cheapest or the most expensive painting (IM).",
+        "Choose the median for all ten: the $1,200 painting pulls the mean up (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Treating one sample’s mean, like the gallery show’s $616.67, as the price of all her paintings.",
+          "bpq": "Which paintings are in that sample? Which are left out?"
+        },
+        {
+          "error": "Taking one middle price as the median of ten, not halfway between $280 and $350.",
+          "bpq": "How many prices are on each side of $280?"
+        },
+        {
+          "error": "Calling the mean, $379, a typical price, though seven paintings sold for less (IM).",
+          "bpq": "How many paintings sold for more than $379?"
+        }
+      ],
+      "reads": {
+        "r1": "A young artist has sold 10 paintings. Three samples of her sales, then all ten.",
+        "r2": "Each number is a selling price in dollars. One partner finds means; the other, medians.",
+        "r3": "Find your measure for each sample and all ten, then compare with your partner."
+      },
+      "monitor": {
+        "directionsCfs": "Find your measure of center for each sample and for all ten paintings. Then compare with your partner.",
+        "grouping": "Pairs: one partner works with means, the other with medians, then they compare (IM).",
+        "strategies": "Who compares each sample with all ten. Who says why some samples are far off."
+      },
+      "synthesis": {
+        "prompts": [
+          "Why did the different samples have different means?",
+          "Based on the numbers in the population, does it make more sense to use median or mean?"
+        ],
+        "stamps": [
+          "Different samples can result in different estimates for a population characteristic (IM).",
+          "Median, since the $1,200 painting is much greater than the rest of the values (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Which paintings are in that sample? Which are left out?” If they stall: “Is $1,200 a usual price for her paintings?” Let the student see one sample can be far off.",
+        "Ask: “How many prices are on each side of $280?” Let the student find the two middle prices.",
+        "Ask: “How many paintings sold for more than $379?” If they stall: “Which price is far from all the others?” Let the student find the price that pulls the mean up."
+      ]
+    },
+    "13.3": {
+      "stamp": "A representative sample has a distribution like the population’s in center, shape and spread.",
+      "exemplar": {
+        "imResponse": [
+          "1. Answers vary. Sample response: I notice that the samples each have 20 values. I notice that some of the samples look more like the population than the others. I wonder how they got these samples. I wonder if the mean for sample 1 is close to the mean for the population.",
+          "2. Answers vary. Sample response: Sample 1 represents the population fairly well since it is spread out about the same amount and has more dots in similar places as the population. Sample 3 does not represent the population very well, since most of the dots are on the right side of the graph while the population seems to have most of the dots on the left."
+        ],
+        "strongSentence": "Sample 1 is representative because its distribution has a similar center, shape and spread to the population.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 17,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Compare where the dots pile up and how far they spread: Sample 1 is spread out about the same amount as the population (IM).",
+        "Rule out a sample by its center or spread: Sample 2 is not centered in the same place (IM).",
+        "Choose the median for the catfish prices, since the data aren’t symmetric (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Choosing Sample 2 because its dots pile up where most of the population’s are.",
+          "bpq": "Where are the population’s dots above $2? Where are Sample 2’s?"
+        },
+        {
+          "error": "Calling a sample representative because its mean is close to the population’s (IM).",
+          "bpq": "Could a sample have the same mean and a different shape?"
+        },
+        {
+          "error": "Naming the best sample with no reason: “Sample 1. Good. Same.”",
+          "bpq": "Good how? Say it with the frame."
+        },
+        {
+          "error": "Writing the math word on the display in place of the student’s words.",
+          "bpq": "Say that again. I’ll write your words, then add “center.”"
+        }
+      ],
+      "reads": {
+        "r1": "The price of catfish at a fish market, week after week.",
+        "r2": "Each dot is one week’s price, in dollars per pound. The population is all 100 weeks; each sample is some of those weeks.",
+        "r3": "What we notice and wonder, which sample works best, which doesn’t, and our reasoning (IM)."
+      },
+      "monitor": {
+        "directionsCfs": "Choose the sample that works best and one that doesn’t. Say it with: “___ is representative because its distribution has a similar ___ to the population.”",
+        "grouping": "Pairs: 3 minutes of quiet work time, partner discussion, then the whole class (IM).",
+        "strategies": "Who chooses by the tallest stacks. Who compares spread. Who looks at center, shape and spread together."
+      },
+      "synthesis": {
+        "prompts": [
+          "What are some aspects that make for a good sample? Bad?",
+          "Based on this information, which seems to represent the population the best?"
+        ],
+        "stamps": [
+          "A representative sample is a sample that has a distribution that closely resembles the population distribution in center, shape, and spread (IM).",
+          "A sample with the same mean as the population is not necessarily representative (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Where are the population’s dots above $2? Where are Sample 2’s?” If they stall: “What is the highest price in Sample 2?” Let the student compare the spreads.",
+        "Ask: “Could a sample have the same mean and a different shape?” Let the student check shape and spread too.",
+        "Ask: “Good how? Say it with the frame.” If they stall: “Where are most of the dots in each dot plot?” Let the student name what matches.",
+        "Ask: “Say that again. I’ll write your words, then add ‘center.’” Write the student’s words first, then the term beside them."
+      ]
+    },
+    "13.4": {
+      "stamp": "Small samples can’t tell us the population for sure. Different samples can share data points.",
+      "exemplar": {
+        "imResponse": [
+          "1. Answers vary. The data plot for the population will have 12 dots, and each of the auditors’ samples should be able to come from it, so there are some things the population must have: at least one dot at 6,700, at least 3 dots at 7,000, at least 2 dots at 7,100, and at least 1 dot at 7,300. The other 5 data points could be anywhere on the plot.",
+          "2. Answers vary. The data plot for the population will have 12 dots, and each of the auditors’ samples should be able to come from it, so there are some things the population must have: at least one dot at 39,000, at least 1 dot at 40,000, at least 1 dot at 41,000, and at least 2 dots at 43,000. The remaining 7 dots may be placed anywhere."
+        ],
+        "strongSentence": "Auditor 2’s sample is not representative because its spread is different from the population’s: all three dots are at 70.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 20,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Draw 12 dots, one for each month (IM).",
+        "Put in the dots every sample needs first, like 3 at 7,000, then place the rest anywhere (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Adding the three auditors’ samples into one plot of nine dots (IM).",
+          "bpq": "Could two auditors have picked the same month?"
+        }
+      ],
+      "reads": {
+        "r1": "A company’s monthly sales for one year, and three auditors’ samples of them.",
+        "r2": "Each dot is one month’s sales: furniture in hundreds, electronics in thousands.",
+        "r3": "Draw what each population might look like."
+      },
+      "monitor": {
+        "directionsCfs": "Use the auditors’ samples to draw what the furniture and electronics populations might look like.",
+        "grouping": "Pairs: 5 minutes of partner work, then the whole class (IM). Optional (IM).",
+        "strategies": "Who starts with 12 dots. Who puts in what every sample needs first. Who copies every dot onto one plot."
+      },
+      "synthesis": {
+        "prompts": [
+          "Were any samples better at mimicking the population than others?",
+          "What could the auditors have done to make their samples more representative of the population data without knowing what the population would be?"
+        ],
+        "stamps": [
+          "Getting an understanding of the population data from a sample can be very difficult (IM).",
+          "We will explore how to be careful about selecting appropriate samples in future lessons (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Could two auditors have picked the same month?” If they stall: “How many months are in a year?” Let the student decide how many dots the population needs."
+      ]
+    }
+  }
+}

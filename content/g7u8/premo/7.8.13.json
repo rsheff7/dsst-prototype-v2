@@ -1,0 +1,433 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 13.3 (Sampling the Fish Market). Students compare a population of 100 weeks with three samples, choose the sample that works best, and IM’s discussion defines representative sample (center, shape, spread). The cool-down asks whether a sample of 6 reviews is representative of 40. 13.2 (Selling Paintings) was the other choice; it shows samples give different means and medians, but defines nothing, and its support, MLR8, can’t run the plan’s synthesis (MLR1 or MLR2).",
+  "IM’s English-learner support for 13.3 is MLR2 Collect and Display, at the synthesis: a table with columns “good sample” and “bad sample,” filled with students’ words, then used to define representative sample. The run-routine (m7) follows it; the breakdown (m8) is the teacher writing the math word in place of the student’s words.",
+  "Testable object: each pair’s sample choice, the sample they say works best and the one that doesn’t, with a reason from the dot plots. IM’s discussion tests it: the good-sample and bad-sample columns, then IM’s means and medians, then the definition.",
+  "Goal: IM gives three learning goals. The cool-down tests goal 3 (determine whether a sample is representative from dot plots and explain), with goal 2 (the term representative) on the way. The plan’s CLO is built on goal 3.",
+  "unit.json’s language progression lists Lesson 13 under justify (“which samples are or are not representative of a larger population”) and compare (“measures of center with samples”). Productive terms: distribution, center (of a distribution), spread; receptive: representative sample, measure of center. The CLO function is justify, with compare second. Precise terms: distribution, center, shape, spread (IM’s definition needs shape too) and representative (receptive in unit.json, productive in Lesson 16; the cool-down asks for it).",
+  "IM’s own moments: the gallery show’s mean (m2, IM’s synthesis on why those means were far off), mean or median for all ten (m4, IM’s synthesis), Sample 2 (m5, IM: “not centered in the same place”), Collect and Display and its slipping (m7, m8), the same mean (m9, IM’s explanation), adding the auditors’ samples (m10, IM’s misconception). Premo’s: 0.34 (m1), a median of $280 (m3), the language moment (m6).",
+  "Math checked by hand. 13.1: 3,400; 3.4; 3.4; 0.034 (IM prints the second as 3.40). 13.2: (50 + 350) ÷ 2 = 200; 1,850 ÷ 3 ≈ 616.67, median 400; 1,185 ÷ 3 = 395, median 400. All ten sum to 3,790: mean 379; median (280 + 350) ÷ 2 = 315. Three paintings (400, 410, 1,200) sell for more than $379.",
+  "13.3, read from the page images: population 100 dots, sum 206.6, mean ≈ 2.07 (IM: 2.06), median 1.95 (the 50th value is 1.9, the 51st is 2). Sample 1: 21 dots, mean 43.9 ÷ 21 ≈ 2.09, median 2 (11th value). Sample 2: 20 dots, mean 35.8 ÷ 20 = 1.79, median 1.8; nothing above $2. Sample 3: 20 dots, mean 47.2 ÷ 20 = 2.36, median 2.45; nothing below $1.80.",
+  "IM’s text, kept as written: 13.3’s sample response says “the samples each have 20 values,” but Sample 1’s dot plot (and IM’s own description) has 21 dots; IM’s mean ($2.09) and median ($2) for Sample 1 fit 21. IM gives the population mean as $2.06; it is 2.066, so $2.07 rounded. Premo’s text avoids the count of Sample 1.",
+  "13.4: furniture needs at least 67 (1), 70 (3), 71 (2), 73 (1), 7 dots, so 5 are free; electronics needs 39, 40, 41 (1 each) and 43 (2), 5 dots, so 7 are free (IM). IM’s populations: furniture 67, 69 (3), 70 (3), 71 (3), 72, 73; electronics 39 (4), 40 (4), 41 (2), 43 (2). Cool-down: 10 + 2 + 1 + 4 + 4 + 19 = 40 reviews; 29 of them are 0 or 5 stars.",
+  "Three Reads at the 13.3 launch is tight: IM gives 15 minutes, with 3 minutes of quiet work, partner talk and a long discussion. The cut keeps each read to a sentence."
+ ],
+ "crux": "13.3",
+ "cruxWhy": "13.3 is where students first judge which sample represents a population, and IM defines representative sample: center, shape and spread. The cool-down asks the same of a new sample. IM’s language support for 13.3 is Collect and Display.",
+ "object": {
+  "name": "the sample choice",
+  "what": "Each pair’s choice of the catfish sample that works best and one that doesn’t, with a reason from the dot plots. IM’s discussion then tests it against center, shape and spread."
+ },
+ "goal": "Students compare a sample’s dot plot with the population’s. They decide whether the sample is representative, using center, shape and spread, and explain why.",
+ "rigorCheck": "Does every pair still make a sample choice with a reason, and test it against center, shape and spread, before the cool-down?",
+ "watchFor": {
+  "13.1": "“3.4 divided by 100 is 0.34.”",
+  "13.2": "“The gallery show’s mean is $616.67. That’s what her paintings sell for.”",
+  "13.3": "“Sample 2. Its dots are where most of the population is.”",
+  "13.4": "“Nine dots: three from each auditor.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "13.1",
+   "kind": "student-thinking",
+   "see": "For 3.4 ÷ 100, a student writes: “0.34.”",
+   "means": "They moved the decimal point one place, as for 10. Dividing by 100 moves it two places: 0.034.",
+   "say": "What is 0.34 times 100?",
+   "dont": "Tell them to move it two places.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m2",
+   "activityId": "13.2",
+   "kind": "student-thinking",
+   "see": "A student writes: “The gallery show’s mean is $616.67. So her paintings sell for about $617.”",
+   "means": "One sample of three stands in for all ten. It holds the $1,200 painting, with few other prices to balance it out.",
+   "say": "Which paintings are in that sample? Which are left out?",
+   "dont": "Tell them the population’s mean.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Because they contained the cheapest one and most expensive one, respectively, with only a few other numbers to balance it out.",
+   "rehearse": true,
+   "criteria": [
+    "Asked which paintings the sample holds",
+    "Let the student see the $1,200 painting pulls it up",
+    "Didn’t give the population’s mean"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "13.2",
+   "kind": "student-thinking",
+   "see": "With all ten prices, a student circles $280 and writes: “Median: $280.”",
+   "means": "With ten values there are two middle ones, $280 and $350. The median is halfway between them: $315.",
+   "say": "How many prices are on each side of $280?",
+   "dont": "Find the halfway point for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m4",
+   "activityId": "13.2",
+   "kind": "student-thinking",
+   "see": "The partner with means writes: “The mean is $379. That’s a typical price for her paintings.”",
+   "means": "The mean is right. But seven of the ten paintings sold for less; the $1,200 painting pulls the mean up, so IM prefers the median.",
+   "say": "How many paintings sold for more than $379?",
+   "dont": "Tell them to use the median.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Median since the $1,200 painting is much greater than the rest of the values, so the measure of center is affected much more by the one painting when using mean.",
+   "rehearse": true,
+   "criteria": [
+    "Asked how many prices are above the mean",
+    "Let the student find the price that pulls it up",
+    "Didn’t say which measure to use"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "13.3",
+   "kind": "student-thinking",
+   "see": "A student writes: “Sample 2 works best. Its dots are at 1.7 and 1.8, where most of the population is.”",
+   "means": "They match the tall stacks. But Sample 2 stops at $2, and the population has a second peak near $2.60.",
+   "say": "Where are the population’s dots above $2? Where are Sample 2’s?",
+   "dont": "Tell them Sample 1 is the answer.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "For example, Sample 2 is bad because it is not centered in the same place.",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student to the right side of both dot plots",
+    "Asked about spread, not only the tall stacks",
+    "Didn’t name the best sample"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "13.3",
+   "kind": "language",
+   "see": "Asked which sample works best, a student points at Sample 1 and says: “Sample 1. Good. Same.”",
+   "means": "They chose a good sample, which matters. They need words for what is the same: center, shape and spread.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to the best sample. Where are its dots?",
+     "move": "They point to where the sample’s dots pile up and where the population’s do, then try the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They trace the outline of the population’s dots, then the sample’s, with a finger."
+    },
+    "developing": {
+     "say": "Good how? Say it with the frame.",
+     "move": "With the supports for their level, they say the sample is representative and which features match. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They circle the center of each dot plot and mark the lowest and highest dots."
+    },
+    "expanding": {
+     "say": "Same as what? Say center, shape or spread.",
+     "move": "They say why the sample is representative and why another sample is not. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They sketch the shape of the population and of each sample above the dot plots."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what is the same",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "13.3",
+   "kind": "run-routine",
+   "routine": "MLR2: Collect and Display",
+   "see": "The discussion starts. Groups share what they noticed and wondered. You stand at a display with two columns, “good sample” and “bad sample.”",
+   "means": "Collect and Display puts students’ own words, like “bunched up” or “same places,” where the definition can build on them.",
+   "say": "Which sample is good, which is bad? I’ll write your words.",
+   "runSheet": [
+    {
+     "step": "Make two columns, “good sample” and “bad sample” (IM)."
+    },
+    {
+     "step": "As groups share, write their words and phrases in the right column (IM)."
+    },
+    {
+     "step": "Listen for words about center, shape or spread. Write the math word beside them (IM)."
+    },
+    {
+     "step": "Use the good-sample column to define representative sample (IM)."
+    }
+   ],
+   "dont": "Write only the words you hoped to hear.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "As students share aspects that make for a good or bad sample, write down the words and phrases students use in the appropriate column.",
+   "rehearse": true,
+   "criteria": [
+    "Wrote students’ own words in the right column",
+    "Added center, shape or spread beside their words",
+    "Built the definition from the good-sample column"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "13.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "A student says: “Sample 2 is all squished to the left.” You nod and write “different center” in the bad-sample column.",
+   "means": "Their words are gone, so they can’t see or borrow them. IM collects students’ own words, then amplifies the math words beside them.",
+   "say": "Say that again. I’ll write your words, then add “center.”",
+   "dont": "Write the math word in place of the student’s words.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Listen for and amplify words that compare features of the samples such as “similar or different center,” “shape,” or “spread.”",
+   "rehearse": true,
+   "criteria": [
+    "Wrote the student’s own words first",
+    "Added the math word beside them",
+    "Didn’t replace their words with the term"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "13.3",
+   "kind": "im-misconception",
+   "see": "After IM’s means are shown, a student says: “Sample 1’s mean is $2.09, close to $2.06. That’s why it’s representative.”",
+   "means": "They use the mean alone. IM explains a sample with the same mean can still miss the population’s shape or spread.",
+   "say": "Could a sample have the same mean and a different shape?",
+   "dont": "Agree because the answer, Sample 1, is right.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Explain that a sample with the same mean as the population is not necessarily representative, since it may miss other important aspects of the population."
+  },
+  {
+   "id": "m10",
+   "activityId": "13.4",
+   "kind": "im-misconception",
+   "see": "For furniture, a student copies every auditor’s dots onto one plot: “Nine dots. Three from each auditor.”",
+   "means": "They add the samples together. The auditors may have chosen the same month, so a dot at 70 could be counted twice.",
+   "say": "Could two auditors have picked the same month?",
+   "dont": "Draw the population for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may consider that each of the auditors’ samples should be added together to create one larger sample, rather than considering that the auditors may have chosen the same data point in their separate samples."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "13.1",
+   "type": "build",
+   "says": "“3.4 divided by 100 is 0.034. I moved the point two places left.”",
+   "why": "They link the number of zeros to the places the point moves.",
+   "shows": "They can divide by powers of 10 quickly, ready for means.",
+   "from": "im",
+   "evidence": "0.034 Possible Strategies: Moving the decimal an appropriate number of places to the left."
+  },
+  {
+   "activityId": "13.2",
+   "type": "build",
+   "says": "“The oil paintings’ mean is close, but not exact.”",
+   "why": "They compare each sample’s measure with the population’s.",
+   "shows": "They see samples give different estimates. Asking why is next.",
+   "from": "im",
+   "evidence": "The mean oil paintings were close, but not exact."
+  },
+  {
+   "activityId": "13.2",
+   "type": "error",
+   "says": "“The gallery show’s mean is $616.67. So her paintings sell for about $617.”",
+   "why": "One sample of three stands in for all ten paintings.",
+   "shows": "They calculate a mean. Asking what the sample holds is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.2",
+   "type": "almost",
+   "says": "“Median of all 10: $280.”",
+   "why": "They take one middle price, not halfway between the two.",
+   "shows": "They order the prices and find the middle. Ten values have two middles.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.2",
+   "type": "error",
+   "says": "“The mean is $379. That’s a typical price.”",
+   "why": "The $1,200 painting pulls the mean above seven of the ten prices.",
+   "shows": "They find the mean correctly. Choosing the measure of center is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.2",
+   "type": "stretch",
+   "says": "“Use the median. The $1,200 painting pulls the mean up.”",
+   "why": "They see one value far from the rest.",
+   "shows": "They choose a measure of center that fits the data.",
+   "from": "im",
+   "evidence": "Median since the $1,200 painting is much greater than the rest of the values"
+  },
+  {
+   "activityId": "13.3",
+   "type": "error",
+   "says": "“Sample 2. Its dots are at 1.7 and 1.8, where most of the population is.”",
+   "why": "They match the tallest stacks and leave out the right side.",
+   "shows": "They compare where dots pile up. Comparing spread is next.",
+   "from": "im",
+   "evidence": "For example, Sample 2 is bad because it is not centered in the same place."
+  },
+  {
+   "activityId": "13.3",
+   "type": "language",
+   "says": "“Sample 1. Good. Same.”",
+   "why": "The choice is ahead of the words for it.",
+   "shows": "They chose a good sample. Saying what is the same is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.3",
+   "type": "almost",
+   "says": "“Sample 3. It’s spread out across the line, like the population.”",
+   "why": "They match the spread and leave out where most dots are.",
+   "shows": "They compare spread. Checking the center and shape is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.3",
+   "type": "build",
+   "says": "“Sample 1 is spread out about the same amount, with dots in similar places.”",
+   "why": "They compare spread and where the dots are, together.",
+   "shows": "They judge the whole distribution, ready for the word representative.",
+   "from": "im",
+   "evidence": "Sample 1 represents the population fairly well since it is spread out about the same amount and has more dots in similar places as the population."
+  },
+  {
+   "activityId": "13.3",
+   "type": "almost",
+   "says": "“Sample 1’s mean is $2.09, close to $2.06. So it’s representative.”",
+   "why": "They use the mean alone.",
+   "shows": "They compare centers. Checking shape and spread is next.",
+   "from": "im",
+   "evidence": "Explain that a sample with the same mean as the population is not necessarily representative, since it may miss other important aspects of the population."
+  },
+  {
+   "activityId": "13.3",
+   "type": "stretch",
+   "says": "“For the catfish, use the median. The data aren’t symmetric.”",
+   "why": "They see the population has a tall peak on the left and a smaller one on the right.",
+   "shows": "They choose a measure of center from the shape.",
+   "from": "im",
+   "evidence": "Median since the data is not approximately symmetric."
+  },
+  {
+   "activityId": "13.4",
+   "type": "error",
+   "says": "“Nine dots: three from each auditor.”",
+   "why": "They add the samples together, as if no month was picked twice.",
+   "shows": "They use every sample. Seeing samples can overlap is next.",
+   "from": "im",
+   "evidence": "Students may consider that each of the auditors’ samples should be added together to create one larger sample"
+  },
+  {
+   "activityId": "13.4",
+   "type": "build",
+   "says": "“The population needs 12 dots, one for each month.”",
+   "why": "They know what one dot stands for.",
+   "shows": "They can reason from the samples to what the population must hold.",
+   "from": "im",
+   "evidence": "The data plot for the population will have 12 dots"
+  }
+ ],
+ "predict": {
+  "context": "Pairs see a dot plot of catfish prices for 100 weeks and three samples from it, about 20 weeks each. Each pair chooses the sample that works best and one that doesn’t, and explains.",
+  "question": "Which sample will pairs choose as best, and what reason will they give?",
+  "countQuestion": "How many pairs will compare spread or shape, not only where the tallest stacks are?",
+  "countUnit": "pairs will compare spread or shape.",
+  "tell": "If few do, many will choose Sample 2 for its tall stacks. That is the third moment you’ll rehearse.",
+  "activityIds": [
+   "13.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR2: Collect and Display",
+  "phase": "synthesis",
+  "produceToday": [
+   "distribution",
+   "center",
+   "shape",
+   "spread",
+   "representative",
+   "mean",
+   "median",
+   "because",
+   "not",
+   "although"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In the discussion, they point to where each sample’s dots are and say good or bad. Their words go in the columns. They can work it out first in any language they share with a partner.",
+    "frame": "___ represents the population because the center is ___ and the spread is ___.",
+    "does": "They can see which dot plots look alike.",
+    "reaching": "Saying which features of the two dot plots match.",
+    "stretch": "___ is representative because its distribution has a similar center, shape and spread."
+   },
+   "developing": {
+    "entry": "They say why a sample is good or bad with their supports, and borrow words from the columns. They can work it out first in any language they share with a partner.",
+    "frame": "___ is representative because its distribution has a similar ___ to the population.",
+    "does": "They can compare where the dots are in two dot plots.",
+    "reaching": "Naming center, shape and spread as the features that match.",
+    "stretch": "Although ___ has about the same mean as the population, it is not representative because ___."
+   },
+   "expanding": {
+    "entry": "They justify their sample choice with center, shape and spread, and say why another sample is not representative. They can work it out first in any language they share with a partner.",
+    "frame": "___ is the most representative sample because its distribution ___, while ___.",
+    "does": "They can describe the center, shape and spread of a dot plot.",
+    "reaching": "Justifying which sample is representative, and why the others are not.",
+    "stretch": "We can’t tell whether a sample is representative when ___, so ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "13.1",
+   "note": "If short, gather two strategies for one problem and do the last one, 3.4 ÷ 100, together (IM: save time for the final question)."
+  },
+  {
+   "activityId": "13.2",
+   "note": "If short, do one sample together and give pairs the other two and all ten. Keep the mean or median question."
+  },
+  {
+   "activityId": "13.3",
+   "note": "If short, keep each of the Three Reads to one sentence and hear two noticings. Never cut the sample choice or the definition."
+  },
+  {
+   "activityId": "13.4",
+   "note": "Optional in IM. If short, skip it; show its two population dot plots only if time allows."
+  }
+ ],
+ "neverCut": [
+  "Each pair makes the sample choice",
+  "Writing students’ own words in the columns",
+  "IM’s means and medians for the samples",
+  "Defining representative: center, shape and spread"
+ ],
+ "inClass": {
+  "launch": "Which sample works best, and which doesn’t? Back it up from the dot plots.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m5",
+   "m6",
+   "m8"
+  ],
+  "sequence": [
+   "A group who chose Sample 1 by where the dots are",
+   "A group who said why Sample 2 or Sample 3 wouldn’t work",
+   "IM’s means and medians, then the definition"
+  ]
+ },
+ "beforeClass": [
+  "A blank display with two columns, “good sample” and “bad sample” (IM’s Collect and Display).",
+  "The four catfish dot plots, ready to show during the discussion (IM).",
+  "Four-function calculators (IM)."
+ ]
+}

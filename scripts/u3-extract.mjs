@@ -128,18 +128,21 @@ function supports(lines, phase) {
     const inl = /\s*Design Principles?\(s\):.*$/.exec(l);
     const lt = inl ? l.slice(0, inl.index).trim() : l;
     const e = ELL.exec(lt);
-    if (e && (inl || /^Design Principles?\(s\):/.test(lines[i + 1] ?? ''))) {
-      const pLine = inl ? inl[0].trim() : lines[i + 1];
+    // IM sometimes runs a support over two paragraphs before its principle line (7.7.14's 14.2).
+    const isPrinciple = (x) => /^Design Principles?\(s\):/.test(x ?? '');
+    const two = e && !inl && !isPrinciple(lines[i + 1]) && isPrinciple(lines[i + 2]) && !ELL.exec(lines[i + 1] ?? '') && !ACCESS.exec(lines[i + 1] ?? '');
+    if (e && (inl || isPrinciple(lines[i + 1]) || two)) {
+      const pLine = inl ? inl[0].trim() : two ? lines[i + 2] : lines[i + 1];
       const pl = pLine.toLowerCase();
       ell.push({
         routine: `${e[2].replace(' ', '')}: ${mlrName(e[2], e[3])}`,
         phase,
         domains: DOMAINS.filter((d) => e[1].toLowerCase().includes(d)),
         principles: PRINCIPLES.filter(([k]) => pl.includes(k)).map(([, v]) => v),
-        text: lt,
+        text: two ? `${lt} ${lines[i + 1]}` : lt,
         principleLine: pLine,
       });
-      if (!inl) i++;
+      if (!inl) i += two ? 2 : 1;
       continue;
     }
     rest.push(l);

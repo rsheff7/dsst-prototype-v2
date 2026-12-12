@@ -1,0 +1,413 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 7.7.11 and 7.7.1.",
+  "Crux is 14.2 (So Many Faces). It is where the lesson’s idea arrives: the side faces unfold into one rectangle, as tall as the prism and as long as the perimeter of the base (IM’s lesson narrative). 14.3 is plausible, since the cool-down is the same kind of calculation. But 14.3 is practice with the two methods from 14.2 (IM: it compares “different methods from the previous task”), so I read it as mastery, and the checker refuses a mastery crux.",
+  "Testable object: Andre’s rectangle. Every student sizes it in question 2: 11 inches (the prism’s height) by 24 inches (the perimeter of the plus-sign base). Question 3 and the synthesis test whether it works for any prism, even when the side rectangles differ. 14.3 and the cool-down use it on bases whose sides are not all equal.",
+  "Crux language: IM gives 14.2 an English-learner support, MLR1 Stronger and Clearer Each Time on “How big is the ‘1 large rectangle’ Andre is talking about?”, at the end of the synthesis. The extractor did not pick it up (see the report): it sits in 14.2’s synthesis text, and ell is empty. IM lists MLR1 among 14.2’s routines, so the crux routine is MLR1 and the checker warns. The run-routine (m6) and the breakdown (m7) follow IM’s support.",
+  "Goal: IM gives three goals. The cool-down (a prism on a six-sided base, find its surface area and show your reasoning) tests goal 1: calculate the surface area of a prism and explain the method in writing. The CLO rests on goal 1. Goal 3 (interpret and evaluate methods) is the crux task itself; goal 2 (surface area and volume use different units) is the warm-up’s.",
+  "unit.json gives Lesson 14 two uses: critique (“reasoning about surface area of prisms”) and explain (“how to find the surface area of prisms”). The CLO function is explain, which matches goal 1. Critique is the crux task (do you agree with Noah, Elena, Andre?). Productive terms for Lesson 14: face, perimeter.",
+  "IM’s own moments: Andre’s method and a hole (m2), Elena’s method for every prism (m4), Stronger and Clearer (m6, m7), needing every measurement (m9). Premo’s: area in inches (m1), the 12-by-11 rectangle (m3), the language moment (m5), one base only (m8).",
+  "Math checked by hand. 14.2: the plus sign is five 2-inch squares, so it has 12 edges of 2 inches; perimeter 24 inches; base area 20 square inches. Andre’s rectangle is 11 by 24 inches, 264 square inches, the same as Elena’s 12 rectangles of 2 by 11. The full surface area would be 264 + 40 = 304 square inches; IM never asks for it, so no card uses it. 14.3: base 15 + 8 + 6 = 29 square cm, perimeter 7 + 2 + 5 + 3 + 5 = 22 cm, long rectangle 22 by 8 = 176, total 58 + 176 = 234 square cm. Extension: 6 × 9 × 2 = 108 cubic cm both times. Cool-down: base 36 − 9 = 27, perimeter 24, sides 24 × 9 = 216, total 54 + 216 = 270 square cm.",
+  "IM’s text: 14.2’s support says “improve a written responses.” The lesson summary calls the long rectangle’s perimeter side its width; 14.2’s synthesis calls it the length. Premo’s text says “length.” IM’s questions are not numbered in the web text; Premo’s cards say what each question asks."
+ ],
+ "crux": "14.2",
+ "cruxWhy": "14.2 is where the side faces become one long rectangle: as tall as the prism, as long as the perimeter of the base. IM’s Stronger and Clearer support is on sizing that rectangle.",
+ "object": {
+  "name": "Andre’s rectangle",
+  "what": "Each student’s size for Andre’s one large rectangle: 11 inches, the prism’s height, by 24 inches, the perimeter of the base. Question 3 and the synthesis test whether it works for any prism."
+ },
+ "goal": "Students find the surface area of a prism and explain their method in writing. They see the side faces as one long rectangle: the perimeter of the base by the height.",
+ "rigorCheck": "Does every student still size Andre’s rectangle, then say whether it works for any prism?",
+ "watchFor": {
+  "14.1": "“You could find the area of the faces, in inches.”",
+  "14.2": "“Andre’s rectangle is 12 by 11. There are 12 rectangles.”",
+  "14.3": "“The surface area is 29 plus 176.” One base is missing."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "14.1",
+   "kind": "student-thinking",
+   "see": "A student’s list: “Edges, in inches. Area of the faces, in inches. How much it holds.”",
+   "means": "They name the right things to measure. They give area the same unit as length.",
+   "say": "What would you count to cover a face?",
+   "dont": "Write “square inches” on their list for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what would cover a face, not what to write",
+    "Had the student say the unit for area",
+    "Didn’t correct the list for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "14.2",
+   "kind": "im-misconception",
+   "see": "A student says: “Andre’s way won’t always work. What if the prism has a hole through it?”",
+   "means": "They are testing the method against a hard case, which is good. A solid with a hole is not a prism, but Andre’s idea can be adapted.",
+   "say": "What faces would the hole add? Could you unfold those too?",
+   "dont": "Say “that’s not a prism” and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may think that Andre’s method will not work for all prisms, because it will not work for solids that have a hole in their base and therefore more lateral area on the inside."
+  },
+  {
+   "id": "m3",
+   "activityId": "14.2",
+   "kind": "student-thinking",
+   "see": "For how big Andre’s rectangle is, a student writes: “12 by 11. There are 12 rectangles.”",
+   "means": "They see the 12 faces lie side by side in one strip. They count faces, not inches.",
+   "say": "How wide is each of those 12 strips?",
+   "dont": "Tell them to multiply 12 by 2.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student to the width of one strip",
+    "Had them link the strip to an edge of the base",
+    "Didn’t give the length for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "14.2",
+   "kind": "student-thinking",
+   "see": "Asked if each method always works, a pair writes: “Elena’s always works. Find one rectangle and times it.”",
+   "means": "Elena’s method works here, which is right. Here every edge of the base is 2 inches, so every side face matches.",
+   "say": "Draw a base with sides of different lengths. Are its rectangles copies?",
+   "dont": "Tell them Elena’s method fails.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Elena’s method will not always work because the rectangles will not always be the same size"
+  },
+  {
+   "id": "m5",
+   "activityId": "14.2",
+   "kind": "language",
+   "see": "A student runs a finger around the plus sign, then along the net: “It goes all around. 24.”",
+   "means": "They see the long side wrap the base, which is the idea. They need to say what 24 is and what the other side is.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me the 24 on the base. Which word is it?",
+     "move": "They trace the edge of the base, then point to “perimeter” and “height” on the board. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They trace the edge of the base, then the long side of the rectangle, and hold up the prism’s height with two hands."
+    },
+    "developing": {
+     "say": "What is 24? What is the other side? Use the frame.",
+     "move": "With the supports for their level, they say both sides of the rectangle and why. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They label the net’s long side and short side with the words from the board."
+    },
+    "expanding": {
+     "say": "Say why it works for any prism, not just this one.",
+     "move": "They explain both sides of the rectangle, then why the length wraps any base. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They sketch a net for a base with sides of different lengths and label its long rectangle."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what each side of the rectangle is",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "14.2",
+   "kind": "run-routine",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "Students have written how big Andre’s rectangle is. The class discussion of the three methods is next.",
+   "means": "Stronger and Clearer has students improve a written answer through rounds with partners. IM uses it on sizing Andre’s rectangle.",
+   "say": "Read your answer to a partner. Listener, ask one question.",
+   "runSheet": [
+    {
+     "step": "Each student writes how big Andre’s rectangle is, and why (IM)."
+    },
+    {
+     "step": "Students meet 2–3 partners in turn to share and get feedback (IM)."
+    },
+    {
+     "step": "Listeners use the prompts: “Can you draw a picture to support your explanation?” “How does that match with Andre’s thinking?” (IM)"
+    },
+    {
+     "step": "Students revise their written explanation from the feedback (IM)."
+    }
+   ],
+   "dont": "Skip the rounds and show the net with the answer.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Give students time to meet with 2–3 partners, to share and get feedback on their responses.",
+   "rehearse": true,
+   "criteria": [
+    "Had every student write before talking",
+    "Ran rounds with new partners and IM’s prompts",
+    "Had students rewrite after feedback"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "14.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "In round one, listeners say “Looks good” and pass the paper back. Nobody changes a word.",
+   "means": "The routine works when the listener asks a question the writer must answer. Praise alone leaves the answer as it was.",
+   "say": "Ask your partner: where does the 24 come from?",
+   "dont": "Let the rounds end with no rewrites.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Provide students with prompts for feedback that will help their partners strengthen their ideas and clarify their language",
+   "rehearse": true,
+   "criteria": [
+    "Gave listeners a question to ask",
+    "Sent each writer back to revise",
+    "Didn’t accept praise as feedback"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "14.3",
+   "kind": "student-thinking",
+   "see": "A student using the perimeter writes: “22 times 8 is 176. 29 plus 176 is 205.”",
+   "means": "They found the long rectangle and the base correctly. They counted one pentagon, not two.",
+   "say": "Point to every face. Which ones have you counted?",
+   "dont": "Tell them to add another 29.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Had the student point to every face",
+    "Linked the faces back to the net from 14.2",
+    "Didn’t add the second base for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "14.3",
+   "kind": "student-thinking",
+   "see": "A student says: “You need every number in the picture, or you can’t find it.”",
+   "means": "They used every length, which is careful. With the perimeter method, the base’s perimeter and area and the height are enough.",
+   "say": "Which numbers did your partner’s method use?",
+   "dont": "List the three numbers they need.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "No, you just need to know the perimeter and area of the base and the height of the figure."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "14.1",
+   "type": "build",
+   "says": "“You could measure the edges, the volume, or the area of the faces.”",
+   "why": "They look at the prism’s parts: edges, faces and the space inside.",
+   "shows": "They name what to measure, IM’s answer.",
+   "from": "im",
+   "evidence": "You could find the area of the faces."
+  },
+  {
+   "activityId": "14.1",
+   "type": "error",
+   "says": "“The area of the faces, in inches.”",
+   "why": "They use the unit they measured the edges with.",
+   "shows": "They know area is about faces. Matching area to square units is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.2",
+   "type": "build",
+   "says": "“I agree with all three. Noah’s works, but it takes longer.”",
+   "why": "They try each method on this prism.",
+   "shows": "They judge methods by whether they work and how much work they take.",
+   "from": "im",
+   "evidence": "I agree with all three of them."
+  },
+  {
+   "activityId": "14.2",
+   "type": "error",
+   "says": "“Andre’s rectangle is 12 by 11. There are 12 rectangles.”",
+   "why": "They count the side faces instead of measuring their widths.",
+   "shows": "They see the faces in one strip. Using each face’s width is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.2",
+   "type": "error",
+   "says": "“Elena’s always works. The rectangles are all copies.”",
+   "why": "On this prism every edge of the base is 2 inches.",
+   "shows": "They use the structure of this prism. Testing other bases is next.",
+   "from": "im",
+   "evidence": "Elena’s method will not always work because the rectangles will not always be the same size"
+  },
+  {
+   "activityId": "14.2",
+   "type": "build",
+   "says": "“It’s 11 inches by 24 inches. The 24 is the perimeter of the base.”",
+   "why": "They see the long side wrap around the whole base.",
+   "shows": "They size Andre’s rectangle, IM’s answer.",
+   "from": "im",
+   "evidence": "so it will be the same as the perimeter of the base, 24 inches."
+  },
+  {
+   "activityId": "14.2",
+   "type": "almost",
+   "says": "“It’s 11 tall, and it goes all the way around.”",
+   "why": "They see the wrap but have not measured it.",
+   "shows": "They have the height and the idea. Naming the perimeter is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.2",
+   "type": "almost",
+   "says": "“Andre’s won’t work if the prism has a hole in it.”",
+   "why": "They test the method on a harder solid.",
+   "shows": "They look for cases where a method breaks, IM’s anticipated idea.",
+   "from": "im",
+   "evidence": "Students may think that Andre’s method will not work for all prisms"
+  },
+  {
+   "activityId": "14.2",
+   "type": "language",
+   "says": "“It goes all around. 24.”",
+   "why": "The seeing is ahead of the words “perimeter” and “height.”",
+   "shows": "They see the wrap. Naming both sides of the rectangle is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.2",
+   "type": "stretch",
+   "says": "“Noah’s works for any solid with flat faces. Andre’s only works for prisms.”",
+   "why": "They try the methods beyond prisms, as IM’s synthesis asks.",
+   "shows": "They see which method depends on the prism’s structure.",
+   "from": "im",
+   "evidence": "This method only works for prisms."
+  },
+  {
+   "activityId": "14.3",
+   "type": "build",
+   "says": "“Two pentagons of 29, and five rectangles: 24, 40, 56, 16, 40. That’s 234.”",
+   "why": "They find every face, one by one.",
+   "shows": "They use the first method, IM’s answer.",
+   "from": "im",
+   "evidence": "The sum of the areas of the bases and the rectangles is 234"
+  },
+  {
+   "activityId": "14.3",
+   "type": "build",
+   "says": "“Perimeter 22, so the long rectangle is 22 by 8. Add two bases.”",
+   "why": "They use Andre’s rectangle on a new base.",
+   "shows": "They use the perimeter method, IM’s answer.",
+   "from": "im",
+   "evidence": "All the rectangular faces, if unfolded, make a long rectangle"
+  },
+  {
+   "activityId": "14.3",
+   "type": "error",
+   "says": "“29 plus 176 is 205.”",
+   "why": "They add the base once, as they would for volume.",
+   "shows": "They found both pieces. Counting both bases is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.3",
+   "type": "stretch",
+   "says": "“Fanned out, the deck’s volume is the same: 108 cubic centimeters.”",
+   "why": "They try IM’s extension and see the cards did not change.",
+   "shows": "They see volume stays the same when layers slide.",
+   "from": "im",
+   "evidence": "Find the volume of the new stack."
+  }
+ ],
+ "predict": {
+  "context": "Pairs read three students’ ways to find the surface area of a prism on a plus-sign base. Then they say how big Andre’s rectangle is.",
+  "question": "How will students size Andre’s rectangle? What will they say the long side is?",
+  "countQuestion": "How many students will size Andre’s rectangle by the perimeter of the base and the height?",
+  "countUnit": "students will size Andre’s rectangle by the perimeter of the base and the height.",
+  "tell": "If few do, students will count faces, not inches. Ask how wide each strip is: the first crux moment you’ll rehearse.",
+  "activityIds": [
+   "14.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR1: Stronger and Clearer Each Time",
+  "phase": "synthesis",
+  "produceToday": [
+   "surface area",
+   "perimeter",
+   "base",
+   "height",
+   "face",
+   "because",
+   "so",
+   "but",
+   "only when"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "They trace the base and the net, then point to “perimeter” and “height.” In each round, they read their answer with the frame. They can work it out first in any language they share with a partner.",
+    "frame": "The long rectangle is the ___ of the base by the ___ of the prism.",
+    "does": "They can show the long rectangle wrapping around the base.",
+    "reaching": "Naming both sides of the rectangle: the perimeter of the base and the height.",
+    "stretch": "So the surface area is the two ___ plus the long rectangle."
+   },
+   "developing": {
+    "entry": "They write their answer with their supports, then improve it in each round from one partner question. They can work it out first in any language they share with a partner.",
+    "frame": "The long rectangle is ___ by ___, because its length wraps around the ___ of the base.",
+    "does": "They can give the rectangle’s size and say where its length comes from.",
+    "reaching": "Saying why the rectangle works for any prism, not only this one.",
+    "stretch": "This works for any prism, because the long rectangle can ___."
+   },
+   "expanding": {
+    "entry": "They explain the rectangle’s size, then use partner questions to say which methods work for any prism and why. They can work it out first in any language they share with a partner.",
+    "frame": "The ___ method works for every prism, because ___, but the ___ method only works when ___.",
+    "does": "They can explain the rectangle and compare methods in their own words.",
+    "reaching": "Explaining why a method works for any prism, and when another stops working.",
+    "stretch": "For this prism, I would use the ___ method instead, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "14.1",
+   "note": "If short, take two or three ideas and the units that don’t make sense. Keep it to 5 minutes."
+  },
+  {
+   "activityId": "14.2",
+   "note": "Three Reads adds about 2 minutes: read only Andre’s statement three times. Never cut sizing Andre’s rectangle or the partner rounds."
+  },
+  {
+   "activityId": "14.3",
+   "note": "If short, have each pair do one method and trade; skip the volume question in the synthesis."
+  }
+ ],
+ "neverCut": [
+  "Every student sizes Andre’s rectangle",
+  "Partner rounds, then a rewrite",
+  "Which methods work for any prism",
+  "The net shown beside the prism",
+  "Both bases added in 14.3"
+ ],
+ "inClass": {
+  "launch": "How might we find the surface area of this prism? Then: how big is Andre’s rectangle?",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m3",
+   "m5",
+   "m7"
+  ],
+  "sequence": [
+   "A student who sized Andre’s rectangle by counting faces",
+   "A student who used the width of each face",
+   "A student who said the length is the perimeter of the base"
+  ]
+ },
+ "beforeClass": [
+  "Print the blackline master at 100% and assemble the plus-sign prism (IM).",
+  "The net from IM’s synthesis, ready to display beside the prism (IM).",
+  "Colored pencils so students can mark each student’s method in its own color (IM).",
+  "Calculators for 14.3, for students who need them (IM)."
+ ]
+}
