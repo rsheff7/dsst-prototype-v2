@@ -1,0 +1,632 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 15.4, as in Premo’s layer. IM’s English-learner support for 15.4 is MLR5 Co-Craft Questions, at the launch. It is built into read 3 of Three Reads (D1 option 3): students ask questions about the reviews before IM’s questions are revealed. The synthesis runs MLR2 Collect and Display (D1).",
+  "CLO: imGoal is IM goal 2, copied verbatim: an estimate for the center of a population is more likely to be accurate with less variability. The cool-down’s second question tests it. IM’s goal 2 names no mode; mode set to “out loud and in writing”: groups justify the award aloud and students write the cool-down.",
+  "Function: justify, from unit.json’s progression for Lesson 15 (whether a movie is eligible for an award). Precise terms: unit.json’s productive terms for Lesson 15 (population, sample, random sample, symmetric), and “variability” from goal 2 and the cool-down’s answer.",
+  "Frames: the first developing support (“Based on the random sample, I estimate the ___ of ___ is about ___, because ___.”) fits 15.2, 15.3 and 15.4’s estimates. The second (“The estimate from ___ is more likely to be accurate, because ___ has less variability.”) is goal 2, and fits 15.3’s MADs, the synthesis and the cool-down.",
+  "Exemplar uses IM’s 15.4 answers: median 90, IQR 15. Posted sentence uses IM’s student lesson summary (the dog park and the beagle meetup). The lesson-synthesis check is IM’s practice problem 4 (Clare and Priya); the cool-down has no numbers to reuse.",
+  "IM gives no misconceptions in this lesson; every student-thinking moment is Premo’s. The Co-Craft Questions breakdown (m9) is IM’s routine catalog. The run sheet (m8) is left out of momentIds; the planning view’s own cards run the routines.",
+  "Release routine is MLR8 Discussion Supports, the planning view’s release (always on). IM also lists MLR8 for 15.2.",
+  "Non-crux activities carry no language supports (D7).",
+  "Timing: 15.4 is 10 minutes in IM: 5 minutes of group work, then discussion. Three Reads with the question-asking adds about 3 minutes; the cut note drops to two reads. A reviewer should check it fits."
+ ],
+ "story": "Lesson 14 chose fair, random samples. Lesson 15 uses a random sample’s mean or median to estimate the population’s, and asks how far to trust it. Lesson 16 estimates population proportions.",
+ "previous": "In Lesson 14 students chose random samples. Today they use a sample’s center to estimate the population’s, and its variability to judge the estimate.",
+ "clo": {
+  "imGoal": "Generalize that an estimate for the center of a population distribution is more likely to be accurate when it is based on a random sample with less variability.",
+  "function": "justify",
+  "functions": [
+   "Justify/support"
+  ],
+  "demand": "Justify how far to trust an estimate for a population, using a random sample’s measure of center and its variability.",
+  "mortar": [
+   "because",
+   "so",
+   "since",
+   "more likely",
+   "less"
+  ],
+  "noticing": "Compare “Yes. 90.” with “Based on the random sample, I estimate the median of the population of reviews is about 90, because the sample’s IQR is only 15.” Which one says why to trust 90?",
+  "board": {
+   "content": "We will use a random sample to estimate the center of a population, and judge how accurate it is.",
+   "language": "We will justify, out loud and in writing, how far to trust an estimate, using “variability.”"
+  },
+  "mode": "out loud and in writing",
+  "precise": [
+   "population",
+   "sample",
+   "random sample",
+   "symmetric",
+   "variability"
+  ],
+  "informal": [
+   "the middle",
+   "spread out",
+   "close together",
+   "the average",
+   "all the reviews"
+  ],
+  "exemplar": "Based on the random sample, I estimate the median of the population of reviews is about 90, because the sample’s IQR is only 15.",
+  "lookFor": "The estimate for sample 1 is probably more accurate, because sample 1 has much less variability than sample 2.",
+  "posted": {
+   "sentence": "The estimate from the beagle meetup is more likely to be accurate, because the beagles’ weights have less variability."
+  }
+ },
+ "activities": [
+  {
+   "id": "15.1",
+   "strategies": [
+    "Look at the shape: the mean for the symmetric heights, the median for the party ages (IM).",
+    "Notice the backpack point at 16 would move the mean much more than the median (IM).",
+    "Use the median for the books: the box plot shows the median, not the mean (IM)."
+   ],
+   "barriers": [
+    "Four displays to read: two histograms, a dot plot and a box plot."
+   ],
+   "misconceptions": [
+    "Choosing the mean when one point is far away: “Only one point is far away.”",
+    "Choosing the median for every data set: “The median is always safer.”"
+   ],
+   "backPocket": [
+    "What would that one point at 16 do to the mean?",
+    "Is the basketball data symmetric? What does that mean for the mean?"
+   ],
+   "momentIds": [
+    "m1"
+   ],
+   "grouping": "Pairs: 1 minute of quiet work, 2 minutes with a partner, then whole class (IM).",
+   "monitor": "Listen for reasons that name the shape: symmetric or not, and the point at 16 (IM)."
+  },
+  {
+   "id": "15.2",
+   "strategies": [
+    "Add the 10 ages and divide by 10: 6.1, 11.7 and 54.9 years (IM).",
+    "Match by the means: the youngest to Learning to Read, the oldest to Trivia (IM).",
+    "Match Science Experiments to sample 2: young people, a little older than 6 (IM)."
+   ],
+   "barriers": [
+    "Three show titles to match, and each person works on one sample."
+   ],
+   "misconceptions": [
+    "Finding the total, not the mean: “Sample 3’s mean is 549.”",
+    "Matching on the show titles alone, without the means."
+   ],
+   "backPocket": [
+    "How many viewers is that total for?",
+    "Which sample has the youngest viewers? Which show fits them?"
+   ],
+   "momentIds": [],
+   "grouping": "Groups of 3: each person finds one mean in 1 minute, 1 minute to share, then whole class (IM).",
+   "monitor": "Listen for how groups match samples to shows: by the means and each show’s audience (IM)."
+  },
+  {
+   "id": "15.3",
+   "strategies": [
+    "Find one mean each, 45.7, 7.4 and 12 years, and match each to a show (IM).",
+    "Estimate each show’s mean age from its two samples: about 7, 12 and 45 (IM).",
+    "Read the MADs: ages for Learning to Read are close to the mean; Trivia’s are spread out (IM).",
+    "Prefer the median for sample 6: one viewer is 56, most are around 10 (IM)."
+   ],
+   "barriers": [
+    "The MAD needs every distance from the mean, which takes time by hand.",
+    "“Advertiser,” “commercial” and “appeals to” in the last question."
+   ],
+   "misconceptions": [
+    "Matching on one age: “Sample 6 is Trivia. It has a 56-year-old.”",
+    "Reading the MAD as a count: “More people watch it.”",
+    "Choosing Science Experiments by its mean alone, without the MAD."
+   ],
+   "backPocket": [
+    "What is the mean of sample 6? Where are most of the ages?",
+    "What does a MAD of 8.9 years tell you about the ages?",
+    "With that MAD, how close to 12 are most viewers?"
+   ],
+   "momentIds": [
+    "m4"
+   ],
+   "grouping": "Groups of 3: 3 minutes of quiet work, a class check of the matches, 3 more minutes, then whole class (IM).",
+   "monitor": "Listen for what groups say the MADs tell them: ages close to the mean, or spread out (IM)."
+  },
+  {
+   "id": "15.4",
+   "strategies": [
+    "Choose the median: most ratings are above 80 and a few are much lower, so the data is not symmetric (IM).",
+    "Estimate the median for all the reviews: 90 (IM).",
+    "Pair the median with the IQR, 15, not the MAD (IM).",
+    "Use the first quartile, 80: at least 75% of the sample’s ratings were 80 or higher (IM)."
+   ],
+   "barriers": [
+    "“Measure of center” and “measure of variability”: which goes with which.",
+    "The award question says “average”; students decide which measure to use.",
+    "The questions stay hidden until students have asked their own."
+   ],
+   "misconceptions": [
+    "Choosing the mean because it uses every review.",
+    "Pairing the MAD with the median: “Both are about the middle.”",
+    "Answering the award question with only “Yes. 90.”",
+    "Calling out answers before anyone writes a question.",
+    "Same median, so the same chance of the award."
+   ],
+   "backPocket": [
+    "Look at the shape. Is this data symmetric?",
+    "How do you find the IQR? What does it use?",
+    "What is 90? Say your estimate for all the reviews.",
+    "No answers yet. Write one question about these reviews.",
+    "Which sample’s median would you trust more? Why?"
+   ],
+   "momentIds": [
+    "m9",
+    "m6",
+    "m7"
+   ],
+   "grouping": "Groups of 3: 5 minutes of work time in groups, then whole class (IM).",
+   "monitor": "Listen for the measure each group chooses and why, and whether they use the IQR for the award."
+  }
+ ],
+ "crux": {
+  "threeReads": [
+   {
+    "focus": "The situation",
+    "say": "Listen as I read. No numbers yet: what is this about?",
+    "listenFor": "People rate a new movie on a website. We see a random sample of the reviews, not all of them."
+   },
+   {
+    "focus": "The numbers",
+    "say": "Read it again. What numbers do you see, and what do the dots show?",
+    "listenFor": "Ratings go from 0 to 100. There are 20 reviews. Most dots are 80 or higher; a few are much lower."
+   },
+   {
+    "focus": "Our questions",
+    "say": "Read it once more. What math questions could we ask about these reviews?",
+    "listenFor": "Questions about center and spread: “What is a typical rating?” “Would all the reviews look like this?”"
+   }
+  ],
+  "release": {
+   "successCriteria": "Choose a measure of center and say why. Estimate it for all the reviews. Use the variability to decide about the award.",
+   "say": "Choose a measure of center, estimate it for all the reviews, then use the variability to decide.",
+   "talkMoments": [
+    "In the launch, partners share the questions they wrote before one or two pairs share with the class.",
+    "On the award question, each student tells the group their estimate and why to trust it, with the supports for their level."
+   ],
+   "byBand": {
+    "emerging": {
+     "supports": [
+      "The ___ is a better measure, because the data is ___.",
+      "I estimate ___ for all the reviews."
+     ],
+     "frame": "The ___ is a better measure, because the data is ___.",
+     "stretch": "The sample has ___ variability, so the estimate is ___.",
+     "nonverbal": "They circle the median on the dot plot and point to the low ratings."
+    },
+    "developing": {
+     "supports": [
+      "Based on the random sample, I estimate the ___ of ___ is about ___, because ___.",
+      "The estimate from ___ is more likely to be accurate, because ___ has less variability."
+     ],
+     "frame": "Based on the random sample, I estimate the ___ of ___ is about ___, because ___.",
+     "stretch": "The data is not symmetric, so the ___ is a better measure of center than the ___.",
+     "nonverbal": "They mark the median and the middle half of the dots on the dot plot."
+    },
+    "expanding": {
+     "supports": [
+      "Since the data is ___, I use the ___, and its ___ of ___ tells me the estimate is ___."
+     ],
+     "bank": [
+      "population",
+      "sample",
+      "random sample",
+      "symmetric",
+      "median",
+      "interquartile range (IQR)",
+      "variability",
+      "estimate",
+      "because"
+     ],
+     "frame": "Since the data is ___, I use the ___, and its ___ of ___ tells me the estimate is ___.",
+     "stretch": "With the same median but more variability, I would be ___ sure, because ___.",
+     "nonverbal": "They mark the first quartile and 75 on the scale, and point to the gap."
+    }
+   }
+  },
+  "synthesis": {
+   "routine": "MLR2: Collect and Display",
+   "steps": [
+    "Ask IM’s first question: which measure of center did you choose and why? Scribe two answers as said.",
+    "Write “symmetric” and “median” beside their words. Keep their words as they said them.",
+    "Ask IM’s question about another movie: median 90 as well, but an IQR of 30. Partners talk first.",
+    "Scribe answers beside “variability.” Ask which estimate they would trust more, and why.",
+    "Leave the display up for the lesson synthesis."
+   ],
+   "prompt": "A random sample of 20 reviews for another movie has a median of 90 as well, but its IQR is 30. Do you think this movie is more or less likely to be considered for the award?",
+   "sounds": "The estimate from the first movie’s sample is more likely to be accurate, because that sample has less variability."
+  }
+ },
+ "lessonSynthesis": {
+  "ideas": [
+   "Choose the measure of center from the distribution of the data (IM).",
+   "If the sample is random, its measure of center estimates the same measure for the population (IM).",
+   "The greater the variability in the sample, the less certain we are of the estimate (IM)."
+  ],
+  "pointTo": "Point to the display from 15.4, then ask IM’s question: “What does the variability of the sample tell you about your estimate for the measure of center of the population?”",
+  "check": {
+   "question": "Clare’s random sample of homework times has a mean of 1.2 hours and a MAD of 0.6 hours. Priya’s sample of TV times has a mean of 2 hours and a MAD of 1.3 hours. Whose estimate is likely closer to the mean for all the students?",
+   "sounds": "The estimate from Clare’s sample is more likely to be accurate, because her sample has less variability."
+  }
+ },
+ "beforeClass": [
+  "Work out the means and MADs for all six TV samples.",
+  "Have calculators ready for 15.2 and 15.3 (IM).",
+  "Have the movie scenario and dot plot ready to show without the questions (IM).",
+  "For the release: have the supports for your students’ levels ready to post or hand out."
+ ],
+ "cuts": [
+  {
+   "activityId": "15.1",
+   "note": "If short, do the backpacks and the party ages only. Keep the reason: the shape of the data."
+  },
+  {
+   "activityId": "15.2",
+   "note": "If short, show the three means after one minute. Keep matching each sample to a show."
+  },
+  {
+   "activityId": "15.3",
+   "note": "If short, skip the advertiser question. Keep the MAD question: what the MADs tell us about each show."
+  },
+  {
+   "activityId": "15.4",
+   "note": "If short, read the task twice, not three times. Keep the award question and the movie with an IQR of 30."
+  }
+ ],
+ "rehearsal": [
+  {
+   "id": "math:15.1",
+   "activityId": "15.1",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the warm-up yourself",
+   "where": "Before class. Try the warm-up students start with.",
+   "show": [
+    "Would you use the median or mean to describe the center of each data set? Explain your reasoning.",
+    "Heights of 50 basketball players",
+    "Ages of 30 people at a family dinner party",
+    "Backpack weights of sixth-grade students",
+    "How many books students read over summer break"
+   ],
+   "ask": "Choose the mean or the median for each data set, and say why.",
+   "aim": "Know IM’s choice for each display, and the reason from its shape.",
+   "notes": [
+    "IM: heights, mean (symmetric); party ages, median (not symmetric); backpacks, median (the point at 16).",
+    "IM: books, the mean if you know it, but the box plot gives only the median."
+   ],
+   "checks": [
+    "Chose the mean for the heights and the median for the party ages",
+    "Found that the point at 16 moves the mean more than the median",
+    "Chose a measure for the books from what the box plot shows"
+   ]
+  },
+  {
+   "id": "m1",
+   "activityId": "15.1",
+   "kind": "moment",
+   "momentId": "m1",
+   "type": "student",
+   "name": "A student picks the mean for the backpacks",
+   "where": "About 2 minutes into Activity 15.1. Partners are comparing their choices.",
+   "show": [
+    "Backpack weights of sixth-grade students",
+    "The dot plot: most backpacks weigh 0 to 9 kilograms, and one weighs 16."
+   ],
+   "student": "A student writes: “Backpacks: mean. Only one point is far away.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student sees one far point moves the mean more than the median.",
+   "say": [
+    "What would that one point at 16 do to the mean?"
+   ],
+   "goingOn": "They see the point at 16 is alone. One far point pulls the mean much more than the median.",
+   "avoid": "Telling them to use the median.",
+   "ifNot": "If you took away the point at 16, which would change more?",
+   "checks": [
+    "Pointed the student to the point at 16",
+    "Let the student decide which measure it moves more",
+    "Didn’t tell them to use the median"
+   ]
+  },
+  {
+   "id": "math:15.2",
+   "activityId": "15.2",
+   "kind": "math",
+   "type": "task",
+   "name": "Find the means and match the shows",
+   "where": "Before class. Find all three means, then match each sample to a show.",
+   "show": [
+    "Here are the ages (in years) of a random sample of 10 viewers for 3 different television shows. The shows are titled, “Science Experiments YOU Can Do,” “Learning to Read,” and “Trivia the Game Show.”",
+    "Calculate the mean for one of the samples. Make sure each person in your group works with a different sample. Record the answers for all three samples.",
+    "Which show do you think each sample represents? Explain your reasoning"
+   ],
+   "ask": "Find the mean of each sample, then say which show each sample represents.",
+   "aim": "Know the three means and IM’s match for each show.",
+   "notes": [
+    "Sample 1: 6, 6, 5, 4, 8, 5, 7, 8, 6, 6. Sample 2: 15, 14, 12, 13, 12, 10, 12, 11, 10, 8.",
+    "Sample 3: 43, 60, 50, 36, 58, 50, 73, 59, 69, 51.",
+    "IM: sample 1 is Learning to Read, sample 2 Science Experiments, sample 3 Trivia."
+   ],
+   "checks": [
+    "Found the means 6.1, 11.7 and 54.9 years",
+    "Matched sample 1 to Learning to Read and sample 3 to Trivia",
+    "Matched sample 2 to Science Experiments, a little older than 6"
+   ]
+  },
+  {
+   "id": "math:15.3",
+   "activityId": "15.3",
+   "kind": "math",
+   "type": "task",
+   "name": "Find the MADs and read them",
+   "where": "Before class. Answer every question, and find all six MADs.",
+   "show": [
+    "Here are three more samples of viewer ages collected for these same 3 television shows.",
+    "Calculate the mean for one of these samples. Record all three answers.",
+    "Which show do you think each of these samples represents? Explain your reasoning.",
+    "For each show, estimate the mean age for all the show's viewers.",
+    "Calculate the mean absolute deviation for one of the shows' samples. Make sure each person in your group works with a different sample. Record all three answers.",
+    "What do the different values for the MAD tell you about each group?",
+    "An advertiser has a commercial that appeals to 15- to 16-year-olds. Based on these samples, are any of these shows a good fit for this commercial? Explain or show your reasoning."
+   ],
+   "ask": "Answer each question. Find the MAD for all six samples.",
+   "aim": "Know each show’s estimate, and what a small or large MAD says.",
+   "notes": [
+    "Sample 4: 57, 71, 5, 54, 52, 13, 59, 65, 10, 71. Sample 5: 15, 5, 4, 5, 4, 3, 25, 2, 8, 3.",
+    "Sample 6: 6, 11, 9, 56, 1, 3, 11, 10, 11, 2.",
+    "IM’s MADs: Learning to Read 0.94 and 5.16; Science Experiments 1.56 and 8.8; Trivia 8.9 and 21.82 years."
+   ],
+   "checks": [
+    "Found the means 45.7, 7.4 and 12, and matched each to a show",
+    "Found the MADs, from 0.94 for sample 1 to 21.82 for sample 4",
+    "Decided a small MAD means most ages are close to the mean"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "15.3",
+   "kind": "moment",
+   "momentId": "m4",
+   "type": "student",
+   "name": "A student reads the MAD as a count",
+   "where": "About 10 minutes into Activity 15.3. Groups have their MADs and are on the MAD question.",
+   "show": [
+    "What do the different values for the MAD tell you about each group?",
+    "Their work: “Trivia’s MAD is bigger, so more people watch it.”"
+   ],
+   "student": "A student writes: “Trivia’s MAD is bigger, so more people watch it.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student says the MAD tells how spread out the ages are.",
+   "say": [
+    "What does a MAD of 8.9 years tell you about the ages?"
+   ],
+   "goingOn": "They compare the MADs. But the MAD tells how spread out the ages are, not how many viewers there are.",
+   "avoid": "Defining the MAD for them.",
+   "ifNot": "Are Trivia’s ages close to the mean, or spread out?",
+   "checks": [
+    "Sent the student back to the ages in the sample",
+    "Let the student say what the MAD measures",
+    "Didn’t define the MAD for them"
+   ]
+  },
+  {
+   "id": "math:15.4",
+   "activityId": "15.4",
+   "kind": "math",
+   "type": "task",
+   "name": "Estimate for all the reviews yourself",
+   "where": "Before class. Answer every question as a strong student would.",
+   "show": [
+    "A movie rating website has many people rate a new movie on a scale of 0 to 100. Here is a dot plot showing a random sample of 20 of these reviews.",
+    "Would the mean or median be a better measure for the center of this data? Explain your reasoning.",
+    "Use the sample to estimate the measure of center that you chose for all the reviews.",
+    "For this sample, the mean absolute deviation is 19.6, and the interquartile range is 15. Which of these values is associated with the measure of center that you chose?",
+    "Movies must have an average rating of 75 or more from all the reviews on the website to be considered for an award. Do you think this movie will be considered for the award? Use the measure of center and measure of variability that you chose to justify your answer."
+   ],
+   "ask": "Answer all four questions. Justify the award with a measure of center and of variability.",
+   "aim": "Know IM’s choice, estimate and award reason, and why the IQR fits.",
+   "notes": [
+    "The dot plot: one review each at 10, 20, 30 and 60. Then 2 at 80, 3 at 85, 3 at 90, 5 at 95 and 3 at 100.",
+    "IM: the median, 90, with the IQR. The first quartile is 80, so at least 75% of the sample’s ratings were 80 or higher."
+   ],
+   "checks": [
+    "Chose the median because the data is not symmetric",
+    "Estimated a median of 90 for all the reviews, with the IQR of 15",
+    "Justified the award with the first quartile, 80, above 75"
+   ]
+  },
+  {
+   "id": "launch:15.4",
+   "activityId": "15.4",
+   "kind": "rounds",
+   "type": "routine",
+   "routine": "MLR6: Three Reads",
+   "language": true,
+   "name": "Read the movie reviews three times",
+   "where": "Start of Activity 15.4. Groups of 3 sit together. The scenario and dot plot are up, with the questions covered.",
+   "show": [
+    "A movie rating website has many people rate a new movie on a scale of 0 to 100. Here is a dot plot showing a random sample of 20 of these reviews.",
+    "On the board: the dot plot of the 20 reviews. The questions are covered."
+   ],
+   "ask": "Read the scenario aloud three times. Ask one question after each read.",
+   "aim": "Students know the situation, the numbers, and ask their own questions.",
+   "rounds": [
+    {
+     "ask": "You’ve read it once. What do you ask?",
+     "aim": "Students say what the situation is, with no numbers."
+    },
+    {
+     "ask": "You’ve read it twice. What do you ask?",
+     "aim": "Students say what the ratings and the dots show."
+    },
+    {
+     "ask": "You’ve read it three times. What do you ask?",
+     "aim": "Students write math questions about the reviews, then share with a partner."
+    }
+   ],
+   "checks": [
+    "Read 1: asked what the situation is, with no numbers",
+    "Read 2: asked what the numbers and the dots show",
+    "Read 3: asked for questions about the reviews before showing IM’s"
+   ],
+   "why": "IM has students ask their own questions before they see IM’s. Questions about center and variability set up the award question.",
+   "runIt": [
+    "Read 1: read the scenario aloud. Ask what it is about, with no numbers.",
+    "Read 2: read it again. Ask what the numbers and the dots show.",
+    "Read 3: read once more. Students write questions, share with a partner, then one or two pairs share.",
+    "Amplify questions about center and variability, then reveal IM’s questions.",
+    "If short, stop at two reads."
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "15.4",
+   "kind": "moment",
+   "momentId": "m9",
+   "type": "decision",
+   "name": "Hold off the answers",
+   "where": "About 2 minutes into Activity 15.4. You have asked for questions. IM’s questions are still covered.",
+   "show": [
+    "Students call out: “It’s a good movie!” “The middle is 90!”"
+   ],
+   "student": "Students call out answers, and nobody writes a question.",
+   "ask": "What do you say before the next student calls out?",
+   "aim": "Every student writes one question about the reviews first.",
+   "say": [
+    "No answers yet. Write one question about these reviews."
+   ],
+   "why": "IM’s routine lets students get inside the context before they answer. Their own questions about center and spread lead to the award question.",
+   "checks": [
+    "Held off the answers",
+    "Asked each student to write a question",
+    "Didn’t reveal IM’s questions early"
+   ]
+  },
+  {
+   "id": "release:15.4",
+   "activityId": "15.4",
+   "kind": "release",
+   "type": "send",
+   "routine": "MLR8: Discussion Supports",
+   "language": true,
+   "name": "Send groups to estimate and decide",
+   "where": "About 3 minutes into Activity 15.4. Three Reads just ended and IM’s questions are showing.",
+   "ask": "What must every group decide, and when do students talk? What do you tell the class?",
+   "aim": "Groups choose a measure, estimate it, and use the variability to decide.",
+   "say": [
+    "Choose a measure of center, estimate it for all the reviews, then use the variability to decide."
+   ],
+   "notes": [
+    "Success criteria: Choose a measure of center and say why. Estimate it for all the reviews. Use the variability to decide about the award.",
+    "When students talk: each student tells the group their estimate and why to trust it.",
+    "They use the supports for their level, posted by level."
+   ],
+   "checks": [
+    "Told groups to choose, estimate and then decide",
+    "Pointed to the supports for each level on the board",
+    "Named when each student shares their estimate"
+   ],
+   "sounds": "Based on the random sample, I estimate the median of the population of reviews is about 90, because the sample’s IQR is only 15.",
+   "why": "The cool-down asks which estimate is more likely to be accurate. A group that uses the IQR for the award has practiced that reason."
+  },
+  {
+   "id": "m6",
+   "activityId": "15.4",
+   "kind": "moment",
+   "momentId": "m6",
+   "type": "student",
+   "name": "A student picks the mean for the reviews",
+   "where": "About 4 minutes into Activity 15.4. Groups are on the first question.",
+   "show": [
+    "Would the mean or median be a better measure for the center of this data? Explain your reasoning.",
+    "Their work: “The mean, because it uses every review.”"
+   ],
+   "student": "A student writes: “The mean, because it uses every review.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student chooses the measure from the shape of the data.",
+   "say": [
+    "Look at the shape. Is this data symmetric?"
+   ],
+   "goingOn": "They know the mean uses every value. The low ratings at 10, 20 and 30 pull it down; the data is not symmetric.",
+   "avoid": "Telling them the median is always better.",
+   "ifNot": "Where are most of the dots, and where are the few low ones?",
+   "checks": [
+    "Sent the student to the shape of the dot plot",
+    "Let the student decide which measure fits",
+    "Didn’t say the median is always better"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "15.4",
+   "kind": "levels",
+   "type": "language",
+   "momentId": "m7",
+   "language": true,
+   "name": "Help a student justify the estimate",
+   "where": "About 7 minutes into Activity 15.4. Groups are on the award question. The supports for each level are on the board.",
+   "show": [
+    "Movies must have an average rating of 75 or more from all the reviews on the website to be considered for an award. Do you think this movie will be considered for the award? Use the measure of center and measure of variability that you chose to justify your answer.",
+    "The supports for each level are on the board."
+   ],
+   "student": "On the award question, a student says: “Yes. 90.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student names the estimate and uses the variability to back it up.",
+   "say": [
+    "What is 90? Say your estimate for all the reviews."
+   ],
+   "goingOn": "They have the estimate. They need to say what 90 is, and how the variability backs it up.",
+   "ifNot": "Where is 90 on the dot plot, and what does it stand for?",
+   "sounds": "Based on the random sample, I estimate the median of the population of reviews is about 90, because the sample’s IQR is only 15.",
+   "checks": [
+    "Asked every level what the 90 is",
+    "Gave their level’s supports or a way in without words",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "synth:15.4",
+   "activityId": "15.4",
+   "kind": "synthesis",
+   "type": "routine",
+   "routine": "MLR2: Collect and Display",
+   "language": true,
+   "name": "Collect what makes an estimate trustworthy",
+   "where": "About 8 minutes into Activity 15.4. Groups have finished. You bring the class together at the board.",
+   "show": [
+    "Which measure of center did you choose and why?",
+    "A random sample of 20 reviews for another movie has a median of 90 as well, but its IQR is 30. Do you think this movie is more or less likely to be considered for the award?"
+   ],
+   "ask": "Groups share their choice. What do you write, and what do you ask next?",
+   "aim": "Students say more variability makes an estimate harder to trust.",
+   "notes": [
+    "IM: the median, since the distribution is not symmetric.",
+    "IM: less likely, since there is more variability in the sample, so it is harder to estimate the median for all of the reviews."
+   ],
+   "say": [
+    "Which measure of center did you choose and why?",
+    "A random sample of 20 reviews for another movie has a median of 90 as well, but its IQR is 30. Do you think this movie is more or less likely to be considered for the award?"
+   ],
+   "checks": [
+    "Wrote students’ reasons in their own words",
+    "Added “symmetric” and “variability” beside their words",
+    "Asked about the movie with an IQR of 30"
+   ],
+   "sounds": "The estimate from the first movie’s sample is more likely to be accurate, because that sample has less variability.",
+   "avoid": "Telling the class the second movie is less likely before they decide.",
+   "ifNot": "Which sample’s median would you trust more to be close to the median for all the reviews?",
+   "why": "IM wants students to use the variability to judge how much to trust an estimate. The display keeps their reasons up for the lesson synthesis.",
+   "runIt": [
+    "Ask which measure groups chose and why; scribe two answers.",
+    "Write “symmetric” and “median” beside their words.",
+    "Ask about the movie with the same median and an IQR of 30.",
+    "Scribe answers beside “variability”; leave the display up."
+   ]
+  }
+ ]
+}

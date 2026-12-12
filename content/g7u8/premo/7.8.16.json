@@ -1,0 +1,442 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 16.3 (A New Comic Book Hero). Students find the proportion who want a flying hero in three samples of different sizes, compare them, and decide which heroes should fly. The cool-down asks the same: find a sample proportion (7 of 10 reactions) and decide what it says about all reactions. 16.2 (Reaction Times) was the other choice: it introduces proportion, but its English-learner support is MLR7 Compare and Connect, which can’t run the plan’s synthesis (MLR1 or MLR2). 16.4 is optional.",
+  "IM’s English-learner support for 16.3 is MLR1 Stronger and Clearer Each Time, at the synthesis: students meet 2–3 partners with their answer to “Would you give the ability to fly to any of the new heroes?”, then revise. The run-routine (m8) follows it; the breakdown (m10) is partners saying “looks good” with no question.",
+  "Testable object: each student’s written fly decision, the answer to the last question, with the proportions behind it. The MLR1 rounds test it with IM’s prompts (“Which proportions did you consider?”), and IM’s discussion tests it again: Mysterious Planets’ 0.35 was the most popular choice.",
+  "Goal: IM gives three learning goals. The cool-down tests goal 3 (use the proportion of a random sample to make inferences about the population, and explain the reasoning) and, in its first question, goal 2 (what a proportion is). The plan’s CLO is built on goal 3. Goal 1 (compare proportions from different samples) is the crux’s third question.",
+  "unit.json’s language progression lists Lesson 16 under justify (“reasoning about samples and populations”). Terminology: proportion is receptive; representative sample is productive. The CLO function is justify. Precise terms: proportion, representative sample (the productive term) and estimate.",
+  "IM’s own moments: the 10-minute times (m1, IM’s narrative), the class standing for the school (m2, IM’s synthesis), part out of whole (m3, IM’s misconception), why the estimate missed 0.5 (m4, IM’s synthesis), 0.35 as the most popular choice (m7, IM’s synthesis), Stronger and Clearer and its slipping (m8, m10). Premo’s: 809.6 readers (m5), counts instead of proportions (m6), the language moment (m9) and the one survey against 50 samples (m11).",
+  "Math checked by hand. Warm-up: 24 times; seven 5s, so 7/24; nine over 10 (20, 15, 15, 20, 15, 18, 25, 12, 30), so 9/24, or 15/24 with the six 10s; 9/24 of 720 is 270 and 15/24 of 720 is 450. 16.2: IM’s sample has 8 of 20 under 0.4 (0.38, 0.39, 0.34, 0.3, 0.36, 0.31, 0.35, 0.36); 8 ÷ 20 = 0.4; 0.4 × 120 = 48; the population proportion 0.5 is 60 of 120. 16.3: fly is responses 1, 4, 5, 7, 10, 13, 16, 18, so 8 of 20 = 0.4; freeze is 9 of 20; 0.4 × 2,024 = 809.6, about 810; 42 ÷ 60 = 0.7; 14 ÷ 40 = 0.35. Cool-down: 7 of the 10 amounts are over 48 (48.2, 48.3, 48.5, 48.1, 48.2, 48.4, 48.3), so 0.7. Lesson synthesis: 0.45 × 3,000 = 1,350.",
+  "16.4 dot plots, read from the page images: Super Sam has 50 dots (3, 3, 11, 10, 8, 7, 4, 2, 1, 1 from 0.1 to 0.55), center near 0.25 to 0.3; 40 of the 50 are from 0.2 to 0.4, so IM’s “Yes” holds for an estimate of 0.3. Beyond Human: 50 dots from 0.63 to 0.84, all over 0.6. Mysterious Planets: 50 dots from 0.33 to 0.67, center near 0.5.",
+  "Worth a reviewer’s eye: IM’s 16.3 response 3 calls Mysterious Planets (0.35) close to Super Sam (0.4). In 16.4, Mysterious Planets’ 50 samples center near 0.5 and Super Sam’s near 0.3. So the one survey of 40 was low. Premo uses this in m11 and does not change IM’s text.",
+  "IM’s image description for the Mysterious Planets dot plot says “in increments of 0 point 5”; the page shows 0.05. Kept as written.",
+  "Three Reads in 16.3’s 15 minutes is tight beside IM’s Notice and Wonder and the MLR1 rounds. The cut folds Notice and Wonder into the second read and runs one partner round."
+ ],
+ "crux": "16.3",
+ "cruxWhy": "16.3 is where students turn three samples into proportions and use them to decide about all readers. The cool-down asks the same of the chemist’s 10 reactions. IM’s language support for 16.3 is Stronger and Clearer Each Time.",
+ "object": {
+  "name": "the fly decision",
+  "what": "Each student’s written answer to IM’s last question: give the new heroes the ability to fly, or not, using the proportions they found. Partners then press on it: which proportions did you consider?"
+ },
+ "goal": "Students find the proportion of a sample in a category. They use it to estimate for the whole population, and explain why it is only an estimate.",
+ "rigorCheck": "Does every student still write a fly decision with proportions, and revise it with a partner, before the cool-down?",
+ "watchFor": {
+  "16.1": "“More than 10 is 15 out of 24. I counted the 10s.”",
+  "16.2": "“The proportion is 8 to 12.”",
+  "16.3": "“Beyond Human has 42. That’s way more than 8.”",
+  "16.4": "“Mysterious Planets is 0.35. That’s what the survey said.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "16.1",
+   "kind": "student-thinking",
+   "see": "A student writes: “More than 10 is 15 out of 24. I counted the 10s.”",
+   "means": "IM accepts this. The times are whole numbers, so a 10 may really be a bit more than 10.",
+   "say": "Does 10 count as more than 10? What might a 10 really be?",
+   "dont": "Mark it wrong.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Monitor for students who include the 10 minute times for the second and third questions as well as those who do not."
+  },
+  {
+   "id": "m2",
+   "activityId": "16.1",
+   "kind": "student-thinking",
+   "see": "A student writes: “Yes. 270 students in the school take more than 10 minutes.”",
+   "means": "The arithmetic is right. But it only works if this class is like the whole school.",
+   "say": "Is this one class like the whole school? How might it differ?",
+   "dont": "Tell them the answer is wrong.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "explain that answering the third question with the data at hand is only accurate if the sample data is representative of the school."
+  },
+  {
+   "id": "m3",
+   "activityId": "16.2",
+   "kind": "im-misconception",
+   "see": "On the proportion question, a student writes: “8 to 12. Eight were fast and twelve were slow.”",
+   "means": "They compared the two parts, as in ratio work. A proportion is part out of the whole sample, so it is between 0 and 1.",
+   "say": "Out of how many reaction times did you pick?",
+   "dont": "Write 8 over 20 for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "This is a “part out of whole” fraction, which will be a number between 0 and 1.",
+   "rehearse": true,
+   "criteria": [
+    "Asked how many times were in the whole sample",
+    "Let the student rewrite it as part of the whole",
+    "Didn’t write the fraction for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "16.2",
+   "kind": "student-thinking",
+   "see": "After you share the actual proportion, a pair says: “We got 0.4, not 0.5. Our sample was wrong.”",
+   "means": "They expect a sample to match the population exactly. Each random sample differs a little, but should be close.",
+   "say": "Look at the class’s proportions. Did anyone get exactly 0.5?",
+   "dont": "Tell them they must have drawn wrong.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Each sample might be slightly different since they do not include all of the values, but they should be close.",
+   "rehearse": true,
+   "criteria": [
+    "Sent the pair to the class’s proportions",
+    "Let them see that samples vary",
+    "Didn’t blame how they drew the slips"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "16.3",
+   "kind": "student-thinking",
+   "see": "On the readers question, a student writes: “809.6 readers want the hero to fly.”",
+   "means": "The multiplication is right. But readers are whole people, and it is an estimate from 20 readers.",
+   "say": "Can part of a reader want to fly? Is this number exact?",
+   "dont": "Just round it for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m6",
+   "activityId": "16.3",
+   "kind": "student-thinking",
+   "see": "On the question about the three comics, a student writes: “Beyond Human has 42. That’s way more than 8.”",
+   "means": "They compare counts from samples of different sizes. Only proportions compare fairly: 42 out of 60 against 8 out of 20.",
+   "say": "42 out of how many? What proportion is that?",
+   "dont": "Divide 42 by 60 for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked how many people were in each sample",
+    "Let the student find each proportion",
+    "Didn’t do the division for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "16.3",
+   "kind": "student-thinking",
+   "see": "On the fly decision, a student writes: “No fly for Mysterious Planets. 0.35 is less than half.”",
+   "means": "Less than half is a fair test. But IM points out 0.35 was the most popular choice; the rest split three ways or more.",
+   "say": "What did the other readers choose? Was any one power bigger?",
+   "dont": "Tell them to change their answer.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Although the proportion of responses from the Mysterious Planets sample who chose flight was only 0.35, it was the most popular choice"
+  },
+  {
+   "id": "m8",
+   "activityId": "16.3",
+   "kind": "run-routine",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "Pairs have written their fly decisions. You ask each student to take theirs to a new partner.",
+   "means": "Stronger and Clearer Each Time (MLR 1) has students share with 2–3 partners, who press for detail. They borrow ideas and words, then revise.",
+   "say": "Read your fly decision to a partner. Listener, ask about the proportions.",
+   "runSheet": [
+    {
+     "step": "Each student has a written answer to “Would you give the ability to fly to any of the new heroes?” (IM)."
+    },
+    {
+     "step": "Students meet a partner and read it aloud. IM suggests 2–3 partners; run as many as time allows."
+    },
+    {
+     "step": "Listeners use IM’s prompts: “Which proportions did you consider?” “How did you calculate each proportion?” (IM)."
+    },
+    {
+     "step": "Give 1–2 minutes to revise the writing (IM)."
+    }
+   ],
+   "dont": "Skip the writing and go straight to sharing.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Give students 1–2 minutes to revise their writing based on the feedback they received.",
+   "rehearse": true,
+   "criteria": [
+    "Had every student write a decision first",
+    "Gave listeners IM’s prompts about the proportions",
+    "Left time to revise the writing"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "16.3",
+   "kind": "language",
+   "see": "Asked about the fly decision, a student points at the Beyond Human line and says: “Beyond Human. Fly. More.”",
+   "means": "They have the decision and the reason. They need words for more of what: the proportion of the sample.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to the people who want fly. Out of how many?",
+     "move": "They point to 42 and to 60, then try the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write each comic’s fly count over its sample size, then circle the largest."
+    },
+    "developing": {
+     "say": "More what? Say it with the frame.",
+     "move": "With the supports for their level, they say the decision and the proportion behind it. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They place the three proportions on a line from 0 to 1 and mark one half."
+    },
+    "expanding": {
+     "say": "Which proportion? And how sure can the authors be?",
+     "move": "They justify the decision with the proportion, and say why it is only an estimate. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark the three samples by size and star the one they trust most."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level for the proportion behind the decision",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "16.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "In the round, a partner listens to a fly decision and says: “Looks good.” Nobody asks anything, and nothing is revised.",
+   "means": "Stronger and Clearer only works if listeners press for detail. Without a question, the second draft is the first.",
+   "say": "Listener, ask one question. Try “Which proportions did you consider?”",
+   "dont": "Let the round end without a question.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Provide prompts for feedback that will help students strengthen their ideas and clarify their language.",
+   "rehearse": true,
+   "criteria": [
+    "Got each listener to ask at least one question",
+    "Pointed them to IM’s feedback prompts",
+    "Didn’t let a round end with only “looks good”"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "16.4",
+   "kind": "student-thinking",
+   "see": "For Mysterious Planets, a student writes: “About 0.35. That’s what the survey said.”",
+   "means": "They trust the one survey over 50 samples. The 50 dots center near 0.5, so that survey was on the low side.",
+   "say": "Where is the center of these 50 dots?",
+   "dont": "Tell them the survey was wrong.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "16.1",
+   "type": "almost",
+   "says": "“More than 10 is 15 out of 24.”",
+   "why": "They count the six 10s. The times are whole numbers, so IM accepts both.",
+   "shows": "They can find a category’s fraction. Deciding what belongs in it is next.",
+   "from": "im",
+   "evidence": "Monitor for students who include the 10 minute times for the second and third questions as well as those who do not."
+  },
+  {
+   "activityId": "16.2",
+   "type": "error",
+   "says": "“The proportion is 8 to 12.”",
+   "why": "They compare fast to slow, as in ratio work, not fast to the whole sample.",
+   "shows": "They can count a category. Part out of whole is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.2",
+   "type": "build",
+   "says": "“0.4 since the sample was chosen at random and is likely representative.”",
+   "why": "They use the sample’s proportion for all twelfth graders, and say why.",
+   "shows": "They can estimate a population proportion from a random sample.",
+   "from": "im",
+   "evidence": "0.4 since the sample was chosen at random and is likely representative."
+  },
+  {
+   "activityId": "16.2",
+   "type": "almost",
+   "says": "“We got 0.4, not 0.5. Our sample was wrong.”",
+   "why": "They expect the sample to match the population exactly.",
+   "shows": "They compare with the actual proportion. Seeing samples vary is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.2",
+   "type": "stretch",
+   "says": "“With 40 reaction times, our estimate would be more accurate.”",
+   "why": "They link a larger sample to more information.",
+   "shows": "They see why sample size matters for an estimate.",
+   "from": "im",
+   "evidence": "The estimate should be more accurate since there is more information available."
+  },
+  {
+   "activityId": "16.3",
+   "type": "build",
+   "says": "“Mysterious Planets is 0.35, close to 0.4. Beyond Human is 0.7.”",
+   "why": "They compare the three proportions, not the counts.",
+   "shows": "They can compare samples of different sizes fairly.",
+   "from": "im",
+   "evidence": "the proportion for Mysterious Planets is 0.35 which is close to the 0.4 for The Adventures of Super Sam while the proportion for Beyond Human is 0.7."
+  },
+  {
+   "activityId": "16.3",
+   "type": "error",
+   "says": "“Beyond Human has 42. That’s way more than 8.”",
+   "why": "They compare counts from samples of 60 and 20.",
+   "shows": "They read the data. Dividing by each sample size is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.3",
+   "type": "almost",
+   "says": "“No fly for Mysterious Planets. 0.35 is less than half.”",
+   "why": "Less than half is a fair test, but 0.35 may still be the most popular choice.",
+   "shows": "They use the proportion to decide. Weighing the other choices is next.",
+   "from": "im",
+   "evidence": "Although the proportion of responses from the Mysterious Planets sample who chose flight was only 0.35, it was the most popular choice"
+  },
+  {
+   "activityId": "16.3",
+   "type": "build",
+   "says": "“Only Beyond Human. In Super Sam, more people voted for freeze than fly.”",
+   "why": "They check the other choices, not only the fly proportion.",
+   "shows": "They justify a decision with the whole sample.",
+   "from": "im",
+   "evidence": "In the data for The Adventures of Super Sam, more people voted for freeze than fly"
+  },
+  {
+   "activityId": "16.3",
+   "type": "language",
+   "says": "“Beyond Human. Fly. More.”",
+   "why": "The decision is ahead of the words for it.",
+   "shows": "They know which hero should fly. Naming the proportion is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.3",
+   "type": "stretch",
+   "says": "“Beyond Human has the largest sample, so it may be the most accurate.”",
+   "why": "They weigh how much to trust each estimate.",
+   "shows": "They link sample size to accuracy, ready for 16.4.",
+   "from": "im",
+   "evidence": "has the largest sample, so it may be the most accurate."
+  },
+  {
+   "activityId": "16.3",
+   "type": "almost",
+   "says": "“809.6 readers want the hero to fly.”",
+   "why": "The multiplication is right, but it reads as an exact count.",
+   "shows": "They can scale a proportion. Calling it an estimate is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.4",
+   "type": "error",
+   "says": "“Mysterious Planets is 0.35. That’s what the survey said.”",
+   "why": "They trust one survey over the 50 samples on the dot plot.",
+   "shows": "They connect the two activities. Reading the center of many samples is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.4",
+   "type": "stretch",
+   "says": "“About 0.5, but the values are quite varied.”",
+   "why": "They read both the center and the spread of the samples.",
+   "shows": "They see why the Mysterious Planets decision is hard.",
+   "from": "im",
+   "evidence": "Not only do we estimate the population proportion to be about 0.5, but the values are quite varied among all the sample proportions."
+  }
+ ],
+ "predict": {
+  "context": "Students have the Super Sam table and the other two surveys: 42 out of 60, and 14 out of 40. They decide which new heroes should fly, using proportions.",
+  "question": "What will students’ fly decisions say, and what will they rest on?",
+  "countQuestion": "How many students will compare the counts 42, 8 and 14 instead of proportions?",
+  "countUnit": "students will compare counts.",
+  "tell": "If many do, the fly decisions rest on sample size, not proportion. That is the third moment you’ll rehearse.",
+  "activityIds": [
+   "16.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR1: Stronger and Clearer Each Time",
+  "phase": "synthesis",
+  "produceToday": [
+   "proportion",
+   "representative sample",
+   "estimate",
+   "sample",
+   "population",
+   "because",
+   "so",
+   "although",
+   "if"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "They write the fly decision with the frame, then read it to a partner, pointing to the numbers they used. They can work it out first in any language they share with a partner.",
+    "frame": "I would ___ because the proportion is ___.",
+    "does": "They can find which comic has the most people wanting fly.",
+    "reaching": "Saying the decision and the proportion behind it.",
+    "stretch": "I would ___ because the proportion of the sample that ___ is ___."
+   },
+   "developing": {
+    "entry": "They write the decision with a proportion, using their supports, and borrow words from their partners when they revise. They can work it out first in any language they share with a partner.",
+    "frame": "I would ___ because the proportion of the sample that ___ is ___.",
+    "does": "They can find each proportion and pick the largest.",
+    "reaching": "Justifying a decision with proportions, not counts.",
+    "stretch": "This estimate may be the most accurate because ___."
+   },
+   "expanding": {
+    "entry": "They weigh the proportions, the other choices and the sample sizes, and revise after each partner. They can work it out first in any language they share with a partner.",
+    "frame": "Although the proportion for ___ is only ___, ___ because ___.",
+    "does": "They can justify a decision with proportions.",
+    "reaching": "Saying how sure a decision can be from one sample.",
+    "stretch": "If it is a representative sample, about ___ of the population ___, but another sample could ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "16.1",
+   "note": "If short, take the 5-minute question quickly. Keep the 10-minute debate and whether one class stands for the school."
+  },
+  {
+   "activityId": "16.2",
+   "note": "If short, give pairs 8 minutes to sample, not 10. Never cut sharing the class’s proportions."
+  },
+  {
+   "activityId": "16.3",
+   "note": "If short, fold Notice and Wonder into the second read and run one partner round. Never cut the fly decision or its revision."
+  },
+  {
+   "activityId": "16.4",
+   "note": "Optional in IM. If short, skip it; if run, keep why Mysterious Planets is hard."
+  }
+ ],
+ "neverCut": [
+  "Every student writes a fly decision with proportions",
+  "At least one partner round, with a question",
+  "Revising the writing after feedback",
+  "IM’s question on Mysterious Planets’ most popular choice"
+ ],
+ "inClass": {
+  "launch": "If you were in charge of these three comics, would you give the ability to fly to any of the new heroes? Explain your reasoning using the proportions you calculated.",
+  "launchFrom": "im",
+  "momentIds": [
+   "m6",
+   "m9",
+   "m10"
+  ],
+  "sequence": [
+   "A student who gives fly to all three, with proportions",
+   "A student who gives fly only to Beyond Human, because freeze beat fly",
+   "A student who says which estimate to trust most, and why"
+  ]
+ },
+ "beforeClass": [
+  "One paper bag of slips from the Reaction Times blackline master for every 2 students (IM).",
+  "The tables from 16.3’s task, ready to display for Notice and Wonder (IM).",
+  "IM’s feedback prompts posted for the partner rounds: “Which proportions did you consider?” and “How did you calculate each proportion?”"
+ ]
+}

@@ -1,0 +1,425 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 7.7.13 and 7.7.1.",
+  "Crux is 16.2 (Foam Play Structure). Both 16.2 and 16.3 apply volume and surface area with proportional reasoning; IM calls 16.3 “another opportunity” to do so. 16.2 is the only task that needs both measures, a surface area of a prism and a unit price from a table. The cool-down asks for a surface area (without the bottom) and then a rate. 16.3 needs only volume.",
+  "IM’s English-learner support for 16.2 is MLR7 Compare and Connect, in the synthesis, and IM lists MLR7 for 16.2. The run-routine (m3) follows IM’s support: display strategies for the area of the base side by side, ask what is the same and different, amplify the way the figure was decomposed. m4 (students compare answers, not decompositions) is Premo’s reading of IM’s listen-for. Three Reads is in the plan as for every crux.",
+  "Testable object: the volume-or-surface-area call. In 16.1 every student labels each of Noah’s situations surface area or volume, and says why. In 16.2 they make the same call for foam (fills: volume) and vinyl (covers: surface area) before calculating. The cool-down asks for it again: paint covers, so surface area.",
+  "Goal: IM gives one goal. The CLO rests on it. Mode is orally and in writing.",
+  "unit.json’s language progression names Lessons 15 and 16 for interpret: situations involving volume and surface area. IM’s goal says explain. The CLO takes explain as its function, with interpret as the second. unit.json has no terminology for Lesson 16. Precise terms: “volume” and “surface area” (IM’s task and responses), “area of the base” (IM’s synthesis) and “unit price” (IM’s anticipated misconception).",
+  "IM’s own moments: covering or filling in 16.1 (m1); the weight of the foam (m2); MLR7 (m3, m4); 0.8¢ read as $0.80 (m5); 15 bags (m9). Premo’s: the language moment (m6), the vinyl without the two bases (m7), the 36 by 10 rectangle as the base (m8), and 1.5 used for the area’s scale factor (m10).",
+  "Math checked by hand. 16.2 base, read off the print: a step 8 wide and 5 tall (40), a middle block 10 wide and 10 tall (100), and under the slope a strip 18 by 2 (36) with a right triangle 18 by 8 (72); 18 = 36 − 8 − 10. Area 248; volume 248 × 20 = 4,960. Perimeter 5 + 8 + 5 + 10 + 20 + 2 + 36 = 86; surface area 86 × 20 + 2 × 248 = 1,720 + 496 = 2,216. The slope is the square root of 18 × 18 + 8 × 8 = 388, about 19.7: IM rounds it to 20. Foam 4,960 × 0.008 = 39.68. Vinyl 0.45 ÷ 75 = 0.75 ÷ 125 = 0.006 per square inch; 2,216 × 0.006 = 13.296. Total 52.98. 0.8¢ read as $0.80 gives 4,960 × 0.8 = 3,968. Block 36 × 20 × 10 = 7,200; 7,200 − 4,960 = 2,240; × 0.008 = 17.92. Bottom 720 × 0.006 = 4.32. Extension: the cut is through the 10-inch block, two new faces of 10 × 20. 16.3: 1,146 × 10 = 11,460; ÷ 14 = 818.6, so 819. 3/10 × 14 = 4.2; 2.25 × 4.2 = 9.45; 13.65, so 14 bags; 19.50 ÷ 6 = 3.25; 14 × 3.25 = 45.50. With 1.5 instead of 2.25: 6.3. Hexagon with side 21: about 1,145.7, IM’s 1,146. Cool-down: 2.5 × 4 = 10, 2 × 5 × 4 = 40, 2 × 2.5 × 5 = 25; 75; 75 ÷ 40 = 1.875, so 2 bottles.",
+  "IM’s text: 16.3’s task names the daycare manager; IM’s response 4, misconception and English-learner support name Andre’s father or dad. The last question in 16.2’s synthesis has no opening quotation mark. The web image description of 16.2’s base says “left 10”; the print goes right 10 across the top. Premo text writes measurements in words and plain numbers, and the cards say what each question asks rather than its number."
+ ],
+ "crux": "16.2",
+ "cruxWhy": "16.2 is the only task that needs both measures. Students decide that foam fills and vinyl covers, find the volume and surface area, then use unit prices. The cool-down asks for a surface area and a rate. IM’s language support for 16.2 is Compare and Connect, in the synthesis.",
+ "object": {
+  "name": "the volume-or-surface-area call",
+  "what": "In 16.1 each student labels Noah’s two situations surface area or volume, and says why. In 16.2 they make the same call for the foam and the vinyl before they calculate."
+ },
+ "goal": "Students decide whether a material fills or covers a prism, find its volume or surface area, and use a unit price for the cost. They explain each step.",
+ "rigorCheck": "Does every student still decide volume or surface area for the foam and the vinyl, find both, and use each unit price?",
+ "watchFor": {
+  "16.1": "“Both are surface area. They’re both boxes.”",
+  "16.2": "“How much foam? We don’t know how heavy it is.”",
+  "16.3": "“The small one needs 5 bags and the big one 10. That’s 15.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "16.1",
+   "kind": "student-thinking",
+   "see": "A student writes “surface area” for both: “They’re both boxes, so it’s the same.”",
+   "means": "They look at the object, not what Noah does with it. Paint covers the outside; clay fills the inside. They need that call for the foam and the vinyl.",
+   "say": "What is Noah doing with each box: covering it or filling it?",
+   "dont": "Tell them which one is volume.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "What are the differences in how Noah is using the boxes in these situations?",
+   "rehearse": true,
+   "criteria": [
+    "Asked what Noah does with each box",
+    "Let the student make the call for the clay",
+    "Didn’t say which one is volume"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "16.2",
+   "kind": "im-misconception",
+   "see": "A student stops at the foam question: “How much foam? We don’t know how heavy it is.”",
+   "means": "They read “how much” as weight. Nothing gives the foam’s weight. The foam fills the structure, so “how much” is its volume.",
+   "say": "Do we know what foam weighs? What else could “how much” mean?",
+   "dont": "Tell them to find the volume.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Point out that they are not given any information about how much the foam weighs",
+   "rehearse": true,
+   "criteria": [
+    "Asked whether the weight is given",
+    "Let the student decide what “how much” means",
+    "Didn’t name volume for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "16.2",
+   "kind": "run-routine",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Work time is over. You picked two or three students who found the area of the base in different ways.",
+   "means": "Compare and Connect puts the ways side by side. IM listens for how the figure was decomposed, and how the area and perimeter of the base were found.",
+   "say": "What is the same and what is different about these approaches?",
+   "runSheet": [
+    {
+     "step": "Display the chosen students’ ways of finding the area of the base, side by side (IM)."
+    },
+    {
+     "step": "Ask what is the same and what is different about each approach (IM)."
+    },
+    {
+     "step": "Amplify comments about the way the figure was decomposed (IM)."
+    },
+    {
+     "step": "Point to how each found the area and the perimeter of the base (IM)."
+    }
+   ],
+   "dont": "Show one way as the right way before they compare.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask students to consider what is the same and what is different about each approach.",
+   "rehearse": true,
+   "criteria": [
+    "Showed two or three ways side by side",
+    "Asked what is the same and what is different",
+    "Amplified how the figure was decomposed"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "16.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Asked what is the same, students say: “They both got 248.” Nobody says how the base was cut up.",
+   "means": "They compare answers, which is a start. The routine works when they compare how each decomposed the base.",
+   "say": "How did each one cut up the base?",
+   "dont": "Accept “same answer” and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "listen for and amplify comments that refer to the way the figure was decomposed.",
+   "rehearse": true,
+   "criteria": [
+    "Moved students from answers to the pieces",
+    "Had them name each way’s rectangles and triangle",
+    "Didn’t accept “same answer” as the comparison"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "16.2",
+   "kind": "im-misconception",
+   "see": "A student writes: “Foam is 4,960 times 0.80. That’s $3,968.”",
+   "means": "They read 0.8¢ as 80 cents. 0.8¢ is less than one cent: 0.008 dollars.",
+   "say": "Is 0.8 cents more or less than 1 cent?",
+   "dont": "Write 0.008 for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Remind students of their work with fractional percentages in a previous unit and that 0.8¢ must be less than 1¢."
+  },
+  {
+   "id": "m6",
+   "activityId": "16.2",
+   "kind": "language",
+   "see": "In partner talk, a student points at the foam and vinyl questions: “Foam, volume. Vinyl, outside. Times.”",
+   "means": "The calls are right. They need to explain why each material needs that measure, and how the unit price gives the cost.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to the foam. Does it fill or cover?",
+     "move": "They point to what the foam fills and what the vinyl covers. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They shade the inside for foam and trace the outside for vinyl."
+    },
+    "developing": {
+     "say": "Why does the foam need the volume? Say it with the frame.",
+     "move": "With the supports for their level, they tell a partner each call and why. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They label each question volume or surface area and draw an arrow to the unit price."
+    },
+    "expanding": {
+     "say": "Explain it so someone who missed today could find the cost.",
+     "move": "They explain each call, the measure, and how the unit price gives the cost. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write the steps in order beside the figure: call, measure, price."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level why each material needs its measure",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "16.2",
+   "kind": "student-thinking",
+   "see": "A student writes: “Vinyl: 86 times 20 is 1,720 square inches.”",
+   "means": "They found the faces around the sides and left out the two bases, the front and the back.",
+   "say": "Is the front of the structure covered too?",
+   "dont": "Add the two bases for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m8",
+   "activityId": "16.2",
+   "kind": "student-thinking",
+   "see": "A student writes: “The base is 36 by 10. That’s 360 square inches.”",
+   "means": "They used the rectangle around the base. The step and the slope cut pieces off it, as IM’s big block of foam does.",
+   "say": "Does the foam fill that whole rectangle?",
+   "dont": "Draw the pieces for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m9",
+   "activityId": "16.3",
+   "kind": "im-misconception",
+   "see": "A student adds: “The small one needs 5 bags and the big one 10. That’s 15.”",
+   "means": "They rounded each sandbox up first. One bag can go into both sandboxes: 4.2 + 9.45 is 13.65, so 14 bags.",
+   "say": "Could sand from one bag go into both sandboxes?",
+   "dont": "Give them 14.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Point out to students that he could pour some of the sand from the same bag into both sandboxes.",
+   "rehearse": true,
+   "criteria": [
+    "Asked whether one bag can serve both sandboxes",
+    "Had the student add before rounding",
+    "Didn’t give the number of bags"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "16.3",
+   "kind": "student-thinking",
+   "see": "A student writes: “The big base is 1.5 times as big. 1.5 times 4.2 is 6.3, so 7 bags.”",
+   "means": "The scale factor 1.5 multiplies the lengths. The area of the base is multiplied by 1.5 times 1.5.",
+   "say": "The sides grow by 1.5. What happens to the area?",
+   "dont": "Tell them to use 2.25.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "16.1",
+   "type": "build",
+   "says": "“Paint covers the outside: surface area. The clay fills the inside: volume.”",
+   "why": "They decide by what Noah does with each box.",
+   "shows": "They can tell which measure a situation needs, IM’s point.",
+   "from": "im",
+   "evidence": "he would need to calculate how much area he needs to cover on the surface of the bird house."
+  },
+  {
+   "activityId": "16.1",
+   "type": "error",
+   "says": "“Both are surface area. They’re both boxes.”",
+   "why": "They look at the object, not its use.",
+   "shows": "They know both measures. Asking what Noah does with the box is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.2",
+   "type": "build",
+   "says": "“40 + 100 + 36 + 72 is 248. Times 20 is 4,960 cubic inches of foam.”",
+   "why": "They decompose the base, then multiply by the height.",
+   "shows": "They can find the volume of a prism with an unusual base, IM’s point.",
+   "from": "im",
+   "evidence": "because the area of the base is 248"
+  },
+  {
+   "activityId": "16.2",
+   "type": "build",
+   "says": "“The perimeter is 86. 86 times 20, plus two bases of 248: 2,216 square inches of vinyl.”",
+   "why": "They cover the sides with the perimeter times the height, then add both bases.",
+   "shows": "They can find the surface area of the prism.",
+   "from": "im",
+   "evidence": "because the perimeter of the base is 86 in"
+  },
+  {
+   "activityId": "16.2",
+   "type": "build",
+   "says": "“Foam: 4,960 × 0.008 is $39.68. Vinyl is $0.006 a square inch: $13.30. Total $52.98.”",
+   "why": "They find each unit price and multiply.",
+   "shows": "They can use proportional reasoning for the cost, IM’s point.",
+   "from": "im",
+   "evidence": "The total cost is $52.98."
+  },
+  {
+   "activityId": "16.2",
+   "type": "error",
+   "says": "“How much foam? We don’t know how heavy it is.”",
+   "why": "They read “how much” as weight.",
+   "shows": "They know foam has a weight. Seeing that it fills a space is next.",
+   "from": "im",
+   "evidence": "students may try to figure out the total mass of foam needed instead of the total volume."
+  },
+  {
+   "activityId": "16.2",
+   "type": "error",
+   "says": "“0.8¢ is 80 cents. The foam costs $3,968.”",
+   "why": "They read 0.8 cents as 0.80 dollars.",
+   "shows": "They know to multiply by the unit price. Checking the unit is next.",
+   "from": "im",
+   "evidence": "Some students might see the 0.8¢ for the unit price and confuse that with $0.80."
+  },
+  {
+   "activityId": "16.2",
+   "type": "almost",
+   "says": "“Vinyl: 86 times 20 is 1,720 square inches.”",
+   "why": "They cover the sides and leave out the front and back.",
+   "shows": "They have the perimeter method. Adding both bases is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.2",
+   "type": "error",
+   "says": "“The base is 36 by 10. That’s 360 square inches.”",
+   "why": "They use the rectangle around the base.",
+   "shows": "They see the base’s width and height. Cutting off the step and slope is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.2",
+   "type": "stretch",
+   "says": "“Two pieces: the foam stays the same, but the vinyl grows by 400 square inches.”",
+   "why": "The cut makes two new faces, each 20 by 10, and no new foam.",
+   "shows": "They can tell how a change affects volume and surface area, IM’s extension.",
+   "from": "im",
+   "evidence": "The volume of foam stays the same."
+  },
+  {
+   "activityId": "16.2",
+   "type": "language",
+   "says": "“Foam, volume. Vinyl, outside. Times.”",
+   "why": "The reasoning is ahead of the words for it.",
+   "shows": "They make the right calls. Explaining why, and the unit price, is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.3",
+   "type": "build",
+   "says": "“1,146 times 10 is 11,460 cubic inches. Divided by 14, about 819 in a bag.”",
+   "why": "They find the volume of sand, then share it among the bags.",
+   "shows": "They can use volume for a rate, IM’s point.",
+   "from": "im",
+   "evidence": "each bag must have 819 cubic inches inside"
+  },
+  {
+   "activityId": "16.3",
+   "type": "error",
+   "says": "“The small one needs 5 bags and the big one 10. That’s 15.”",
+   "why": "They round each sandbox up before adding.",
+   "shows": "They know to round up bags. Adding first is next.",
+   "from": "im",
+   "evidence": "Students may think that Andre’s father needs to purchase 15 bags of sand"
+  },
+  {
+   "activityId": "16.3",
+   "type": "almost",
+   "says": "“The big base is 1.5 times as big. 1.5 times 4.2 is 6.3 bags.”",
+   "why": "They use the scale factor for the area.",
+   "shows": "They scale the sand. Squaring the scale factor for area is next.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Students see a foam play structure, 20 inches deep, with its base’s lengths. They find how much foam and how much vinyl it needs, then the total cost from two unit prices.",
+  "question": "In the warm-up, students decided surface area or volume for Noah. What will they decide for the foam and the vinyl, and will they find both?",
+  "countQuestion": "How many students will find the foam’s volume and the vinyl’s surface area before they use the prices?",
+  "countUnit": "students will find the foam’s volume and the vinyl’s surface area before they use the prices.",
+  "tell": "If few do, students will stall on “how much foam” or use one measure for both. Send them back to their call for Noah: the warm-up moment you’ll rehearse first.",
+  "activityIds": [
+   "16.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR7: Compare and Connect",
+  "phase": "synthesis",
+  "produceToday": [
+   "volume",
+   "surface area",
+   "area of the base",
+   "unit price",
+   "fills",
+   "covers",
+   "because",
+   "then",
+   "so"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In partner talk, they point to what the foam fills and what the vinyl covers. In the synthesis, they point to the pieces of each base. They can work it out first in any language they share with a partner.",
+    "frame": "The ___ needs the ___ of the prism, because it ___.",
+    "does": "They can say whether each material fills or covers the structure.",
+    "reaching": "Saying which measure each material needs, and why.",
+    "stretch": "Then I multiply by the unit price to find the cost."
+   },
+   "developing": {
+    "entry": "In partner talk, they explain each call with their supports. In the synthesis, they say how one way cut up the base. They can work it out first in any language they share with a partner.",
+    "frame": "The ___ needs the ___ of the prism, because it ___. Then I ___.",
+    "does": "They can explain each call and the next step to the cost.",
+    "reaching": "Explaining the steps in order: the call, the measure, then the unit price.",
+    "stretch": "If the material ___ instead, it would need the ___, because ___."
+   },
+   "expanding": {
+    "entry": "In partner talk, they explain each call and the unit prices. In the synthesis, they compare how two ways decomposed the base. They can work it out first in any language they share with a partner.",
+    "frame": "First I decide the ___ needs the ___, because ___. Then I find it and use the unit price, ___.",
+    "does": "They can explain in their own words how each measure leads to a cost.",
+    "reaching": "Explaining how two ways of decomposing the base give the same area.",
+    "stretch": "The cost would change if ___, because the ___ would change."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "16.1",
+   "note": "If short, take one student for each situation and ask IM’s question: covering or filling? Keep it to 5 minutes."
+  },
+  {
+   "activityId": "16.2",
+   "note": "Three Reads takes about 3 minutes: one question per read. If short, take two ways of decomposing the base, not three. Never cut the calls, both measures, or the unit prices."
+  },
+  {
+   "activityId": "16.3",
+   "note": "If short, do the first three questions in pairs and take the last one together, adding the bags before rounding."
+  }
+ ],
+ "neverCut": [
+  "Every student decides volume or surface area for Noah",
+  "Deciding volume or surface area for the foam and the vinyl",
+  "Finding both the volume and the surface area",
+  "Using each unit price for the cost",
+  "Explaining each step, not only the number"
+ ],
+ "inClass": {
+  "launch": "Noah’s paint needed surface area, and his clay needed volume. Which does Kiran’s foam need?",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m2",
+   "m4",
+   "m6"
+  ],
+  "sequence": [
+   "A student who added two rectangles, a strip and a triangle",
+   "A student who decomposed the base another way",
+   "A student who started from the 36 by 10 rectangle and subtracted"
+  ]
+ },
+ "beforeClass": [
+  "The play structure with its lengths on its own slide, and a photo of a foam play structure (IM).",
+  "Work the base once, with the 18 inches under the slope, and both unit prices.",
+  "Calculators for students who need them (IM).",
+  "Optional: the hexagon for 16.3’s launch, books closed (IM)."
+ ]
+}

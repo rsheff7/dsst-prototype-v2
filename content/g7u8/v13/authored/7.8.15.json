@@ -1,0 +1,135 @@
+{
+  "code": "7.8.15",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two. Frame 1 (“Based on the random sample, I estimate the ___ of ___ is about ___, because ___.”) is used for 15.2 and 15.4; frame 2 (“The estimate from ___ is more likely to be accurate, because ___ has less variability.”) for 15.3 and the cool-down.",
+    "15.1 has no strong sentence: the warm-up chooses a measure of center and estimates nothing, so neither frame fits. It falls back to IM’s response (CONTENT-REVIEW D: warm-ups show IM’s own answer).",
+    "Checked by hand: 15.2 sample 1 sums to 61, mean 6.1. 15.3 MADs: sample 1 is 9.4 ÷ 10 = 0.94; sample 5 is 51.6 ÷ 10 = 5.16. 15.4: median 90, IQR 95 − 80 = 15. Cool-down: IM gives about 25 and 50; sample 1’s dots spread far less.",
+    "Pairs come from the plan’s misconceptions and back-pocket questions, in order (one to one in every activity)."
+  ],
+  "clo": {
+    "content": "Students will use a random sample to estimate the center of a population, and judge how accurate the estimate is.",
+    "language": "Students will justify, out loud and in writing, how far to trust an estimate, using the sample’s variability."
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "The estimate from sample 1 is more likely to be accurate, because sample 1 has less variability than sample 2.",
+    "mathChecked": true
+  },
+  "activities": {
+    "15.1": {
+      "stamp": "Choose the measure of center from the shape of the data: the mean for symmetric data, the median when it is not symmetric.",
+      "mathChecked": true,
+      "reads": {
+        "r1": "Four data sets: heights, party ages, backpack weights and books read.",
+        "r2": "Two histograms, a dot plot and a box plot, and the shape of each.",
+        "r3": "Choose the mean or the median for each, and explain why."
+      },
+      "monitor": {
+        "directionsCfs": "Choose the mean or the median for each data set. Say what in the shape made you choose it.",
+        "grouping": "Pairs: 1 minute of quiet work, 2 minutes with a partner, then whole class (IM).",
+        "strategies": "Who names the shape: symmetric or not. Who points to the backpack at 16. Who says the box plot shows the median."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which measure of center did you choose for each data set, and why?",
+          "What measures of variability should be used with each measure of center?"
+        ],
+        "stamps": [
+          "The mean for the symmetric heights; the median for the party ages and backpacks, which are not symmetric (IM).",
+          "The MAD goes with the mean; the IQR goes with the median."
+        ]
+      },
+      "responses": [
+        "Ask: “What would that one point at 16 do to the mean?” Let the student see it moves the mean more than the median.",
+        "Ask: “Is the basketball data symmetric? What does that mean for the mean?” Let the student choose the mean for symmetric data."
+      ]
+    },
+    "15.2": {
+      "stamp": "A random sample’s mean can tell us about all of a show’s viewers. Each sample’s mean points to a different audience.",
+      "strongSentence": "Based on the random sample, I estimate the mean age of all Learning to Read viewers is about 6 years, because sample 1 has a mean of 6.1 years.",
+      "mathChecked": true,
+      "reads": {
+        "r1": "Three TV shows, and a random sample of 10 viewers’ ages for each.",
+        "r2": "Ages in years: sample 1 is young, sample 3 is much older.",
+        "r3": "Find one mean each, share, then match each sample to a show."
+      },
+      "monitor": {
+        "directionsCfs": "Find the mean of your sample and share it. Then match each sample to a show, and explain.",
+        "grouping": "Groups of 3: each person finds one mean in 1 minute, 1 minute to share, then whole class (IM).",
+        "strategies": "Who divides the total by 10. Who matches by the means. Who matches by the show titles alone."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you decide which show matched with which data set?"
+        ],
+        "stamps": [
+          "The shows are meant to appeal to different age groups (IM).",
+          "Sample 1, the youngest, is probably Learning to Read; sample 3, the oldest, is probably Trivia (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “How many viewers is that total for?” Let the student divide the total by 10.",
+        "Ask: “Which sample has the youngest viewers? Which show fits them?” Let the student match by the means."
+      ]
+    },
+    "15.3": {
+      "stamp": "A sample’s mean estimates the population’s mean. A sample with a small MAD is more likely to give an accurate estimate.",
+      "strongSentence": "The estimate from sample 1 is more likely to be accurate, because sample 1 has less variability: its MAD is 0.94 years, and sample 5’s is 5.16 years.",
+      "mathChecked": true,
+      "reads": {
+        "r1": "Three more samples of viewers’ ages for the same three shows.",
+        "r2": "Means first, then one MAD each for a show’s sample.",
+        "r3": "Match the samples, estimate each show’s mean age, and say what the MADs tell us."
+      },
+      "monitor": {
+        "directionsCfs": "Find one mean, then one MAD, and share them. Say what each show’s MAD tells you about its viewers.",
+        "grouping": "Groups of 3: 3 minutes of quiet work, a class check of the matches, 3 more minutes, then whole class (IM).",
+        "strategies": "Who matches by the means. Who says a small MAD means ages close to the mean. Who checks the MAD for the advertiser."
+      },
+      "synthesis": {
+        "prompts": [
+          "Why do you think a sample was used in this situation rather than data from the population?",
+          "If a sample has a large MAD, what does that imply about the population?",
+          "Which estimate of the mean for the population do you expect to be more accurate: the mean from a sample with a large MAD or the mean from a sample with a small MAD? Explain or show your reasoning."
+        ],
+        "stamps": [
+          "There are probably millions of viewers, so it would be difficult to collect all their ages (IM).",
+          "The mean from a sample with a small MAD is more likely to be close to the population’s mean (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “What is the mean of sample 6? Where are most of the ages?” Let the student match by the center.",
+        "Ask: “What does a MAD of 8.9 years tell you about the ages?” If they stall: “Are Trivia’s ages close to the mean, or spread out?” Let the student say what the MAD measures.",
+        "Ask: “With that MAD, how close to 12 are most viewers?” Let the student weigh the spread, not only the mean."
+      ]
+    },
+    "15.4": {
+      "stamp": "Choose a measure of center from the shape, and pair it with its measure of variability. Less variability means a more trustworthy estimate.",
+      "strongSentence": "Based on the random sample, I estimate the median of the population of reviews is about 90, because the sample’s IQR is only 15.",
+      "mathChecked": true,
+      "monitor": {
+        "directionsCfs": "Choose a measure of center and say why. Estimate it for all the reviews. Use the variability to decide about the award.",
+        "grouping": "Groups of 3: 5 minutes of work time in groups, then whole class (IM).",
+        "strategies": "Who chooses the median because the data is not symmetric. Who pairs it with the IQR. Who uses the first quartile for the award."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which measure of center did you choose and why?",
+          "A random sample of 20 reviews for another movie has a median of 90 as well, but its IQR is 30. Do you think this movie is more or less likely to be considered for the award?"
+        ],
+        "stamps": [
+          "The median, since the distribution is not symmetric (IM).",
+          "Less likely: with more variability in the sample, it is harder to estimate the median for all the reviews (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Look at the shape. Is this data symmetric?” If they stall: “Where are most of the dots, and where are the few low ones?” Let the student choose the median.",
+        "Ask: “How do you find the IQR? What does it use?” Let the student pair the IQR with the median.",
+        "Ask: “What is 90? Say your estimate for all the reviews.” If they stall: “Where is 90 on the dot plot, and what does it stand for?” Let the student say the sentence.",
+        "Say: “No answers yet. Write one question about these reviews.” Wait until every student has a question.",
+        "Ask: “Which sample’s median would you trust more? Why?” Let the student weigh the variability."
+      ]
+    }
+  }
+}

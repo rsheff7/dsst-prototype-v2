@@ -1,0 +1,432 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 7.7.13 and 7.7.11.",
+  "Crux is 15.3 (Card Sort: Surface Area or Volume). 15.2 is surface area of a prism students already know, which IM calls an opportunity to find surface area in a context. 15.3 is where the two measures first sit side by side, and IM says its synthesis prepares the cool-down: “they are asked to write about the similarities and differences in the cool down.”",
+  "IM’s English-learner support for 15.3 is MLR7 Compare and Connect, in the synthesis, and IM lists MLR7 for 15.3. The run-routine (m5) follows IM’s support: students share how they decided, compare what is the same and different about each approach, and link the question’s language to volume or surface area. m6 (comparing piles, not reasons) is Premo’s reading of it. Three Reads is in the plan as for every crux.",
+  "Testable object: the melting hypothesis. In 15.1 every student writes whether the ice cube or the crushed ice melts faster, with the same volume of ice. The answer turns on how much ice touches the water, not how much ice there is: that is the surface area and volume split 15.3’s cards test.",
+  "Goal: IM gives three goals. The cool-down (describe similarities and differences between a surface area situation and a volume situation) tests goal 1, compare and contrast, orally and in writing. The CLO rests on goal 1. Goal 2 (decide and justify, orally) is 15.3’s sort; goal 3 (estimate measurements, orally) is 15.3’s second part.",
+  "unit.json’s language progression names Lessons 15 and 16 for interpret: situations involving volume and surface area. The CLO function is compare and contrast, from goal 1, which the cool-down tests; interpret is the second function. Terminology for Lesson 15: productive “surface area.” Precise terms: “surface area,” “volume,” and “square units” and “cubic units” from IM’s student summary.",
+  "I could not see the cards: IM’s Card Sort: Surface Area or Volume blackline master is not in the Teacher Guide or the web text. IM’s response says only that the first three cards in the first column are volume and the rest are surface area. Moments and patterns name no card. Where an example is needed, it comes from IM’s own lesson: the student summary (water a container holds, fabric to cover, paint) and practice problem 2 (a barn, an aquarium, wrapping paper). A reviewer with the blackline master should check m4 and m8.",
+  "IM’s own moments: different hypotheses (m1), the lid doubled (m2), Compare and Connect (m5, m6), the same card with different measurements (m9). Premo’s: the volume found instead (m3), “how much” read as volume (m4), the language moment (m7), surface area worked as volume (m8), the top coated in 15.4 (m10).",
+  "Math checked by hand. 15.2: the heart’s perimeter is four slanted sides of 2.2, two straight sides of 2 and two slanted sides of 6.4: 8.8 + 4 + 12.8 = 25.6 inches. The sides are 25.6 × 2 = 51.2; two hearts are 40 + 40; the total is 131.2 square inches. The lid doubled: 40 + 40 + 102.4 = 182.4. The volume instead: 40 × 2 = 80. Extension: perimeter 80, 80 ÷ 5 = 16; each piece has 16 cm of edge, triangles of height 10 from the candle, 80 square cm of top, 800 cubic cm. 15.4: rectangle 40 × 66 = 2,640, triangles 1,122 and 2,178, base 5,940 (the trapezoid formula agrees: 90 × 66); 5,940 × 70 = 415,800. Coating: 347 − 140 = 207; 207 × 70 = 14,490; 14,490 + 11,880 = 26,370. With the top: 347 × 70 = 24,290; plus 11,880, 36,170.",
+  "IM’s text: 15.3’s synthesis says “how they determined if a question reference volume.” 15.2’s image description reads “assisstance.” 15.2’s English-learner support says “Invite students exchange their displays.” 15.4 response 2 prints an unmatched closing parenthesis. 15.2’s task calls the box’s height its depth. Premo text writes “height” and plain numbers."
+ ],
+ "crux": "15.3",
+ "cruxWhy": "15.3 is the first time surface area and volume sit side by side: students sort questions by which one they need. IM says its synthesis prepares the cool-down. IM’s language support for 15.3 is Compare and Connect, in the synthesis.",
+ "object": {
+  "name": "the melting hypothesis",
+  "what": "Each student’s answer in 15.1: the ice cube or the crushed ice, with the same volume of ice. It turns on how much ice touches the water, not how much ice there is."
+ },
+ "goal": "Students decide whether a question needs the surface area or the volume of a prism. They compare the two: what fills a figure, and what covers it.",
+ "rigorCheck": "Does every student still write a hypothesis, then sort every card and say what the question asks about?",
+ "watchFor": {
+  "15.1": "“Same amount of ice, so they melt at the same rate.”",
+  "15.2": "“The lid nests on the box, so I doubled the sides.”",
+  "15.3": "“It says how much, so it’s volume.”",
+  "15.4": "“The coating is the whole outside: 347 times 70, plus the two ends.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "15.1",
+   "kind": "student-thinking",
+   "see": "In the poll, a student votes for the same rate: “It’s the same amount of ice. Same volume, same melting.”",
+   "means": "They know the volumes are equal, which is right. IM wants them to see that more of the crushed ice touches the warm water.",
+   "say": "Same amount of ice. Is the same amount touching the water?",
+   "dont": "Tell them crushed ice melts faster.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If there are different hypotheses, ask students to explain their choice and ask questions of one another.",
+   "rehearse": true,
+   "criteria": [
+    "Agreed the volumes are the same",
+    "Asked how much ice touches the water",
+    "Let other students question the choice"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "15.2",
+   "kind": "im-misconception",
+   "see": "A student writes: “The lid fits over the box, so I doubled the sides. 40 + 40 + 102.4.”",
+   "means": "They picture a real box of chocolates with a lid. The task’s box is one prism: two hearts and one band of sides.",
+   "say": "Look at the picture. How many bands of sides does this prism have?",
+   "dont": "Cross out the second band for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students who are familiar with actual heart-shaped boxes of chocolate may want to double the lateral area to represent the way the top and bottom pieces nest together.",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the picture",
+    "Had them count the faces of the prism",
+    "Didn’t cross out the second band for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "15.2",
+   "kind": "student-thinking",
+   "see": "A student writes: “40 times 2 is 80. The box needs 80 of cardboard.”",
+   "means": "They found the volume again, as in Lesson 13. Cardboard covers the box, so the question is about surface area.",
+   "say": "Does the cardboard fill the box, or cover it?",
+   "dont": "Tell them to find the surface area.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m4",
+   "activityId": "15.3",
+   "kind": "student-thinking",
+   "see": "A pair puts every card that starts “how much” in the volume pile: “It says how much, so it’s volume.”",
+   "means": "They sort by a word. Both kinds of question ask how much: how much fills it, or how much covers it.",
+   "say": "How much of what? Where does it go on the figure?",
+   "dont": "Move the cards into the right piles.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what the “how much” is of",
+    "Had the pair point to where it goes on the figure",
+    "Didn’t move the cards for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "15.3",
+   "kind": "run-routine",
+   "routine": "MLR7: Compare and Connect",
+   "see": "The class has agreed on the sorted cards. Pairs have worked on one card each and talked with a partner.",
+   "means": "Compare and Connect has students share how they decided and compare the approaches. IM links the language of the question to volume or surface area.",
+   "say": "How do you know volume is being asked about in that question?",
+   "runSheet": [
+    {
+     "step": "Select students to share how they decided if a question was about volume or surface area (IM)."
+    },
+    {
+     "step": "Ask what is the same and what is different about each approach (IM)."
+    },
+    {
+     "step": "Draw attention to the language of the question: what it says about filling or covering (IM)."
+    },
+    {
+     "step": "Students who had the same card share their measurements and compare how reasonable they are (IM)."
+    }
+   ],
+   "dont": "Read out the answer for each card before students explain.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "Draw students’ attention to the relationship between the language of the question and whether the problem examines volume or surface area.",
+   "rehearse": true,
+   "criteria": [
+    "Had students share how they decided",
+    "Asked what is the same and different in the approaches",
+    "Linked the question’s words to the measure"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "15.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Asked to compare, students say: “We put it in volume too.” “Ours was surface area.” Nobody says how they decided.",
+   "means": "They compare piles, not approaches. The routine works when they say what in the question told them.",
+   "say": "Not which pile. What in the question told you?",
+   "dont": "Accept matching piles and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask students to consider what is the same and what is different about each approach.",
+   "rehearse": true,
+   "criteria": [
+    "Moved students from piles to reasons",
+    "Had them point to words in the question",
+    "Didn’t accept a matching pile as the answer"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "15.3",
+   "kind": "language",
+   "see": "In the pair, a student taps two cards in turn: “This one, inside. That one, outside.”",
+   "means": "They see the split between filling and covering, which is right. They need to say what each question asks about and which measure it needs.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me with your hands. Fill it, or cover it?",
+     "move": "They cup their hands to show fill, or wrap them to show cover, then point to the pile. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They cup their hands for filling or wrap them around for covering, then point to the pile."
+    },
+    "developing": {
+     "say": "What does each question ask about? Say it with the frame.",
+     "move": "With the supports for their level, they tell a partner what each question asks about and which measure it needs. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They lay one card from each pile side by side and point to the words that tell."
+    },
+    "expanding": {
+     "say": "Compare the two questions. How are they alike and different?",
+     "move": "They say how the two questions are alike and how they differ, with the units for each. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They sketch the figure twice, shading the inside on one and the outside on the other."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what each question asks about",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "15.3",
+   "kind": "student-thinking",
+   "see": "A pair sorted their card as surface area. Their work: length times width times height, in cubic units.",
+   "means": "They sorted it right, then used the volume they know best. Surface area adds the areas of the faces, in square units.",
+   "say": "Your card is surface area. What do you add up?",
+   "dont": "Write the faces’ areas for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m9",
+   "activityId": "15.3",
+   "kind": "student-thinking",
+   "see": "Two pairs had the same card and got very different answers: “One of us is wrong.”",
+   "means": "Their estimates differ, so their answers differ. The question is whether each set of measurements is reasonable.",
+   "say": "Do both sets of measurements make sense for this object?",
+   "dont": "Pick one answer as right.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask other students who had the same question but used different measurements to share and compare the reasonableness of each answer."
+  },
+  {
+   "id": "m10",
+   "activityId": "15.4",
+   "kind": "student-thinking",
+   "see": "A student writes: “The coating is the whole outside: 347 times 70, plus the two ends.”",
+   "means": "They use the whole perimeter. The tray has no top, so the 140 across the top is not coated.",
+   "say": "Read the last sentence again. Which face isn’t there?",
+   "dont": "Subtract the top for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "15.1",
+   "type": "build",
+   "says": "“The crushed ice. It’s the same amount of ice, but more of it touches the water.”",
+   "why": "They separate how much ice there is from how much touches the water.",
+   "shows": "They see that the same volume can have more surface area, IM’s point.",
+   "from": "im",
+   "evidence": "Since the crushed ice has more places touching the warm water, it should melt faster."
+  },
+  {
+   "activityId": "15.1",
+   "type": "error",
+   "says": "“Same amount of ice, so they melt at the same rate.”",
+   "why": "They look only at how much ice there is.",
+   "shows": "They know the volumes are equal. Looking at what touches the water is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "15.2",
+   "type": "build",
+   "says": "“Two hearts are 40 and 40. The sides are 25.6 times 2, 51.2. The box takes 131.2 square inches.”",
+   "why": "They add the two bases and the band of sides: the perimeter times the height.",
+   "shows": "They can find the surface area of a prism they know the volume of, IM’s point.",
+   "from": "im",
+   "evidence": "The perimeter of the base is 25.6 in, so the area of the long rectangle of the prism is 51.2"
+  },
+  {
+   "activityId": "15.2",
+   "type": "error",
+   "says": "“The lid fits over the box, so I doubled the sides: 40 + 40 + 102.4.”",
+   "why": "They picture a real box with a lid, not the prism.",
+   "shows": "They know the sides are the perimeter times the height. Using the prism drawn is next.",
+   "from": "im",
+   "evidence": "may want to double the lateral area to represent the way the top and bottom pieces nest together."
+  },
+  {
+   "activityId": "15.2",
+   "type": "error",
+   "says": "“40 times 2 is 80. The box needs 80 of cardboard.”",
+   "why": "They find the volume again, as in Lesson 13.",
+   "shows": "They remember the volume. Seeing that cardboard covers the box is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "15.3",
+   "type": "build",
+   "says": "“This question is about covering the outside, so it is surface area, in square units.”",
+   "why": "They ask whether the question fills the figure or covers it.",
+   "shows": "They can decide which measure a question needs, IM’s point.",
+   "from": "im",
+   "evidence": "When you are covering an object, when you want to know how much is exposed to the environment, etc."
+  },
+  {
+   "activityId": "15.3",
+   "type": "error",
+   "says": "“It says how much, so it’s volume.”",
+   "why": "They sort by a word in the question.",
+   "shows": "They read the question. Asking how much of what is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "15.3",
+   "type": "almost",
+   "says": "“It’s surface area. Length times width times height.”",
+   "why": "They sort it right, then work out the volume.",
+   "shows": "They can sort the question. Adding the areas of the faces is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "15.3",
+   "type": "build",
+   "says": "“We need the length, width and height. We estimated them from things we know.”",
+   "why": "They list what the question needs, then estimate it.",
+   "shows": "They can choose and estimate measurements, IM’s second part.",
+   "from": "im",
+   "evidence": "After sorting, students think about what information they need to answer a question and estimate reasonable measurements to calculate the answer to their question (MP2)."
+  },
+  {
+   "activityId": "15.3",
+   "type": "language",
+   "says": "“This one, inside. That one, outside.”",
+   "why": "The reasoning is ahead of the words for it.",
+   "shows": "They see filling and covering. Saying which measure each needs is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "15.3",
+   "type": "stretch",
+   "says": "“Cut from the candle to 5 points 16 cm apart. Each piece gets the same frosting and the same cake.”",
+   "why": "They share the edge equally, so the frosting and the volume are equal.",
+   "shows": "They can use surface area and volume together, IM’s extension.",
+   "from": "im",
+   "evidence": "Find 5 points around the perimeter of the cake that are each 16 centimeters apart, and connect each of them to the candle in the center with a cut."
+  },
+  {
+   "activityId": "15.4",
+   "type": "build",
+   "says": "“The end is a rectangle and two triangles, 5,940. Times 70 is 415,800 cubic cm.”",
+   "why": "They find the area of the base, then multiply by the length.",
+   "shows": "They can find the volume of the tray, IM’s point.",
+   "from": "im",
+   "evidence": "The area of the base is 5,940"
+  },
+  {
+   "activityId": "15.4",
+   "type": "build",
+   "says": "“No top, so the sides are 207 times 70. Add the two ends: 26,370 square cm.”",
+   "why": "They leave out the top, then add the two ends.",
+   "shows": "They can find surface area with a face missing, IM’s point.",
+   "from": "im",
+   "evidence": "but there is no top to the wheelbarrow, so we only need a length of 207 cm for the long rectangle"
+  },
+  {
+   "activityId": "15.4",
+   "type": "error",
+   "says": "“The coating is the whole outside: 347 times 70, plus the two ends.”",
+   "why": "They use the whole perimeter, top included.",
+   "shows": "They know the sides are the perimeter times the length. Leaving out the top is next.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Pairs sort cards. Each card has a figure and a question. They decide whether it makes more sense to think about surface area or volume.",
+  "question": "In the warm-up, students said whether the cube or the crushed ice melts faster. Will they ask what the question is about, or look for a word?",
+  "countQuestion": "How many pairs will say what each question asks about: what fills the figure, or what covers it?",
+  "countUnit": "pairs will say what each question asks about: what fills the figure, or what covers it.",
+  "tell": "If few do, students will sort by words like “how much.” Ask how much of what: the first crux moment you’ll rehearse.",
+  "activityIds": [
+   "15.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR7: Compare and Connect",
+  "phase": "synthesis",
+  "produceToday": [
+   "surface area",
+   "volume",
+   "square units",
+   "cubic units",
+   "fill",
+   "cover",
+   "inside",
+   "outside",
+   "both",
+   "but",
+   "because",
+   "so"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In the pair, they show fill or cover with their hands and point to the pile. In the synthesis, they hold up a card from each pile. They can work it out first in any language they share with a partner.",
+    "frame": "This question asks how much ___ the figure, so it is ___.",
+    "does": "They can show whether a question fills or covers the figure.",
+    "reaching": "Naming the measure with the reason: fills, so volume; covers, so surface area.",
+    "stretch": "Both questions ask how much, but one ___ and the other ___."
+   },
+   "developing": {
+    "entry": "In the pair, they say what one question asks about with their supports. In the synthesis, they say one thing the same and one different. They can work it out first in any language they share with a partner.",
+    "frame": "Volume and surface area are alike because ___, but different because ___.",
+    "does": "They can say what a question asks about and which measure it needs.",
+    "reaching": "Comparing a volume question with a surface area question: what is the same, and what is different.",
+    "stretch": "If the question asked about ___ instead, it would be about ___."
+   },
+   "expanding": {
+    "entry": "In the synthesis, they compare another pair’s way of deciding with their own, then link the question’s words to the measure. They can work it out first in any language they share with a partner.",
+    "frame": "Both ___ and ___ measure a prism, but ___ is how much ___, in ___ units, while ___ is how much ___.",
+    "does": "They can compare the two measures in their own words, with units.",
+    "reaching": "Saying how the same object can need either measure, depending on the question.",
+    "stretch": "Some questions need both measures, like ___, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "15.1",
+   "note": "If short, poll and take one reason for each hypothesis. Keep it to 5 minutes."
+  },
+  {
+   "activityId": "15.2",
+   "note": "If short, skip the half-heart question in the synthesis. Keep the cardboard question and one method."
+  },
+  {
+   "activityId": "15.3",
+   "note": "Three Reads adds about 2 minutes: keep each read to one question. Never cut the sort, the class poll, or how students decided."
+  },
+  {
+   "activityId": "15.4",
+   "note": "IM marks it optional. If short, skip it; the lesson synthesis still asks when each measure is better."
+  }
+ ],
+ "neverCut": [
+  "Every student writes a hypothesis",
+  "Every pair sorts all the cards",
+  "The class agrees on each card",
+  "Students say what in the question told them",
+  "Volume and surface area compared, with units"
+ ],
+ "inClass": {
+  "launch": "The ice had the same volume but melted differently. Which questions are about filling, and which about covering?",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m4",
+   "m6",
+   "m7"
+  ],
+  "sequence": [
+   "A pair who decided by asking what fills the figure",
+   "A pair who decided by asking what covers it",
+   "A pair whose same card gave different answers"
+  ]
+ },
+ "beforeClass": [
+  "Card sets from IM’s Card Sort: Surface Area or Volume blackline master: 1 per 2 students, cut ahead of time (IM).",
+  "Sort the cards yourself, and pick which card each pair will examine.",
+  "The heart-shaped box from Lesson 13, with its photo and measurements, to display (IM).",
+  "Optional: calculators for 15.2 (IM)."
+ ]
+}

@@ -142,6 +142,10 @@ import plan7_7_13 from '../../../content/g7u7/plan/7.7.13.json';
 import plan7_7_12 from '../../../content/g7u7/plan/7.7.12.json';
 import plan7_8_13 from '../../../content/g7u8/plan/7.8.13.json';
 import plan7_7_14 from '../../../content/g7u7/plan/7.7.14.json';
+import plan7_8_15 from '../../../content/g7u8/plan/7.8.15.json';
+import plan7_7_15 from '../../../content/g7u7/plan/7.7.15.json';
+import plan7_7_16 from '../../../content/g7u7/plan/7.7.16.json';
+import plan7_8_16 from '../../../content/g7u8/plan/7.8.16.json';
 
 const PLANS: Record<string, PlanLesson> = {
   '6.3.1': plan1 as unknown as PlanLesson,
@@ -283,6 +287,10 @@ const PLANS: Record<string, PlanLesson> = {
   '7.7.12': plan7_7_12 as unknown as PlanLesson,
   '7.8.13': plan7_8_13 as unknown as PlanLesson,
   '7.7.14': plan7_7_14 as unknown as PlanLesson,
+  '7.8.15': plan7_8_15 as unknown as PlanLesson,
+  '7.7.15': plan7_7_15 as unknown as PlanLesson,
+  '7.7.16': plan7_7_16 as unknown as PlanLesson,
+  '7.8.16': plan7_8_16 as unknown as PlanLesson,
 };
 
 export const PLANNED = Object.keys(PLANS);
