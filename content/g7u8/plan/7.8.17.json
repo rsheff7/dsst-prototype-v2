@@ -1,0 +1,563 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "IM marks the whole lesson optional, and both 17.2 and 17.3 optional.",
+  "Crux is 17.3, as in Premo’s layer. IM’s English-learner support for 17.3 is MLR2 Collect and Display, at the synthesis: a display headed “Dot Plots of Sample Means” with students’ words. The synthesis card runs it into IM’s discussion. Three Reads reads the task at the launch.",
+  "CLO: imGoal is IM goal 3, copied verbatim; the cool-down tests it (which dot plot shows means of samples of size 10). IM’s goal says “orally and in writing,” so the mode is “out loud and in writing.”",
+  "unit.json lists Lesson 17 under describe (“observations about data sets”), with interquartile range (IQR) and measure of variability as productive terms. The lesson never uses the IQR, so it is in the expanding word bank, not a precise term. The function is interpret, from goal 3; describe is the second function, from the unit. Precise terms: sample mean, population mean, variability, measure of variability.",
+  "Frames are portable: “The sample means center at ___, so the population mean is about ___. There is ___ variability, so a new sample mean will likely be ___” works for the reaction times, the TV shows, the cookies and the baseball fans. “___ has less variability than ___, so its sample means are closer to the population mean” works for the wingspans, the shows and the cool-down.",
+  "Exemplar checked: IM’s answer estimates 6 years for Learning to Read; all 100 of its sample means, 5 to 6.8, are within 1 year of 6.",
+  "Posted sentence uses IM’s lesson summary (means of 20 samples of 10 cookies, centered at 11.6 grams). The lesson-synthesis check uses IM’s question about many researchers. No cool-down numbers in the check.",
+  "NEW student work, Premo’s: “Reading. Close. Small.” (m10). The other moments come from IM’s answers, misconceptions, launch and synthesis, on Premo’s page.",
+  "Non-crux activities carry no language supports (D7).",
+  "Timing: 17.3 is 10 minutes, with 3–5 minutes of quiet work, then partner and class talk. Three Reads and IM’s four discussion questions will not all fit; the cut is in cuts. A reviewer should check it."
+ ],
+ "story": "Lesson 17 asks how much to trust one sample’s mean. Students plot their own sample means, compare them with the population, then judge which TV show’s sample means are most trustworthy.",
+ "previous": "In Lesson 16, students took random samples of 20 reaction times. Today they find each sample’s mean and see how much those means vary.",
+ "clo": {
+  "imGoal": "Interpret (orally and in writing) a dot plot that displays the means of multiple samples from the same population.",
+  "function": "interpret",
+  "functions": [
+   "Interpret",
+   "Describe"
+  ],
+  "demand": "Interpret a dot plot of sample means: say what one dot is, where the means center, and how much they vary. Describe what that means for a new sample mean.",
+  "mortar": [
+   "so",
+   "because",
+   "although",
+   "than",
+   "most"
+  ],
+  "noticing": "Compare “Reading. Close. Small.” with “For Learning to Read, the sample means center at 6, so the population mean is about 6 years.” Which one tells a listener what is close to what?",
+  "board": {
+   "content": "We will compare sample means with the population and see why larger samples give better estimates.",
+   "language": "We will interpret, out loud and in writing, a dot plot of sample means."
+  },
+  "mode": "out loud and in writing",
+  "precise": [
+   "sample mean",
+   "population mean",
+   "variability",
+   "measure of variability"
+  ],
+  "informal": [
+   "the middle",
+   "bunched up",
+   "spread out",
+   "close together",
+   "the average"
+  ],
+  "exemplar": "For Learning to Read, the sample means center at 6, so the population mean is about 6 years. There is little variability, so a new sample mean will likely be within 1 year of the population mean.",
+  "lookFor": "Dot Plot 2: it has the same center as the population, but less variability. Dot Plot 1 has a different center.",
+  "posted": {
+   "sentence": "For samples of 10 cookies, the sample means center at 11.6, so the population mean is about 11.6 grams. There is little variability, so a new sample mean will likely be close."
+  }
+ },
+ "activities": [
+  {
+   "id": "17.1",
+   "strategies": [
+    "Compare with a partner: different samples give slightly different means (IM).",
+    "Estimate the population mean from both means: a little greater than 0.4 seconds (IM)."
+   ],
+   "barriers": [
+    "Students need their sample from Lesson 16.",
+    "Words: “sample mean,” “population,” “reaction time.”"
+   ],
+   "misconceptions": [
+    "Thinking different sample means mean one partner made a mistake.",
+    "Saying a bigger sample is better only because it is bigger."
+   ],
+   "backPocket": [
+    "Did you two pick the same 20 slips?",
+    "Would 40 slips off the top be better?"
+   ],
+   "momentIds": [
+    "m1"
+   ],
+   "grouping": "New pairs: 2 minutes of quiet work, then partners, then the whole class (IM).",
+   "monitor": "Listen for how students explain different means, and how they estimate the population mean (IM)."
+  },
+  {
+   "id": "17.2",
+   "strategies": [
+    "Compare center and spread: same center, much less variability (IM).",
+    "Use the class plot: most sample means are within 0.1 seconds, not 0.01 (IM).",
+    "Compare sample sizes: larger samples, less variability, same center (IM)."
+   ],
+   "barriers": [
+    "Plotting everyone’s sample means on one class plot.",
+    "Words: “distribution,” “variability,” “symmetric,” “mean of sample means.”"
+   ],
+   "misconceptions": [
+    "Reading their own dot as the center of the class plot (IM).",
+    "Comparing only the centers of the two plots, not the spread.",
+    "Saying a sample mean is likely within 0.01 seconds."
+   ],
+   "backPocket": [
+    "What does each sticky note stand for? Whose is it?",
+    "Where are the lowest and highest dots on each plot?",
+    "How many dots are within 0.01 of the center?"
+   ],
+   "momentIds": [
+    "m4"
+   ],
+   "grouping": "Students add sticky notes to the class plot, answer the first questions, pause for the population plot, then the whole class (IM).",
+   "monitor": "Note who compares centers only, who compares spread, and who uses the class plot for the within questions."
+  },
+  {
+   "id": "17.3",
+   "strategies": [
+    "Estimate each population mean from the center: 58, 12 and 6 years (IM).",
+    "Say what one dot is: a sample of 10 viewers with that mean age (IM).",
+    "Pick the show with the least variability: Learning to Read (IM)."
+   ],
+   "barriers": [
+    "The three axes have different scales: 40 to 70, 9 to 14, and 5 to 7 years.",
+    "Each dot is the mean of 10 viewers, not one viewer.",
+    "Words: “sample mean,” “population mean,” “variability” (the phrases IM amplifies)."
+   ],
+   "misconceptions": [
+    "Reading each dot as one viewer (IM).",
+    "Judging spread by the shape of the plots, not the numbers on the axis.",
+    "Saying most Trivia sample means are within 1 year of 58.",
+    "Giving the right show in bare words: “Reading. Close. Small.”",
+    "Reading the highest dot as the oldest child.",
+    "Writing a polished phrase on the display in place of the student’s words."
+   ],
+   "backPocket": [
+    "One dot: how many viewers are in it?",
+    "Read each axis. How wide is each spread?",
+    "How many Trivia dots fall between 57 and 59?",
+    "Close to what? Say it with the frame.",
+    "If no one were over 6, could the mean be 6.8?",
+    "A sample, or a number from it? What should we add?"
+   ],
+   "momentIds": [
+    "m7",
+    "m10",
+    "m12"
+   ],
+   "grouping": "Pairs: 3–5 minutes of quiet work, then partners, then the whole class (IM).",
+   "monitor": "Note who reads each axis, who judges by shape, and who says what one dot stands for."
+  }
+ ],
+ "crux": {
+  "threeReads": [
+   {
+    "focus": "The situation",
+    "say": "Listen as I read. What is this about? No numbers yet.",
+    "listenFor": "Three TV shows. For each show, many samples of viewers were taken, and each sample’s mean age is one dot."
+   },
+   {
+    "focus": "The quantities",
+    "say": "Read it again. What do the numbers tell us?",
+    "listenFor": "Each sample is 10 viewers, and there are 100 samples for each show. Each plot has its own scale in years."
+   },
+   {
+    "focus": "What to do",
+    "say": "Read once more. What must our answer include?",
+    "listenFor": "An estimate of each population mean, whether most means are within 1 year, and which show to trust, with a reason (IM)."
+   }
+  ],
+  "release": {
+   "successCriteria": "Estimate each population mean from the center. Read each axis before you judge the spread. Say which show you trust most, and why.",
+   "say": "Look at the numbers on each axis. Then which show would you trust most?",
+   "talkMoments": [
+    "After 3–5 minutes of quiet work, partners compare their estimates and their pick (IM).",
+    "In the discussion, you write students’ words on the display (IM)."
+   ],
+   "byBand": {
+    "emerging": {
+     "supports": [
+      "The sample means center at ___. There is ___ variability.",
+      "Each dot is the mean of one ___."
+     ],
+     "frame": "The sample means center at ___. There is ___ variability.",
+     "stretch": "Each dot is one sample mean. Most are within ___ of ___.",
+     "nonverbal": "They put a finger at the center of each plot, then spread two fingers over its dots."
+    },
+    "developing": {
+     "supports": [
+      "The sample means center at ___, so the population mean is about ___. There is ___ variability, so a new sample mean will likely be ___.",
+      "___ has less variability than ___, so its sample means are closer to the population mean."
+     ],
+     "frame": "The sample means center at ___, so the population mean is about ___. There is ___ variability, so a new sample mean will likely be ___.",
+     "stretch": "With a larger sample, the sample means would have ___ variability, so ___.",
+     "nonverbal": "They bracket the Learning to Read dots and the Trivia dots, and circle the wider bracket."
+    },
+    "expanding": {
+     "supports": [
+      "Although ___, the sample means of ___ have ___ variability, so ___."
+     ],
+     "bank": [
+      "sample mean",
+      "population mean",
+      "variability",
+      "measure of variability",
+      "interquartile range (IQR)",
+      "center",
+      "estimate"
+     ],
+     "frame": "Although ___, the sample means of ___ have ___ variability, so ___.",
+     "stretch": "A measure of variability, like the ___, would show ___, so a single sample mean ___.",
+     "nonverbal": "They mark 1 year either side of each center and shade the dots inside."
+    }
+   }
+  },
+  "synthesis": {
+   "routine": "MLR2: Collect and Display",
+   "steps": [
+    "Head a display “Dot Plots of Sample Means” (IM).",
+    "Ask what the dot at 68 represents, then about the 7 year olds (IM).",
+    "Write students’ words and phrases on the display as they answer (IM).",
+    "Have students clarify a phrase, like “each dot represents a sample” (IM).",
+    "Ask why this kind of dot plot is useful, and why it is hard to get (IM)."
+   ],
+   "prompt": "Why is this kind of dot plot useful?",
+   "sounds": "Learning to Read has less variability than the other two shows, so its sample means are closer to the population mean."
+  }
+ },
+ "lessonSynthesis": {
+  "ideas": [
+   "Different samples from the same population have different means, but they should be relatively close (IM).",
+   "The center of many sample means estimates the population mean (IM).",
+   "Larger samples give sample means with less variability, so better estimates (IM)."
+  ],
+  "pointTo": "Point to the display headed “Dot Plots of Sample Means” and the class dot plot. Then ask IM’s question on why larger samples are better.",
+  "check": {
+   "question": "Many researchers each take a random sample and find its mean. How can they use all those means to estimate the population mean?",
+   "sounds": "Plot every sample mean on a dot plot. The sample means center at one value, so the population mean is about that value."
+  }
+ },
+ "beforeClass": [
+  "A large number line for a class dot plot of sample means, 0 to 1.25 seconds, and sticky notes (IM).",
+  "Students’ samples of 20 reaction times from Lesson 16 (IM).",
+  "The population dot plot of the 120 reaction times and IM’s three wingspan dot plots, ready to display (IM).",
+  "A blank display headed “Dot Plots of Sample Means” for students’ words (IM’s Collect and Display).",
+  "For the release: the supports for your students’ levels, ready to post or hand out."
+ ],
+ "cuts": [
+  {
+   "activityId": "17.1",
+   "note": "If short, have pairs compare means they found in Lesson 16. Keep why the two means differ."
+  },
+  {
+   "activityId": "17.2",
+   "note": "IM marks this optional. If short, skip the class dot plot and show IM’s wingspan plots. Keep: larger samples, less variability."
+  },
+  {
+   "activityId": "17.3",
+   "note": "If short, keep each of the Three Reads to one sentence. Never cut the trust pick or what one dot stands for."
+  }
+ ],
+ "rehearsal": [
+  {
+   "id": "math:17.1",
+   "activityId": "17.1",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the warm-up yourself",
+   "where": "Before class. Use the sample from Lesson 16’s answer.",
+   "show": [
+    "The other day, you worked with the reaction times of twelfth graders to see if they were fast enough to help out at the track meet. Look back at the sample you collected.",
+    "Lesson 16’s sample answer: 0.5, 0.44, 0.51, 0.38, 0.42, 0.79, 0.39, 0.46, 0.34, 0.3, 0.36, 0.41, 0.31, 0.82, 0.35, 0.36, 0.48, 0.72, 0.74, 0.45",
+    "Calculate the mean reaction time for your sample.",
+    "Did you and your partner get the same sample mean? Explain why or why not."
+   ],
+   "ask": "Find the sample mean. Then say why a partner’s mean might differ.",
+   "aim": "Know that different samples give different, but close, means.",
+   "notes": [
+    "That sample’s mean is about 0.48 seconds. IM’s sample answer for today is 0.43.",
+    "IM: Since there were different samples, the means were slightly different."
+   ],
+   "checks": [
+    "Found the sample mean: the sum divided by the count",
+    "Explained why two samples give different means",
+    "Estimated the population mean from both means"
+   ]
+  },
+  {
+   "id": "m1",
+   "activityId": "17.1",
+   "kind": "moment",
+   "momentId": "m1",
+   "type": "student",
+   "name": "A student thinks different means are a mistake",
+   "where": "About 5 minutes into Activity 17.1. Partners are comparing their sample means.",
+   "student": "A student says: “We got different means. One of us did it wrong.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student sees different samples give different means.",
+   "say": [
+    "Did you two pick the same 20 slips?"
+   ],
+   "ifNot": "If you each drew again, would you get the same mean?",
+   "checks": [
+    "Asked whether the two samples were the same",
+    "Let the pair explain why the means differ",
+    "Didn’t treat the difference as an error"
+   ]
+  },
+  {
+   "id": "math:17.2",
+   "activityId": "17.2",
+   "kind": "math",
+   "type": "task",
+   "name": "Compare the two dot plots yourself",
+   "where": "Before class. Use IM’s population dot plot and a guess at your class plot.",
+   "show": [
+    "Plot your sample mean from the previous activity on your teacher's dot plot.",
+    "What do you notice about the distribution of the sample means from the class?",
+    "The population mean is 0.442 seconds. How does this value compare to the sample means from the class?",
+    "The population: 120 reaction times from about 0.05 to 1.2 seconds, most from 0.25 to 0.5.",
+    "Compare the two displayed dot plots.",
+    "Based on the distribution of sample means from the class, do you think the mean of a random sample of 20 items is likely to be:",
+    "within 0.01 seconds of the actual population mean?",
+    "within 0.1 seconds of the actual population mean?"
+   ],
+   "ask": "Compare center and spread of the two plots. Answer both within questions.",
+   "aim": "Know sample means center on the population mean with less variability.",
+   "notes": [
+    "IM: the center of the two dot plots are in about the same place, but the sample means show much less variability.",
+    "IM’s wingspan plots: samples of size 30 vary less than size 10, same center."
+   ],
+   "checks": [
+    "Found both centers near 0.44 seconds",
+    "Said the sample means vary much less",
+    "Decided within 0.1 seconds is likely, within 0.01 is not"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "17.2",
+   "kind": "moment",
+   "momentId": "m4",
+   "type": "student",
+   "name": "A student says the two plots are the same",
+   "where": "About 9 minutes into Activity 17.2. The population plot is up. Students compare the two plots.",
+   "student": "A student writes: “They’re the same. Both centers are about 0.44.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student compares spread as well as center.",
+   "say": [
+    "Where are the lowest and highest dots on each plot?"
+   ],
+   "ifNot": "Which plot has dots far from the center?",
+   "checks": [
+    "Asked the student to compare the spread of the plots",
+    "Kept the student’s right idea about the centers",
+    "Didn’t name the difference for them"
+   ]
+  },
+  {
+   "id": "math:17.3",
+   "activityId": "17.3",
+   "kind": "math",
+   "type": "task",
+   "name": "Judge the three shows yourself",
+   "where": "Before class. Do the task, then IM’s questions from the discussion.",
+   "show": [
+    "The other day you worked with 2 different samples of viewers from each of 3 different television shows. Each sample included 10 viewers. Here are the mean ages for 100 different samples of viewers from each show.",
+    "Trivia the Game Show: axis 40 to 70; sample means from 44 to 68, most from 52 to 63.",
+    "Science Experiments YOU Can Do: axis 9 to 14; sample means from 9.8 to 13.8, most from 11.5 to 13.",
+    "Learning to Read: axis 5 to 7; sample means from 5 to 6.8, most from 5.5 to 6.4.",
+    "For each show, use the dot plot to estimate the population mean.",
+    "For each show, are most of the sample means within 1 year of your estimated population mean?",
+    "Suppose you take a new random sample of 10 viewers for each of the 3 shows. Which show do you expect to have the new sample mean closest to the population mean? Explain or show your reasoning."
+   ],
+   "ask": "Estimate each population mean. Check the within-1-year question. Pick the show to trust.",
+   "aim": "Know that the least variability means the most trustworthy sample mean.",
+   "notes": [
+    "Within 1 year of the center: Trivia, under a third of its means; Science, most; Learning to Read, all.",
+    "IM: the dot at 68 is a sample of 10 viewers with a mean age of 68."
+   ],
+   "checks": [
+    "Estimated 58, 12 and 6 years from the centers",
+    "Read each axis before judging spread",
+    "Chose Learning to Read for its least variability"
+   ]
+  },
+  {
+   "id": "launch:17.3",
+   "activityId": "17.3",
+   "kind": "rounds",
+   "type": "routine",
+   "routine": "MLR6: Three Reads",
+   "language": true,
+   "name": "Read the task three times",
+   "where": "Start of Activity 17.3. Pairs are set. Students have the three dot plots in front of them.",
+   "show": [
+    "The other day you worked with 2 different samples of viewers from each of 3 different television shows. Each sample included 10 viewers. Here are the mean ages for 100 different samples of viewers from each show."
+   ],
+   "ask": "Read the task aloud three times. Ask one question after each read.",
+   "aim": "Students know what a dot is, the scales, and what to answer.",
+   "rounds": [
+    {
+     "ask": "You’ve read it once. What do you ask?",
+     "aim": "Students say each dot is one sample’s mean age, with no numbers."
+    },
+    {
+     "ask": "You’ve read it twice. What do you ask?",
+     "aim": "Students say samples of 10, 100 per show, and different scales."
+    },
+    {
+     "ask": "You’ve read it three times. What do you ask?",
+     "aim": "Students say: estimates, the within-1-year check, and a show to trust."
+    }
+   ],
+   "checks": [
+    "Read 1: asked what the task is about, without numbers",
+    "Read 2: asked what the numbers tell us",
+    "Read 3: asked what the answer must include"
+   ],
+   "why": "IM warns that the plots look alike but the scales differ. Reading the numbers first makes the spread comparable.",
+   "runIt": [
+    "Read 1: read the task aloud. Ask what it is about, without numbers.",
+    "Read 2: read it again. Ask what the numbers tell us, axes included.",
+    "Read 3: read once more. Ask what the answer must include.",
+    "If short, keep each read to one sentence and go."
+   ]
+  },
+  {
+   "id": "release:17.3",
+   "activityId": "17.3",
+   "kind": "release",
+   "type": "send",
+   "routine": "MLR2: Collect and Display",
+   "language": true,
+   "name": "Send students to judge the shows",
+   "where": "About 2 minutes into Activity 17.3. Three Reads just ended. Next, quiet work time.",
+   "ask": "What must every student do before talking with a partner? What do you tell the class?",
+   "aim": "Every student reads the axes and picks a show with a reason.",
+   "say": [
+    "Look at the numbers on each axis. Then which show would you trust most?",
+    "In the discussion, I’ll write your words on our display."
+   ],
+   "notes": [
+    "Success criteria: Estimate each population mean from the center. Read each axis before you judge the spread. Say which show you trust most, and why.",
+    "When students talk: with a partner after quiet work, and in IM’s discussion.",
+    "They use the supports for their level, posted by level."
+   ],
+   "checks": [
+    "Told students to read each axis first",
+    "Pointed to the supports for each level",
+    "Said their words will be collected"
+   ],
+   "sounds": "For Learning to Read, the sample means center at 6, so the population mean is about 6 years. There is little variability, so a new sample mean will likely be within 1 year of the population mean.",
+   "why": "IM tells students to attend to the scale. A pick with a reason gives the display words to collect."
+  },
+  {
+   "id": "m7",
+   "activityId": "17.3",
+   "kind": "moment",
+   "momentId": "m7",
+   "type": "student",
+   "name": "A student says the shows look the same",
+   "where": "About 4 minutes into Activity 17.3. Students are on the last question.",
+   "show": [
+    "Trivia the Game Show: axis 40 to 70.",
+    "Learning to Read: axis 5 to 7."
+   ],
+   "student": "A student writes: “They all look the same shape, so any show works.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student compares each spread in years, using the axes.",
+   "say": [
+    "Read each axis. How wide is each spread?"
+   ],
+   "ifNot": "How many years do Trivia’s dots cover?",
+   "checks": [
+    "Sent the student to the numbers on each axis",
+    "Asked how wide each spread is in years",
+    "Didn’t name the show for them"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "17.3",
+   "kind": "levels",
+   "type": "language",
+   "momentId": "m10",
+   "language": true,
+   "name": "Help a student say what is close to what",
+   "where": "About 5 minutes into Activity 17.3. Partners are comparing picks. The supports for each level are on the board.",
+   "show": [
+    "The three dot plots of sample means.",
+    "The supports for each level are on the board."
+   ],
+   "student": "A student points at the Learning to Read plot and says: “Reading. Close. Small.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student says where the means center and how much they vary.",
+   "say": [
+    "Close to what? Say it with the frame."
+   ],
+   "ifNot": "Where is the center of these dots?",
+   "sounds": "For Learning to Read, the sample means center at 6, so the population mean is about 6 years. There is little variability, so a new sample mean will likely be within 1 year of the population mean.",
+   "checks": [
+    "Asked every level what is close to what",
+    "Gave their level’s supports or a way in without words",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "synth:17.3",
+   "activityId": "17.3",
+   "kind": "synthesis",
+   "type": "routine",
+   "routine": "MLR2: Collect and Display",
+   "language": true,
+   "name": "Collect what the dots mean",
+   "where": "About 6 minutes into Activity 17.3. Pairs have picked a show. You start the discussion.",
+   "show": [
+    "IM: “In the first dot plot for ‘Trivia the Game Show,’ what does the dot at 68 represent?”",
+    "IM: “Why is this kind of dot plot useful?”"
+   ],
+   "ask": "You start the discussion. What do you write, and what do you ask?",
+   "aim": "Students say what one dot is and why the spread matters.",
+   "notes": [
+    "IM: It shows how variable the means from samples can be, so it gives a good idea of how accurate a sample mean might be.",
+    "Listen for “each dot represents,” “variability of the sample means” and “population mean” (IM)."
+   ],
+   "say": [
+    "What does the dot at 68 represent?",
+    "Why is this kind of dot plot useful?"
+   ],
+   "checks": [
+    "Wrote students’ own words on the display",
+    "Had students clarify a phrase themselves",
+    "Linked less variability to a better estimate"
+   ],
+   "sounds": "Learning to Read has less variability than the other two shows, so its sample means are closer to the population mean.",
+   "avoid": "Writing IM’s phrases before students say anything.",
+   "ifNot": "Which show’s dots would you bet on?",
+   "why": "IM collects students’ words for what the dots show. The class sharpens “each dot represents a sample” into a sample mean.",
+   "runIt": [
+    "Head the display “Dot Plots of Sample Means” (IM).",
+    "Ask IM’s questions. Write students’ words as they answer (IM).",
+    "Have students clarify a phrase on the display (IM).",
+    "Ask why this kind of dot plot is useful (IM)."
+   ]
+  },
+  {
+   "id": "m12",
+   "activityId": "17.3",
+   "kind": "moment",
+   "momentId": "m12",
+   "type": "decision",
+   "name": "Let students sharpen their own words",
+   "where": "About 8 minutes into Activity 17.3. The discussion is on. You are at the display.",
+   "student": "A student says: “Each dot is a sample.” You have just written “each dot represents a sample mean” instead.",
+   "ask": "What do you do before the next student speaks?",
+   "aim": "The display keeps the student’s words, and the class sharpens them.",
+   "say": [
+    "A sample, or a number from it? What should we add?"
+   ],
+   "why": "Collect and Display works when students see their own words. Clarifying them is the class’s job, as IM says.",
+   "checks": [
+    "Wrote the student’s own words first",
+    "Asked the class what to add",
+    "Didn’t fix the phrase for them"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,450 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 7.7.14, 7.7.1 and the no-cool-down lessons 7.6.23 and 6.6.19.",
+  "Lesson 17 is optional and is the unit’s Let’s Put It to Work lesson and its last. It has a warm-up (17.1, 5 minutes) and three optional activities (17.2, 17.3, 17.4, 10 minutes each). IM gives a lesson synthesis (reflection prompts on the whole unit), but no cool-down, no student summary and no practice problems. The plan’s lesson-synthesis check is Premo’s, as in 7.6.23 and 6.6.19.",
+  "Crux is 17.3 (Making the Prism). Every activity but the warm-up is optional, so the checker allows an optional crux (as in 6.3.2). 17.3 is where the lesson’s triangle becomes a prism and students find its volume and surface area from it (IM’s narrative). 17.2 makes the triangle and 17.4 builds on the prism. IM’s English-learner support for 17.3 is MLR1 Stronger and Clearer Each Time, in the synthesis, on methods for the volume.",
+  "Testable object: each student’s base triangle and its area, made in 17.2. IM: “Make sure students have calculated the area of their selected triangle correctly, because this will affect their volume and surface area calculations in the next activity.” 17.3 tests it twice: volume is the base area times the height, and surface area is two bases plus the long rectangle.",
+  "Goal: IM gives three goals and there is no cool-down to decide between them. The CLO is built on goal 1 (compare and contrast, orally, triangular prisms: height, cross sections, surface area, volume). It is 17.3’s synthesis (same cross-section shapes, volume and surface area that depend on the triangle) and 17.4’s first question. Goal 2 (compose two prisms) is 17.4’s; goal 3 (draw and assemble a net) has no mode and is the work of 17.2 and 17.3.",
+  "unit.json’s language progression and terminology list nothing for Lesson 17, so languageUses is [] and the CLO function, compare, comes from IM goal 1. Precise terms are Premo’s, from IM’s text: volume, surface area, base, height, cross section.",
+  "MLR1 is IM’s support for 17.3. The run-routine (m7) follows it: each student writes their volume method, meets 2–3 partners with IM’s prompts (“What did you do first?”, “What was your base?”, “Can you draw a picture?”), then revises. The breakdown (m8) is a listener comparing numbers (“One of us is wrong”) instead of asking about the method: the prisms differ, so the volumes differ.",
+  "IM’s moments: the cube (m1, 17.1 narrative), ½ × 7 × 5.5 (m2, 17.2 misconception), one triangle only (m4, 17.2 synthesis), Stronger and Clearer (m7, m8), the irregular quadrilateral (m10, 17.4 misconception), twice the surface area (m11, 17.4 synthesis). Premo’s: the height outside the obtuse triangle (m3), the 12.5 cm rectangle (m5), the language moment (m6), the vertical cut (m9).",
+  "Math checked by hand. 17.2: the 45-degree angle can sit between the 7 and 5.5 sides (third side about 5.0), or opposite the 5.5 side (two triangles: 7.3 or 2.6), or opposite the 7 side (9.7). Areas: ½ × 5.5 × 7 × sin 45 is about 13.6; ½ × 7 × 7.3 × sin 45 about 18.2; ½ × 7 × 2.5 × sin 45 about 6.3; ½ × 5.5 × 9.7 × sin 45 about 18.9. Heights to the 7 cm side: 3.9, 5.2, 1.8, 5.4, as IM’s table. In the 2.6 cm triangle the angle between the 2.6 and 5.5 sides is 116 degrees, so the height to the 2.6 side falls outside the triangle (IM: ½ × 2.6 × 5.0). m2’s ½ × 7 × 5.5 is 19.25, not about 13.6.",
+  "17.3: IM never states the prism’s height. Its volumes are each base area times 10 (137, 182, 63, 189) and 17.4’s response gives heights of 10 cm and 20 cm, so the blackline master’s rectangle is 10 cm tall; Premo’s text uses 10 cm. Perimeters 17.5, 19.8, 15.1, 22.2 cm; surface areas 2 × 13.6 + 175 = 202.2, 2 × 18.2 + 198 = 234.4, 2 × 6.3 + 151 = 163.6, 2 × 18.9 + 222 = 259.8. m5’s 12.5 cm is 7 + 5.5, missing the 5.0 cm side. 17.4: two 7.3 cm prisms stacked base to base: volume 364, surface area 2 × 234.4 − 2 × 18.2 = 432.4, less than 468.8. Extension: twice every dimension takes 2 × 2 × 2 = 8 prisms.",
+  "IM’s text: 17.2’s response gives 13.6 square cm for the 5.0 cm triangle; its synthesis table gives 13.7. 17.3’s volume, 137, uses 13.7; its surface area, 202.2, uses 13.6. The table’s last row writes “9.7” with no unit. 17.4’s misconception begins “Student might struggle”. Kept as written. IM’s questions are not numbered in the web text; Premo’s cards say what each question asks.",
+  "Timing: 17.3 is 10 minutes for drawing, cutting and assembling a net, four questions and Stronger and Clearer. Three Reads makes it tighter. A reviewer should check it fits; the cut keeps each read to one question.",
+  "Degrees are written in words and expressions in plain text (no TeX), so Collab shows them as they are."
+ ],
+ "crux": "17.3",
+ "cruxWhy": "17.3 is where each student’s triangle becomes a prism. They find its volume and surface area from the base area. IM’s Stronger and Clearer support is on the volume.",
+ "object": {
+  "name": "each student’s base triangle",
+  "what": "The triangle each student picks in 17.2, with sides of 7 cm and 5.5 cm and a 45-degree angle, and its area. 17.3 uses that area for the volume and the surface area."
+ },
+ "goal": "Students build a triangular prism from a net and find its volume and surface area from its base. They compare prisms out loud: what stays the same, what changes.",
+ "rigorCheck": "Does every student still find their base triangle’s area, then use it for the volume and the surface area?",
+ "watchFor": {
+  "17.1": "“The one with squares is a cube.” It is a square prism, not a cube.",
+  "17.2": "“½ × 7 × 5.5.” The 5.5 cm side is not the height.",
+  "17.3": "A rectangle 12.5 cm long, “the 7 and the 5.5”: one side has no face.",
+  "17.4": "“The surface area is twice mine.” The faces put together are hidden."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "17.1",
+   "kind": "student-thinking",
+   "see": "Naming the net with two small squares, a student says: “That one’s a cube.”",
+   "means": "They see square bases, which is right. A cube has six squares; here the middle faces are longer rectangles.",
+   "say": "Are all six faces squares? What is it, then?",
+   "dont": "Tell them the name.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "square prism (but not a cube)"
+  },
+  {
+   "id": "m2",
+   "activityId": "17.2",
+   "kind": "im-misconception",
+   "see": "For the triangle with a 5 cm third side, a student writes: “½ × 7 × 5.5 is 19.25 square cm.”",
+   "means": "They used the 5.5 cm side as the height. It is slanted, not at a right angle to the 7 cm base, so the area is too big.",
+   "say": "Is the 5.5 cm side at a right angle to the base?",
+   "dont": "Draw the height for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may try to multiply two side lengths of the triangle to calculate the area. Remind them that the height must be perpendicular to the base.",
+   "rehearse": true,
+   "criteria": [
+    "Asked whether the side meets the base at a right angle",
+    "Let the student draw and measure the height",
+    "Didn’t give them the height or the area"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "17.2",
+   "kind": "student-thinking",
+   "see": "A student picks the triangle with the 2.6 cm side as its base: “There’s no height. Nothing is above the 2.6 side.”",
+   "means": "The angle next to that side is wider than a right angle, so the height lands outside the triangle. The 7 cm side has its height inside.",
+   "say": "Extend that side. Where does the height land now?",
+   "dont": "Tell them to switch to the 7 cm side.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Had the student extend the side, not give up",
+    "Kept the height at a right angle to the base",
+    "Didn’t choose the base for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "17.2",
+   "kind": "student-thinking",
+   "see": "A student draws the 45-degree angle between the 7 cm and 5.5 cm sides and stops: “That’s the only one.”",
+   "means": "One triangle is right. The angle could also sit opposite the 5.5 cm side or the 7 cm side, which makes three more.",
+   "say": "Could the 45-degree angle go somewhere else?",
+   "dont": "Draw the other three for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ensure the class agrees that 4 unique triangles have the given measurements."
+  },
+  {
+   "id": "m5",
+   "activityId": "17.3",
+   "kind": "student-thinking",
+   "see": "With the 5 cm triangle, a student marks the rectangle 12.5 cm long: “The 7 and the 5.5.”",
+   "means": "They wrapped two sides of the base. The third side, about 5 cm, also needs a face, so the rectangle is the whole perimeter.",
+   "say": "Fold it in your head. Which side has no face yet?",
+   "dont": "Tell them to add the third side.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Had the student fold the net in their head",
+    "Let them find the missing side themselves",
+    "Didn’t give the length for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "17.3",
+   "kind": "language",
+   "see": "Comparing prisms with a partner, a student says: “Mine is bigger. My triangle is bigger.”",
+   "means": "The idea is right: same height, larger base, larger volume. They need to say what is bigger, by how much, and why.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to your base. Is it the volume that’s bigger?",
+     "move": "They point to each base and say the sentence with the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They hold the two prisms side by side, point to each base, then to the larger prism."
+    },
+    "developing": {
+     "say": "What is bigger: the base area or the volume? Use the frame.",
+     "move": "With the supports for their level, they say their volume from the base area and height, then compare. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They label the base area and the height on their net, then point to each one."
+    },
+    "expanding": {
+     "say": "What is the same about both prisms, and what is different?",
+     "move": "They name what is the same and what differs, and why. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They sketch both bases side by side and mark which measures differ."
+    }
+   },
+   "dont": "Say the comparison for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level to name what is bigger",
+    "Matched the way in to the student’s level",
+    "Didn’t say the comparison for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "17.3",
+   "kind": "run-routine",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "Students have written their volume and surface area. The class discussion of methods is next.",
+   "means": "Stronger and Clearer has students improve a written method through rounds with partners. IM uses it on the volume of each prism.",
+   "say": "Read your method to a partner. Listener, ask one question.",
+   "runSheet": [
+    {
+     "step": "Each student writes how they found the volume of their prism (IM)."
+    },
+    {
+     "step": "Students meet 2–3 partners in turn to share and get feedback (IM)."
+    },
+    {
+     "step": "Listeners use the prompts: “What did you do first?” “What was your base?” “Can you draw a picture?” (IM)"
+    },
+    {
+     "step": "Students take 1–2 minutes to revise their writing from the feedback (IM)."
+    }
+   ],
+   "dont": "Skip the rounds and read one method aloud.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Give students time to meet with 2–3 partners, to share and get feedback on their responses.",
+   "rehearse": true,
+   "criteria": [
+    "Had every student write before talking",
+    "Ran rounds with new partners and IM’s prompts",
+    "Had students revise after the rounds"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "17.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "In round one, a listener says: “I got 182, you got 137. One of us is wrong.” Nobody asks about the method.",
+   "means": "The rounds have become checking answers. Different triangles make different prisms, so the volumes should differ. The method is what to press on.",
+   "say": "Different triangles. Ask: what was your base?",
+   "dont": "Tell them which answer is right.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Provide students with prompts for feedback that will help them strengthen their ideas and clarify their language.",
+   "rehearse": true,
+   "criteria": [
+    "Pointed out that the prisms have different bases",
+    "Gave the listener a question about the method",
+    "Didn’t judge either number"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "17.3",
+   "kind": "student-thinking",
+   "see": "With the prism standing on its base, a student says: “Cut it vertically? A smaller triangle.”",
+   "means": "They pictured a cut parallel to the base. Standing on its base, a vertical cut runs top to bottom, so it makes a rectangle as tall as the prism.",
+   "say": "Show me with your hand: which way is vertical?",
+   "dont": "Tell them it is a rectangle.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m10",
+   "activityId": "17.4",
+   "kind": "im-misconception",
+   "see": "A pair joined two different prisms into a four-sided base. They try to measure it: “There’s no height for this shape.”",
+   "means": "The new base is two triangles they already know. Its area is the two base areas added.",
+   "say": "What two shapes make this base? What are their areas?",
+   "dont": "Show them how to measure the quadrilateral.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Prompt them that they can just add the areas of the bases of their individual prisms together."
+  },
+  {
+   "id": "m11",
+   "activityId": "17.4",
+   "kind": "student-thinking",
+   "see": "A pair stacked two 7.3 cm prisms. They write: “Surface area is twice ours: 2 × 234.4.”",
+   "means": "The volume doubles, which is right. But the two faces pressed together are now inside, so the surface area is less than twice.",
+   "say": "Which faces are hidden now?",
+   "dont": "Subtract the hidden faces for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The surface area is less than twice the surface area of the original prism (because of the sides that are put together)."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "17.1",
+   "type": "build",
+   "says": "“A pentagonal prism, a triangular prism, a square prism, a triangular prism.”",
+   "why": "They fold each net in their head and name it by its base.",
+   "shows": "They name prisms by their bases, IM’s answer.",
+   "from": "im",
+   "evidence": "From top left: A pentagonal prism"
+  },
+  {
+   "activityId": "17.1",
+   "type": "error",
+   "says": "“The one with squares is a cube.”",
+   "why": "They see square bases and stop there.",
+   "shows": "They see the bases. Checking the other faces is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.2",
+   "type": "build",
+   "says": "“Four triangles. The third side is about 5.0, 7.3, 2.6 or 9.7 cm.”",
+   "why": "They move the 45-degree angle to each place it can go.",
+   "shows": "They draw every triangle with the conditions, IM’s answer.",
+   "from": "im",
+   "evidence": "There are four possible triangles."
+  },
+  {
+   "activityId": "17.2",
+   "type": "error",
+   "says": "“½ × 7 × 5.5 is 19.25.”",
+   "why": "They multiply two sides, as for a right triangle.",
+   "shows": "They know the half. A height at a right angle to the base is next.",
+   "from": "im",
+   "evidence": "Students may try to multiply two side lengths of the triangle to calculate the area."
+  },
+  {
+   "activityId": "17.2",
+   "type": "almost",
+   "says": "“Only one triangle works: the 45 degrees goes between the 7 and the 5.5.”",
+   "why": "They put the angle between the two given sides.",
+   "shows": "They can build one triangle. Moving the angle is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.2",
+   "type": "build",
+   "says": "“Base 7, height 5.2. ½ × 7 × 5.2 is about 18.2.”",
+   "why": "They draw and measure a height at a right angle to the 7 cm side.",
+   "shows": "They find the base triangle’s area, IM’s answer.",
+   "from": "im",
+   "evidence": "The area is approximately 18.2"
+  },
+  {
+   "activityId": "17.3",
+   "type": "build",
+   "says": "“Base area 18.2, height 10, so the volume is about 182 cubic cm.”",
+   "why": "They use the area from 17.2 as the base.",
+   "shows": "They find a prism’s volume from its base, IM’s answer.",
+   "from": "im",
+   "evidence": "The base area is important in the calculation of each, so students should use the values they computed in the previous activity."
+  },
+  {
+   "activityId": "17.3",
+   "type": "build",
+   "says": "“Two bases of 18.2, and a rectangle 19.8 by 10. About 234.4.”",
+   "why": "They use the perimeter for the long rectangle and add two bases.",
+   "shows": "They find the surface area from the net, IM’s answer.",
+   "from": "im",
+   "evidence": "and the surface area of the solid should be about"
+  },
+  {
+   "activityId": "17.3",
+   "type": "error",
+   "says": "“The rectangle is 12.5 cm: the 7 and the 5.5.”",
+   "why": "They wrap the two sides they were given.",
+   "shows": "They see the rectangle wraps the base. Using all three sides is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.3",
+   "type": "stretch",
+   "says": "“Every triangular prism cuts into a triangle and a rectangle. Only the sizes change.”",
+   "why": "They compare their cross sections with other students’.",
+   "shows": "They see what stays the same across prisms, IM’s synthesis.",
+   "from": "im",
+   "evidence": "all triangular prisms should have the same shapes as answers"
+  },
+  {
+   "activityId": "17.3",
+   "type": "language",
+   "says": "“Mine is bigger. My triangle is bigger.”",
+   "why": "The seeing is ahead of the words “volume” and “base area.”",
+   "shows": "They link the base to the size. Naming what is bigger is next.",
+   "from": "premo",
+   "mll": true
+  },
+  {
+   "activityId": "17.4",
+   "type": "build",
+   "says": "“Stacked, the height is twice and the volume is twice.”",
+   "why": "They put two identical prisms base to base.",
+   "shows": "They use their 17.3 work for the new prism, IM’s synthesis.",
+   "from": "im",
+   "evidence": "The volume is twice the volume of the original prism."
+  },
+  {
+   "activityId": "17.4",
+   "type": "error",
+   "says": "“The surface area is twice ours: 2 × 234.4.”",
+   "why": "They double everything, as for the volume.",
+   "shows": "They use their 17.3 work. Hidden faces are next.",
+   "from": "im",
+   "evidence": "The surface area is less than twice the surface area of the original prism"
+  },
+  {
+   "activityId": "17.4",
+   "type": "stretch",
+   "says": "“Twice as long, wide and tall takes 8 prisms.”",
+   "why": "They try IM’s extension and double each dimension.",
+   "shows": "They see doubling every dimension multiplies volume by 8.",
+   "from": "im",
+   "evidence": "You would need 8 identical prisms"
+  }
+ ],
+ "predict": {
+  "context": "Students draw their base triangle on a net, size the rectangle, then assemble the prism. They find its volume and surface area.",
+  "question": "How long will students make the rectangle, and what will they use for the volume?",
+  "countQuestion": "How many students will find the volume from the base area they found in 17.2?",
+  "countUnit": "students will find the volume from the base area they found in 17.2.",
+  "tell": "If few do, base areas may be wrong or nets mis-sized. Ask which side has no face: the first crux moment you’ll rehearse.",
+  "activityIds": [
+   "17.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR1: Stronger and Clearer Each Time",
+  "phase": "synthesis",
+  "produceToday": [
+   "volume",
+   "surface area",
+   "base",
+   "height",
+   "cross section",
+   "because",
+   "but",
+   "same",
+   "different",
+   "than"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "They point to their base and the height on the net, then read their volume with the frame in each round. They can work it out first in any language they share with a partner.",
+    "frame": "My prism’s volume is ___ than yours, because its ___ is ___.",
+    "does": "They can show which prism is bigger and point to its base.",
+    "reaching": "Naming what is bigger: the base area, so the volume.",
+    "stretch": "Both prisms make the same ___ when we cut them."
+   },
+   "developing": {
+    "entry": "They write their volume with their supports, then improve it in each round from one partner question. They can work it out first in any language they share with a partner.",
+    "frame": "The volume of my prism is ___, because the area of the base is ___ and the height is ___.",
+    "does": "They can give their volume and say where it comes from.",
+    "reaching": "Comparing their prism with a partner’s, and saying why the volumes differ.",
+    "stretch": "Your prism has a ___ volume than mine, because ___."
+   },
+   "expanding": {
+    "entry": "They explain their method, then use partner questions to say what is the same and different about two prisms. They can work it out first in any language they share with a partner.",
+    "frame": "Our prisms have the same ___, but different ___, because ___.",
+    "does": "They can explain their method and compare prisms in their own words.",
+    "reaching": "Explaining which measures change with the base and which stay the same.",
+    "stretch": "If we put our prisms together, the volume would ___, but the surface area would ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "17.1",
+   "note": "If short, name the four prisms and take one thing students notice. Keep it to 5 minutes."
+  },
+  {
+   "activityId": "17.2",
+   "note": "If short, share the four triangles quickly and have each student pick one. Never cut finding its area."
+  },
+  {
+   "activityId": "17.3",
+   "note": "Three Reads is tight in 10 minutes: one question per read. Never cut the teacher check of the rectangle or the partner rounds."
+  },
+  {
+   "activityId": "17.4",
+   "note": "If short, compare with a partner and make one new prism. Skip the extension and the angle review."
+  }
+ ],
+ "neverCut": [
+  "Every student finds their base triangle’s area",
+  "The teacher checks the rectangle before cutting",
+  "Volume and surface area from the base",
+  "Partner rounds, then a rewrite",
+  "Cross sections compared across prisms"
+ ],
+ "inClass": {
+  "launch": "Your triangle is the base. How long must the rectangle be to wrap it?",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m5",
+   "m6",
+   "m8"
+  ],
+  "sequence": [
+   "A student who found the volume from the base area and the height",
+   "A student who added two bases to the long rectangle",
+   "A student who compared cross sections with another prism"
+  ]
+ },
+ "beforeClass": [
+  "Print a copy of the blackline master for each student (IM).",
+  "Geometry toolkits with centimeter rulers, and compasses (IM).",
+  "Scissors and tape or glue, for assembling the nets.",
+  "An index card, to show a height at a right angle to the base (IM).",
+  "An example net to display: a rectangle with a triangle at A and a flipped copy at C (IM)."
+ ]
+}

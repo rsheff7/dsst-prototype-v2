@@ -1,0 +1,436 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 18.3 (Do They Carry More?): pairs express the difference between two sample means as a multiple of the MAD, and IM gives the general rule for a meaningful difference. IM: “A general rule is given to determine whether two populations are meaningfully different based on the mean and MAD from a sample of each (MP6).” The cool-down asks the same with means and MADs.",
+  "18.4 (Steel from Different Regions) is also 15 minutes, with MLR1, but IM calls it practice of the rule (“students practice using the general rule developed in the previous activity”), read as mastery; the checker keeps mastery off the crux while 18.3 brings the new idea. 18.2 is 10 minutes and has no rule yet.",
+  "IM’s English-learner support for 18.3 is MLR7 Compare and Connect, in the synthesis: pairs share their last two answers with 2–3 other students and say how the difference in sample means helps them decide. The run-routine (m8) follows it; the breakdown (m9) is pairs reading out numbers with nothing compared (IM’s routine catalog).",
+  "Testable object: how many MADs apart, each pair’s difference between 14.8 and its assigned sample’s mean, as a multiple of the larger MAD, and the decision it leads to.",
+  "Goal: IM gives three learning goals. The cool-down’s second question tests goal 3 (justify whether there is a meaningful difference); its first question checks the choice of mean and MAD. The CLO is built on goal 3. Goal 1 (the multiple of the MAD or IQR) is the step inside it; goal 2 (box plots) is 18.4’s work.",
+  "Language: unit.json lists Lesson 18 under justify (whether differences between samples are meaningful) and compare (populations based on samples). Productive terms: overlap, measure of center. Receptive: meaningful difference. All three are in produceToday and the plan’s precise terms, with “MAD”.",
+  "IM gives one misconception, in the warm-up (start from the ones place); it is a plan misconception for 18.1. Every student-thinking moment is Premo’s (m1–m7, m10, m11). IM’s own moments: the Compare and Connect run sheet (m8) and its breakdown (m9).",
+  "Math checked by hand. 18.1: B is A plus 20, so the means differ and the MADs match; P and Q both have mean 55 (sum 220); X has mean 3 and MAD 1.2, Y mean 3.5 and MAD 1.5. 18.2, read from the page image: grade 7 sums to 95 over 15 backpacks (mean 6.3, MAD 2.8); grade 10 sums to 222 over 15 (mean 14.8, MAD 2.7). Three grade 7 backpacks (11, 12, 13) weigh more than the lightest grade 10 one (10). 18.3: 9.2 − 5.2 = 4; 4 ÷ 2.8 ≈ 1.43; every row of IM’s table checked (14.8 minus the sample mean, divided by 2.8). 18.4: 0.64 − 0.47 = 0.17; 0.17 ÷ 0.05 = 3.4; 0.17 ÷ 0.03 ≈ 5.7. Cool-down: students sum 57, MAD 0.76; teachers sum 27, MAD 0.9; 3 ÷ 0.9 ≈ 3.33.",
+  "IM’s 18.3 table gives sample 2 a multiple of exactly 2 (5.6 ÷ 2.8). The launch’s rule says “less than or equal to 2 MADs” gives no evidence of a difference, yet IM’s response 5 says “more than 2 MADs” for every sample, and the synthesis says “at least 2 MADs away.” Premo’s moment m6 follows the launch’s rule. A reviewer should confirm.",
+  "IM’s 18.4 box plot draws region 2’s median line near 0.46; the task’s table gives 0.47. IM’s web image description gives region 1’s left whisker as “from about 0 point 41 to 48”. IM’s response 4 writes the difference as “0.17%”. Premo’s cards use the table’s numbers.",
+  "IM’s 18.3 question 4 prints “for the the tenth-grade students' backpacks”. IM’s web page numbers no questions; Premo’s cards name the question.",
+  "Timing: 18.3 is 15 minutes: 5 minutes of partner work, a pause for the rule, 5 more minutes, then discussion. Three Reads adds about 2 minutes; the cut note drops to two reads. A reviewer should check it fits."
+ ],
+ "crux": "18.3",
+ "cruxWhy": "In 18.3 pairs find how many MADs apart two sample means are, and IM gives the rule for a meaningful difference. The cool-down asks the same. IM’s language support for 18.3 is Compare and Connect, in the synthesis.",
+ "object": {
+  "name": "how many MADs apart",
+  "what": "Each pair’s difference between 14.8 and its assigned sample’s mean, as a multiple of the larger MAD, and the decision it leads to."
+ },
+ "goal": "Students use a sample from each of two populations to decide if the populations differ. They justify it with the difference in measures of center as a multiple of the MAD.",
+ "rigorCheck": "Does every pair express the difference as a multiple of the MAD, and use the rule to decide if it is meaningful?",
+ "watchFor": {
+  "18.1": "“Set B’s numbers are bigger, so its MAD is bigger too.”",
+  "18.2": "“Three seventh-grade backpacks are heavier, so tenth graders don’t carry more.”",
+  "18.3": "“Exactly 2 MADs, so there is a meaningful difference.”",
+  "18.4": "“The whiskers overlap, so there is no meaningful difference.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "18.1",
+   "kind": "student-thinking",
+   "see": "For sets A and B, a student writes: “Set B’s numbers are bigger, so its MAD is bigger too.”",
+   "means": "Each value in set B is 20 more than in set A. The mean moves up 20, but the distances from the mean stay the same.",
+   "say": "What do you add to each number in set A to get set B?",
+   "dont": "Tell them the MADs are the same.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m2",
+   "activityId": "18.2",
+   "kind": "student-thinking",
+   "see": "On the last question, a student writes: “Three seventh-grade backpacks are heavier, so tenth graders don’t carry more.”",
+   "means": "They see the overlap. But most tenth-grade dots sit above most seventh-grade dots, and the means are 6.3 and 14.8.",
+   "say": "Where are most of the dots for each grade?",
+   "dont": "Tell them the overlap doesn’t matter.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student to where most of each grade’s dots are",
+    "Let the student weigh the overlap against the means",
+    "Didn’t tell them the overlap doesn’t matter"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "18.2",
+   "kind": "student-thinking",
+   "see": "On the second question, a student writes: “Yes. The mean for all seventh graders is 6.3 pounds.”",
+   "means": "They treat the sample mean as the population mean. IM: the population mean will probably be at least a little different.",
+   "say": "If we took another random sample, would its mean be 6.3?",
+   "dont": "Tell them the answer is no.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m4",
+   "activityId": "18.3",
+   "kind": "student-thinking",
+   "see": "On the MAD question, a student writes: “The difference is 4 pounds, so it is 4 MADs.”",
+   "means": "They have the difference in pounds. A multiple of the MAD asks how many 2.8-pound MADs fit in 4 pounds.",
+   "say": "How many groups of 2.8 pounds fit in 4 pounds?",
+   "dont": "Divide 4 by 2.8 for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m5",
+   "activityId": "18.3",
+   "kind": "student-thinking",
+   "see": "Asked if the samples are very different, a student writes: “Yes. Sample 2 is 9.2 and sample 7 is 5.2.”",
+   "means": "They compare the means alone. The difference is about 1.43 MADs, so the samples are within 2 MADs of one another.",
+   "say": "How many MADs apart are those two means?",
+   "dont": "Tell them the samples are not very different.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m6",
+   "activityId": "18.3",
+   "kind": "student-thinking",
+   "see": "The pair with sample 2 writes: “The difference is 5.6, exactly 2 MADs. So there is a meaningful difference.”",
+   "means": "Their numbers are right. The rule says “less than or equal to 2 MADs” gives no evidence of a difference, so exactly 2 is not enough.",
+   "say": "Read the rule again. Where does exactly 2 MADs go?",
+   "dont": "Tell them their answer is wrong.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the pair back to the rule’s wording",
+    "Let the pair decide where exactly 2 belongs",
+    "Kept their 5.6 and 2 as correct work"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "18.3",
+   "kind": "language",
+   "see": "On the last question, a student says: “Yes. 3.2.”",
+   "means": "They have the multiple. They need to say what 3.2 measures and why it makes the difference meaningful.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to the 3.2. Then use the frame.",
+     "move": "They point to the two means and the MAD, then try the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark the two means on a number line and count off MADs between them."
+    },
+    "developing": {
+     "say": "What is 3.2? Say it as a multiple of the MAD.",
+     "move": "With the supports for their level, they name the difference, the multiple of the MAD and the decision. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point to the difference, then to the MAD, and hold up fingers for the multiple."
+    },
+    "expanding": {
+     "say": "Why does more than 2 MADs make it meaningful?",
+     "move": "They justify the decision with the multiple and the rule, as IM asks. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark 2 MADs from the tenth-grade mean and show their sample’s mean is past it."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what the 3.2 measures",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "18.3",
+   "kind": "run-routine",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Pairs have their assigned sample’s difference and multiple. You bring them together in groups of 2 or 3 pairs.",
+   "means": "Compare and Connect has pairs set their answers side by side and say what the difference in means shows. IM: amplify the words for the general rule.",
+   "say": "Compare your multiples. How does the difference help you decide?",
+   "runSheet": [
+    {
+     "step": "Pairs share their answers to the last two questions with 2–3 other students."
+    },
+    {
+     "step": "Ask them to notice the difference in sample means for each seventh-grade sample."
+    },
+    {
+     "step": "Ask how that difference helps decide if there is a meaningful difference."
+    },
+    {
+     "step": "Listen for and amplify words for the rule: “more than 2 MADs apart.”"
+    },
+    {
+     "step": "Record each sample’s difference and multiple for all to see."
+    }
+   ],
+   "dont": "Let pairs read out answers with no comparison.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Invite students to share their written responses to the last two questions with 2–3 other students.",
+   "rehearse": true,
+   "criteria": [
+    "Grouped pairs with different samples",
+    "Asked how the difference helps them decide",
+    "Amplified a student’s words for the rule"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "18.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Pairs read out their numbers one after another: “9, 3.2.” “5.6, 2.” “9.6, 3.4.” Nobody compares.",
+   "means": "Reading out isn’t comparing. The rule makes sense when pairs see why sample 2’s multiple differs from the others.",
+   "say": "Sample 2 and sample 7 pairs: why are your multiples different?",
+   "dont": "Thank each pair and call the next.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "as they identify, compare, and contrast different mathematical approaches, representations, and language.",
+   "rehearse": true,
+   "criteria": [
+    "Stopped to compare two pairs’ multiples",
+    "Asked students to say why they differ",
+    "Didn’t move on without a comparison"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "18.4",
+   "kind": "student-thinking",
+   "see": "On the second question, a student writes: “No. The whiskers overlap, so there is no meaningful difference.”",
+   "means": "They use all the data. The boxes, the middle halves, don’t overlap, and the medians are about 3.4 IQRs apart.",
+   "say": "Where are the middle halves of each region’s steel?",
+   "dont": "Tell them to ignore the whiskers.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student to the boxes, not the whiskers",
+    "Let the student compare the medians with the IQR",
+    "Didn’t tell them to ignore the whiskers"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "18.4",
+   "kind": "student-thinking",
+   "see": "On the multiple question, a student writes: “0.17 ÷ 0.03 is about 5.7 IQRs.”",
+   "means": "They divided by region 2’s IQR. IM asks for the larger IQR, 0.05, which gives about 3.4.",
+   "say": "Which IQR is larger? Which one does the question use?",
+   "dont": "Give them the larger IQR.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "18.1",
+   "type": "error",
+   "says": "“Set B’s numbers are bigger, so its MAD is bigger too.”",
+   "why": "They read bigger values as more spread.",
+   "shows": "They compare the sets. How far values are from the mean is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.1",
+   "type": "build",
+   "says": "“Data sets P and Q have the same means, but different MADs.”",
+   "why": "They see Q’s values sit farther from the same center.",
+   "shows": "They can tell center and spread apart.",
+   "from": "im",
+   "evidence": "Data sets P and Q have the same means, but different MADs."
+  },
+  {
+   "activityId": "18.2",
+   "type": "error",
+   "says": "“Three seventh-grade backpacks are heavier, so tenth graders don’t carry more.”",
+   "why": "They read any overlap as no difference.",
+   "shows": "They see the overlap. Weighing it against the centers is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.2",
+   "type": "error",
+   "says": "“The mean for all seventh graders is 6.3 pounds.”",
+   "why": "They treat the sample mean as the population mean.",
+   "shows": "They use the sample. Allowing for sampling variability is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.2",
+   "type": "build",
+   "says": "“There is still probably a meaningful difference, since there is very little overlap.”",
+   "why": "They weigh the overlap and the centers together.",
+   "shows": "They can argue about populations from samples.",
+   "from": "im",
+   "evidence": "There is still probably a meaningful difference in the mean weights since there is very little overlap."
+  },
+  {
+   "activityId": "18.3",
+   "type": "error",
+   "says": "“The difference is 4 pounds, so it is 4 MADs.”",
+   "why": "They count pounds as MADs.",
+   "shows": "They find the difference. Dividing by the MAD is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.3",
+   "type": "error",
+   "says": "“Yes. Sample 2 is 9.2 and sample 7 is 5.2.”",
+   "why": "They compare the means without the MAD.",
+   "shows": "They read the table. Measuring the gap in MADs is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.3",
+   "type": "almost",
+   "says": "“The difference is 5.6, exactly 2 MADs. So there is a meaningful difference.”",
+   "why": "Their numbers are right, but the rule needs more than 2 MADs.",
+   "shows": "They use the multiple. Reading the rule’s boundary is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.3",
+   "type": "build",
+   "says": "“No. All of the samples are within 2 MADs of one another.”",
+   "why": "They measure the gap between samples in MADs.",
+   "shows": "They can say when samples are not very different.",
+   "from": "im",
+   "evidence": "All of the samples came from the same population and are all within 2 MADs of one another."
+  },
+  {
+   "activityId": "18.3",
+   "type": "build",
+   "says": "“Yes. The difference in the means is more than 2 MADs, so the means have a meaningful difference.”",
+   "why": "They apply the rule to their multiple.",
+   "shows": "They can justify a meaningful difference.",
+   "from": "im",
+   "evidence": "The difference in the means is more than 2 MADs, so the means have a meaningful difference."
+  },
+  {
+   "activityId": "18.3",
+   "type": "stretch",
+   "says": "“Maybe they came from the same population. There is a lot of overlap among all of the samples.”",
+   "why": "They connect overlap among samples to one population.",
+   "shows": "They are ready to see what the rule cannot say.",
+   "from": "im",
+   "evidence": "Maybe. There is a lot of overlap among all of the samples."
+  },
+  {
+   "activityId": "18.3",
+   "type": "language",
+   "says": "“Yes. 3.2.”",
+   "why": "The idea is ahead of the words for it.",
+   "shows": "They have the multiple. Saying what it measures is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.4",
+   "type": "error",
+   "says": "“The whiskers overlap, so there is no meaningful difference.”",
+   "why": "They use the whole range, not the middle halves.",
+   "shows": "They read the box plots. Using the median and IQR is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.4",
+   "type": "build",
+   "says": "“I agree. The difference in sample medians is greater than 2 IQRs.”",
+   "why": "They carry the rule over to median and IQR.",
+   "shows": "They can use the rule with either pair of measures.",
+   "from": "im",
+   "evidence": "There is evidence of a meaningful difference because the difference in sample medians is greater than 2 IQRs."
+  }
+ ],
+ "predict": {
+  "context": "Pairs find how many MADs apart the seventh-grade samples are. Then each pair compares one sample with the tenth-grade sample.",
+  "question": "How will pairs answer whether there is a meaningful difference: with the multiple and the rule, or with a number alone?",
+  "countQuestion": "How many pairs will answer the last question with a number and no reason?",
+  "countUnit": "pairs will answer the last question with a number and no reason.",
+  "tell": "If many do, the idea is ahead of the words. That is the language moment you’ll rehearse at the crux.",
+  "activityIds": [
+   "18.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR7: Compare and Connect",
+  "phase": "synthesis",
+  "produceToday": [
+   "meaningful difference",
+   "measure of center",
+   "overlap",
+   "MAD",
+   "mean",
+   "multiple"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In work time, they find the difference and the multiple with their partner. In the synthesis, they point to their multiple and say if it is more than two. They can work it out first in any language they share with a partner.",
+    "frame": "The means are ___ MADs apart. That is ___ than two MADs.",
+    "does": "They can find the difference between two means.",
+    "reaching": "Saying what the multiple of the MAD tells about the populations.",
+    "stretch": "So there ___ a meaningful difference between the ___."
+   },
+   "developing": {
+    "entry": "In work time, they say the difference as a multiple of the MAD. In the synthesis, they compare their multiple with another pair’s, with their supports. They can work it out first in any language they share with a partner.",
+    "frame": "The difference in the measures of center is about ___ times the larger ___, so there ___ a meaningful difference.",
+    "does": "They can express a difference as a multiple of the MAD.",
+    "reaching": "Using the rule to justify whether a difference is meaningful.",
+    "stretch": "Even though the samples overlap, ___, because ___."
+   },
+   "expanding": {
+    "entry": "In work time, they justify their decision with the rule. In the synthesis, they explain why two pairs’ multiples lead to different decisions. They can work it out first in any language they share with a partner.",
+    "frame": "The difference in the ___ is about ___ times the larger ___, which is ___ than two, so there ___ a meaningful difference.",
+    "does": "They can apply the rule to a pair of samples.",
+    "reaching": "Justifying a claim about two populations from the samples and the rule.",
+    "stretch": "If the means were exactly two MADs apart, the samples would ___, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "18.1",
+   "note": "If short, do sets A and B and sets P and Q only. Keep the reason: how far the values sit from the mean."
+  },
+  {
+   "activityId": "18.2",
+   "note": "If short, skip writing questions and show IM’s questions. Keep the meaningful-difference question."
+  },
+  {
+   "activityId": "18.3",
+   "note": "If short, read the task twice, not three times. Keep the assigned samples and the class record of multiples."
+  },
+  {
+   "activityId": "18.4",
+   "note": "If short, skip the symmetric question. Keep the multiple of the larger IQR and the anthropologists’ question."
+  }
+ ],
+ "neverCut": [
+  "Each pair’s assigned sample, as a multiple of the MAD",
+  "The general rule, explained at the pause",
+  "The class record of every sample’s multiple",
+  "The anthropologists’ question, answered with the IQR"
+ ],
+ "inClass": {
+  "launch": "Find how many MADs apart the means are, then use the rule to decide.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m6",
+   "m7",
+   "m9"
+  ],
+  "sequence": [
+   "A pair whose sample is more than 3 MADs away",
+   "The pair with sample 2: exactly 2 MADs",
+   "A pair that compared the ten seventh-grade samples"
+  ]
+ },
+ "beforeClass": [
+  "Work out all ten differences from 14.8 and their multiples of 2.8.",
+  "Decide how to assign the ten samples, one to each pair (IM).",
+  "Have a table ready to record each sample’s difference and multiple for all to see (IM)."
+ ]
+}

@@ -1,0 +1,107 @@
+{
+  "code": "7.8.17",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two. Frame 1 (“The sample means center at ___, so the population mean is about ___. There is ___ variability, so a new sample mean will likely be ___.”) is used for 17.1, 17.2 and 17.3; frame 2 (“___ has less variability than ___, so its sample means are closer to the population mean.”) for the cool-down.",
+    "Checked by hand: 17.1: IM’s sample answer, 0.43 seconds; two different samples, slightly different means. 17.2: IM’s answers, centers about 0.44 seconds, most sample means within 0.1 seconds. 17.3: Learning to Read’s 100 sample means run 5 to 6.8, all within 1 year of 6 (IM’s estimate). Cool-down, read from the page image: population mean 24.9; Dot Plot 2 mean 25, spread 23 to 28; Dot Plot 1 mean about 27.4.",
+    "Pairs come from the plan’s misconceptions and back-pocket questions, in order (one to one in every activity)."
+  ],
+  "clo": {
+    "content": "Students will compare sample means with the population, and see why larger samples give better estimates.",
+    "language": "Students will interpret, out loud and in writing, a dot plot of sample means, and describe what it says about a new sample mean."
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "Dot Plot 2 has less variability than the population, so its sample means are closer to the population mean. Its center, 25, matches the population’s, so it likely shows means of samples of size 10.",
+    "mathChecked": true
+  },
+  "activities": {
+    "17.1": {
+      "stamp": "Different samples from the same population give different means, but they are usually close.",
+      "strongSentence": "The sample means center at about 0.43, so the population mean is about 0.43 seconds. There is some variability, so a new sample mean will likely be close to 0.43, not equal to it.",
+      "mathChecked": true,
+      "reads": {
+        "r1": "Reaction times of twelfth graders, from the samples students took last lesson.",
+        "r2": "Each sample is 20 reaction times, in seconds, from a population of 120 seniors.",
+        "r3": "Find the mean of your sample, then say whether your partner got the same mean, and why."
+      },
+      "monitor": {
+        "directionsCfs": "Find the mean reaction time of your sample. Compare with your partner. Same mean? Explain why or why not.",
+        "grouping": "New pairs: 2 minutes of quiet work, then partners, then the whole class (IM).",
+        "strategies": "Who says different samples give different means. Who thinks one partner made a mistake."
+      },
+      "synthesis": {
+        "prompts": [
+          "Based on the information you currently know, estimate the mean of the population.",
+          "Would 40 reaction times give a better estimate than 20?"
+        ],
+        "stamps": [
+          "Since there were different samples, the means were slightly different (IM).",
+          "Since the sampling method is random, and thus fair, it should produce a better estimate (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Did you two pick the same 20 slips?” If they stall: “If you each drew again, would you get the same mean?” Let the pair see that samples vary.",
+        "Ask: “Would 40 slips off the top be better?” Let the student tie a better estimate to a random, fair method."
+      ]
+    },
+    "17.2": {
+      "stamp": "Sample means center near the population mean, with less variability. Larger samples vary even less.",
+      "strongSentence": "The sample means center at about 0.44, so the population mean is about 0.44 seconds. There is little variability, so a new sample mean will likely be within 0.1 seconds of the population mean.",
+      "mathChecked": true,
+      "reads": {
+        "r1": "The class puts every pair’s sample mean on one dot plot, then compares it with the whole population.",
+        "r2": "The population is 120 reaction times; its mean is 0.442 seconds. Each sample is 20 times.",
+        "r3": "Describe each plot’s center, variability and shape. Compare them. Is a sample mean likely within 0.01 or 0.1 seconds?"
+      },
+      "monitor": {
+        "directionsCfs": "Plot your sample mean. Describe the class plot, then the population plot. Compare them. Answer the within 0.01 and within 0.1 questions.",
+        "grouping": "Students add sticky notes to the class plot, answer the first questions, pause for the population plot, then the whole class (IM).",
+        "strategies": "Who compares centers only. Who compares spread. Who uses the class plot for the within questions."
+      },
+      "synthesis": {
+        "prompts": [
+          "If the sample size were increased to 30 instead of 20, what do you think the distribution might look like?",
+          "What do you notice about the distributions of the sample means as the sample size increases?"
+        ],
+        "stamps": [
+          "The variability decreases, but the center stays in about the same place (IM).",
+          "Larger samples should provide better estimates of the population mean than smaller samples do (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “What does each sticky note stand for? Whose is it?” Let the student see the center comes from everyone’s means.",
+        "Ask: “Where are the lowest and highest dots on each plot?” If they stall: “Which plot has dots far from the center?” Let the student compare spread.",
+        "Ask: “How many dots are within 0.01 of the center?” Let the student count and decide whether it is most."
+      ]
+    },
+    "17.3": {
+      "stamp": "The less the sample means vary, the more we can trust one sample mean as an estimate.",
+      "strongSentence": "For Learning to Read, the sample means center at 6, so the population mean is about 6 years. There is little variability, so a new sample mean will likely be within 1 year of the population mean.",
+      "mathChecked": true,
+      "monitor": {
+        "directionsCfs": "Read each axis first. Estimate each population mean. Pick the show to trust. Say it with: “The sample means center at ___, so the population mean is about ___.”",
+        "grouping": "Pairs: 3–5 minutes of quiet work, then partners, then the whole class (IM).",
+        "strategies": "Who reads each axis. Who judges by shape. Who says what one dot stands for."
+      },
+      "synthesis": {
+        "prompts": [
+          "In the first dot plot for ‘Trivia the Game Show,’ what does the dot at 68 represent?",
+          "Why is this kind of dot plot useful?"
+        ],
+        "stamps": [
+          "It shows how variable the means from samples can be, so it gives a good idea of how accurate a sample mean might be as an estimate of a population mean (IM).",
+          "Each dot represents a sample mean, not one viewer."
+        ]
+      },
+      "responses": [
+        "Ask: “One dot: how many viewers are in it?” Let the student see each dot is one sample’s mean.",
+        "Ask: “Read each axis. How wide is each spread?” If they stall: “How many years do Trivia’s dots cover?” Let the student compare spreads in years.",
+        "Ask: “How many Trivia dots fall between 57 and 59?” Let the student count and see it is not most.",
+        "Ask: “Close to what? Say it with the frame.” If they stall: “Where is the center of these dots?” Let the student say what is close to what.",
+        "Ask: “If no one were over 6, could the mean be 6.8?” Let the student reason that some children were probably 7.",
+        "Ask: “A sample, or a number from it? What should we add?” Write the student’s words first, then let the class sharpen them."
+      ]
+    }
+  }
+}

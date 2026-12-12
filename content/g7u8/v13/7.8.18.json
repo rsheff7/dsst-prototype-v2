@@ -1,0 +1,310 @@
+{
+  "code": "7.8.18",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Calculate the difference between the mean or median of two samples from different populations, and express it as a multiple of the MAD or IQR.",
+    "Interpret a pair of box plots, including the amount of visual overlap between the two distributions.",
+    "Justify (orally and in writing) whether there is likely to be a meaningful difference between two populations, based on a sample from each population."
+  ],
+  "clo": {
+    "content": "Students will compare two populations using a random sample from each, with the samples’ means and MADs.",
+    "language": "Students will justify, out loud and in writing, whether there is a meaningful difference between two populations."
+  },
+  "frames": [
+    "The difference in the measures of center is about ___ times the larger ___, so there ___ a meaningful difference.",
+    "The measures of center are only about ___ MADs apart, so the samples ___ show a meaningful difference."
+  ],
+  "lessonSynthesis": [
+    "Consider asking these discussion questions to emphasize the main ideas from this lesson:",
+    "“When is it useful to use a median rather than a mean?” (It is useful when the distribution is not approximately symmetric.)",
+    "“What values do you need to calculate from a sample to use the general rule for determining if the measures of center of two populations are meaningfully different?” (The measure of center and measure of variation for each sample should be calculated to compare the groups.)",
+    "“What is the general rule used to determine if the means of two populations are meaningfully different?” (If the difference between the means for the two samples is greater than twice the greater of the MADs, then the means are meaningfully different.)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. Yes. Since both samples are approximately symmetric, using the mean is a good choice.",
+        "2. Yes. Since the difference in the means is greater than 2 MADs, there is a meaningful difference in the mean number of movies watched. \\((5.7 - 2.7) \\div 0.9 \\approx 3.33\\)"
+      ],
+      "strongSentence": "Yes. The difference in the measures of center is about 3.3 times the larger MAD, so there is a meaningful difference.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": true,
+        "words": 21,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "18.1": {
+      "stamp": "Shifting every value moves the mean but not the MAD. Values farther from the center give a larger MAD.",
+      "exemplar": {
+        "imResponse": [
+          "1. Data sets A and B have different means, but the same MADs.",
+          "2. Data sets X and Y have different means and different MADs.",
+          "3. Data sets P and Q have the same means, but different MADs."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "The difference in the measures of center is about ___ times the larger ___, so there ___ a meaningful difference.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Sets A and B: each B value is 20 more, so the mean moves but the MAD stays the same (IM).",
+        "Sets X and Y: Y adds a 6, so the mean and the MAD both change (IM).",
+        "Sets P and Q: the same center, but Q’s values sit farther from it (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Bigger values, bigger MAD: “Set B’s numbers are bigger, so its MAD is bigger too.”",
+          "bpq": "What do you add to each number in set A to get set B?"
+        },
+        {
+          "error": "Calculating every mean and MAD instead of comparing the values (IM).",
+          "bpq": "Compare the ones places in sets A and B. What do you notice?"
+        }
+      ],
+      "reads": {
+        "r1": "Three pairs of data sets: A and B, X and Y, P and Q.",
+        "r2": "The values in each set, and how they compare to their partner set.",
+        "r3": "Decide, without calculating, if each pair has the same mean and the same MAD."
+      },
+      "monitor": {
+        "directionsCfs": "For each pair, decide if the means match and if the MADs match. Don’t calculate; compare the values.",
+        "grouping": "Individual, then a class poll for each pair of sets (IM).",
+        "strategies": "Who sees set B is set A plus 20. Who sees P and Q share a center. Who starts calculating."
+      },
+      "synthesis": {
+        "prompts": [
+          "Poll the class for each pair of data sets as to whether they had the same mean, MAD, both, or neither."
+        ],
+        "stamps": [
+          "A and B: different means, the same MADs. X and Y: both different. P and Q: the same means, different MADs (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “What do you add to each number in set A to get set B?” Let the student see the spread doesn’t change.",
+        "Ask: “Compare the ones places in sets A and B. What do you notice?” Let the student decide without calculating."
+      ]
+    },
+    "18.2": {
+      "stamp": "A sample tells us about a population, but not exactly. Little overlap and far-apart means suggest a real difference.",
+      "exemplar": {
+        "imResponse": [
+          "1. Yes, three seventh-grade backpacks weighed more than the lightest tenth-grade backpack.",
+          "2. No. 6.3 pounds is the mean of a sample, and the population mean will probably be at least a little different.",
+          "3. Answers vary. Sample response: There is still probably a meaningful difference in the mean weights since there is very little overlap."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "The difference in the measures of center is about ___ times the larger ___, so there ___ a meaningful difference.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Find the three seventh-grade backpacks heavier than the lightest tenth-grade one (IM).",
+        "Say 6.3 pounds is a sample mean; the population mean will probably differ a little (IM).",
+        "Weigh the means and the overlap: probably a meaningful difference, with very little overlap (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Any overlap means no difference: “Three seventh-grade backpacks are heavier.”",
+          "bpq": "Where are most of the dots for each grade?"
+        },
+        {
+          "error": "The sample mean is the population mean: “The mean for all seventh graders is 6.3.”",
+          "bpq": "If we took another random sample, would its mean be 6.3?"
+        }
+      ],
+      "reads": {
+        "r1": "Backpack weights for a random sample of seventh and tenth graders.",
+        "r2": "Weights in pounds; sample means of 6.3 and 14.8 pounds.",
+        "r3": "Decide if all tenth graders’ backpacks generally weigh more."
+      },
+      "monitor": {
+        "directionsCfs": "Compare the two dot plots. Decide if there is a meaningful difference for all students, and explain.",
+        "grouping": "Pairs: 3–5 minutes of quiet work, then partner and whole-class discussion (IM).",
+        "strategies": "Who points to the overlap. Who compares the means. Who says the sample mean isn’t exact for all students."
+      },
+      "synthesis": {
+        "prompts": [
+          "Compare the information in this activity to the information about team heights given in an earlier lesson.",
+          "Is the overlap of the data more important when you only have a sample or when you have data from the population? Explain your reasoning.",
+          "Is it possible that the data in the two samples were drawn from population data that is identical?"
+        ],
+        "stamps": [
+          "Here we have only a sample, so overlap matters more: the population may overlap more (IM).",
+          "Identical populations are unlikely, but possible (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Where are most of the dots for each grade?” If they stall: “How many seventh-grade backpacks are heavier, and how many are not?” Let the student weigh the overlap.",
+        "Ask: “If we took another random sample, would its mean be 6.3?” Let the student say the sample mean is an estimate."
+      ]
+    },
+    "18.3": {
+      "stamp": "Samples from one population have means within 2 MADs. Sample means more than 2 MADs apart show a meaningful difference.",
+      "exemplar": {
+        "imResponse": [
+          "1. a. Sample 2",
+          "b. Sample 7",
+          "c. 4 pounds (\\(9.2 - 5.2 = 4\\))",
+          "2. \\(4 \\approx 2.8 \\boldcdot 1.43\\) since \\(4 \\div 2.8 \\approx 1.43\\)",
+          "3. No. All of the samples came from the same population and are all within 2 MADs of one another.",
+          "4. Answers vary. Possible responses:",
+          "| sample | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10",
+          "| difference in means | 9 | 5.6 | 9.3 | 7.5 | 7.6 | 8.2 | 9.6 | 9.5 | 8.5 | 8.4",
+          "| multiplier for the MAD | 3.2 | 2 | 3.3 | 2.7 | 2.7 | 2.9 | 3.4 | 3.4 | 3.0 | 3.0",
+          "5. Yes. The difference in the means is more than 2 MADs, so the means have a meaningful difference."
+        ],
+        "strongSentence": "For sample 1, the difference in the measures of center is about 3.2 times the larger MAD, so there is a meaningful difference.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 23,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Read the table: sample 2 is highest at 9.2, sample 7 lowest at 5.2, 4 pounds apart (IM).",
+        "Divide the difference by the MAD: about 1.43 MADs (IM).",
+        "Say the ten samples are within 2 MADs of one another, so not very different (IM).",
+        "Subtract the assigned sample’s mean from 14.8, then divide by 2.8, the larger MAD (IM).",
+        "Decide with the rule: more than 2 MADs apart, so a meaningful difference (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Counting pounds as MADs: “The difference is 4 pounds, so it is 4 MADs.”",
+          "bpq": "How many groups of 2.8 pounds fit in 4 pounds?"
+        },
+        {
+          "error": "Comparing the means alone: “Sample 2 is 9.2 and sample 7 is 5.2.”",
+          "bpq": "How many MADs apart are those two means?"
+        },
+        {
+          "error": "Counting exactly 2 MADs as meaningful (sample 2).",
+          "bpq": "Read the rule again. Where does exactly 2 MADs go?"
+        },
+        {
+          "error": "Answering the last question with only a number: “Yes. 3.2.”",
+          "bpq": "What is 3.2? Say it as a multiple of the MAD."
+        },
+        {
+          "error": "Pairs reading out numbers one after another, with nothing compared.",
+          "bpq": "Sample 2 and sample 7 pairs: why are your multiples different?"
+        }
+      ],
+      "reads": {
+        "r1": "Ten more random samples of seventh graders’ backpack weights, all from the same population.",
+        "r2": "Each sample’s mean weight in pounds, from 5.2 to 9.2. Every sample’s MAD is about 2.8 pounds.",
+        "r3": "The difference between two means as a multiple of the MAD, and whether the samples are very different."
+      },
+      "monitor": {
+        "directionsCfs": "Find the difference between two sample means. Say it as a multiple of the MAD. Use the rule to decide if it is meaningful.",
+        "grouping": "Pairs: 5 minutes of partner work, a pause for the rule and samples, 5 more minutes, then whole class (IM).",
+        "strategies": "Who divides the difference by 2.8. Who says the ten samples are within 2 MADs. Who uses the rule for the last question."
+      },
+      "synthesis": {
+        "prompts": [
+          "How does the difference in sample means help you decide if there is a meaningful difference between the backpack weights?",
+          "Based only on the dot plots for the 10 samples, would you have guessed that they all might have come from the same population? Explain your reasoning."
+        ],
+        "stamps": [
+          "The tenth-grade mean is at least 2 MADs away from the mean of each of the seventh-grade samples (IM).",
+          "The rule has two outcomes: a meaningful difference, or not enough information to say there is one (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “How many groups of 2.8 pounds fit in 4 pounds?” Let the student divide by the MAD.",
+        "Ask: “How many MADs apart are those two means?” Let the student measure the gap in MADs.",
+        "Ask: “Read the rule again. Where does exactly 2 MADs go?” If they stall: “Is 2 more than 2, or less than or equal to 2?” Let the pair decide.",
+        "Ask: “What is 3.2? Say it as a multiple of the MAD.” If they stall: “What two numbers did you divide to get 3.2?” Let the student say the sentence.",
+        "Say: “Sample 2 and sample 7 pairs: why are your multiples different?” Wait until both pairs compare."
+      ]
+    },
+    "18.4": {
+      "stamp": "The rule works with medians and IQRs too. Use them when a distribution is not symmetric.",
+      "exemplar": {
+        "imResponse": [
+          "1. a. Yes. Most of the steel from region 1 had more carbon in it than steel from region 2.",
+          "b. Yes. Since the left end of the region 1 box plot overlaps with the box plot for region 2, there was at least 1 piece of steel that had less carbon in it than some of the steel from region 2.",
+          "2. Answers vary. Sample response: Based on the box plots, there is some overlap, but the boxes look so far apart that I think there will be a meaningful difference.",
+          "3. The distribution for region 1 is not symmetric with the very long segment on the left.",
+          "4. 0.17%, since \\(0.64 - 0.47 = 0.17\\)",
+          "5. \\(0.17 \\approx 0.05 \\boldcdot 3.4\\)",
+          "6. I agree with the anthropologists. There is evidence of a meaningful difference because the difference in sample medians is greater than 2 IQRs."
+        ],
+        "strongSentence": "For the steel, the difference in the measures of center is about 3.4 times the larger IQR, so there is a meaningful difference.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 23,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Read the box plots: most of region 1 has more carbon, but its left whisker reaches below region 2 (IM).",
+        "Say region 1 is not symmetric: its left segment is very long (IM).",
+        "Subtract the medians: 0.64 minus 0.47 is 0.17 (IM).",
+        "Divide by the larger IQR, 0.05: about 3.4 IQRs, so a meaningful difference (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "The whiskers overlap, so no difference: “The whiskers overlap.”",
+          "bpq": "Where are the middle halves of each region’s steel?"
+        },
+        {
+          "error": "Dividing by the smaller IQR: “0.17 ÷ 0.03 is about 5.7.”",
+          "bpq": "Which IQR is larger? Which one does the question use?"
+        }
+      ],
+      "reads": {
+        "r1": "Carbon in steel artifacts found in two regions.",
+        "r2": "Box plots of percentage of carbon; medians 0.64 and 0.47, IQRs 0.05 and 0.03.",
+        "r3": "Decide if the anthropologists are right about a meaningful difference."
+      },
+      "monitor": {
+        "directionsCfs": "Compare the box plots. Find the difference in medians as a multiple of the larger IQR, then decide.",
+        "grouping": "Pairs: 10 minutes of partner work, then whole class (IM).",
+        "strategies": "Who uses the boxes, not the whiskers. Who divides by the larger IQR. Who says region 1 is not symmetric."
+      },
+      "synthesis": {
+        "prompts": [
+          "Why did this problem use median and IQR instead of mean and MAD?",
+          "Is there any overlap in the data from the two regions?",
+          "A piece of steel is found in a place between the two regions sampled. Would testing the percentage of carbon from this metal be useful in determining the region from which it came?"
+        ],
+        "stamps": [
+          "Region 1 is not symmetric, and box plots show the median and IQR (IM).",
+          "There is a meaningful difference, so the carbon should show which region made the metal (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Where are the middle halves of each region’s steel?” If they stall: “Do the two boxes overlap?” Let the student compare the medians.",
+        "Ask: “Which IQR is larger? Which one does the question use?” Let the student divide by the larger IQR."
+      ]
+    }
+  }
+}

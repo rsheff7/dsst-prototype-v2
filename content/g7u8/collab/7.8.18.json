@@ -1,0 +1,203 @@
+{
+ "code": "7.8.18",
+ "status": "draft",
+ "reviewNotes": [
+  "Matched by Claude on 2026-12-12 for review. Each of Prep's 4B misconceptions (v13 pairs, by index) is linked to the Premo moment and pattern that describe the same student thinking. Prep's 4A strategies (v13 strategies, by index) are matched to the build, stretch and almost patterns that describe the same approach.",
+  "18.1 pair 0 (bigger values, bigger MAD) = m1 and pattern 0; pair 1 (calculating instead of comparing, IM’s misconception) has no moment or pattern. Strategy 2 (P and Q share a center) = the build pattern 1. Strategies 0 and 1 have no pattern.",
+  "18.2 pair 0 (any overlap means no difference) = m2 and pattern 2; pair 1 (the sample mean is the population mean) = m3 and pattern 3. Strategy 2 (the means and the overlap) = the build pattern 4. Strategies 0 and 1 have no pattern.",
+  "18.3 pair 0 (pounds as MADs) = m4 and pattern 5; pair 1 (the means alone) = m5 and pattern 6; pair 2 (exactly 2 MADs as meaningful) = m6 and the almost pattern 7; pair 3 (“Yes. 3.2.”) = the language moment m7 and the language pattern 11; pair 4 (numbers read out, nothing compared) = the Compare and Connect breakdown m9, no pattern. Strategy 2 (the ten samples within 2 MADs) = the build pattern 8; strategy 4 (the rule) = the build pattern 9. The stretch pattern 10 (the samples might share a population) matches no strategy and is under More, with the Compare and Connect run sheet m8.",
+  "18.4 pair 0 (overlapping whiskers) = m10 and pattern 12; pair 1 (the smaller IQR) = m11, no pattern. Strategy 3 (divide by the larger IQR) = the build pattern 13."
+ ],
+ "activities": {
+  "18.1": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m1",
+     "pattern": 0,
+     "text": {
+      "pair": "Bigger values, bigger MAD: “Set B’s numb",
+      "moment": "For sets A and B, a student writes: “Set",
+      "pattern": "“Set B’s numbers are bigger, so its MAD "
+     }
+    },
+    {
+     "pair": 1,
+     "moment": null,
+     "pattern": null,
+     "text": {
+      "pair": "Calculating every mean and MAD instead o"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 2,
+     "pattern": 1,
+     "text": {
+      "strategy": "Sets P and Q: the same center, but Q’s v",
+      "pattern": "“Data sets P and Q have the same means, "
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  },
+  "18.2": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m2",
+     "pattern": 2,
+     "text": {
+      "pair": "Any overlap means no difference: “Three ",
+      "moment": "On the last question, a student writes: ",
+      "pattern": "“Three seventh-grade backpacks are heavi"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m3",
+     "pattern": 3,
+     "text": {
+      "pair": "The sample mean is the population mean: ",
+      "moment": "On the second question, a student writes",
+      "pattern": "“The mean for all seventh graders is 6.3"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 2,
+     "pattern": 4,
+     "text": {
+      "strategy": "Weigh the means and the overlap: probabl",
+      "pattern": "“There is still probably a meaningful di"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  },
+  "18.3": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m4",
+     "pattern": 5,
+     "text": {
+      "pair": "Counting pounds as MADs: “The difference",
+      "moment": "On the MAD question, a student writes: “",
+      "pattern": "“The difference is 4 pounds, so it is 4 "
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m5",
+     "pattern": 6,
+     "text": {
+      "pair": "Comparing the means alone: “Sample 2 is ",
+      "moment": "Asked if the samples are very different,",
+      "pattern": "“Yes. Sample 2 is 9.2 and sample 7 is 5."
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m6",
+     "pattern": 7,
+     "text": {
+      "pair": "Counting exactly 2 MADs as meaningful (s",
+      "moment": "The pair with sample 2 writes: “The diff",
+      "pattern": "“The difference is 5.6, exactly 2 MADs. "
+     }
+    },
+    {
+     "pair": 3,
+     "moment": "m7",
+     "pattern": 11,
+     "text": {
+      "pair": "Answering the last question with only a ",
+      "moment": "On the last question, a student says: “Y",
+      "pattern": "“Yes. 3.2.”"
+     }
+    },
+    {
+     "pair": 4,
+     "moment": "m9",
+     "pattern": null,
+     "text": {
+      "pair": "Pairs reading out numbers one after anot",
+      "moment": "Pairs read out their numbers one after a"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 2,
+     "pattern": 8,
+     "text": {
+      "strategy": "Say the ten samples are within 2 MADs of",
+      "pattern": "“No. All of the samples are within 2 MAD"
+     }
+    },
+    {
+     "strategy": 4,
+     "pattern": 9,
+     "text": {
+      "strategy": "Decide with the rule: more than 2 MADs a",
+      "pattern": "“Yes. The difference in the means is mor"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m8"
+    ],
+    "patterns": [
+     10
+    ]
+   }
+  },
+  "18.4": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m10",
+     "pattern": 12,
+     "text": {
+      "pair": "The whiskers overlap, so no difference: ",
+      "moment": "On the second question, a student writes",
+      "pattern": "“The whiskers overlap, so there is no me"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m11",
+     "pattern": null,
+     "text": {
+      "pair": "Dividing by the smaller IQR: “0.17 ÷ 0.0",
+      "moment": "On the multiple question, a student writ"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 3,
+     "pattern": 13,
+     "text": {
+      "strategy": "Divide by the larger IQR, 0.05: about 3.",
+      "pattern": "“I agree. The difference in sample media"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  }
+ }
+}
