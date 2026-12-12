@@ -1,0 +1,583 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 15.3, as in Premo’s layer: students find quartiles from a dot plot, meet the range and IQR, and predict then check which data set has the smaller IQR. IM’s English-learner support is MLR8 Discussion Supports in that synthesis. Per D1 the synthesis card is MLR2 Collect and Display, with IM’s restate-to-a-partner moves built in. So m5 (the Discussion Supports run sheet) is left out of 15.3’s momentIds; m6 (it slipping) is rehearsed as a decision.",
+  "CLO: imGoal is IM goal 1, copied verbatim. The cool-down asks for a median and an IQR, then whether the second round was better and less variable; IM’s answers interpret both. Goal 3 (the five-number summary) is 15.2’s work and the first step of 15.3. Goal 2 (IQR as the span of the middle half) is in the frame’s “middle half.”",
+  "Language function: unit.json lists Lesson 15 under “represent” (data with five number summaries). “Interpret” comes from IM’s goal 1; “Compare/contrast” from the cool-down and the A and B question. unit.json’s productive terms for Lesson 15 are measure of spread, minimum and maximum; the precise terms here are IM’s receptive range, quartile and IQR, plus “middle half” from IM’s lesson summary. A reviewer may prefer a different split.",
+  "Three Reads at the launch of 15.3 is the planning view’s standard; IM lists no Three Reads for 15.3. Read 3 is IM’s strategy brainstorm: how to find the quartiles from a dot plot.",
+  "Math checked against the page images: Elena’s 12 rides are 6, 6, 7, 8, 8, 8, 9, 9, 9, 10, 10, 12; Q1 7.5, median 8.5, Q3 9.5; range 6; IQR 2; half the values are between the quartiles. Data set A (25 dots): Q1 17, Q3 25, range 13, IQR 8. Data set B (25 dots): Q1 24.5, Q3 27, range 5, IQR 2.5. 15.2: Q1 10.5, median 20, Q3 29. The posted sentence uses 15.2’s party: 29 minus 10.5 is 18.5. The lesson-synthesis check uses data set A, not the cool-down’s numbers.",
+  "NEW student work, Premo’s: Q1 as 10 (m1), “A quarter of the people are 29” (m2), the summary 5, 7, 9.5, 12, 14 (m3), the partner who restates only “It’s 2” (m6), “B is… the dots together. Small one.” (m7). Cutting the line into four lengths (m4) is IM’s anticipated misconception; its numbers (18.25, 24.75) are Premo’s working of it.",
+  "IM’s 15.1 synthesis gives both MADs as about 10.5 years; data set B’s MAD from the print is about 8.9. The plan doesn’t repeat the figure.",
+  "Non-crux activities carry no language supports (D7).",
+  "Timing: 15.3 is 15 minutes in IM: a moment to look and share strategies, 3–4 minutes quiet, 5–7 with a partner, then the discussion. Three Reads replaces the moment of quiet looking and must stay short."
+ ],
+ "story": "Lesson 15 is in the unit’s section on median and IQR. Students split data into quarters, find the five-number summary, and meet the range and IQR as measures of spread. Lesson 16 draws box plots from the five numbers.",
+ "previous": "In Lesson 14 students compared the mean and the median. Today they find a measure of spread that goes with the median.",
+ "clo": {
+  "imGoal": "Calculate the range and interquartile range (IQR) of a data set and interpret (orally and in writing) what they tell us about the situation.",
+  "function": "interpret",
+  "functions": [
+   "Interpret",
+   "Compare/contrast"
+  ],
+  "demand": "Find the range and IQR of a data set. Say what each tells us: how spread out all the values are, and the middle half.",
+  "mortar": [
+   "because",
+   "so",
+   "but",
+   "only",
+   "whereas"
+  ],
+  "noticing": "Compare “The IQR is 2” with “The IQR is 2 minutes, so the middle half of the rides are within 2 minutes.” Which tells us more?",
+  "board": {
+   "content": "We will find the quartiles, the range and the IQR of a data set.",
+   "language": "We will interpret, out loud and in writing, what the “range” and “IQR” tell us about spread."
+  },
+  "mode": "out loud and in writing",
+  "precise": [
+   "IQR",
+   "range",
+   "quartile",
+   "middle half"
+  ],
+  "informal": [
+   "spread out",
+   "close together",
+   "bunched up",
+   "the ends",
+   "the middle dots"
+  ],
+  "exemplar": "The IQR is 2 minutes, because the third quartile is 9.5 and the first quartile is 7.5. The middle half of the data is within 2 minutes. The range is 6 minutes.",
+  "lookFor": "Each answer finds the median, 51.5 feet, and the IQR, 10 feet, from Q1 47 and Q3 57. It says the second round was worse (median 49) and less variable (IQR 6).",
+  "posted": {
+   "sentence": "The IQR is 18.5 years, because the third quartile is 29 and the first quartile is 10.5. The middle half of the data is spread out."
+  },
+  "progressionNote": "IM’s unit progression names representing data with five number summaries for Lesson 15. The objective uses “interpret,” from IM’s goal 1."
+ },
+ "activities": [
+  {
+   "id": "15.1",
+   "strategies": [
+    "Notice party A’s ages clustered around 8 and 10, with only a few much higher (IM).",
+    "Notice party B’s ages spread along the dot plot, between 5 and 42 years (IM).",
+    "Wonder whether the MAD values are the same or close (IM)."
+   ],
+   "barriers": [
+    "The triangle marks the mean, not a data value.",
+    "“MAD” may need a reminder: the average distance from the mean."
+   ],
+   "misconceptions": [
+    "Reading one MAD as the whole story: same MAD, so the same spread of ages."
+   ],
+   "backPocket": [
+    "Do the ages at the two parties look alike? Where are most of them?"
+   ],
+   "momentIds": [],
+   "grouping": "Pairs: 1 minute of quiet think time, then 1 minute to share with a partner, then the whole class (IM).",
+   "monitor": "Listen for notices about how alike the ages are at each party, to highlight in the discussion (IM)."
+  },
+  {
+   "id": "15.2",
+   "strategies": [
+    "Find the median of the 20 ages: the average of the two middle values, 20 and 20 (IM).",
+    "Find the middle of each half without the median: 10.5 and 29 (IM).",
+    "Label Q1, Q2, Q3, the minimum and the maximum, and record the five-number summary (IM).",
+    "Say what each value tells us: a quarter of the partygoers are 10.5 years old or younger (IM)."
+   ],
+   "barriers": [
+    "Words: “percentile,” “quartile,” “five-number summary.”",
+    "Each half has ten ages, so its middle is the average of two values."
+   ],
+   "misconceptions": [
+    "Taking one middle value for Q1 or Q3 when the half has ten ages.",
+    "Leaving both 20s out of the halves, so each half has nine ages.",
+    "Reading Q3 as an age a quarter of people have, not a point that splits the ages."
+   ],
+   "backPocket": [
+    "How many ages in the lower half? Which are the middle?",
+    "How many ages are in each half? Do they add to 20?",
+    "How many are 29 or younger? How many older?"
+   ],
+   "momentIds": [
+    "m1",
+    "m2"
+   ],
+   "grouping": "Pairs: 8–10 minutes to complete the activity, then a whole-class discussion (IM).",
+   "monitor": "Check each pair averages two middle values for Q1 and Q3. Find a pair whose labeled list can be displayed in the synthesis (IM).",
+   "dependsOn": {
+    "activityId": "15.1",
+    "note": "15.2’s ages are party B’s from the warm-up: a new way to describe the same spread."
+   }
+  },
+  {
+   "id": "15.3",
+   "strategies": [
+    "List the twelve times in order and count off the quartiles: 7.5, 8.5 and 9.5 (IM).",
+    "Count the dots by 3s, since twelve dots make four groups of three (IM).",
+    "Split the dots into two halves of six, then split each half (IM).",
+    "Predict from the dot plots: B’s ends and middle half are closer together (IM).",
+    "Check by counting dots: IQR 8 for A and 2.5 for B (IM)."
+   ],
+   "barriers": [
+    "Words: “range,” “interquartile range (IQR),” “upper quartile,” “lower quartile.”",
+    "The dot plots show values, not a list; students must count dots to find the quartiles.",
+    "“Without doing any calculations, predict” asks for a reason from the picture."
+   ],
+   "misconceptions": [
+    "Using the number line’s labels, 5 to 14, as the data.",
+    "Cutting the number line into four equal lengths, not the dots into four groups (IM).",
+    "Picking one dot where Q1 or Q3 falls between two values.",
+    "Partners restating only the number, not what it tells us.",
+    "Seeing B’s bunched middle without the words “IQR” or “middle half.”"
+   ],
+   "backPocket": [
+    "What does each dot stand for? Where is the shortest ride?",
+    "How many dots are below your Q1? How many should be?",
+    "Which two dots are in the middle of the first six?",
+    "Say it again: what do those 2 minutes tell us?",
+    "Which middle half is closer together? How do you know?"
+   ],
+   "momentIds": [
+    "m4",
+    "m7",
+    "m6"
+   ],
+   "grouping": "Pairs: 3–4 minutes of quiet work on the five-number summary, then 5–7 minutes with a partner on the rest, then the whole class (IM).",
+   "monitor": "Check pairs count dots, not lengths of the line, for data sets A and B (IM). Note who predicts from the middle half, to share in the synthesis.",
+   "dependsOn": {
+    "activityId": "15.2",
+    "note": "Students find quartiles the way 15.2 taught: split at the median, then find the middle of each half."
+   }
+  }
+ ],
+ "crux": {
+  "threeReads": [
+   {
+    "focus": "The situation",
+    "say": "Listen as I read. What is this dot plot about?",
+    "listenFor": "Elena’s bus rides to school, over 12 days. We will describe how long they take."
+   },
+   {
+    "focus": "Quantities and units",
+    "say": "Read it again. What does one dot show? What is on the line?",
+    "listenFor": "One dot is one day’s ride. The number line is travel time in minutes, from 5 to 14. There are twelve dots."
+   },
+   {
+    "focus": "Ways to answer",
+    "say": "How could we find the quartiles from a dot plot?",
+    "listenFor": "List the times in order and count off. Count the dots by 3s. Or split the dots into two halves of six, then split each half (IM)."
+   }
+  ],
+  "release": {
+   "successCriteria": "Find quartiles by counting dots, not by cutting the number line. Every range or IQR you give says what it tells us.",
+   "say": "Count the dots, not the number line. Then say what your IQR tells us.",
+   "talkMoments": [
+    "After 3–4 minutes of quiet work, partners compare. Then they do the range, IQR and predictions together, using their level’s supports (IM)."
+   ],
+   "byBand": {
+    "emerging": {
+     "supports": [
+      "The IQR is ___, so the middle half of the data is ___.",
+      "The range is ___ minus ___."
+     ],
+     "frame": "The IQR is ___, so the middle half of the data is ___.",
+     "stretch": "The IQR is ___, because the third quartile is ___ and the first quartile is ___.",
+     "nonverbal": "They hold two fingers at Q1 and Q3 on each dot plot to show which gap is smaller."
+    },
+    "developing": {
+     "supports": [
+      "The IQR is ___, because the third quartile is ___ and the first quartile is ___. The middle half of the data is ___.",
+      "The first quartile is ___, so a quarter of the values are ___ or less."
+     ],
+     "frame": "The IQR is ___, because the third quartile is ___ and the first quartile is ___. The middle half of the data is ___.",
+     "stretch": "The range is ___, but the IQR is only ___, so most of the values are ___.",
+     "nonverbal": "They circle the middle half of the dots on each dot plot and star the narrower one."
+    },
+    "expanding": {
+     "supports": [
+      "The range is ___ and the IQR is ___, so the middle half of the data is ___, whereas all the values are ___."
+     ],
+     "bank": [
+      "range",
+      "IQR",
+      "quartile",
+      "middle half",
+      "spread out",
+      "close together",
+      "whereas"
+     ],
+     "frame": "The range is ___ and the IQR is ___, so the middle half of the data is ___, whereas all the values are ___.",
+     "stretch": "A data set can have a large range and a small IQR when ___.",
+     "nonverbal": "They mark Q1, Q3 and both ends on each dot plot."
+    }
+   }
+  },
+  "synthesis": {
+   "routine": "MLR2: Collect and Display",
+   "steps": [
+    "Ask a couple of students for the range and IQR of Elena’s data (IM). Scribe what they say each one tells us.",
+    "Before the next answer, have partners restate it to each other in math words (IM’s Discussion Supports).",
+    "Write “range” beside words about all the rides, and “middle half” beside words about the IQR.",
+    "Ask how they predicted the smaller range and the smaller IQR without calculating (IM).",
+    "Ask IM’s last question: can a data set have a large range and a small IQR?"
+   ],
+   "prompt": "What does an IQR of 2 minutes tell us about her travel time?",
+   "sounds": "The IQR is 2 minutes, because the third quartile is 9.5 and the first quartile is 7.5. The middle half of the data is within 2 minutes."
+  }
+ },
+ "lessonSynthesis": {
+  "ideas": [
+   "The quartiles split the data into four parts with the same number of values. Q2 is the median.",
+   "The range is the maximum minus the minimum: how spread out all the values are.",
+   "The IQR is Q3 minus Q1: how spread out the middle half is. It goes with the median, as the MAD goes with the mean."
+  ],
+  "pointTo": "Point to the 15.3 board: students’ words beside “range” and “middle half.” Then ask IM’s questions about quartiles, the IQR, and MAD compared with IQR.",
+  "check": {
+   "question": "Data set A’s Q1 is 17 and its Q3 is 25. What is its IQR, and what does it tell us compared with data set B?",
+   "sounds": "The IQR is 8, because the third quartile is 25 and the first quartile is 17. The middle half of data set A is more spread out than B’s."
+  }
+ },
+ "beforeClass": [
+  "For 15.1: display the two party dot plots (IM).",
+  "For 15.2: IM’s image of the 20 ages, labeled with the five numbers, to display in the synthesis.",
+  "For 15.3: display Elena’s dot plot and the dot plots of data sets A and B.",
+  "For the release: have the supports for your students’ levels ready to post or hand out.",
+  "Board space beside the dot plots for students’ words, and a display of quartile, range and IQR, kept up for the unit (IM)."
+ ],
+ "cuts": [
+  {
+   "activityId": "15.1",
+   "note": "Take two or three notices and wonders. Keep IM’s key idea: one MAD doesn’t always show how the data are distributed."
+  },
+  {
+   "activityId": "15.2",
+   "note": "If short, take the question about what Q3, the minimum and the maximum tell us aloud. Keep the quartiles and the five-number summary: 15.3 builds on them."
+  },
+  {
+   "activityId": "15.3",
+   "note": "IM gives 15 minutes. If short, have pairs check only the IQRs of data sets A and B, not the ranges. Never cut the IQR prediction, its check, or the synthesis."
+  }
+ ],
+ "rehearsal": [
+  {
+   "id": "math:15.1",
+   "activityId": "15.1",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the warm-up yourself",
+   "where": "Before class. Try the warm-up students start with.",
+   "show": [
+    "Here are dot plots that show the ages of people at two different parties. The mean of each distribution is marked with a triangle.",
+    "Data set A: 12 dots at 8, 3 at 10, 1 at 12, 1 at 36, 1 at 42, 2 at 44. Triangle at 15.",
+    "Data set B: one dot each at 7, 8, 9, 11, 12, 15, 16, 22, 23, 24, 28, 30, 33, 35, 38, 42; two at 10 and two at 20. Triangle at 20.",
+    "What do you notice and what do you wonder about the distributions in the two dot plots?"
+   ],
+   "ask": "What do you notice and wonder? Then: does one MAD tell you how the ages are spread?",
+   "aim": "Know why one MAD can hide two very different parties.",
+   "notes": [
+    "IM’s notices: party A is clustered around 8 and 10, with a few much higher; party B is spread between 5 and 42.",
+    "IM’s key ideas: the MAD doesn’t always tell us how the data are distributed, and the same MAD can come from very different data."
+   ],
+   "checks": [
+    "Noticed party A’s ages cluster around 8 and 10",
+    "Noticed party B’s ages spread between 5 and 42",
+    "Wondered whether one MAD shows how different the parties are"
+   ]
+  },
+  {
+   "id": "math:15.2",
+   "activityId": "15.2",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the five-number summary yourself",
+   "where": "Before class. Solve the task students do next.",
+   "show": [
+    "Here are the ages of the people at one party, listed from least to greatest.",
+    "7, 8, 9, 10, 10, 11, 12, 15, 16, 20, 20, 22, 23, 24, 28, 30, 33, 35, 38, 42",
+    "Find the median, then the middle value of the lower half and of the upper half, without including the median. Label them Q2, Q1 and Q3.",
+    "minimum: _____ Q1: _____ Q2: _____ Q3: _____ maximum: _____",
+    "The median of this data set is 20. This tells us that half of the people at the party were 20 years old or younger, and the other half were 20 or older. What do each of these other values tell us about the ages of the people at the party?"
+   ],
+   "ask": "Find the five numbers. Then say what Q3, the minimum and the maximum tell us.",
+   "aim": "Know the five numbers, and Q3’s meaning in the party.",
+   "notes": [
+    "IM’s answers: minimum 7 years; Q1 10.5 years; Q2 20 years; Q3 29 years; maximum 42 years.",
+    "IM’s synthesis: three quarters of the partygoers are 29 years old or younger."
+   ],
+   "checks": [
+    "Found Q1 10.5, Q2 20 and Q3 29",
+    "Recorded a minimum of 7 and a maximum of 42",
+    "Said what Q3 tells us about the ages at the party"
+   ]
+  },
+  {
+   "id": "m1",
+   "activityId": "15.2",
+   "kind": "moment",
+   "momentId": "m1",
+   "type": "student",
+   "name": "A student picks one middle value",
+   "where": "About 4 minutes into Activity 15.2. Pairs are finding the middle of the lower half.",
+   "show": [
+    "The lower half: 7, 8, 9, 10, 10, 11, 12, 15, 16, 20.",
+    "Their page: 10 is circled and labeled “25th percentile.”"
+   ],
+   "student": "A student has circled 10 in the lower half and written “25th percentile.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student finds the two middle values of the lower half and their average.",
+   "say": [
+    "How many ages in the lower half? Which are the middle?"
+   ],
+   "goingOn": "They split the ages at the median, which is the task. With ten ages in a half, there are two middle values.",
+   "avoid": "Telling them to average 10 and 11.",
+   "ifNot": "How did you find the median of all 20 ages?",
+   "checks": [
+    "Had the student count the ages in the lower half",
+    "Let the student find the two middle values",
+    "Didn’t do the averaging for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "15.2",
+   "kind": "moment",
+   "momentId": "m2",
+   "type": "student",
+   "name": "A student reads Q3 as an age",
+   "where": "About 9 minutes into Activity 15.2. Pairs are on the question about what Q3 tells us.",
+   "show": [
+    "The labeled list: Q3 is 29, between 28 and 30.",
+    "Their page: “A quarter of the people are 29.”"
+   ],
+   "student": "A student writes: “A quarter of the people are 29.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student says how many people are at or below Q3, and above it.",
+   "say": [
+    "How many are 29 or younger? How many older?"
+   ],
+   "goingOn": "They know a quartile goes with a quarter. They read Q3 as an age people have, not a point that splits the ages.",
+   "avoid": "Writing the sentence about three quarters for them.",
+   "ifNot": "Is anyone at the party actually 29?",
+   "checks": [
+    "Sent the student back to the ages on each side of Q3",
+    "Had the student count, not guess",
+    "Didn’t write the meaning of Q3 for them"
+   ]
+  },
+  {
+   "id": "math:15.3",
+   "activityId": "15.3",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the range and IQR task yourself",
+   "where": "Before class. Solve the task students do today.",
+   "show": [
+    "Here is a dot plot that shows the lengths of Elena’s bus rides to school, over 12 days.",
+    "Elena’s dot plot, 5 to 14 minutes: 2 dots at 6, 1 at 7, 3 at 8, 3 at 9, 2 at 10, 1 at 12.",
+    "Write the five-number summary for this data set. Show your reasoning.",
+    "What is the range of Elena’s travel times? What is the interquartile range (IQR)? What fraction of the data values are between the lower and upper quartiles?",
+    "Data set A: 1 dot at 15, 3 at 16, 3 at 17, 1 at 18, 3 at 21, 1 at 22, 2 at 23, 3 at 24, 3 at 25, 1 at 26, 3 at 27, 1 at 28.",
+    "Data set B: 3 dots at 23, 3 at 24, 8 at 25, 2 at 26, 6 at 27, 3 at 28.",
+    "Without doing any calculations, predict: Which data set has the smaller range? Which data set has the smaller IQR?",
+    "Check your predictions by calculating the range and IQR for the data in each dot plot."
+   ],
+   "ask": "Answer every question. Make your own IQR prediction before you check it.",
+   "aim": "Know every answer, and how to count quartiles off a dot plot.",
+   "notes": [
+    "IM’s answers: Elena’s summary is 6, 7.5, 8.5, 9.5, 12. Range 6, IQR 2; half the values are between the quartiles.",
+    "Data set B has the smaller range and IQR. A: range 13, IQR 8 (Q1 17, Q3 25). B: range 5, IQR 2.5 (Q1 24.5, Q3 27)."
+   ],
+   "checks": [
+    "Got 6, 7.5, 8.5, 9.5 and 12 for Elena’s summary",
+    "Found a range of 6 and an IQR of 2",
+    "Found IQRs of 8 for A and 2.5 for B by counting dots"
+   ]
+  },
+  {
+   "id": "launch:15.3",
+   "activityId": "15.3",
+   "kind": "rounds",
+   "type": "routine",
+   "routine": "MLR6: Three Reads",
+   "language": true,
+   "name": "Read the bus ride problem three times",
+   "where": "Start of Activity 15.3. Elena’s dot plot is up, questions covered.",
+   "show": [
+    "Here is a dot plot that shows the lengths of Elena’s bus rides to school, over 12 days.",
+    "Write the five-number summary for this data set. Show your reasoning."
+   ],
+   "ask": "Read the problem aloud three times. Ask one question after each read.",
+   "aim": "Students know what a dot shows and ways to find quartiles from dots.",
+   "rounds": [
+    {
+     "ask": "You’ve read it once. What do you ask?",
+     "aim": "Students say whose rides these are and over how many days."
+    },
+    {
+     "ask": "You’ve read it twice. What do you ask?",
+     "aim": "Students say what one dot shows and what the number line counts."
+    },
+    {
+     "ask": "You’ve read it three times. What do you ask?",
+     "aim": "Students share ways to find the quartiles, without finding them yet."
+    }
+   ],
+   "checks": [
+    "Read 1: asked what the dot plot is about",
+    "Read 2: asked what one dot and the number line show",
+    "Read 3: asked how to find quartiles from a dot plot"
+   ],
+   "why": "Students who know one dot is one ride count dots, not the number line. IM wants the listing strategy named before quiet work.",
+   "runIt": [
+    "Read 1: read the stem aloud. Ask what the dot plot is about.",
+    "Read 2: read it again. Ask what one dot and the line show.",
+    "Read 3: show the first question. Ask how we could find the quartiles from a dot plot.",
+    "If no one says it, name IM’s first way: list the values in order and count off."
+   ]
+  },
+  {
+   "id": "release:15.3",
+   "activityId": "15.3",
+   "kind": "release",
+   "type": "send",
+   "routine": "MLR8: Discussion Supports",
+   "language": true,
+   "name": "Send students to work",
+   "where": "About 2 minutes into Activity 15.3. Three Reads just ended. Next comes quiet work on the five-number summary.",
+   "ask": "What do you tell the class about finding quartiles, and about every range or IQR they give?",
+   "aim": "Students count dots for quartiles and say what each number tells us.",
+   "say": [
+    "Count the dots, not the number line. Then say what your IQR tells us."
+   ],
+   "notes": [
+    "Success criteria: Find quartiles by counting dots, not by cutting the number line. Every range or IQR you give says what it tells us.",
+    "When partners talk: after 3–4 minutes of quiet work, on the range, the IQR and the predictions.",
+    "They use the supports for their level, posted by level."
+   ],
+   "checks": [
+    "Told them to count dots, not the number line",
+    "Pointed to the supports for each level on the board",
+    "Named what every IQR answer must say: what it tells us"
+   ],
+   "sounds": "The IQR is 2 minutes, because the third quartile is 9.5 and the first quartile is 7.5. The middle half of the data is within 2 minutes. The range is 6 minutes.",
+   "why": "Counting dots is what makes the IQR prediction checkable. Saying what each number means gives the synthesis something to restate."
+  },
+  {
+   "id": "m4",
+   "activityId": "15.3",
+   "kind": "moment",
+   "momentId": "m4",
+   "type": "student",
+   "name": "A pair cuts the line into four",
+   "where": "About 8 minutes into Activity 15.3. Partners are checking their predictions for data sets A and B.",
+   "show": [
+    "Data set A: 25 dots from 15 to 28.",
+    "Their page: “13 ÷ 4 is 3.25. Q1 is 18.25. Q3 is 24.75.”"
+   ],
+   "student": "A pair says their prediction checks out and starts on data set B.",
+   "ask": "What do you say to this pair?",
+   "aim": "The pair finds Q1 and Q3 by counting dots into four equal groups.",
+   "say": [
+    "How many dots are below your Q1? How many should be?"
+   ],
+   "goingOn": "They know quartiles make four parts. They cut the number line into four lengths, not the dots into four groups.",
+   "avoid": "Counting off the dots for them.",
+   "ifNot": "How did you find the quartiles for Elena’s rides?",
+   "checks": [
+    "Had the pair count the dots below their Q1",
+    "Asked how many dots a quarter should hold",
+    "Didn’t count off the dots for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "15.3",
+   "kind": "levels",
+   "type": "language",
+   "momentId": "m7",
+   "language": true,
+   "name": "Help a student say what the IQR shows",
+   "where": "About 10 minutes into Activity 15.3. Partners are comparing data sets A and B.",
+   "show": [
+    "Data set B’s dots are bunched from 23 to 28; data set A’s run from 15 to 28.",
+    "The supports for each level are on the board."
+   ],
+   "student": "A student points at B and says: “B is… the dots together. Small one.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student says which IQR is smaller and what that tells us.",
+   "say": [
+    "Which middle half is closer together? How do you know?"
+   ],
+   "goingOn": "They see B’s middle dots are bunched, which is the prediction. They don’t yet have “IQR” or “middle half” to say it.",
+   "ifNot": "Where are Q1 and Q3 on data set B?",
+   "sounds": "The IQR is 2.5, because the third quartile is 27 and the first quartile is 24.5. The middle half of the data is close together.",
+   "checks": [
+    "Asked every level about the middle half, not only the ends",
+    "Gave their level’s supports or a way in without words",
+    "Didn’t say the IQR sentence for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "15.3",
+   "kind": "moment",
+   "momentId": "m6",
+   "type": "decision",
+   "name": "Ask for the meaning, not the number",
+   "where": "About 12 minutes into Activity 15.3. The discussion has started. Partners are restating each answer.",
+   "show": [
+    "A student: “The IQR is 2.”",
+    "Their partner, restating: “It’s 2.”"
+   ],
+   "ask": "What do you say before the next student shares?",
+   "aim": "Students restate what the IQR tells us about Elena’s rides.",
+   "say": [
+    "Say it again: what do those 2 minutes tell us?"
+   ],
+   "why": "IM’s support has students restate answers in math words and checks with the first speaker. A number alone gives nothing to restate.",
+   "checks": [
+    "Stopped the class at a restating with only a number",
+    "Asked what the IQR says about the bus rides",
+    "Checked with the first speaker before moving on"
+   ]
+  },
+  {
+   "id": "synth:15.3",
+   "activityId": "15.3",
+   "kind": "synthesis",
+   "type": "routine",
+   "routine": "MLR2: Collect and Display",
+   "language": true,
+   "name": "Finish on the board",
+   "where": "About 13 minutes into Activity 15.3. Students have shared Elena’s range and IQR. Their words are on the board.",
+   "show": [
+    "On the board, beside Elena’s dot plot:",
+    "“6 minutes from the shortest to the longest” · “the middle ones are only 2 apart”",
+    "“B is bunched in the middle” · “A has gaps”"
+   ],
+   "ask": "What words do you add beside theirs? What do you ask next?",
+   "aim": "Students say what the range and the IQR each tell us.",
+   "notes": [
+    "Write “range” beside the shortest-to-longest words and “middle half” beside the IQR words, not in place of them.",
+    "Then ask IM’s questions: how did you predict, and can a data set have a large range and a small IQR?"
+   ],
+   "say": [
+    "What does an IQR of 2 minutes tell us about her travel time?"
+   ],
+   "checks": [
+    "Asked what each number tells us before naming anything",
+    "Added range and middle half beside students’ words",
+    "Asked whether a large range can come with a small IQR"
+   ],
+   "sounds": "The IQR is 2 minutes, because the third quartile is 9.5 and the first quartile is 7.5. The middle half of the data is within 2 minutes.",
+   "why": "IM uses this synthesis to interpret the range and IQR. Collect and Display puts students’ own words beside the terms for the unit.",
+   "runIt": [
+    "Ask for the range and IQR of Elena’s rides, and what each tells us. Scribe their words.",
+    "Have partners restate each answer before the next.",
+    "Write “range” and “middle half” beside students’ words.",
+    "Ask how they predicted, then whether a large range can come with a small IQR."
+   ]
+  }
+ ]
+}

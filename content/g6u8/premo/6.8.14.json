@@ -1,0 +1,410 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 14.3 (Mean or Median?), not 14.2. Both read as new-concept: 14.2 shows one far-off value moving the mean more than the median; 14.3 uses that to choose a measure from a distribution’s shape. IM’s goal 1 and the cool-down (predict mean against median, then choose one) are that choice, so 14.3 is where the lesson’s idea is tested.",
+  "The crux-language rule fits 14.3: IM’s English-learner support for 14.3 is MLR8 Discussion Supports, at the launch, with IM’s frame “The measure of center that best represents card ___ is _____ because . . .” 14.2’s support is MLR7 Compare and Connect, which decision D1 replaces. The run-routine (m5) and breakdown (m6) follow IM’s MLR8 frame.",
+  "Testable object: the pull sentence, the group’s answer in 14.2 on why the mean moved more than the median when the tallest adult joined. Cards D–F in 14.3 test whether it decides the choice of measure.",
+  "Goal: IM gives three goals. The cool-down tests goal 1 (choose a measure of center and justify it) and goal 3 (how the shape affects the mean and median). The plan’s CLO is built on goal 1; goal 2 (median for non-symmetric data, orally) is in the 14.3 synthesis.",
+  "Language: the unit’s progression names “justify” for Lesson 14 (reasoning about changes in mean and median). IM’s productive terms for Lesson 14 are peak, cluster and unusual value; the CLO uses unusual value, with mean, median and symmetrical.",
+  "IM’s own moments: re-entering every height (m3) and IM’s frame (m5, m6). Premo’s: 183 as the mean (m1), the median jumping (m2), the two adults cancelling out (m4), the mean as typical on Card F (m7), sorting by topic (m8) and the language moment (m9).",
+  "Math checked from the page images. Presidents 1–22: median 178, mean 3,924 ÷ 22, about 178.4, MAD about 6.5. Presidents 23–44: median 182, mean about 181.2, MAD about 4.3. IM’s answers to all six statements hold.",
+  "14.2 uses the class’s own heights from Lesson 1, so Premo’s text gives no class numbers. IM’s 4d answer (the mean rises a little) holds when 251 is farther above the class mean than 63 is below it, which is true for any class mean under 157 centimeters.",
+  "The six cards for 14.3 are a blackline master that is not in the Teacher Guide pages. Premo’s text uses only IM’s answers: Card A 8 years, Card B 5 people, Card C 12.5 minutes, Card D mostly 8-year-olds, Card E 15 minutes (the middle value) over 24, Card F three-quarters aged 15 or 16. The cards’ plots are unchecked.",
+  "Cool-down, read by position: NBA heights 2, 3, 14, 19, 7, 4, 1 in bars from 66 to 80 inches (50); backpacks 4, 7, 9, 12, 7, 6, 3, 3, 2, 1 at 0 to 9 kilograms and 1 at 16 (55), mean about 3.6, median 3; dinner party 2, 3, 1, 1, 2, 3, 2, 5, 11 in bars from 5 to 50 years (30), median in the 40 to 45 bar.",
+  "Timing: 14.3 is 15 minutes with sorting, a pause for discussion, the card questions and the synthesis. Three Reads and the frame must be quick."
+ ],
+ "crux": "14.3",
+ "cruxWhy": "14.3 is where students choose the mean or the median from a distribution’s shape, IM’s goal 1 and the cool-down’s task. Cards D–F test whether the pull sentence decides the choice. IM’s language support for 14.3 is Discussion Supports, at the launch.",
+ "object": {
+  "name": "the pull sentence",
+  "what": "The group’s answer on why the mean moved more than the median when the tallest adult joined: a far-off value pulls the mean. Groups write it in 14.2; Cards D–F test it."
+ },
+ "goal": "Students choose the mean or the median to describe a typical value. They justify the choice from the shape of the data or its unusual values.",
+ "rigorCheck": "Does every group still give a because for Cards D–F before the class hears how to choose?",
+ "watchFor": {
+  "14.1": "“Agree. 183 has the most dots, so it’s the mean.”",
+  "14.2": "“The median goes way up too. 251 is huge.”",
+  "14.3": "“Yes. 21.3 is the mean, so it’s typical.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "14.1",
+   "kind": "student-thinking",
+   "see": "On the statement about a mean of 183, a student writes: “Agree. 183 has the most dots.”",
+   "means": "They read the tallest stack as the mean. The mean is a balance point, and many more presidents are shorter than 183.",
+   "say": "Are there more dots below 183 or above it?",
+   "dont": "Tell them the mean is about 178.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m2",
+   "activityId": "14.2",
+   "kind": "student-thinking",
+   "see": "In group talk about the tallest adult, a student says: “The median goes way up too. 251 is huge.”",
+   "means": "They expect the median to move with the size of the new value. One new value moves the middle of the list by half a place, however big it is.",
+   "say": "Where is the middle of your list now? How far did it move?",
+   "dont": "Tell them the median barely changes.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the ordered list",
+    "Asked how far the middle moved, not how big the new value is",
+    "Didn’t tell them the median stays about the same"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "14.2",
+   "kind": "im-misconception",
+   "see": "On finding the new mean, a group types every class height into the calculator again, then 251.",
+   "means": "They know how to find a mean. The class total is already on their page, so the new person only adds to it.",
+   "say": "You already have the class total. How could you use it?",
+   "dont": "Tell them to add 251 and divide by one more.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "some students might enter individual heights into a calculator once again, rather than using the sum from their original mean calculation to save time",
+   "rehearse": true,
+   "criteria": [
+    "Pointed the group to the total they already found",
+    "Asked how the total and the count change",
+    "Didn’t do the new division for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "14.2",
+   "kind": "student-thinking",
+   "see": "On the question about both adults, a student writes: “The tall one and the short one cancel out. The mean stays the same.”",
+   "means": "They see the two values pull opposite ways. The pulls are not equal: IM’s answer says 251 is farther from the mean than 63 is.",
+   "say": "Which is farther from your mean: 251 or 63?",
+   "dont": "Tell them the mean goes up a little.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m5",
+   "activityId": "14.3",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "After the pause, groups turn to the card questions. IM’s frame is on the board.",
+   "means": "Discussion Supports (MLR 8) gives groups IM’s frame for choosing a measure. The because is where the shape of the data goes.",
+   "say": "Use the frame for each card. Say the whole because.",
+   "runSheet": [
+    {
+     "step": "Post IM’s frame: “The measure of center that best represents card ___ is _____ because . . .”"
+    },
+    {
+     "step": "Read it aloud together. Point to the because: that is where the reason from the plot goes."
+    },
+    {
+     "step": "Groups take turns: each student says the frame for one card, because and all."
+    },
+    {
+     "step": "Listen for reasons about shape and far-off values. Note them for the synthesis."
+    }
+   ],
+   "dont": "Fill in the because for the first card yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Display the sentence frame: “The measure of center that best represents card ___ is _____ because . . .”",
+   "rehearse": true,
+   "criteria": [
+    "Posted IM’s frame before the card questions",
+    "Had each student say the frame for a card",
+    "Listened for reasons about shape, not only a measure"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "14.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "On Card D, a student says “Median,” and the group writes it down. Nobody says the because.",
+   "means": "Discussion Supports has slipped. The choice may be right, but the because is the justification IM’s goal asks for.",
+   "say": "Median, because…? Say the whole frame.",
+   "dont": "Give the reason yourself and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Listen for ways students relate the choice of measures of center and variability to the shape of the data distribution.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for the because, not only the measure",
+    "Had a student say the whole frame",
+    "Didn’t supply the reason yourself"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "14.3",
+   "kind": "student-thinking",
+   "see": "On Card F, a student writes: “Yes. 21.3 is the mean, so it’s typical.”",
+   "means": "They treat the mean as the typical value by definition. Three-quarters of the people on the trip are 15 or 16.",
+   "say": "How many people on the trip are near 21?",
+   "dont": "Tell them most people are 15 or 16.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the card’s data",
+    "Asked where most people on the trip are",
+    "Didn’t tell them the answer is no"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "14.3",
+   "kind": "student-thinking",
+   "see": "During the sort, a group says: “Ages go in one pile. Times and households go in the other.”",
+   "means": "They sort by topic, which is a fair sort. IM’s sort is by the shape of each distribution.",
+   "say": "What do the dots look like in each pile?",
+   "dont": "Tell them to sort by symmetry.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m9",
+   "activityId": "14.3",
+   "kind": "language",
+   "routine": "MLR8: Discussion Supports",
+   "see": "In group talk on Card D, a student points at the plot: “Median. The mean is… those.”",
+   "means": "The choice is right, and the finger is on the far-off values. They don’t yet have words for an unusual value pulling the mean.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to the far-off values. Mean or median?",
+     "move": "They point to the cluster and the far-off values, then choose with their level’s frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point to the cluster, then the far-off values, and hold up a card marked mean or median."
+    },
+    "developing": {
+     "say": "Which values pull the mean? Where is the median?",
+     "move": "With the supports for their level, they name the measure and say which values pull the mean. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark the cluster with a sticky note and draw an arrow from the far-off values."
+    },
+    "expanding": {
+     "say": "Justify the median: name the shape and the unusual value.",
+     "move": "They justify the choice with the shape and the unusual value, then say why the mean misleads. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They circle the unusual values and bracket the cluster."
+    }
+   },
+   "dont": "Say the reason for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level for a reason, not only a measure",
+    "Matched the way in to the student’s level",
+    "Didn’t say the reason for them"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "14.1",
+   "type": "error",
+   "says": "“Agree. 183 has the most dots, so it’s the mean.”",
+   "why": "They take the tallest stack as the mean.",
+   "shows": "They read the plot correctly. The mean as a balance point comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.1",
+   "type": "build",
+   "says": "“Disagree. Many more presidents are shorter than 183 than taller.”",
+   "why": "They judge the mean by where the data balance.",
+   "shows": "They use the mean as a balance point.",
+   "from": "im",
+   "evidence": "There are many more presidents who are shorter than 183 centimeters than are taller than 183 centimeters."
+  },
+  {
+   "activityId": "14.1",
+   "type": "build",
+   "says": "“The second group is clustered closer together, so its MAD is smaller.”",
+   "why": "They link a narrower spread to a smaller MAD.",
+   "shows": "They read variability from a dot plot.",
+   "from": "im",
+   "evidence": "the data points for the second group are clustered closer together"
+  },
+  {
+   "activityId": "14.2",
+   "type": "error",
+   "says": "“The median goes way up too. 251 is huge.”",
+   "why": "They expect the median to move with the size of the new value.",
+   "shows": "They know 251 is far from the rest. How the middle moves comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.2",
+   "type": "almost",
+   "says": "“I typed all our heights in again, then 251.”",
+   "why": "They redo the whole mean instead of using the class total.",
+   "shows": "They can find a mean. Reusing the sum is next.",
+   "from": "im",
+   "evidence": "some students might enter individual heights into a calculator once again"
+  },
+  {
+   "activityId": "14.2",
+   "type": "build",
+   "says": "“251 is far from the center, so it pulled the mean up a lot.”",
+   "why": "They link a far-off value to the mean moving.",
+   "shows": "This is the pull sentence the crux tests.",
+   "from": "im",
+   "evidence": "the very large value of 251 is far from the center"
+  },
+  {
+   "activityId": "14.2",
+   "type": "error",
+   "says": "“The tall one and the short one cancel out.”",
+   "why": "They see two pulls in opposite directions and call them equal.",
+   "shows": "They know both values pull the mean. How far each pulls is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.2",
+   "type": "stretch",
+   "says": "“251 is farther from our mean than 63 is, so the mean goes up a little.”",
+   "why": "They compare each new value’s distance from the mean.",
+   "shows": "They reason about the balance point with two new values.",
+   "from": "im",
+   "evidence": "the height difference between the world’s tallest person and the original mean is larger than the difference between the world’s smallest person and the original mean"
+  },
+  {
+   "activityId": "14.3",
+   "type": "error",
+   "says": "“Ages go in one pile. Times and households go in the other.”",
+   "why": "They sort by topic, not by the shape of the data.",
+   "shows": "They can sort and name a rule. Shape is the rule IM wants.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.3",
+   "type": "error",
+   "says": "“Yes. 21.3 is the mean, so it’s typical.”",
+   "why": "They treat the mean as typical by definition.",
+   "shows": "They know the mean is a measure of center. Checking it against the data is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.3",
+   "type": "build",
+   "says": "“These are clumped on one side or have values far away. They are not symmetric.”",
+   "why": "They sort by the shape of each distribution.",
+   "shows": "They see what makes the mean and median differ.",
+   "from": "im",
+   "evidence": "The distributions are either clumped up on one side, have several clusters, or have values that are very far away from the rest of the data. They are not symmetric."
+  },
+  {
+   "activityId": "14.3",
+   "type": "build",
+   "says": "“For D–F I chose the median. It shows the center better than the mean.”",
+   "why": "They match the measure to the shape.",
+   "shows": "They can choose a measure of center for a distribution.",
+   "from": "im",
+   "evidence": "For Cards D–F, I chose the median because they represent the center of the data set better than the mean."
+  },
+  {
+   "activityId": "14.3",
+   "type": "language",
+   "says": "“Median. The mean is… those.” (pointing at the far-off values)",
+   "why": "The reason is ahead of the words for it.",
+   "shows": "They see the unusual values. “Pulls the mean” is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.3",
+   "type": "stretch",
+   "says": "“A grade of 0 can pull a mean grade way down. The median is fairer.”",
+   "why": "They carry the pull into Diego’s question about final grades.",
+   "shows": "They apply the choice of measure to a new situation.",
+   "from": "im",
+   "evidence": "a grade of 0 (or 100) can greatly influence the final grade in one direction"
+  }
+ ],
+ "predict": {
+  "context": "Groups sort six cards of dot plots and a histogram into two piles. After a pause, they answer a question about each card and say how they chose a measure.",
+  "question": "When groups answer Cards D–F, what will their pull sentences look like?",
+  "countQuestion": "How many groups will give a reason about shape or far-off values, not just name a measure?",
+  "countUnit": "groups will give a reason about shape or far-off values.",
+  "tell": "If few do, groups are naming a measure without the pull sentence. Ask for the because: the fourth moment you’ll rehearse.",
+  "activityIds": [
+   "14.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "launch",
+  "produceToday": [
+   "mean",
+   "median",
+   "symmetrical",
+   "unusual value",
+   "typical value"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "With IM’s frame, they point to the cluster and any far-off values, then say mean or median. They can work it out first in any language they share with a partner.",
+    "frame": "The ___ is better for ___ because the data are ___.",
+    "does": "They can point to where most of the data are.",
+    "reaching": "Choosing a measure for each card and pointing to the values that pull the mean.",
+    "stretch": "The ___ is better because the ___ values pull the mean ___."
+   },
+   "developing": {
+    "entry": "They finish IM’s frame with a because. In group talk, they name the measure and say which values pull the mean. They can work it out first in any language they share with a partner.",
+    "frame": "The measure of center that best represents ___ is the ___ because ___.",
+    "does": "They can name a measure for a card, in short phrases.",
+    "reaching": "Giving a because that names the shape or an unusual value.",
+    "stretch": "The ___ is better because the distribution is not ___, so the mean is pulled ___."
+   },
+   "expanding": {
+    "entry": "They finish IM’s frame and justify it with the shape and any unusual value. In the synthesis, they say why the mean misleads on Cards D–F. They can work it out first in any language they share with a partner.",
+    "frame": "I would use the ___ for ___ because the distribution is ___, and ___.",
+    "does": "They can say the median is better when data are uneven.",
+    "reaching": "Justifying the choice with the shape and saying how far the mean moves.",
+    "stretch": "Even though the mean is ___, it is not a typical value because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "14.1",
+   "note": "If short, discuss the median, mean and typical height statements. The MAD statement can be quick."
+  },
+  {
+   "activityId": "14.2",
+   "note": "If short, find the new mean and median only for the tallest adult. Never cut why the mean changed more."
+  },
+  {
+   "activityId": "14.3",
+   "note": "Never cut the pause after sorting, Cards D–F, or how groups chose a measure."
+  }
+ ],
+ "neverCut": [
+  "Why the mean moved more than the median",
+  "The pause to discuss the two piles",
+  "A because for Cards D–F",
+  "How groups chose a measure of center"
+ ],
+ "inClass": {
+  "launch": "Provide each group with a cut-up set of cards from the blackline master.",
+  "launchFrom": "im",
+  "momentIds": [
+   "m6",
+   "m7",
+   "m9"
+  ],
+  "sequence": [
+   "A group that sorted by topic, if there is one",
+   "A group that sorted by shape",
+   "A group whose because names a far-off value pulling the mean"
+  ]
+ },
+ "beforeClass": [
+  "Each student’s copy of the class height data from Lesson 1, and a class dot plot if you can (IM).",
+  "Four-function calculators (IM).",
+  "One set of Cards A–F per group of 3–4, cut from the blackline master (IM).",
+  "For 14.3: write IM’s frame on the board.",
+  "For Collect and Display: board space for two columns, with no headings yet."
+ ]
+}

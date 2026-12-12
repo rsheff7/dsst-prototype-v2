@@ -1,0 +1,512 @@
+{
+ "schemaVersion": 1,
+ "code": "7.8",
+ "title": "Probability and Sampling",
+ "sections": [
+  {
+   "title": "Probabilities of Single Step Events",
+   "lessons": [
+    "7.8.1",
+    "7.8.2",
+    "7.8.3",
+    "7.8.4",
+    "7.8.5",
+    "7.8.6"
+   ]
+  },
+  {
+   "title": "Probabilities of Multi-step Events",
+   "lessons": [
+    "7.8.7",
+    "7.8.8",
+    "7.8.9",
+    "7.8.10"
+   ]
+  },
+  {
+   "title": "Sampling",
+   "lessons": [
+    "7.8.11",
+    "7.8.12",
+    "7.8.13",
+    "7.8.14"
+   ]
+  },
+  {
+   "title": "Using Samples",
+   "lessons": [
+    "7.8.15",
+    "7.8.16",
+    "7.8.17",
+    "7.8.18",
+    "7.8.19"
+   ]
+  },
+  {
+   "title": "Let's Put it to Work",
+   "lessons": [
+    "7.8.20"
+   ]
+  }
+ ],
+ "lessonTitles": {
+  "7.8.1": "Mystery Bags",
+  "7.8.2": "Chance Experiments",
+  "7.8.3": "What Are Probabilities?",
+  "7.8.4": "Estimating Probabilities Through Repeated Experiments",
+  "7.8.5": "More Estimating Probabilities",
+  "7.8.6": "Estimating Probabilities Using Simulation",
+  "7.8.7": "Simulating Multi-step Experiments",
+  "7.8.8": "Keeping Track of All Possible Outcomes",
+  "7.8.9": "Multi-step Experiments",
+  "7.8.10": "Designing Simulations",
+  "7.8.11": "Comparing Groups",
+  "7.8.12": "Larger Populations",
+  "7.8.13": "What Makes a Good Sample?",
+  "7.8.14": "Sampling in a Fair Way",
+  "7.8.15": "Estimating Population Measures of Center",
+  "7.8.16": "Estimating Population Proportions",
+  "7.8.17": "More about Sampling Variability",
+  "7.8.18": "Comparing Populations Using Samples",
+  "7.8.19": "Comparing Populations With Friends",
+  "7.8.20": "Memory Test"
+ },
+ "built": [],
+ "narrative": [
+  "In this unit, students understand and use the terms “event,” “sample space,” “outcome,” “chance experiment,” “probability,” “simulation,” “random,” “sample,” “random sample,” “representative sample,” “overrepresented,” “underrepresented,” “population,” and “proportion.” They design and use simulations to estimate probabilities of outcomes of chance experiments and understand the probability of an outcome as its long-run relative frequency. They represent sample spaces (that is, all possible outcomes of a chance experiment) in tables and tree diagrams and as lists. They calculate the number of outcomes in a given sample space to find the probability of a given event. They consider the strengths and weaknesses of different methods for obtaining a representative sample from a given population. They generate samples from a given population, e.g., by drawing numbered papers from a bag and recording the numbers, and examine the distributions of the samples, comparing these to the distribution of the population. They compare two populations by comparing samples from each population."
+ ],
+ "languageProgression": [
+  {
+   "use": "describe",
+   "items": [
+    {
+     "text": "observations and predictions during a game (Lesson 1)",
+     "lessons": [
+      "7.8.1"
+     ]
+    },
+    {
+     "text": "patterns observed in repeated experiments (Lesson 4)",
+     "lessons": [
+      "7.8.4"
+     ]
+    },
+    {
+     "text": "chance experiments to model situations (Lessons 6 and 7)",
+     "lessons": [
+      "7.8.6",
+      "7.8.7"
+     ]
+    },
+    {
+     "text": "a simulation used to model a situation (Lesson 10)",
+     "lessons": [
+      "7.8.10"
+     ]
+    },
+    {
+     "text": "observations about data sets (Lessons 11 and 17)",
+     "lessons": [
+      "7.8.11",
+      "7.8.17"
+     ]
+    }
+   ]
+  },
+  {
+   "use": "explain",
+   "items": [
+    {
+     "text": "predictions (Lesson 2)",
+     "lessons": [
+      "7.8.2"
+     ]
+    },
+    {
+     "text": "how to determine which events are more likely (Lesson 3)",
+     "lessons": [
+      "7.8.3"
+     ]
+    },
+    {
+     "text": "possible differences in experimental and theoretical probability (Lesson 5)",
+     "lessons": [
+      "7.8.5"
+     ]
+    },
+    {
+     "text": "how to use simulations to estimate probability (Lesson 7)",
+     "lessons": [
+      "7.8.7"
+     ]
+    },
+    {
+     "text": "how to use a simulation to answer questions about the situation (Lesson 10)",
+     "lessons": [
+      "7.8.10"
+     ]
+    }
+   ]
+  },
+  {
+   "use": "justify",
+   "items": [
+    {
+     "text": "whether situations are surprising and possible (Lesson 4)",
+     "lessons": [
+      "7.8.4"
+     ]
+    },
+    {
+     "text": "which samples are or are not representative of a larger population (Lesson 13)",
+     "lessons": [
+      "7.8.13"
+     ]
+    },
+    {
+     "text": "which samples correspond with each show, which show is most appropriate for a commercial, and whether a movie is eligible for an award (Lesson 15)",
+     "lessons": [
+      "7.8.15"
+     ]
+    },
+    {
+     "text": "reasoning about samples and populations (Lesson 16)",
+     "lessons": [
+      "7.8.16"
+     ]
+    },
+    {
+     "text": "whether or not differences between samples are meaningful (Lesson 18, 19, and 20)",
+     "lessons": [
+      "7.8.18",
+      "7.8.19",
+      "7.8.20"
+     ]
+    }
+   ]
+  },
+  {
+   "use": "compare",
+   "items": [
+    {
+     "text": "sample spaces and probably of outcomes for different spinners (Lesson 5)",
+     "lessons": [
+      "7.8.5"
+     ]
+    },
+    {
+     "text": "methods for writing sample spaces (Lesson 8)",
+     "lessons": [
+      "7.8.8"
+     ]
+    },
+    {
+     "text": "heights of two groups (Lesson 11)",
+     "lessons": [
+      "7.8.11"
+     ]
+    },
+    {
+     "text": "measures of center with samples (Lesson 13)",
+     "lessons": [
+      "7.8.13"
+     ]
+    },
+    {
+     "text": "sampling methods (Lesson 14)",
+     "lessons": [
+      "7.8.14"
+     ]
+    },
+    {
+     "text": "populations based on samples (Lessons 18 and 20)",
+     "lessons": [
+      "7.8.18",
+      "7.8.20"
+     ]
+    }
+   ]
+  }
+ ],
+ "languageAlso": [
+  "In addition, students are expected to critique predictions about the mean of random samples, and generalize about samples spaces, predictions, sampling, and fairness. Students also have opportunities to use language to represent data from repeated experiments, represent probabilities and sample spaces, and interpret situations involving sample spaces, probability, and populations."
+ ],
+ "terminology": {
+  "7.8.1": {
+   "receptive": [],
+   "productive": [
+    "more likely",
+    "less likely"
+   ]
+  },
+  "7.8.2": {
+   "receptive": [
+    "event",
+    "chance experiment",
+    "outcome",
+    "equally likely as not"
+   ],
+   "productive": [
+    "likely",
+    "unlikely",
+    "impossible",
+    "certain"
+   ]
+  },
+  "7.8.3": {
+   "receptive": [
+    "probability",
+    "random",
+    "sample space"
+   ],
+   "productive": [
+    "outcome"
+   ]
+  },
+  "7.8.5": {
+   "receptive": [
+    "simulation"
+   ],
+   "productive": [
+    "probability",
+    "random"
+   ]
+  },
+  "7.8.7": {
+   "receptive": [],
+   "productive": [
+    "event",
+    "simulation"
+   ]
+  },
+  "7.8.8": {
+   "receptive": [
+    "tree (diagram)"
+   ],
+   "productive": [
+    "sample space"
+   ]
+  },
+  "7.8.9": {
+   "receptive": [],
+   "productive": [
+    "tree (diagram)"
+   ]
+  },
+  "7.8.11": {
+   "receptive": [
+    "mean absolute deviation (MAD)",
+    "distribution",
+    "very different",
+    "overlap"
+   ],
+   "productive": [
+    "mean",
+    "median",
+    "dot plot"
+   ]
+  },
+  "7.8.12": {
+   "receptive": [
+    "population",
+    "sample",
+    "survey"
+   ],
+   "productive": [
+    "mean absolute deviation (MAD)"
+   ]
+  },
+  "7.8.13": {
+   "receptive": [
+    "representative sample",
+    "measure of center"
+   ],
+   "productive": [
+    "distribution",
+    "center (of a distribution)",
+    "spread"
+   ]
+  },
+  "7.8.14": {
+   "receptive": [
+    "random sample"
+   ],
+   "productive": []
+  },
+  "7.8.15": {
+   "receptive": [
+    "interquartile range (IQR)",
+    "measure of variability",
+    "box plot"
+   ],
+   "productive": [
+    "population",
+    "sample",
+    "random sample",
+    "symmetric"
+   ]
+  },
+  "7.8.16": {
+   "receptive": [
+    "proportion"
+   ],
+   "productive": [
+    "representative sample"
+   ]
+  },
+  "7.8.17": {
+   "receptive": [],
+   "productive": [
+    "interquartile range (IQR)",
+    "measure of variability"
+   ]
+  },
+  "7.8.18": {
+   "receptive": [
+    "meaningful difference"
+   ],
+   "productive": [
+    "overlap",
+    "measure of center"
+   ]
+  },
+  "7.8.20": {
+   "receptive": [],
+   "productive": [
+    "meaningful difference"
+   ]
+  }
+ },
+ "readinessCheck": [
+  {
+   "item": 1,
+   "firstIn": "7.8.2",
+   "note": [
+    "Students should be fairly comfortable with a number line. This problem is intended to familiarize students with benchmark fractions and decimals between 0 and 1, which are useful in probability."
+   ],
+   "move": "If most students struggle with this item, plan to take extra time for the launch of Activity 4. Display a blank number line and call on students to place benchmark fractions, decimals, and percents on the number line. Ask students to share their strategies for making the placement. Connect this to the questions \"Which is closer to 1?” and “Which has the largest value?\"",
+   "task": [
+    "Select all the numbers that represent point \\(A\\).",
+    "[image: Number line from 0 to 1, partitioned into 8 equal parts by tick marks. Point \\(A\\) is at the sixth tick mark after 0.]",
+    "A. 0.25 | B. 0.5 | C. 0.75 | D. \\(\\frac{1}{2}\\) | E. \\(\\frac{3}{4}\\) | F. \\(\\frac{12}{16}\\)"
+   ],
+   "answers": "[\"C\", \"E\", \"F\"]"
+  },
+  {
+   "item": 2,
+   "firstIn": "7.8.2",
+   "note": [
+    "Calculating and making sense of percentages will come up throughout the unit as students study probability and sampling.",
+    "Watch for students struggling with the percentages that are greater than 100%. Encourage students to use fractions, benchmarks, or proportional reasoning to help. Since 1 push-up is 5% of the goal, any percentage can be determined by multiplying the number of push-ups by 5."
+   ],
+   "move": "If most students struggle with this item, plan to emphasize the synthesis in Lesson 2, Activity 3 where percentages are used and interpreted with probability. During the unit, students have choices of reporting probabilities as fractions or percentages, but they need to interpret percentages, e.g. a 30% chance means we expect success in 3 out of 10 trials. Offer tape diagrams and double number lines as tools for helping students recall and calculate percentages. Additional practice can be found in 6th grade Unit 3, Lessons 11-16.",
+   "task": [
+    "Students did push-ups for a fitness test. Their goal was 20 push-ups. For each student, determine what percentage of the goal they achieved.",
+    "1. Elena did 16 push-ups.",
+    "2. Jada did 42 push-ups.",
+    "3. Lin did 13 push-ups.",
+    "4. Andre did 21 push-ups."
+   ],
+   "answers": "1. 80%. 16 is 80% of 20, because \\(\\frac{16}{20} = \\frac{80}{100}\\). 2. 210%. 42 is 210% of 20, because \\(\\frac{42}{20} = \\frac{210}{100}\\). 3. 65%. 13 is 65% of 20, because \\(\\frac{13}{20} = \\frac{65}{100}\\). 4. 105%. 21 is 105% of 20, because 1 is 5% of 20."
+  },
+  {
+   "item": 3,
+   "firstIn": "7.8.3",
+   "note": [
+    "This problem mainly tests students’ understanding of proportional relationships, while preparing for some of the concepts about using samples to draw inferences that will be presented in the upcoming unit."
+   ],
+   "move": "If most students struggle with this item, it is not necessary to take any specific action. Students start off Lesson 3 with some additional examples of sample populations in this lesson, so they can start to practice this new concept. Attend to students who struggled with this problem and make sure they are able to follow the proportional reasoning they are using. More practice with this concept is found in Lesson 16.",
+   "task": [
+    "Andre surveyed a random sample of 20 students and found that 13 of them were in favor of having school start one hour later.",
+    "1. The school has 250 students. Make an estimate for the number of students in the school who are in favor of having school start one hour later.",
+    "2. Do you think it would be surprising if 150 students out of 250 were in favor? Explain your reasoning.",
+    "3. Do you think it would be surprising if 100 students out of 250 were in favor? Explain your reasoning."
+   ],
+   "answers": "1. Estimates vary. Sample estimate: 163 students. 65% of the students surveyed were in favor, and 65% of 250 is 162.5. 2. No, this would not be surprising. 150 is 60% of 250, so to have 60% in favor instead of 65% would not be surprising. 3. Yes, this would be surprising. 100 is 40% of 250. To have 40% in favor, instead of something close to the 65% from the sample, would be surprising."
+  },
+  {
+   "item": 4,
+   "firstIn": "7.8.11",
+   "note": [
+    "This item tests students’ ability to distinguish measures of center from measures of spread. This is also an opportunity to determine whether students are familiar with these terms from their work in sixth grade. All of these terms are needed in the second half of the unit, both when using samples to make inferences about populations and when testing whether there is a significant difference between two populations. Review of mean, MAD, and dot plots will come in this unit.",
+    "Students failing to select B or C have a significant gap in understanding about the meaning and use of IQR and MAD, or simply may not remember the terms. Students selecting A or D do not fully understand the differences between measures of center and measures of spread. Students selecting E may not know what range is, or may not recognize it as a measure of spread."
+   ],
+   "move": "If most students struggle with this item, plan to spend additional time on the synthesis of Lesson 11, Activity 2. Review both MAD and IQR as well as mean and median. Focus on what MAD and IQR tell us about data sets, not how to calculate them. If extra practice interpreting MAD and IQR is needed, Grade 6 Unit 8 has additional work on calculating mean, median, MAD, and IQR.",
+   "task": [
+    "Select all the measures of variability or spread.",
+    "A. mean | B. IQR (interquartile range) | C. MAD (mean absolute deviation) | D. median | E. range"
+   ],
+   "answers": "[\"B\", \"C\", \"E\"]"
+  },
+  {
+   "item": 5,
+   "firstIn": "7.8.18",
+   "note": [
+    "This question more specifically tests whether students remember how to calculate median and IQR. Watch for students attempting to answer the question without first sorting the data, and for students who have significant trouble understanding the question because they do not recognize or understand the vocabulary."
+   ],
+   "move": "If most students struggle with this item, plan to review it, or a similar item using small data sets, during the launch of Activity 3.",
+   "task": [
+    "Ten students each attempted 10 free throws. This list shows how many free throws each student made.",
+    "8, 5, 6, 6, 4, 9, 7, 6, 5, 9",
+    "1. What is the median number of free throws made?",
+    "2. What is the IQR (interquartile range)?"
+   ],
+   "answers": "1. 6 free throws. The ordered list is \\(4, 5, 5, 6, 6, 6, 7, 8, 9, 9\\). The two middle terms in the ordered list are both 6. 2. 3 free throws. The first half of the data is \\(4, 5, 5, 6, 6\\), and its median is 5. The second half of the data is \\(6, 7, 8, 9, 9\\), and its median is 8. The IQR is 3, since \\(8 - 5 = 3\\)."
+  },
+  {
+   "item": 6,
+   "firstIn": "7.8.18",
+   "note": [
+    "This problem tests students' prior knowledge of box plots, and provides an opportunity for students to demonstrate how they are thinking about variability.",
+    "If students have difficulty, they will need a quick refresher on constructing box plots when this concept first appears in the unit. Students may argue variability by appealing to range (whether they use the term or not), but the IQR is the more important measure of spread for the work of this unit."
+   ],
+   "move": "If most students struggle with this item, plan to review it during the launch of Activity 4. If students are struggling to understand how to construct box plots, Grade 6 Unit 8, Lesson 16 has activities to help students understand and construct them.",
+   "task": [
+    "Two groups went bowling. Here are the scores from each group.",
+    "Group A: 70, 80, 90, 100, 110, 130, 190",
+    "Group B: 50, 100, 107, 110, 120, 140, 150",
+    "[image: Blank number line labeled score in points, from 50 to 190 in steps of 10.]",
+    "1. Construct two box plots, one for the data in each group.",
+    "2. Which group shows greater variability? Explain how you know."
+   ],
+   "answers": "[image: Two box plots above a number line labeled score in points, from 50 to 190. Upper box plot: whiskers from 70 to 190, box from 80 to 130, median at 100. Lower box plot: whiskers from 50 to 150, box from 100 to 140, median at 110.] 1. See image. 2. Group A shows greater variability. It has a wider range (from 70 to 190) and a wider IQR (from 80 to 130)."
+  },
+  {
+   "item": 7,
+   "firstIn": "7.8.11",
+   "note": [
+    "This problem tests students’ fluency with mean, MAD, and dot plots.",
+    "Look at students’ explanations to see which incorrect answers come from a misunderstanding of mean and MAD and which are simply arithmetic errors."
+   ],
+   "move": "If most students struggle with this item, plan to review it during the synthesis of Lesson 11, Activity 2 to help students recall how to use the dot plot to find the mean and MAD. If students struggle with both this item and item 4, plan to use activities from 6th grade to do a more thorough review of interpreting and estimating measures of center and spread to compare data sets represented in box plots.",
+   "task": [
+    "This dot plot shows the number of coins in 10 students’ pockets.",
+    "[image: Dot plot labeled number of coins, from 0 to 7. Three dots at 0, one dot at 1, two dots at 3, two dots at 5, one dot at 6, and one dot at 7.]",
+    "What is the mean and MAD (mean absolute deviation) of this data? Explain how you know."
+   ],
+   "answers": "The mean is 3 coins. The MAD is 2.2 coins. First, calculate the mean. The total number of coins is 30. The mean is 3 coins, because \\(\\frac{30}{10} = 3\\). The absolute deviations are 3, 3, 3, 2, 0, 0, 2, 2, 3, 4. The total of these is 22. The MAD is \\(\\frac{22}{10}\\)."
+  }
+ ],
+ "materials": [
+  "Coins",
+  "Compasses",
+  "Copies of blackline master",
+  "Four-function calculators",
+  "Graph paper",
+  "Number cubes",
+  "Paper bags",
+  "Paper clips",
+  "Paper cups",
+  "Pre-printed slips, cut from copies of the blackline master",
+  "Protractors",
+  "Rulers marked with inches",
+  "Scissors",
+  "Snap cubes",
+  "Sticky notes",
+  "Straightedges",
+  "Straws"
+ ],
+ "sources": [
+  "IM 6–8 Math Teacher Guide, Grade 7 Unit 8 (CC BY), printed pages 3–13, transcribed in content/g7u8/source/tg-unit.txt"
+ ]
+}

@@ -1,0 +1,109 @@
+{
+  "code": "6.8.15",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two: “The IQR is ___, because the third quartile is ___ and the first quartile is ___. The middle half of the data is ___.” and “The first quartile is ___, so a quarter of the values are ___ or less.” Used for the cool-down, 15.2 and 15.3. The supports say “first quartile” and “third quartile,” not Q1 and Q3, because supports carry no digits.",
+    "15.1 has no strong sentence, so it shows IM’s response (fallback), as the Unit 3 content review decided for warm-ups.",
+    "Checked by hand from the page images: 15.2’s 20 ages give Q1 (10 + 11) ÷ 2 = 10.5, median 20, Q3 (28 + 30) ÷ 2 = 29. Elena’s 12 rides (6, 6, 7, 8, 8, 8, 9, 9, 9, 10, 10, 12) give Q1 7.5, median 8.5, Q3 9.5, range 6, IQR 2. Data set A: Q1 17, Q3 25, IQR 8, range 13. Data set B: Q1 24.5, Q3 27, IQR 2.5, range 5. Cool-down sorted: 40, 40, 47, 49, 50, 53, 55, 57, 63, 76; median 51.5, Q1 47, Q3 57, IQR 10; 51.5 − 49 = 2.5.",
+    "Pairs come from the plan’s misconceptions and back-pocket questions, in order (one to one in all three activities)."
+  ],
+  "clo": {
+    "content": "Students will find the quartiles, the range and the IQR of a data set.",
+    "language": "Students will interpret, out loud and in writing, what the range and IQR tell us about spread."
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "1. The median is 51.5 feet. The IQR is 10 feet, because the third quartile is 57 and the first quartile is 47. The middle half of the data is within 10 feet. 2. a. Worse: the median fell to 49 feet. b. Less variable: the IQR fell to 6 feet, so the middle half is closer together.",
+    "mathChecked": true
+  },
+  "activities": {
+    "15.1": {
+      "stamp": "The MAD summarizes spread from the mean in one number. That one number doesn’t always tell us how the data are distributed.",
+      "reads": {
+        "r1": "Two dot plots show the ages of people at two parties. The triangle marks each mean.",
+        "r2": "Ages run from 5 to 45 years; each dot is one person, twenty at each party.",
+        "r3": "Notice and wonder about the two distributions, especially how alike the ages are."
+      },
+      "monitor": {
+        "directionsCfs": "Find one thing you notice and one you wonder about the two dot plots. Give a signal when you have both (IM).",
+        "grouping": "Pairs: 1 minute of quiet think time, then 1 minute with a partner, then the whole class (IM).",
+        "strategies": "Who notices party A’s ages cluster around 8 and 10. Who notices party B’s ages spread from 5 to 42. Who wonders about the MAD (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Do you think the ages of the people at the first party are alike or different? What about the second party?",
+          "What does a MAD tell us in this context?",
+          "Is the MAD a useful description of variability in each data set?"
+        ],
+        "stamps": [
+          "The MAD summarizes variation from the mean, but one number does not always tell us how the data are distributed (IM).",
+          "The same MAD could come from very different distributions (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Do the ages at the two parties look alike? Where are most of them?” If they stall: “Where are most of party A’s ages? Party B’s?” Let the student decide if one number tells the whole story."
+      ]
+    },
+    "15.2": {
+      "stamp": "Three quartiles split ordered data into four parts with the same number of values. With the minimum and maximum, they make the five-number summary.",
+      "strongSentence": "The first quartile is 10.5, so a quarter of the values are 10.5 or less: a quarter of the partygoers are 10.5 years old or younger. The third quartile is 29, so three quarters are 29 or younger.",
+      "mathChecked": true,
+      "reads": {
+        "r1": "The ages of twenty people at one party, listed from least to greatest.",
+        "r2": "Twenty ages, from 7 to 42 years. The median is the average of the two middle ages.",
+        "r3": "Find the median, then the middle of each half, label the quartiles, and say what they tell us."
+      },
+      "monitor": {
+        "directionsCfs": "Split at the median, then find the middle of each half. Say what each number tells us: “The first quartile is ___, so a quarter of the values are ___ or less.”",
+        "grouping": "Pairs: 8–10 minutes to complete the activity, then a whole-class discussion (IM).",
+        "strategies": "Who averages two middle values for Q1 and Q3. Who keeps ten ages in each half. Find a labeled list to display in the synthesis (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "In this context, what do the minimum and maximum values tell us?",
+          "Why are Q1, Q2 and Q3 called the 25th, 50th and 75th percentiles?",
+          "In this context, what does Q1 (10.5) tell us? What does Q3 (29) tell us?",
+          "How do the five numbers help us to see the distribution of the data?"
+        ],
+        "stamps": [
+          "A quarter of the partygoers are 10.5 years old or younger (IM).",
+          "Three quarters of the partygoers are 29 years old or younger (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “How many ages in the lower half? Which are the middle?” If they stall: “How did you find the median of all 20 ages?” Let the student average the two middle values.",
+        "Ask: “How many ages are in each half? Do they add to 20?” Let the student put one 20 in each half.",
+        "Ask: “How many are 29 or younger? How many older?” If they stall: “Is anyone at the party actually 29?” Let the student say what Q3 splits."
+      ]
+    },
+    "15.3": {
+      "stamp": "The range is the maximum minus the minimum: the spread of all the values. The IQR is Q3 minus Q1: the spread of the middle half.",
+      "strongSentence": "The IQR is 2 minutes, because the third quartile is 9.5 and the first quartile is 7.5. The middle half of the data is within 2 minutes. The range is 6 minutes.",
+      "mathChecked": true,
+      "monitor": {
+        "directionsCfs": "Count the dots, not the number line. Then say what your IQR tells us: “The IQR is ___, because the third quartile is ___ and the first quartile is ___.”",
+        "grouping": "Pairs: Three Reads, 3–4 minutes of quiet work on the five-number summary, 5–7 minutes with a partner, then the whole class (IM).",
+        "strategies": "Who lists the times, counts the dots by 3s, or halves the dots (IM). Who counts dots, not lengths, for A and B. Who predicts from the middle half."
+      },
+      "synthesis": {
+        "prompts": [
+          "What does a range of 6 minutes tell us about Elena’s travel time?",
+          "What does an IQR of 2 minutes tell us about her travel time?",
+          "How did you determine which one had the smaller IQR?",
+          "Can a data set have a large range and a small IQR?"
+        ],
+        "stamps": [
+          "The middle half of Elena’s travel times vary by 2 minutes (IM).",
+          "A larger IQR means more variability in the middle half of the data set (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “What does each dot stand for? Where is the shortest ride?” If they stall: “How many rides are there?” Let the student list the twelve times.",
+        "Ask: “How many dots are below your Q1? How many should be?” If they stall: “How did you find the quartiles for Elena’s rides?” Let the pair count off the dots.",
+        "Ask: “Which two dots are in the middle of the first six?” Let the student find their average.",
+        "Ask: “Say it again: what do those 2 minutes tell us?” Then ask the first speaker if that is what they meant.",
+        "Ask: “Which middle half is closer together? How do you know?” Point to their level’s support. Let the student say the sentence."
+      ]
+    }
+  }
+}

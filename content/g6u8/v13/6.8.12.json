@@ -1,0 +1,251 @@
+{
+  "code": "6.8.12",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Compare (orally and in writing) the means and mean absolute deviations of different distributions, specifically those with the same MAD but different means.",
+    "Interpret the mean and mean absolute deviation (MAD) in the context of the data."
+  ],
+  "clo": {
+    "content": "Students will use the mean and the MAD to compare groups and say what each tells about the situation.",
+    "language": "Students will compare, out loud and in writing, two data sets by their mean and MAD, including the same MAD with different means."
+  },
+  "frames": [
+    "The ___ data has a ___ mean, so ___ on average.",
+    "The ___ data has a ___ MAD, so the values are ___ consistent."
+  ],
+  "lessonSynthesis": [
+    "In this lesson, we look at what different means and MADs tell us in situations.",
+    "“Suppose the mean height of the students in a class is 60 inches and the MAD is 2.5 inches. How do the mean and the MAD tell us about what is typical for the students' heights?”",
+    "“How do two distributions compare if they have the same means but different MADs?” (Same center, different variability or spread.)",
+    "“How do two distributions compare if they have the same MADs but different means?” (Same variability or spread, different centers.)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. South Africa, because it has the largest MAD.",
+        "2. Answers vary. Sample responses:",
+        "a. The average travel times for the students in New Zealand and Canada are similar. The students in New Zealand travel only about 1 minute longer than those in Canada.",
+        "b. The travel times of the students in New Zealand are less variable than those of the Canadian students. On average, the travel times of the students in Canada are 8 minutes longer or shorter than the mean. For New Zealand students, the travel times differ from the mean by an average of 5.5 minutes.",
+        "3. Answers vary. Sample response: On average, the students in Australia have a longer commute to school than students in Canada, but the travel times of students in both countries have the same variability. The data points are, on average, about 8 minutes from the mean."
+      ],
+      "strongSentence": "1. The South Africa data has the largest MAD, so the values are least consistent. 2. The New Zealand data has a similar mean, so the times are about the same on average. Its smaller MAD means more consistent times. 3. The Australia data has a higher mean, so its students travel longer on average, with about the same MAD.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": true,
+        "words": 60,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "12.1": {
+      "stamp": "Splitting a number into friendly parts makes division by 12 quick. Earlier answers help with later problems, as they will when we find a mean or MAD.",
+      "exemplar": {
+        "imResponse": [
+          "3.5. Possible strategy: \\(36 \\div 12 + 6 \\div 12 = 3.5\\)",
+          "0.2. Possible strategy: \\(2.4 \\boldcdot 10 \\div 12 = 2\\) and \\(2 \\div 10 = 0.2\\)",
+          "3.7. Possible strategy: \\(42 \\div 12 + 2.4 \\div 12 = 3.7\\)",
+          "3.9. Possible strategy: \\(42 \\div 12 + 2.4 \\div 12 + 2.4 \\div 12 = 3.9\\)"
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "The ___ data has a ___ mean, so ___ on average.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Split 42 into 36 and 6, then divide each by 12 (IM).",
+        "Multiply 2.4 by 10, divide by 12, then divide by 10 (IM).",
+        "Use the first two: 44.4 is 42 and 2.4, so add their answers (IM).",
+        "Add one more 2.4 for 46.8 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Dropping the decimal point: reading 2.4 divided by 12 as 2.",
+          "bpq": "Is 2.4 more or less than 12? So what about the answer?"
+        }
+      ],
+      "reads": {
+        "r1": "Four division problems, each divided by 12, found mentally.",
+        "r2": "Two are whole and decimal parts of the later ones: 42 and 2.4.",
+        "r3": "Find each value, then share a strategy that uses an earlier problem."
+      },
+      "monitor": {
+        "directionsCfs": "Find each value mentally, then signal when you have an answer and a strategy (IM).",
+        "grouping": "Whole class: 30 seconds of quiet think time per problem, a signal when ready, then share strategies (IM).",
+        "strategies": "Who splits 42 into 36 and 6. Who uses 24 divided by 12, then divides by 10. Who builds 44.4 and 46.8 from the earlier problems (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Who can restate ___’s reasoning in a different way?",
+          "Did anyone solve the problem in a different way?",
+          "How did the first two problems help with the last two?"
+        ],
+        "stamps": [
+          "Record and display students’ strategies for each problem (IM).",
+          "Splitting a number and reusing earlier answers make division by 12 quick."
+        ]
+      },
+      "responses": [
+        "Ask: “Is 2.4 more or less than 12? So what about the answer?” If they stall: “How many twelves fit in 2.4?” Let the student fix the decimal point."
+      ]
+    },
+    "12.2": {
+      "stamp": "Same mean, different MADs: same typical score, different consistency. Same MAD, different means: equally consistent, but one player makes more baskets on average.",
+      "exemplar": {
+        "imResponse": [
+          "1. a. Dot plot A represents Noah’s data, and dot plot B represents Andre’s data. Sample explanation: I know because Andre’s data has a larger MAD than Noah’s, so the data would be more spread out than Noah’s.",
+          "b. Answers vary. Sample response: I would choose Noah. Both players made, on average, about 5 out of 10 baskets, but Noah is more consistent, so he’s less likely to miss more than 6 out of 10 shots. Andre scored some high points a few times, but he also scored some very low ones.",
+          "2.",
+          "| eighth-grade student | 6 | 5 | 4 | 7 | 6 | 5 | 7 | 8 | 5 | 6 | 5 | 8",
+          "| distance from 6 | 0 | 1 | 2 | 1 | 0 | 1 | 1 | 2 | 1 | 0 | 1 | 2",
+          "a. MAD: \\(\\frac{0+1+2+1+0+1+1+2+1+0+1+2}{12} = 1\\)",
+          "b. Dot plot for the eighth-grade student:",
+          "[diagram: a dot plot of “number of baskets made,” 0 to 10 by ones. Dots: 1 above 4, 4 above 5, 3 above 6, 2 above 7, 2 above 8, and a triangle at 6.]",
+          "c. Answers vary. Sample response: The eighth-grade student has a mean of 6, which is larger than Noah's mean of 5.25. Both Noah and the eighth-grade student have the same value for their MAD. Although their means are different, their data is similarly spread around their means.",
+          "d. Answers vary. Sample response: Both dot plots show roughly the same spread; the points are clustered toward the middle and are within 2–3 units away from the mean.",
+          "e. Answers vary. Sample response: The eighth-grade student has a higher mean, so on average, he shoots more accurately than Noah does. The same MAD value suggests that the two players are equally consistent. Each person typically scores within 1 point of their mean, rather than scoring some very high scores and some very low ones."
+        ],
+        "strongSentence": null,
+        "path": "im",
+        "gate": {
+          "imUsesFrame": true,
+          "imUsesDemands": true,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Match the plots by spread: the wider plot has the larger MAD, so B is Andre (IM).",
+        "Pick a player using both numbers: same mean, and Noah is more consistent (IM).",
+        "Find each distance from 6, add them, and divide by 12 for the MAD (IM).",
+        "Compare with Noah: same MAD, higher mean, so equally consistent and more accurate (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Saying the plots can’t be matched because the means are the same.",
+          "bpq": "The means match. What else does the task tell you?"
+        },
+        {
+          "error": "Picking Andre for his best games, without his worst.",
+          "bpq": "What about his lowest games? Who could you count on?"
+        },
+        {
+          "error": "Calling the total distance, 12, the MAD.",
+          "bpq": "That’s the total distance. What’s the average distance?"
+        },
+        {
+          "error": "Calling Noah and the eighth-grade student equal because their MADs match.",
+          "bpq": "Same MAD, yes. What about their means?"
+        },
+        {
+          "error": "Saying “same spread” with no mean, MAD or meaning for baskets.",
+          "bpq": "Which data set has the higher mean? And the MADs?"
+        }
+      ],
+      "reads": {
+        "r1": "How many baskets each player makes out of 10 attempts, 12 times each.",
+        "r2": "Both means are 5.25 baskets. Andre’s MAD is 2.6 baskets and Noah’s is 1 basket.",
+        "r3": "Which plot is whose, without calculating, and which player to pick, with a reason."
+      },
+      "monitor": {
+        "directionsCfs": "Pick a player with a reason that uses the mean and the MAD: “The ___ data has a ___ mean, so ___ on average.”",
+        "grouping": "Groups of 3–4: notice and wonder, Three Reads, 3–4 minutes of quiet work, then 8–10 minutes on the second set together (IM).",
+        "strategies": "Who matches the plots by spread. Who picks a player on one game, and who on the MAD. Who compares the eighth-grade student’s mean and MAD with Noah’s. Scribe words for the synthesis."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you match the dot plots to Andre and Noah?",
+          "How are the distributions of points related to the mean? How are they related to the MAD?",
+          "Which might be more desirable: a lower MAD or a higher MAD? Why?",
+          "Of the three students, which one would you want on your team? Why?"
+        ],
+        "stamps": [
+          "In this context, a higher MAD indicates more variability and less consistency in the number of shots made (IM).",
+          "The same MAD with different means: equally consistent, different typical scores."
+        ]
+      },
+      "responses": [
+        "Ask: “The means match. What else does the task tell you?” If they stall: “Which plot is more spread out?” Let the student match the plots.",
+        "Ask: “What about his lowest games? Who could you count on?” Then: “What do the MADs tell you?” Let the student decide again.",
+        "Ask: “That’s the total distance. What’s the average distance?” If they stall: “How many values share that total?” Let the student find the MAD.",
+        "Ask: “Same MAD, yes. What about their means?” If they stall: “Who makes more baskets in a typical round?” Let the student compare both.",
+        "Ask: “Which data set has the higher mean? And the MADs?” If they stall: “Where is each triangle?” Let the student compare with their level’s supports."
+      ]
+    },
+    "12.3": {
+      "stamp": "The higher mean says the 2016 team is older on average. The higher MAD says its ages are more spread out: the team is more diverse in ages.",
+      "exemplar": {
+        "imResponse": [
+          "1. Answers vary. Sample response: The average age of the women’s swimming team has increased by about 4.6 years over the past three decades, from 18.2 to 22.8 years old. The swimmers representing the U.S. in 2016 are older, on average, than those in 1984.",
+          "2. Yes. Explanations vary. Sample response: In 2016, the average distance from the mean age was 3 years. In 1984, the mean absolute deviation was 2.2 years, which means that the swimmers were closer to one another in age.",
+          "3. Answers vary. Students could comment on the number of observations, the range, shape, or distribution of data, or other features of the dot plots. Sample responses:",
+          "The 2016 team was much older than the 1984 team. In 2016, about half the swimmers were 22 or younger, while in 1984, all but one swimmer was 22 or younger.",
+          "The youngest swimmers in 2016 were 19 years, 4 years older than the youngest swimmers in 1984.",
+          "The oldest swimmer in 2016 was 7 years older than the oldest swimmer in 1984."
+        ],
+        "strongSentence": "The 2016 data has a higher mean, so the swimmers are older on average. The 2016 data has a larger MAD, so the values are less consistent: the ages are more spread out.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 33,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Compare the means: the average age rose about 4.6 years (IM).",
+        "Compare the MADs: 2.2 years in 1984, 3 in 2016, so 1984 ages are closer (IM).",
+        "Read the plots: youngest and oldest swimmers, team size, how many are 22 or younger (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Reading the larger MAD as older swimmers.",
+          "bpq": "Which number tells you about age? Which tells you about spread?"
+        },
+        {
+          "error": "Restating the means and MADs instead of reading the dot plots.",
+          "bpq": "What else do the dots show? Try the youngest and oldest."
+        }
+      ],
+      "reads": {
+        "r1": "The ages of the U.S. women’s swimming team in 1984 and 2016.",
+        "r2": "Each year has a mean age and a MAD, in years, and a dot plot.",
+        "r3": "Say how the average age changed, which team is closer in age, and two comments."
+      },
+      "monitor": {
+        "directionsCfs": "Use the mean for age and the MAD for spread: “The ___ data has a ___ MAD, so the values are ___ consistent.”",
+        "grouping": "Individual: 5–7 minutes of quiet work time, then a whole-class discussion (IM).",
+        "strategies": "Who uses the mean for the age question and the MAD for the closer-in-age question. Who reads the plots for team size, youngest and oldest (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "What can you say about the size of the team? Has it changed?",
+          "Overall, has the team gotten older, younger, or stayed about the same? How do you know?",
+          "Has the team become more diverse in ages, in general? How do you know?"
+        ],
+        "stamps": [
+          "The higher mean and MAD tell us that the 2016 team, on the whole, has gotten older and more diverse in ages (IM).",
+          "The mean answers how old; the MAD answers how alike in age."
+        ]
+      },
+      "responses": [
+        "Ask: “Which number tells you about age? Which tells you about spread?” If they stall: “What does the MAD measure the distance from?” Let the student fix the answer.",
+        "Ask: “What else do the dots show? Try the youngest and oldest.” Then: “How many swimmers each year?” Let the student write their own comments."
+      ]
+    }
+  }
+}

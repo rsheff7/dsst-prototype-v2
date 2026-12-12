@@ -11,6 +11,8 @@ import unit66Json from '../../../content/g6u6/unit.json';
 import unit67Json from '../../../content/g6u7/unit.json';
 import unit68Json from '../../../content/g6u8/unit.json';
 import unit76Json from '../../../content/g7u6/unit.json';
+import unit77Json from '../../../content/g7u7/unit.json';
+import unit78Json from '../../../content/g7u8/unit.json';
 import routinesJson from '../../../content/routines.json';
 import im1 from '../../../content/u3/im/6.3.1.json';
 import im2 from '../../../content/u3/im/6.3.2.json';
@@ -94,6 +96,11 @@ import im6_8_9 from '../../../content/g6u8/im/6.8.9.json';
 import im6_8_10 from '../../../content/g6u8/im/6.8.10.json';
 import im6_8_11 from '../../../content/g6u8/im/6.8.11.json';
 import im7_6_1 from '../../../content/g7u6/im/7.6.1.json';
+import im6_8_12 from '../../../content/g6u8/im/6.8.12.json';
+import im6_8_13 from '../../../content/g6u8/im/6.8.13.json';
+import im6_8_14 from '../../../content/g6u8/im/6.8.14.json';
+import im6_8_15 from '../../../content/g6u8/im/6.8.15.json';
+import im6_8_17 from '../../../content/g6u8/im/6.8.17.json';
 import premo1 from '../../../content/u3/premo/6.3.1.json';
 import premo2 from '../../../content/u3/premo/6.3.2.json';
 import premo3 from '../../../content/u3/premo/6.3.3.json';
@@ -176,6 +183,11 @@ import premo6_8_9 from '../../../content/g6u8/premo/6.8.9.json';
 import premo6_8_10 from '../../../content/g6u8/premo/6.8.10.json';
 import premo6_8_11 from '../../../content/g6u8/premo/6.8.11.json';
 import premo7_6_1 from '../../../content/g7u6/premo/7.6.1.json';
+import premo6_8_12 from '../../../content/g6u8/premo/6.8.12.json';
+import premo6_8_13 from '../../../content/g6u8/premo/6.8.13.json';
+import premo6_8_14 from '../../../content/g6u8/premo/6.8.14.json';
+import premo6_8_15 from '../../../content/g6u8/premo/6.8.15.json';
+import premo6_8_17 from '../../../content/g6u8/premo/6.8.17.json';
 import img1 from '../../../content/u3/images/6.3.1.json';
 import img2 from '../../../content/u3/images/6.3.2.json';
 import img3 from '../../../content/u3/images/6.3.3.json';
@@ -258,6 +270,11 @@ import img6_8_9 from '../../../content/g6u8/images/6.8.9.json';
 import img6_8_10 from '../../../content/g6u8/images/6.8.10.json';
 import img6_8_11 from '../../../content/g6u8/images/6.8.11.json';
 import img7_6_1 from '../../../content/g7u6/images/7.6.1.json';
+import img6_8_12 from '../../../content/g6u8/images/6.8.12.json';
+import img6_8_13 from '../../../content/g6u8/images/6.8.13.json';
+import img6_8_14 from '../../../content/g6u8/images/6.8.14.json';
+import img6_8_15 from '../../../content/g6u8/images/6.8.15.json';
+import img6_8_17 from '../../../content/g6u8/images/6.8.17.json';
 
 const IMAGES: Record<string, Record<string, string>> = {
   '6.3.1': img1,
@@ -342,6 +359,11 @@ const IMAGES: Record<string, Record<string, string>> = {
   '6.8.10': img6_8_10,
   '6.8.11': img6_8_11,
   '7.6.1': img7_6_1,
+  '6.8.12': img6_8_12,
+  '6.8.13': img6_8_13,
+  '6.8.14': img6_8_14,
+  '6.8.15': img6_8_15,
+  '6.8.17': img6_8_17,
 };
 
 export const UNIT = unitJson as unknown as Unit;
@@ -349,7 +371,7 @@ export const UNIT = unitJson as unknown as Unit;
 /** Every unit in the app, by code ("6.3"). Unit 3 stays the default where none is named. */
 export const UNITS: Record<string, Unit> = {
   '6.3': UNIT,
-  '6.5': unit65Json as unknown as Unit, '6.6': unit66Json as unknown as Unit, '6.7': unit67Json as unknown as Unit, '6.8': unit68Json as unknown as Unit, '7.6': unit76Json as unknown as Unit,
+  '6.5': unit65Json as unknown as Unit, '6.6': unit66Json as unknown as Unit, '6.7': unit67Json as unknown as Unit, '6.8': unit68Json as unknown as Unit, '7.6': unit76Json as unknown as Unit, '7.7': unit77Json as unknown as Unit, '7.8': unit78Json as unknown as Unit,
 };
 /** The unit a lesson code ("6.5.4") belongs to. */
 export const unitCodeOf = (code: string) => code.split('.').slice(0, 2).join('.');
@@ -439,6 +461,11 @@ const IM: Record<string, ImLesson> = {
   '6.8.10': im6_8_10 as unknown as ImLesson,
   '6.8.11': im6_8_11 as unknown as ImLesson,
   '7.6.1': im7_6_1 as unknown as ImLesson,
+  '6.8.12': im6_8_12 as unknown as ImLesson,
+  '6.8.13': im6_8_13 as unknown as ImLesson,
+  '6.8.14': im6_8_14 as unknown as ImLesson,
+  '6.8.15': im6_8_15 as unknown as ImLesson,
+  '6.8.17': im6_8_17 as unknown as ImLesson,
 };
 
 // IM writes some titles with TeX ("A New Way to Interpret $a$ over $b$"). Titles show as
@@ -531,6 +558,11 @@ const PREMO: Record<string, PremoLesson> = {
   '6.8.10': premo6_8_10 as unknown as PremoLesson,
   '6.8.11': premo6_8_11 as unknown as PremoLesson,
   '7.6.1': premo7_6_1 as unknown as PremoLesson,
+  '6.8.12': premo6_8_12 as unknown as PremoLesson,
+  '6.8.13': premo6_8_13 as unknown as PremoLesson,
+  '6.8.14': premo6_8_14 as unknown as PremoLesson,
+  '6.8.15': premo6_8_15 as unknown as PremoLesson,
+  '6.8.17': premo6_8_17 as unknown as PremoLesson,
 };
 
 /** Lessons with both layers, in unit order. */

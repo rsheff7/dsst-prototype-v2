@@ -1,0 +1,429 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 12.2 (Which Player Would You Choose?), not 12.3. 12.2 is where students meet two data sets with the same MAD but different means (Noah and the eighth-grade student), which is the “specifically” in IM’s goal 1. 12.3 interprets given means and MADs in a new context, IM’s goal 2.",
+  "Task purposes: 12.2 is read as new-concept, from IM’s sentence about comparing data sets and interpreting the differences in context; its first sentence (practice calculating MAD) could also read as mastery. 12.3 is read as application. If a reviewer reads 12.2 as mastery, the checker would refuse it as the crux while 12.3 is application.",
+  "The crux-language rule fits 12.2: IM’s English-learner support for 12.2 is MLR8 Discussion Supports, in the synthesis (restate and revoice observations about MAD). The run-routine (m7) and breakdown (m8) follow that support. The planning view’s synthesis is Collect and Display; partners restate inside it.",
+  "Testable object: the captain’s pick, the player a student chooses with a reason. Students make it for Andre or Noah (same mean, different MADs); the eighth-grade student (same MAD as Noah, higher mean) tests whether the reason uses the mean as well as the MAD.",
+  "Goal: IM gives two goals. The cool-down tests goal 1 (compare means and MADs, including Australia and Canada with very similar MADs and different means). The plan’s CLO is built on goal 1; goal 2 (interpret mean and MAD in context) is in 12.3 and the cool-down’s questions.",
+  "The unit’s language progression names no use for Lesson 12. The function, compare, comes from IM’s goal 1. IM’s productive terms for Lesson 12: mean absolute deviation (MAD) and typical.",
+  "IM lists no misconceptions for this lesson. All student-thinking moments are Premo’s: 2.4 ÷ 12 read as 2 (m1), can’t match the plots with equal means (m2), Andre for his best games (m3), total distance as the MAD (m4), same MAD so just as good (m5), the language moment (m6), MAD read as age (m9) and restating the numbers in 12.3 (m10). The MLR8 moments (m7, m8) rest on IM’s support text.",
+  "Math checked from the page images: data set A (Noah) 1, 2, 5, 2, 1, 1 dots at 3 to 8, mean 5.25, MAD 1. Data set B (Andre) 1, 2, 1, 2, 0, 1, 1, 2, 2 dots at 1 to 9, mean 5.25, MAD 31/12, about 2.58 (IM: 2.6). Eighth-grade student: sum 72, mean 6, distances sum 12, MAD 1.",
+  "12.3: the dot plots give 14 swimmers in 1984 (mean 18.2) and 22 in 2016 (mean 22.8), as IM says. But their MADs come out about 1.8 and 2.5 years, not IM’s 2.2 and 3. The order holds (2016 more spread out). Premo’s text uses IM’s stated values and never asks students to compute the MAD from the plots.",
+  "IM’s 12.2 response 1b says Noah is “less likely to miss more than 6 out of 10 shots”; Noah has one game at 3 baskets (7 misses). IM’s text is unchanged; Premo’s text avoids the claim.",
+  "Timing: 12.2 is 20 minutes with notice and wonder, Three Reads, quiet work, group work on the eighth-grade student and the synthesis. Three Reads must be quick; the stem is short."
+ ],
+ "crux": "12.2",
+ "cruxWhy": "12.2 is where students compare two data sets with the same MAD but different means, IM’s goal 1. The cool-down asks the same of travel times. IM’s language support for 12.2 is Discussion Supports, in the synthesis.",
+ "object": {
+  "name": "the captain’s pick",
+  "what": "The player a student would choose, with a reason that uses the mean, the MAD or both. Students make it for Andre or Noah; the eighth-grade student, with Noah’s MAD and a higher mean, tests it."
+ },
+ "goal": "Students compare data sets by their means and MADs, including two with the same MAD but different means. They say what each measure tells about the situation.",
+ "rigorCheck": "Does every group still compare the eighth-grade student with Noah, using both the mean and the MAD?",
+ "watchFor": {
+  "12.1": "“2.4 divided by 12 is 2.”",
+  "12.2": "“Same MAD, so they’re just as good.”",
+  "12.3": "“The 2016 MAD is bigger, so they’re older.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "12.1",
+   "kind": "student-thinking",
+   "see": "On the second problem, a student signals and says: “It’s 2.”",
+   "means": "They divided 24 by 12 and lost the decimal point. 2.4 is less than 12, so the answer must be less than 1.",
+   "say": "Is 2.4 more or less than 12? So what about the answer?",
+   "dont": "Move the decimal point for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Had the student compare 2.4 with 12 first",
+    "Asked them to judge the size of the answer",
+    "Didn’t move the decimal point for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "12.2",
+   "kind": "student-thinking",
+   "see": "On matching the plots to Andre and Noah, a student writes: “The triangles are in the same place. I can’t tell.”",
+   "means": "Both means are 5.25, so the mean can’t tell the plots apart. The MADs can: the wider plot has the larger MAD.",
+   "say": "The means match. What else does the task tell you?",
+   "dont": "Tell them the wider plot is Andre’s.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m3",
+   "activityId": "12.2",
+   "kind": "student-thinking",
+   "see": "On the captain question, a student writes: “Andre. He made 9 baskets twice.”",
+   "means": "They pick on the best games. Andre also has games at 1 and 2 baskets; with equal means, his larger MAD means he is less consistent.",
+   "say": "What about his lowest games? Who could you count on?",
+   "dont": "Tell them Noah is the better pick.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m4",
+   "activityId": "12.2",
+   "kind": "student-thinking",
+   "see": "In the distance row, a student adds the distances and writes: “MAD = 12.”",
+   "means": "They found the total distance from 6. The MAD is the average distance, so the total is shared over the 12 values.",
+   "say": "That’s the total distance. What’s the average distance?",
+   "dont": "Divide by 12 for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m5",
+   "activityId": "12.2",
+   "kind": "student-thinking",
+   "see": "On comparing the eighth-grade student with Noah, a student writes: “Same MAD, so they’re just as good.”",
+   "means": "They read the MAD and stopped. Same MAD means equally consistent; the eighth-grade student’s mean is higher, so he makes more baskets on average.",
+   "say": "Same MAD, yes. What about their means?",
+   "dont": "Tell them the eighth-grade student is the better shooter.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Agreed that the MADs are the same",
+    "Sent the student to compare the means",
+    "Didn’t pick the better player for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "12.2",
+   "kind": "language",
+   "routine": "MLR8: Discussion Supports",
+   "see": "In group talk, a student points at the eighth-grade plot: “His dots are more that way. Same spread.”",
+   "means": "The comparison is right: a higher center, the same spread. They haven’t said mean or MAD, or what each means for baskets.",
+   "byBand": {
+    "emerging": {
+     "say": "Point: whose dots sit higher? Is the spread the same?",
+     "move": "They point to the higher plot and show each spread with two fingers, then use their level’s frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They put a finger on each triangle, then show each spread with two fingers."
+    },
+    "developing": {
+     "say": "Which data set has the higher mean? And the MADs?",
+     "move": "With the supports for their level, they tell a partner which mean is higher and that the MADs match. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They circle the higher triangle and draw a MAD segment on each plot."
+    },
+    "expanding": {
+     "say": "Say it with mean and MAD. What does each mean for baskets?",
+     "move": "They compare the players with mean and MAD, then say what each means for a team. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark each mean and draw each MAD segment, then point as they talk."
+    }
+   },
+   "dont": "Say “higher mean, same MAD” for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level about the means and the MADs",
+    "Matched the way in to the student’s level",
+    "Didn’t say the comparison for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "12.2",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "The synthesis starts. The three dot plots are up at one scale, each with its MAD as a segment. A student shares: “They’re spread out the same.”",
+   "means": "Discussion Supports (MLR 8) has students say a classmate’s idea again in mathematical words. Restating “spread out the same” as “the same MAD” is today’s language goal.",
+   "say": "Restate that to your partner. Use mean or MAD.",
+   "runSheet": [
+    {
+     "step": "Display the three dot plots at one scale, with the MAD as a segment on each (IM)."
+    },
+    {
+     "step": "A student shares one observation about Noah and the eighth-grade student."
+    },
+    {
+     "step": "Partners restate it to each other, using mean or MAD (IM)."
+    },
+    {
+     "step": "One student restates it to the class. Ask the first speaker if that was their thinking (IM)."
+    },
+    {
+     "step": "Point to the words that made it clearer, then take the next observation (IM)."
+    }
+   ],
+   "dont": "Restate it for the class yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "For each observation that is shared, ask students to restate and/or revoice what they heard using mathematical language.",
+   "rehearse": true,
+   "criteria": [
+    "Had partners restate before anyone shared",
+    "Checked back with the first speaker",
+    "Named the words that made it clearer"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "12.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "You ask a student to restate. They repeat it word for word: “They’re spread out the same.” The class moves on.",
+   "means": "Discussion Supports has slipped to an echo. The restatement should add the mathematical words: the same MAD, a different mean.",
+   "say": "Say it again with our words. What is the same?",
+   "dont": "Accept the echo and take the next share.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask the original speaker if their peer was accurately able to restate their thinking.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for the idea in mathematical words",
+    "Had a student say it, not you",
+    "Checked it with the first speaker"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "12.3",
+   "kind": "student-thinking",
+   "see": "On whether the 1984 swimmers are closer in age, a student writes: “No. The 2016 MAD is bigger, so they’re older.”",
+   "means": "They read the MAD as age. The mean says how old the team is; the MAD says how spread out the ages are.",
+   "say": "Which number tells you about age? Which tells you about spread?",
+   "dont": "Tell them the MAD isn’t about age.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked which number answers which question",
+    "Had the student say what the MAD tells about ages",
+    "Didn’t rewrite the answer for them"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "12.3",
+   "kind": "student-thinking",
+   "see": "On the dot plot question, a student writes: “The mean went up and the MAD went up.” Nothing more.",
+   "means": "They repeat the first two answers. The question asks for two other comments from the dots, such as team size or the youngest and oldest swimmers.",
+   "say": "What else do the dots show? Try the youngest and oldest.",
+   "dont": "Give them a comment to copy.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "12.1",
+   "type": "build",
+   "says": "“36 divided by 12 is 3, and 6 divided by 12 is a half. So 3.5.”",
+   "why": "They split 42 into parts that 12 divides easily.",
+   "shows": "They can break a division into friendly parts.",
+   "from": "im",
+   "evidence": "Possible strategy"
+  },
+  {
+   "activityId": "12.1",
+   "type": "error",
+   "says": "“2.4 divided by 12 is 2.”",
+   "why": "They divide 24 by 12 and lose the decimal point.",
+   "shows": "They know 24 divided by 12. Checking the size of the answer comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.1",
+   "type": "build",
+   "says": "“44.4 is 42 and 2.4, so it’s 3.5 and 0.2.”",
+   "why": "They use the problems before to find the next one.",
+   "shows": "They can reuse earlier results, as IM’s strategy does.",
+   "from": "im",
+   "evidence": "Possible strategy"
+  },
+  {
+   "activityId": "12.2",
+   "type": "almost",
+   "says": "“The triangles are in the same place. I can’t tell.”",
+   "why": "They look to the mean, which is the same for both.",
+   "shows": "They read the mean on the plot. The MAD is what tells the plots apart.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.2",
+   "type": "build",
+   "says": "“B is Andre. His dots are more spread out, so his MAD is bigger.”",
+   "why": "They link a larger MAD to a wider spread of dots.",
+   "shows": "They can read variability from a dot plot without calculating.",
+   "from": "im",
+   "evidence": "Andre’s data has a larger MAD than Noah’s, so the data would be more spread out than Noah’s."
+  },
+  {
+   "activityId": "12.2",
+   "type": "error",
+   "says": "“Andre. He made 9 baskets twice.”",
+   "why": "They pick on the best games and skip the worst ones.",
+   "shows": "They read the plot. The whole spread of games comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.2",
+   "type": "build",
+   "says": "“Noah. Same average, but he’s more consistent.”",
+   "why": "They hold the mean equal and decide on the MAD.",
+   "shows": "They can say what a smaller MAD means for a player.",
+   "from": "im",
+   "evidence": "Noah is more consistent"
+  },
+  {
+   "activityId": "12.2",
+   "type": "error",
+   "says": "“The distances add to 12, so the MAD is 12.”",
+   "why": "They stop at the total distance from the mean.",
+   "shows": "They found every distance. The average of the distances is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.2",
+   "type": "almost",
+   "says": "“Same MAD, so they’re just as good.”",
+   "why": "They compare the MADs and stop there.",
+   "shows": "They know equal MADs mean equal consistency. The means come next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.2",
+   "type": "build",
+   "says": "“Same MAD, but his mean is higher, so he makes more baskets on average.”",
+   "why": "They compare the means and the MADs together.",
+   "shows": "They can compare data sets with the same MAD and different means.",
+   "from": "im",
+   "evidence": "The eighth-grade student has a higher mean, so on average, he shoots more accurately than Noah does."
+  },
+  {
+   "activityId": "12.2",
+   "type": "language",
+   "says": "“His dots are more that way. Same spread.”",
+   "why": "The comparison is ahead of the words for it.",
+   "shows": "They see a higher center and an equal spread. “Mean” and “MAD” are next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.2",
+   "type": "stretch",
+   "says": "“Add 1 to each of his scores. The mean is 7 and the MAD is still 1.”",
+   "why": "They see that shifting every value moves the mean, not the MAD.",
+   "shows": "They can build a data set to a given mean and MAD.",
+   "from": "im",
+   "evidence": "take the eighth-grade student’s results and add 1 to each value."
+  },
+  {
+   "activityId": "12.3",
+   "type": "error",
+   "says": "“The 2016 MAD is bigger, so they’re older.”",
+   "why": "They read the MAD as a measure of age.",
+   "shows": "They compare the MADs correctly. What a MAD measures comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.3",
+   "type": "almost",
+   "says": "“The mean went up and the MAD went up.”",
+   "why": "They repeat the given numbers instead of reading the plots.",
+   "shows": "They compare both measures. The dots can say more.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.3",
+   "type": "build",
+   "says": "“The youngest in 2016 was 19, four years older than in 1984.”",
+   "why": "They read the smallest value on each plot.",
+   "shows": "They can make a comment about the data from the dot plots.",
+   "from": "im",
+   "evidence": "The youngest swimmers in 2016 were 19 years, 4 years older than the youngest swimmers in 1984."
+  }
+ ],
+ "predict": {
+  "context": "Groups match two dot plots to Andre and Noah and pick one for a team. Then they find the eighth-grade student’s MAD and compare him with Noah.",
+  "question": "When groups compare the eighth-grade student with Noah, what will their captain’s picks look like?",
+  "countQuestion": "How many groups will use both the mean and the MAD in their reason?",
+  "countUnit": "groups will use both the mean and the MAD.",
+  "tell": "If few do, picks rest on the MAD alone or on one game. Ask about the means: the second moment you’ll rehearse.",
+  "activityIds": [
+   "12.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "mean",
+   "MAD",
+   "variability",
+   "consistent",
+   "on average"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In group talk, they point to where each plot’s dots gather and how wide they spread, then use the frame. They can work it out first in any language they share with a partner.",
+    "frame": "The ___ data has a ___ mean. The MADs are ___.",
+    "does": "They can point to which dots sit higher and which spread wider.",
+    "reaching": "Saying which data set has the higher mean, and whether the MADs match.",
+    "stretch": "The ___ data has a ___ mean, but the MADs are ___, so ___."
+   },
+   "developing": {
+    "entry": "They finish the frames for the eighth-grade student and Noah, then restate a classmate’s idea with mean or MAD. They can work it out first in any language they share with a partner.",
+    "frame": "The ___ data has a ___ mean, so ___ on average.",
+    "does": "They can say “more spread out” and “higher,” in short phrases.",
+    "reaching": "Using mean and MAD by name, and saying what each means for baskets.",
+    "stretch": "Both data sets have the same MAD, so ___, but the means ___."
+   },
+   "expanding": {
+    "entry": "In the synthesis, they restate a classmate’s observation with mean and MAD and say what each means for a team. They can work it out first in any language they share with a partner.",
+    "frame": "Compared with the ___ data, the ___ data has a ___ mean and a ___ MAD, so ___.",
+    "does": "They can compare the plots in full sentences, mostly with informal words.",
+    "reaching": "Comparing mean and MAD together, and choosing a player on both.",
+    "stretch": "Even though the MADs are ___, the means differ, which means ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "12.1",
+   "note": "Hear one or two strategies per problem. IM says to save most of the time for the last one."
+  },
+  {
+   "activityId": "12.2",
+   "note": "Notice and wonder can be one minute. Never cut the eighth-grade student’s comparison with Noah or the synthesis."
+  },
+  {
+   "activityId": "12.3",
+   "note": "If short, do the first two questions and one comment from the dot plots."
+  }
+ ],
+ "neverCut": [
+  "Every group finds the eighth-grade student’s MAD",
+  "Noah and the eighth-grade student compared",
+  "A captain’s pick that uses both measures",
+  "What a higher MAD means for baskets"
+ ],
+ "inClass": {
+  "launch": "Give students up to 1 minute to study the dot plots and share with their group what they notice and wonder about the plots.",
+  "launchFrom": "im",
+  "momentIds": [
+   "m5",
+   "m6",
+   "m8"
+  ],
+  "sequence": [
+   "A group that matched the plots by their spread",
+   "A group that picked Noah for consistency",
+   "A group that compared the eighth-grade student’s mean and MAD with Noah’s"
+  ]
+ },
+ "beforeClass": [
+  "Display the two basketball dot plots, large enough to point to (IM).",
+  "Calculators for the MAD in 12.2 (IM).",
+  "For the 12.2 synthesis: the three dot plots at one scale, with each MAD as a segment (IM).",
+  "For 12.2: the supports for your students’ levels, ready to post."
+ ]
+}

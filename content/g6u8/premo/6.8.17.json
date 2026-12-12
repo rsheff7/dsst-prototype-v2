@@ -1,0 +1,397 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 17.3 (Paper Planes), not 17.2. 17.3 is where students first compare box plots with the same median but very different IQRs, and the same IQR but different medians, and say what that means for the planes. IM’s lesson synthesis is built on exactly these two cases. 17.2 is an info gap: practice reading box plots, and practice asking for information, so its purpose reads as practice-language.",
+  "IM’s English-learner support for 17.3 is MLR7 Compare and Connect, in the synthesis: “What is the same and what is different among the box plots?”, with the language of median, IQR, center and spread, and connections from box plot to table. The run-routine (m6) and breakdown (m7) follow it. 17.2’s support is MLR4 Information Gap, at the launch.",
+  "Testable object: the same-and-different sentences, each group’s answers to IM’s last two questions (Andre and Lin; Lin and Noah), written after the summaries and box plots are checked. The synthesis tests them: do they say what the same median and the different IQRs mean for the planes?",
+  "Goal: IM gives three learning goals. The cool-down (Humpback Whales) asks for the longest whale and a typical male length (goal 3), then three statements that compare the male and female box plots (goal 1). The comparison is most of it, so the CLO is built on goal 1. Goal 2 (asking for information) is 17.2’s info gap.",
+  "Language: unit.json names “reasoning about which information is needed” (justify) for Lesson 17; that is 17.2. The crux and the CLO use “compare,” from IM’s goal 1. Productive terms for Lesson 17 are range and quartile; both are used in the crux task and its synthesis.",
+  "IM’s own moments: decontextualized questions in 17.1 (m1, from IM’s monitoring note) and comparisons only in abstract terms in 17.3 (m5, with IM’s own question as the say line). Premo’s: doubling the heaviest olive ridley instead of its median (m2), the data card read aloud (m3), keeping the median in both halves (m4), and the language moment (m8). The Compare and Connect moments (m6, m7) rest on IM’s support text.",
+  "Math checked: Andre 25, 26, 27, 27, 27, 28, 28, 28, 29, 30, 30 gives 25, 27, 28, 29, 30, IQR 2, range 5. Lin 20, 20, 21, 24, 26, 28, 28, 29, 29, 30, 32 gives 20, 21, 28, 29, 32, IQR 8, range 12. Noah 13, 14, 15, 18, 19, 20, 21, 23, 23, 24, 25 gives 13, 15, 20, 23, 25, IQR 8, range 12. Each set has 11 values: the median is the 6th, and Q1 and Q3 are the middles of the lower and upper five. Keeping the median in Lin’s halves gives Q1 22.5 and IQR 6.5 (m4).",
+  "Info gap cards, read from the small print image (printed 324), approximately: Box Plot 2 runs 100 to about 235 (range 135) with a median about 180; Box Plot 3 runs 150 to about 293 with a median about 200. Box Plot 1 is the olive ridley (heaviest 100, range 15). m2’s wrong pick rests on Box Plot 3’s median being about 200; a reviewer should confirm on the blackline master. Green: IQR about 50, range about 85, as IM’s answer says; loggerhead range 295 − 150 = 145.",
+  "Cool-down read by position: male 43, 44.5, 46 for Q1, median and Q3 (IM’s answers); female whisker ends near 54.6, which IM calls “about 55 feet.”",
+  "IM’s synthesis says “What can you say about about the spread” and “connect these values to the center and spread and data”. IM’s text is unchanged; Premo’s lines don’t quote them.",
+  "The question numbers are not in IM’s web text. Premo’s cards say what each question asks."
+ ],
+ "crux": "17.3",
+ "cruxWhy": "17.3 is where students compare box plots with the same median but different IQRs, and the reverse, and say what it means for the planes. IM’s lesson synthesis is built on it. IM’s language support for 17.3 is Compare and Connect, in the synthesis.",
+ "object": {
+  "name": "the same-and-different sentences",
+  "what": "Each group’s answers to the last two questions: how Andre’s and Lin’s results are the same and different, then Lin’s and Noah’s. The synthesis compares them and asks what they mean for the planes."
+ },
+ "goal": "Students compare two box plots by their medians and IQRs. They say what the same center or a different spread means in the situation.",
+ "rigorCheck": "Does every group still write its own same-and-different sentences from its own box plots, and say what they mean for the planes?",
+ "watchFor": {
+  "17.1": "“What is the IQR?” with nothing about sleep in it.",
+  "17.2": "The data-card partner reads the whole card aloud before any question.",
+  "17.3": "“The medians are the same. The IQRs are different.” Nothing about the planes."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "17.1",
+   "kind": "student-thinking",
+   "see": "On the second question, a student writes: “What is the IQR? What is the range?”",
+   "means": "They know the parts of a box plot, which is the first step. IM also wants questions about the students’ sleep.",
+   "say": "What would that tell us about these ten students’ sleep?",
+   "dont": "Rewrite their question with sleep in it for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "some students may write decontextualized questions that are simply about parts of the box plot (e.g., “What is the IQR?” or “What is the range?”)"
+  },
+  {
+   "id": "m2",
+   "activityId": "17.2",
+   "kind": "student-thinking",
+   "see": "A Problem Card 1 student picks Box Plot 3 for the hawksbill: “Its median is about 200. That’s twice 100.”",
+   "means": "They used a clue, which is the task. They doubled the heaviest olive ridley, 100 pounds, not the olive ridley’s median.",
+   "say": "Is 100 pounds the olive ridley’s median? Which box plot is the olive ridley?",
+   "dont": "Tell them the answer is Box Plot 2.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": false
+  },
+  {
+   "id": "m3",
+   "activityId": "17.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR4: Information Gap Cards",
+   "see": "The data-card partner reads all four lines of Data Card 1 aloud. The problem-card partner hasn’t asked anything yet.",
+   "means": "They want to help, which is good. But the problem-card partner no longer has to decide what they need, which is the point of the info gap.",
+   "say": "Wait for a question. Then ask why they need it.",
+   "dont": "Let it go because the pair got the right box plots.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Stopped the read-aloud and sent the pair back to the steps",
+    "Had the data-card partner wait for a question and ask why",
+    "Didn’t let the right answer excuse skipping the asking"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "17.3",
+   "kind": "student-thinking",
+   "see": "A student’s row for Lin reads 20, 22.5, 28, 29, 32, IQR 6.5. They split the 11 flights into two sixes.",
+   "means": "They found the median and max and min correctly. They kept the median, 28, in both halves.",
+   "say": "How many flights are in each half? Where did the median go?",
+   "dont": "Cross out the 28 in their lower half for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked how many values belong in each half",
+    "Let the student find the median’s place themselves",
+    "Didn’t fix the quartile for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "17.3",
+   "kind": "im-misconception",
+   "see": "A group’s answer for Andre and Lin: “The medians are the same. The IQRs are different.” Nothing about the planes.",
+   "means": "They compared the right measures, which is the hard part. They haven’t said what the numbers mean for the flights.",
+   "say": "What does the equal median tell us in this context?",
+   "dont": "Say “so Andre’s plane is more consistent” for them.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "If they make comparisons only in abstract terms (e.g., “The median for both data sets are the same”), push them to specify what the comparisons mean in this situation (e.g., “What does the equal median tell us in this context?”).",
+   "rehearse": true,
+   "criteria": [
+    "Asked what the equal median means for the planes",
+    "Left the group to say what the IQRs mean too",
+    "Didn’t say which plane is more consistent for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "17.3",
+   "kind": "run-routine",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Groups have answered the last two questions. The three box plots are displayed for all to see.",
+   "means": "Compare and Connect puts the box plots and the table side by side. IM asks what is the same and different, and where each table value shows in the plots.",
+   "say": "What is the same and what is different among the box plots?",
+   "runSheet": [
+    {
+     "step": "Display the three box plots beside the five-number summary table."
+    },
+    {
+     "step": "Ask what is the same and what is different among the box plots."
+    },
+    {
+     "step": "Ask students to connect a table value to the plot: where is Andre’s IQR of 2?"
+    },
+    {
+     "step": "Ask what the same median, then the same IQR, means for the planes."
+    }
+   ],
+   "dont": "Point out the same medians and different boxes yourself.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "Ask students, “What is the same and what is different among the box plots?\" Invite students to use the language of median, IQR, distribution, center, spread as they discuss comparisons.",
+   "rehearse": true,
+   "criteria": [
+    "Put the box plots and the table up together",
+    "Had students name what is the same and different",
+    "Asked students to connect a table value to a box"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "17.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Groups read their rows aloud: “Andre, 28 and 2.” “Lin, 28 and 8.” Nobody points at a box plot.",
+   "means": "Reading numbers isn’t connecting. The routine works when students show where each number is in the box plots.",
+   "say": "Where do you see Lin’s IQR in her box plot?",
+   "dont": "Thank each group and call the next.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask students to make connections in the box plot diagrams to the values in the 5-number summary table.",
+   "rehearse": true,
+   "criteria": [
+    "Stopped the read-aloud to ask about a box plot",
+    "Had a student point to the number in the plot",
+    "Didn’t move on without a connection"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "17.3",
+   "kind": "language",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Comparing Andre and Lin, a student points and says: “Andre small box. Lin big box. Same line.”",
+   "means": "They see the same median and the different IQRs on the plots. They don’t yet have the words, or what it means for the planes.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to the line. Same or different? Now the boxes?",
+     "move": "They point and say “same” and “different,” then put “median” and “IQR” in their level’s frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They lay a straightedge through both median lines, then show each box’s width with their fingers."
+    },
+    "developing": {
+     "say": "What is the line called? And the box’s length?",
+     "move": "With the supports for their level, they say the medians and the IQRs, then what that means for the flights. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They trace each box with a finger and hold their hands apart to show which is wider."
+    },
+    "expanding": {
+     "say": "Say it with median and IQR. What does it mean for the planes?",
+     "move": "They compare center and spread with median and IQR, and say which plane flies more consistent distances. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark the median and the box ends on both plots and draw arrows between them."
+    }
+   },
+   "dont": "Say the sentence for them with “median” and “IQR” in it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level to name what is the same and different",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "17.1",
+   "type": "build",
+   "says": "“What is the median number of hours of sleep for this group?”",
+   "why": "They ask what the box plot says about the students.",
+   "shows": "They put a measure in context, which IM’s synthesis wants.",
+   "from": "im",
+   "evidence": "What is the median number of hours of sleep for this group?"
+  },
+  {
+   "activityId": "17.1",
+   "type": "almost",
+   "says": "“What is the IQR? What is the range?”",
+   "why": "They ask about the parts of the box plot.",
+   "shows": "They know the parts. Next: ask what they say about sleep.",
+   "from": "im",
+   "evidence": "some students may write decontextualized questions that are simply about parts of the box plot"
+  },
+  {
+   "activityId": "17.2",
+   "type": "error",
+   "says": "“Box Plot 3. Its median is about 200. That’s twice 100.”",
+   "why": "They doubled the heaviest olive ridley, not its median.",
+   "shows": "They use the card’s clue. Next: which number is the median.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.2",
+   "type": "build",
+   "says": "“Box Plot 1 is the olive ridley. Its heaviest is 100 and its range is small.”",
+   "why": "They rule box plots in or out with the card’s measures.",
+   "shows": "They connect a five-number summary to a box plot.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.2",
+   "type": "build",
+   "says": "“The green turtles are heavier. Their median is higher.”",
+   "why": "They compare typical weights by the medians.",
+   "shows": "They use the median as the typical value, which 17.3 builds on.",
+   "from": "im",
+   "evidence": "The green sea turtles have a heavier typical weight because their median weight is higher."
+  },
+  {
+   "activityId": "17.2",
+   "type": "stretch",
+   "says": "“The IQRs are about the same, but the loggerhead range is much larger.”",
+   "why": "They weigh two measures of spread that disagree.",
+   "shows": "They see that IQR and range can tell different stories.",
+   "from": "im",
+   "evidence": "Their IQRs are about the same (50 pounds for the green sea turtles and 45 for the loggerhead), but the range of weights for the loggerhead sea turtles is much larger"
+  },
+  {
+   "activityId": "17.3",
+   "type": "error",
+   "says": "Lin: 20, 22.5, 28, 29, 32, IQR 6.5.",
+   "why": "They kept the median in both halves of 11 values.",
+   "shows": "They found the median. Next: the halves leave it out.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.3",
+   "type": "almost",
+   "says": "“The medians are the same. The IQRs are different.”",
+   "why": "They compare the measures but not the planes.",
+   "shows": "They chose the right measures. Next: what they mean for the flights.",
+   "from": "im",
+   "evidence": "If they make comparisons only in abstract terms (e.g., “The median for both data sets are the same”), push them to specify what the comparisons mean in this situation"
+  },
+  {
+   "activityId": "17.3",
+   "type": "error",
+   "says": "“Lin’s IQR is 12. Her plot goes from 20 to 32.”",
+   "why": "They measured the whole plot, not the box.",
+   "shows": "They found the range. Next: the IQR is the box alone.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.3",
+   "type": "build",
+   "says": "“Same median, 28 yards. But Andre’s plane flies more consistent distances.”",
+   "why": "They say what the same median and the smaller IQR mean.",
+   "shows": "The comparison IM’s synthesis is built on.",
+   "from": "im",
+   "evidence": "Andre’s plane traveled more consistent distances than Lin’s plane"
+  },
+  {
+   "activityId": "17.3",
+   "type": "build",
+   "says": "“Lin and Noah have the same IQR, 8 yards. Noah’s plane flies much shorter.”",
+   "why": "They separate spread from center.",
+   "shows": "The second case IM’s synthesis names: same IQR, different medians.",
+   "from": "im",
+   "evidence": "Lin and Noah’s planes had the same IQR of 8 yards"
+  },
+  {
+   "activityId": "17.3",
+   "type": "language",
+   "says": "“Andre small box. Lin big box. Same line.”",
+   "why": "They see the median and the IQRs ahead of the words for them.",
+   "shows": "They read both features. “Median” and “IQR” are next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.3",
+   "type": "stretch",
+   "says": "“I can’t estimate Priya’s median. Her box could be anywhere between 20 and 32.”",
+   "why": "They see the IQR fixes the box’s length, not its place.",
+   "shows": "They reason about what a box plot does and doesn’t tell.",
+   "from": "im",
+   "evidence": "The box could be anywhere between 20 and 32, and the median could be anywhere in that box."
+  }
+ ],
+ "predict": {
+  "context": "Groups have flight distances for three paper planes, 11 flights each. They write five-number summaries and IQRs, draw three box plots, then say how the planes’ results are the same and different.",
+  "question": "What will groups write in their same-and-different sentences for Andre and Lin?",
+  "countQuestion": "How many groups will say what the same median and different IQRs mean for the planes?",
+  "countUnit": "groups will say what the numbers mean for the planes.",
+  "tell": "If few do, the sentences stop at the numbers. Ask what the equal median tells us in this context: the second moment you’ll rehearse.",
+  "activityIds": [
+   "17.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR7: Compare and Connect",
+  "phase": "synthesis",
+  "produceToday": [
+   "median",
+   "IQR",
+   "center",
+   "spread",
+   "range",
+   "same",
+   "different",
+   "consistent"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In the synthesis they point to the median line and the box on two plots and say “same” or “different.” You write “median” and “IQR” beside their words. They can work it out first in any language they share with a partner.",
+    "frame": "The ___ are the same. The ___ are different.",
+    "does": "They can point to the line inside a box and to the box’s ends.",
+    "reaching": "Naming which measure is the same and which is different, with “median” and “IQR.”",
+    "stretch": "The box is ___, so the flights are ___."
+   },
+   "developing": {
+    "entry": "They tell a partner what is the same and different among the box plots, then what it means for the planes. They can work it out first in any language they share with a partner.",
+    "frame": "The medians are ___, so a typical ___ is ___.",
+    "does": "They can read a median and an IQR from the table or the plot.",
+    "reaching": "Saying what the medians and IQRs mean for a typical flight and how alike the flights are.",
+    "stretch": "In this context, that means ___."
+   },
+   "expanding": {
+    "entry": "They compare both pairs of planes aloud: center with the median, spread with the IQR, and what each means for the flights. They can work it out first in any language they share with a partner.",
+    "frame": "The centers are ___ because ___, but the spreads are ___ because ___.",
+    "does": "They can compare two medians and two IQRs with numbers.",
+    "reaching": "Using “center” and “spread” to say what is typical and how consistent each plane is.",
+    "stretch": "In this context, the same median means ___, and the different IQRs mean ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "17.1",
+   "note": "Show one correct box plot and take two questions, one about sleep. Keep the contrast between parts and context."
+  },
+  {
+   "activityId": "17.2",
+   "note": "Run one round of cards, not two. Keep the asking and the “why do you need that?” step."
+  },
+  {
+   "activityId": "17.3",
+   "note": "Skip flying the paper planes at the launch, and split the three summaries across the group as IM says. Never cut the last two questions or the synthesis."
+  }
+ ],
+ "neverCut": [
+  "Checking each group’s summaries before the last questions",
+  "Every group writes the same-and-different sentences",
+  "Saying what the medians and IQRs mean for the planes",
+  "Both cases in the synthesis: same median, same IQR"
+ ],
+ "inClass": {
+  "launch": "Tell students that they will analyze data sets about flight distances of paper airplanes.",
+  "launchFrom": "im",
+  "momentIds": [
+   "m5",
+   "m7",
+   "m8"
+  ],
+  "sequence": [
+   "A group who compares Andre and Lin by median and IQR only",
+   "A group who says Andre’s plane flies more consistent distances",
+   "A group who compares Lin and Noah: same IQR, different medians"
+  ]
+ },
+ "beforeClass": [
+  "For 17.2: print and cut the Sea Turtles Info Gap cards, 1 set for every 2 students (IM).",
+  "For 17.3: straightedges, and a few paper planes of different sizes or styles to fly (IM).",
+  "For 17.3: a place to post the five-number summaries and box plots so groups can check (IM).",
+  "The three box plots, displayed for all to see, for the synthesis (IM).",
+  "Board space beside the box plots to write students’ words."
+ ]
+}

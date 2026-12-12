@@ -1,0 +1,263 @@
+{
+  "code": "6.8.14",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Choose which measure of center to use to describe a given data set and justify (orally and in writing) the choice.",
+    "Explain (orally) that the median is a better estimate of a typical value than the mean for distributions that are not symmetric or contain values far from the center.",
+    "Generalize how the shape of the distribution affects the mean and median of a data set."
+  ],
+  "clo": {
+    "content": "Students will decide whether the mean or the median better describes a typical value for a data set.",
+    "language": "Students will justify, out loud and in writing, their choice of mean or median from the shape of the data or its unusual values."
+  },
+  "frames": [
+    "The measure of center that best represents ___ is the ___ because ___.",
+    "The ___ value pulls the mean ___, but the median ___."
+  ],
+  "lessonSynthesis": [
+    "We see in the lesson that sometimes the two measures of center could be the same or very close, but other times they could be very different.",
+    "“When are the mean and median likely to be close together?” (When the distribution is approximately symmetrical.)",
+    "“When are they likely to be different?” (When the distribution is not roughly symmetrical or has unusually high or low values that are far from others.)",
+    "“Why might the median be a more useful measure of center when the distribution is not symmetrical?” (Values far from the middle tend to have a greater influence on the mean than the median, so individual values can have a greater impact.)",
+    "“In the situations we saw today, did it matter which measure we choose to describe a typical value?” (Yes, it did matter in some cases. For the 8-year-old's birthday party, it would not make sense to say that 15 years is a typical age for the partygoers.)",
+    "“A student reports that 7 is a typical number of pets that students in her class has. Do you think she used the mean number of pets or the median? How do you know?” (The mean. That number seems too high to be a typical number of pets. The data may have included one or more students who have a tank of fish or other small animals that get counted individually, which would pull the mean up.)",
+    "“Can you think of other real-world situations where reporting the mean or median can be misleading?” (Example: Salaries at a company with many low-level workers and one executive who gets paid a lot more than anyone else would be better reported with a median. If they had a job opening and reported the mean, it might might make people think they will make more than they probably will.)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "Answers vary. Sample responses:",
+        "1. a. The mean would be approximately equal to the median, because the data are roughly symmetric.",
+        "b. Since I think the values would be pretty close, either the mean or the median would describe a typical height pretty well.",
+        "2. a. The mean would be higher than the median. The value of 16 kilograms would bring the mean up and move it away from the center of the data.",
+        "b. The median would better describe a typical backpack weight, since that value would lie in the center of the large cluster of data points.",
+        "3. a. The mean would be lower than the median, because even though a large fraction of the people at the dinner party are 40 or older, the ages of the people that span from 5 to 40 would bring the average age down.",
+        "b. The median would better describe the center of the distribution of around 40–45 years old."
+      ],
+      "strongSentence": "1. Either one: the distribution is roughly symmetrical, so the mean and median are close. 2. The measure of center that best represents the backpack weights is the median because the 16-kilogram value pulls the mean up. 3. The median, because the younger ages pull the mean down.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": true,
+        "words": 48,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "14.1": {
+      "stamp": "The median is the middle value; the mean is the balance point. A tall stack of dots is neither, unless the data balance there.",
+      "exemplar": {
+        "imResponse": [
+          "1. Agree. The median is the average of 178 and 178 centimeters, which are the 11th and 12th data points.",
+          "2. Disagree. Though there are 4 presidents who are 183 centimeters tall, 183 is not the balance point of the data. There are many more presidents who are shorter than 183 centimeters than are taller than 183 centimeters.",
+          "3. Agree. The center of the data appears to be about 182 centimeters.",
+          "4. Agree. The center of the data in the second group is higher than in the first group.",
+          "5. Disagree. The spread of the data for the first 22 presidents is wider than that for the other group, so overall their heights are more different.",
+          "6. Disagree. Compared to the first group, the data points for the second group are clustered closer together, so their average distance from the mean is likely smaller, not greater."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "The measure of center that best represents ___ is the ___ because ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Find the 11th and 12th heights of the first group: both 178, so the median is 178 (IM).",
+        "Judge the mean as a balance point: many more presidents are shorter than 183 than taller (IM).",
+        "Compare where each group gathers: the second group’s center is higher, about 182 (IM).",
+        "Compare spreads: the second group is clustered closer together, so its MAD is smaller (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Calling 183 the mean because it has the most dots.",
+          "bpq": "Are there more dots below 183 or above it?"
+        },
+        {
+          "error": "Agreeing that the first group is more alike without comparing the spreads.",
+          "bpq": "Which group’s dots are closer together?"
+        }
+      ],
+      "reads": {
+        "r1": "Two dot plots of presidents’ heights: the first 22 and the next 22. Six statements to agree or disagree with.",
+        "r2": "One dot is one president’s height, in centimeters. The scale is labeled by twos.",
+        "r3": "Agree or disagree with each statement, with a reason from the plots."
+      },
+      "monitor": {
+        "directionsCfs": "Agree or disagree with each statement, and give a reason from the dot plots (IM).",
+        "grouping": "Individual: 2 minutes of quiet work time, then a whole-class discussion of each statement (IM).",
+        "strategies": "Which statements split the class. Who uses the 11th and 12th dots for the median. Who judges the mean by balance. Who compares the spreads for the MAD."
+      },
+      "synthesis": {
+        "prompts": [
+          "Do you agree or disagree? Why?",
+          "Who can restate ___’s reasoning in a different way?",
+          "Did anyone reason about the statement in a different way?",
+          "Does anyone want to add on to _____’s reasoning?"
+        ],
+        "stamps": [
+          "183 is not the balance point of the data: many more presidents are shorter than 183 centimeters than taller (IM).",
+          "The second group is clustered closer together, so its MAD is smaller (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Are there more dots below 183 or above it?” If they stall: “If 183 were the balance point, how would the dots sit around it?” Let the student decide about the statement.",
+        "Ask: “Which group’s dots are closer together?” Then: “So which heights are more alike?” Let the student decide about the statement."
+      ]
+    },
+    "14.2": {
+      "stamp": "One value far from the rest pulls the mean toward it. The median moves at most half a place, so it changes little.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary for all questions.",
+          "3. d. Sample response: The mean changed more than the median when the new student is added. This is because the very large value of 251 is far from the center. It pulled the average and the balance point up by quite a bit. The median did not change very much because the middle value is simply the next point in the data set (or the average of the two middle data points).",
+          "4. d. Sample response: The new mean is a little higher than the original mean, and the median is unchanged. This is because the height difference between the world’s tallest person and the original mean is larger than the difference between the world’s smallest person and the original mean, so the new center or balance point is pulled toward the higher end. The median is not changed because a new data point is added on each end, so the original middle value is also the new middle value."
+        ],
+        "strongSentence": "The mean changed more. The 251-centimeter value pulls the mean up a lot, but the median moves at most half a place in the list.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 25,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Add the class heights and divide by the number of students for the mean (IM).",
+        "Order the heights and find the middle one, or the average of the middle two (IM).",
+        "Reuse the class total: add 251, then divide by one more student (IM).",
+        "Say why the mean changed more: 251 is far from the center and pulls the mean up (IM).",
+        "Compare distances: 251 is farther from the mean than 63, so the mean rises a little (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Typing every height into the calculator again to find the new mean (IM).",
+          "bpq": "You already have the class total. How could you use it?"
+        },
+        {
+          "error": "Expecting the median to jump because 251 is so large.",
+          "bpq": "Where is the middle of your list now? How far did it move?"
+        },
+        {
+          "error": "Saying the tallest and smallest adults cancel out, so the mean stays the same.",
+          "bpq": "Which is farther from your mean: 251 or 63?"
+        }
+      ],
+      "reads": {
+        "r1": "Our class’s heights from Lesson 1. The world’s tallest and smallest adults join the class.",
+        "r2": "Heights in centimeters: the tallest adult is 251, the smallest is 63.",
+        "r3": "Find the mean and median, then the new ones, and say which changed more and why."
+      },
+      "monitor": {
+        "directionsCfs": "Find each new mean and median, then say why: “The ___ value pulls the mean ___, but the median ___.”",
+        "grouping": "Groups of 3–4: 8–10 minutes on the first three questions, a brief class discussion, then a few minutes for the rest (IM).",
+        "strategies": "Who reuses the class total for the new mean (IM). Who finds the new median from the ordered list. Who says why the mean changed more than the median (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "What affect does the smallest person in the world have on the mean? Why?",
+          "Which would affect the mean more: the height of the tallest person, or the height of the smallest person? Why?",
+          "Suppose a new student who has a height close to the mean joined the class. Would her height affect the mean? Why or why not?",
+          "Does adding two values—one unusually high and one unusually low—affect the median? Why or why not?"
+        ],
+        "stamps": [
+          "Adding a data point to each end does not change the median much, if at all (IM).",
+          "The mean will change greatly due to values that are extremely greater or less than most of the data (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “You already have the class total. How could you use it?” If they stall: “How many students are in the class now?” Let the group find the new mean.",
+        "Ask: “Where is the middle of your list now? How far did it move?” If they stall: “If you add one height at the end, which height is in the middle now?” Let the student find the new median.",
+        "Ask: “Which is farther from your mean: 251 or 63?” Then: “So which one pulls the mean more?” Let the student decide how the mean changes."
+      ]
+    },
+    "14.3": {
+      "stamp": "When a distribution is roughly symmetrical, the mean and median are close. When it is not, unusual values pull the mean, and the median better describes a typical value.",
+      "exemplar": {
+        "imResponse": [
+          "1. Answers vary. Sample responses:",
+          "The data points are more or less clustered together and their distribution is roughly symmetric. There are no values far from the center.",
+          "The distributions are either clumped up on one side, have several clusters, or have values that are very far away from the rest of the data. They are not symmetric.",
+          "The data points with significantly larger or smaller values affected the mean, which moves the balance point away from the data’s middle value and toward one end or the other.",
+          "2. No answer required.",
+          "3. a. 8 years old.",
+          "b. 5 people per household.",
+          "c. 12.5 minutes.",
+          "d. No, 15 years old would not be a good description of a typical age. The vast majority of the partygoers are 8 years old.",
+          "e. 15 would be a better description of a typical travel time because it is the middle value of the data set.",
+          "f. No, 21.3 years old would not be a good description of a typical age of the people on the field trip. Three-quarters of the people on the trip are 15 or 16 years old.",
+          "4. Answers vary. Sample responses:",
+          "For Cards A–C, I could use either one, since the two measures of center are either identical or very close.",
+          "For Cards D–F, I chose the median because they represent the center of the data set better than the mean."
+        ],
+        "strongSentence": "The measure of center that best represents Card F is the median because the distribution is not symmetrical. A few unusual values pull the mean up, but three-quarters of the people are 15 or 16.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 35,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Sort by shape: roughly symmetric in one pile; clumped on one side or with far-off values in the other (IM).",
+        "Use either measure for Cards A–C: the mean and median are identical or very close (IM).",
+        "Use the median for Cards D–F: it represents the center better than the mean (IM).",
+        "Check a typical value against the data: three-quarters of the field trip are 15 or 16 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Sorting by topic, such as ages and times, not by the shape of the data.",
+          "bpq": "What do the dots look like in each pile?"
+        },
+        {
+          "error": "Taking the mean as typical because it is the mean, as with 21.3 years on Card F.",
+          "bpq": "How many people on the trip are near 21?"
+        },
+        {
+          "error": "Choosing the median with no reason about the shape or far-off values.",
+          "bpq": "Which values pull the mean? Where is the median?"
+        }
+      ],
+      "reads": {
+        "r1": "Sort the six cards into two piles by the distributions shown, and explain how.",
+        "r2": "Ages in years, people per household, travel times in minutes.",
+        "r3": "Which measure of center describes a typical value, and how the plot tells us."
+      },
+      "monitor": {
+        "directionsCfs": "Choose a measure for each card. Then say the because: “The measure of center that best represents ___ is the ___ because ___.”",
+        "grouping": "Groups of 3–4: Three Reads, 4–5 minutes taking turns to sort, a class pause, then 3–4 minutes on the card questions (IM).",
+        "strategies": "Who sorts by shape and who by topic. Who gives a because on Cards D–F that names the shape or far-off values. Who calls 21.3 typical because it is the mean. Scribe groups’ reasons in two columns."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you decide which measure of center to use?",
+          "What do you notice about the shape of the distributions in each pile?",
+          "For data sets with non-symmetrical distributions, why does the median turn out to be a better measure of center?",
+          "Does it matter which measure we choose to describe a typical value?"
+        ],
+        "stamps": [
+          "Non-symmetrical data sets often have unusual values that pull the mean away from the center of data. The median is less influenced by these values (IM).",
+          "The distribution of a data set can tell us which measure of center best summarizes what is typical for the data set (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “What do the dots look like in each pile?” Then: “Is there another way to sort them by shape?” Let the group re-sort.",
+        "Ask: “How many people on the trip are near 21?” If they stall: “Where on Card F are most of the ages?” Let the student decide about 21.3 again.",
+        "Ask: “Which values pull the mean? Where is the median?” If they stall: “Where do most of the ages sit?” Let the student say the reason with their level’s supports."
+      ]
+    }
+  }
+}

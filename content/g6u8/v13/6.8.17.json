@@ -1,0 +1,256 @@
+{
+  "code": "6.8.17",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Compare and contrast (orally and in writing) box plots that represent different data sets, including ones with the same median but very different IQRs and vice versa.",
+    "Determine what information is needed to solve problems about comparing box plots. Ask questions to elicit that information.",
+    "Interpret a box plot to answer (orally) statistical questions about a data set."
+  ],
+  "clo": {
+    "content": "Students will use box plots to compare groups by their median and IQR.",
+    "language": "Students will compare, out loud and in writing, the center and spread of two box plots."
+  },
+  "frames": [
+    "The medians are ___, so a typical ___ is ___.",
+    "The IQRs are ___, so the spreads are ___."
+  ],
+  "lessonSynthesis": [
+    "In this lesson, we see that box plots can tell us stories about the center and spread of data sets.",
+    "“What are some questions you can ask to match box plots to data?” (Questions about the 3 quartiles, maximum, or minimum will help distinguish the different box plots.)",
+    "“What does it mean when two box plots show the same median but different IQRs?” (The data they summarize have the same center but different spreads.) “How can we see this in a box plot?” (The lines inside the box will be at the same place, but the widths of the boxes will be different.)",
+    "“What does the same median, different IQRs' mean in context?” (It means that we can use the same number to describe what is typical for each group, but the variability in the data is different.)",
+    "“What does it mean when two box plots show the same IQR but different medians?” (The data they summarize have different centers but the same spread.) “How can we see this in a box plot?” (The Q2 segments in the boxes are located in different positions along the number line, but the boxes have the same width.)",
+    "“What does ‘the same IQR, different medians’ tell us in context?” (It means that what is typical for each group is different, but the variability is similar for the two groups.)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. The longest whale was about 55 feet long and was a female.",
+        "2. A typical male humpback whale was about 44.5 feet long.",
+        "3. a. Disagree. Sample explanation: The upper quartile of the data for the male humpbacks is 46 feet, which means a quarter of the whales are longer than 46 feet.",
+        "b. Disagree. Sample explanation: The entire distribution for the lengths of female humpbacks is greater than that for male humpbacks, so female humpbacks tend to be longer than their male counterparts.",
+        "c. Agree. Sample explanation: The IQR of the data for male humpbacks is slightly greater than that for female humpbacks, and the range of the data for the males is larger than that for females, so the lengths of male humpbacks tend to vary more."
+      ],
+      "strongSentence": "1. About 55 feet, a female. 2. About 44.5 feet. 3a. Disagree: Q3 is 46 feet, so only a quarter are longer. 3b. Disagree: the medians are about 44.5 and 51 feet, so a typical female is longer. 3c. Agree: the IQRs are 3 feet and a little less, so the spreads are close, but the male range is larger.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 60,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "17.1": {
+      "stamp": "A box plot draws the five-number summary. It can answer questions about the group, like the least sleep or how many get at least 7 hours.",
+      "exemplar": {
+        "imResponse": [
+          "1.",
+          "[diagram: a box plot on the grid, “hours of sleep,” 0 to 14. Whisker from 5 to 7, box from 7 to 8 with a line at 7.5, whisker from 8 to 9.]",
+          "2. Answers vary. Possible responses:",
+          "What is the least amount of sleep a student usually gets on a school night?",
+          "How many students usually get at least 7 hours of sleep on a school night?"
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "The medians are ___, so a typical ___ is ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Plot the five numbers on the grid: a box from 7 to 8 with a line at 7.5, and whiskers to 5 and 9 (IM).",
+        "Ask about the students’ sleep: the least amount of sleep, or how many get at least 7 hours (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Writing only questions about parts of the box plot, like “What is the IQR?”, with no sleep in them (IM).",
+          "bpq": "What would that tell us about these ten students’ sleep?"
+        },
+        {
+          "error": "Drawing the whiskers to the ends of the grid, 0 and 14.",
+          "bpq": "Which number in the summary is the least sleep?"
+        }
+      ],
+      "reads": {
+        "r1": "Ten sixth graders said how much sleep they usually get on a school night. We have their five-number summary.",
+        "r2": "Minimum 5, first quartile 7, median 7.5, third quartile 8, maximum 9, all in hours. The grid runs 0 to 14.",
+        "r3": "Draw the box plot, then write questions it could answer about the students’ sleep."
+      },
+      "monitor": {
+        "directionsCfs": "Draw the box plot from the summary. Then write a question about these students’ sleep that the box plot answers.",
+        "grouping": "Pairs: 2 minutes of quiet work time, then a whole-class discussion (IM).",
+        "strategies": "Who has a clear, correct box plot to share. Who asks about parts of the plot, and who asks about sleep (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you draw your box plot?",
+          "What questions could this box plot answer?",
+          "Do you agree the box plot answers that question?"
+        ],
+        "stamps": [
+          "A box plot can help make sense of a data set in context (IM).",
+          "Questions about sleep use the box plot to describe the group, not only its parts."
+        ]
+      },
+      "responses": [
+        "Ask: “What would that tell us about these ten students’ sleep?” If they stall: “What would a parent want to know about these students’ sleep?” Let the student rewrite the question.",
+        "Ask: “Which number in the summary is the least sleep?” If they stall: “Did any student sleep 0 hours?” Let the student redraw the whiskers."
+      ]
+    },
+    "17.2": {
+      "stamp": "Box plots answer questions about groups. The median says what is typical; the IQR and range say how much the values vary.",
+      "exemplar": {
+        "imResponse": [
+          "Problem Card 1: Box Plot 1 represents the data for the olive ridley sea turtles and Box Plot 2 represents the data for the hawksbill.",
+          "Problem Card 2:",
+          "1. The green sea turtles have a heavier typical weight because their median weight is higher.",
+          "2. The loggerhead sea turtles show greater variability. Their IQRs are about the same (50 pounds for the green sea turtles and 45 for the loggerhead), but the range of weights for the loggerhead sea turtles is much larger (145 pounds, compared to 85 pounds for the green sea turtles)."
+        ],
+        "strongSentence": "The medians are not the same: the green median is 130 pounds higher, so a typical green turtle is heavier. The IQRs are 50 and 45 pounds, so the spreads are about the same, but the loggerhead range is 145 pounds, not 85.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 43,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Rule box plots in or out with the card’s measures: Box Plot 1 is the olive ridley, heaviest 100 pounds (IM).",
+        "Use the hawksbill range of 135 pounds and its median, about twice the olive ridley’s: Box Plot 2 (IM).",
+        "Compare typical weights by the medians: the green turtles are heavier (IM).",
+        "Compare variation with IQR and range: about the same IQR, but a loggerhead range of 145 pounds against 85 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Doubling 100 pounds, the heaviest olive ridley, instead of its median, and picking Box Plot 3.",
+          "bpq": "Is 100 pounds the olive ridley’s median? Which box plot is the olive ridley?"
+        },
+        {
+          "error": "The data-card partner reads the whole card aloud before any question.",
+          "bpq": "What specific information do you need? Why do you need it?"
+        }
+      ],
+      "reads": {
+        "r1": "Partners get a problem card or a data card about sea turtles. They ask and answer to solve the problem.",
+        "r2": "The problem card has box plots of weights in pounds. The data card has clues: medians, ranges, IQRs, heaviest and lightest weights.",
+        "r3": "Ask for the information you need and say why. Then solve, and share both cards."
+      },
+      "monitor": {
+        "directionsCfs": "Ask: “Can you tell me ___?” Answer: “Why do you need to know ___?” Then solve and share both cards (IM).",
+        "grouping": "Pairs: one Problem Card and one Data Card, 10 minutes. Pairs that finish early switch roles with a second set (IM).",
+        "strategies": "Who asks precise questions. Who doubles the heaviest olive ridley instead of its median. Who compares IQR and range for variation (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you decide what information to ask for?",
+          "Give an example of a question you asked, the clue you got, and how you used it.",
+          "Were you able to tell from their questions what statistical question they were trying to answer?"
+        ],
+        "stamps": [
+          "The median tells us the typical weight: the green turtles are heavier (IM).",
+          "The IQRs are about the same, but the loggerhead range is much larger, so loggerheads vary more (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Is 100 pounds the olive ridley’s median? Which box plot is the olive ridley?” If they stall: “What else on the card could rule a box plot out?” Let the student check the range.",
+        "Ask: “What specific information do you need? Why do you need it?” Have the data-card partner wait for a question. Let the problem-card partner ask."
+      ]
+    },
+    "17.3": {
+      "stamp": "Same median, different IQRs: a typical value is the same, but one group varies more. Same IQR, different medians: the typical values differ, but the variability is similar.",
+      "exemplar": {
+        "imResponse": [
+          "1.",
+          "| min | Q1 | Q2 (median) | Q3 | max | IQR",
+          "| 25 | 27 | 28 | 29 | 30 | 2",
+          "| 20 | 21 | 28 | 29 | 32 | 8",
+          "| 13 | 15 | 20 | 23 | 25 | 8",
+          "2.",
+          "[diagram: three box plots, Andre, Lin and Noah, on a grid of “distance in yards,” 10 to 35. Andre: whisker from 25 to 27, box from 27 to 29 with a line at 28, whisker from 29 to 30. Lin: whisker from 20 to 21, box from 21 to 29 with a line at 28, whisker from 29 to 32. Noah: whisker from 13 to 15, box from 15 to 23 with a line at 20, whisker from 23 to 25.]",
+          "3. Andre and Lin’s results were similar in that they had the same median flight length of 28 yards. Their outcomes were different because Andre’s plane traveled more consistent distances than Lin’s plane, which traveled more variable distances, as shown by her plane’s larger IQR.",
+          "4. Lin and Noah’s planes had the same IQR of 8 yards, meaning that their planes had a similar amount of variability in flight distance. Noah’s median was much lower than Lin’s, however, so generally speaking, his planes fly a much shorter distance."
+        ],
+        "strongSentence": "The medians are both 28 yards, so a typical flight is about the same for Andre and Lin. The IQRs are 2 and 8 yards, so the spreads are different: Andre’s plane flies more consistent distances.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 36,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Order the 11 flights, take the 6th as the median, and the middles of the lower and upper five as Q1 and Q3 (IM).",
+        "Draw each box plot from its five-number summary on the same grid (IM).",
+        "Compare centers with medians: Andre and Lin both 28 yards, Noah 20 yards (IM).",
+        "Compare spreads with IQRs and ranges: Andre 2 and 5 yards; Lin and Noah 8 and 12 yards (IM).",
+        "Say what it means for the planes: Andre’s plane flies more consistent distances; Noah’s flies shorter (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Keeping the median in both halves, so Lin’s Q1 is 22.5, not 21.",
+          "bpq": "How many flights are in each half? Where did the median go?"
+        },
+        {
+          "error": "Comparing only in abstract terms: “The medians are the same” (IM).",
+          "bpq": "What does the equal median tell us in this context?"
+        },
+        {
+          "error": "Reading the whole plot’s length as the IQR: Lin’s IQR as 12.",
+          "bpq": "Which part of the box plot shows the middle half?"
+        },
+        {
+          "error": "Groups reading their rows aloud, with no one connecting the table to the box plots.",
+          "bpq": "Where do you see Lin’s IQR in her box plot?"
+        },
+        {
+          "error": "Saying “Andre small box, Lin big box” without median, IQR or the planes.",
+          "bpq": "What is the line called? And the box’s length?"
+        }
+      ],
+      "reads": {
+        "r1": "Andre, Lin and Noah each built a paper airplane, launched it several times, and recorded each flight’s distance.",
+        "r2": "Eleven flights each, in yards. Andre’s run 25 to 30, Lin’s 20 to 32, Noah’s 13 to 25.",
+        "r3": "A five-number summary and IQR for each plane, three box plots, then how the planes’ results are the same and different."
+      },
+      "monitor": {
+        "directionsCfs": "Name the median and IQR, then say what it means for the planes: “The medians are ___, so a typical ___ is ___.”",
+        "grouping": "Groups of 3–4: Three Reads, each member summarizes one plane, a check of the summaries, then the last two questions and the class discussion (IM).",
+        "strategies": "Check every five-number summary (IM). Who keeps the median in both halves. Who compares only in abstract terms, and who talks about typical distance and consistency (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "What is the same and what is different among the box plots?",
+          "Where do you see Andre’s IQR of 2 in his box plot?",
+          "What does the same center tell us in this context?",
+          "What does the same IQR tell us in this case?"
+        ],
+        "stamps": [
+          "Andre’s and Lin’s planes have the same center, 28 yards, but Andre’s plane flies a more consistent distance (IM).",
+          "Lin’s and Noah’s data have the same IQR and range, so similar variability, but very different centers (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “How many flights are in each half? Where did the median go?” If they stall: “With 11 flights, which one is the median, and is it in either half?” Let the student find Q1 again.",
+        "Ask: “What does the equal median tell us in this context?” If they stall: “If you had to guess one plane’s next flight, which would you be surer of?” Let the group write it.",
+        "Ask: “Which part of the box plot shows the middle half?” Then: “Where does Lin’s box start and end?” Let the student find the IQR.",
+        "Ask: “Where do you see Lin’s IQR in her box plot?” Let a student point to the box and say its length.",
+        "Ask: “What is the line called? And the box’s length?” Point to their level’s support. Let the student say the sentence."
+      ]
+    }
+  }
+}

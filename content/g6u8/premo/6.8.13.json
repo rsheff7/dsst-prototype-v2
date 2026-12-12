@@ -1,0 +1,425 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 13.3 (Finding the Middle), not 13.2. Both read as new-concept: 13.2 shows the mean, 2.4, is not typical for the siblings data; 13.3 introduces the median. IM’s goal 2 (identify and interpret the median) and the cool-down (Jada’s and Diego’s medians, and what they tell us) are 13.3’s work.",
+  "The crux-language rule fits 13.3: IM’s English-learner support for 13.3 is MLR3 Clarify, Critique, Correct, at the synthesis, with IM’s incorrect statement “There is no median for this data set because two students remained standing.” The run-routine (m9) and breakdown (m10) follow it. 13.2’s support is MLR1 Stronger and Clearer Each Time.",
+  "Testable object: the typical-value mark, the number each student marks on the siblings dot plot in 13.2 before any calculation. 13.2 tests it against the mean (2.4); 13.3 tests it against the median (1).",
+  "Goal: IM gives three goals. The cool-down tests goal 2 (identify and interpret the median from a table or dot plot); the plan’s CLO is built on it. Goal 1 (the median as another measure of center) is in the launch and synthesis; goal 3 (estimate, then compare mean and median) is 13.2 with 13.3’s siblings question.",
+  "The unit’s language progression names justify for Lesson 13 (“reasoning about mean and median”). The CLO’s function is interpret, from IM’s goal 2 and the cool-down’s “explain what the medians tell you”; justify is the second function (is the median a good measure here?). IM’s terms for Lesson 13: median (receptive), measure of center (productive).",
+  "IM’s own moments: the mean first in 13.2 (m2), repeated values counted once in 13.3 (m7), the median as a person (m5, from IM’s synthesis). Premo’s: means match in 13.1 (m1), 5 as the middle of the line (m3), the mean as a good summary (m4), the unsorted list (m6) and the language moment (m8). The MLR3 moments (m9, m10) rest on IM’s support text.",
+  "Math checked: siblings 0, 0, 0, 1, 1, 1, 2, 2, 7, 10; sum 24, mean 2.4; eight values below 2.4, two above; median 1 (fifth and sixth values both 1). Counted once (0, 1, 2, 7, 10) the middle is 2; unsorted, the fifth and sixth listed values are 7 and 0. Elena’s plot, read by position: 2 at 6, 1 at 7, 3 at 8, 3 at 9, 2 at 10, 1 at 12 (12 rides); sixth and seventh are 8 and 9, median 8.5.",
+  "Cool-down checked: Jada’s 13 times sorted 8, 10, 10, 15, 15, 20, 20, 20, 25, 25, 25, 35, 40, median 20 (seventh). Diego’s 10 times sorted 10, 15, 15, 20, 20, 25, 25, 30, 30, 45, median 22.5 (fifth and sixth: 20 and 25).",
+  "IM’s 13.2 synthesis says “seven points are below 2.4”; there are eight, as IM’s own response 4b says. Premo’s text uses eight.",
+  "13.1, read from the page image: data set A has mean 38.5 and MAD about 10.9; data set B has mean 38.5 and MAD about 14.1, not the stories’ 12.7 and 16.5. The match (A less spread) holds. IM’s sample plot for the second question reads with mean about 34, not the 38 to 40 its response asks for. Premo’s text uses only the stories’ numbers.",
+  "The in-class launch line is IM’s first launch sentence, shortened: IM’s sentence is 27 words, over the 25-word limit, so it is tagged Premo’s.",
+  "Timing: 13.3 is 15 minutes with the line-up, the count-off at least twice, Three Reads on the rest of the task, quiet work and the synthesis. Three Reads comes after the line-up, before students turn to the siblings and Elena questions."
+ ],
+ "crux": "13.3",
+ "cruxWhy": "13.3 is where students meet the median. They find it from a sorted list and a dot plot and say what it tells us, IM’s goal 2 and the cool-down’s task. Its siblings question tests the typical-value mark from 13.2. IM’s language support for 13.3 is Clarify, Critique, Correct, at the synthesis.",
+ "object": {
+  "name": "the typical-value mark",
+  "what": "The number each student marks on their siblings dot plot in 13.2 as a typical number of siblings, before any calculation. The mean, 2.4, misses it; in 13.3 the median, 1, is judged against it."
+ },
+ "goal": "Students find the median of a data set in a table or on a dot plot, with an odd or an even number of values. They say what it tells us: half the values are at or below it, half at or above.",
+ "rigorCheck": "Does every student still make a typical-value mark in 13.2, and still judge it against the median in 13.3?",
+ "watchFor": {
+  "13.1": "“Both means are 38.5, so either plot could be the musical.”",
+  "13.2": "“Typical is 5. It’s the middle of the line.”",
+  "13.3": "“0, 1, 2, 7, 10. The median is 2.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "13.1",
+   "kind": "student-thinking",
+   "see": "A student says: “Both means are 38.5, so either plot could be the musical.”",
+   "means": "They read the means correctly. The stories differ by MAD: 16.5 years at the musical, 12.7 at soccer practice.",
+   "say": "The means match. What else is different in the two stories?",
+   "dont": "Tell them to look at the MAD.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m2",
+   "activityId": "13.2",
+   "kind": "im-misconception",
+   "see": "Before drawing the dot plot, a student adds the numbers: “Typical is 2.4. I found the mean.”",
+   "means": "Earlier lessons used the mean for a typical value, so they reach for it. IM says that is valid, but wants them to look at the dot plot first.",
+   "say": "Look at your dot plot first. Where do most dots sit?",
+   "dont": "Tell them the mean is wrong here.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Since previous lessons have used the mean as the best way to find a typical value, some students may go directly to that method from the beginning. Although this is valid at this stage, encourage them to look at the dot plot and think about what a typical value should be.",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student to the dot plot before the mean",
+    "Asked where most of the dots sit",
+    "Didn’t call the mean wrong"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "13.2",
+   "kind": "student-thinking",
+   "see": "A student marks 5 on the dot plot: “Typical is 5. It’s the middle of the line.”",
+   "means": "They found the middle of the number line, 0 to 10, not the middle of the dots. No student has 5 siblings.",
+   "say": "How many students have 5 siblings? Where are most dots?",
+   "dont": "Move their mark to 1 or 2.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked how many students have 5 siblings",
+    "Pointed the student to where the dots sit",
+    "Didn’t move the mark for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "13.2",
+   "kind": "student-thinking",
+   "see": "On whether the mean summarizes the data well, a student writes: “Yes. 2.4 is the average.”",
+   "means": "They trust the mean because it is calculated. Only two of the ten students have more than 2.4 siblings.",
+   "say": "How many have more than 2.4 siblings? How many fewer?",
+   "dont": "Tell them the mean doesn’t summarize it well.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m5",
+   "activityId": "13.3",
+   "kind": "student-thinking",
+   "see": "One student is left standing in the line-up. Another student points: “She’s the median.”",
+   "means": "They picture the median as a person. IM says the median is a value: the number on the card, not who holds it.",
+   "say": "Is the median her, or her number?",
+   "dont": "Let “she’s the median” stand.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Emphasize to students that the median is a value and not an individual."
+  },
+  {
+   "id": "m6",
+   "activityId": "13.3",
+   "kind": "student-thinking",
+   "see": "A student takes the fifth and sixth numbers from the siblings list as given: “7 and 0, so the median is 3.5.”",
+   "means": "They know to use the two middle values. They skipped putting the data in order, which the line-up did for them.",
+   "say": "What did the line-up do before anyone counted off?",
+   "dont": "Sort the list for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m7",
+   "activityId": "13.3",
+   "kind": "im-misconception",
+   "see": "A student sorts the siblings as “0, 1, 2, 7, 10” and writes: “The median is 2.”",
+   "means": "They put the values in order but counted each value once. Ten students give ten values: three 0s and three 1s all count.",
+   "say": "Did students with the same number both count off?",
+   "dont": "Write the missing 0s and 1s into their list.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "When determining the median, students might group multiple data points that have the same value and treat it as a single point, instead of counting each one separately.",
+   "rehearse": true,
+   "criteria": [
+    "Linked back to the line-up, as IM says",
+    "Had the student count all ten values",
+    "Didn’t rewrite the list for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "13.3",
+   "kind": "language",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "On Elena’s bus rides, a student points at the dot plot: “8.5. The middle one.” Nothing about her rides.",
+   "means": "The median is right. They haven’t said what it tells us about the rides, which the second question asks.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to rides of 8.5 minutes or less. Now the rest.",
+     "move": "They point to each half of the dots, then say the median with their level’s frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They cover the dots on each side of 8.5 with one hand each."
+    },
+    "developing": {
+     "say": "What does 8.5 tell us about Elena’s rides?",
+     "move": "With the supports for their level, they tell a partner the median and what half of the rides took. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They bracket the six dots below 8.5 and the six above it."
+    },
+    "expanding": {
+     "say": "Say what the median tells us, and why it fits here.",
+     "move": "They say what the median tells us about her rides and whether it is a good measure of center. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark 8.5 on the dot plot and bracket each half."
+    }
+   },
+   "dont": "Say “half her rides took 8.5 minutes or less” for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what the median tells us about the rides",
+    "Matched the way in to the student’s level",
+    "Didn’t say the half-and-half sentence for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "13.3",
+   "kind": "run-routine",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "Students have finished the siblings and Elena questions. IM’s incorrect statement is on chart paper, still covered.",
+   "means": "Clarify, Critique, Correct (MLR 3) gives students a flawed statement to fix. Two people standing means two middle values; the median is the number halfway between them.",
+   "say": "With your partner: how would you improve this statement?",
+   "runSheet": [
+    {
+     "step": "Before anyone shares, uncover IM’s statement: “There is no median for this data set because two students remained standing.”"
+    },
+    {
+     "step": "Think aloud the questions you ask yourself: Is that true? What did we do when two stayed standing?"
+    },
+    {
+     "step": "Pairs clarify the reasoning and write an improved statement. Elena’s two middle rides, 8 and 9 minutes, are a test case."
+    },
+    {
+     "step": "Two or three pairs share. Then hear the siblings and Elena answers."
+    }
+   ],
+   "dont": "Read out a correct statement yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Invite students to work with a partner to clarify the reasoning, and create an improved statement.",
+   "rehearse": true,
+   "criteria": [
+    "Showed the incorrect statement before pairs shared",
+    "Thought aloud your questions, not the fix",
+    "Had pairs write the improved statement"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "13.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "Pairs read the statement and nod: “Right. Two people, so there’s no middle.” Nobody changes it.",
+   "means": "Clarify, Critique, Correct has slipped: the statement sounds right. They picture the median as one person, not a number that can sit between two values.",
+   "say": "Elena’s middle rides: 8 and 9. Is there a number between?",
+   "dont": "Tell them the median is the average of the two.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Demonstrate the process of interpreting the statements to uncover possible errors by thinking aloud.",
+   "rehearse": true,
+   "criteria": [
+    "Sent pairs back to the two middle values",
+    "Asked a question instead of fixing the statement",
+    "Didn’t give the halfway rule yourself"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "13.1",
+   "type": "build",
+   "says": "“Data set B goes with the musical. Its dots are more spread out.”",
+   "why": "They match the larger MAD to the plot with more spread.",
+   "shows": "They link MAD to how spread out the dots are.",
+   "from": "im",
+   "evidence": "The data points in data set B are more spread out, so the MAD for that data set would be larger."
+  },
+  {
+   "activityId": "13.1",
+   "type": "almost",
+   "says": "“Both means are 38.5, so either plot works.”",
+   "why": "They use the measure they know best, and both are the same.",
+   "shows": "They read the mean correctly. The MAD is the difference to use.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.2",
+   "type": "almost",
+   "says": "“Typical is 2.4. I found the mean.”",
+   "why": "Earlier lessons used the mean for a typical value.",
+   "shows": "They can find the mean. Looking at the dot plot first comes next.",
+   "from": "im",
+   "evidence": "some students may go directly to that method from the beginning"
+  },
+  {
+   "activityId": "13.2",
+   "type": "error",
+   "says": "“Typical is 5. It’s the middle of the line.”",
+   "why": "They take the middle of the number line, not of the dots.",
+   "shows": "They know typical is near a middle. Which middle is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.2",
+   "type": "build",
+   "says": "“About 1 or 2 siblings. Most dots are there.”",
+   "why": "They estimate from where the dots gather.",
+   "shows": "They can make a typical-value mark from the dot plot.",
+   "from": "im",
+   "evidence": "I’d estimate the center to be between 1 and 2 siblings."
+  },
+  {
+   "activityId": "13.2",
+   "type": "build",
+   "says": "“Eight out of 10 are below the mean, so 2.4 isn’t typical.”",
+   "why": "They count values on each side of the mean.",
+   "shows": "They can test whether a mean describes the group.",
+   "from": "im",
+   "evidence": "Eight out of 10 of the data points are below the mean"
+  },
+  {
+   "activityId": "13.2",
+   "type": "stretch",
+   "says": "“Most values near 8 and a few much lower: the mean is 6, but 8 is typical.”",
+   "why": "They build a data set where a few far values pull the mean.",
+   "shows": "They see why the mean can miss what is typical.",
+   "from": "im",
+   "evidence": "The mean of this data set is 6, while we might say that 8 is typical."
+  },
+  {
+   "activityId": "13.3",
+   "type": "error",
+   "says": "“0, 1, 2, 7, 10. The median is 2.”",
+   "why": "They count each value once, not each student.",
+   "shows": "They can sort and find a middle. Every value counts.",
+   "from": "im",
+   "evidence": "students might group multiple data points that have the same value and treat it as a single point"
+  },
+  {
+   "activityId": "13.3",
+   "type": "error",
+   "says": "“The middle two are 7 and 0, so the median is 3.5.”",
+   "why": "They take the middle of the list as given, unsorted.",
+   "shows": "They know to use two middle values. Ordering comes first.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.3",
+   "type": "almost",
+   "says": "“The median is 8 or 9.”",
+   "why": "Two values stay in the middle, and they stop there.",
+   "shows": "They found the two middle values. Halfway between is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.3",
+   "type": "language",
+   "says": "“8.5. The middle one.”",
+   "why": "The number is ahead of the words for what it means.",
+   "shows": "They found the median. What it tells us is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.3",
+   "type": "build",
+   "says": "“Half of her trips took 8.5 minutes or less, and the other half took 8.5 or more.”",
+   "why": "They say what the median tells us in context.",
+   "shows": "They can interpret the median, today’s goal.",
+   "from": "im",
+   "evidence": "The median tells that half of her trips to school took 8.5 minutes or less and the other half took 8.5 minutes or more."
+  },
+  {
+   "activityId": "13.3",
+   "type": "build",
+   "says": "“Yes, 1 sibling is in the middle of where most of the points are.”",
+   "why": "They judge the median against where the data gather.",
+   "shows": "They can say why the median is a good measure here.",
+   "from": "im",
+   "evidence": "because 1 sibling is in the middle of where most of the points in the data set are"
+  },
+  {
+   "activityId": "13.3",
+   "type": "stretch",
+   "says": "“The median is the number, not the person. Anyone with that many letters could stand there.”",
+   "why": "They separate the value from who holds it.",
+   "shows": "They see the median as a value of the data.",
+   "from": "im",
+   "evidence": "Emphasize to students that the median is a value and not an individual."
+  }
+ ],
+ "predict": {
+  "context": "Students line up by the letters in their names and count off to find a median. Then they sort the siblings data from 13.2, find its median, and judge it as a typical number of siblings.",
+  "question": "When students judge the siblings median against their typical-value mark, what will they find?",
+  "countQuestion": "How many students will find a median of 1, counting all three 0s and all three 1s?",
+  "countUnit": "students will find a median of 1.",
+  "tell": "If few do, they are counting repeated values once or not sorting. Send them back to the line-up: the third moment you’ll rehearse.",
+  "activityIds": [
+   "13.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR3: Clarify, Critique, Correct",
+  "phase": "synthesis",
+  "produceToday": [
+   "median",
+   "measure of center",
+   "half",
+   "or less, or more",
+   "halfway between"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In the count-off, they hold up their card and say their number. On Elena’s rides, they point to each half of the dots and say the median. They can work it out first in any language they share with a partner.",
+    "frame": "The median is ___. Half of the ___ are ___ or less.",
+    "does": "They can point to the middle of a sorted list or a dot plot.",
+    "reaching": "Saying the median with its unit, and that half the values are at or below it.",
+    "stretch": "The median is ___, so half are ___ or less and half are ___ or more."
+   },
+   "developing": {
+    "entry": "They tell a partner the median and what half of the rides took. In the fix, they add “halfway between” to IM’s statement with their supports. They can work it out first in any language they share with a partner.",
+    "frame": "The median is ___, so half of the ___ were ___ or less, and half were ___ or more.",
+    "does": "They can find the median and say it is the middle.",
+    "reaching": "Saying what the median tells us in context, both halves, with units.",
+    "stretch": "The two middle values are ___ and ___, so the median is halfway between them, ___."
+   },
+   "expanding": {
+    "entry": "In the fix, they rewrite IM’s statement with “halfway between.” Then they say what Elena’s median tells us and whether it is a good measure of center. They can work it out first in any language they share with a partner.",
+    "frame": "The median of ___ is ___, which tells us that half of ___, and the other half ___.",
+    "does": "They can find the median and say what half the data do.",
+    "reaching": "Interpreting the median in context and judging it as a measure of center.",
+    "stretch": "Here the median is a better measure of center than the mean, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "13.1",
+   "note": "If short, do the matching and hear one or two dot plots. IM says the second question can move to another time."
+  },
+  {
+   "activityId": "13.2",
+   "note": "Keep the dot plot, the typical-value mark, the mean and the comparison. The extension can go."
+  },
+  {
+   "activityId": "13.3",
+   "note": "Extra count-off rounds can be quick, but do one odd and one even line. Never cut the siblings median, Elena’s median or the synthesis."
+  }
+ ],
+ "neverCut": [
+  "The typical-value mark before the mean",
+  "Mean against the mark: 2.4 is too high",
+  "A count-off with an odd and even line",
+  "Elena’s median and what it tells us"
+ ],
+ "inClass": {
+  "launch": "Sometimes, instead of the mean, we use the middle value in an ordered list as a measure of center. We call it the median.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m7",
+   "m8",
+   "m10"
+  ],
+  "sequence": [
+   "A student who found the siblings median, 1, and judged it against their mark",
+   "A pair who found Elena’s median halfway between 8 and 9",
+   "A pair who said what 8.5 minutes tells us about her rides"
+  ]
+ },
+ "beforeClass": [
+  "An index card for each student, and a sign that says “median” (IM).",
+  "Calculators for the mean in 13.2 (IM).",
+  "Display the siblings dot plot and Elena’s travel-time dot plot, large enough to point to.",
+  "For Clarify, Critique, Correct: IM’s incorrect statement on chart paper, covered.",
+  "After class, save the index cards for the box plot lesson (IM)."
+ ]
+}
