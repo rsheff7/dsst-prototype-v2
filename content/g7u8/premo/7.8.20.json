@@ -1,0 +1,457 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Lesson 20 is the unit’s Let’s Put it to Work lesson, and IM calls the whole lesson optional. It has no warm-up, no cool-down, no student summary and no practice problems. All four activities are printed “Optional” with minutes: 5, 10, 10 and 5. Premo plans it as one 30-minute day, as IM’s minutes add up, with IM’s lesson synthesis at the end.",
+  "Crux is 20.3 (Estimating a Measure of Center for the Population). It is where each student’s random sample becomes an estimate for the population: they choose a measure of center from the sample’s distribution, find it and find its MAD. That is IM’s goal 2 (“use it to make inferences (in writing) about the population”) and the learning target’s “calculating important measures.” 20.4 then uses those numbers for the meaningful-difference decision.",
+  "Why not another activity: 20.4 is where unit.json’s productive term (meaningful difference) is used, but IM gives it no English-learner support and no routine, so it cannot be the crux under the crux-language rule. 20.2’s support is MLR7 Compare and Connect, which can’t run the plan’s synthesis (D1). 20.1 is IM’s review of sampling methods.",
+  "IM’s English-learner support for 20.3 is MLR8 Discussion Supports, at the synthesis: students restate or revoice what they heard with precise language, and the first speaker says whether it was accurate. The run-routine (m8) follows it; the breakdown (m10) is a listener who restates only the answer (“They said mean”) and drops the reason.",
+  "Testable object: the sample summary. Each student’s random sample of 10 from 20.2, with the measure of center they choose for it and its MAD in 20.3. 20.4 tests it: partners put their summaries side by side and decide whether there is a meaningful difference. IM then reveals the two populations are the same.",
+  "No cool-down, so the CLO is built on IM goal 2 (generate a random sample and make inferences in writing about the population), the goal 20.2–20.4 carry and the learning target names. Goal 1 (connect sampling and probability, orally) is 20.2’s synthesis; goal 3 (justify whether a method is random) is 20.1.",
+  "unit.json’s language progression lists Lesson 20 under justify (“whether or not differences between samples are meaningful”) and compare (“populations based on samples”). Terminology: meaningful difference is productive. The CLO function is justify; compare is the second. Precise terms: random sample, measure of center, MAD and meaningful difference (the productive term).",
+  "IM’s own moments: Option 2 (m1) and Option 4 (m2) from IM’s 20.1 answers, the first row as a sample (m4, IM’s Option 2 answer), the mean by habit (m6, IM’s synthesis), Discussion Supports and its slipping (m8, m10), different means from one population (m11) and less than 2 MADs read as “the same” (m12), both from IM’s 20.4 synthesis. Premo’s: 1/100 for any starred value (m3), redrawing to get 2 (m5), a MAD of 0 (m7) and the language moment (m9).",
+  "Math checked by hand. 20.2: 20 of 100 starred, 20/100 = 1/5 = 0.2; 0.2 × 10 = 2. IM’s sample 53, 46, 63, 42, 41, 33, 71, 39, 40, 18 sums to 446, so the mean is 44.6. Distances from 44.6: 8.4, 1.4, 18.4, 2.6, 3.6, 11.6, 26.4, 5.6, 4.6, 26.6; they sum to 109.2, so the MAD is 10.92, as IM says. The signed differences sum to 0 (m7). The sample’s median is 41.5 (41 and 42). 20.4: 4.9 apart; 2 × 10.9 = 21.8, more than 4.9, so no meaningful difference. The partner’s mean would be 39.7 or 49.5; IM doesn’t say which.",
+  "Worth a reviewer’s eye: IM’s 20.3 sample answer says there were “no values far from the center,” but 18 and 71 are each about 26 from the mean, about 2.4 MADs. The mean is still a fair choice (the sample has a value far out on each side). Kept as written; Premo’s moments don’t rest on it.",
+  "IM’s text, kept as written: 20.1’s task begins “You teacher will give you a paper”; 20.2’s narrative has “proportions and and probabilities” and “(MP5)and”; 20.3’s synthesis reads “for students make clear their reasoning.” IM’s 20.3 answer gives the MAD as 10.92; its 20.4 answer rounds it to 10.9.",
+  "The data sets on the blackline master are not in the Teacher Guide pages or the web text. Premo uses only IM’s sample answer (the 10 values, 44.6, 10.92, 4.9, 10.9) and IM’s count of 20 starred values.",
+  "Timing: 20.3 is 10 minutes for partner talk, two calculations and IM’s discussion. Three Reads makes it tighter; the cut keeps each read to one question."
+ ],
+ "crux": "20.3",
+ "cruxWhy": "20.3 is where each student’s random sample becomes an estimate for the population: a measure of center chosen from its distribution, and its MAD. 20.4 compares these. IM’s support for 20.3 is Discussion Supports.",
+ "object": {
+  "name": "the sample summary",
+  "what": "Each student’s random sample of 10 from 20.2, with the measure of center they chose for it and its MAD from 20.3. In 20.4 partners compare their summaries for a meaningful difference."
+ },
+ "goal": "Students take a random sample and use it to estimate the population’s center, with a measure of center that fits the data and its MAD. They justify whether two populations are meaningfully different.",
+ "rigorCheck": "Does every student still draw a random sample and write a sample summary, with a reason for the measure, before comparing?",
+ "watchFor": {
+  "20.1": "“Option 2 is random. The numbers already look mixed up.”",
+  "20.2": "“I only got 1 starred score. I’ll draw again until I get 2.”",
+  "20.3": "“The mean. We always use the mean.”",
+  "20.4": "“Our means are different, so the populations are different.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "20.1",
+   "kind": "student-thinking",
+   "see": "On Option 2, a student writes: “Random. The numbers already look mixed up.”",
+   "means": "They judge randomness by how the data looks. IM’s test is the method: does every value have an equal chance?",
+   "say": "Could a value in the last row ever be picked?",
+   "dont": "Tell them it’s wrong and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "This would not produce a random sample since all of the values do not have an equal chance of being selected."
+  },
+  {
+   "id": "m2",
+   "activityId": "20.1",
+   "kind": "student-thinking",
+   "see": "On Option 4, a student writes: “Random, because your eyes are closed.”",
+   "means": "The first value is a fair pick. But the path decides the other 19, so many sets of values can never come up.",
+   "say": "Could all four corners end up in one sample?",
+   "dont": "Explain the path for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "This would not produce a random sample since the path limits the values you can get in your sample."
+  },
+  {
+   "id": "m3",
+   "activityId": "20.2",
+   "kind": "student-thinking",
+   "see": "On the first question, a student writes: “1/100. There are 100 values.”",
+   "means": "That is the chance of one particular value. Any of the starred values counts, and 20 of the 100 have a star.",
+   "say": "How many values have a star? Does any of them count?",
+   "dont": "Write 20 over 100 for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m4",
+   "activityId": "20.2",
+   "kind": "student-thinking",
+   "see": "Asked to select a random sample of size 10, a student copies the first row of their data set.",
+   "means": "It is quick, but it is Option 2 again. Values outside the first row have no chance of being chosen.",
+   "say": "Is that one of the options we ruled out? Why?",
+   "dont": "Pick the values for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "This would not produce a random sample since all of the values do not have an equal chance of being selected.",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the options from the first activity",
+    "Let the student choose a random method",
+    "Didn’t pick the values for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "20.2",
+   "kind": "student-thinking",
+   "see": "A student says: “I only got 1 starred score. I’ll draw again until I get 2.”",
+   "means": "They think a random sample must match the expected 2. Samples vary; redrawing until it matches makes the sample not random.",
+   "say": "Is 1 out of 10 possible in a random sample?",
+   "dont": "Let them redraw to get 2.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked whether the result could happen in a random sample",
+    "Kept the first sample, the one chance gave",
+    "Didn’t let them redraw to match"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "20.3",
+   "kind": "student-thinking",
+   "see": "Asked which measure of center makes the most sense, a student says: “The mean. We always use the mean.”",
+   "means": "The choice comes from habit, not the sample. IM asks them to decide from the distribution: values far from the center pull the mean.",
+   "say": "Are any of your 10 values far from the rest?",
+   "dont": "Tell them which measure to use.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "A median should be used if there are a few values far from the center that overly influence the mean in that direction.",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student to look at their 10 values",
+    "Let the student give a reason from the data",
+    "Didn’t choose the measure for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "20.3",
+   "kind": "student-thinking",
+   "see": "A student finds each value minus the mean, adds them up and writes: “MAD: 0.”",
+   "means": "They kept the signs, so the differences above and below the mean cancel. The MAD averages distances, and a distance is never negative.",
+   "say": "Can a distance be negative? How far is 18 from the mean?",
+   "dont": "Redo the MAD for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m8",
+   "activityId": "20.3",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Pairs have chosen a measure of center and found it and the MAD. The whole-class discussion is next.",
+   "means": "Discussion Supports (MLR 8) has a listener restate what they heard with precise words. The first speaker says if it was right.",
+   "say": "Which measure of center did you choose? Listener, say it back.",
+   "runSheet": [
+    {
+     "step": "A student answers IM’s question: “Which measure of center did your group choose? Explain your reasoning.”"
+    },
+    {
+     "step": "Another student restates it with precise words: mean or median, far from the center, MAD (IM). Let them try it on a partner first."
+    },
+    {
+     "step": "Ask the first speaker whether the restatement got their thinking right (IM)."
+    },
+    {
+     "step": "Point to the words that made it clearer, then take a second pair (IM)."
+    }
+   ],
+   "dont": "Restate it yourself and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "For each response that is shared, ask students to restate and/or revoice what they heard using precise mathematical language.",
+   "rehearse": true,
+   "criteria": [
+    "Had a student, not you, restate the reasoning",
+    "Asked the first speaker if it was accurate",
+    "Named the words that made it clearer"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "20.3",
+   "kind": "language",
+   "see": "Asked why their pair chose the mean, a student points at their 10 values and says: “No far. Mean.”",
+   "means": "They have the reason: no values far from the center. They need the words to say it and the estimate it gives.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to the values. Are any far from the rest?",
+     "move": "They point, shake their head, then try the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They circle any value far from the others, then tick mean or median."
+    },
+    "developing": {
+     "say": "No far from what? Say it with the frame.",
+     "move": "With the supports for their level, they say the measure, the estimate and the reason. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark the mean on a line with their values and show the gaps."
+    },
+    "expanding": {
+     "say": "Why that measure? And what is the MAD for?",
+     "move": "They justify the choice from the distribution, then say what the MAD tells about the values. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They sketch their values on a line and shade one MAD each side of the mean."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level for the reason behind the choice",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "20.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "In the discussion, a listener restates: “They said mean.” Nothing about why. The first speaker nods.",
+   "means": "Restating has slipped into repeating the answer. The reason from the distribution, the part worth hearing twice, is gone.",
+   "say": "Say back their reason too. Why that measure?",
+   "dont": "Fill in the reason yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask the original speaker whether their peer was accurately able to restate their thinking.",
+   "rehearse": true,
+   "criteria": [
+    "Asked the listener for the reason, not only the answer",
+    "Checked with the first speaker before moving on",
+    "Didn’t supply the reason yourself"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "20.4",
+   "kind": "student-thinking",
+   "see": "A pair writes: “Our means are different, so the populations are different.”",
+   "means": "Two random samples almost never have the same mean. The general rule asks how far apart the means are, against 2 MADs.",
+   "say": "How far apart are the means? Compared to 2 MADs?",
+   "dont": "Do the subtraction for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Two random samples from the population will usually not contain the same values, so different means are probably expected."
+  },
+  {
+   "id": "m12",
+   "activityId": "20.4",
+   "kind": "student-thinking",
+   "see": "After you reveal the two populations are the same, a student says: “See, less than 2 MADs apart means the same.”",
+   "means": "The general rule can show a meaningful difference. Less than 2 MADs only means the samples give no evidence of one.",
+   "say": "Does no evidence of a difference mean they are the same?",
+   "dont": "Agree because it matched this time.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If the means are less than 2 MADs apart, there is still a chance that there is a difference in the populations, but there is not enough evidence in the samples to be convinced that there is a difference."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "20.1",
+   "type": "error",
+   "says": "“Option 2 is random. The numbers already look mixed up.”",
+   "why": "They judge the data, not the method.",
+   "shows": "They know a sample should be mixed. Testing the method is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "20.1",
+   "type": "build",
+   "says": "“Option 3 is random: each value has an equal chance of being selected.”",
+   "why": "They test each method by asking whether every value has an equal chance.",
+   "shows": "They can justify whether a method gives a random sample.",
+   "from": "im",
+   "evidence": "This would produce a random sample since all the papers are the same size and each value has an equal chance of being selected."
+  },
+  {
+   "activityId": "20.1",
+   "type": "stretch",
+   "says": "“With Option 4, the four corners could not all be in the same sample.”",
+   "why": "They find a set of values the method can never give.",
+   "shows": "They can show a method is not random with one case.",
+   "from": "im",
+   "evidence": "For example, the four corners could not all be in the same sample of 20."
+  },
+  {
+   "activityId": "20.2",
+   "type": "error",
+   "says": "“1/100. There are 100 values.”",
+   "why": "They find the chance of one value, not of any starred value.",
+   "shows": "They know each value is equally likely. Counting the starred ones is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "20.2",
+   "type": "build",
+   "says": "“From a random sample of 10, I expect around 2 from Springfield Middle School.”",
+   "why": "They use the proportion 0.2 to predict the sample.",
+   "shows": "They connect probability and what a random sample should hold.",
+   "from": "im",
+   "evidence": "From a random sample of 10, I expect there to be around 2 from Springfield Middle School."
+  },
+  {
+   "activityId": "20.2",
+   "type": "almost",
+   "says": "“I only got 1. I’ll draw again until I get 2.”",
+   "why": "They expect the sample to match the expected count exactly.",
+   "shows": "They compare the sample with the expected number. Seeing samples vary is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "20.2",
+   "type": "stretch",
+   "says": "“Put 10 blocks in a bag with 2 red, draw, replace, and repeat.”",
+   "why": "They design a simulation for at least 2 starred scores in 10.",
+   "shows": "They connect sampling to the simulations from earlier in the unit.",
+   "from": "im",
+   "evidence": "we could put 10 blocks in a bag with 2 colored red to represent Springfield Middle School."
+  },
+  {
+   "activityId": "20.3",
+   "type": "almost",
+   "says": "“The mean. We always use the mean.”",
+   "why": "The mean may fit, but the choice is habit, not the distribution.",
+   "shows": "They can find a measure of center. Choosing it from the data is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "20.3",
+   "type": "build",
+   "says": "“We chose to use mean since there were no values far from the center of the data.”",
+   "why": "They choose the measure of center from the sample’s distribution.",
+   "shows": "They can justify the measure of center they use.",
+   "from": "im",
+   "evidence": "We chose to use mean since there were no values far from the center of the data."
+  },
+  {
+   "activityId": "20.3",
+   "type": "error",
+   "says": "“MAD: 0.”",
+   "why": "They add signed differences, which cancel, instead of distances.",
+   "shows": "They know the MAD starts from the mean. Using distances is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "20.3",
+   "type": "language",
+   "says": "“No far. Mean.”",
+   "why": "The reason is ahead of the words for it.",
+   "shows": "They looked at the distribution. Saying the reason in full is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "20.4",
+   "type": "error",
+   "says": "“Our means are different, so the populations are different.”",
+   "why": "They treat any difference in sample means as a difference in populations.",
+   "shows": "They compare the means. Weighing the gap against the MADs is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "20.4",
+   "type": "build",
+   "says": "“The difference in means is 4.9, but the larger of the two MADs is 10.9.”",
+   "why": "They use the general rule: the means are less than 2 MADs apart.",
+   "shows": "They can justify whether there is a meaningful difference.",
+   "from": "im",
+   "evidence": "The difference in means is 4.9, but the larger of the two MADs is 10.9, so they are less than 2 MADs apart."
+  },
+  {
+   "activityId": "20.4",
+   "type": "almost",
+   "says": "“Less than 2 MADs apart, so the populations are the same.”",
+   "why": "They read “no evidence of a difference” as “no difference.”",
+   "shows": "They apply the rule. What it can’t tell them is next.",
+   "from": "im",
+   "evidence": "On its own, the general rule cannot determine if two populations are identical from only a sample."
+  }
+ ],
+ "predict": {
+  "context": "Each student has a random sample of 10 from their data set. With a partner, they choose a measure of center, then find it and its MAD.",
+  "question": "What will students’ sample summaries say, and what will the choice of measure rest on?",
+  "countQuestion": "How many students will choose the mean without looking at their 10 values?",
+  "countUnit": "students will choose by habit.",
+  "tell": "If many do, the sample summary has no reason behind its measure. That is the first crux moment you’ll rehearse.",
+  "activityIds": [
+   "20.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "random sample",
+   "measure of center",
+   "MAD",
+   "meaningful difference",
+   "mean",
+   "median",
+   "population",
+   "because",
+   "since",
+   "so"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "They point to their 10 values and any far from the rest, then say the choice with the frame. They can work it out first in any language they share with a partner.",
+    "frame": "We chose the ___ because ___.",
+    "does": "They can find the mean of their sample.",
+    "reaching": "Saying the measure they chose and one reason from the data.",
+    "stretch": "We chose the ___ because there ___ values far from the center."
+   },
+   "developing": {
+    "entry": "They write the estimate with the frame, using their supports, then restate a partner’s reason before the discussion. They can work it out first in any language they share with a partner.",
+    "frame": "Based on my random sample, I estimate that the ___ of the population is ___ because ___.",
+    "does": "They can find the mean and the MAD of their sample.",
+    "reaching": "Justifying the measure of center from the distribution.",
+    "stretch": "The MAD is ___, so a typical value is about ___ from the ___."
+   },
+   "expanding": {
+    "entry": "They justify the measure from the distribution, give the estimate and the MAD, and restate a classmate with precise words. They can work it out first in any language they share with a partner.",
+    "frame": "We chose the ___ as our measure of center because the distribution ___, so ___.",
+    "does": "They can justify the measure of center they chose.",
+    "reaching": "Saying why the MAD matters for comparing populations.",
+    "stretch": "There ___ a meaningful difference because the means are ___ apart and twice the larger MAD is ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "20.1",
+   "note": "Optional in IM, like the whole lesson. If short, discuss Options 2 and 4 only. Keep IM’s question: are all values equally likely?"
+  },
+  {
+   "activityId": "20.2",
+   "note": "If short, take the first three questions quickly. Never cut each student selecting their own random sample of 10."
+  },
+  {
+   "activityId": "20.3",
+   "note": "Three Reads is tight in 10 minutes: one question per read. Never cut the reason for the measure of center or the restating."
+  },
+  {
+   "activityId": "20.4",
+   "note": "If short, have pairs say only yes or no with the 2 MADs. Never cut IM’s reveal that the populations are the same."
+  }
+ ],
+ "neverCut": [
+  "Every student selects their own random sample",
+  "A reason for the measure of center",
+  "The MAD that goes with it",
+  "Restating a classmate’s reasoning with precise words",
+  "IM’s reveal that the populations are the same"
+ ],
+ "inClass": {
+  "launch": "Decide which measure of center makes the most sense to use based on the distribution of your sample.",
+  "launchFrom": "im",
+  "momentIds": [
+   "m6",
+   "m9",
+   "m10"
+  ],
+  "sequence": [
+   "A pair that chose the mean because no values are far from the center",
+   "A pair that chose the median, or argued for it, because of a far value",
+   "A student who says why the MAD matters for comparing populations"
+  ]
+ },
+ "beforeClass": [
+  "Copies of the Collecting a Sample blackline master: one data set and one spinner for each student (IM).",
+  "Paper clips and sharpened pencils for the spinners, plus 10-sided polyhedra or cubes and paper bags if you have them (IM).",
+  "The supports for each level, ready to post for 20.3."
+ ]
+}

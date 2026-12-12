@@ -1,0 +1,240 @@
+{
+  "code": "7.8.19",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Apply reasoning about center and spread to determine whether two populations are likely to be meaningfully different, and explain (orally and in writing) the reasoning.",
+    "Coordinate (orally) visual displays of data with descriptions of shape, measures of center, and measures of spread.",
+    "Determine what information is needed to solve problems about using samples to compare populations. Ask questions to elicit that information."
+  ],
+  "clo": {
+    "content": "Students will decide whether two populations are meaningfully different, using samples from each.",
+    "language": "Students will justify, out loud and in writing, whether a difference between samples is meaningful, using center and spread."
+  },
+  "frames": [
+    "There ___ a meaningful difference because the ___ are ___ than two ___ apart.",
+    "The distributions ___ symmetric, so I compare the ___ and the ___."
+  ],
+  "lessonSynthesis": [
+    "Ask students what information is important to collect when attempting to compare large groups and why each of these pieces of information is useful. Ask students if they can think of other situations in which it might be helpful to compare two large groups by generating a sample and collecting information."
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. Median = 48. IQR = 6",
+        "2. Answers vary. Correct responses show a box plot with an IQR of 6 and median greater than or equal to 60 (or less than or equal to 36)."
+      ],
+      "strongSentence": "There is a meaningful difference because the medians are more than two IQRs apart: the shown box plot has median 48 and IQR 6, and mine has median 62 and IQR 6.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": true,
+        "words": 32,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "19.1": {
+      "stamp": "A box plot shows the median and the IQR. A dot plot shows every value, so the mean, the MAD and the shape.",
+      "exemplar": {
+        "imResponse": [
+          "1. Dot plot",
+          "2. Box plot",
+          "3. Dot plot",
+          "4. Box plot",
+          "5. Dot plot or histogram"
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "There ___ a meaningful difference because the ___ are ___ than two ___ apart.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Dot plot for the mean and the MAD: every value shows (IM).",
+        "Box plot for the median and the IQR: both are drawn on it (IM).",
+        "Dot plot or histogram for the symmetry (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Choosing a box plot for the mean, because it shows a center.",
+          "bpq": "What does the line inside the box show?"
+        }
+      ],
+      "reads": {
+        "r1": "Three kinds of display: dot plots, histograms and box plots.",
+        "r2": "Five features: the mean, the median, the MAD, the IQR and the symmetry.",
+        "r3": "Pick the display that makes each feature easiest to find."
+      },
+      "monitor": {
+        "directionsCfs": "For each feature, pick the display that makes it easiest to find: dot plot, histogram or box plot.",
+        "grouping": "On their own, then a class poll on each feature (IM).",
+        "strategies": "Who picks a box plot for the mean or the MAD. Who says a box plot shows the median and IQR. Who names two displays for symmetry."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which display did you choose for the median? Why?",
+          "Why can’t a box plot show the mean?"
+        ],
+        "stamps": [
+          "A box plot is drawn from the median and the quartiles, so it shows the median and IQR.",
+          "A dot plot shows every value, so it shows the mean, the MAD and the shape."
+        ]
+      },
+      "responses": [
+        "Ask: “What does the line inside the box show?” If they stall: “Can you see each value on a box plot?” Let the student find the dot plot."
+      ]
+    },
+    "19.2": {
+      "stamp": "To compare two populations, first ask about the shape. Not symmetric: compare medians with 2 IQRs. Symmetric: compare means with 2 MADs.",
+      "exemplar": {
+        "imResponse": [
+          "1. There is a meaningful difference. Since the data is not symmetric, it makes sense to use the median and IQR to compare the data. The medians are more than 2 IQRs apart (\\(112.5 - 65 > 2 \\boldcdot 22.5\\)), so there is a meaningful difference between the flavors.",
+          "2. No. The mean for teacher A is 83 and MAD is 5.4. The mean for teacher B is 79 and the MAD is 7. So, the difference in means is less than 2 MADs apart (\\(83 - 79 < 2 \\boldcdot 7\\))."
+        ],
+        "strongSentence": "There is a meaningful difference because the medians are more than two IQRs apart: 112.5 − 65 is 47.5, more than 2 × 22.5. The distributions are not symmetric.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 29,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Ask whether the distributions are symmetric, then for the medians and IQRs (IM).",
+        "Compare the medians with 2 IQRs: 112.5 − 65 is more than 2 × 22.5 (IM).",
+        "Ask for the scores, find each mean and MAD, then compare with 2 MADs (IM).",
+        "Name other ways the facts could come: a box plot or a dot plot (IM).",
+        "Say what would change if the data were symmetric (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Asking for everything: “What’s on your card?”",
+          "bpq": "What do you need to know first? Why?"
+        },
+        {
+          "error": "Reading the data card aloud, or showing it.",
+          "bpq": "Pause. Data card, ask: “What specific information do you need?”"
+        },
+        {
+          "error": "Using the means and MADs for the gum, though the data is not symmetric.",
+          "bpq": "What did the card say about the shape? Does it matter?"
+        },
+        {
+          "error": "Asking for Teacher A’s mean, and the data partner working it out.",
+          "bpq": "Is the mean on your card? What is on it?"
+        },
+        {
+          "error": "Comparing the means only: 83 is more than 79.",
+          "bpq": "How spread out are the scores? Is 4 a lot?"
+        },
+        {
+          "error": "Giving a bare answer: “Cinnamon more. Different.”",
+          "bpq": "More by how much? Say it with the frame."
+        }
+      ],
+      "reads": {
+        "r1": "Partners get different cards: one has a problem, one has data. Nobody shows or reads their card.",
+        "r2": "The problem card asks for specific information and explains why. The data card asks “Why do you need that information?” and never calculates (IM).",
+        "r3": "Both read both cards, solve the problem independently and discuss. Then the teacher reviews, and partners switch roles (IM)."
+      },
+      "monitor": {
+        "directionsCfs": "Problem card: ask for one fact at a time and say why. Data card: ask “Why do you need that information?” Then decide: is there a meaningful difference?",
+        "grouping": "Pairs: one problem card, one data card. Review work after the first problem, then switch roles (IM).",
+        "strategies": "Who asks about symmetry first. Who asks for everything. Which measure each pair uses for the gum. Who finds the means and MADs from the scores."
+      },
+      "synthesis": {
+        "prompts": [
+          "What was the most important question you asked for the first problem? For the second problem?",
+          "If the distributions for the first problem had been symmetric, would the answer have been the same?"
+        ],
+        "stamps": [
+          "The gum data is not symmetric, so the medians decide: they are more than 2 IQRs apart, a meaningful difference.",
+          "Knowing the correct questions to ask when trying to compare groups is important to correctly interpret the results (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “What do you need to know first? Why?” Let the student read the problem card again and ask for one fact.",
+        "Say: “Pause. Data card, ask: ‘What specific information do you need?’” Stay until the problem-card partner asks.",
+        "Ask: “What did the card say about the shape? Does it matter?” If they stall: “When data isn’t symmetric, which center did Lesson 18 use?” Let the pair choose again.",
+        "Ask the data partner: “Is the mean on your card? What is on it?” Let the problem-card partner ask for the scores and find the mean.",
+        "Ask: “How spread out are the scores? Is 4 a lot?” Let the student find the MADs and compare with 2 MADs.",
+        "Ask: “More by how much? Say it with the frame.” If they stall: “How many IQRs apart are the two medians?” Let the student say the comparison."
+      ]
+    },
+    "19.3": {
+      "stamp": "One sample can be compared with a known value. Pick the measure from the shape, then go 2 IQRs or 2 MADs away.",
+      "exemplar": {
+        "imResponse": [
+          "1. A median salary greater than \\$97,500 (or less than \\$17,500). Since the salaries for Acme Corp have a large value far from the other values, the measure of center chosen should be the median. The median salary for Acme Corp is \\$57,500 and the IQR is \\$20,000, so the median salary for Summit Systems must be greater than 2 IQRs above or less than 2 IQRs below Acme's median (\\(57,\\!500 + 2 \\boldcdot 20,\\!000 = 97,\\!500\\) or \\(57,\\!500 - 2 \\boldcdot 20,\\!000 = 17,\\!500\\)).",
+          "2. Yes. The mean for the sample for the current machine is 6.57 faulty products per day and the MAD is 0.61 faulty products per day. The difference in means is 2.57 faulty products per day (since \\(6.57 - 4 = 2.57\\)) which is greater than twice the MAD, so there is a meaningful difference in the mean number of faulty products per day."
+        ],
+        "strongSentence": "The distributions are not symmetric, so I compare the median and the IQR: Summit Systems needs a median above $97,500 or below $17,500.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 23,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Use the median and IQR for the salaries: one value is much greater than the others (IM).",
+        "Go 2 IQRs above and below Acme’s median: $97,500 or $17,500 (IM).",
+        "For the factory, compare the difference in means, 2.57, with twice the MAD (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Using the mean salary, $70,000, though one salary is far from the rest.",
+          "bpq": "Which salary is far from the others? What does it do?"
+        },
+        {
+          "error": "Stopping at a median above $57,500, without 2 IQRs.",
+          "bpq": "How far above Acme’s median is far enough?"
+        },
+        {
+          "error": "Comparing 6.57 with 4 without the MAD.",
+          "bpq": "How big is the difference, next to the MAD?"
+        }
+      ],
+      "reads": {
+        "r1": "A graduate compares two companies’ salaries; a factory manager compares old and new equipment.",
+        "r2": "Six Acme salaries, one of them $140,000; seven daily counts of faulty products; a guarantee of 4 or fewer.",
+        "r3": "Find the salary Summit Systems needs, and decide whether the equipment differs meaningfully."
+      },
+      "monitor": {
+        "directionsCfs": "Find the typical salary Summit Systems needs to be meaningfully different. Decide whether the new equipment is meaningfully different. Explain with center and spread.",
+        "grouping": "Pairs: 10 minutes of partner work time, then the whole class (IM).",
+        "strategies": "Who uses the mean salary. Who uses the median and IQR. Who compares the factory difference with the MAD."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you determine what to use as a typical value for the first problem?",
+          "If the new equipment produces only 3 flaws per day does that change the answer for the second problem?"
+        ],
+        "stamps": [
+          "Since there was one value much greater than the others, the distribution would not be symmetric, so median is a more appropriate measure of center (IM).",
+          "There is an even greater difference between the current and new equipment, so it is even more meaningful (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Which salary is far from the others? What does it do?” Let the student see $140,000 pulls the mean up.",
+        "Ask: “How far above Acme’s median is far enough?” Let the student add 2 IQRs to $57,500.",
+        "Ask: “How big is the difference, next to the MAD?” Let the student compare 2.57 with twice the MAD."
+      ]
+    }
+  }
+}

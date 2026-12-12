@@ -1,0 +1,308 @@
+{
+ "code": "7.8.19",
+ "title": "Comparing Populations With Friends",
+ "section": "Using Samples",
+ "goals": [
+  {
+   "text": "Apply reasoning about center and spread to determine whether two populations are likely to be meaningfully different, and explain (orally and in writing) the reasoning.",
+   "modes": [
+    "orally",
+    "in writing"
+   ]
+  },
+  {
+   "text": "Coordinate (orally) visual displays of data with descriptions of shape, measures of center, and measures of spread.",
+   "modes": [
+    "orally"
+   ]
+  },
+  {
+   "text": "Determine what information is needed to solve problems about using samples to compare populations. Ask questions to elicit that information.",
+   "modes": []
+  }
+ ],
+ "targets": [
+  "I can decide what information I need to know to be able to compare two populations based on a sample from each."
+ ],
+ "narrative": [
+  "Students continue to practice comparing populations by using samples from each population. Outside of the classroom, people who wish to compare groups will not usually have all of the useful statistics presented to them in a nice package, so they will need to determine what information to gather and then work through the comparison process. In this lesson, students are paired so that one student is presented with a situation and question while the other student has information to help solve the question. They must work together to answer the question by asking their own questions and explaining how each piece of information will be useful. An optional activity is also included in which students are asked to compare data from a sample of one population to statistics from a sample of a second population."
+ ],
+ "materials": [
+  "Pre-printed slips, cut from copies of the blackline master"
+ ],
+ "preparation": [
+  "One copy of the blackline master from Comparing Populations cut into cards for every 2 students."
+ ],
+ "standards": {
+  "buildingOn": [
+   "6.SP.B.4"
+  ],
+  "addressing": [
+   "7.SP.B.4"
+  ],
+  "buildingTowards": []
+ },
+ "activities": [
+  {
+   "id": "19.1",
+   "slot": "warm-up",
+   "title": "Features of Graphic Representations",
+   "minutes": 5,
+   "purpose": null,
+   "purposeEvidence": null,
+   "routines": [],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [
+     "6.SP.B.4"
+    ],
+    "addressing": [],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this warm-up, students review the useful information that can be gained from different graphical representations of data in preparation for comparing groups based on samples from each."
+   ],
+   "launch": [
+    "For classes that may need help remembering the different representations, consider displaying an example of each type of graphical representation mentioned."
+   ],
+   "task": [
+    "Dot plots, histograms, and box plots are different ways to represent a data set graphically.",
+    "Which of those displays would be the easiest to use to find each feature of the data?",
+    "the mean",
+    "the median",
+    "the mean absolute deviation",
+    "the interquartile range",
+    "the symmetry"
+   ],
+   "response": [
+    "1. Dot plot",
+    "2. Box plot",
+    "3. Dot plot",
+    "4. Box plot",
+    "5. Dot plot or histogram"
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Poll the class for their answers to each of the problems. Select at least one student to share their reasoning for each question."
+   ],
+   "extension": null,
+   "ell": [],
+   "access": []
+  },
+  {
+   "id": "19.2",
+   "slot": "activity",
+   "title": "Info Gap: Comparing Populations",
+   "minutes": 30,
+   "purpose": "practice-language",
+   "purposeEvidence": "The info gap structure requires students to make sense of problems by determining what information is necessary, and then to ask for information they need to solve it.",
+   "routines": [
+    "MLR4: Information Gap Cards"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.SP.B.4"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this info gap activity, students work together to compare two populations from information about samples from each of the populations. Students must pay attention to the information they need in order to solve the problem and the types of question they could ask to get to the answer.",
+    "The info gap structure requires students to make sense of problems by determining what information is necessary, and then to ask for information they need to solve it. This may take several rounds of discussion if their first requests do not yield the information they need (MP1). It also allows them to refine the language they use and ask increasingly more precise questions until they get the information they need (MP6).",
+    "Here is the text of the cards for reference and planning:",
+    "[image: Info gap cards. ] [image: Expand image]"
+   ],
+   "launch": [
+    "Arrange students in groups of 2. In each group, distribute a problem card to one student and a data card to the other student. After you review their work on the first problem, give them the cards for a second problem and instruct them to switch roles.",
+    "Tell students they will continue to work with comparing measures of center for populations. Explain the Info Gap structure and consider demonstrating the protocol if students are unfamiliar with it. There are step-by-step instructions in the student task statement."
+   ],
+   "task": [
+    "Your teacher will give you either a problem card or a data card. Do not show or read your card to your partner.",
+    "If your teacher gives you the problem card:",
+    "Silently read your card and think about what information you need to be able to answer the question.",
+    "Ask your partner for the specific information that you need.",
+    "Explain how you are using the information to solve the problem.",
+    "Continue to ask questions until you have enough information to solve the problem.",
+    "Share the problem card and solve the problem independently.",
+    "Read the data card and discuss your reasoning.",
+    "If your teacher gives you the data card:",
+    "Silently read your card.",
+    "Ask your partner “What specific information do you need?” and wait for them to ask for information.",
+    "If your partner asks for information that is not on the card, do not do the calculations for them. Tell them you don’t have that information.",
+    "Before sharing the information, ask “Why do you need that information?” Listen to your partner’s reasoning and ask clarifying questions.",
+    "Read the problem card and solve the problem independently.",
+    "Share the data card and discuss your reasoning.",
+    "Pause here so your teacher can review your work. Ask your teacher for a new set of cards and repeat the activity, trading roles with your partner."
+   ],
+   "response": [
+    "1. There is a meaningful difference. Since the data is not symmetric, it makes sense to use the median and IQR to compare the data. The medians are more than 2 IQRs apart (\\(112.5 - 65 > 2 \\boldcdot 22.5\\)), so there is a meaningful difference between the flavors.",
+    "2. No. The mean for teacher A is 83 and MAD is 5.4. The mean for teacher B is 79 and the MAD is 7. So, the difference in means is less than 2 MADs apart (\\(83 - 79 < 2 \\boldcdot 7\\))."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "The purpose of the discussion is to help students understand the types of questions they need to answer in order to compare groups.",
+    "Select several groups to share their answers and reasoning for each of the problems. In particular help students understand why the information “The distributions are not symmetric” was important for solving the first problem.",
+    "Consider asking these discussion questions:",
+    "“What was the most important question you asked for the first problem? For the second problem?”",
+    "“What are some other ways the information could have been given to solve the problems?” (Instead of the characteristics for the first question, a box plot could have been presented. The second question could have had a dot plot or characteristics like the first problem.)",
+    "“If the distributions for the first problem had been symmetric, would the answer have been the same?” (Yes. The difference in means is 34.25 which is only 1.6 MADs apart, so there would not have been enough information to say that the two population means are meaningfully different.)"
+   ],
+   "extension": {
+    "task": [
+     "Is there a meaningful difference between top sports performance in two different decades? Choose a variable from your favorite sport (for example, home runs in baseball, kills in volleyball, aces in tennis, saves in soccer, etc.) and compare the leaders for each year of two different decades. Is the performance in one decade meaningfully different from the other?"
+    ],
+    "response": [
+     "Answers vary."
+    ]
+   },
+   "ell": [
+    {
+     "routine": "MLR4: Information Gap",
+     "phase": "launch",
+     "domains": [
+      "conversing"
+     ],
+     "principles": [
+      "cultivate-conversation"
+     ],
+     "text": "Conversing: This activity uses MLR4 Information Gap to give students a purpose for discussing information necessary to use data from samples to compare two populations. Display questions or question starters for students who need a starting point such as: “Can you tell me . . . (specific piece of information)”, and “Why do you need to know . . . (that piece of information)?\"",
+     "principleLine": "Design Principle(s): Cultivate Conversation"
+    }
+   ],
+   "access": [
+    {
+     "area": "Engagement",
+     "title": "Develop Effort and Persistence",
+     "text": "Engagement: Develop Effort and Persistence. Display or provide students with a physical copy of the written directions. Check for understanding by inviting students to rephrase directions in their own words. Keep the display of directions visible throughout the activity.",
+     "supports": [
+      "Memory",
+      "Organization"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "19.3",
+   "slot": "optional",
+   "title": "Comparing to Known Characteristics",
+   "minutes": 15,
+   "purpose": "mastery",
+   "purposeEvidence": "In this optional activity, students compare two populations using samples again, but this time only one sample is given.",
+   "routines": [
+    "MLR8: Discussion Supports"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.SP.B.4"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this optional activity, students compare two populations using samples again, but this time only one sample is given. For the other sample, the characteristics have either been computed already or are the focus of the question. This type of analysis is useful when comparing two similar populations as in this activity or when comparing a group against a standard."
+   ],
+   "launch": [
+    "Keep students in groups of 2.",
+    "Tell students that sometimes it is useful to compare one group to a standard or another group where the important characteristics have already been computed. In these problems, a random sample from one group is given and characteristics of the second group is either given or sought.",
+    "Allow students 10 minutes partner work time followed by a whole-class discussion."
+   ],
+   "task": [
+    "A college graduate is considering two different companies to apply to for a job. Acme Corp lists this sample of salaries on their website:",
+    "\\$45,000",
+    "\\$55,000",
+    "\\$140,000",
+    "\\$70,000",
+    "\\$60,000",
+    "\\$50,000",
+    "What typical salary would Summit Systems need to have to be meaningfully different from Acme Corp? Explain your reasoning.",
+    "A factory manager is wondering whether they should upgrade their equipment. The manager keeps track of how many faulty products are created each day for a week. 6",
+    "7",
+    "8",
+    "6",
+    "7",
+    "5",
+    "7",
+    "The new equipment guarantees an average of 4 or fewer faulty products per day. Is there a meaningful difference between the new and old equipment? Explain your reasoning."
+   ],
+   "response": [
+    "1. A median salary greater than \\$97,500 (or less than \\$17,500). Since the salaries for Acme Corp have a large value far from the other values, the measure of center chosen should be the median. The median salary for Acme Corp is \\$57,500 and the IQR is \\$20,000, so the median salary for Summit Systems must be greater than 2 IQRs above or less than 2 IQRs below Acme's median (\\(57,\\!500 + 2 \\boldcdot 20,\\!000 = 97,\\!500\\) or \\(57,\\!500 - 2 \\boldcdot 20,\\!000 = 17,\\!500\\)).",
+    "2. Yes. The mean for the sample for the current machine is 6.57 faulty products per day and the MAD is 0.61 faulty products per day. The difference in means is 2.57 faulty products per day (since \\(6.57 - 4 = 2.57\\)) which is greater than twice the MAD, so there is a meaningful difference in the mean number of faulty products per day."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "The purpose of the discussion is to help students understand how to compare groups when one set of characteristics are known and the other group is represented by sample data.",
+    "Select some groups to share their answers and reasoning for the two problems.",
+    "Consider asking these discussion questions:",
+    "“How did you determine what to use as a typical value for the first problem?” (Since there was one value much greater than the others, the distribution would not be symmetric, so median is a more appropriate measure of center.)",
+    "“How did you determine what measure of center to use for the second problem?” (Since the data were all close, either value could be used, but the new equipment reported the “average” or mean, so man should be used for the sample as well.)",
+    "“The manufacturer for the new equipment guarantees 4 flaws or fewer per day with the new equipment. If the new equipment produces only 3 flaws per day does that change the answer for the second problem?” (No. There is an even greater difference between the current and new equipment, so it is even more meaningful.)",
+    "“What other factors would the college graduate want to consider other than the meaningful difference in median salary between the two companies?” (In addition to the other factors for a job such a benefits, relationship with coworkers, type of work being done at each company, etc., the graduate should consider the salary for the type of job he will get at the company. For example, if his degree is in computer science, he may be looking at a job with computers rather than sales or some other department within the company, so he might be able to get a better comparison of salaries that way.)",
+    "“What other factors would the factory manager want to consider other than the meaningful difference in flaws for the equipment?” (The cost of the frequent flaws as well as the cost of the new equipment will probably factor into her decision to buy new equipment. The age of the current equipment and maintenance for older equipment compared to new equipment may also be important.)"
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR8: Discussion Supports",
+     "phase": "synthesis",
+     "domains": [
+      "speaking"
+     ],
+     "principles": [
+      "support-sense-making"
+     ],
+     "text": "Speaking: MLR8 Discussion Supports. Use this routine to support whole-class discussion. For each response or observation that is shared, ask students to restate and/or revoice what they heard using precise mathematical language. Consider providing students time to restate what they hear to a partner, before selecting one or two students to share with the class. Ask the original speaker whether their peer was accurately able to restate their thinking. Call students’ attention to any words or phrases that helped clarify the original statement. This will provide more students with an opportunity to produce language as they interpret the reasoning of others.",
+     "principleLine": "Design Principle(s): Support sense-making"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Internalize Comprehension",
+     "text": "Representation: Internalize Comprehension. Use color and annotations to illustrate connections between representations. As students share their diagrams and reasoning, use color and annotations to scribe their thinking on a display of each problem so that it is visible for all students.",
+     "supports": [
+      "Visual-spatial processing",
+      "Conceptual processing"
+     ]
+    }
+   ]
+  }
+ ],
+ "lessonSynthesis": [
+  "Ask students what information is important to collect when attempting to compare large groups and why each of these pieces of information is useful. Ask students if they can think of other situations in which it might be helpful to compare two large groups by generating a sample and collecting information."
+ ],
+ "coolDown": {
+  "id": "19.4",
+  "title": "A Different Box Plot",
+  "minutes": 5,
+  "task": [
+   "Use the box plot to answer the questions.",
+   "1. What measure of center is shown in the box plot? What measure of variability? What are the values for each of these characteristics?",
+   "2. Draw another box plot with the same measure of variability that is meaningfully different from the one shown."
+  ],
+  "response": [
+   "1. Median = 48. IQR = 6",
+   "2. Answers vary. Correct responses show a box plot with an IQR of 6 and median greater than or equal to 60 (or less than or equal to 36)."
+  ]
+ },
+ "summary": [
+  "When using samples to comparing two populations, there are a lot of factors to consider.",
+  "Are the samples representative of their populations? If the sample is biased, then it may not have the same center and variability as the population.",
+  "Which characteristic of the populations makes sense to compare—the mean, the median, or a proportion?",
+  "How variable is the data? If the data is very spread out, it can be more difficult to make conclusions with certainty.",
+  "Knowing the correct questions to ask when trying to compare groups is important to correctly interpret the results."
+ ],
+ "vocabulary": {
+  "receptive": [],
+  "productive": []
+ },
+ "languageUses": [
+  "justify"
+ ],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/2/8/19/index.html",
+  "https://im.kendallhunt.com/MS/teachers/2/8/19/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 7 Unit 8 (CC BY), transcribed from page images"
+ ]
+}

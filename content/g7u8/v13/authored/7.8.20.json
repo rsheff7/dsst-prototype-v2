@@ -1,0 +1,129 @@
+{
+  "code": "7.8.20",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two. Frame 1 (“Based on my random sample, I estimate that the ___ of the population is ___ because ___.”) is used for 20.2 and 20.3; frame 2 (“There ___ a meaningful difference because the means are ___ apart and twice the larger MAD is ___.”) for 20.4.",
+    "20.1 has no strong sentence: neither frame fits judging a sampling method, so its exemplar falls back to IM’s answers with a blank frame, as the content review advised for warm-ups forced into a frame.",
+    "No cool-down: IM’s Lesson 20 is an optional culminating lesson with no cool-down task, so coolDown is omitted.",
+    "Checked by hand: 20.2: 20 of 100 starred, 0.2; IM’s sample has 1 starred score of 10, so 0.1. 20.3: 53 + 46 + 63 + 42 + 41 + 33 + 71 + 39 + 40 + 18 = 446, mean 44.6; the distances from 44.6 sum to 109.2, MAD 10.92. 20.4: 2 × 10.9 = 21.8, more than 4.9.",
+    "Pairs come from the plan’s misconceptions and back-pocket questions, in order (one to one in every activity)."
+  ],
+  "clo": {
+    "content": "Students will take a random sample and use it to estimate a population’s center and variability.",
+    "language": "Students will justify, in writing, the measure of center they choose for a sample, and whether two populations have a meaningful difference."
+  },
+  "activities": {
+    "20.1": {
+      "stamp": "A sample is random when every value in the population has an equal chance of being selected.",
+      "reads": {
+        "r1": "We have a data set of 100 numbers and four ways to pick a sample of 20.",
+        "r2": "100 numbers in rows and columns; a sample of 20; a spinner with 10 equal sections.",
+        "r3": "For each option, say whether it gives a random sample, and why."
+      },
+      "monitor": {
+        "directionsCfs": "For each option, ask: does every value have an equal chance of being selected? Write random or not random, and why.",
+        "grouping": "Pairs; each partner gets one data set and keeps it private until later (IM).",
+        "strategies": "Who tests the method. Who judges how the data looks. Who finds values a method can never give."
+      },
+      "synthesis": {
+        "prompts": [
+          "Can you think of other methods for selecting a random sample that are not listed here?",
+          "What do you need to look for when determining if a sample is random?"
+        ],
+        "stamps": [
+          "Are all values equally likely to be included in the random sample? (IM)",
+          "A 10-sided polyhedron, rolled for the row and again for the column, also works (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Could a value in the last row ever be picked?” Let the student say why Option 2 is not random.",
+        "Ask: “Could all four corners end up in one sample?” Let the student see the path limits the values."
+      ]
+    },
+    "20.2": {
+      "stamp": "In a random sample each value is equally likely, so we expect the sample to match the population roughly, not exactly.",
+      "strongSentence": "Based on my random sample, I estimate that the Springfield Middle School proportion of the population is 0.1 because only 1 of my 10 scores is starred, but the data set shows 0.2, so samples vary.",
+      "mathChecked": true,
+      "reads": {
+        "r1": "We use our data set again. Starred values came from students at Springfield Middle School.",
+        "r2": "100 values, some starred; a random sample of size 10.",
+        "r3": "Find the probability and the expected number, select a sample, and check it."
+      },
+      "monitor": {
+        "directionsCfs": "Answer the first three questions. Select a random sample of 10 with a fair method. Did it have the expected number?",
+        "grouping": "Individually, in the same pairs: 5–7 minutes of quiet work time, then the whole class (IM).",
+        "strategies": "Who counts all the starred values. Who uses a random method. Who expects exactly 2."
+      },
+      "synthesis": {
+        "prompts": [
+          "How is selecting a sample at random connected to probability?",
+          "How could we simulate the probability of getting at least 2 values in the sample of 10 from Springfield Middle School?"
+        ],
+        "stamps": [
+          "A random sample should give each value an equal chance of being chosen (IM).",
+          "A simulation with 10 blocks, 2 of them red, drawn and replaced, estimates that probability (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “How many values have a star? Does any of them count?” Let the student write the starred values out of 100.",
+        "Ask: “Is that one of the options we ruled out? Why?” If they stall: “Could a value in the bottom row get into your sample?” Let the student choose a random method.",
+        "Ask: “Is 1 out of 10 possible in a random sample?” If they stall: “If you choose which sample to keep, is it still random?” Let the student keep the sample."
+      ]
+    },
+    "20.3": {
+      "stamp": "Choose the measure of center from the distribution: the median if a few values pull the mean, otherwise the mean. Report its variability too.",
+      "strongSentence": "Based on my random sample, I estimate that the mean of the population is 44.6 because no values are far from the center, and the MAD is 10.92.",
+      "mathChecked": true,
+      "monitor": {
+        "directionsCfs": "Choose mean or median from your 10 values, and write why. Find it and its MAD or IQR. Say it with: “Based on my random sample, I estimate that the ___ of the population is ___ because ___.”",
+        "grouping": "Pairs for the first question, then individually for the last two, then the whole class (IM).",
+        "strategies": "Who gives a reason from the data. Who picks by habit. Who keeps the signs when finding the MAD."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which measure of center did your group choose? Explain your reasoning.",
+          "Why is it important to measure variability in the data when estimating a measure of center for the population using the data from a sample?"
+        ],
+        "stamps": [
+          "A median should be used if there are a few values far from the center that overly influence the mean in that direction (IM).",
+          "To use the general rule, the difference in means must be greater than 2 MADs to determine a meaningful difference (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Are any of your 10 values far from the rest?” If they stall: “Which of your values is farthest from the others?” Let the student give a reason from the data.",
+        "Ask: “Can a distance be negative? How far is 18 from the mean?” Let the student redo the MAD with distances.",
+        "Ask: “No far from what? Say it with the frame.” If they stall: “Is any value a long way from the others?” Let the student say the reason in full.",
+        "Say: “Say back their reason too. Why that measure?” Check with the first speaker before moving on."
+      ]
+    },
+    "20.4": {
+      "stamp": "Sample means more than 2 MADs apart suggest a meaningful difference. Less than that is not enough evidence, not proof the populations are the same.",
+      "strongSentence": "There is not a meaningful difference because the means are 4.9 apart and twice the larger MAD is 21.8.",
+      "mathChecked": true,
+      "reads": {
+        "r1": "Partners compare their two samples, each from a different data set.",
+        "r2": "Each partner’s measure of center and MAD from the last two activities.",
+        "r3": "Decide whether the populations’ centers are meaningfully different, and explain."
+      },
+      "monitor": {
+        "directionsCfs": "Find how far apart your means are. Compare that with 2 MADs. Is there a meaningful difference?",
+        "grouping": "Pairs: 3 minutes of partner work time, then the whole class (IM).",
+        "strategies": "Who compares the gap with 2 MADs. Who compares the means alone. Who says “the same.”"
+      },
+      "synthesis": {
+        "prompts": [
+          "With your partner, compare the starred data for the two groups. What do you notice?",
+          "Did any groups get different means for your samples? Explain why that might have happened, even though the populations are the same."
+        ],
+        "stamps": [
+          "Two random samples from the population will usually not contain the same values, so different means are probably expected (IM).",
+          "On its own, the general rule cannot determine if two populations are identical from only a sample (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “How far apart are the means? Compared to 2 MADs?” Let the student weigh the gap against the MADs.",
+        "Ask: “Does no evidence of a difference mean they are the same?” Let the student say what the rule can’t tell."
+      ]
+    }
+  }
+}

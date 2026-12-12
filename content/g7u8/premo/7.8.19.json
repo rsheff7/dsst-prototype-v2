@@ -1,0 +1,427 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 19.2 (Info Gap: Comparing Populations), the lesson’s only required activity: 30 minutes, the rest of the lesson is a 5-minute warm-up and the optional 19.3. Its purpose is read as practice-language (IM: “The info gap structure requires students…”), as Unit 3 read its own Info Gap (6.3.14); the checker allows it because no other activity is in a required slot.",
+  "IM’s English-learner support for 19.2 is MLR4 Information Gap, at the launch (question starters “Can you tell me…” and “Why do you need to know…”). The run-routine (m3) runs it; the breakdown (m4) is a data-card partner reading the whole card aloud, which IM forbids.",
+  "Testable object: the gum verdict, each pair’s written answer to Problem Card 1, with the measure they chose. IM pauses the activity so the teacher reviews it before the second cards, and IM’s discussion tests it again: why did “The distributions are not symmetric” matter? The choice of measure decides the verdict: with medians and IQRs, 112.5 − 65 = 47.5 is more than 2 × 22.5 = 45 (meaningful); with means and MADs, 108.75 − 74.5 = 34.25 is less than 2 × 21.5 = 43 (not enough to say).",
+  "Goal: IM gives three goals. The cool-down tests goal 1 (decide whether two populations are meaningfully different with center and spread, and explain): read the median and IQR off a box plot, then draw one meaningfully different. The plan’s CLO is built on goal 1. Goal 3 (decide what information is needed, and ask for it) is the Info Gap itself and is carried by MLR4; goal 2 is the warm-up.",
+  "Language data: unit.json’s progression lists Lesson 19 under justify (“whether or not differences between samples are meaningful”); terminology has no entry for Lesson 19. Precise terms are chosen from earlier lessons’ productive terms and Lesson 18’s receptive “meaningful difference”: meaningful difference, symmetric, median, IQR.",
+  "The info gap cards are only an image on IM’s web page, so the IM layer has no card text. They are transcribed in tg/7.8.19.json’s notes from the Teacher Guide page (printed 330), and Premo quotes them from there.",
+  "IM’s own moments: asking for specific information (m2, IM’s task), the Info Gap and its slipping (m3, m4), why “not symmetric” mattered (m5, IM’s synthesis), the data partner calculating (m7, IM’s task), the salary’s far-off value (m9) and the factory’s MAD (m10, IM’s responses and synthesis). Premo’s: the box plot for the mean (m1), the language moment (m6) and comparing means only (m8).",
+  "Math checked by hand. Data card 1: medians 112.5 − 65 = 47.5 > 2 × 22.5 = 45; means 108.75 − 74.5 = 34.25, and 34.25 ÷ 21.5 ≈ 1.6. Data card 2: Teacher A’s scores sum to 825, mean 82.5; deviations sum to 55, MAD 5.5. Teacher B’s sum to 790, mean 79; deviations sum to 70, MAD 7. 82.5 − 79 = 3.5 < 14. 19.3: salaries sorted 45, 50, 55, 60, 70, 140 thousand; median 57,500; Q1 50,000, Q3 70,000, IQR 20,000; 57,500 ± 40,000 gives 97,500 and 17,500; mean 420,000 ÷ 6 = 70,000. Factory: 46 ÷ 7 ≈ 6.57; deviations sum to about 5.43, MAD ≈ 0.78; 6.57 − 4 = 2.57 > 2 × 0.78. Cool-down: box from 46 to 52, median 48, IQR 6; 48 + 12 = 60, 48 − 12 = 36.",
+  "Possible IM errors, kept as printed: (1) 19.2 response 2 gives Teacher A’s mean as 83 and MAD as 5.4; the scores give 82.5 and 5.5. The verdict holds. (2) 19.3 response 2 gives the factory MAD as 0.61; the seven counts give about 0.78. The verdict holds. (3) IM’s third 19.2 discussion question answers “Yes” (the answer would be the same if symmetric), but its own reasoning says there would not be enough information to call the means meaningfully different, so the verdict would change. Premo uses the reasoning, not the “Yes”. (4) 19.3 synthesis: “so man should be used” (mean) and “such a benefits” are typos.",
+  "Three Reads at an Info Gap crux reads the directions, not a card: reading Problem Card 1 to the class would show it to the data-card partners. IM’s access support asks students to rephrase the directions, which Read 2 does. It fits in about 3 of the 30 minutes."
+ ],
+ "crux": "19.2",
+ "cruxWhy": "19.2 is the lesson’s one required activity. Pairs must ask for the facts a comparison needs, then decide whether two populations are meaningfully different. The cool-down asks the same decision of a box plot.",
+ "object": {
+  "name": "the gum verdict",
+  "what": "Each pair’s written answer to Problem Card 1: is there a meaningful difference in flavor time for mint and cinnamon gum? Which measures show it? IM pauses so you can review it before the second cards."
+ },
+ "goal": "Students decide whether two populations are meaningfully different, using center and spread from samples. They ask for the information they need, and justify the decision.",
+ "rigorCheck": "Does every pair still ask for the facts themselves, and write a gum verdict with center and spread, before the cool-down?",
+ "watchFor": {
+  "19.1": "“Box plot, for the mean.”",
+  "19.2": "“34.25 is less than 2 MADs. No meaningful difference.”",
+  "19.3": "“Acme’s typical salary is $70,000.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "19.1",
+   "kind": "student-thinking",
+   "see": "For the mean, a student writes: “Box plot. It shows the middle.”",
+   "means": "They know a box plot shows a center. It shows the median, though; a dot plot shows every value, so the mean.",
+   "say": "What does the line inside the box show?",
+   "dont": "Tell them the answer is a dot plot.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what the box plot really shows",
+    "Let the student find a display with every value",
+    "Didn’t give them the display"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "19.2",
+   "kind": "student-thinking",
+   "see": "A problem-card student says to their partner: “What’s on your card? Just tell me everything.”",
+   "means": "They know they need data, but not which. IM wants a specific question and a reason, so the asking does the thinking.",
+   "say": "What do you need to know first? Why?",
+   "dont": "Tell them which fact to ask for.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask your partner for the specific information that you need.",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the problem card",
+    "Asked for one specific fact and a reason",
+    "Didn’t name the fact to ask for"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "19.2",
+   "kind": "run-routine",
+   "routine": "MLR4: Information Gap Cards",
+   "see": "Pairs are seated. You hold problem card 1 (the gum) and data card 1. You start the Info Gap.",
+   "means": "Information Gap (MLR 4) gives one partner the problem and the other the data. The problem-card partner must ask for each fact and say why.",
+   "say": "Problem card: ask for one fact, and say why you need it.",
+   "runSheet": [
+    {
+     "step": "Give one partner problem card 1 and the other data card 1. Nobody shows or reads their card (IM)."
+    },
+    {
+     "step": "Data card asks “What specific information do you need?”, then, before sharing, “Why do you need that information?” (IM)."
+    },
+    {
+     "step": "Problem card keeps asking until they can solve. Then both read both cards and solve independently (IM)."
+    },
+    {
+     "step": "Review each pair’s work, then give set 2 with roles switched (IM)."
+    }
+   ],
+   "dont": "Hand out both cards to the pair to save time.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "In each group, distribute a problem card to one student and a data card to the other student.",
+   "rehearse": true,
+   "criteria": [
+    "Kept each card hidden from the partner",
+    "Had data partners ask why before sharing",
+    "Reviewed the first answer before switching roles"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "19.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR4: Information Gap Cards",
+   "see": "A data-card partner reads all nine lines of the card aloud. The problem-card partner copies them down and asks nothing.",
+   "means": "Read out, the card leaves nothing to ask. The question that decides the gum, whether the data is symmetric, never gets asked.",
+   "say": "Pause. Data card, ask: “What specific information do you need?”",
+   "dont": "Let them carry on because they have the numbers.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Do not show or read your card to your partner.",
+   "rehearse": true,
+   "criteria": [
+    "Stopped the reading before the whole card was out",
+    "Had the data partner wait for a question",
+    "Didn’t let the pair skip the asking"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "19.2",
+   "kind": "student-thinking",
+   "see": "On the gum problem, a pair writes: “The means are 34.25 apart. That’s less than 2 MADs, so no meaningful difference.”",
+   "means": "They use Lesson 18’s mean and MAD rule correctly, on the wrong measure. The data is not symmetric, so the medians and IQRs decide.",
+   "say": "What did the card say about the shape? Does it matter?",
+   "dont": "Tell them to use the medians.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "In particular help students understand why the information “The distributions are not symmetric” was important for solving the first problem.",
+   "rehearse": true,
+   "criteria": [
+    "Pointed the pair to “not symmetric” on the card",
+    "Let them choose the measure again",
+    "Didn’t name median and IQR for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "19.2",
+   "kind": "language",
+   "see": "Asked about the gum, a student points at the two medians and says: “Cinnamon more. Different.”",
+   "means": "They have the verdict and the right numbers. They need words for how much more counts: more than two IQRs.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to the medians. How far apart? Try the frame.",
+     "move": "They point to 112.5 and 65, then to the IQR, and try the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark both medians on a number line and draw two IQR jumps up from the lower one."
+    },
+    "developing": {
+     "say": "More by how much? Say it with the frame.",
+     "move": "With the supports for their level, they say the verdict and the two-IQR comparison. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw an arrow between the medians and write the IQR twice beneath it."
+    },
+    "expanding": {
+     "say": "Why medians, not means? Give both reasons.",
+     "move": "They justify the verdict, and say why the shape picks the measure. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They sketch two lopsided distributions and circle each median."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level for the comparison behind the verdict",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "19.2",
+   "kind": "student-thinking",
+   "see": "On the second problem, a problem-card student asks: “What’s the mean for Teacher A?” The data partner starts adding up scores.",
+   "means": "Data card 2 has only the scores. IM says the data partner doesn’t calculate; the problem-card partner asks for the scores instead.",
+   "say": "Is the mean on your card? What is on it?",
+   "dont": "Let the data partner do the math.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If your partner asks for information that is not on the card, do not do the calculations for them."
+  },
+  {
+   "id": "m8",
+   "activityId": "19.2",
+   "kind": "student-thinking",
+   "see": "On the second problem, a student writes: “83 is more than 79. Teacher A’s students did better.”",
+   "means": "They compare the centers only. Whether 4 points is a lot depends on the spread: the MADs are 5.4 and 7.",
+   "say": "How spread out are the scores? Is 4 a lot?",
+   "dont": "Tell them it isn’t meaningful.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m9",
+   "activityId": "19.3",
+   "kind": "student-thinking",
+   "see": "On the salary problem, a student writes: “Acme’s typical salary is $70,000, the mean.”",
+   "means": "The mean is right: the six salaries add to $420,000. But $140,000 pulls it up, so IM uses the median, $57,500.",
+   "say": "Which salary is far from the others? What does it do?",
+   "dont": "Cross out the mean for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Since there was one value much greater than the others, the distribution would not be symmetric, so median is a more appropriate measure of center."
+  },
+  {
+   "id": "m10",
+   "activityId": "19.3",
+   "kind": "student-thinking",
+   "see": "On the factory problem, a student writes: “6.57 is more than 4, so yes.”",
+   "means": "The verdict is right, but the spread is missing. IM compares the difference, 2.57, with twice the MAD.",
+   "say": "How big is the difference, next to the MAD?",
+   "dont": "Accept it because the answer is yes.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "which is greater than twice the MAD, so there is a meaningful difference in the mean number of faulty products per day."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "19.1",
+   "type": "error",
+   "says": "“Box plot, for the mean.”",
+   "why": "A box plot shows a center line, so it looks like the place for any center.",
+   "shows": "They know box plots show a center. Which center is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "19.1",
+   "type": "build",
+   "says": "“Dot plot or histogram, for the symmetry.”",
+   "why": "Shape shows best when every value, or every bar, is drawn.",
+   "shows": "They can read shape from a display, the first question in 19.2.",
+   "from": "im",
+   "evidence": "Dot plot or histogram"
+  },
+  {
+   "activityId": "19.2",
+   "type": "almost",
+   "says": "“What’s on your card? Tell me everything.”",
+   "why": "They know they need data, but not which data yet.",
+   "shows": "They are ready to ask. Choosing a specific fact is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "19.2",
+   "type": "error",
+   "says": "“34.25 is less than 2 MADs. No meaningful difference.”",
+   "why": "They use Lesson 18’s mean and MAD rule on data that is not symmetric.",
+   "shows": "They know the rule. Choosing the measure from the shape is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "19.2",
+   "type": "build",
+   "says": "“The data is not symmetric, so I use the median and IQR.”",
+   "why": "They let the shape pick the measure.",
+   "shows": "They can choose a measure of center and spread to fit the data.",
+   "from": "im",
+   "evidence": "Since the data is not symmetric, it makes sense to use the median and IQR to compare the data."
+  },
+  {
+   "activityId": "19.2",
+   "type": "build",
+   "says": "“The medians are more than 2 IQRs apart.”",
+   "why": "They apply Lesson 18’s rule to medians and IQRs.",
+   "shows": "They can judge a meaningful difference with center and spread.",
+   "from": "im",
+   "evidence": "The medians are more than 2 IQRs apart"
+  },
+  {
+   "activityId": "19.2",
+   "type": "error",
+   "says": "“83 is more than 79. Teacher A’s students did better.”",
+   "why": "They compare the centers and leave out the spread.",
+   "shows": "They can find and compare means. Weighing the MAD is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "19.2",
+   "type": "almost",
+   "says": "“What’s the mean for Teacher A?”",
+   "why": "They know which measure they need, but data card 2 has only the scores.",
+   "shows": "They ask a specific question. Asking for the scores is next.",
+   "from": "im",
+   "evidence": "If your partner asks for information that is not on the card, do not do the calculations for them."
+  },
+  {
+   "activityId": "19.2",
+   "type": "language",
+   "says": "“Cinnamon more. Different.”",
+   "why": "The verdict is ahead of the words for it.",
+   "shows": "They see the difference. Saying how much more counts is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "19.2",
+   "type": "stretch",
+   "says": "“A box plot could have shown the first problem instead.”",
+   "why": "They see the same facts can come as a display.",
+   "shows": "They link the data cards to the warm-up’s displays.",
+   "from": "im",
+   "evidence": "a box plot could have been presented"
+  },
+  {
+   "activityId": "19.2",
+   "type": "stretch",
+   "says": "“If it were symmetric, I’d use the means. 34.25 is only 1.6 MADs, so we couldn’t say.”",
+   "why": "They test how the shape changes the verdict.",
+   "shows": "They see the choice of measure can flip the answer.",
+   "from": "im",
+   "evidence": "The difference in means is 34.25 which is only 1.6 MADs apart"
+  },
+  {
+   "activityId": "19.3",
+   "type": "error",
+   "says": "“Acme’s typical salary is $70,000.”",
+   "why": "The mean is right, but $140,000 pulls it up.",
+   "shows": "They can find a mean. Checking for a far-off value is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "19.3",
+   "type": "build",
+   "says": "“One salary is much greater, so I use the median.”",
+   "why": "They let the far-off value pick the measure.",
+   "shows": "They carry 19.2’s shape question to a new context.",
+   "from": "im",
+   "evidence": "Since there was one value much greater than the others, the distribution would not be symmetric, so median is a more appropriate measure of center."
+  },
+  {
+   "activityId": "19.3",
+   "type": "almost",
+   "says": "“Summit needs a median above $57,500.”",
+   "why": "They compare with Acme’s median but leave out the 2 IQRs.",
+   "shows": "They pick the right center. Adding the spread is next.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Pairs have card set 1. The problem card asks whether mint and cinnamon gum differ meaningfully in flavor time. The data card lists symmetry, means, medians, IQRs and MADs.",
+  "question": "What will the gum verdicts say, and what will they rest on?",
+  "countQuestion": "How many pairs will compare the means and MADs instead of the medians and IQRs?",
+  "countUnit": "pairs will compare means and MADs.",
+  "tell": "If many do, their verdict says “no meaningful difference” for the wrong reason. That is the fourth moment you’ll rehearse.",
+  "activityIds": [
+   "19.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR4: Information Gap Cards",
+  "phase": "launch",
+  "produceToday": [
+   "meaningful difference",
+   "symmetric",
+   "median",
+   "IQR",
+   "mean",
+   "MAD",
+   "measure of center",
+   "because",
+   "so",
+   "since",
+   "if"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "They ask with IM’s starter, “Can you tell me…?”, pointing to the warm-up displays. Then they write the verdict with the frame. They can work it out first in any language they share with a partner.",
+    "frame": "The ___ are ___ than two ___ apart, so there ___ a meaningful difference.",
+    "does": "They can point to the two medians and say which is larger.",
+    "reaching": "Saying the verdict with the two-IQR comparison.",
+    "stretch": "There ___ a meaningful difference because the ___ are ___ than two ___ apart."
+   },
+   "developing": {
+    "entry": "They ask for one fact and say why, using the starters. They write the verdict with the frame. They can work it out first in any language they share with a partner.",
+    "frame": "There ___ a meaningful difference because the ___ are ___ than two ___ apart.",
+    "does": "They can find the difference between two medians or means.",
+    "reaching": "Justifying the verdict with center and spread, not center alone.",
+    "stretch": "If the distributions were symmetric, I would compare the ___, and the answer would ___."
+   },
+   "expanding": {
+    "entry": "They ask about the shape first and explain why it matters. They justify the measure and the verdict. They can work it out first in any language they share with a partner.",
+    "frame": "Since the distributions ___ symmetric, I compare the ___; they differ by ___, which is ___ than two ___, so ___.",
+    "does": "They can justify a verdict with center and spread.",
+    "reaching": "Saying why the shape decides which measure to use.",
+    "stretch": "The most important question I asked was ___, because without it ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "19.1",
+   "note": "If short, poll the five answers quickly. Keep why a box plot shows the median and IQR."
+  },
+  {
+   "activityId": "19.2",
+   "note": "If short, keep each read to one sentence and give each card set about 10 minutes. Never cut the pause to review the gum verdict, or the role switch."
+  },
+  {
+   "activityId": "19.3",
+   "note": "Optional in IM. If short, skip it; if run, do the salary problem and why the median fits."
+  }
+ ],
+ "neverCut": [
+  "Problem-card partners ask for every fact themselves",
+  "Every pair writes a gum verdict",
+  "The pause to review work before set 2",
+  "IM’s question on why “not symmetric” mattered"
+ ],
+ "inClass": {
+  "launch": "Tell students they will continue to work with comparing measures of center for populations.",
+  "launchFrom": "im",
+  "momentIds": [
+   "m4",
+   "m5",
+   "m6"
+  ],
+  "sequence": [
+   "A pair who used means and MADs and found no meaningful difference",
+   "A pair who asked about symmetry, then used medians and IQRs",
+   "A student who says what would change if the data were symmetric"
+  ]
+ },
+ "beforeClass": [
+  "One copy of the Comparing Populations blackline master, cut into cards, for every 2 students (IM).",
+  "The written directions for both roles, displayed for the whole activity (IM).",
+  "IM’s question starters posted: “Can you tell me…?” and “Why do you need to know…?”",
+  "A space on the board to collect the questions students asked."
+ ]
+}

@@ -1,0 +1,315 @@
+{
+ "code": "7.8.20",
+ "title": "Memory Test",
+ "section": "Let's Put it to Work",
+ "goals": [
+  {
+   "text": "Describe (orally) connections between sampling and probability.",
+   "modes": [
+    "orally"
+   ]
+  },
+  {
+   "text": "Generate a random sample, and use it to make inferences (in writing) about the population.",
+   "modes": [
+    "in writing"
+   ]
+  },
+  {
+   "text": "Justify (orally and in writing) whether a given method produces a random sample.",
+   "modes": [
+    "orally",
+    "in writing"
+   ]
+  }
+ ],
+ "targets": [
+  "I can compare two groups by taking a random sample, calculating important measures, and determining whether the populations are meaningfully different."
+ ],
+ "narrative": [
+  "This lesson is optional. It gives students a chance to use the material they have learned in the unit with the final goal of comparing two populations, but may be shortened or skipped due to time constraints.",
+  "In this lesson, students apply what they have learned about probability, sampling, and comparing populations to analyze two data sets. Half of the class works with one data set while the other half of the class works with another. Students choose their own tools for selecting a sample at random (MP5) and calculate the mean, MAD, and a proportion to summarize their sample (MP2). Then students compare their results with a partner that had the other data set to construct an argument for whether there is a meaningful difference between the sets (MP3)."
+ ],
+ "materials": [
+  "Copies of blackline master",
+  "Number cubes",
+  "Paper bags",
+  "Paper clips"
+ ],
+ "preparation": [
+  "Print the Collecting a Sample blackline master. Provide one data set and one spinner for each student. If the spinners are used to select a random sample during the Sample Probabilities activity, provide a paper clip and sharpened pencil to use with the spinners. If possible, provide access to other tools for selecting a random sample from a 10-by-10 grid such as a 10-sided polyhedra or colored cubes and paper bags."
+ ],
+ "standards": {
+  "buildingOn": [
+   "6.SP.B.5.d"
+  ],
+  "addressing": [
+   "7.RP.A",
+   "7.SP.A",
+   "7.SP.A.1",
+   "7.SP.A.2",
+   "7.SP.B.4",
+   "7.SP.C.7.a"
+  ],
+  "buildingTowards": []
+ },
+ "activities": [
+  {
+   "id": "20.1",
+   "slot": "optional",
+   "title": "Collecting a Sample",
+   "minutes": 5,
+   "purpose": "mastery",
+   "purposeEvidence": "In this activity, students review methods of obtaining samples that are fair and random (MP6).",
+   "routines": [],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.SP.A.1"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this activity, students review methods of obtaining samples that are fair and random (MP6)."
+   ],
+   "launch": [
+    "Arrange students in groups of 2. Each group gets both sets of data from the blackline master, one data set for each partner. Students will not need the spinners from the blackline master for this activity, but the spinners are included for use later in the lesson. Partners may work together to answer the questions, but should not share their data set with one another until told to do so in a later activity."
+   ],
+   "task": [
+    "You teacher will give you a paper that lists a data set with 100 numbers in it. Explain whether each method of obtaining a sample of size 20 would produce a random sample.",
+    "Option 1: A spinner has 10 equal sections on it. Spin once to get the row number and again to get the column number for each member of your sample. Repeat this 20 times.",
+    "Option 2: Since the data looks random already, use the first two rows.",
+    "Option 3: Cut up the data and put them into a bag. Shake the bag to mix up the papers, and take out 20 values.",
+    "Option 4: Close your eyes and point to one of the numbers to use as your first value in your sample. Then, keep moving one square from where your finger is to get a path of 20 values for your sample."
+   ],
+   "response": [
+    "1. This would produce a random sample since each row and column has an equal chance of being selected.",
+    "2. This would not produce a random sample since all of the values do not have an equal chance of being selected.",
+    "3. This would produce a random sample since all the papers are the same size and each value has an equal chance of being selected.",
+    "4. This would not produce a random sample since the path limits the values you can get in your sample. For example, the four corners could not all be in the same sample of 20."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "The purpose of the discussion is to help students solidify their understanding of methods for selecting random samples.",
+    "Consider these questions for discussion:",
+    "“Can you think of other methods for selecting a random sample that are not listed here?” (Roll a polyhedron with 10 equal faces showing the numbers 1 through 10 to get the row and again to get the column.)",
+    "“What do you need to look for when determining if a sample is random?” (Are all values equally likely to be included in the random sample?)"
+   ],
+   "extension": null,
+   "ell": [],
+   "access": []
+  },
+  {
+   "id": "20.2",
+   "slot": "optional",
+   "title": "Sample Probabilities",
+   "minutes": 10,
+   "purpose": "application",
+   "purposeEvidence": "In this activity, students begin by practicing their understanding of proportions and and probabilities by examining the data set they have available.",
+   "routines": [
+    "MLR7: Compare and Connect"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.RP.A",
+     "7.SP.A",
+     "7.SP.C.7.a"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this activity, students begin by practicing their understanding of proportions and and probabilities by examining the data set they have available. In the fourth problem, students obtain a sample from the population using tools they choose (MP5)and examine the sample they selected to compare it to the expected proportions and probabilities calculated in the first 3 problems.",
+    "The problems are intended for students to use their own data set to answer. Although they are kept in pairs for the entire lesson, this activity should be done individually."
+   ],
+   "launch": [
+    "Keep students in the same groups of 2. Give students 5–7 minutes of quiet work time followed by a whole-class discussion.",
+    "If possible, allow students to use their chosen method of random sampling to obtain a sample of 10 for this activity. Have items such as paper clips, scissors, 10-sided polyhedra, and other materials available for student use. The blackline master for the first activity in this lesson contains accurate spinners that could be used to select a random sample."
+   ],
+   "task": [
+    "Continue working with the data set your teacher gave you in the previous activity. The data marked with a star all came from students at Springfield Middle School.",
+    "When you select the first value for your random sample, what is the probability that it will be a value that came from a student at Springfield Middle School?",
+    "What proportion of your entire sample would you expect to be from Springfield Middle School?",
+    "If you take a random sample of size 10, how many scores would you expect to be from Springfield Middle School?",
+    "Select a random sample of size 10.",
+    "Did your random sample have the expected number of scores from Springfield Middle School?"
+   ],
+   "response": [
+    "1. \\(\\frac{20}{100} = \\frac{1}{5} = 0.2\\)",
+    "2. The proportion I would expect is about 0.2.",
+    "3. From a random sample of 10, I expect there to be around 2 from Springfield Middle School.",
+    "4. Answers vary. Sample response: 53, 46, 63, 42, 41, 33, 71, 39, 40, 18.",
+    "5. Answers vary. Sample response: No, I only had 1 value come from Springfield Middle School."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "The purpose of this discussion is to connect the ideas of probability and random sampling from the unit.",
+    "Consider these questions for discussion:",
+    "“How is selecting a sample at random connected to probability?” (A random sample should give each value an equal chance of being chosen. Therefore, each value has a \\(\\frac{1}{100}\\) probability of being chosen.)",
+    "“How could we simulate the probability of getting at least 2 values in the sample of 10 from Springfield Middle School?” (Since 20% of the values come from Springfield Middle School, we could put 10 blocks in a bag with 2 colored red to represent Springfield Middle School. Draw a block from the bag, and if it is red, it represents a score from Springfield Middle School; replace the block and repeat. Get a sample of 10 and see if the sample has at least 2 red blocks. Repeat this process many times and use the fraction of times there are at least 2 red blocks as an estimate for the probability that a random sample will have at least 2 scores from Springfield Middle School.)"
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR7: Compare and Connect",
+     "phase": "synthesis",
+     "domains": [
+      "speaking",
+      "representing"
+     ],
+     "principles": [
+      "optimize-output",
+      "cultivate-conversation"
+     ],
+     "text": "Representing, Speaking: MLR7 Compare and Connect. Invite students to create a visual display of their random sample of size 10 and response to the question: “Did your random sample have the expected number of scores from Springfield Middle School?” Invite students to investigate each other’s work and compare their responses. Listen for the language students use to describe a random sample and assign a probability of each value being chosen. This will help students connect the ideas of probability and random sampling through discussion.",
+     "principleLine": "Design Principle(s): Optimize output (for representation); Cultivate conversation"
+    }
+   ],
+   "access": [
+    {
+     "area": "Action and Expression",
+     "title": "Internalize Executive Functions",
+     "text": "Action and Expression: Internalize Executive Functions. Chunk this task into more manageable parts. After students have solved the first 2-3 problems, check-in with either select groups of students or the whole class. Invite students to share the strategies they have used so far as well as any questions they have before continuing.",
+     "supports": [
+      "Organization",
+      "Attention"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "20.3",
+   "slot": "optional",
+   "title": "Estimating a Measure of Center for the Population",
+   "minutes": 10,
+   "purpose": "application",
+   "purposeEvidence": "In this activity, students practice estimating a measure of center for the population using the data from a sample.",
+   "routines": [
+    "MLR8: Discussion Supports"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [
+     "6.SP.B.5.d"
+    ],
+    "addressing": [
+     "7.SP.A.2"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this activity, students practice estimating a measure of center for the population using the data from a sample. The variability is also calculated to be used in the following activity to determine if there is a meaningful difference between the measure of center for the population they used to select their sample and the measure of center for another population."
+   ],
+   "launch": [
+    "Keep students in groups of 2. Students should work with their partner for the first question, then individually for the last 2 problems. Follow up with a whole-class discussion."
+   ],
+   "task": [
+    "Decide which measure of center makes the most sense to use based on the distribution of your sample. Discuss your thinking with your partner. If you disagree, work to reach an agreement.",
+    "Estimate this measure of center for your population based on your sample.",
+    "Calculate the measure of variability for your sample that goes with the measure of center that you found."
+   ],
+   "response": [
+    "Answers vary. Sample response:",
+    "1. We chose to use mean since there were no values far from the center of the data.",
+    "2. Mean: 44.6",
+    "3. MAD: 10.92"
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "The purpose of the discussion is for students make clear their reasoning for choosing a particular measure of center and reiterate the importance of variability when comparing groups from samples.",
+    "Consider these questions for discussion:",
+    "“Which measure of center did your group choose? Explain your reasoning.” (A median should be used if there are a few values far from the center that overly influence the mean in that direction. If the data is not approximately symmetric, a median should be used as well. In other cases, the mean is probably a better choice for the measure of center.)",
+    "“Why is it important to measure variability in the data when estimating a measure of center for the population using the data from a sample?” (To use the general rule, the difference in means must be greater than 2 MADs to determine a meaningful difference. If there is small variation, then the samples may have come from a population that also has a small variation, so differences among groups may be more clearly defined.)"
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR8: Discussion Supports",
+     "phase": "synthesis",
+     "domains": [
+      "speaking"
+     ],
+     "principles": [
+      "support-sense-making"
+     ],
+     "text": "Speaking: MLR8 Discussion Supports. Use this routine to support whole-class discussion. For each response that is shared, ask students to restate and/or revoice what they heard using precise mathematical language. Consider providing students time to restate what they hear to a partner, before selecting one or two students to share with the class. Ask the original speaker whether their peer was accurately able to restate their thinking. Call students’ attention to any words or phrases that helped clarify the original statement. This will provide more students with an opportunity to produce language as they interpret the reasoning of others.",
+     "principleLine": "Design Principle(s): Support sense-making"
+    }
+   ],
+   "access": []
+  },
+  {
+   "id": "20.4",
+   "slot": "optional",
+   "title": "Comparing Populations",
+   "minutes": 5,
+   "purpose": "application",
+   "purposeEvidence": "In this activity, students use the values computed in the previous activity to determine if there is a meaningful difference between two populations (MP2).",
+   "routines": [],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.SP.B.4"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this activity, students use the values computed in the previous activity to determine if there is a meaningful difference between two populations (MP2). Following the comparison of the groups, students are told that the populations from which they selected a sample were identical, although shuffled."
+   ],
+   "launch": [
+    "Keep students in the same groups of 2 established at the beginning of this lesson. Allow students 3 minutes of partner work time followed by a whole-class discussion."
+   ],
+   "task": [
+    "Using only the values you computed in the previous two activities, compare your sample to your partner's.",
+    "Is it reasonable to conclude that the measures of center for each of your populations are meaningfully different? Explain or show your reasoning."
+   ],
+   "response": [
+    "Answers vary. Sample response: They are not meaningfully different. The difference in means is 4.9, but the larger of the two MADs is 10.9, so they are less than 2 MADs apart."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Ask each group to share whether they found a meaningful difference.",
+    "Tell students, “With your partner, compare the starred data for the two groups. What do you notice?”",
+    "Tell students that the two populations are actually identical, but rearranged. Ask, “Did any groups get different means for your samples? Explain why that might have happened, even though the populations are the same.” (Two random samples from the population will usually not contain the same values, so different means are probably expected.)",
+    "One thing to note: The general rule is designed to say whether the two populations have a meaningful difference or if there is not enough evidence to determine if there is a meaningful difference. On its own, the general rule cannot determine if two populations are identical from only a sample. If the means are less than 2 MADs apart, there is still a chance that there is a difference in the populations, but there is not enough evidence in the samples to be convinced that there is a difference."
+   ],
+   "extension": null,
+   "ell": [],
+   "access": []
+  }
+ ],
+ "lessonSynthesis": [
+  "Key learning points:",
+  "Probability and random samples are connected through the equal likelihood of individuals from the population being selected.",
+  "It is important to select samples through a random process in order to compare two populations.",
+  "Consider asking these discussion questions:",
+  "“Why was it important to select a random sample from the population data you had?” (A random sample gives us the best chance of being representative of the population.)",
+  "“A scientist has access to data for the high temperature in London for each day of every year since 1945. Describe a process the scientist could use to compare the temperatures from 1963 and 2003.” (Select a random sample of temperatures from each year. Determine the correct measure of center and variation. Use our general rule to compare the measure of center for each year based on the sample characteristics.)"
+ ],
+ "coolDown": {
+  "id": null,
+  "title": null,
+  "minutes": null,
+  "task": null,
+  "response": null
+ },
+ "summary": [],
+ "vocabulary": {
+  "receptive": [],
+  "productive": [
+   "meaningful difference"
+  ]
+ },
+ "languageUses": [
+  "justify",
+  "compare"
+ ],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/2/8/20/index.html",
+  "https://im.kendallhunt.com/MS/teachers/2/8/20/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 7 Unit 8 (CC BY), transcribed from page images"
+ ]
+}
