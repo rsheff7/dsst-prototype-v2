@@ -47,7 +47,7 @@ function renderMath(tex: string, key: string): ReactNode {
       .replace(/\\text\s*/g, '')
       .replace(/\\%/g, '%')
       .replace(/\\\$/g, '$')
-      .replace(/\\left|\\right/g, '')
+      .replace(/\\left|\\right|\\strut/g, '')
       .replace(/\\,|\\!|\\ /g, '')
       .replace(/[{}]/g, '');
   const arg = (from: number): [string, number] => {

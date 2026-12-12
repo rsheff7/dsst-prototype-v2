@@ -1,0 +1,208 @@
+{
+  "code": "7.6.19",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Apply the distributive property to expand or factor an expression that includes negative coefficients, and explain (orally and using other representations) the reasoning.",
+    "Comprehend the terms “expand” and “factor” (in spoken and written language) in relation to the distributive property."
+  ],
+  "clo": {
+    "content": "Students will use the distributive property to expand and factor expressions with negative numbers.",
+    "language": "Students will justify out loud and with diagrams why two expressions are equivalent, using “expand” and “factor.”"
+  },
+  "frames": [
+    "To expand ___, I multiply ___ by each term, so I get ___.",
+    "To factor ___, I find a factor of each term, ___, so I get ___."
+  ],
+  "lessonSynthesis": [
+    "To write an equivalent expression by factoring means to use the distributive property to write a sum as a product.",
+    "To write an equivalent expression by expanding means to use the distributive property to write a product as a sum.",
+    "Ask students to give an example of each."
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. \\(x-2y\\)",
+        "2. \\(2(13a-5)\\)",
+        "Expressions equivalent to these are also acceptable, like \\((13a-5) \\boldcdot 2\\)."
+      ],
+      "strongSentence": "To expand −1/2(−2x + 4y), I multiply −1/2 by each term, so I get x − 2y. To factor 26a − 10, I find a factor of each term, 2, so I get 2(13a − 5).",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 36,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "19.1": {
+      "stamp": "We multiply before we add or subtract; parentheses change the order. 2 − (3 + 4) takes away both numbers: 2 − 3 − 4.",
+      "exemplar": {
+        "imResponse": [
+          "Strategies vary. Possible responses:",
+          "14, because absent parentheses, I know to evaluate multiplication before addition. So \\(2 + 3 \\boldcdot 4 = 2 + 12 = 14\\).",
+          "20, because parentheses indicate their contents should be evaluated first, and next-to means multiply. So \\((2+3)(4) = 5 \\boldcdot 4 = 20\\)",
+          "-10, because multiply before subtract, so \\(2 - 3 \\boldcdot 4 = 2 - 12 = \\text-10\\).",
+          "-5, because parentheses first, so \\(2 - (3 + 4) = 2 - 7 = \\text-5\\)."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "To expand ___, I multiply ___ by each term, so I get ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Multiply before adding or subtracting: 2 + 12 and 2 − 12 (IM).",
+        "Parentheses first, and next to means multiply: 5 times 4 (IM).",
+        "Use the distributive property: 2 · 4 + 3 · 4 (IM).",
+        "Rewrite 2 − (3 + 4) as 2 − 3 − 4 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Working 2 − 3 · 4 left to right and getting −4.",
+          "bpq": "In 2 + 3 · 4, what did you do first?"
+        },
+        {
+          "error": "Taking away only the 3 in 2 − (3 + 4) and getting 3.",
+          "bpq": "How much are you taking away from 2?"
+        }
+      ],
+      "reads": {
+        "r1": "We find the value of four expressions in our heads.",
+        "r2": "The expressions use the same numbers, 2, 3 and 4, with and without parentheses.",
+        "r3": "Find each value mentally and be ready to explain a strategy."
+      },
+      "monitor": {
+        "directionsCfs": "Find the value of each expression mentally (IM). Give a signal when you have an answer and a strategy.",
+        "grouping": "Number Talk: one problem at a time, 30 seconds of quiet think time each, then the whole class (IM).",
+        "strategies": "Who multiplies before subtracting in 2 − 3 · 4. Who takes away all of 3 + 4. Who uses the distributive property for (2 + 3)(4) (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Who can restate ___’s reasoning in a different way?",
+          "Did anyone solve the problem in a different way?",
+          "Why do 2 + 3 · 4 and (2 + 3)(4) have different values?",
+          "How else could we write 2 − (3 + 4)?"
+        ],
+        "stamps": [
+          "The second expression could be rewritten (2 + 3) · 4. We can also know it is 20 by using the distributive property: 2 · 4 + 3 · 4 (IM).",
+          "The fourth expression could also be rewritten 2 − 3 − 4 (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “In 2 + 3 · 4, what did you do first?” If they stall: “Which is first here: the subtraction or the multiplication?” Let the student find the new value.",
+        "Ask: “How much are you taking away from 2?” If they stall: “What is inside the parentheses, all together?” Let the student take away both numbers."
+      ]
+    },
+    "19.2": {
+      "stamp": "To expand, multiply the factor by each term, sign and all. To factor, find a factor of each term and write the sum as a product. Expanding checks factoring.",
+      "exemplar": {
+        "imResponse": [
+          "| factored | expanded",
+          "| \\(\\text-3(5 - 2y)\\) | \\(\\text-15 + 6y\\)",
+          "| \\(5(a-6)\\) | \\(5a-30\\)",
+          "| \\(2(3a-b)\\) | \\(6a-2b\\)",
+          "| \\(\\text-4(2w-5z)\\) | \\(\\text-8w+20z\\)",
+          "| \\(\\text-(2x-3y)\\) | \\(\\text-2x+3y\\)",
+          "| \\(5(4x-2y+3z)\\) | \\(20x-10y+15z\\)",
+          "| \\(k(4-17)\\) | \\(4k-17k\\)",
+          "| \\(a(10-13)\\) | \\(10a-13a\\)",
+          "| \\(\\text-2x(3y-z)\\) | \\(\\text-6xy+2xz\\)",
+          "| \\(b(a-c-3d)\\) | \\(ab-bc-3bd\\)",
+          "| \\(\\text-x(3y-z+4w)\\) | \\(\\text-3xy+xz-4xw\\)",
+          "Expressions equivalent to these are also acceptable. For example, instead of \\(a(10-13)\\), one could write \\((10-13) \\boldcdot a\\) or \\(\\text-3a\\)."
+        ],
+        "strongSentence": "To factor 6a − 2b, I find a factor of each term, 2, so I get 2(3a − b). To expand −(2x − 3y), I multiply −1 by each term, so I get −2x + 3y.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 36,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Draw an organizer: the factor on the side, the terms on top, the products inside (IM).",
+        "Rewrite subtraction as adding the opposite: 3y − z as 3y + −z (IM).",
+        "Read −(2x − 3y) as −1 · (2x − 3y) (IM).",
+        "Factor by finding a factor of each term: 2 goes into 6a and −2b (IM).",
+        "Check a factored row by expanding it again.",
+        "Leave 10a − 13a as a(10 − 13), or write −3a (IM).",
+        "Use a letter as the factor: every term of ab − bc − 3bd has b (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Changing only the first sign: −(2x − 3y) as −2x − 3y.",
+          "bpq": "Put −1 on the side of a diagram. What goes in each box?"
+        },
+        {
+          "error": "Dividing only the first term: 2(3a − 2b) for 6a − 2b.",
+          "bpq": "Expand your answer. Do you get 6a − 2b back?"
+        },
+        {
+          "error": "Subtracting the numbers: 4(a − b) for 6a − 2b, as in IM’s incorrect response.",
+          "bpq": "Expand 4(a − b). Do you get 6a − 2b?"
+        },
+        {
+          "error": "Losing the second sign: −4(2w − 5z) as −8w − 20z.",
+          "bpq": "Show me the box for −4 times −5z."
+        },
+        {
+          "error": "Partners disagreeing on −2x(3y − z): −6xy + 2xz or −6xy − 2xz.",
+          "bpq": "Rewrite subtraction as adding the opposite."
+        },
+        {
+          "error": "Stuck on 10a − 13a: “There’s no number that goes into both.”",
+          "bpq": "Draw an organizer and think about how the organizer represents terms in the expression."
+        },
+        {
+          "error": "Naming the step with no reason: “I took the 2 out.”",
+          "bpq": "Use the frame. What is a factor of each term?"
+        }
+      ],
+      "reads": {
+        "r1": "Write the equivalent expression in each row, taking turns. One writes and explains; the other listens (IM).",
+        "r2": "Factored is a product, like −3(5 − 2y). Expanded is a sum, like −15 + 6y. Each row needs the other one.",
+        "r3": "The first three rows (IM). A factor on the side, the other factor’s terms on top, the products inside."
+      },
+      "monitor": {
+        "directionsCfs": "Take turns on each row and give a reason: “To expand ___, I multiply ___ by each term, so I get ___.”",
+        "grouping": "Pairs take turns, row by row: one writes and explains, the other listens and checks. Then the whole class (IM).",
+        "strategies": "Who uses an organizer (IM). Who reads −(2x − 3y) as −1 times each term. How pairs factor 6a − 2b, and who checks by expanding."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which rows did you and your partner disagree about? How did you resolve the disagreement?",
+          "Which rows are you the most unsure about?",
+          "Describe a process or procedure for taking a factored expression and writing its corresponding expanded expression.",
+          "Describe a process or procedure for taking an expanded expression and writing its corresponding factored expression."
+        ],
+        "stamps": [
+          "To write an equivalent expression by factoring means to use the distributive property to write a sum as a product (IM).",
+          "To write an equivalent expression by expanding means to use the distributive property to write a product as a sum (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Put −1 on the side of a diagram. What goes in each box?” If they stall: “What is −1 times −3y?” Let the pair fix the second term.",
+        "Ask: “Expand your answer. Do you get 6a − 2b back?” Let the student find that the second term must be divided too.",
+        "Ask: “Expand 4(a − b). Do you get 6a − 2b?” Let the student find a factor of each term instead.",
+        "Ask: “Show me the box for −4 times −5z.” Let the student fix the sign of the second term.",
+        "Say: “Rewrite subtraction as adding the opposite.” Let the partners settle which product is right before the next row.",
+        "Say: “Draw an organizer and think about how the organizer represents terms in the expression.” Let the student find that each term has a.",
+        "Ask: “Use the frame. What is a factor of each term?” If they stall: “What times 3a gives 6a?” Let the student give the reason."
+      ]
+    }
+  }
+}

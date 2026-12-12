@@ -1,0 +1,402 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 7.7.2 and 7.7.1.",
+  "Crux is 5.3 (Calculate the Measure). 5.2 is the longer activity, but IM calls it practice “in preparation for the next activity where students will write such equations themselves.” 5.3 is where students write their own equations, and the cool-down asks exactly that (write an equation for three intersecting lines, then describe how to find w).",
+  "Purposes: 5.2 is read as mastery (IM: “practice solving equations”), 5.3 as application (IM: “a culmination of all the work students have done with angles”). With no activity of new mathematics, the crux may be either; 5.3 is the one the cool-down tests.",
+  "IM’s English-learner support for 5.3 is MLR8 Discussion Supports, in the synthesis, and IM lists the routine for 5.3. The run-routine (m8) follows IM’s support: challenge, elaborate, clarify, and gestures on the figures. MLR8 has no catalog breakdowns; m9 (gestures with no words) is Premo’s reading of IM’s support. Three Reads is in the plan as for every crux.",
+  "Testable object: the Elena-or-Diego choices. In 5.2 each student picks which of two equations fits each diagram and says where they see it in the figure. 5.3 gives no equations, so it tests whether students can find the relationship and write the equation themselves.",
+  "Goal: IM gives three goals. The cool-down tests goal 3 (write an equation) in question 1 and goal 2 (solve and explain the reasoning in writing) in question 2, “In Words.” The CLO rests on goal 2, the one with a language demand; goal 3 is the content line. Goal 1 (critique a given equation) is 5.2.",
+  "unit.json’s language progression names Lesson 5 for “interpret: equations representing angle measurements” and Lessons 4 and 5 for “explain: how to find unknown angle measurements.” The crux and goal 2 are explain; interpret is 5.2. Terminology for Lesson 5: perpendicular receptive, complementary productive.",
+  "IM’s own moments: measuring instead of reasoning (m1); stuck on which equation (m3); both equations work in the last diagram (m4); not seeing the relationships (m5); Discussion Supports (m8, m9). Premo’s: counting labels, so 2w on the third diagram (m2) and one m on the last 5.3 figure (m6), and the language moment (m7).",
+  "Math checked by hand from the page images. Warm-up: a + 90 + b = 180, so a + b = 90, not enough; IM’s second figure a + 90 + a = 180, a = 45. 5.2: x + 35 = 180, x = 145; 35 + w + 41 = 180, w = 104; w + 35 = 90, w = 55 (the second w is outside the right angle); 2w + 35 = 90, w = 27.5 (the middle angle is vertical to 35); w + 148 = 180, w = 32 and x + 90 = 148, x = 58, and 32 + 58 = 90. 5.3: w + 124 = 180, w = 56; b + 52 + 23 = 180, b = 105; 2x + 23 = 90, x = 33.5 (the lower x is vertical to the angle between the 23 and line l); 2m + 66 = 120, m = 27. Wrong readings: m + 66 = 120 gives 54; x + 23 = 90 gives 67. Extension: about 45 + 27 + 18, exactly 90. Cool-down: 2w + 76 = 180, w = 52; 4w + 152 = 360, w = 52.",
+  "IM’s text: 5.2’s English-learner support (MLR1) says to refine explanations “about whether or not they agree with Tyler,” but Tyler is the warm-up; 5.2 is Elena and Diego. The cool-down response prints “Samples responses” and “multi[ply.” The extracted 5.3 task repeats the third figure with “Caption:” and the line “Lines ℓ and m are perpendicular” twice, from IM’s web page.",
+  "Premo text writes “degrees” in words and names angles by their letters or measures. Equations use plain −, + and =.",
+  "IM’s questions are not numbered in the web text. Premo’s cards say what each figure shows: the third diagram, the last figure and so on."
+ ],
+ "crux": "5.3",
+ "cruxWhy": "5.3 is where students write their own equations from a figure, with no Elena or Diego to choose from. The cool-down asks the same. IM’s language support for 5.3 is Discussion Supports, in the synthesis.",
+ "object": {
+  "name": "the Elena-or-Diego choices",
+  "what": "Each student’s pick of Elena’s or Diego’s equation for each 5.2 diagram, and where they see it in the figure. 5.3 gives no equations: students write their own."
+ },
+ "goal": "Students write and solve an equation for unknown angles from the angle relationships in a figure. They explain in writing which angles the equation describes.",
+ "rigorCheck": "Does every student still make the Elena-or-Diego choices, then write, solve and explain their own equation for each 5.3 figure?",
+ "watchFor": {
+  "5.1": "“Tyler’s right. They both look like 45.”",
+  "5.2": "“Number 3 is Diego’s. There are two w’s.”",
+  "5.3": "“m + 66 = 120, so m is 54.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "5.1",
+   "kind": "im-misconception",
+   "see": "A student reaches for a protractor: “I’ll just measure a and b.”",
+   "means": "Measuring gives numbers, but the question is whether the figure alone tells us a and b.",
+   "say": "Without measuring, what does the figure tell you for sure?",
+   "dont": "Let them measure and call it done.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may want to use tools from their geometry toolkits to measure the angles."
+  },
+  {
+   "id": "m2",
+   "activityId": "5.2",
+   "kind": "student-thinking",
+   "see": "On the third diagram, a student circles Diego’s 2w + 35 = 90: “There are two w’s, so it’s 2w.”",
+   "means": "They match the equation to the labels. Only one w is inside the right angle; the other is outside it.",
+   "say": "Which angles make up the right angle? Trace it.",
+   "dont": "Tell them the lower w isn’t part of it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student to the right angle in the figure",
+    "Had them find which angles fill it",
+    "Didn’t point out the extra w for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "5.2",
+   "kind": "im-misconception",
+   "see": "A student stops at the last diagram: “I don’t get either equation. Where does 148 go?”",
+   "means": "The equations don’t help yet. Labeling the angles they can find first, like the right angle, shows the relationships.",
+   "say": "Which angles can you label first? Where is a right angle?",
+   "dont": "Choose the equation and solve it for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "encourage them to start with the diagram and label any angles they can figure out with their degree measure.",
+   "rehearse": true,
+   "criteria": [
+    "Had the student label angles before choosing an equation",
+    "Asked where a right angle or a straight angle is",
+    "Didn’t choose or solve the equation for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "5.2",
+   "kind": "student-thinking",
+   "see": "A pair argues over the last diagram: “Elena’s right, so Diego has to be wrong.”",
+   "means": "They expect one right equation per figure. Here both work, from different angle relationships.",
+   "say": "Solve both. Do you get the same angles?",
+   "dont": "Tell them which one to pick.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Does either method get us the same answer for both unknown angle measures?"
+  },
+  {
+   "id": "m5",
+   "activityId": "5.3",
+   "kind": "im-misconception",
+   "see": "A student at the last figure: “There’s no 90 or 180 here. I can’t write an equation.”",
+   "means": "They look only for right and straight angles. Here the 120-degree angle and the split angle are vertical angles.",
+   "say": "Which angle is across from the 120? What do you know?",
+   "dont": "Write the equation for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "prompt them to look for any angles that are vertical, complementary, or supplementary to get them started."
+  },
+  {
+   "id": "m6",
+   "activityId": "5.3",
+   "kind": "student-thinking",
+   "see": "A student writes beside the last figure: “m + 66 = 120, m = 54.”",
+   "means": "They found the vertical angles, the hard part. But the split angle has two m’s, not one.",
+   "say": "Point to every part of the angle across from the 120.",
+   "dont": "Tell them to write 2m.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the parts of the split angle",
+    "Had them check the equation against the figure",
+    "Didn’t give them the 2m or the 27"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "5.3",
+   "kind": "language",
+   "see": "In partner talk, a student points at the figure with the perpendicular lines: “2x + 23 = 90. I just knew.”",
+   "means": "The equation is right. They need to say which angles fill the right angle, and why the lower x counts.",
+   "byBand": {
+    "emerging": {
+     "say": "Which angles make the right angle? Show me.",
+     "move": "They trace the right angle between the perpendicular lines, then tap x, the 23 and the angle across from the lower x. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They trace the right angle with a finger, then tap each angle inside it."
+    },
+    "developing": {
+     "say": "Which angles are vertical angles? Say it with the frame.",
+     "move": "With the supports for their level, they tell a partner which angles fill the right angle, and why the lower x matches one of them. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark the two vertical angles on the figure and write the equation beside them."
+    },
+    "expanding": {
+     "say": "Explain the 2x so a listener could check it.",
+     "move": "They explain which angles fill the right angle, which are vertical angles, and why that gives two x’s. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write the equation under the figure and point to the angle each part stands for."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level which angles fill the right angle",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "5.3",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Work time is over. Selected students are about to share how they found the angles.",
+   "means": "Discussion Supports let listeners challenge, add to or clarify an idea. Gestures on the figures carry the angle words.",
+   "say": "Who can add to that, or say it more clearly?",
+   "runSheet": [
+    {
+     "step": "A selected student shares how they found one angle, pointing to the figure (IM)."
+    },
+    {
+     "step": "Invite others to challenge, elaborate on or clarify the idea, in more precise words (IM)."
+    },
+    {
+     "step": "Have students show vertical, complementary or supplementary angles with gestures on the figure (IM)."
+    },
+    {
+     "step": "Ask whether anyone used a different equation, and whether they got the same answer (IM)."
+    }
+   ],
+   "dont": "Rephrase each idea yourself instead of asking the class.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "invite other students to challenge an idea, elaborate on an idea, or clarify the idea using improved mathematical language.",
+   "rehearse": true,
+   "criteria": [
+    "Asked listeners to challenge, add to or clarify",
+    "Had speakers point to the angles on the figure",
+    "Let students, not the teacher, sharpen the words"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "5.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "A student shares at the board, pointing: “This plus this plus this is that.” Nobody asks anything.",
+   "means": "The gestures show the angles, but the words don’t. Listeners can’t check an equation they can’t hear.",
+   "say": "Which angle is “this”? Who can say it with names?",
+   "dont": "Say the equation for them and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Encourage students to demonstrate central concepts of the angle relationships (e.g., complementary, supplementary, vertical) multi-modally by explaining their reasoning using images of the angles as well as gestures.",
+   "rehearse": true,
+   "criteria": [
+    "Kept the gestures and asked for words with them",
+    "Asked a listener to clarify, not the teacher",
+    "Didn’t say the equation for them"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "5.1",
+   "type": "error",
+   "says": "“Tyler’s right. They both look like 45.”",
+   "why": "They read the figure by eye and assume the two unknown angles are equal.",
+   "shows": "They know the angles fill 90 degrees. Seeing that the split could be anywhere is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.1",
+   "type": "build",
+   "says": "“All we know is a + b = 90. They could be 30 and 60.”",
+   "why": "They use what the figure gives for sure and test other values.",
+   "shows": "They see when a figure has too little information, IM’s answer.",
+   "from": "im",
+   "evidence": "All we know for sure is that \\(a+b=90\\)."
+  },
+  {
+   "activityId": "5.2",
+   "type": "error",
+   "says": "“Number 3 is Diego’s. There are two w’s.”",
+   "why": "They count labels instead of finding which angles make the right angle.",
+   "shows": "They link letters in the equation to labels in the figure. Checking which angles fill the whole is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.2",
+   "type": "error",
+   "says": "“Number 1 is Elena’s. x = 35, they’re across from each other.”",
+   "why": "They mix up the angle across from the 35 with the one beside it.",
+   "shows": "They know vertical angles are equal. Telling across from beside is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.2",
+   "type": "build",
+   "says": "“The middle angle is across from the 35, so it’s 35 too. That’s 2w + 35 = 90.”",
+   "why": "They label the angle they can find first, then read the right angle.",
+   "shows": "They combine vertical angles with a right angle, as in the fourth diagram.",
+   "from": "im",
+   "evidence": "Elena’s equation: \\(2w+35=90\\). Solution: 27.5."
+  },
+  {
+   "activityId": "5.2",
+   "type": "almost",
+   "says": "“27.5 can’t be right. Angles are whole numbers.”",
+   "why": "Every angle they have met so far was a whole number of degrees.",
+   "shows": "They check their answer for sense. Seeing that 27.5 degrees is a real angle is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.2",
+   "type": "build",
+   "says": "“Elena and Diego are both right on the last one. w is 32 and x is 58.”",
+   "why": "They see two angle relationships in one figure.",
+   "shows": "They know different equations can describe the same figure.",
+   "from": "im",
+   "evidence": "Both equations. \\(w=32\\) and \\(x=58\\)."
+  },
+  {
+   "activityId": "5.3",
+   "type": "error",
+   "says": "“m + 66 = 120, so m is 54.”",
+   "why": "They see the vertical angles but count one m, not two.",
+   "shows": "They find the hard relationship. Checking every part of the split angle is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.3",
+   "type": "almost",
+   "says": "“x + 23 = 90, so x is 67.”",
+   "why": "They see the right angle but miss that the lower x is across from the unmarked angle.",
+   "shows": "They use the perpendicular lines. Finding the second x inside the right angle is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.3",
+   "type": "build",
+   "says": "“w + 124 = 180. They’re on a line, so w is 56.”",
+   "why": "They see two adjacent angles on a line and write what they add to.",
+   "shows": "They write and solve an equation from a supplementary pair.",
+   "from": "im",
+   "evidence": "\\(w+124=180\\)"
+  },
+  {
+   "activityId": "5.3",
+   "type": "stretch",
+   "says": "“I did 2(w + 124) = 360. The four angles go all the way around.”",
+   "why": "They use the full turn and both pairs of vertical angles.",
+   "shows": "They write a second equation for the same angle, IM’s goal for the synthesis.",
+   "from": "im",
+   "evidence": "\\(2(w+124)=360\\)"
+  },
+  {
+   "activityId": "5.3",
+   "type": "language",
+   "says": "“It’s 27. I did 120 minus 66, then half.”",
+   "why": "The reasoning is ahead of the words for it.",
+   "shows": "They solved it. Saying which angles are vertical angles, and why there are two m’s, is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.3",
+   "type": "stretch",
+   "says": "“I measured about 45, 27 and 18. So a + b + c is 90?”",
+   "why": "They measure, then look for an exact value in the extension’s squares.",
+   "shows": "They conjecture from measurements and want a reason, IM’s extension.",
+   "from": "im",
+   "evidence": "Use your measurements to conjecture about the value of \\(a+b+c\\)."
+  }
+ ],
+ "predict": {
+  "context": "Students find the unknown angles in four figures. No equations are given: they write their own for each figure, then solve it.",
+  "question": "Will students’ own equations match the figures the way their Elena-or-Diego choices did? What will the last figure look like?",
+  "countQuestion": "How many students will write a correct equation for the last figure, with 120, 66 and two m’s?",
+  "countUnit": "students will write a correct equation for the last figure.",
+  "tell": "If few do, students will count one m, like m + 66 = 120. Ask them to point to every part: the first crux moment you’ll rehearse.",
+  "activityIds": [
+   "5.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "equation",
+   "vertical angles",
+   "complementary",
+   "supplementary",
+   "so",
+   "because",
+   "make up"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In partner talk, they point to the angles that make up the whole. In the synthesis, they show the angles with gestures as a classmate explains. They can work it out first in any language they share with a partner.",
+    "frame": "Angles ___ and ___ are ___ angles. My equation is ___.",
+    "does": "They can show which angles make up a right angle, a straight angle or a vertical angle.",
+    "reaching": "Naming the angle relationship, and writing the equation that goes with it.",
+    "stretch": "Angles ___ and ___ are ___ angles, so ___ is ___ degrees."
+   },
+   "developing": {
+    "entry": "In partner talk, they explain one equation with their supports. In the synthesis, they say whether they used a different equation. They can work it out first in any language they share with a partner.",
+    "frame": "Angles ___ and ___ are ___ angles, so ___. My equation is ___, and ___ is ___ degrees.",
+    "does": "They can write and solve the equation and point to the angles.",
+    "reaching": "Explaining which angles the equation describes, and why, with the relationship’s name.",
+    "stretch": "I could also write ___, because ___."
+   },
+   "expanding": {
+    "entry": "In the synthesis, they explain one figure aloud, then challenge or add to a classmate’s equation. They can work it out first in any language they share with a partner.",
+    "frame": "My equation is ___, because angles ___ and ___ are ___ angles, so ___. That makes ___ equal to ___ degrees.",
+    "does": "They can explain in their own words how they found an angle.",
+    "reaching": "Explaining each equation with the relationship’s name, and comparing two equations for one figure.",
+    "stretch": "Another equation, ___, gives the same answer, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "5.1",
+   "note": "If short, poll and hear one reason, then show IM’s second figure. Keep its equation: it sets up angles with the same measure."
+  },
+  {
+   "activityId": "5.2",
+   "note": "If short, move fast through the first four diagrams. Never cut the last one, where both equations work."
+  },
+  {
+   "activityId": "5.3",
+   "note": "Three Reads is tight in 10 minutes: keep each read to one question. Never cut the last figure or the different equations."
+  }
+ ],
+ "neverCut": [
+  "Every student picks and solves an equation in 5.2",
+  "Students write their own equations in 5.3",
+  "Different equations for one figure, shared",
+  "Each equation tied to angles on the figure"
+ ],
+ "inClass": {
+  "launch": "This time there’s no Elena or Diego. Write your own equation for each figure.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m6",
+   "m7",
+   "m9"
+  ],
+  "sequence": [
+   "A student who wrote w + 124 = 180 for the first figure",
+   "A student who wrote 2(w + 124) = 360 for the same figure",
+   "A student who wrote 2m + 66 = 120 for the last figure, pointing to each part"
+  ]
+ },
+ "beforeClass": [
+  "The warm-up figure and IM’s second figure, with both unknown angles marked a, ready to display (IM).",
+  "Calculators for students who want them in 5.2 and 5.3 (IM).",
+  "For 5.3’s synthesis: the four figures up, with room to write students’ equations beside each."
+ ]
+}

@@ -1,0 +1,264 @@
+{
+  "code": "7.6.20",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Apply properties of operations to justify (orally and in writing) that expressions are equivalent.",
+    "Generate an expression that is equivalent to a given expression with fewer terms.",
+    "Interpret different methods for determining whether expressions are equivalent, and evaluate (orally) their usefulness."
+  ],
+  "clo": {
+    "content": "Students will write expressions with fewer terms that are equivalent to the expressions they start with.",
+    "language": "Students will explain out loud and in writing why two expressions are equivalent, naming the commutative or distributive property."
+  },
+  "frames": [
+    "By the ___ property, ___ is equivalent to ___.",
+    "I disagree because ___ is not equivalent to ___. When x is ___, ___."
+  ],
+  "lessonSynthesis": [
+    "Consider asking students to choose one of these questions, think about it quietly for a few minutes, and then explain it to their partner either verbally or in writing. Their partner listens or reads carefully, and asks any clarifying questions if they don't fully understand.",
+    "“What are some ways we can tell that \\(7x+2\\) is not equivalent to \\(9x\\)?”",
+    "“Someone is doubtful that \\(3b-8b\\) is equivalent to \\(\\text-5b\\), but they do understand the distributive property. How could you convince them that these expressions are equivalent?”",
+    "“What are some ways we could rearrange the terms in the expression \\(\\text-2x+6y-6x+15y\\) and create an equivalent expression?”"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. \\(8x\\)",
+        "2. \\(12x-3y\\)"
+      ],
+      "strongSentence": "By the commutative property, 10x − 3y + 2x is equivalent to 10x + 2x − 3y. By the distributive property, that is 12x − 3y. In the same way, 10x − 2x is 8x.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 35,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "20.1": {
+      "stamp": "Each move that rewrites an expression has a reason: a property, or subtraction as adding the opposite. 8a − (8a − 8) is 8, because subtracting −8 adds 8.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Sample responses:",
+          "1. Associative property: The convention is to add left to right so \\(5+2\\) is added first, but the associative property says grouping differently with addition gives the same result.",
+          "2. Distributive property: \\(11a-2a=(11-2)a=9a\\)",
+          "3. Subtraction can be written as adding the opposite, and then the order can be switched with the commutative property: \\(7a+4-2a=7a+4+\\text-2a=7a+\\text-2a+4\\).",
+          "4. Subtracting a negative is the same as adding its opposite, and then the distributive property means \\(8a-(8a-8)=8a-(8a+\\text-8)=8a-8a-\\text-8=8\\)."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "By the ___ property, ___ is equivalent to ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Name a property for each move: associative, distributive, commutative (IM).",
+        "Write subtraction as adding the opposite (IM).",
+        "Substitute a value for a to check a statement."
+      ],
+      "pairs": [
+        {
+          "error": "Reading 8a − (8a − 8) as 8a − 8a − 8, which is −8.",
+          "bpq": "Put 1 in for a. What do you get?"
+        },
+        {
+          "error": "Naming the move without the property: “You just switch them.”",
+          "bpq": "Which property lets you switch the order?"
+        }
+      ],
+      "reads": {
+        "r1": "We explain why four statements are true.",
+        "r2": "Each statement rewrites an expression: grouping, joining terms, moving a term, or subtracting brackets.",
+        "r3": "Explain why each statement is true, with a property where you can."
+      },
+      "monitor": {
+        "directionsCfs": "Explain why each statement is true (IM). Give a signal when you have an explanation.",
+        "grouping": "30 seconds of quiet think time per statement, then the whole class (IM).",
+        "strategies": "Who names a property for each move (IM). Who says 8a − (8a − 8) is −8."
+      },
+      "synthesis": {
+        "prompts": [
+          "Why is each statement true?",
+          "Who can restate ___’s reasoning in a different way?",
+          "Did anyone have the same reason but would explain it differently?",
+          "Do you agree or disagree? Why?"
+        ],
+        "stamps": [
+          "Subtraction can be written as adding the opposite, and then the order can be switched with the commutative property (IM).",
+          "Distributive property: 11a − 2a = (11 − 2)a = 9a (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Put 1 in for a. What do you get?” If they stall: “What is 8 minus 0?” Let the student find that the statement is true.",
+        "Ask: “Which property lets you switch the order?” Let the student name the commutative property."
+      ]
+    },
+    "20.2": {
+      "stamp": "Substituting values can show two expressions are not equivalent, but can’t prove they are. Properties do: 7a + 5b − 3a + 4b is equivalent to 4a + 9b.",
+      "exemplar": {
+        "imResponse": [
+          "1. Answers vary. Sample responses:",
+          "First row: Write products as sums (distributive property).",
+          "Second row: Group first set of \\(a\\)'s differently (associative property).",
+          "Third row: Switch second and third groups of addends (commutative property).",
+          "Fourth row: Subtract an addend from itself to get 0: \\(a+a+a-(a+a+a)\\).",
+          "Fifth row: Group all the \\(b\\)'s together (associative property).",
+          "Sixth row: Write sums as products (distributive property).",
+          "2. Answers vary. Sample responses:",
+          "First row: Write subtraction as addition.",
+          "Second row: Switch 2nd and 3rd terms (commutative property).",
+          "Third Row: Write sums as products (distributive property).",
+          "Fourth row: Evaluate numerical expressions."
+        ],
+        "strongSentence": "By the commutative property, 7a + 5b + (−3a) + 4b is equivalent to 7a + (−3a) + 5b + 4b. By the distributive property, that is 4a + 9b, so Diego is right.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 34,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Substitute a = 4 and b = 3, then other values, into all three expressions (IM).",
+        "Write out every a and b, then regroup them (IM).",
+        "Write subtracting 3a as adding −3a, switch terms, then use the distributive property (IM).",
+        "Use a value to show Jada’s is not equivalent, and properties to show Diego’s is (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Deciding both are equivalent because both give 43 when a = 4 and b = 3 (IM).",
+          "bpq": "Try a as 1 and b as 1. Still equal?"
+        },
+        {
+          "error": "Agreeing with Jada: moving 3a without its minus sign.",
+          "bpq": "Which sign goes with 3a?"
+        },
+        {
+          "error": "Describing the rows as “moving things around,” with no property (IM).",
+          "bpq": "What changed from this row to the next?"
+        }
+      ],
+      "reads": {
+        "r1": "Diego and Jada each write an expression with fewer terms. Who is right?",
+        "r2": "The original is 7a + 5b − 3a + 4b. Jada says 10a + 1b; Diego says 4a + 9b.",
+        "r3": "Explain why each row is equivalent to the row before it."
+      },
+      "monitor": {
+        "directionsCfs": "Explain each row: “By the ___ property, ___ is equivalent to ___.”",
+        "grouping": "Pairs: 6–7 minutes of quiet work and partner talk, then the whole class (IM).",
+        "strategies": "Where students use the distributive and commutative properties (IM). Who stops after a = 4 and b = 3. Who agrees with Jada."
+      },
+      "synthesis": {
+        "prompts": [
+          "How do we know Diego’s steps don’t change the value of the expression?",
+          "Where did Diego use the distributive property? The commutative property?",
+          "Which method do you prefer for telling whether expressions are equivalent: substituting values, or properties?",
+          "Can you check every value of a and b?"
+        ],
+        "stamps": [
+          "While checking values can give us useful information, there is usually no way to check all possible values (IM).",
+          "That is why it is important to have some algebraic methods to rely on (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Try a as 1 and b as 1. Still equal?” If they stall: “Do equivalent expressions match for some values, or for all of them?” Let the pair find that Jada’s differs.",
+        "Ask: “Which sign goes with 3a?” Let the student find that 7a and −3a make 4a.",
+        "Ask: “What changed from this row to the next?” Let the student name the move, then the property."
+      ]
+    },
+    "20.3": {
+      "stamp": "A missing term keeps x terms and numbers apart. In Set B the subtraction applies to the whole missing expression, so 6x − (2x + 10) is 4x − 10.",
+      "exemplar": {
+        "imResponse": [
+          "Set A",
+          "1. \\(6x+4x=10x\\)",
+          "2. \\(6x+\\text-4x=2x\\)",
+          "3. \\(6x+\\text-16x=\\text-10x\\)",
+          "4. \\(6x+\\text-6x=0\\)",
+          "5. \\(6x+(10-6x)=10\\)",
+          "Set B",
+          "1. \\(6x-4x=2x\\)",
+          "2. \\(6x-(\\text-4x)=10x\\)",
+          "3. \\(6x-5x=x\\)",
+          "4. \\(6x-(6x-6)=6\\)",
+          "5. \\(6x-(2x+10)=4x-10\\)"
+        ],
+        "strongSentence": "By the distributive property, 6x − (2x + 10) is equivalent to 6x − 2x − 10, which is 4x − 10. So the missing term is 2x + 10, not 2x − 10.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 34,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Write out 6 x’s and 10 x’s: 4 more x’s are needed (IM).",
+        "Use the distributive property: x(6 + ?) = 10x, so ? is 4 (IM).",
+        "Keep x terms and numbers apart: 6x + (10 − 6x) = 10 (IM).",
+        "Put the answer back in, in brackets, and simplify to check."
+      ],
+      "pairs": [
+        {
+          "error": "Writing 2x − 10 for 6x − ? = 4x − 10: matching the right side piece by piece.",
+          "bpq": "Put your answer in, in brackets. What do you get?"
+        },
+        {
+          "error": "Writing 4 for 6x + ? = 10: combining x terms and numbers (IM).",
+          "bpq": "Try x as 2. Is 6x + 4 equal to 10?"
+        },
+        {
+          "error": "Writing −4x for 6x + ? = −10x.",
+          "bpq": "Put −4x in. What do 6x and −4x make?"
+        },
+        {
+          "error": "Agreeing or disagreeing with no reason: “It’s wrong.”",
+          "bpq": "Why is it not equivalent? Use the frame."
+        }
+      ],
+      "reads": {
+        "r1": "Replace each ? so the left side is equivalent to the right side (IM).",
+        "r2": "6x and a missing term on the left, 10x on the right. Some right sides are numbers, like 0 or 10.",
+        "r3": "After Set A: check with a partner and resolve disagreements, then move on to Set B (IM)."
+      },
+      "monitor": {
+        "directionsCfs": "Find each missing term, then explain: “By the ___ property, ___ is equivalent to ___.”",
+        "grouping": "Pairs: Three Reads, Set A, a partner check, then Set B, then the whole class (IM).",
+        "strategies": "Who writes out the x’s, and who uses the distributive property (IM). Who writes 2x − 10 in Set B."
+      },
+      "synthesis": {
+        "prompts": [
+          "Do you agree or disagree? Which property shows it?",
+          "Why didn't you combine x terms and numbers?",
+          "How did you decide on the components of the missing term?",
+          "Did you use the commutative property? The distributive property?"
+        ],
+        "stamps": [
+          "Combining x terms and numbers: “Rewriting expressions using the properties of multiplication or the distributive property shows why this doesn't result in an equivalent expression” (IM).",
+          "6x − (2x + 10) is equivalent to 4x − 10: the subtraction applies to the whole missing expression."
+        ]
+      },
+      "responses": [
+        "Ask: “Put your answer in, in brackets. What do you get?” If they stall: “What is 6x minus 2x, then minus negative 10?” Let the pair find the plus 10.",
+        "Ask: “Try x as 2. Is 6x + 4 equal to 10?” Let the student find that the missing term needs both a number and an x term.",
+        "Ask: “Put −4x in. What do 6x and −4x make?” Let the student find the missing term is −16x.",
+        "Ask: “Why is it not equivalent? Use the frame.” If they stall: “If x is 2, what is 6x + 4?” Let the student give the reason."
+      ]
+    }
+  }
+}

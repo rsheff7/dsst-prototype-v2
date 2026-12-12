@@ -1,0 +1,417 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 19.2 (Factoring and Expanding with Negative Numbers). It is the lesson’s only activity besides the warm-up, and the cool-down (expand −1/2(−2x + 4y), factor 26a − 10) is the same work. IM’s narrative says the 6a − 2b row is where students figure out how to factor from structure, before any procedure.",
+  "IM’s English-learner support for 19.2 is MLR3 Clarify, Critique, Correct, at the synthesis: IM’s incorrect response says 6a − 2b is 4(a − b) because 6 − 2 is 4. The run-routine (m9) follows it. m10 (the teacher fixes it for the class) is the catalog’s MLR 3 breakdown.",
+  "Testable object: each pair’s table, row by row, with a reason for each row. IM’s launch asks for it (“One partner writes the equivalent expression and explains their reasoning while the other listens.”), and the synthesis displays the correct expressions to test it.",
+  "Goal: IM gives two goals. The cool-down (expand one expression, factor another) tests goal 1: apply the distributive property to expand or factor with negative coefficients, and explain the reasoning. Goal 2 (comprehend “expand” and “factor”) is carried by the precise terms and IM’s lesson synthesis.",
+  "unit.json’s language progression lists Lesson 19 under justify (“reasoning about the distributive property”), so the function is justify. IM’s goal says “explain”; the plan adds Explain as the second function. unit.json has no productive terms for Lesson 19; “factor (an expression)” and “expand (an expression)” are receptive here and productive in Lesson 22. Premo made expand, factor, equivalent and distributive property precise, from IM’s goals, glossary and lesson synthesis.",
+  "IM’s own moments: −(2x − 3y) needing care (m3, IM’s synthesis), the stuck student and IM’s organizer line (m6, IM’s misconception), partners resolving a disagreement (m7, IM’s launch, with IM’s “Rewrite subtraction as adding the opposite.”), and the MLR 3 moments (m9, m10). Premo’s: −4 for 2 − 3 · 4 (m1), 3 for 2 − (3 + 4) (m2), 2(3a − 2b) (m4), −8w − 20z (m5), the language moment (m8).",
+  "Math checked. 19.1: 2 + 3 · 4 = 14; (2 + 3)(4) = 20 = 2 · 4 + 3 · 4; 2 − 3 · 4 = 2 − 12 = −10 (left to right gives −1 · 4 = −4); 2 − (3 + 4) = 2 − 7 = −5 = 2 − 3 − 4 (2 − 3 + 4 gives 3). 19.2, every row expanded back: −3(5 − 2y) = −15 + 6y; 5(a − 6) = 5a − 30; 2(3a − b) = 6a − 2b; −4(2w − 5z) = −8w + 20z; −(2x − 3y) = −2x + 3y; 5(4x − 2y + 3z) = 20x − 10y + 15z; k(4 − 17) = 4k − 17k; a(10 − 13) = 10a − 13a = −3a; −2x(3y − z) = −6xy + 2xz; b(a − c − 3d) = ab − bc − 3bd; −x(3y − z + 4w) = −3xy + xz − 4xw. IM’s flawed response: 4(a − b) = 4a − 4b, not 6a − 2b. 2(3a − 2b) = 6a − 4b, not 6a − 2b. Cool-down: −1/2 · −2x = x, −1/2 · 4y = −2y; 2(13a − 5) = 26a − 10.",
+  "IM’s text: the image description for the 19.2 diagrams says “neagtive” (for “negative”), and the student summary’s descriptions say “wtih”. The extension asks for the fewest terms but IM’s answer, 1/4(x + 7), is in factored form (x/4 + 7/4 is two terms); both are equivalent. Practice problem 2 reads “How can Kiran use this example to Lin understand factoring?” (a word missing). IM’s narrative example is 17a − 13a; the task row is 10a − 13a. Nothing in IM’s maths looked wrong.",
+  "IM’s web text does not number the warm-up problems or the table rows. Premo’s cards name each by its expression.",
+  "Expressions are written in plain text in this file (−, ·), so Collab shows them as they are."
+ ],
+ "crux": "19.2",
+ "cruxWhy": "19.2 is where students expand and factor with negative numbers, as the cool-down asks. The 6a − 2b row is where they work out factoring for themselves. IM’s language support for 19.2 is Clarify, Critique, Correct, at the synthesis.",
+ "object": {
+  "name": "each pair’s table with a reason for each row",
+  "what": "Partners take turns: one writes the equivalent expression for a row and says why, the other checks. The synthesis displays the correct rows and IM’s incorrect 6a − 2b."
+ },
+ "goal": "Students use the distributive property to expand and factor expressions with negative numbers. They justify, out loud and with diagrams, why the two expressions are equivalent.",
+ "rigorCheck": "Does every pair still write each row themselves, give a reason their partner can check, and face −(2x − 3y) and 6a − 2b?",
+ "watchFor": {
+  "19.1": "Working 2 − 3 · 4 left to right and getting −4.",
+  "19.2": "Writing −2x − 3y for −(2x − 3y): the negative reaches only the first term."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "19.1",
+   "kind": "student-thinking",
+   "see": "A student signals for 2 − 3 · 4: “−4. Two minus three is −1, times 4.”",
+   "means": "They work left to right. Multiplying comes first, so it is 2 − 12, which is −10.",
+   "say": "In 2 + 3 · 4, what did you do first?",
+   "dont": "Tell them the order of operations rule.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the first problem they solved",
+    "Let them decide what comes first",
+    "Didn’t recite the rule for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "19.1",
+   "kind": "student-thinking",
+   "see": "A student shares for 2 − (3 + 4): “3. I took away 3 and added 4.”",
+   "means": "The minus reached only the 3. You take away all of 3 + 4, so it is 2 − 3 − 4. The same slip comes back in −(2x − 3y).",
+   "say": "How much are you taking away from 2?",
+   "dont": "Write 2 − 7 on the board for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked how much is taken away",
+    "Let the student find that both numbers are taken away",
+    "Didn’t work it out on the board for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "19.2",
+   "kind": "student-thinking",
+   "see": "A pair writes −2x − 3y for −(2x − 3y): “The minus goes on the front.”",
+   "means": "They put the negative on the first term only. −(2x − 3y) is −1 times each term, and −1 times −3y is 3y.",
+   "say": "Put −1 on the side of a diagram. What goes in each box?",
+   "dont": "Tell them that two negatives make a positive.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Expanding the term \\(\\text-(2x-3y)\\) may require particular care.",
+   "rehearse": true,
+   "criteria": [
+    "Asked the pair to treat the negative as −1",
+    "Had them multiply −1 by each term in a diagram",
+    "Didn’t give them a sign rule"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "19.2",
+   "kind": "student-thinking",
+   "see": "A student writes 2(3a − 2b) for 6a − 2b: “2 goes into 6a, so it’s 3a.”",
+   "means": "They found a common factor and divided the first term. The second term must be divided too: 2 times −b is −2b.",
+   "say": "Expand your answer. Do you get 6a − 2b back?",
+   "dont": "Fix the second term for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m5",
+   "activityId": "19.2",
+   "kind": "student-thinking",
+   "see": "A student writes −8w − 20z for −4(2w − 5z).",
+   "means": "The first product is right. −4 times −5z is positive, so the second term is +20z.",
+   "say": "Show me the box for −4 times −5z.",
+   "dont": "Change the sign for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m6",
+   "activityId": "19.2",
+   "kind": "student-thinking",
+   "see": "A student stops at 10a − 13a: “There’s no number that goes into both.”",
+   "means": "They look for a common number. Each term also has the factor a, so a(10 − 13) works.",
+   "say": "Draw an organizer and think about how the organizer represents terms in the expression.",
+   "dont": "Write a on the side of the diagram for them.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "If students are unsure how to proceed, remind them of tools and understandings they have seen recently that would be helpful."
+  },
+  {
+   "id": "m7",
+   "activityId": "19.2",
+   "kind": "teacher-move",
+   "see": "A pair calls you over for −2x(3y − z): “Who’s right? −6xy + 2xz or −6xy − 2xz?”",
+   "means": "IM wants partners to resolve it themselves. Rewriting 3y − z as 3y + −z shows −2x times −z.",
+   "say": "Rewrite subtraction as adding the opposite.",
+   "dont": "Tell them who is right.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "If the partner disagrees, they work to resolve the discrepancy before moving to the next row."
+  },
+  {
+   "id": "m8",
+   "activityId": "19.2",
+   "kind": "language",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "A partner points to 2(3a − b) for 6a − 2b: “I took the 2 out.”",
+   "means": "The factoring is right, but the reason is missing. They need to say that 2 is a factor of each term.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to each term. What times the factor gives it?",
+     "move": "They point to each box of the organizer, say what multiplies to give it, then use the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw the organizer, write the factor on the side and point to each product."
+    },
+    "developing": {
+     "say": "Use the frame. What is a factor of each term?",
+     "move": "With the supports for their level, they tell a partner the factor of each term, then the factored expression. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They fill in an organizer and circle the factor each term shares."
+    },
+    "expanding": {
+     "say": "Explain why it is equivalent, then expand to check.",
+     "move": "They justify the factoring with the distributive property, then expand it back to check. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw the organizer for the factored and the expanded expression side by side."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what each term is made of",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "19.2",
+   "kind": "run-routine",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "Pairs have finished the table. Before rows are shared, you show: “6a − 2b is 4(a − b) because 6 − 2 is 4 and (a − b) is left on its own.”",
+   "means": "Clarify, Critique, Correct (MLR 3) gives students someone else’s flawed reasoning to fix. This one subtracts the numbers instead of finding a factor of each term.",
+   "say": "What did this student do? Is it equivalent?",
+   "runSheet": [
+    {
+     "step": "Show IM’s incorrect response for 6a − 2b."
+    },
+    {
+     "step": "Pairs clarify: what did the writer do with the 6 and the 2?"
+    },
+    {
+     "step": "Pairs critique: expand 4(a − b). Is it 6a − 2b?"
+    },
+    {
+     "step": "Pairs write a correct response with a reason, then share one."
+    }
+   ],
+   "dont": "Skip the incorrect response and go straight to the answers.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Present an incorrect response for one of the expanded expressions in the table.",
+   "rehearse": true,
+   "criteria": [
+    "Showed the incorrect response before pairs shared their rows",
+    "Had pairs say what the writer did before judging it",
+    "Pressed for a check by expanding"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "19.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "A pair calls out: “It should be 2(3a − b).” You start rewriting the response on the board.",
+   "means": "Clarify, Critique, Correct (MLR 3) has slipped: the flawed response is there for students to fix. If you fix it, no one has said why 4(a − b) is wrong.",
+   "say": "Why isn’t 4(a − b) equivalent? Show us, then you fix it.",
+   "dont": "Write the correct response for the class.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "for students to improve upon the written work by correcting errors and clarifying meaning.",
+   "rehearse": true,
+   "criteria": [
+    "Handed the fix back to the pair",
+    "Asked for the reason it is not equivalent",
+    "Didn’t rewrite the response yourself"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "19.1",
+   "type": "build",
+   "says": "“(2 + 3)(4) is 20. Or 2 times 4 plus 3 times 4.”",
+   "why": "They see the distributive property in a number problem.",
+   "shows": "They can expand a product, which 19.2 builds on.",
+   "from": "im",
+   "evidence": "Point out that we can also know that the second expression is 20 by using the distributive property"
+  },
+  {
+   "activityId": "19.1",
+   "type": "error",
+   "says": "“2 − 3 · 4 is −4.”",
+   "why": "They work left to right, subtracting before multiplying.",
+   "shows": "They can do each step. The order is what to fix.",
+   "from": "premo"
+  },
+  {
+   "activityId": "19.1",
+   "type": "error",
+   "says": "“2 − (3 + 4) is 3. Take away 3, add 4.”",
+   "why": "The minus reaches only the first number in the parentheses.",
+   "shows": "They know parentheses group numbers. Taking away the whole group is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "19.2",
+   "type": "build",
+   "says": "“I drew the boxes: −3 times 5 is −15, −3 times −2y is 6y.”",
+   "why": "They use the organizer from the first row.",
+   "shows": "They can multiply the factor by each term.",
+   "from": "im",
+   "evidence": "Draw an organizer and think about how the organizer represents terms in the expression."
+  },
+  {
+   "activityId": "19.2",
+   "type": "error",
+   "says": "“−(2x − 3y) is −2x − 3y.”",
+   "why": "The negative reaches only the first term.",
+   "shows": "They know the negative changes the expression. Reading it as −1 times each term is next.",
+   "from": "im",
+   "evidence": "Expanding the term \\(\\text-(2x-3y)\\) may require particular care."
+  },
+  {
+   "activityId": "19.2",
+   "type": "error",
+   "says": "“−4(2w − 5z) is −8w − 20z.”",
+   "why": "They multiply −4 by 5z, not by −5z.",
+   "shows": "They multiply the factor by each term. The sign of each term is what to check.",
+   "from": "premo"
+  },
+  {
+   "activityId": "19.2",
+   "type": "almost",
+   "says": "“6a − 2b is 2(3a − 2b).”",
+   "why": "They found the common factor but divided only the first term.",
+   "shows": "They can find a factor. Expanding back shows the second term.",
+   "from": "premo"
+  },
+  {
+   "activityId": "19.2",
+   "type": "error",
+   "says": "“6a − 2b is 4(a − b), because 6 − 2 is 4.”",
+   "why": "They subtract the numbers instead of finding a factor of each term.",
+   "shows": "They want a single factor outside. Expanding 4(a − b) shows it fails.",
+   "from": "im",
+   "evidence": "Present an incorrect response for one of the expanded expressions in the table."
+  },
+  {
+   "activityId": "19.2",
+   "type": "build",
+   "says": "“2 is a factor of 6a and of −2b. 2 times 3a is 6a, 2 times −b is −2b.”",
+   "why": "They reason from the organizer backward: products inside, factors outside.",
+   "shows": "They can factor without a taught procedure.",
+   "from": "im",
+   "evidence": "The row with \\(6a-2b\\) is designed to allow students to figure out how to factor by reasoning based on structure they already understand"
+  },
+  {
+   "activityId": "19.2",
+   "type": "build",
+   "says": "“3y − z is 3y + −z. So −2x times −z is 2xz.”",
+   "why": "They rewrite subtraction as adding the opposite.",
+   "shows": "They can keep each sign with its term.",
+   "from": "im",
+   "evidence": "encourage students to employ the strategy of rewriting subtraction as adding the opposite."
+  },
+  {
+   "activityId": "19.2",
+   "type": "stretch",
+   "says": "“10a − 13a is a(10 − 13). That’s just −3a.”",
+   "why": "They factor out a variable, then compute.",
+   "shows": "They are close to combining like terms, the next lesson.",
+   "from": "im",
+   "evidence": "The rows with \\(k(4 - 17)\\) and \\(10a-13a\\) are designed to prepare students for combining like terms in the next lesson."
+  },
+  {
+   "activityId": "19.2",
+   "type": "stretch",
+   "says": "“Every term in ab − bc − 3bd has b, so b goes outside.”",
+   "why": "They treat a variable as a common factor.",
+   "shows": "They can factor when the common factor is a letter.",
+   "from": "premo"
+  },
+  {
+   "activityId": "19.2",
+   "type": "language",
+   "says": "“I took the 2 out.”",
+   "why": "The factoring is ahead of the words for the reason.",
+   "shows": "They factored. Saying that 2 is a factor of each term is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "19.2",
+   "type": "error",
+   "says": "“−2x(3y − z) is −6xy − 2xz.”",
+   "why": "They multiply −2x by z, not by −z.",
+   "shows": "They got the first product. The sign of the second term is what to check.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Pairs take turns on each row of the table. One row asks them to expand −(2x − 3y), with no number in front of the parentheses.",
+  "question": "What will pairs write for −(2x − 3y), and what reason will they give?",
+  "countQuestion": "How many pairs will write −2x + 3y with a reason?",
+  "countUnit": "pairs will write −2x + 3y with a reason.",
+  "tell": "If few do, the negative is reaching only the first term. Ask them to put −1 on the side of a diagram: the third moment you’ll rehearse.",
+  "activityIds": [
+   "19.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR3: Clarify, Critique, Correct",
+  "phase": "synthesis",
+  "produceToday": [
+   "expand",
+   "factor",
+   "equivalent",
+   "distributive property",
+   "each term",
+   "because",
+   "so"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In partner talk, they point to each box of the organizer and say what multiplies to give it. In the synthesis, they say if IM’s response is equivalent. They can work it out first in any language they share with a partner.",
+    "frame": "___ times ___ is ___, so ___ is equivalent to ___.",
+    "does": "They can multiply a factor by each term in an organizer.",
+    "reaching": "Saying why two expressions are equivalent, one term at a time.",
+    "stretch": "I expand ___ to check. I get ___, so they are equivalent."
+   },
+   "developing": {
+    "entry": "In partner talk, they explain each row with their supports. In the synthesis, they say what IM’s response did wrong and fix it. They can work it out first in any language they share with a partner.",
+    "frame": "To expand ___, I multiply ___ by each term, so I get ___.",
+    "does": "They can expand a product with negative numbers.",
+    "reaching": "Factoring with a reason: naming the factor of each term.",
+    "stretch": "I check by expanding ___. I get ___, so the expressions are equivalent."
+   },
+   "expanding": {
+    "entry": "In the synthesis, they critique IM’s response for 6a − 2b and write a correct one, with the reason. They can work it out first in any language they share with a partner.",
+    "frame": "I used the distributive property to ___ because ___ times ___ is ___, so ___ is equivalent to ___.",
+    "does": "They can expand and factor and check one with the other.",
+    "reaching": "Justifying equivalence with the distributive property, and saying why a wrong one fails.",
+    "stretch": "___ is not equivalent to ___ because when I expand it, I get ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "19.1",
+   "note": "If short, do the second and fourth problems only. Keep 2 − (3 + 4): it sets up −(2x − 3y)."
+  },
+  {
+   "activityId": "19.2",
+   "note": "Three Reads is tight in 20 minutes: one question per read, about two minutes. If short, pairs skip the last two rows. Never cut −(2x − 3y), 6a − 2b or IM’s incorrect response."
+  }
+ ],
+ "neverCut": [
+  "A reason for every row, to a partner",
+  "The −(2x − 3y) row",
+  "Factoring 6a − 2b before any procedure",
+  "Fixing IM’s incorrect response for 6a − 2b"
+ ],
+ "inClass": {
+  "launch": "Take turns. One partner writes the row and explains; the other listens and checks.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m3",
+   "m8",
+   "m10"
+  ],
+  "sequence": [
+   "A pair who used an organizer for −(2x − 3y)",
+   "A pair who factored 6a − 2b by finding a factor of each term",
+   "A pair who disagreed and settled it by expanding"
+  ]
+ },
+ "beforeClass": [
+  "Sticky notes or mini whiteboards for the warm-up (IM).",
+  "Blank area diagrams for 19.2, with examples labeled “expanded” and “factored” (IM).",
+  "IM’s incorrect response for 6a − 2b, ready to display for the synthesis (IM).",
+  "Space to display the correct expression for every row."
+ ]
+}

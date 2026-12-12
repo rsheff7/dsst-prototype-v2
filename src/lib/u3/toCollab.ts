@@ -76,7 +76,7 @@ export function plainMath(text: string): string {
       .replace(/\\text\s*/g, '')
       .replace(/\\%/g, '%')
       .replace(/\\\$/g, '$')
-      .replace(/\\left|\\right/g, '')
+      .replace(/\\left|\\right|\\strut/g, '')
       .replace(/\\,|\\!|\\ /g, '')
       .replace(/[{}]/g, ''),
   );

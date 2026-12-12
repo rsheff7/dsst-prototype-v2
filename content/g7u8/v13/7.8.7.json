@@ -1,0 +1,308 @@
+{
+  "code": "7.8.7",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Coordinate (orally) a real-world situation and a chance event that could be used to simulate that situation.",
+    "Perform a multi-step simulation, and use the results to estimate the probability of a compound event in a real-world situation (using words and other representations)."
+  ],
+  "clo": {
+    "content": "Students will simulate a situation with many parts and use the results to estimate a probability.",
+    "language": "Students will explain, out loud and in writing, how a simulation estimates the probability of an event."
+  },
+  "frames": [
+    "One simulation is ___, and ___ stands for ___. The event is ___.",
+    "The event happened in ___ out of ___ simulations, so the probability is about ___."
+  ],
+  "lessonSynthesis": [
+    "Consider asking these discussion questions:",
+    "“How are the simulations in this lesson different from the simulations in the previous lesson?” (These have multiple parts for each experiment. Also, it would be difficult to compute the exact probability, so simulations seem more necessary.)",
+    "“The chance that it will be cloudy on a single day is simulated by rolling a standard number cube twice. How many times will the number cube need to be rolled to simulate a week?” (14 times. It is rolled twice for each day and there are 7 days in a week, so 14 rolls are needed.)",
+    "“Each day, a student randomly reaches into a bowl of fruit and picks one for their lunch that day. To simulate the situation, he creates a spinner with 4 equal sections labeled: apple, orange, watermelon, and peach. Why might this simulation not represent the situation very well?” (Usually watermelons are much larger than the other 3 fruits listed, so there is probably not an equal chance of that being selected, so the spinner should probably have a larger wedge for watermelons.)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. 1 red marble and 2 green marbles (or some multiple of these). Based on the probability of each battery dying, \\(\\frac{1}{3}\\) of the marbles should be red.",
+        "2. \\(\\frac{4}{5}\\) or equivalent."
+      ],
+      "strongSentence": "One simulation is four draws from a bag of 1 red and 2 green marbles, and red stands for a battery that dies. The event happened in 4 out of 5 simulations, so the probability is about 4/5.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 38,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "7.1": {
+      "stamp": "A ski business depends on the weather, and the weather is a matter of chance.",
+      "exemplar": {
+        "imResponse": [
+          "Things students may notice:",
+          "I notice that the business depends on the weather, which is not always predictable.",
+          "I notice that they probably do not have artificial snow and rely on the weather.",
+          "I notice there are a lot of people at this ski place.",
+          "Things students may wonder:",
+          "I wonder what the chance of snow is.",
+          "I wonder what they do if it doesn’t snow.",
+          "I wonder how long the skiing season is."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "One simulation is ___, and ___ stands for ___. The event is ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Notice that the business depends on the weather (IM).",
+        "Wonder what the chance of snow is (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Noticing only the crowds and the fun, not the weather.",
+          "bpq": "What does this business need from the weather?"
+        }
+      ],
+      "reads": {
+        "r1": "Two photos: people buying ski tickets, and people skiing on a hill.",
+        "r2": "Think of one thing you notice and one thing you wonder.",
+        "r3": "Share with a partner, then with the class."
+      },
+      "monitor": {
+        "directionsCfs": "Write one thing you notice and one thing you wonder about the business.",
+        "grouping": "Groups of 2: 1 minute of quiet think time, 1 minute with a partner, then the whole class (IM).",
+        "strategies": "Who notices the weather. Who wonders about the chance of snow. Who notices only the crowds."
+      },
+      "synthesis": {
+        "prompts": [
+          "What did you notice? What did you wonder?",
+          "Do you agree or disagree? Point to the photo.",
+          "What does this business need from the weather?"
+        ],
+        "stamps": [
+          "A ski business depends on snow, and snow is never certain.",
+          "No snow, no skiing: the weather decides whether the business makes money."
+        ]
+      },
+      "responses": [
+        "Ask: “What does this business need from the weather?” If they stall: “What happens to this business if it doesn’t snow?” Let students name what the business needs."
+      ]
+    },
+    "7.2": {
+      "stamp": "In a situation with many parts, one chance experiment stands for each part. Ten days make one simulation. The estimate comes from many simulations: about 45% for Alpine Zoom.",
+      "exemplar": {
+        "imResponse": [
+          "1. Answers vary. Sample response: Roll a number cube. If it lands on a 5 or 6, it will snow on the first day of break. If it lands on anything else, it does not snow.",
+          "2. Do the chance experiment 10 times and write down whether it snows each day. If it snows on at least 4 days, then the company will make money.",
+          "3. Answers vary.",
+          "4. Answers vary. Sample response:",
+          "| | day 1 | day 2 | day 3 | day 4 | day 5 | day 6 | day 7 | day 8 | day 9 | day 10 | Did they make money?",
+          "| simulation 1 | snow | no | no | no | snow | no | snow | no | no | snow | yes",
+          "| simulation 2 | no | no | no | snow | snow | no | no | no | no | no | no",
+          "| simulation 3 | snow | no | snow | no | no | no | snow | snow | no | snow | yes",
+          "| simulation 4 | no | no | no | no | no | snow | no | no | no | snow | no",
+          "| simulation 5 | no | no | snow | no | no | no | snow | no | no | snow | no",
+          "5. Answers vary. Sample response: \\(\\frac{2}{5}\\)"
+        ],
+        "strongSentence": "One simulation is 10 rolls of a number cube, and a 5 or 6 stands for snow. The event is at least 4 snowy days. It happened in 2 out of 5 simulations, so the probability is about 2/5.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 39,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Roll a number cube: a 5 or 6 means snow (IM).",
+        "Run 10 days as one simulation; at least 4 snowy days means money (IM).",
+        "Estimate from the simulations that made money: 2 out of 5 (IM).",
+        "Reason past one season: over 10 years, they would lose money more often (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Pairs asking no question about making money (IM).",
+          "bpq": "Can you change your question to ask about making money?"
+        },
+        {
+          "error": "Flipping a coin for snow: two outcomes, but a 1/2 chance, not 1/3.",
+          "bpq": "What is the chance of snow each day? And of heads?"
+        },
+        {
+          "error": "Reading “at least 4” as exactly 4 (IM).",
+          "bpq": "Would 5 snowy days be enough to make money?"
+        },
+        {
+          "error": "Writing “Roll 10. 4 snow. Money.” with nothing on what stands for snow.",
+          "bpq": "What is one simulation? Say it with the frame."
+        },
+        {
+          "error": "Counting all the snowy days, 16 out of 50, as the probability.",
+          "bpq": "Which rows show Alpine Zoom making money?"
+        },
+        {
+          "error": "Saying under half means Alpine Zoom won’t make money.",
+          "bpq": "Is under half the same as never?"
+        }
+      ],
+      "reads": {
+        "r1": "A ski business. It needs snow over spring break to make money.",
+        "r2": "At least 4 snowy days out of the 10. A 1/3 chance of snow each day.",
+        "r3": "Questions about the probability that Alpine Zoom will make money (IM)."
+      },
+      "monitor": {
+        "directionsCfs": "Write your plan first: “One simulation is ___, and ___ stands for ___. The event is ___.”",
+        "grouping": "Groups of 3: 5 minutes of partner discussion, 5 minutes to simulate, then the whole class (IM).",
+        "strategies": "Who gives snow a 1/3 chance, and who a coin’s 1/2. Who runs 10 days as one simulation. Who counts simulations that made money, and who counts snowy days."
+      },
+      "synthesis": {
+        "prompts": [
+          "Using the class’s data, estimate the probability that Alpine Zoom will make money.",
+          "Do you anticipate Alpine Zoom will make money this spring break?",
+          "Over the next 10 years, if the weather patterns continue to be the same, do you anticipate Alpine Zoom will make money over that time or not?",
+          "Is this a business you would invest in? Explain your reasoning."
+        ],
+        "stamps": [
+          "Each simulation is one spring break: 10 days, each a 1/3 chance of snow. The event is at least 4 snowy days.",
+          "The class’s data should be close to 45%. It’s not likely, but it’s possible (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Can you change your question to ask about making money?” Take the adapted question, then reveal the task (IM).",
+        "Ask: “What is the chance of snow each day? And of heads?” If they stall: “How could a number cube give snow 1 out of 3?” Let the group choose a new experiment.",
+        "Ask: “Would 5 snowy days be enough to make money?” At least 4 means 4 or more (IM). Let the student fix the row.",
+        "Ask: “What is one simulation? Say it with the frame.” If they stall: “What does one roll of the cube stand for?” Let the student say the sentence.",
+        "Ask: “Which rows show Alpine Zoom making money?” If they stall: “What does one row of the table stand for?” Let the group count the simulations.",
+        "Ask: “Is under half the same as never?” Let the student say it’s not likely, but possible."
+      ]
+    },
+    "7.3": {
+      "stamp": "Each game is one simulation. Six games give a rough estimate; more games give a better one. The exact probability is 3/16, about 0.19.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Sample response:",
+          "1. No response needed.",
+          "2. Since nobody won in all 6 games played, the probability of winning should be low. Since it’s possible to win, though, I don’t think the probability should be 0. The probability is probably between 0 and \\(\\frac{1}{6}\\).",
+          "3. I don’t think this is a very good estimate of the probability of winning since we only played 6 times and the chances of winning are so low.",
+          "It could be improved by playing the game a lot more times."
+        ],
+        "strongSentence": "One simulation is one game of up to 5 draws, and a block that matches the next square stands for a move. The event is a win. Six games are too few, so more simulations would make the estimate better.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 40,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Play until the piece reaches the end or 5 turns run out, and record each game.",
+        "Use all the group’s games for the estimate (IM).",
+        "Play many more games to improve the estimate (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Saying the probability is 0 after no wins in six games (IM).",
+          "bpq": "Could a player still win? How would you know?"
+        }
+      ],
+      "reads": {
+        "r1": "A board of white and black squares, and a bag of 2 black and 2 white blocks.",
+        "r2": "Draw a block each turn. If it matches the next square, move onto it.",
+        "r3": "Reach the end within 5 turns to win. Estimate the probability of winning."
+      },
+      "monitor": {
+        "directionsCfs": "Play, then explain: “One simulation is ___, and ___ stands for ___. The event is ___.”",
+        "grouping": "Groups of 3 with one bag: 5 minutes to play, 5 minutes with a partner, then the whole class (IM).",
+        "strategies": "Who records every game. Who uses all the group’s games for the estimate. Who says 0 after no wins."
+      },
+      "synthesis": {
+        "prompts": [
+          "Based on the class’s data, estimate the probability of winning the game.",
+          "Does the game seem too easy or hard to win? If so, how could Kiran change the game slightly to make it harder or easier?",
+          "Do you think the estimate from the class’s data is a better estimate than the one you got on your own?"
+        ],
+        "stamps": [
+          "Since there is more data from the entire class, it should be a better estimate than one individual’s (IM).",
+          "The theoretical probability of winning is 3/16, about 0.19 (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Could a player still win? How would you know?” If they stall: “What would have to happen for a player to win?” Let the group say six games is too few."
+      ]
+    },
+    "7.4": {
+      "stamp": "A simulation matches a situation when the chances match, along with the number of times and the count wanted. The outcomes don’t have to match.",
+      "exemplar": {
+        "imResponse": [
+          "1. Simulation 2",
+          "2. Simulation 4",
+          "3. Simulation 1",
+          "4. Simulation 3"
+        ],
+        "strongSentence": "One simulation is 5 spins of the spinner, and the section labeled 4 stands for a female fish. The event is a 4 appearing 3 or more times.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 28,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Match the chances first: 25% is one of four spinner sections (IM).",
+        "Check every part: how many times, and what count is wanted (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Not matching the cube to the doors: 3 doors, 6 numbers (IM).",
+          "bpq": "What is the chance of rolling a 1 or 2?"
+        },
+        {
+          "error": "Matching on one number, like the fish and the coin with a 3 (IM).",
+          "bpq": "How many fish? How many coin tosses?"
+        }
+      ],
+      "reads": {
+        "r1": "Four situations and four simulations.",
+        "r2": "Each situation has a chance, a number of times and a count wanted.",
+        "r3": "Take turns matching each situation to a simulation, and say why."
+      },
+      "monitor": {
+        "directionsCfs": "Take turns: “Situation ___ matches with simulation ___ because . . .” (IM).",
+        "grouping": "Groups of 3 taking turns: 5 minutes, then the whole class (IM).",
+        "strategies": "Who matches the chances first. Who checks the number of times. Who matches on one number only."
+      },
+      "synthesis": {
+        "prompts": [
+          "Why do we need to spin the spinner 5 times?",
+          "Why does the number need to show up 3 or more times?",
+          "Could the spinner have 8 sections? If so, how would you label the sections? What would each label represent?"
+        ],
+        "stamps": [
+          "It is important that the probabilities match, but not necessarily the outcomes (IM).",
+          "Each part of the simulation matches a part of the situation: the chance, the number of times and the count."
+        ]
+      },
+      "responses": [
+        "Ask: “What is the chance of rolling a 1 or 2?” If they stall: “What is the chance of picking the winning door?” Let the student make the match.",
+        "Ask: “How many fish? How many coin tosses?” Let the student check every part before matching."
+      ]
+    }
+  }
+}

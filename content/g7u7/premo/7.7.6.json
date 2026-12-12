@@ -1,0 +1,422 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 7.7.2, 7.7.1 and 7.6.8.",
+  "Crux is 6.3 (Building Diego’s and Jada’s Shapes). 6.2 is plausible: it is where students first see a quadrilateral flop and a triangle copy match. But 6.3 is where students must justify whether their shape is an identical copy, from side lengths alone, and the cool-down asks the same about a quadrilateral with four 5 cm sides.",
+  "IM’s English-learner support for 6.3 is MLR7 Compare and Connect, in the synthesis, and IM lists the routine for 6.3. The run-routine (m8) follows IM’s support: compare each quadrilateral with Diego’s, the order of the sides and the angles. m9 (comparing looks, not sides and angles) is Premo’s reading of it. Three Reads is in the plan as for every crux.",
+  "Testable object: the strip shapes. In 6.2 every pair builds a triangle and a quadrilateral from strips and fasteners and measures every angle. 6.3 tests whether students see that the same side lengths fix the triangle but not the quadrilateral.",
+  "Goal: IM gives three goals. The cool-down (is a square the only quadrilateral with four 5 cm sides?) tests goal 2, that four side lengths do not determine a unique quadrilateral but three can determine a unique triangle. The CLO rests on goal 2. Goal 1 (identical copies) is 6.2’s synthesis; goal 3 (build and describe orally) is the building itself.",
+  "unit.json’s language progression names Lesson 6 for “justify: whether or not shapes are identical copies,” which is the crux. Terminology for Lesson 6: identical copy and condition receptive; angle measure, side length and quadrilateral productive.",
+  "IM’s own moments: evaluating both sides in the warm-up (m1); bent strips (m2); a quadrilateral copy with the same sides but different angles (m4, IM’s 6.2 synthesis); “upside down” (m5); assuming Han’s shape is a triangle (m10); Compare and Connect (m8). Premo’s: the quadrilateral that keeps moving (m3), “same sides, so a copy” (m6), the language moment (m7) and the routine slipping (m9).",
+  "Math checked by hand. Warm-up: 4 × (−6) = −24 = four −6s, true; −8 × 4 = −32 but (−8 × 3) + 4 = −20, false; 6 × (−7) = −42 and 7 × (−7) + 7 = −49 + 7 = −42, true; −10 − 6 = −16 but −10 − (−6) = −4, false. Jada’s triangle 4, 5, 8: the law of cosines gives about 125, 31 and 24 degrees, as IM’s figure shows, and 125 + 31 + 24 = 180. Han’s 3, 4, 9: 3 + 4 = 7, less than 9, so no triangle. Cool-down: a rhombus with 5 cm sides. Lesson-synthesis check (practice problem 1): a 6-by-3 rectangle pushed over is a parallelogram with the same sides.",
+  "IM’s text: the angles on Diego’s quadrilateral in 6.3’s synthesis figure are 42, 74, 233 and 12 degrees, which add to 361, not 360; measured angles rounded, probably. Premo uses no angle from that figure. The figure’s alt text is only “Alt Text.” The student lesson summary’s alt text calls the third quadrilateral convex; in the print it is concave (a dart).",
+  "6.3 is IM’s “reinforce” activity, but it is where IM says triangles have the special property that three side lengths give a unique triangle, so purposes.json reads it as new-concept.",
+  "Premo text writes “degrees” in words, negatives with −, and products with ×. IM’s questions are not numbered in the web text; Premo’s cards say what each asks."
+ ],
+ "crux": "6.3",
+ "cruxWhy": "6.3 is where students build shapes from side lengths alone and must justify whether theirs is an identical copy. The cool-down asks the same. IM’s language support for 6.3 is Compare and Connect, in the synthesis.",
+ "object": {
+  "name": "the strip shapes",
+  "what": "Each pair’s triangle and quadrilateral from 6.2, built from strips and fasteners, with every angle measured. 6.3 asks whether the same side lengths must give the same shape."
+ },
+ "goal": "Students see that three side lengths can fix one triangle, but four side lengths can make many quadrilaterals. They justify, out loud, whether two shapes are identical copies.",
+ "rigorCheck": "Does every student still build the strip shapes, and justify from side lengths and angles whether Diego’s and Jada’s shapes must be copied exactly?",
+ "watchFor": {
+  "6.1": "“Negative 8 times 4 is negative 32. Then negative 24 plus 4…”",
+  "6.2": "“It keeps moving. We can’t measure it.”",
+  "6.3": "“It’s an identical copy. We used 4, 5, 6 and 9 inches.”",
+  "6.4": "“Han couldn’t have built it. It doesn’t close.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "6.1",
+   "kind": "im-misconception",
+   "see": "A student works out both sides of the second equation: “−8 × 4 is −32. −8 × 3 is −24, plus 4 is −20.”",
+   "means": "Their arithmetic with negatives is right. The warm-up asks them to see the pattern: one more group of −8, not 4.",
+   "say": "Can you tell without working out both sides?",
+   "dont": "Check their arithmetic and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may try evaluating each side of each equation. Encourage them to look for patterns or shortcuts that would help them answer each question without doing all the calculations."
+  },
+  {
+   "id": "m2",
+   "activityId": "6.2",
+   "kind": "im-misconception",
+   "see": "A student bends a strip into an arc and fastens it: “Ours has a round side.”",
+   "means": "They are building freely, which is the point. A polygon’s sides are all straight.",
+   "say": "What kind of sides does a polygon have?",
+   "dont": "Let the curved shape count as a polygon.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may try to bend the strips to make shapes with curved sides. Remind them that a polygon has all straight sides."
+  },
+  {
+   "id": "m3",
+   "activityId": "6.2",
+   "kind": "student-thinking",
+   "see": "A pair measures one angle of their quadrilateral, bumps it, and measures again: “It keeps moving. We can’t measure it.”",
+   "means": "They found the lesson’s big idea: the angles change while the sides stay the same. They see it as a problem to fix.",
+   "say": "What changed when it moved? What stayed the same?",
+   "dont": "Tell them to hold it still or tape it down.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what changed and what stayed the same",
+    "Treated the moving shape as worth noticing",
+    "Didn’t have them hold it still and move on"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "6.2",
+   "kind": "student-thinking",
+   "see": "You hold up a group’s quadrilateral beside a copy with the same strips but different angles. A student calls out: “They’re identical. Same four strips.”",
+   "means": "They check the side lengths, which is a good start. Identical copies must also match up exactly, angles too.",
+   "say": "Put one on top of the other. Do they match?",
+   "dont": "Tell them the copy is different and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Make sure students realize that the two quadrilaterals are not necessarily identical copies, even though they have the same side lengths.",
+   "rehearse": true,
+   "criteria": [
+    "Had a student lay one shape on the other",
+    "Asked what matches and what doesn’t",
+    "Didn’t tell the class the answer"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "6.3",
+   "kind": "im-misconception",
+   "see": "A student holds up their triangle: “Mine isn’t a copy. Jada’s is upside down.”",
+   "means": "They compare how the shapes sit, not their sides and angles. In this unit, a turned or flipped shape is still an identical copy.",
+   "say": "Turn yours around. Is it a different triangle now?",
+   "dont": "Argue about which way is up.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask the student to turn their triangle around and ask them if it is now a different triangle."
+  },
+  {
+   "id": "m6",
+   "activityId": "6.3",
+   "kind": "student-thinking",
+   "see": "A pair has built Diego’s quadrilateral and writes: “Yes, it’s an identical copy. We used 4, 5, 6 and 9 inches.”",
+   "means": "They used the condition they were given, which is right. They haven’t checked whether the same strips make other shapes.",
+   "say": "Can you make a different quadrilateral with the same strips?",
+   "dont": "Tell them it’s floppy, so the answer is no.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the pair back to the strips to try",
+    "Asked whether the same sides could make another shape",
+    "Didn’t say the quadrilateral is floppy for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "6.3",
+   "kind": "language",
+   "see": "In partner talk, a student pushes their quadrilateral into a new shape: “It moves. So no.”",
+   "means": "The idea and the answer are right. They need to say what stays the same, what changes, and what that means.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me what moves. Is that the sides or the angles?",
+     "move": "They push the shape and point to an angle that changes, then run a finger along a side that doesn’t. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They push the strip shape to show it moves or doesn’t, then hold one shape on top of the other."
+    },
+    "developing": {
+     "say": "What stays the same? What changes? Say it with the frame.",
+     "move": "With the supports for their level, they tell a partner the side lengths are the same, the angles change, so it is not a copy. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They build a second shape with the same strips and lay it on top of the first."
+    },
+    "expanding": {
+     "say": "Justify it so someone who can’t see the strips believes you.",
+     "move": "They justify why the quadrilateral need not be an identical copy, then say why the triangle must be. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They build two quadrilaterals with the sides in different orders and point to the angles that changed."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what stays the same and what changes",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "6.3",
+   "kind": "run-routine",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Work time is over. You picked a few pairs’ quadrilaterals, including one with the sides in a different order. Diego’s shape is ready to reveal.",
+   "means": "Compare and Connect puts students’ quadrilaterals beside Diego’s. IM asks what is the same and different, and links the order of the sides to the angles.",
+   "say": "What is the same about your quadrilateral and Diego’s? What is different?",
+   "runSheet": [
+    {
+     "step": "Display the chosen quadrilaterals, then reveal Diego’s beside them (IM)."
+    },
+    {
+     "step": "Ask what is the same and what is different about each one and Diego’s (IM)."
+    },
+    {
+     "step": "Point to the order of the side lengths and the angle measures in each shape (IM)."
+    },
+    {
+     "step": "Say the conditions in words: same side lengths, but the angles can change, so not an identical copy (IM)."
+    }
+   ],
+   "dont": "Reveal Diego’s shape and tell the class why theirs differ.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask students to consider what is the same and what is different about their quadrilateral as compared to Diego’s.",
+   "rehearse": true,
+   "criteria": [
+    "Showed students’ quadrilaterals beside Diego’s",
+    "Asked what is the same and what is different",
+    "Drew attention to the order of sides and the angles"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "6.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Asked what is different, students say: “Diego’s is pointy.” “Ours is fatter.” Nobody mentions sides or angles.",
+   "means": "They compare how the shapes look, which is a start. The routine works when they name what matches, the side lengths, and what doesn’t, the angles.",
+   "say": "Which parts match? Which parts are different? Name them.",
+   "dont": "Accept “it looks different” and move on to the triangle.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Draw students' attention to the association between the order of side lengths in each quadrilateral and the angle measures in each shape.",
+   "rehearse": true,
+   "criteria": [
+    "Moved students from looks to sides and angles",
+    "Had them name which parts match",
+    "Didn’t accept “it looks different” as the reason"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "6.4",
+   "kind": "im-misconception",
+   "see": "A pair lays the 3, 4 and 9 inch strips in a triangle and stops: “Han couldn’t have built it. It doesn’t close.”",
+   "means": "They are right that these three strips can’t make a triangle. They assumed the shape had to be one.",
+   "say": "Does the question say it is a triangle?",
+   "dont": "Tell them to add a fourth strip.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may say that there is no way Han could have built this shape, because they are assuming it must be a triangle. Ask students if the question specifies that the shape is a triangle."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "6.1",
+   "type": "build",
+   "says": "“Four groups of −6 added together is 4 times −6. True.”",
+   "why": "They read multiplication as equal groups, with a negative number in each group.",
+   "shows": "They use the meaning of the operation, not only the rule.",
+   "from": "im",
+   "evidence": "added together can be thought of as 4 times"
+  },
+  {
+   "activityId": "6.1",
+   "type": "error",
+   "says": "“−10 − 6 and −10 − (−6) are the same. Both take away 6.”",
+   "why": "They see the 6 in both and skip the sign in front of it.",
+   "shows": "They compare the two sides. Subtracting a negative is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.2",
+   "type": "almost",
+   "says": "“It keeps moving. We can’t measure it.”",
+   "why": "They see the angles change but think the shape is broken.",
+   "shows": "They noticed the quadrilateral is floppy. Seeing it as the point is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.2",
+   "type": "build",
+   "says": "“We put the copy on top and it matches exactly. They’re identical.”",
+   "why": "They check by laying one shape on the other, turning it if needed.",
+   "shows": "They use IM’s meaning of identical copies.",
+   "from": "im",
+   "evidence": "Yes, because you can put them on top of each other and they match up exactly."
+  },
+  {
+   "activityId": "6.2",
+   "type": "error",
+   "says": "“I bent this strip to make a round side.”",
+   "why": "They build any closed shape, not only ones with straight sides.",
+   "shows": "They can build closed shapes. Using the meaning of polygon is next.",
+   "from": "im",
+   "evidence": "Some students may try to bend the strips to make shapes with curved sides."
+  },
+  {
+   "activityId": "6.3",
+   "type": "error",
+   "says": "“It’s an identical copy. We used 4, 5, 6 and 9 inches, like Diego.”",
+   "why": "They check the given side lengths and stop there.",
+   "shows": "They use the condition they were given. Checking whether the angles can change is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.3",
+   "type": "error",
+   "says": "“Mine is different. Jada’s is upside down.”",
+   "why": "They compare how the shapes sit, not their sides and angles.",
+   "shows": "They look closely. Turning a shape to check is next.",
+   "from": "im",
+   "evidence": "Students may think that their triangle is different from Jada’s because hers is “upside down.”"
+  },
+  {
+   "activityId": "6.3",
+   "type": "build",
+   "says": "“No. It’s floppy. I can change the angles and keep the same sides.”",
+   "why": "They push the quadrilateral and watch the angles change.",
+   "shows": "They see four side lengths don’t fix one quadrilateral, IM’s goal.",
+   "from": "im",
+   "evidence": "because it is floppy; there are lots of different angles I can use to make a quadrilateral with these side lengths"
+  },
+  {
+   "activityId": "6.3",
+   "type": "build",
+   "says": "“Yes. The triangle won’t move. There’s only one way to make it.”",
+   "why": "They try to change the triangle’s angles and can’t.",
+   "shows": "They see three side lengths fix the triangle.",
+   "from": "im",
+   "evidence": "because it is not floppy; there is no way to change the angles to make a different triangle with these side lengths"
+  },
+  {
+   "activityId": "6.3",
+   "type": "stretch",
+   "says": "“We put the sides in a different order, 4, 6, 5, 9. That’s another quadrilateral.”",
+   "why": "They change the order of the sides, not only the angles.",
+   "shows": "They find more ways the same conditions give different shapes.",
+   "from": "im",
+   "evidence": "Monitor for students who try putting the side lengths together in different orders to build different polygons"
+  },
+  {
+   "activityId": "6.3",
+   "type": "language",
+   "says": "“It moves. So no.”",
+   "why": "The reasoning is ahead of the words for it.",
+   "shows": "They know it is not a copy. Saying what stays the same and what changes is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.4",
+   "type": "almost",
+   "says": "“Han couldn’t build it. The 3 and 4 strips don’t reach across the 9.”",
+   "why": "They assume three side lengths mean a triangle.",
+   "shows": "They see these strips can’t make a triangle. Reading what the question asks is next.",
+   "from": "im",
+   "evidence": "Students may say that there is no way Han could have built this shape, because they are assuming it must be a triangle."
+  },
+  {
+   "activityId": "6.4",
+   "type": "build",
+   "says": "“It can’t be a triangle. I added a fourth side to make a quadrilateral.”",
+   "why": "They read “polygon,” not “triangle,” and close the shape.",
+   "shows": "They use only the conditions given, as IM wants.",
+   "from": "im",
+   "evidence": "I notice that this shape cannot be a triangle. I had to include a fourth side to make a quadrilateral."
+  }
+ ],
+ "predict": {
+  "context": "Pairs build a quadrilateral with Diego’s four side lengths and a triangle with Jada’s three, then say whether each is an identical copy.",
+  "question": "What will pairs say about the strip shapes? Will they say why, or only yes and no?",
+  "countQuestion": "How many pairs will say the quadrilateral need not be a copy and the triangle must be, and why?",
+  "countUnit": "pairs will say the quadrilateral need not be a copy and the triangle must be, and why.",
+  "tell": "If few do, pairs will call Diego’s quadrilateral a copy because the sides match. Ask if the same strips make another shape: the first crux moment you’ll rehearse.",
+  "activityIds": [
+   "6.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR7: Compare and Connect",
+  "phase": "synthesis",
+  "produceToday": [
+   "identical copy",
+   "side lengths",
+   "angle measures",
+   "quadrilateral",
+   "floppy",
+   "so",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In partner talk, they push the shape and point to what moves. In the synthesis, they point to what matches on their shape and Diego’s. They can work it out first in any language they share with a partner.",
+    "frame": "The angle measures ___ change, so they ___ identical copies.",
+    "does": "They can show with the strips that a quadrilateral moves and a triangle doesn’t.",
+    "reaching": "Saying whether the angles can change, and so whether the shapes are copies.",
+    "stretch": "Both shapes have the same side lengths, but the ___ are different, so ___."
+   },
+   "developing": {
+    "entry": "In partner talk, they justify one shape with their supports. In the synthesis, they say what is the same and different about their quadrilateral and Diego’s. They can work it out first in any language they share with a partner.",
+    "frame": "Both shapes have the same side lengths. They ___ identical copies, because the angle measures ___.",
+    "does": "They can say whether a shape is a copy, and point to the angles.",
+    "reaching": "Justifying with both conditions: the side lengths match, and the angles can or cannot change.",
+    "stretch": "Three side lengths fix a ___, but four side lengths do not fix a ___."
+   },
+   "expanding": {
+    "entry": "In the synthesis, they compare their quadrilateral with Diego’s aloud, then say why the triangle is different. They can work it out first in any language they share with a partner.",
+    "frame": "With the same side lengths, a ___ ___ change its angle measures, so the shapes ___ identical copies.",
+    "does": "They can justify in their own words why a quadrilateral is floppy.",
+    "reaching": "Justifying both shapes, and linking the order of the sides to the angles.",
+    "stretch": "When I put the side lengths in a different order, the ___ changed, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "6.1",
+   "note": "If short, do the first two equations only. Keep it to 5 minutes."
+  },
+  {
+   "activityId": "6.2",
+   "note": "If short, skip the drawing step. Never cut building a triangle and a quadrilateral, or the copies in the synthesis."
+  },
+  {
+   "activityId": "6.3",
+   "note": "Three Reads is tight in 10 minutes: keep each read to one question. Never cut building both shapes or the reveal."
+  },
+  {
+   "activityId": "6.4",
+   "note": "IM marks it optional. Cut it first; the lesson synthesis asks about shapes that can’t be built."
+  }
+ ],
+ "neverCut": [
+  "Every pair builds the strip shapes",
+  "A triangle copy laid on the original",
+  "The quadrilateral’s floppiness shown to all",
+  "Each answer justified, not only yes or no"
+ ],
+ "inClass": {
+  "launch": "Your quadrilateral was floppy. Must Diego’s and Jada’s shapes be built just one way?",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m6",
+   "m7",
+   "m9"
+  ],
+  "sequence": [
+   "A pair whose quadrilateral changed shape with the same strips",
+   "A pair who put Diego’s side lengths in a different order",
+   "A pair whose triangle matched another pair’s when turned"
+  ]
+ },
+ "beforeClass": [
+  "Strips cut from the What Can You Build? blackline master, one set per pair, with holes punched at the ends, in an envelope (IM).",
+  "At least 12 metal paper fasteners per group, and geometry toolkits with rulers and protractors (IM).",
+  "A spare set of strips to make copies of a group’s triangle and quadrilateral in 6.2’s synthesis (IM).",
+  "Diego’s and Jada’s shapes from IM’s 6.3 synthesis, ready to display."
+ ]
+}

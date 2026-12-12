@@ -1,0 +1,92 @@
+{
+  "section": "Probabilities of Multi-step Events",
+  "activities": {
+    "7.1": {
+      "response": [
+        "Things students may notice:",
+        "I notice that the business depends on the weather, which is not always predictable.",
+        "I notice that they probably do not have artificial snow and rely on the weather.",
+        "I notice there are a lot of people at this ski place.",
+        "Things students may wonder:",
+        "I wonder what the chance of snow is.",
+        "I wonder what they do if it doesn’t snow.",
+        "I wonder how long the skiing season is."
+      ],
+      "extensionResponse": null
+    },
+    "7.2": {
+      "response": [
+        "1. Answers vary. Sample response: Roll a number cube. If it lands on a 5 or 6, it will snow on the first day of break. If it lands on anything else, it does not snow.",
+        "2. Do the chance experiment 10 times and write down whether it snows each day. If it snows on at least 4 days, then the company will make money.",
+        "3. Answers vary.",
+        "4. Answers vary. Sample response:",
+        "| | day 1 | day 2 | day 3 | day 4 | day 5 | day 6 | day 7 | day 8 | day 9 | day 10 | Did they make money?",
+        "| simulation 1 | snow | no | no | no | snow | no | snow | no | no | snow | yes",
+        "| simulation 2 | no | no | no | snow | snow | no | no | no | no | no | no",
+        "| simulation 3 | snow | no | snow | no | no | no | snow | snow | no | snow | yes",
+        "| simulation 4 | no | no | no | no | no | snow | no | no | no | snow | no",
+        "| simulation 5 | no | no | snow | no | no | no | snow | no | no | snow | no",
+        "5. Answers vary. Sample response: \\(\\frac{2}{5}\\)"
+      ],
+      "extensionResponse": null
+    },
+    "7.3": {
+      "response": [
+        "Answers vary. Sample response:",
+        "1. No response needed.",
+        "2. Since nobody won in all 6 games played, the probability of winning should be low. Since it’s possible to win, though, I don’t think the probability should be 0. The probability is probably between 0 and \\(\\frac{1}{6}\\).",
+        "3. I don’t think this is a very good estimate of the probability of winning since we only played 6 times and the chances of winning are so low.",
+        "It could be improved by playing the game a lot more times."
+      ],
+      "extensionResponse": [
+        "1. It would be harder to win. You can still only get 1 wrong block, but now you must get it right 7 times instead of only 4.",
+        "2. This would not affect the chances of winning. There is still a probability of 0.5 to move each time.",
+        "3. This would make moving onto black squares easier, but harder to move on to white squares. This game is slightly more difficult to win than the original."
+      ]
+    },
+    "7.4": {
+      "response": [
+        "1. Simulation 2",
+        "2. Simulation 4",
+        "3. Simulation 1",
+        "4. Simulation 3"
+      ],
+      "extensionResponse": null
+    }
+  },
+  "coolDown": {
+    "task": [
+      "The probability of a certain brand of battery going dead within 15 hours is \\(\\frac{1}{3}\\). Noah has a toy that requires 4 of these batteries. He wants to estimate the probability that at least one battery will die before 15 hours are up.",
+      "1. Noah will simulate the situation by putting marbles in a bag. Drawing one marble from the bag will represent the outcome of one of the batteries in the toy after 15 hours. Red marbles represent a battery that dies before 15 hours are up, and green marbles represent a battery that lasts longer.",
+      "How many marbles of each color should he put in the bag? Explain your reasoning.",
+      "2. After doing the simulation 5 times, Noah has the following results. What should he use as an estimate of the probability that at least one battery will die within 15 hours?",
+      "| trial | result",
+      "| 1 | GGRG",
+      "| 2 | GRGR",
+      "| 3 | GGGG",
+      "| 4 | RGGG",
+      "| 5 | GGGR"
+    ],
+    "response": [
+      "1. 1 red marble and 2 green marbles (or some multiple of these). Based on the probability of each battery dying, \\(\\frac{1}{3}\\) of the marbles should be red.",
+      "2. \\(\\frac{4}{5}\\) or equivalent."
+    ]
+  },
+  "pages": [
+    137,
+    139,
+    140,
+    142,
+    145,
+    147,
+    148
+  ],
+  "notes": [
+    "Printed page = image file page − 2: p-139.png is printed 137 (7.1 responses), p-141.png and p-142.png are 139–140 (7.2 responses), p-144.png is 142 (7.3 responses and extension response), p-147.png is 145 (7.4 response), p-149.png and p-150.png are 147–148 (cool-down task and responses). The lesson runs image pages p-137.png to p-153.png (printed 135–151); the other pages hold IM text already on the web pages, the student lesson summary and the practice problems.",
+    "7.2: the Teacher Guide prints the Print version. Its launch adds: “If possible, allow them to use the simulation they have suggested (rolling a number cube, papers in a bag, etc.). If the simulation is not readily available, provide each group with a spinner from the blackline master.” The web page gives this in its Print launch; the IM layer keeps the Digital launch.",
+    "7.2 response: the sample table is printed under response 4 (“Repeat the previous step 4 more times”); response 3 is “Answers vary.” Snow days per row: 4, 2, 5, 2, 3, so the yes/no column and the 2/5 estimate agree with the table.",
+    "7.3 response: printed under one “Answers vary. Sample response:” line for all three questions. The Kiran’s Game board is 5 squares, white, black, white, black, white, with the playing piece on the first white square.",
+    "7.4: the situations and simulations are printed side by side as two numbered lists (Situations 1–4, Simulations 1–4). IM’s synthesis also calls the simulations by letter (“simulation D”, “simulation C”).",
+    "Cool-down: the trial table is printed as two columns, trial and result."
+  ]
+}

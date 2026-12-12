@@ -1,0 +1,341 @@
+{
+ "code": "7.6.20",
+ "title": "Combining Like Terms (Part 1)",
+ "section": "Writing Equivalent Expressions",
+ "goals": [
+  {
+   "text": "Apply properties of operations to justify (orally and in writing) that expressions are equivalent.",
+   "modes": [
+    "orally",
+    "in writing"
+   ]
+  },
+  {
+   "text": "Generate an expression that is equivalent to a given expression with fewer terms.",
+   "modes": []
+  },
+  {
+   "text": "Interpret different methods for determining whether expressions are equivalent, and evaluate (orally) their usefulness.",
+   "modes": [
+    "orally"
+   ]
+  }
+ ],
+ "targets": [
+  "I can figure out whether two expressions are equivalent to each other.",
+  "When possible, I can write an equivalent expression that has fewer terms."
+ ],
+ "narrative": [
+  "In this lesson, students have a chance to recall one way of understanding equivalent expressions, that is, the expressions have the same value for any number substituted for a variable. Then they use properties they have studied over the past several lessons to understand how to properly write an equivalent expression using fewer terms. We are gently building up to students being able to fluently combine like terms, though that language is not used with students yet."
+ ],
+ "materials": [],
+ "preparation": [],
+ "standards": {
+  "buildingOn": [
+   "6.EE.A.4"
+  ],
+  "addressing": [
+   "7.EE.A.1"
+  ],
+  "buildingTowards": [
+   "7.EE.A.1"
+  ]
+ },
+ "activities": [
+  {
+   "id": "20.1",
+   "slot": "warm-up",
+   "title": "Why is it True?",
+   "minutes": 10,
+   "purpose": null,
+   "purposeEvidence": null,
+   "routines": [],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [
+     "6.EE.A.4"
+    ],
+    "addressing": [],
+    "buildingTowards": [
+     "7.EE.A.1"
+    ]
+   },
+   "narrative": [
+    "The purpose of this warm-up is to remind students about a few algebraic moves they have studied in the past several lessons by prompting them to explain the reason the moves are allowed. These moves are important to understand as students work toward fluency in writing expressions with fewer terms. Although this activity isn't properly a Number Talk, a similar routine can be followed."
+   ],
+   "launch": [
+    "Display one statement at a time. Give students 30 seconds of quiet think time for each statement and ask them to give a signal when they have an explanation. Keep all problems displayed throughout the talk. Follow with a whole-class discussion."
+   ],
+   "task": [
+    "Explain why each statement is true.",
+    "\\(5+2+3=5+(2+3)\\)",
+    "\\(9a\\) is equivalent to \\(11a-2a\\).",
+    "\\(7a+4-2a\\) is equivalent to \\(7a+\\text-2a+4\\).",
+    "\\(8a-(8a-8)\\) is equivalent to 8."
+   ],
+   "response": [
+    "Answers vary. Sample responses:",
+    "1. Associative property: The convention is to add left to right so \\(5+2\\) is added first, but the associative property says grouping differently with addition gives the same result.",
+    "2. Distributive property: \\(11a-2a=(11-2)a=9a\\)",
+    "3. Subtraction can be written as adding the opposite, and then the order can be switched with the commutative property: \\(7a+4-2a=7a+4+\\text-2a=7a+\\text-2a+4\\).",
+    "4. Subtracting a negative is the same as adding its opposite, and then the distributive property means \\(8a-(8a-8)=8a-(8a+\\text-8)=8a-8a-\\text-8=8\\)."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Ask students to share their reasons why each statement is true. Record and display their responses for all to see. Highlight correct use of precise, mathematical language and give students opportunities to revise their response to be more precise.",
+    "To involve more students in the conversation, consider asking:",
+    "“Who can restate ___’s reasoning in a different way?”",
+    "“Did anyone have the same reason but would explain it differently?”",
+    "“Does anyone want to add on to _____’s reason?” “Do you agree or disagree? Why?”"
+   ],
+   "extension": null,
+   "ell": [],
+   "access": []
+  },
+  {
+   "id": "20.2",
+   "slot": "activity",
+   "title": "A’s and B’s",
+   "minutes": 10,
+   "purpose": "new-concept",
+   "purposeEvidence": "In this activity students see an example of why applying properties is the only reliable way to decide whether two expressions are equivalent.",
+   "routines": [
+    "MLR8: Discussion Supports"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [],
+    "buildingTowards": [
+     "7.EE.A.1"
+    ]
+   },
+   "narrative": [
+    "In this activity students see an example of why applying properties is the only reliable way to decide whether two expressions are equivalent. They begin by substituting a value of the variable into expressions believed to be equivalent, and discover that the expressions are equal for that value. They then substitute other values and find that one of the expressions has a different value than the others. Students follow up by expanding the terms of the expression to consider each instance of the variables individually, and uncover the properties applied in each step of writing the expression with fewer terms."
+   ],
+   "launch": [
+    "Display the first part of the task statement for all to see:",
+    "Diego and Jada are both trying to write an expression with fewer terms that is equivalent to \\(\\displaystyle 7a + 5b - 3a + 4b\\)",
+    "Jada thinks \\(10a + 1b\\) is equivalent to the original expression.",
+    "Diego thinks \\(4a + 9b\\) is equivalent to the original expression.",
+    "Remind students that we can tell whether the expressions are equivalent by substituting some different values for \\(a\\) and \\(b\\) and evaluating the expressions.",
+    "First, ask students to substitute the values \\(a=4\\) and \\(b = 3\\) and evaluate the original expression, Jada’s expression, and Diego’s expression. Both expressions come out to 43. Perhaps these are both equivalent to the original expression?",
+    "Then, ask students to choose some different values for \\(a\\) and \\(b\\) and evaluate: the original expression, Jada’s expression, and Diego’s expression. For any other values of \\(a\\) and \\(b\\), Jada and Diego's expressions do not evaluate to the same thing. For example, for \\(a=1\\) and \\(b=1\\), the original is 13, Jada's expression is 11, and Diego's is 13.",
+    "The outcome of Diego's expression will match the original expressions, and Jada's will not.",
+    "Tell students that experimenting with numbers can tell us that two expressions are not equivalent, but can't prove that two expressions are equivalent. For example, Jada and Diego's expressions yielded the same outcome for \\(a=4\\) and \\(b = 3\\), but aren't equivalent. For that, we need to reason about the expressions using the properties that we know.",
+    "Arrange students in groups of 2. Allow 6–7 minutes quiet work time and partner discussions followed by a whole class discussion."
+   ],
+   "task": [
+    "Diego and Jada are both trying to write an expression with fewer terms that is equivalent to \\(\\displaystyle 7a + 5b - 3a + 4b\\)",
+    "Jada thinks \\(10a + 1b\\) is equivalent to the original expression.",
+    "Diego thinks \\(4a + 9b\\) is equivalent to the original expression.",
+    "We can show expressions are equivalent by writing out all the variables. Explain why the expression on each row (after the first row) is equivalent to the expression on the row before it.",
+    "\\(\\displaystyle 7a+5b-3a+4b\\) \\(\\displaystyle (a+a+a+a+a+a+a) + (b+b+b+b+b) - (a+a+a) + (b+b+b+b)\\) \\(\\displaystyle (a+a+a+a) + (a+a+a) + (b+b+b+b+b) - (a+a+a) + (b+b+b+b)\\) \\(\\displaystyle (a+a+a+a) + (b+b+b+b+b) + (a+a+a) - (a+a+a) + (b+b+b+b)\\) \\(\\displaystyle (a+a+a+a) + (b+b+b+b+b) + (b+b+b+b)\\) \\(\\displaystyle (a+a+a+a) + (b+b+b+b+b+b+b+b+b)\\) \\(\\displaystyle 4a + 9b\\)",
+    "Here is another way we can rewrite the expressions. Explain why the expression on each row (after the first row) is equivalent to the expression on the row before it. \\(\\displaystyle 7a+5b-3a+4b\\) \\(\\displaystyle 7a+5b+(\\text-3a)+4b\\) \\(\\displaystyle 7a+(\\text-3a)+5b+4b\\) \\(\\displaystyle (7+\\text-3)a+(5+4)b\\) \\(\\displaystyle 4a+9b\\)"
+   ],
+   "response": [
+    "1. Answers vary. Sample responses:",
+    "First row: Write products as sums (distributive property).",
+    "Second row: Group first set of \\(a\\)'s differently (associative property).",
+    "Third row: Switch second and third groups of addends (commutative property).",
+    "Fourth row: Subtract an addend from itself to get 0: \\(a+a+a-(a+a+a)\\).",
+    "Fifth row: Group all the \\(b\\)'s together (associative property).",
+    "Sixth row: Write sums as products (distributive property).",
+    "2. Answers vary. Sample responses:",
+    "First row: Write subtraction as addition.",
+    "Second row: Switch 2nd and 3rd terms (commutative property).",
+    "Third Row: Write sums as products (distributive property).",
+    "Fourth row: Evaluate numerical expressions."
+   ],
+   "misconceptions": [
+    "Students may think the expressions are equivalent after finding them equal for \\(a=4\\) and \\(b = 3\\). Remind them that equivalent expressions must be equal for every possible value of the variable.",
+    "Students might have trouble describing the moves in the last two questions and justifying that the expressions are equivalent. Encourage students to closely examine the changes from row to row and consider why they do not change the value of the expression."
+   ],
+   "synthesis": [
+    "Invite students to justify that the steps taken by Diego do not change the value of the expressions. Emphasize places where he used the distributive property and the commutative property.",
+    "Ask students which method they prefer (substituting values or using the properties of operations) for telling whether expressions are equivalent. Explain that while checking values can give us useful information, there is usually no way to check all possible values. That is why it is important to have some algebraic methods to rely on."
+   ],
+   "extension": {
+    "task": [
+     "Follow the instructions for a number puzzle:",
+     "Take the number formed by the first 3 digits of your phone number and multiply it by 40",
+     "Add 1 to the result",
+     "Multiply by 500",
+     "Add the number formed by the last 4 digits of your phone number, and then add it again",
+     "Subtract 500",
+     "Multiply by \\(\\frac12\\)",
+     "What is the final number?",
+     "How does this number puzzle work?",
+     "Can you invent a new number puzzle that gives a surprising result?"
+    ],
+    "response": [
+     "Explanations vary. Sample response:",
+     "Let \\(x\\) represent the 3-digit number, so \\(40x\\)",
+     "\\(40x+1\\)",
+     "\\(500(40x+1)\\)",
+     "Let \\(y\\) represent the 4-digit number, so \\(500(40x+1)+y+y\\) or \\(500(40x+1)+2y\\)",
+     "\\(500(40x+1)+2y-500=20,000x+500+2y-500=20,000x+2y\\)",
+     "\\(\\frac{20000x+2y}{2}=10,000x+y\\) \\(10,000x+y\\) means the 3-digit number, \\(x\\) was moved 4 place values to the left followed 4 zeros and then the 4-digit number was added to the zeros, forming the phone number."
+    ]
+   },
+   "ell": [
+    {
+     "routine": "MLR8: Discussion Supports",
+     "phase": "launch",
+     "domains": [
+      "speaking"
+     ],
+     "principles": [
+      "support-sense-making",
+      "optimize-output"
+     ],
+     "text": "Speaking: MLR8 Discussion Supports. Use sentence frames to support students in producing explanations about why expressions are equivalent. For example, “This row is equivalent to the last row because . . . .”",
+     "principleLine": "Design Principle(s): Support sense-making; Optimize output (for explanation)"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Internalize Comprehension",
+     "text": "Representation: Internalize Comprehension. Begin with a physical demonstration of expanding terms and substituting values into an expression to support connections between new situations and prior understandings. For example, demonstrate how to expand “\\(7a\\)” by writing out 7 “\\(a\\)’s” with the addition sign between them and then evaluate it using \\(a=2\\). Ask students “How are these expressions equivalent?” and “How does substituting values help determine when expressions are equivalent?”",
+     "supports": [
+      "Conceptual processing",
+      "Visual-spatial processing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "20.3",
+   "slot": "activity",
+   "title": "Making Sides Equal",
+   "minutes": 15,
+   "purpose": "new-concept",
+   "purposeEvidence": "In this activity, students use what they have learned so far to find a missing term that makes two expressions equivalent.",
+   "routines": [
+    "MLR8: Discussion Supports"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.EE.A.1"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this activity, students use what they have learned so far to find a missing term that makes two expressions equivalent. They have many tools at their disposal to reason about the missing term. For example, for the first problem \\(6x+{?}=10x\\), they might reason as in the last activity and write out the sum of 6 \\(x\\)'s and ? on one side, and a string of 10 \\(x\\)'s on the other side, and reason that 4 \\(x\\)'s are needed to make the sides equivalent. Alternatively, they might reason with the distributive property, and rewrite the left side as \\(x(6+{?})=10x.\\) These alternative ways of reasoning about equivalent expressions should be highlighted in the discussion."
+   ],
+   "launch": [
+    "Arrange students in groups of 2. Explain that they will use what they have learned so far to find a missing term that will make two expressions equivalent. Draw their attention to the instructions, which instruct students to complete the first set of problems, check in with their partner, and then proceed. If desired, you might ask students to pause after the first set for whole-class discussion."
+   ],
+   "task": [
+    "Replace each ? with an expression that will make the left side of the equation equivalent to the right side.",
+    "Set A",
+    "\\(6x+{?}=10x\\)",
+    "\\(6x+{?}=2x\\)",
+    "\\(6x+{?}=\\text-10x\\)",
+    "\\(6x+{?}=0\\)",
+    "\\(6x+{?}=10\\)",
+    "Check your results with your partner and resolve any disagreements. Next move on to Set B.",
+    "Set B",
+    "\\(6x - {?}= 2x\\)",
+    "\\(6x - {?} = 10x\\)",
+    "\\(6x - {?} = x\\)",
+    "\\(6x - {?} = 6\\)",
+    "\\(6x - {?} = 4x-10\\)"
+   ],
+   "response": [
+    "Set A",
+    "1. \\(6x+4x=10x\\)",
+    "2. \\(6x+\\text-4x=2x\\)",
+    "3. \\(6x+\\text-16x=\\text-10x\\)",
+    "4. \\(6x+\\text-6x=0\\)",
+    "5. \\(6x+(10-6x)=10\\)",
+    "Set B",
+    "1. \\(6x-4x=2x\\)",
+    "2. \\(6x-(\\text-4x)=10x\\)",
+    "3. \\(6x-5x=x\\)",
+    "4. \\(6x-(6x-6)=6\\)",
+    "5. \\(6x-(2x+10)=4x-10\\)"
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Ask students to share their expressions for each problem. Record and display their responses for all to see. After each student shares, ask the class if they agree or disagree.",
+    "The following questions, when applicable, can be used as students share:",
+    "“Why didn't you combine \\(x\\) terms and numbers?” (Rewriting expressions using the properties of multiplication or the distributive property shows why this doesn't result in an equivalent expression.)",
+    "“How did you decide on the components of the missing term?”",
+    "“Did you use the commutative property?”",
+    "“Did you use the distributive property?”"
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR8: Discussion Supports",
+     "phase": "synthesis",
+     "domains": [
+      "speaking",
+      "representing"
+     ],
+     "principles": [
+      "optimize-output"
+     ],
+     "text": "Speaking, Representing: MLR8 Discussion Supports. Use this routine to support whole-class discussion. After each student shares their expressions, provide the class with the following sentence frames to help them respond: \"I agree because ….” or \"I disagree because ….” Encourage students to name a property as part of their explanation for why they agree or disagree. This will help students to connect the properties with the processes they used to confirm equivalent expressions.",
+     "principleLine": "Design Principle(s): Optimize output (for explanation)"
+    }
+   ],
+   "access": [
+    {
+     "area": "Engagement",
+     "title": "Develop Effort and Persistence",
+     "text": "Engagement: Develop Effort and Persistence. Encourage and support opportunities for peer interactions. Display sentence frames to support student conversation such as “To find the missing term, first, I _____ because...”, “Why did you...?”, “Can you explain or show that another way?” or “I agree/disagree because…”",
+     "supports": [
+      "Language",
+      "Social-emotional skills"
+     ]
+    }
+   ]
+  }
+ ],
+ "lessonSynthesis": [
+  "Consider asking students to choose one of these questions, think about it quietly for a few minutes, and then explain it to their partner either verbally or in writing. Their partner listens or reads carefully, and asks any clarifying questions if they don't fully understand.",
+  "“What are some ways we can tell that \\(7x+2\\) is not equivalent to \\(9x\\)?”",
+  "“Someone is doubtful that \\(3b-8b\\) is equivalent to \\(\\text-5b\\), but they do understand the distributive property. How could you convince them that these expressions are equivalent?”",
+  "“What are some ways we could rearrange the terms in the expression \\(\\text-2x+6y-6x+15y\\) and create an equivalent expression?”"
+ ],
+ "coolDown": {
+  "id": "20.4",
+  "title": "Fewer Terms",
+  "minutes": 5,
+  "task": [
+   "Write each expression with fewer terms. Show your work or explain your reasoning.",
+   "1. \\(10x-2x\\)",
+   "2. \\(10x-3y+2x\\)"
+  ],
+  "response": [
+   "1. \\(8x\\)",
+   "2. \\(12x-3y\\)"
+  ]
+ },
+ "summary": [
+  "There are many ways to write equivalent expressions that may look very different from each other. We have several tools to find out if two expressions are equivalent.",
+  "Two expressions are definitely not equivalent if they have different values when we substitute the same number for the variable. For example, \\(2(\\text-3+x)+8\\) and \\(2x+5\\) are not equivalent because when \\(x\\) is 1, the first expression equals 4 and the second expression equals 7.",
+  "If two expressions are equal for many different values we substitute for the variable, then the expressions may be equivalent, but we don't know for sure. It is impossible to compare the two expressions for all values. To know for sure, we use properties of operations. For example, \\(2(\\text-3+x)+8\\) is equivalent to \\(2x+2\\) because:",
+  "\\(\\begin{align} 2(\\text-3+x)+8\\\\ \\text-6+2x+8 & \\quad\\text{by the distributive property}\\\\ 2x+\\text-6+8 & \\quad\\text{by the commutative property}\\\\ 2x+(\\text-6+8) & \\quad\\text{by the associative property} \\\\ 2x+2 \\\\ \\end{align}\\)"
+ ],
+ "vocabulary": {
+  "receptive": [
+   "combine like terms"
+  ],
+  "productive": [
+   "term",
+   "commutative (property)"
+  ]
+ },
+ "languageUses": [],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/2/6/20/index.html",
+  "https://im.kendallhunt.com/MS/teachers/2/6/20/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 7 Unit 6 (CC BY), transcribed from page images"
+ ]
+}

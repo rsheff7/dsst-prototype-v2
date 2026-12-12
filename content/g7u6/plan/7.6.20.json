@@ -1,0 +1,574 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 20.3, as in Premo’s layer. IM’s English-learner support for 20.3 is MLR8 Discussion Supports, at the synthesis. Per D1 the crux has Three Reads at the launch, frames at release (MLR 8) and Collect and Display (MLR 2) in the synthesis. IM’s agree-or-disagree step is built into the Collect and Display steps.",
+  "m9 (the Premo layer’s MLR 8 run sheet) is left out of 20.3’s momentIds; the release card and the synthesis card carry it. m10 (the frame used with no property) is rehearsed during the synthesis.",
+  "CLO: imGoal is IM goal 2, copied verbatim. It is the goal the cool-down tests (write 10x − 2x and 10x − 3y + 2x with fewer terms). IM gives goal 2 no mode; the plan uses out loud and in writing, from the cool-down (“Show your work or explain your reasoning”) and the agree-or-disagree synthesis.",
+  "unit.json has no language-progression entry for Lesson 20. The function is explain, chosen from the goals; Justify/support is the second, from goal 1’s “justify”.",
+  "Precise terms: “term” and “commutative property” are unit.json’s productive terms for Lesson 20. “Equivalent” and “distributive property” are added: IM’s task, synthesis and ELL support use them. “Combine like terms” is receptive in unit.json and IM says it is not used with students yet, so it is left out.",
+  "Frames are symbolic or in words, with no digits, so they work for Set A, Set B, Diego’s rows and the cool-down.",
+  "Exemplar checked: 6x − (2x − 10) = 4x + 10; 6x − (2x + 10) = 6x − 2x − 10 = 4x − 10. Posted sentence uses IM’s student summary: 2(−3 + x) + 8 = −6 + 2x + 8 = 2x + 2. Lesson-synthesis check uses IM’s practice problem 3F: 6x − (2x − 4) = 6x − 2x + 4 = 4x + 4. It shares no number above 2 with the cool-down.",
+  "Timing: 20.3 is 15 minutes in IM, with no work time given. Three Reads at the launch adds to it; the cut reads the directions only. A reviewer should check it fits.",
+  "NEW student work, Premo’s: −8 for 8a − (8a − 8) (m1), agreeing with Jada (m3), 2x − 10 for 6x − ? = 4x − 10 (m5), −4x for −10x (m7), “I disagree. It’s wrong.” (m8).",
+  "Non-crux activities carry no language supports (D7)."
+ ],
+ "story": "Lessons 18 and 19 rewrote subtraction as adding the opposite and used the distributive property. Lesson 20 uses those properties to write expressions with fewer terms; Lessons 21 and 22 make it fluent.",
+ "previous": "In Lesson 19, students expanded and factored expressions. Today they use the same properties to explain why an expression with fewer terms is equivalent.",
+ "clo": {
+  "imGoal": "Generate an expression that is equivalent to a given expression with fewer terms.",
+  "function": "explain",
+  "functions": [
+   "Explain",
+   "Justify/support"
+  ],
+  "demand": "Explain why a missing term or a shorter expression is equivalent, naming the property or a value that shows it.",
+  "mortar": [
+   "because",
+   "so",
+   "by the",
+   "when",
+   "is not"
+  ],
+  "noticing": "Compare “I disagree. It’s wrong.” with “I disagree because 6x + 4 is not equivalent to 10. When x is 2, it is 16.” Which tells a listener why?",
+  "board": {
+   "content": "We will write expressions with fewer terms that are equivalent to the ones we start with.",
+   "language": "We will explain, out loud and in writing, why two expressions are equivalent, naming a property."
+  },
+  "mode": "out loud and in writing",
+  "precise": [
+   "term",
+   "equivalent",
+   "commutative property",
+   "distributive property"
+  ],
+  "informal": [
+   "the same",
+   "switch them",
+   "move it over",
+   "put them together",
+   "plug in"
+  ],
+  "exemplar": "I disagree because 6x − (2x − 10) is not equivalent to 4x − 10. By the distributive property, it is 4x + 10, so the missing term is 2x + 10.",
+  "lookFor": "Writes 8x and 12x − 3y. Keeps −3y as its own term, with its minus sign, and shows a property or a step for each.",
+  "posted": {
+   "sentence": "By the distributive property, 2(−3 + x) + 8 is equivalent to −6 + 2x + 8. Adding the numbers, it is 2x + 2."
+  },
+  "progressionNote": "IM’s unit progression has no entry for Lesson 20. The function is explain, from IM’s goals; goal 1 says “justify,” so Justify/support is the second function."
+ },
+ "activities": [
+  {
+   "id": "20.1",
+   "strategies": [
+    "Name a property for each move: associative, distributive, commutative (IM).",
+    "Write subtraction as adding the opposite (IM).",
+    "Substitute a value for a to check a statement."
+   ],
+   "barriers": [
+    "The minus in front of the brackets in the fourth statement.",
+    "Property names: associative, commutative, distributive."
+   ],
+   "misconceptions": [
+    "Reading 8a − (8a − 8) as 8a − 8a − 8, which is −8.",
+    "Naming the move without the property: “You just switch them.”"
+   ],
+   "backPocket": [
+    "Put 1 in for a. What do you get?",
+    "Which property lets you switch the order?"
+   ],
+   "momentIds": [
+    "m1"
+   ],
+   "grouping": "30 seconds of quiet think time per statement, then the whole class (IM).",
+   "monitor": "Listen for precise, mathematical language to highlight in the discussion (IM)."
+  },
+  {
+   "id": "20.2",
+   "strategies": [
+    "Substitute a = 4 and b = 3, then other values, into all three expressions (IM).",
+    "Write out every a and b, then regroup them (IM).",
+    "Write subtracting 3a as adding −3a, switch terms, then use the distributive property (IM).",
+    "Use a value to show Jada’s is not equivalent, and properties to show Diego’s is (IM)."
+   ],
+   "barriers": [
+    "Both expressions give 43 at first (IM).",
+    "Describing each row’s move in words (IM)."
+   ],
+   "misconceptions": [
+    "Deciding both are equivalent because both give 43 when a = 4 and b = 3 (IM).",
+    "Agreeing with Jada: moving 3a without its minus sign.",
+    "Describing the rows as “moving things around,” with no property (IM)."
+   ],
+   "backPocket": [
+    "Try a as 1 and b as 1. Still equal?",
+    "Which sign goes with 3a?",
+    "What changed from this row to the next?"
+   ],
+   "momentIds": [
+    "m2"
+   ],
+   "grouping": "Pairs: 6–7 minutes of quiet work and partner talk, then the whole class (IM).",
+   "monitor": "Listen for where students use the distributive and commutative properties (IM). Note who stops after one value."
+  },
+  {
+   "id": "20.3",
+   "strategies": [
+    "Write out 6 x’s and 10 x’s: 4 more x’s are needed (IM).",
+    "Use the distributive property: x(6 + ?) = 10x, so ? is 4 (IM).",
+    "Keep x terms and numbers apart: 6x + (10 − 6x) = 10 (IM).",
+    "Put the answer back in, in brackets, and simplify to check."
+   ],
+   "barriers": [
+    "In Set B the subtraction applies to the whole missing expression.",
+    "Right sides with a number need a missing term with two parts.",
+    "Words: “equivalent,” “term,” “left side,” “right side.”"
+   ],
+   "misconceptions": [
+    "Writing 2x − 10 for 6x − ? = 4x − 10: matching the right side piece by piece.",
+    "Writing 4 for 6x + ? = 10: combining x terms and numbers (IM).",
+    "Writing −4x for 6x + ? = −10x.",
+    "Agreeing or disagreeing with no reason: “It’s wrong.”"
+   ],
+   "backPocket": [
+    "Put your answer in, in brackets. What do you get?",
+    "Try x as 2. Is 6x + 4 equal to 10?",
+    "Put −4x in. What do 6x and −4x make?",
+    "Why is it not equivalent? Use the frame."
+   ],
+   "momentIds": [
+    "m8",
+    "m5",
+    "m10"
+   ],
+   "grouping": "Pairs: Three Reads, Set A, a partner check, then Set B, then the whole class (IM).",
+   "monitor": "Look for pairs who write out the x’s and pairs who use the distributive property (IM). Note who writes 2x − 10 in Set B."
+  }
+ ],
+ "crux": {
+  "threeReads": [
+   {
+    "focus": "The situation",
+    "say": "Listen as I read the directions. What are we asked to do? No answers yet.",
+    "listenFor": "Replace each ? so the left side is equivalent to the right side (IM)."
+   },
+   {
+    "focus": "The quantities",
+    "say": "Read it again. What is on each side of the first equation?",
+    "listenFor": "6x and a missing term on the left, 10x on the right. Some right sides are numbers, like 0 or 10."
+   },
+   {
+    "focus": "What to do",
+    "say": "Read once more. When do you stop and check with your partner?",
+    "listenFor": "After Set A: check with a partner and resolve disagreements, then move on to Set B (IM)."
+   }
+  ],
+  "release": {
+   "successCriteria": "For every equation in Set A and Set B: write a missing term and put it back in. Name the property or value that shows it works.",
+   "say": "Find each missing term. Then tell your partner which property shows it works.",
+   "talkMoments": [
+    "After Set A, partners check their missing terms and agree or disagree, using the supports for their level.",
+    "After Set B, partners put each missing term back in, in brackets, and say why it works."
+   ],
+   "byBand": {
+    "emerging": {
+     "supports": [
+      "The missing term is ___ because ___.",
+      "I agree because ___ is ___."
+     ],
+     "frame": "The missing term is ___ because ___.",
+     "stretch": "I agree because by the ___ property, ___ is ___.",
+     "nonverbal": "They write a value for x under each side and circle the side that changes."
+    },
+    "developing": {
+     "supports": [
+      "By the ___ property, ___ is equivalent to ___.",
+      "I disagree because ___ is not equivalent to ___. When x is ___, ___."
+     ],
+     "frame": "By the ___ property, ___ is equivalent to ___.",
+     "stretch": "The missing term has an x term, ___, and a number, ___, because ___.",
+     "nonverbal": "They write a value for x and what each side comes to."
+    },
+    "expanding": {
+     "supports": [
+      "I disagree because ___ is not equivalent to ___. By the ___ property, it is ___, so the missing term is ___."
+     ],
+     "bank": [
+      "term",
+      "equivalent",
+      "commutative property",
+      "distributive property",
+      "because",
+      "so",
+      "by the"
+     ],
+     "frame": "I disagree because ___ is not equivalent to ___. By the ___ property, it is ___, so the missing term is ___.",
+     "stretch": "When the minus sign is in front of the missing term, ___ because ___.",
+     "nonverbal": "They write the missing term in brackets and show each step to the right side."
+    }
+   }
+  },
+  "synthesis": {
+   "routine": "MLR2: Collect and Display",
+   "steps": [
+    "Keep Set A and Set B up, with space beside each equation.",
+    "Invite a pair to share a missing term. Write it, and their reason in their words, beside the equation.",
+    "Ask the class to agree or disagree with “I agree because …” or “I disagree because …”, naming a property (IM).",
+    "Write the property beside their words. Do the same for Set B, ending with 6x − ? = 4x − 10.",
+    "Ask: “Why didn't you combine x terms and numbers?” (IM)"
+   ],
+   "prompt": "Do you agree or disagree? Which property shows it?",
+   "sounds": "I agree because by the distributive property, 6x − (2x + 10) is equivalent to 6x − 2x − 10, which is 4x − 10. The missing term is 2x + 10."
+  }
+ },
+ "lessonSynthesis": {
+  "ideas": [
+   "Substituting a value can show two expressions are not equivalent, but can’t prove they are (IM).",
+   "Properties show that each step keeps the value (IM).",
+   "A minus sign stays with the term after it, even when terms are moved.",
+   "x terms and numbers stay separate terms (IM)."
+  ],
+  "pointTo": "Point to the properties written beside Set B. Then run IM’s choice of three questions, partners explaining one to each other.",
+  "check": {
+   "question": "Is 6x − (2x − 4) equivalent to 4x + 4? Name a property to show it.",
+   "sounds": "Yes. By the distributive property, 6x − (2x − 4) is equivalent to 6x − 2x + 4, which is 4x + 4."
+  }
+ },
+ "beforeClass": [
+  "For the warm-up: the four statements, ready to show one at a time (IM).",
+  "For 20.2: the first part of the task, with Jada’s and Diego’s expressions, up for all to see (IM).",
+  "For 20.3: space to record each pair’s missing terms for Set A and Set B, for all to see (IM).",
+  "For the release: have the supports for your students’ levels ready to post or hand out."
+ ],
+ "cuts": [
+  {
+   "activityId": "20.1",
+   "note": "If short, discuss only the second and fourth statements. Keep the fourth: the minus in front of the brackets."
+  },
+  {
+   "activityId": "20.2",
+   "note": "If short, do the second set of rows as a class. Keep testing a and b as 1 in the launch."
+  },
+  {
+   "activityId": "20.3",
+   "note": "Three Reads is tight in 15 minutes: read the directions only, one question per read. Never cut Set B or the agree and disagree."
+  }
+ ],
+ "rehearsal": [
+  {
+   "id": "math:20.1",
+   "activityId": "20.1",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the warm-up yourself",
+   "where": "Before class. Try the warm-up students start with.",
+   "show": [
+    "Explain why each statement is true.",
+    "5 + 2 + 3 = 5 + (2 + 3)",
+    "9a is equivalent to 11a − 2a.",
+    "7a + 4 − 2a is equivalent to 7a + −2a + 4.",
+    "8a − (8a − 8) is equivalent to 8."
+   ],
+   "ask": "Explain why each statement is true. Name a property for each.",
+   "aim": "Know the property behind each statement, and why the fourth gives 8.",
+   "notes": [
+    "IM: associative property; distributive property, (11 − 2)a; subtraction as adding the opposite, then the commutative property.",
+    "IM: 8a − (8a + −8) is 8a − 8a − −8, which is 8."
+   ],
+   "checks": [
+    "Named the associative property for the first statement",
+    "Wrote 11a − 2a as (11 − 2)a",
+    "Showed that 8a − (8a − 8) comes to 8"
+   ]
+  },
+  {
+   "id": "m1",
+   "activityId": "20.1",
+   "kind": "moment",
+   "momentId": "m1",
+   "type": "student",
+   "name": "A student drops the minus on the bracket",
+   "where": "About 6 minutes into Activity 20.1. The class is on the fourth statement.",
+   "show": [
+    "8a − (8a − 8) is equivalent to 8.",
+    "Their page: 8a − 8a − 8 = −8"
+   ],
+   "student": "A student says: “8a minus 8a is 0, minus 8. It’s −8, so it’s false.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student tests a value and finds the statement is true.",
+   "say": [
+    "Put 1 in for a. What do you get?"
+   ],
+   "goingOn": "They subtract 8a but not the −8. The subtraction applies to the whole bracket, and subtracting −8 adds 8.",
+   "avoid": "Telling them to change the sign inside the brackets.",
+   "ifNot": "What is 8 minus 0?",
+   "checks": [
+    "Asked the student to test a value in the original",
+    "Let them find that it comes out to 8",
+    "Didn’t give them a sign-changing rule"
+   ]
+  },
+  {
+   "id": "math:20.2",
+   "activityId": "20.2",
+   "kind": "math",
+   "type": "task",
+   "name": "Do Jada’s and Diego’s problem yourself",
+   "where": "Before class. Solve the task students do before the crux.",
+   "show": [
+    "Diego and Jada are both trying to write an expression with fewer terms that is equivalent to 7a + 5b − 3a + 4b.",
+    "Jada thinks 10a + 1b is equivalent to the original expression.",
+    "Diego thinks 4a + 9b is equivalent to the original expression.",
+    "7a + 5b − 3a + 4b, 7a + 5b + (−3a) + 4b, 7a + (−3a) + 5b + 4b, (7 + −3)a + (5 + 4)b, 4a + 9b"
+   ],
+   "ask": "Test a = 4 and b = 3, then a = 1 and b = 1. Then name the move in each row of Diego’s work.",
+   "aim": "Know why Jada’s fails and which property each of Diego’s rows uses.",
+   "notes": [
+    "IM: all three give 43 when a = 4 and b = 3. When a = 1 and b = 1: 13, Jada 11, Diego 13.",
+    "IM: write subtraction as addition; commutative property; distributive property; evaluate."
+   ],
+   "checks": [
+    "Found the value where Jada’s expression differs",
+    "Named the commutative and distributive properties in Diego’s rows",
+    "Wrote 4a + 9b as the expression with fewer terms"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "20.2",
+   "kind": "moment",
+   "momentId": "m2",
+   "type": "student",
+   "name": "A pair stops after one value",
+   "where": "About 4 minutes into Activity 20.2. Pairs are testing values.",
+   "show": [
+    "7a + 5b − 3a + 4b, 10a + 1b, 4a + 9b",
+    "Their page: a = 4, b = 3: 43, 43, 43"
+   ],
+   "student": "A pair says: “Both came out to 43. Both are equivalent.”",
+   "ask": "What do you say to this pair?",
+   "aim": "The pair tests another value and finds Jada’s differs.",
+   "say": [
+    "Try a as 1 and b as 1. Still equal?"
+   ],
+   "goingOn": "One matching value doesn’t prove it. Equivalent expressions are equal for every value, and Jada’s gives 11 when a and b are 1.",
+   "avoid": "Telling them Diego is right and Jada is wrong.",
+   "ifNot": "Do equivalent expressions match for some values, or for all of them?",
+   "checks": [
+    "Asked the pair to test another value",
+    "Let them find the value where Jada’s differs",
+    "Didn’t say which expression is right"
+   ]
+  },
+  {
+   "id": "math:20.3",
+   "activityId": "20.3",
+   "kind": "math",
+   "type": "task",
+   "name": "Find every missing term yourself",
+   "where": "Before class. Solve the task the lesson is built around.",
+   "show": [
+    "Replace each ? with an expression that will make the left side of the equation equivalent to the right side.",
+    "Set A: 6x + ? = 10x, 6x + ? = 2x, 6x + ? = −10x, 6x + ? = 0, 6x + ? = 10",
+    "Set B: 6x − ? = 2x, 6x − ? = 10x, 6x − ? = x, 6x − ? = 6, 6x − ? = 4x − 10"
+   ],
+   "ask": "Find each missing term. Put each back in, in brackets, and name the property that shows it works.",
+   "aim": "Know every missing term, and the Set B ones where the sign matters.",
+   "notes": [
+    "IM, Set A: 4x, −4x, −16x, −6x, 10 − 6x.",
+    "IM, Set B: 4x, −4x, 5x, 6x − 6, 2x + 10."
+   ],
+   "checks": [
+    "Wrote −16x for the third Set A equation",
+    "Wrote 10 − 6x and 6x − 6 for the ones with a number",
+    "Wrote 2x + 10 for the last Set B equation"
+   ]
+  },
+  {
+   "id": "launch:20.3",
+   "activityId": "20.3",
+   "kind": "rounds",
+   "type": "routine",
+   "routine": "MLR6: Three Reads",
+   "language": true,
+   "name": "Read the directions three times",
+   "where": "Start of Activity 20.3. Pairs from 20.2 sit together. The directions and Set A are up.",
+   "show": [
+    "Replace each ? with an expression that will make the left side of the equation equivalent to the right side."
+   ],
+   "ask": "Read the directions three times. Ask one question after each read. Nobody solves yet.",
+   "aim": "Students know what makes the two sides equivalent before they start.",
+   "rounds": [
+    {
+     "ask": "You’ve read it once. What do you ask?",
+     "aim": "Students say they replace each ? so the sides are equivalent."
+    },
+    {
+     "ask": "You’ve read it twice. What do you ask?",
+     "aim": "Students say what is on each side of the first equation."
+    },
+    {
+     "ask": "You’ve read it three times. What do you ask?",
+     "aim": "Students say they check with a partner after Set A."
+    }
+   ],
+   "checks": [
+    "Read 1: asked what they must do",
+    "Read 2: asked what is on each side",
+    "Read 3: asked when they check with a partner"
+   ],
+   "why": "“Equivalent” means equal for every x, not for one value. Reading for each side shows some right sides are just numbers.",
+   "runIt": [
+    "Read 1: read the directions aloud. Ask what they must do.",
+    "Read 2: point to the first equation. Ask what is on each side.",
+    "Read 3: read the line between the sets. Ask when they check.",
+    "Keep each read to one question; then start Set A."
+   ]
+  },
+  {
+   "id": "release:20.3",
+   "activityId": "20.3",
+   "kind": "release",
+   "type": "send",
+   "routine": "MLR8: Discussion Supports",
+   "language": true,
+   "name": "Send pairs to find and explain each missing term",
+   "where": "About 2 minutes into Activity 20.3. Three Reads just ended. Next come Set A, a partner check and Set B.",
+   "ask": "What must every pair do and say? What do you tell the class?",
+   "aim": "Pairs find each missing term and say why it works.",
+   "say": [
+    "Find each missing term. Then tell your partner which property shows it works."
+   ],
+   "notes": [
+    "Success criteria: For every equation in Set A and Set B: write a missing term and put it back in. Name the property or value that shows it works.",
+    "When partners talk: after Set A, and after Set B.",
+    "They use the supports for their level, posted by level."
+   ],
+   "checks": [
+    "Said every missing term needs a reason",
+    "Pointed to the supports for each level",
+    "Told pairs to put each term back in to check"
+   ],
+   "sounds": "By the distributive property, 6x − (2x + 10) is equivalent to 6x − 2x − 10, which is 4x − 10.",
+   "why": "IM wants students to connect properties with the moves they make. Asking for a property every time makes the reason part of the answer."
+  },
+  {
+   "id": "m8",
+   "activityId": "20.3",
+   "kind": "levels",
+   "type": "language",
+   "momentId": "m8",
+   "language": true,
+   "name": "Help a student give a reason for disagreeing",
+   "where": "About 6 minutes into Activity 20.3. Partners are checking Set A.",
+   "show": [
+    "6x + ? = 10",
+    "Their partner’s page: 4",
+    "The supports for each level are on the board."
+   ],
+   "student": "A student points to their partner’s 4 and says: “I disagree. It’s wrong.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student says why 6x + 4 is not equivalent to 10.",
+   "say": [
+    "Use the frame. Why is it not equivalent?"
+   ],
+   "goingOn": "The disagreement is right, but the reason is missing. They need to say why 6x + 4 is not equivalent to 10.",
+   "ifNot": "If x is 2, what is 6x + 4?",
+   "sounds": "I disagree because 6x + 4 is not equivalent to 10. When x is 2, it is 16.",
+   "checks": [
+    "Asked every level why the two sides differ",
+    "Gave their level’s supports or a way in without words",
+    "Didn’t give the reason for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "20.3",
+   "kind": "moment",
+   "momentId": "m5",
+   "type": "student",
+   "name": "A pair matches the right side piece by piece",
+   "where": "About 9 minutes into Activity 20.3. Pairs are working on Set B.",
+   "show": [
+    "6x − ? = 4x − 10",
+    "Their page: 2x − 10"
+   ],
+   "student": "A pair says: “The right side ends in minus 10, so ours does too.”",
+   "ask": "What do you say to this pair?",
+   "aim": "The pair puts their answer back in and finds the plus 10.",
+   "say": [
+    "Put your answer in, in brackets. What do you get?"
+   ],
+   "goingOn": "They match the right side piece by piece. The subtraction applies to the whole missing expression, so 6x − (2x − 10) is 4x + 10.",
+   "avoid": "Telling them to change the minus 10 to plus 10.",
+   "ifNot": "What is 6x minus 2x, then minus negative 10?",
+   "checks": [
+    "Asked the pair to put their answer back in",
+    "Let them find the plus 10 themselves",
+    "Didn’t fix the sign for them"
+   ]
+  },
+  {
+   "id": "synth:20.3",
+   "activityId": "20.3",
+   "kind": "synthesis",
+   "type": "routine",
+   "routine": "MLR2: Collect and Display",
+   "language": true,
+   "name": "Collect the missing terms and the properties",
+   "where": "About 11 minutes into Activity 20.3. Pairs have finished. Set A and Set B are up, with space beside each.",
+   "show": [
+    "Set A: 6x + ? = 10x, 6x + ? = 2x, 6x + ? = −10x, 6x + ? = 0, 6x + ? = 10",
+    "Set B: 6x − ? = 2x, 6x − ? = 10x, 6x − ? = x, 6x − ? = 6, 6x − ? = 4x − 10"
+   ],
+   "ask": "Pairs share their missing terms. What do you write, and what do you ask?",
+   "aim": "Students see a property behind every missing term.",
+   "notes": [
+    "IM: record each pair’s expressions for all to see; after each share, ask the class if they agree or disagree.",
+    "IM’s MLR 8: frames “I agree because …” or “I disagree because …”; encourage students to name a property."
+   ],
+   "say": [
+    "Do you agree or disagree? Which property shows it?",
+    "Why didn't you combine x terms and numbers?"
+   ],
+   "checks": [
+    "Wrote each pair’s term and words beside its equation",
+    "Had the class agree or disagree before you said anything",
+    "Added the property name beside students’ words"
+   ],
+   "sounds": "I agree because by the distributive property, 6x − (2x + 10) is equivalent to 6x − 2x − 10, which is 4x − 10. The missing term is 2x + 10.",
+   "avoid": "Naming the property yourself after each share.",
+   "ifNot": "What do you get when you put it back in, in brackets?",
+   "why": "IM wants students to connect properties with the moves they made. Collect and Display keeps their words up, so the property sits beside them.",
+   "runIt": [
+    "Keep Set A and Set B up, with space beside each equation.",
+    "Invite a pair to share a term; write it and their reason beside it.",
+    "Ask the class to agree or disagree, naming a property.",
+    "End with the last Set B equation; add the property beside their words."
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "20.3",
+   "kind": "moment",
+   "momentId": "m10",
+   "type": "decision",
+   "name": "Keep a property in every answer",
+   "where": "About 13 minutes into Activity 20.3. The class is agreeing or disagreeing with Set B.",
+   "show": [
+    "6x − ? = 6, missing term 6x − 6"
+   ],
+   "student": "A student says: “I agree because it’s right.” Others nod, and the next pair starts to share.",
+   "ask": "No property was named. What do you do now?",
+   "aim": "A property or a value is back in the answer.",
+   "say": [
+    "Which property shows it? Or which value of x?"
+   ],
+   "why": "IM’s frames are there so students connect a property with the move. “Because it’s right” uses the frame and gives no reason.",
+   "checks": [
+    "Stopped before the next pair shared",
+    "Had a student add a property or a value",
+    "Didn’t supply the reason yourself"
+   ]
+  }
+ ]
+}

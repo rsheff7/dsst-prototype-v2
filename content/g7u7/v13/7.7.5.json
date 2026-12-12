@@ -1,0 +1,243 @@
+{
+  "code": "7.7.5",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Critique whether a given equation represents the relationship between angles in a diagram.",
+    "Solve an equation that represents a relationship between angle measures, and explain (in writing and using other representations) the reasoning.",
+    "Write an equation of the form $px+q=r$ or $p(x+q)=r$ to represent the relationship between angles in a given diagram."
+  ],
+  "clo": {
+    "content": "Students will write and solve equations to find unknown angle measures in a figure.",
+    "language": "Students will explain in writing which angles each equation describes, naming vertical, complementary or supplementary angles, and the steps to solve it."
+  },
+  "frames": [
+    "Angles ___ and ___ are ___ angles, so ___. My equation is ___, and ___ is ___ degrees.",
+    "I used a different equation, ___. I got the same answer, because ___."
+  ],
+  "lessonSynthesis": [
+    "How can equations help us solve for an unknown angle measure? (They allow us to represent relationships among angles. Then we can solve the equation to find the unknown angle measures.)",
+    "Is there only one way to solve for an unknown angle measure? (No, there are usually a few different equations that can be used, based on the relationships present in the figure.)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. Answers vary. Samples responses: \\(2w+76=180\\) or \\(4w+152=360\\).",
+        "2. Answers vary. Sample responses:",
+        "Subtract 76 from 180 and then divide by 2 (or multiply by \\(\\frac{1}{2}\\)).",
+        "Subtract 152 from 360 and then divide by 4 (or multi[ply by \\(\\frac{1}{4}\\))."
+      ],
+      "strongSentence": "Angles w and the unmarked angle are vertical angles, so they are equal, and with the 76-degree angle they make a straight angle. My equation is 2w + 76 = 180, and w is 52 degrees. To find w, I subtract 76 from 180, then divide by 2.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 48,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "5.1": {
+      "stamp": "A figure gives enough information only if its relationships pin down each angle. Here we only know a + b = 90.",
+      "exemplar": {
+        "imResponse": [
+          "I disagree with Tyler. Sample reasoning: We don’t know how much bigger \\(a\\) is than \\(b\\). All we know for sure is that \\(a+b=90\\)."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "Angles ___ and ___ are ___ angles, so ___. My equation is ___, and ___ is ___ degrees.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Write what the figure gives: a + 90 + b = 180, so a + b = 90 (IM).",
+        "Try different values: a and b could be 30 and 60, or 45 and 45.",
+        "In IM’s second figure both angles are a, so a + 90 + a = 180 and a = 45 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Measuring the angles with a protractor instead of reasoning from the figure (IM).",
+          "bpq": "Without measuring, what does the figure tell you for sure?"
+        },
+        {
+          "error": "Agreeing with Tyler because a and b look equal.",
+          "bpq": "Could a and b be different? What would they add to?"
+        }
+      ],
+      "reads": {
+        "r1": "We decide whether Tyler is right that the figure tells us the values of a and b.",
+        "r2": "On line l there are three angles: a, a right angle marked 90 degrees, and b.",
+        "r3": "Write what the figure tells us for sure, then ask whether a and b could be different."
+      },
+      "monitor": {
+        "directionsCfs": "Say whether you agree with Tyler and why, using only the figure, not a protractor (IM).",
+        "grouping": "Pairs: 1 minute of quiet think time, then partners, then a whole-class poll and discussion (IM).",
+        "strategies": "Who agrees and who disagrees with Tyler, to share (IM). Who reaches for a protractor. Who writes a + 90 + b = 180."
+      },
+      "synthesis": {
+        "prompts": [
+          "Do you agree with Tyler? Why or why not?",
+          "What equation represents the angle measures in the figure?",
+          "How is this second figure the same as the first? How is it different?",
+          "Why do we have enough information now?"
+        ],
+        "stamps": [
+          "The three angles sum to 180 degrees, and the two unknown angles are still complementary (IM).",
+          "Because both unknown angles have the same measure, we have enough information to know the value of a (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Without measuring, what does the figure tell you for sure?” If they stall: “What do a and b add up to?” Let the student reason from the figure.",
+        "Ask: “Could a and b be different? What would they add to?” If they stall, try two other values together. Let the student say why Tyler is wrong."
+      ]
+    },
+    "5.2": {
+      "stamp": "An equation represents a figure when it says which angles make up a right angle, a straight angle or a vertical angle. One figure can have more than one.",
+      "exemplar": {
+        "imResponse": [
+          "1. Diego’s equation: \\(x+35=180\\). Solution: 145.",
+          "2. Elena’s equation: \\(35+w+41=180\\). Solution: 104.",
+          "3. Elena’s equation: \\(w+35=90\\). Solution: 55.",
+          "4. Elena’s equation: \\(2w+35=90\\). Solution: 27.5.",
+          "5. Both equations. \\(w=32\\) and \\(x=58\\)."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "Angles ___ and ___ are ___ angles, so ___. My equation is ___, and ___ is ___ degrees.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Label the angles you can find first, then pick the equation that matches (IM).",
+        "First diagram: x and 35 are on a line, so Diego’s x + 35 = 180 and x is 145 (IM).",
+        "Fourth diagram: the middle angle is vertical to the 35, so Elena’s 2w + 35 = 90 and w is 27.5 (IM).",
+        "Last diagram: both work. w + 148 = 180 gives w = 32; x + 90 = 148 gives x = 58 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Counting labels: choosing 2w + 35 = 90 on the third diagram because w appears twice.",
+          "bpq": "Which angles make up the right angle? Trace it."
+        },
+        {
+          "error": "Not knowing where to start with the equations (IM).",
+          "bpq": "Which angles can you label first? Where is a right angle?"
+        },
+        {
+          "error": "Thinking only one of Elena and Diego can be right on the last diagram (IM).",
+          "bpq": "Solve both. Do you get the same angles?"
+        }
+      ],
+      "reads": {
+        "r1": "For each of five diagrams, we decide whether Elena’s or Diego’s equation fits, then solve it.",
+        "r2": "Each diagram has angles marked in degrees and letters like w and x. Right angles that look right are right.",
+        "r3": "Label the angles you can find first, then check which equation matches the figure."
+      },
+      "monitor": {
+        "directionsCfs": "For each diagram, say where you see the equation in the figure (IM).",
+        "grouping": "Pairs: 5 minutes of quiet work, then partners, then the whole class (IM).",
+        "strategies": "Who used different equations on the last diagram, to share (IM). Who counts labels, like 2w on the third. Who labels angles first."
+      },
+      "synthesis": {
+        "prompts": [
+          "Where do you see the relationship expressed in the equation in the given figure?",
+          "Did you and your partner agree on the equations and angle measures?",
+          "What angle relationship did you need to recognize to use Elena’s equation?",
+          "What angle relationship did you need to recognize to use Diego’s equation?"
+        ],
+        "stamps": [
+          "On the last diagram, Elena’s equation uses supplementary angles and Diego’s uses vertical angles; both give w = 32 and x = 58 (IM).",
+          "There might be multiple ways to get an answer because of the many angle relationships in some figures (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Which angles make up the right angle? Trace it.” If they stall: “Is the lower w inside the right angle or outside it?” Let the student choose again.",
+        "Ask: “Which angles can you label first? Where is a right angle?” If they stall: “What does it look like when an angle measures 180 degrees?” Let the student label, then choose.",
+        "Ask: “Solve both. Do you get the same angles?” Let the student solve both equations and compare the answers."
+      ]
+    },
+    "5.3": {
+      "stamp": "To find an unknown angle, find which angles make up a right, straight or vertical angle, write an equation, then solve it.",
+      "exemplar": {
+        "imResponse": [
+          "\\(w=56\\). Sample reasoning: \\(2(w+124)=360\\), \\(w+124=180\\), \\(w=180-124\\)",
+          "\\(b=105\\). Sample reasoning: \\(b+52+23=180\\), \\(b=180-(52+23)\\)",
+          "\\(x=33.5\\) or equivalent. Sample reasoning: \\(2x+23=90\\), \\(2x=90-23\\), \\(x=\\frac{1}{2}(90-23)\\)",
+          "\\(m=27\\). Sample reasoning: \\(2m+66=120\\), \\(2m=120-66\\), \\(m=\\frac{1}{2}(120-66)\\)"
+        ],
+        "strongSentence": "Angles m, 66 and m together and the 120-degree angle are vertical angles, so their measures are equal. My equation is 2m + 66 = 120, and m is 27 degrees. Angles w and 124 are supplementary angles, so they add to 180. My equation is w + 124 = 180, and w is 56 degrees.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 56,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "First figure: w and 124 are on a line, so w + 124 = 180 and w is 56 (IM).",
+        "First figure, a second way: the four angles make a full turn, so 2(w + 124) = 360 (IM).",
+        "Second figure: three angles on line l, so b + 52 + 23 = 180 and b is 105 (IM).",
+        "Third figure: the lines are perpendicular and the lower x is vertical to an angle inside the right angle, so 2x + 23 = 90 (IM).",
+        "Last figure: m, 66 and m together are vertical to the 120, so 2m + 66 = 120 and m is 27 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Not seeing a relationship when there is no 90 or 180 in the figure (IM).",
+          "bpq": "Look for vertical angles. Which angle is across from the 120?"
+        },
+        {
+          "error": "Counting one m on the last figure: m + 66 = 120, so 54.",
+          "bpq": "Point to every part of the angle across from the 120."
+        },
+        {
+          "error": "Writing the equation without saying which angles it describes: “I just knew.”",
+          "bpq": "Which angles make the right angle? Say it with the frame."
+        }
+      ],
+      "reads": {
+        "r1": "The unknown angle measures in four figures, with our thinking shown so others can follow it.",
+        "r2": "Measures 124; 52 and 23 on line l; perpendicular lines and 23; 120 and 66. Letters w, b, x and m.",
+        "r3": "Look for vertical, complementary or supplementary angles, then write an equation for each figure and solve it."
+      },
+      "monitor": {
+        "directionsCfs": "For each figure, write: “Angles ___ and ___ are ___ angles, so ___. My equation is ___.”",
+        "grouping": "Alone: Three Reads, 2–3 minutes of quiet work, a partner check, then the whole class (IM).",
+        "strategies": "Who writes different equations for one figure, like w + 124 = 180 and 2(w + 124) = 360 (IM). Who counts one m. Who says only the answer."
+      },
+      "synthesis": {
+        "prompts": [
+          "Did anyone use a different equation for this same problem? If so, did you get the same answer?",
+          "Were any of the questions harder than others? Why?",
+          "Were there any questions you used a strategy that was new to you?",
+          "Who can challenge, add to or clarify that idea?"
+        ],
+        "stamps": [
+          "Different equations can represent and solve for the same unknown angle measure (IM).",
+          "For the first figure, w + 124 = 180 and 2(w + 124) = 360 both give w = 56 (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Look for vertical angles. Which angle is across from the 120?” If they stall, trace the two lines with them. Let the student write the equation.",
+        "Ask: “Point to every part of the angle across from the 120.” If they stall: “How many angles make up the bottom angle?” Let the student fix the equation.",
+        "Ask: “Which angles make the right angle? Say it with the frame.” If they stall, trace the right angle with them. Let the student say why there are two x’s."
+      ]
+    }
+  }
+}
