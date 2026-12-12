@@ -187,11 +187,21 @@ function activity(block, purposes, tg) {
   const body = block.slice(firstHead < 0 ? block.length : firstHead);
 
   const narrative = content(section(body, slotHead));
-  const launchPart = supports(content(section(body, 'Launch')), 'launch');
   // IM sometimes prints a digital version, then the print version the Teacher Guide uses (6.3.3's
   // stations): take the last "Student Facing" block before the extension or the activity synthesis.
   const endAt = body.findIndex((l) => isHead(l) && ['Are you ready for more?', 'Activity Synthesis'].includes(head(l)));
   const facing = body.map((l, i) => (isHead(l) && head(l) === 'Student Facing' && (endAt < 0 || i < endAt) && head(body[i + 1] ?? '') !== 'Are you ready for more?' ? i : -1)).filter((i) => i >= 0);
+  // With a Digital and a Print launch (6.6.18, 7.8.2, 7.8.7), the launch lines are the print one's,
+  // the last before that task. IM sometimes prints a support in only one of them (6.6.18's Peer
+  // Tutors), so the supports are taken from every launch, once each.
+  const taskAt = facing.length > 1 ? facing[facing.length - 1] : -1;
+  const launchAt = body.map((l, i) => (isHead(l) && head(l) === 'Launch' && i < taskAt ? i : -1)).filter((i) => i >= 0);
+  const launchPart = (() => {
+    if (launchAt.length < 2) return supports(content(section(body, 'Launch')), 'launch');
+    const parts = launchAt.map((i) => supports(content(section(body.slice(i), 'Launch')), 'launch'));
+    const once = (xs) => xs.filter((x, k) => xs.findIndex((y) => y.text === x.text) === k);
+    return { ...parts[parts.length - 1], ell: once(parts.flatMap((q) => q.ell)), access: once(parts.flatMap((q) => q.access)) };
+  })();
   const task = content(section(body.slice(facing.length > 1 ? facing[facing.length - 1] : 0), 'Student Facing'));
   const synthPart = supports(content(section(body, 'Activity Synthesis')), 'synthesis');
   const misconceptions = content(section(body, 'Anticipated Misconceptions'));
