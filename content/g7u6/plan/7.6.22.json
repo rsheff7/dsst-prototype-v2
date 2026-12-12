@@ -5,8 +5,7 @@
   "Crux is 22.3, as in Premo’s layer. IM’s English-learner support for 22.3 is MLR8 Discussion Supports, in the synthesis: IM’s frames and partners rehearsing before the whole class. Per D1 the synthesis runs as MLR2 Collect and Display; the release card carries MLR8. The Three Reads card reads the four expressions, since every crux has one.",
   "CLO: imGoal is IM goal 1, copied verbatim. The cool-down (match three expressions, show or explain your reasoning) tests it: each column A expression must be written with fewer terms to find its match. It also tests goal 3 (identify and justify). Goal 1 says “orally and in writing”, so the mode is “out loud and in writing”.",
   "Function: explain, from IM goal 1 and unit.json’s progression (“explain strategies for identifying and writing equivalent expressions (Lesson 22)”). Productive terms in unit.json are “factor (an expression)” and “expand (an expression)”. Precise terms: “common factor”, “distributive property”, “expand”.",
-  "Exemplar checked: 3(x − 2) + 4(x − 2) − 5(x − 2) is (3 + 4 − 5)(x − 2), so 2(x − 2), and 2x − 4 expanded. Posted sentence uses practice problem 2’s 3(x + 4) − 2(x + 4) + 0.5(x + 4): 3 − 2 + 0.5 is 1.5, so 1.5(x + 4). The lesson-synthesis check uses IM’s student summary example 5(x + 3) − 0.5(x + 3) + 2(x + 3): 5 − 0.5 + 2 is 6.5, so 6.5(x + 3). It shares only the 3 with the cool-down.",
-  "Exemplar checked: 3(x − 2) + 4(x − 2) − 5(x − 2) is (3 + 4 − 5)(x − 2), so 2(x − 2), and 2x − 4 expanded. Posted sentence uses IM’s student summary example 5(x + 3) − 0.5(x + 3) + 2(x + 3) = 6.5(x + 3). The lesson-synthesis check uses practice problem 2’s 3(x + 4) − 2(x + 4) + 0.5(x + 4): 3 − 2 + 0.5 is 1.5, so 1.5(x + 4). It shares only the 4 with the cool-down.",
+  "Exemplar checked: 3(x − 2) + 4(x − 2) − 5(x − 2) is (3 + 4 − 5)(x − 2), so 2(x − 2), and 2x − 4 expanded. Posted sentence uses practice problem 2’s 3(x + 4) − 2(x + 4) + 0.5(x + 4): 3 − 2 + 0.5 is 1.5, so 1.5(x + 4). The lesson-synthesis check uses IM’s student summary example 5(x + 3) − 0.5(x + 3) + 2(x + 3): 5 − 0.5 + 2 is 6.5, so 6.5(x + 3). It shares only the 2 with the cool-down (its 2(r + t)).",
   "Timing: 22.3 is 10 minutes in IM, with a launch (18 − 45 + 27), 5 minutes of quiet work, partner sharing and a discussion. Three Reads after the launch is tight; keep each read to one question. A reviewer should check it fits.",
   "NEW student work, Premo’s: 2x − 24 (m8), 2x − 2 (m9) and “2 of them” (m12). The words beside the expressions on the synthesis card are Premo’s.",
   "Non-crux activities carry no language supports (D7)."
@@ -134,8 +133,8 @@
    ],
    "momentIds": [
     "m8",
-    "m12",
-    "m13"
+    "m13",
+    "m12"
    ],
    "grouping": "Launch with 18 − 45 + 27, Three Reads, 5 minutes of quiet work, partners share, then a whole-class discussion (IM).",
    "monitor": "Check in within the first 2–3 minutes. Look for students who identify common factors or rearrange terms (IM). Note who expands and slips a sign."
@@ -483,6 +482,31 @@
    ]
   },
   {
+   "id": "m13",
+   "activityId": "22.3",
+   "kind": "moment",
+   "momentId": "m13",
+   "type": "decision",
+   "name": "Ask for the process, not the answer",
+   "where": "About 8 minutes into Activity 22.3. The discussion has started. A student has read out “2x − 4” and sat down.",
+   "show": [
+    "On the board: 3(x − 2) + 4(x − 2) − 5(x − 2).",
+    "Beside it: 2x − 4."
+   ],
+   "student": "A student says: “That’s the answer. Next one?”",
+   "ask": "The class has heard an answer with no process. What do you do now?",
+   "aim": "Students share how they made the expression shorter.",
+   "say": [
+    "Before you share, tell your partner what you noticed first."
+   ],
+   "why": "IM asks each student to share their process for writing it with fewer terms. An answer alone shows no common factor.",
+   "checks": [
+    "Asked for the process, not only the answer",
+    "Sent partners back to rehearse with a frame",
+    "Didn’t explain the process for them"
+   ]
+  },
+  {
    "id": "m12",
    "activityId": "22.3",
    "kind": "levels",
@@ -490,7 +514,7 @@
    "momentId": "m12",
    "language": true,
    "name": "Help a student name the common factor",
-   "where": "About 8 minutes into Activity 22.3. The discussion has started. A student is explaining the last expression.",
+   "where": "About 9 minutes into Activity 22.3. The discussion has reached the last expression. A student is explaining it.",
    "show": [
     "3(5/2 x + 6½) + 4(5/2 x + 6½) − 5(5/2 x + 6½)",
     "The student’s answer: 2(5/2 x + 6½).",
@@ -509,31 +533,6 @@
     "Asked every level to name what every term shares",
     "Gave their level’s supports or a way in without words",
     "Didn’t name the common factor for them"
-   ]
-  },
-  {
-   "id": "m13",
-   "activityId": "22.3",
-   "kind": "moment",
-   "momentId": "m13",
-   "type": "decision",
-   "name": "Ask for the process, not the answer",
-   "where": "About 9 minutes into Activity 22.3. A student has read out “2x − 4” and sat down.",
-   "show": [
-    "On the board: 3(x − 2) + 4(x − 2) − 5(x − 2).",
-    "Beside it: 2x − 4."
-   ],
-   "student": "A student says: “That’s the answer. Next one?”",
-   "ask": "The class has heard an answer with no process. What do you do now?",
-   "aim": "Students share how they made the expression shorter.",
-   "say": [
-    "Before you share, tell your partner what you noticed first."
-   ],
-   "why": "IM asks each student to share their process for writing it with fewer terms. An answer alone shows no common factor.",
-   "checks": [
-    "Asked for the process, not only the answer",
-    "Sent partners back to rehearse with a frame",
-    "Didn’t explain the process for them"
    ]
   },
   {

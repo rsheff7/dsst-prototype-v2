@@ -21,7 +21,7 @@
  "cruxWhy": "22.3 is where students see that a whole expression like (x − 2) can be a common factor, and combine terms around it. The cool-down’s last item asks the same. IM’s language support for 22.3 is Discussion Supports, in the synthesis.",
  "object": {
   "name": "each student’s shorter expressions",
-  "what": "Each student’s expressions with fewer terms for the four questions, above all 3(x − 2) + 4(x − 2) − 5(x − 2), and how they got there. Partners hear them; the synthesis shares the process."
+  "what": "Each student’s expressions with fewer terms for the four questions, and how they got there. Above all, 3(x − 2) + 4(x − 2) − 5(x − 2). Partners hear them; the synthesis shares the process."
  },
  "goal": "Students write expressions with fewer terms by finding a common factor in every term, like (x − 2), and combining the other factors. They explain how they did it.",
  "rigorCheck": "Does every student still write each expression with fewer terms and say the common factor they used?",
@@ -53,7 +53,7 @@
    "id": "m2",
    "activityId": "22.1",
    "kind": "teacher-move",
-   "see": "The first student to explain worked out every expression: “They all came to −14 or −6.”",
+   "see": "The first student to explain worked out every expression: “Only the second and fifth come to −14.”",
    "means": "Evaluating works here, but the lesson needs reasoning about the signs. IM says to ask if anyone reasoned without evaluating.",
    "say": "Did anyone decide without working out each value?",
    "dont": "Accept the values and move to the next expression.",
@@ -205,6 +205,25 @@
    ]
   },
   {
+   "id": "m13",
+   "activityId": "22.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Partners trade answers: “2x − 4.” “Same.” In the discussion, a student reads out “2x − 4” and sits down.",
+   "means": "Discussion Supports (MLR 8) has slipped: no frame and no rehearsal, so the class hears results, not a process.",
+   "say": "Before you share, tell your partner what you noticed first.",
+   "dont": "Write the answer up and call the next expression.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "For each expression, invite a student to share their process for writing it with fewer terms.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for the process, not only the answer",
+    "Sent partners back to rehearse with a frame",
+    "Didn’t explain the process for them"
+   ]
+  },
+  {
    "id": "m12",
    "activityId": "22.3",
    "kind": "language",
@@ -236,25 +255,6 @@
     "Asked every level to name what every term shares",
     "Matched the way in to the student’s level",
     "Didn’t name the common factor for them"
-   ]
-  },
-  {
-   "id": "m13",
-   "activityId": "22.3",
-   "kind": "routine-breakdown",
-   "routine": "MLR8: Discussion Supports",
-   "see": "Partners trade answers: “2x − 4.” “Same.” In the discussion, a student reads out “2x − 4” and sits down.",
-   "means": "Discussion Supports (MLR 8) has slipped: no frame and no rehearsal, so the class hears results, not a process.",
-   "say": "Before you share, tell your partner what you noticed first.",
-   "dont": "Write the answer up and call the next expression.",
-   "from": "im",
-   "sayFrom": "premo",
-   "evidence": "For each expression, invite a student to share their process for writing it with fewer terms.",
-   "rehearse": true,
-   "criteria": [
-    "Asked for the process, not only the answer",
-    "Sent partners back to rehearse with a frame",
-    "Didn’t explain the process for them"
    ]
   }
  ],
@@ -452,8 +452,8 @@
   "launchFrom": "premo",
   "momentIds": [
    "m8",
-   "m12",
-   "m13"
+   "m13",
+   "m12"
   ],
   "sequence": [
    "A student who wrote 3 · 15 + 4 · 15 − 5 · 15 as 2 · 15",

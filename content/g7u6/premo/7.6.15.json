@@ -13,7 +13,8 @@
   "Cool-down: −4x + 5 = −5 gives x = 2.5; at 0, 5 > −5 is true, so x < 2.5. −25 = −5(x + 2.5) gives x + 2.5 = 5, x = 2.5; at 0, −25 > −12.5 is false, so x > 2.5.",
   "IM’s text: the 15.3 extension response gives x/−6 < 60 as an inequality whose solution is x > −10. Its solution is x > −360 (multiply by −6 and reverse: x > −360); x = −20 makes it true. Premo does not use it. In print, the 15.3 response is headed “For -4x ≥ 25”; the task is −4x + 5 ≥ 25. The 15.1 synthesis reads “which on side of that value”.",
   "IM’s web text does not number the questions. Premo’s cards say what each asks: for 15.3, the four inequalities in order (−4x + 5 ≥ 25; 4/3 x + 3 < 23/3; 3(x + 4) > 17.4; −3(x − 4/3) ≤ 6).",
-  "Inequalities are written in plain text in this file (no TeX), with − for negatives and subtraction and fractions as 4/3, so Collab shows them as they are."
+  "Inequalities are written in plain text in this file (no TeX), with − for negatives and subtraction and fractions as 4/3, so Collab shows them as they are.",
+  "Persona review, 2026-12-12: patterns cut from 17 to 14. Cut: the 15.1 build pattern for testing −3 and 4.001, the 15.3 open circle at −5 (Premo’s, no moment) and the extension stretch (x > −10). The plan’s open-circle misconception and its back-pocket question went with it. The predict tell now names m7 as the fourth rehearsed moment (it said second)."
  ],
  "crux": "15.3",
  "cruxWhy": "15.3 is where students solve the related equation for the boundary, then test a value to find the side. The cool-down asks the same of two inequalities. IM’s language support for 15.3 is Compare and Connect, in the synthesis.",
@@ -231,14 +232,6 @@
   },
   {
    "activityId": "15.1",
-   "type": "build",
-   "says": "“−3 works: −(−3) is 3, and 3 ≥ −4. 4.001 doesn’t: −4.001 is less than −4.”",
-   "why": "They test each value in the inequality.",
-   "shows": "They can decide whether a value is a solution.",
-   "from": "premo"
-  },
-  {
-   "activityId": "15.1",
    "type": "error",
    "says": "“4 isn’t a solution. −4 isn’t bigger than −4.”",
    "why": "They read ≥ as >.",
@@ -335,14 +328,6 @@
   },
   {
    "activityId": "15.3",
-   "type": "error",
-   "says": "An open circle at −5 for −4x + 5 ≥ 25.",
-   "why": "They mix up open and closed circles.",
-   "shows": "They found the side. Whether the boundary is a solution is next.",
-   "from": "premo"
-  },
-  {
-   "activityId": "15.3",
    "type": "language",
    "says": "“7/2. It’s less than, so I shaded left.”",
    "why": "The graph is ahead of the words for the test.",
@@ -357,15 +342,6 @@
    "shows": "They check both sides of the boundary.",
    "from": "im",
    "evidence": "test one or more numbers on either side to decide which side has values that make the inequality true."
-  },
-  {
-   "activityId": "15.3",
-   "type": "stretch",
-   "says": "“2x > −20 and −5x < 50 both have solutions x > −10.”",
-   "why": "They write inequalities that share a solution.",
-   "shows": "They can work backward from a solution.",
-   "from": "im",
-   "evidence": "Write at least three different inequalities whose solution is"
   }
  ],
  "predict": {
@@ -373,7 +349,7 @@
   "question": "What will students write as the solution to −4x + 5 ≥ 25?",
   "countQuestion": "How many students will test a value before choosing the side?",
   "countUnit": "students will test a value before choosing the side.",
-  "tell": "If few do, they are copying the symbol, like x ≥ −5. Ask them to test 0: the second moment you’ll rehearse.",
+  "tell": "If few do, they are copying the symbol, like x ≥ −5. Ask them to test 0: the fourth moment you’ll rehearse.",
   "activityIds": [
    "15.3"
   ]
@@ -433,7 +409,7 @@
  "neverCut": [
   "Testing a value after finding the boundary",
   "Comparing two students’ processes",
-  "Testing values near −4 in the warm-up",
+  "Testing 4 and 4.001 in the warm-up",
   "Asking whether the whole table is needed"
  ],
  "inClass": {

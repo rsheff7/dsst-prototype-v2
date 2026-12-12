@@ -3,9 +3,10 @@
  "status": "draft",
  "reviewNotes": [
   "Matched by Claude on 2026-12-12 for review. Each of Prep's 4B misconceptions (v13 pairs, by index) is linked to the Premo moment and pattern that describe the same student thinking. Prep's 4A strategies (v13 strategies, by index) are matched to the build, stretch and almost patterns that describe the same approach.",
-  "15.1 pair 0 (predicting x ≥ −4) = m1 and the error pattern 0; pair 1 (leaving out 4) = m2 and pattern 2. Strategy 0 (test each value) = pattern 1; strategy 1 (compare with x ≥ 4) = pattern 3. Strategy 2 has no pattern.",
-  "15.2 pair 0 (x > 2) = m3 and pattern 4; pair 1 (whole numbers only) = m4 and pattern 5; pair 2 (the flip rule) = m5 and the almost pattern 9; pair 3 (predicting x < −3 for −2x < 6) = the almost pattern 6, no moment. Strategy 0 (the boundary from the table) = pattern 7; strategy 1 (test one number) = the stretch pattern 8. Strategy 2 has no pattern.",
-  "15.3 pair 0 (copying the symbol) = m7 and pattern 11; pair 1 (the −3(x − 4/3) sign slip) = m8 and pattern 12; pair 2 (side chosen from the symbol) = the language moment m10 and the language pattern 14; pair 3 (open circle at −5) = pattern 13, no moment. Strategy 0 (boundary, then test) = pattern 10; strategy 1 (test each side) = pattern 15; strategy 2 (extension) = the stretch pattern 16. The Compare and Connect run sheet (m6) and its breakdown (m9) are under More."
+  "15.1 pair 0 (predicting x ≥ −4) = m1 and the error pattern 0; pair 1 (leaving out 4) = m2 and pattern 1. Strategy 1 (compare with x ≥ 4) = pattern 2. Strategies 0 and 2 have no pattern.",
+  "15.2 pair 0 (x > 2) = m3 and pattern 3; pair 1 (whole numbers only) = m4 and pattern 4; pair 2 (the flip rule) = m5 and the almost pattern 8; pair 3 (predicting x < −3 for −2x < 6) = the almost pattern 5, no moment. Strategy 0 (the boundary from the table) = pattern 6; strategy 1 (test one number) = the stretch pattern 7. Strategy 2 has no pattern.",
+  "15.3 pair 0 (copying the symbol) = m7 and pattern 10; pair 1 (the −3(x − 4/3) sign slip) = m8 and pattern 11; pair 2 (side chosen from the symbol) = the language moment m10 and the language pattern 12. Strategy 0 (boundary, then test) = pattern 9; strategy 1 (test each side) = pattern 13. Strategy 2 (extension) has no pattern. The Compare and Connect run sheet (m6) and its breakdown (m9) are under More.",
+  "Persona review, 2026-12-12: patterns cut to 14 (the standard is 10–14). Cut: the 15.1 build pattern (testing −3 and 4.001; strategy 0 still stands in Prep), the 15.3 open circle at −5 (Premo’s, no moment; its Prep pair went too) and the extension stretch (x > −10)."
  ],
  "activities": {
   "15.1": {
@@ -23,7 +24,7 @@
     {
      "pair": 1,
      "moment": "m2",
-     "pattern": 2,
+     "pattern": 1,
      "text": {
       "pair": "Leaving out 4: reading ≥ as >, so −4 ≥ −",
       "moment": "A student selects 3, −3, −4 and −4.001, ",
@@ -33,16 +34,8 @@
    ],
    "strategies": [
     {
-     "strategy": 0,
-     "pattern": 1,
-     "text": {
-      "strategy": "Test each value in −x ≥ −4: −3 gives 3 ≥",
-      "pattern": "“−3 works: −(−3) is 3, and 3 ≥ −4. 4.001"
-     }
-    },
-    {
      "strategy": 1,
-     "pattern": 3,
+     "pattern": 2,
      "text": {
       "strategy": "Compare with x ≥ 4: the solutions go in ",
       "pattern": "“It’s the opposite of x ≥ 4. The solutio"
@@ -59,7 +52,7 @@
     {
      "pair": 0,
      "moment": "m3",
-     "pattern": 4,
+     "pattern": 3,
      "text": {
       "pair": "Writing x > 2, where x − 3 first passes ",
       "moment": "For x − 3 > −2, a student writes x > 2: ",
@@ -69,7 +62,7 @@
     {
      "pair": 1,
      "moment": "m4",
-     "pattern": 5,
+     "pattern": 4,
      "text": {
       "pair": "Graphing only whole-number solutions (IM",
       "moment": "A student graphs x − 3 > −2 as dots at 2",
@@ -79,7 +72,7 @@
     {
      "pair": 2,
      "moment": "m5",
-     "pattern": 9,
+     "pattern": 8,
      "text": {
       "pair": "Turning the last two questions into “wit",
       "moment": "After the −2x < 6 table, a student says:",
@@ -89,7 +82,7 @@
     {
      "pair": 3,
      "moment": null,
-     "pattern": 6,
+     "pattern": 5,
      "text": {
       "pair": "Predicting x < −3 for −2x < 6, carried o",
       "pattern": "“2x < 6 is x < 3, so −2x < 6 must be x <"
@@ -99,7 +92,7 @@
    "strategies": [
     {
      "strategy": 0,
-     "pattern": 7,
+     "pattern": 6,
      "text": {
       "strategy": "Find where x − 3 equals −2 in the table:",
       "pattern": "“At x = 1, x − 3 is exactly −2. So 1 is "
@@ -107,7 +100,7 @@
     },
     {
      "strategy": 1,
-     "pattern": 8,
+     "pattern": 7,
      "text": {
       "strategy": "Test one number past the boundary instea",
       "pattern": "“You don’t need the whole table. Test on"
@@ -124,7 +117,7 @@
     {
      "pair": 0,
      "moment": "m7",
-     "pattern": 11,
+     "pattern": 10,
      "text": {
       "pair": "Copying the symbol: x ≥ −5 for −4x + 5 ≥",
       "moment": "A student writes x ≥ −5 for −4x + 5 ≥ 25",
@@ -134,7 +127,7 @@
     {
      "pair": 1,
      "moment": "m8",
-     "pattern": 12,
+     "pattern": 11,
      "text": {
       "pair": "A sign slip in −3(x − 4/3) ≤ 6: writing ",
       "moment": "For −3(x − 4/3) ≤ 6, a student writes −3",
@@ -144,27 +137,18 @@
     {
      "pair": 2,
      "moment": "m10",
-     "pattern": 14,
+     "pattern": 12,
      "text": {
       "pair": "Choosing the side from the symbol: “It’s",
       "moment": "In the discussion, a student explains 4/",
       "pattern": "“7/2. It’s less than, so I shaded left.”"
-     }
-    },
-    {
-     "pair": 3,
-     "moment": null,
-     "pattern": 13,
-     "text": {
-      "pair": "An open circle at −5 for −4x + 5 ≥ 25.",
-      "pattern": "An open circle at −5 for −4x + 5 ≥ 25."
      }
     }
    ],
    "strategies": [
     {
      "strategy": 0,
-     "pattern": 10,
+     "pattern": 9,
      "text": {
       "strategy": "Solve the related equation for the bound",
       "pattern": "“First I solved −4x + 5 = 25 and got −5."
@@ -172,18 +156,10 @@
     },
     {
      "strategy": 1,
-     "pattern": 15,
+     "pattern": 13,
      "text": {
       "strategy": "Test a value on each side to confirm, li",
       "pattern": "“I tested −7: 28 + 5 is 33, and 33 ≥ 25."
-     }
-    },
-    {
-     "strategy": 2,
-     "pattern": 16,
-     "text": {
-      "strategy": "Extension: write inequalities whose solu",
-      "pattern": "“2x > −20 and −5x < 50 both have solutio"
      }
     }
    ],

@@ -3,9 +3,10 @@
  "status": "draft",
  "reviewNotes": [
   "Matched by Claude on 2026-12-12 for review. Each of Prep's 4B misconceptions (v13 pairs, by index) is linked to the Premo moment and pattern that describe the same student thinking. Prep's 4A strategies (v13 strategies, by index) are matched to the build, stretch and almost patterns that describe the same approach.",
-  "16.1 pair 0 (x > −1) = m1 and the error pattern 1; pair 1 (one value, x = 4.375) = pattern 3, no moment; pair 2 (words or a number line only) = m2, IM’s misconception, and the build pattern 2. Strategy 0 (subtract 21, divide by 8) = pattern 0.",
-  "16.2 pair 0 (5x + 1/2 ≤ 25) = m3 and pattern 4; pair 1 (no −37 in the Hiking story) = m4 and the almost pattern 6; pair 2 (212 − e) = m5 and pattern 7; pair 3 (“it just looks right”) = the language pattern 9, no moment. Strategy 0 (once and for each) = pattern 5; strategy 1 (color-code) = pattern 8.",
-  "16.3 pair 0 (x ≥ 16 1/3) = m9 and pattern 11; pair 1 (x is the chemical) = m11 and pattern 13; pair 2 (a question with one answer) = m10 and the almost pattern 14; pair 3 (“The 5 is the tree”) = the language moment m8 and the language pattern 12; pair 4 (exactly 40 trees) = the almost pattern 17, no moment. Strategy 0 (what each part represents) = pattern 10; strategy 3 (test a value) = the stretch pattern 16; strategy 4 (what the solution means) = pattern 15. The Compare and Connect run sheet (m6), its breakdown (m7) and the 25 pounds question (m12) are under More."
+  "16.1 pair 0 (x > −1) = m1 and the error pattern 0; pair 1 (words or a number line only) = m2, IM’s misconception, and the build pattern 1. No 16.1 pattern is a strategy.",
+  "16.2 pair 0 (5x + 1/2 ≤ 25) = m3 and pattern 2; pair 1 (no −37 in the Hiking story) = m4 and the almost pattern 4; pair 2 (212 − e) = m5 and pattern 5. Strategy 0 (once and for each) = pattern 3; strategy 1 (color-code) = pattern 6.",
+  "16.3 pair 0 (x ≥ 16 1/3) = m9 and pattern 8; pair 1 (x is the chemical) = m11 and pattern 10; pair 2 (a question with one answer) = m10 and the almost pattern 11; pair 3 (“The 5 is the tree”) = the language moment m8 and the language pattern 9; pair 4 (exactly 40 trees) = the almost pattern 13, no moment. Strategy 0 (what each part represents) = pattern 7; strategy 4 (what the solution means) = pattern 12. Strategy 3 (test a value) has no pattern. The Compare and Connect run sheet (m6), its breakdown (m7) and the 25 pounds question (m12) are under More.",
+  "Persona review, 2026-12-12: patterns cut to 14 (the standard is 10–14). Cut: 16.1’s build pattern and its one-value error (with its Prep pair), 16.2’s “It just looks right” (with its Prep pair) and 16.3’s test-a-value stretch."
  ],
  "activities": {
   "16.1": {
@@ -13,7 +14,7 @@
     {
      "pair": 0,
      "moment": "m1",
-     "pattern": 1,
+     "pattern": 0,
      "text": {
       "pair": "Writing x > −1 for 56 < 7(7 − x): losing",
       "moment": "A student’s work for 56 < 7(7 − x) reads",
@@ -22,17 +23,8 @@
     },
     {
      "pair": 1,
-     "moment": null,
-     "pattern": 3,
-     "text": {
-      "pair": "Giving one value, x = 4.375, instead of ",
-      "pattern": "“8x + 21 = 56, so x = 4.375.”"
-     }
-    },
-    {
-     "pair": 2,
      "moment": "m2",
-     "pattern": 2,
+     "pattern": 1,
      "text": {
       "pair": "Giving the solution only in words or on ",
       "moment": "A student writes “x is 4.375 or smaller”",
@@ -40,16 +32,7 @@
      }
     }
    ],
-   "strategies": [
-    {
-     "strategy": 0,
-     "pattern": 0,
-     "text": {
-      "strategy": "Subtract 21 from each side, then divide ",
-      "pattern": "“Take away 21 from each side: 8x ≤ 35. D"
-     }
-    }
-   ],
+   "strategies": [],
    "more": {
     "moments": [],
     "patterns": []
@@ -60,7 +43,7 @@
     {
      "pair": 0,
      "moment": "m3",
-     "pattern": 4,
+     "pattern": 2,
      "text": {
       "pair": "Garden Club: choosing 5x + 1/2 ≤ 25, put",
       "moment": "For the Garden Club, a student circles 5",
@@ -70,7 +53,7 @@
     {
      "pair": 1,
      "moment": "m4",
-     "pattern": 6,
+     "pattern": 4,
      "text": {
       "pair": "Hiking Club: saying none fit, since the ",
       "moment": "For the Hiking Club, a student writes: “",
@@ -80,27 +63,18 @@
     {
      "pair": 2,
      "moment": "m5",
-     "pattern": 7,
+     "pattern": 5,
      "text": {
-      "pair": "Science Club: choosing 212 − e < 195 in ",
+      "pair": "Science Club: expecting 212 − e < 195, a",
       "moment": "For the Science Club, a student writes 2",
       "pattern": "“212 − e < 195. It goes down 1 degree ea"
-     }
-    },
-    {
-     "pair": 3,
-     "moment": null,
-     "pattern": 9,
-     "text": {
-      "pair": "Choosing with “it just looks right,” wit",
-      "pattern": "“It’s b. It just looks right.”"
      }
     }
    ],
    "strategies": [
     {
      "strategy": 0,
-     "pattern": 5,
+     "pattern": 3,
      "text": {
       "strategy": "Find the amount that happens once and th",
       "pattern": "“1/2 pound for each tree, so 1/2 x. The "
@@ -108,7 +82,7 @@
     },
     {
      "strategy": 1,
-     "pattern": 8,
+     "pattern": 6,
      "text": {
       "strategy": "Color-code key words in the story and th",
       "pattern": "They color “can’t be more than” and ≤ th"
@@ -125,7 +99,7 @@
     {
      "pair": 0,
      "moment": "m9",
-     "pattern": 11,
+     "pattern": 8,
      "text": {
       "pair": "Hiking Club: dividing −3x ≥ −49 by −3 an",
       "moment": "A Hiking Club group writes: 12 − 3x ≥ −3",
@@ -135,7 +109,7 @@
     {
      "pair": 1,
      "moment": "m11",
-     "pattern": 13,
+     "pattern": 10,
      "text": {
       "pair": "Chemistry Club: saying x is the grams of",
       "moment": "A Chemistry Club group writes: “x is the",
@@ -145,7 +119,7 @@
     {
      "pair": 2,
      "moment": "m10",
-     "pattern": 14,
+     "pattern": 11,
      "text": {
       "pair": "Science Club: writing a question with on",
       "moment": "A Science Club group writes the question",
@@ -155,7 +129,7 @@
     {
      "pair": 3,
      "moment": "m8",
-     "pattern": 12,
+     "pattern": 9,
      "text": {
       "pair": "Naming a part with a number only: “The 5",
       "moment": "A Garden Club student points at the disp",
@@ -165,7 +139,7 @@
     {
      "pair": 4,
      "moment": null,
-     "pattern": 17,
+     "pattern": 13,
      "text": {
       "pair": "Garden Club: reading x ≤ 40 as exactly 4",
       "pattern": "“x ≤ 40, so they plant 40 trees.”"
@@ -175,23 +149,15 @@
    "strategies": [
     {
      "strategy": 0,
-     "pattern": 10,
+     "pattern": 7,
      "text": {
       "strategy": "Say what each part represents, with unit",
       "pattern": "“1/2 x is the pounds of fertilizer for x"
      }
     },
     {
-     "strategy": 3,
-     "pattern": 16,
-     "text": {
-      "strategy": "Test a value from the solution in the si",
-      "pattern": "“Try 10 minutes: 12 − 30 is −18. That’s "
-     }
-    },
-    {
      "strategy": 4,
-     "pattern": 15,
+     "pattern": 12,
      "text": {
       "strategy": "Say what the solution means: up to 40 sm",
       "pattern": "“x ≤ 40: up to 40 small trees.”"
