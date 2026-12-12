@@ -42,6 +42,7 @@ export function plainMath(text: string): string {
       .replace(/(\d)\s*\\frac/g, '$1 \\frac')
       .replace(/\\frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}/g, (_m, a: string, b: string) => frac(a, b))
       .replace(/\\frac\s*(\S)\s*(\S)/g, '$1/$2')
+      .replace(/\\boldsymbol\s*/g, '')
       .replace(/\\boldcdot|\\cdot/g, '·')
       .replace(/\\div/g, '÷')
       .replace(/\\approx/g, '≈')
@@ -147,7 +148,7 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
       success_signals: ts(strategies(a.id)),
       teacher_moves: pairs(a.id).map((p) => ({ text: t(p.bpq) })),
       causal_link: null,
-      extension: a.extension ? ts(a.extension.task).join(' ') || null : null,
+      extension: a.extension ? ts(proseLines(a.extension.task).lines).join(' ') || null : null,
     };
   });
   // As Prep counts it: optional activities aren't in the lesson's time.
@@ -182,8 +183,9 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
   // Which part of IM's notes a moment rests on, for Collab's "IM's notes" button in Moves.
   const norm = (x: string) => x.replace(/\\\(|\\\)/g, '').replace(/[“”"’']/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
   const imSectionOf = (m: ReturnType<typeof momentOf>, lang: boolean, activityId?: string): DecisionScenario['im_section'] => {
-    if (lang) return 'supports';
     const a = im.activities.find((x) => x.id === (m?.activityId ?? activityId));
+    // IM's English-learner supports, or, where IM gives the activity none, its launch (where IM sets up its own routine).
+    if (lang) return !a || a.ell.length ? 'supports' : 'launch';
     // The section that holds the IM sentence the moment rests on.
     if (a && m?.evidence) {
       const ev = norm(m.evidence).slice(0, 60);

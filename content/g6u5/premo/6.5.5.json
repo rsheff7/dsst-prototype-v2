@@ -1,0 +1,434 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 5.3, not 5.2. IM’s lesson narrative uses 5.3’s own example, \\((0.6) \\boldcdot (0.5)\\) as \\(6 \\boldcdot (0.1) \\boldcdot 5 \\boldcdot (0.1)\\) and then \\(30 \\boldcdot \\frac{1}{100}\\), and IM goal 2 (justify a product of two one-digit decimals with fractions) is 5.3’s work. The cool-down asks the same thing with 0.2 × 0.002 and 0.4 × 0.07, and the lesson synthesis is about 5.3’s kind of product. 5.2 (whole number times 0.1, 0.01, 0.001) sets it up.",
+  "Testable object: the select-all reasons, each pair’s picks for the first question of 5.3 with a reason for each. IM’s Clarify, Critique, Correct support tests it directly: a flawed justification for B (“the same whole numbers are used”) that only a place-value reason can answer.",
+  "IM’s own moments used: the decimal-times-0.1 misconception in 5.2 (m2), Collect and Display in 5.2 (m4), the vertical-calculation misconception in 5.3 (m11), IM’s Clarify, Critique, Correct support (m6) and its breakdown from the routine catalog (m7), and the share of differing approaches (m9).",
+  "Premo’s moments: “add a zero” in the warm-up (m1), moving the point one place for 0.01 (m3), picking expressions by the 6 and the 5 (m5; IM’s flawed justification names the same thinking, but IM does not list it as a misconception), the language moment (m8), and 0.35 for 0.7 × 0.05 (m10).",
+  "Share order in m9 is Premo’s: tenths in words, then fractions, then whole numbers times a fraction, which IM’s closing question is about. IM says only to pick differing approaches and to share the last question.",
+  "IM’s 5.3 extension (Roman numerals at an agora) is not about decimals; it is left out of the prep.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person.",
+  "Math checked by hand: 0.81 × 1,000 = 810; 250 ÷ 10 = 25, 250 ÷ 100 = 2.5, 48 ÷ 10 = 4.8, 48 ÷ 100 = 0.48; 720 × 0.1 = 72, 720 × 0.01 = 7.2; 36 × 0.1 = 3.6, 24.5 × 0.1 = 2.45, 1.8 × 0.1 = 0.18, 54 × 0.01 = 0.54, 9.2 × 0.01 = 0.092 (9.2 × 0.1 = 0.92); 0.6 × 0.5 = 0.3; B 6 × 0.01 × 5 × 0.1 = 0.03; D and E = 30 × \\(\\frac{1}{100,000}\\) = 0.0003; 0.3 × 0.02 = 0.006; 0.7 × 0.05 = 0.035; cool-down 0.2 × 0.002 = 0.0004, 0.4 × 0.07 = 0.028."
+ ],
+ "crux": "5.3",
+ "cruxWhy": "5.3 is where students write each decimal as a whole number times a fraction and multiply, IM’s second goal. IM’s lesson narrative uses 5.3’s own example, 0.6 × 0.5 as 30 × \\(\\frac{1}{100}\\), and the cool-down asks the same thing. IM’s language support, Clarify, Critique, Correct (MLR 3), sits in 5.3’s closing discussion.",
+ "object": {
+  "name": "the select-all reasons",
+  "what": "Each pair’s picks for which expressions equal 0.6 × 0.5, with a reason for each. Then IM’s flawed justification for B tests them: “the same whole numbers are used.”"
+ },
+ "goal": "Students write decimals as whole numbers times \\(\\frac{1}{10}\\) or \\(\\frac{1}{100}\\) to find a product. They say how the factors’ decimal places set the decimal point in the product.",
+ "rigorCheck": "Does every pair still give a place-value reason for each pick, and answer the flawed justification for B before sharing?",
+ "watchFor": {
+  "5.1": "“0.81 times 10 is 0.810”: adding a zero instead of moving each digit.",
+  "5.2": "Moving the decimal point one place for 0.01: (9.2) × (0.01) written as 0.92.",
+  "5.3": "Pairs pick expressions by the 6 and the 5, not by tenths and hundredths."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "5.1",
+   "kind": "student-thinking",
+   "see": "A student says: “0.81 times 10 is 0.810. You just add a zero.”",
+   "means": "Adding a zero works for whole numbers. For 0.81, the zero at the end changes nothing; each digit has to move up one place.",
+   "say": "Is 0.810 bigger than 0.81?",
+   "dont": "Give them the rule: move the point one place right.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m2",
+   "activityId": "5.2",
+   "kind": "im-misconception",
+   "see": "A student finishes 36 × (0.1), then stops at (24.5) × (0.1): “This one already has a decimal.”",
+   "means": "They can multiply a whole number by 0.1. A decimal in front looks like a new problem, but times \\(\\frac{1}{10}\\) works the same way.",
+   "say": "Write 0.1 as a fraction. What does multiplying by it do?",
+   "dont": "Show them how to move the decimal point.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may readily see that \\(36 \\boldcdot (0.1)\\) but be unsure about what to do when the factor being multiplied by the decimal 0.1 and 0.01 is also a decimal (e.g., \\((24.5) \\boldcdot (0.1)\\)).",
+   "rehearse": true,
+   "criteria": [
+    "Sent them to 0.1 as a fraction",
+    "Let them say what multiplying by a tenth does",
+    "Didn’t move the decimal point for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "5.2",
+   "kind": "student-thinking",
+   "see": "For (9.2) × (0.01), a student writes 0.92.",
+   "means": "They moved the decimal point, which is the right idea, but one place, as for 0.1. 0.01 is \\(\\frac{1}{100}\\), so it divides by 100.",
+   "say": "Is 0.01 a tenth or a hundredth? So divide by what?",
+   "dont": "Tell them “two places for 0.01.”",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what 0.01 is as a fraction",
+    "Let them say divide by 100 themselves",
+    "Didn’t give a places rule to memorize"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "5.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "Pairs say “it’s the same” and “times a tenth is divide by 10,” and nothing goes on the board.",
+   "means": "IM asks for students’ words on a display, updated all lesson. In 5.3, students borrow them to say why expressions are equivalent.",
+   "say": "Say that again. I’m writing it up.",
+   "dont": "Write your own summary instead of their words.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Write the students’ words and phrases on a visual display and update it throughout the remainder of the lesson."
+  },
+  {
+   "id": "m5",
+   "activityId": "5.3",
+   "kind": "student-thinking",
+   "see": "A pair circles all seven expressions: “They all have a 6 and a 5.”",
+   "means": "They see the whole numbers. They haven’t asked what each 6 and 5 is worth: tenths, hundredths or thousandths.",
+   "say": "What is 6 × (0.01)? Is that 0.6?",
+   "dont": "Tell them which ones to cross out.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked about the value of one factor, not the whole list",
+    "Let them check B, D and E themselves",
+    "Didn’t cross out the wrong ones for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "5.3",
+   "kind": "run-routine",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "Pairs have their picks and a value for 0.6 × 0.5. Before anyone shares, you uncover the flawed justification for B.",
+   "means": "Clarify, Critique, Correct (MLR 3) gives students someone else’s flawed reasoning to fix. This one says B matches because the whole numbers are the same. IM wants answers that attend to the decimal point and place value.",
+   "say": "Is this reasoning correct? Why or why not?",
+   "runSheet": [
+    {
+     "step": "Before pairs share, show IM’s flawed justification for B: the same whole numbers, so the zeros don’t matter."
+    },
+    {
+     "step": "Ask: “Is this reasoning correct? Why or why not?”"
+    },
+    {
+     "step": "Students write a brief explanation of why the expressions are not equivalent.",
+     "minutes": 2
+    },
+    {
+     "step": "Offer IM’s frame to students who need it: “___ is (equivalent/not equivalent) because ___.”"
+    },
+    {
+     "step": "A few students read theirs. Listen for the decimal point and the place value of each digit."
+    }
+   ],
+   "dont": "Skip the flawed justification and go straight to pairs’ picks.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "Present an incorrect justification for one of the expressions from the first problem that was not equivalent (such as B or E).",
+   "rehearse": true,
+   "criteria": [
+    "Showed the flawed justification before pairs shared",
+    "Gave everyone time to write why it isn’t equivalent",
+    "Listened for the decimal point and place value"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "5.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "Hands go up: “B is wrong.” You start writing the reason on the board.",
+   "means": "The flawed justification is for students to fix. If you write the reason, they copy it instead of finding the place-value error.",
+   "say": "Why is it wrong? Write it with your partner first.",
+   "dont": "Explain the error to the class yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Give students 1–2 minutes to write a brief explanation about why the expressions are not equivalent.",
+   "rehearse": true,
+   "criteria": [
+    "Handed the reasoning back to the pairs",
+    "Gave them time to write before anyone spoke",
+    "Didn’t write the reason for the class"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "5.3",
+   "kind": "language",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "Asked why B isn’t equivalent, a student says: “Because the zeros are in the wrong place.”",
+   "means": "They spotted the difference. They haven’t said what it changes: 0.01 is a hundredth, so 6 × (0.01) is 6 hundredths, not 6 tenths.",
+   "byBand": {
+    "emerging": {
+     "say": "Which zeros? Point. Tenths or hundredths?",
+     "move": "They point to 0.01 and 0.1 in B, then say or write tenths or hundredths for each with their supports. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write each decimal in B under a place-value chart heading, tenths or hundredths."
+    },
+    "developing": {
+     "say": "Which zeros? What do they change? Use your supports.",
+     "move": "With their supports, they tell a partner what 0.01 is worth and why B is not equivalent. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "Which zeros, and what do they change in the product?",
+     "move": "They say why B is not equivalent, naming tenths and hundredths, then make it clearer once with a partner. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say “0.01 is a hundredth” for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: which zeros, and what they change",
+    "Matched the way in to the student’s level",
+    "Didn’t say the place value for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "5.3",
+   "kind": "which-work-first",
+   "see": "On desks for (0.7) × (0.05): “7 tenths times 5 hundredths,” fractions, and “7 × 5, then \\(\\frac{1}{1,000}\\).”",
+   "means": "IM says to pick pairs with differing approaches and share the last question. One order that works: tenths in words, then fractions, then whole numbers times a fraction, which IM’s closing question is about.",
+   "say": "Start us off. How did you write 0.7 and 0.05?",
+   "dont": "Start with the pair who counted decimal places.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Identify a few students or groups with differing approaches so they can share later."
+  },
+  {
+   "id": "m10",
+   "activityId": "5.3",
+   "kind": "student-thinking",
+   "see": "For (0.7) × (0.05), a student writes 0.35.",
+   "means": "7 × 5 = 35 is right. They gave the product two places, like 0.05, but a tenth times a hundredth is a thousandth: 0.035.",
+   "say": "0.7 is 7 what? 0.05 is 5 what?",
+   "dont": "Tell them to count the decimal places.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m11",
+   "activityId": "5.3",
+   "kind": "im-misconception",
+   "see": "A student lines up 0.6 over 0.5 and multiplies like whole numbers.",
+   "means": "Vertical calculation can get there, but today is about why the point goes where it does. IM says to think of the decimals as fractions.",
+   "say": "Write each one as a fraction. What do you notice?",
+   "dont": "Let the method stand without the fractions.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If students try to use vertical calculation to find the products, ask them to instead do so by thinking of the decimals as fractions and about any patterns they observed."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "5.1",
+   "type": "error",
+   "says": "“0.81 times 10 is 0.810. Add a zero.”",
+   "why": "Adding a zero is the whole-number rule for times 10.",
+   "shows": "They know times 10 should make it bigger. Moving each digit a place is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.1",
+   "type": "build",
+   "says": "“810 is 10 times 81, and 81 is 100 times 0.81, so 1,000 times.”",
+   "why": "They chain the powers of 10.",
+   "shows": "Each step of 10 moves the digits one place.",
+   "from": "im",
+   "evidence": "810 is 10 times 81, and 81 is 100 times 0.81, so 810 must be 1,000 times 0.81."
+  },
+  {
+   "activityId": "5.2",
+   "type": "almost",
+   "says": "Stops at (24.5) × (0.1): “There’s already a decimal.”",
+   "why": "Every product so far had a whole number in front.",
+   "shows": "They can multiply a whole number by 0.1. Seeing it as times \\(\\frac{1}{10}\\) for any number is next.",
+   "from": "im",
+   "evidence": "be unsure about what to do when the factor being multiplied by the decimal 0.1 and 0.01 is also a decimal"
+  },
+  {
+   "activityId": "5.2",
+   "type": "error",
+   "says": "“(9.2) × (0.01) = 0.92.”",
+   "why": "One place, as for 0.1.",
+   "shows": "They know the point moves left. How far, for a hundredth, is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.2",
+   "type": "build",
+   "says": "“Times \\(\\frac{1}{10}\\) is the same as divide by 10.”",
+   "why": "Partners A and B got the same answers.",
+   "shows": "The link 5.3 runs on: 0.1 is \\(\\frac{1}{10}\\).",
+   "from": "im",
+   "evidence": "Listen for language like “the same,” reciprocal, and inverse operation."
+  },
+  {
+   "activityId": "5.2",
+   "type": "error",
+   "says": "“36 × (0.1) = 360.”",
+   "why": "Multiplying has always made whole numbers bigger.",
+   "shows": "They know times 10 makes 360. Times a tenth is the next step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.2",
+   "type": "stretch",
+   "says": "“Times 0.001 divides by 1,000, so the point moves three places left.”",
+   "why": "They extend tenths and hundredths to thousandths.",
+   "shows": "The pattern behind Jada’s rule, not just the rule.",
+   "from": "im",
+   "evidence": "Dividing by 1,000 moves the decimal point 3 places to the left."
+  },
+  {
+   "activityId": "5.3",
+   "type": "error",
+   "says": "“They all have a 6 and a 5, so they’re all the same.”",
+   "why": "They read the whole numbers and skip their place values.",
+   "shows": "They see the 6 and 5 in each form. What each is worth is next.",
+   "from": "im",
+   "evidence": "because the same whole numbers are used and where you put the zeros in a decimal doesn’t matter."
+  },
+  {
+   "activityId": "5.3",
+   "type": "error",
+   "says": "“0.6 × 0.5 = 3.0.”",
+   "why": "6 × 5 = 30, then one decimal place, as when only one factor is a decimal.",
+   "shows": "The whole-number product is right. A tenth of a tenth is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.3",
+   "type": "almost",
+   "says": "“0.7 × 0.05 = 0.35.”",
+   "why": "Two places, like 0.05, not three.",
+   "shows": "They know 7 × 5 = 35. Tenths times hundredths is the last step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.3",
+   "type": "build",
+   "says": "“6 tenths times 5 tenths is 30 hundredths, 0.3.”",
+   "why": "They name each decimal in tenths.",
+   "shows": "Place value as the reason, which IM’s launch asks for.",
+   "from": "im",
+   "evidence": "0.6 is 6 tenths, which is the same as \\(6 \\boldcdot \\frac{1}{10}\\), and 0.5 is 5 tenths, or \\(5 \\boldcdot \\frac{1}{10}\\)"
+  },
+  {
+   "activityId": "5.3",
+   "type": "build",
+   "says": "“6 × 5 × \\(\\frac{1}{100}\\): 30 hundredths.”",
+   "why": "They multiply the whole numbers, then the fractions.",
+   "shows": "The method Lessons 6–8 build on.",
+   "from": "im",
+   "evidence": "Students may respond that using whole numbers and fractions makes multiplication simpler"
+  },
+  {
+   "activityId": "5.3",
+   "type": "stretch",
+   "says": "“0.3 and 0.02 have three decimal places in all, so the product has three: 0.006.”",
+   "why": "They see the pattern across products.",
+   "shows": "IM’s first goal: the factors’ decimal places place the point.",
+   "from": "im",
+   "evidence": "Writing decimals in fraction form can help us determine the number of decimal places the product will have"
+  },
+  {
+   "activityId": "5.3",
+   "type": "language",
+   "says": "“The zeros are in the wrong place.”",
+   "why": "The difference is clear to them; tenths and hundredths aren’t in their words yet.",
+   "shows": "They found where B differs from 0.6 × 0.5.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Pairs see seven expressions, some with 0.1, 0.01 and 0.001, some with \\(\\frac{1}{10}\\), \\(\\frac{1}{100}\\) and \\(\\frac{1}{1,000}\\), some reordered. They pick all that equal 0.6 × 0.5, with a reason, then find its value.",
+  "question": "What will most pairs’ select-all reasons look like?",
+  "countQuestion": "How many pairs will leave out B, D and E with a place-value reason?",
+  "countUnit": "pairs will leave out B, D and E with a place-value reason.",
+  "tell": "If few do, they are matching digits, not tenths and hundredths. The flawed justification is where that surfaces: the fourth moment you’ll rehearse.",
+  "activityIds": [
+   "5.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR3: Clarify, Critique, Correct",
+  "phase": "synthesis",
+  "produceToday": [
+   "product",
+   "decimal point",
+   "equivalent",
+   "tenths",
+   "hundredths"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "On the third read, they point to each decimal and say tenths or hundredths. They answer the flawed justification by pointing to 0.01 and 0.1 in B, with their supports. They can work it out first in any language they share with a partner.",
+    "frame": "___ is ___ tenths (or hundredths), so it is equivalent to ___ times one ___.",
+    "does": "They can say a whole number times a decimal, like 6 times 0.1.",
+    "reaching": "Naming each decimal as tenths or hundredths, and saying the product’s place.",
+    "stretch": "The product is ___ because ___ tenths times ___ tenths is ___ hundredths."
+   },
+   "developing": {
+    "entry": "They tell their partner which expressions are not equivalent and why, then write a correct line about B together with their supports. They can work it out first in any language they share with a partner.",
+    "frame": "___ is equivalent to ___ because ___ is ___ ___.",
+    "does": "They can find a whole number times 0.1 or 0.01 and say which way the point moves.",
+    "reaching": "Giving a place-value reason: 0.01 is a hundredth, so B is 6 hundredths times 5 tenths.",
+    "stretch": "___ is not equivalent to ___, because ___ is ___, not ___."
+   },
+   "expanding": {
+    "entry": "They rewrite the flawed justification so it is true, read it to another pair, and make it clearer once. They can work it out first in any language they share with a partner.",
+    "frame": "Writing each decimal as a whole number times a fraction shows ___, which means the decimal point ___.",
+    "does": "They can find 0.6 × 0.5 and explain it with fractions.",
+    "reaching": "Saying how the decimal places in the factors set the decimal point in the product.",
+    "stretch": "In general, when the factors have ___ and ___ decimal places, the product has ___, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "5.1",
+   "note": "Keep it short: answer in heads, one or two explanations per question, then move on."
+  },
+  {
+   "activityId": "5.2",
+   "note": "Don’t cut it: 5.3 leans on 0.1 as \\(\\frac{1}{10}\\). If short, take Jada’s claim, the last question, together as a class."
+  },
+  {
+   "activityId": "5.3",
+   "note": "IM gives 15 minutes. Skip the Roman numeral extension. If short, do one product in the last question, not two. Never cut the flawed justification or the reasons."
+  }
+ ],
+ "neverCut": [
+  "The class discussion after the second question of 5.2",
+  "Each pair’s select-all reasons, a reason for each",
+  "The flawed justification for B, before pairs share",
+  "Fractions, not vertical calculation, in 5.3’s last question"
+ ],
+ "inClass": {
+  "launch": "“Pick every expression that equals 0.6 × 0.5, with a reason for each.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m6",
+   "m8",
+   "m7"
+  ],
+  "sequence": [
+   "A pair who said tenths in words: 7 tenths times 5 hundredths",
+   "A pair who wrote fractions: \\(\\frac{7}{10}\\) × \\(\\frac{5}{100}\\)",
+   "A pair who multiplied 7 × 5, then the fractions"
+  ]
+ },
+ "beforeClass": [
+  "Start a display for 5.2’s Collect and Display; keep it up all lesson.",
+  "Write IM’s flawed justification for B on chart paper. Keep it covered until pairs have found 0.6 × 0.5.",
+  "Have a place-value chart ready in case students need decimal and fraction names (IM).",
+  "Know the answers: 25, 2.5, 4.8, 0.48; 72 and 7.2; 3.6, 2.45, 0.18, 0.54, 0.092; A, C, F, G; 0.3, 0.006, 0.035."
+ ]
+}

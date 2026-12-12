@@ -1,0 +1,368 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 3.3, the lesson’s only required activity. IM calls unbundling “a key idea here” in the lesson narrative and “the big idea” in 3.3’s narrative; goal 2 and learning target 2 are about it. 3.1 is the warm-up and 3.2 is optional practice with sums.",
+  "Testable object: the unbundling sentence, what each pair says for why Diego’s diagram works and Noah’s doesn’t. IM’s Collect and Display captures these words during problems 1 and 2; problem 3’s four differences test whether the move carries over, 3a and 3d especially (IM’s misconception).",
+  "IM gives no English-learner support for 3.3 (its only one is MLR 1 in the optional 3.2). IM does name MLR2 (Collect and Display) in 3.3’s launch, so cruxLanguage uses it, at launch, where IM places it. The checker expects the crux routine to be one of IM’s English-learner supports for the crux, so it reports an error here that only a change to IM’s lesson or the checker removes.",
+  "IM’s moments used: “zeros don’t matter” (3.1 misconception), unlike units combined (3.2 response to the 0.07 calculation), Noah removed 3 tenths (3.3 response), struggling with 3a and 3d (3.3 misconception), Collect and Display at launch. Premo’s: Jada judged wrong by counting pieces (m9), 1.03 − 0.06 unbundled straight into hundredths (m8), the language moment and its by-level moves, the Collect and Display breakdown (from IM’s routine definition).",
+  "Math checked: 1.009 + 0.391 = 1.400; 2.405 ≠ 2.45 (405 against 450 thousandths); 0.007 + 0.004 = 0.011; 0.008 + 0.07 = 0.078; 0.2 + 0.05 = 0.25; 0.11 + 0.005 = 0.115; 0.209 + 0.01 = 0.219; 10.2 + 1.1456 = 11.3456; 0.4 − 0.03 = 0.37 (Diego 3 tenths + 7 hundredths, Elena 37 hundredths); Noah’s 0.4 − 0.3 = 0.1; 0.3 − 0.05 = 0.25; 2.1 − 0.4 = 1.7; 1.03 − 0.06 = 0.97 (and the m8 slip: 0 ones, 0 tenths, 13 − 6 = 7 hundredths, 0.07); 0.02 − 0.007 = 0.013; cool-down 1.56 + 0.083 = 1.643, 0.2 − 0.05 = 0.15, 39.37 − 35.75 = 3.62.",
+  "IM text that looks wrong (not repeated here): the 3.3 extension answer (“2 orange, 1 yellow, 1 green, 2 indigo”) is worth 600 violets, but the shopper should leave with 638; 3.3’s synthesis says the red 3 and 10 show Diego’s unbundling “of the 4 hundredths” (it is 1 of the 4 tenths); the lesson summary’s web image description gives “Minus 0 point 0 0 7 … 0 point 17” for \\(0.23 - 0.07\\) (print is right) and labels an unbundle arrow “bundle”; the 3.1 misconception reads “12.09 is equal 12.9” (missing “to”); Required Preparation names activities “Representing Decimal Subtraction” and “Enough to Subtract?”, which aren’t this lesson’s titles.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "3.3",
+ "cruxWhy": "3.3 is where the lesson’s new idea is used. When a place doesn’t have enough to take away, unbundle 1 of the next larger unit into 10. IM calls unbundling the big idea of 3.3, and goal 2 and the second learning target are about it. IM uses Collect and Display (MLR 2) in 3.3 to capture students’ words for unbundling.",
+ "object": {
+  "name": "the unbundling sentence",
+  "what": "What each pair says for why Diego’s diagram for 0.4 − 0.03 works and Noah’s doesn’t. Question 3 tests it: the same move in four new differences."
+ },
+ "goal": "Students subtract decimals by unbundling 1 of a larger unit into 10 of the next smaller one. They explain it with diagrams and vertical calculations. Zeros at the end of a decimal don’t change its value.",
+ "rigorCheck": "Does every pair still judge Diego’s and Noah’s diagrams, say how 1 tenth becomes 10 hundredths, and use it on 0.3 − 0.05 and 0.02 − 0.007?",
+ "watchFor": {
+  "3.1": "“Zeros don’t matter,” said of 2.405 and 2.45.",
+  "3.2": "Choosing the 0.07 calculation for 0.2 + 0.05.",
+  "3.3": "A pair agrees with Noah: 4 take away 3 is 1."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "3.1",
+   "kind": "im-misconception",
+   "see": "A student says, “You can take the zeros away after the decimal point.” They call 2.405 = 2.45 true.",
+   "means": "True for zeros at the end: 34.56000 is 34.56. Not for a zero in the middle: 2.405 is 405 thousandths after the point, 2.45 is 450.",
+   "say": "Can the zero be anywhere, or only in certain places?",
+   "dont": "Tell them the rule about end zeros.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may say, “You can take the zeros away after the decimal point and the number stays the same.”",
+   "rehearse": true,
+   "criteria": [
+    "Asked them to be more precise about which zeros",
+    "Sent them to place value: tenths, hundredths, thousandths",
+    "Didn’t state the rule for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "3.2",
+   "kind": "student-thinking",
+   "see": "A student says Jada is wrong: “7 and 4 make 11 pieces, and she drew 2.”",
+   "means": "They count pieces, not values. Andre’s 11 thousandths and Jada’s 1 hundredth and 1 thousandth are the same 0.011.",
+   "say": "How many of Andre’s rectangles make one of Jada’s squares?",
+   "dont": "Tell them a square is a hundredth.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m2",
+   "activityId": "3.2",
+   "kind": "student-thinking",
+   "see": "A student picks the second calculation for 0.2 + 0.05: “2 and 5 is 7, so 0.07.”",
+   "means": "They lined up the last digits, so 2 tenths and 5 hundredths were added as one unit. Noah makes the same slip in 3.3.",
+   "say": "Point to the 2. Is it 2 tenths or 2 hundredths?",
+   "dont": "Line up the decimal points for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Digits that represent unlike units were combined, so the sum would be off.",
+   "rehearse": true,
+   "criteria": [
+    "Asked what unit each digit stands for",
+    "Let the student find the unlike units",
+    "Didn’t line up the points for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "3.3",
+   "kind": "run-routine",
+   "routine": "MLR2: Collect and Display",
+   "see": "Pairs start on Diego’s and Noah’s diagrams. The chart paper is up, and you have a marker.",
+   "means": "Collect and Display (MLR 2) turns what students say aloud into a chart they use again. IM says to capture two or three ways students say “unbundling” during problems 1 and 2.",
+   "say": "As you talk, I’m writing your words on our chart.",
+   "runSheet": [
+    {
+     "step": "While pairs judge Diego’s, Noah’s and Elena’s diagrams, listen for how they say unbundling."
+    },
+    {
+     "step": "Write two or three ways, in their words, such as “broke a tenth into 10 hundredths” or “traded.”"
+    },
+    {
+     "step": "Write “unbundle” beside their words, not in place of them."
+    },
+    {
+     "step": "In the class discussion, point to a phrase when a student uses that idea."
+    }
+   ],
+   "dont": "Write your own textbook phrase instead of their words.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Use MLR2 (Collect and Display) to listen for and capture two or three different ways students refer to the idea of “unbundling” as they work on problems 1 and 2.",
+   "rehearse": true,
+   "criteria": [
+    "Started writing while pairs were still talking",
+    "Recorded students’ own words for unbundling",
+    "Wrote the word “unbundle” beside theirs, not instead"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "3.3",
+   "kind": "student-thinking",
+   "see": "A pair agrees with Noah: “He had 4 and took away 3. That leaves 1.”",
+   "means": "They matched the digits 4 and 3 and missed their places. Noah took away 3 tenths, so his diagram shows 0.4 − 0.3.",
+   "say": "Is Noah taking away 3 tenths or 3 hundredths?",
+   "dont": "Tell them Noah is wrong.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "I disagree with Noah’s representation. He removed 3 tenths not 3 hundredths.",
+   "rehearse": true,
+   "criteria": [
+    "Asked which unit the 3 in 0.03 is",
+    "Sent them back to what a rectangle and a square stand for",
+    "Didn’t tell them Noah is wrong"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "3.3",
+   "kind": "language",
+   "routine": "MLR2: Collect and Display",
+   "see": "A student points at Diego’s diagram: “He made it into little ones.”",
+   "means": "The idea is there. The words for which unit becomes which, 1 tenth into 10 hundredths, and why, aren’t yet.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me. Which piece did he change, and into what?",
+     "move": "They point to the circled rectangle and the 10 squares, and say or write tenth and hundredths. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They circle one rectangle, draw ten squares beside it, and cross out the squares taken away."
+    },
+    "developing": {
+     "say": "Which piece did he change, into what, and why?",
+     "move": "They tell a partner with the supports for their level, then you write their words on the chart. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "Which piece did he change, into what, and why then?",
+     "move": "They explain why Diego unbundles only one tenth, then compare with Elena’s 40 hundredths. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: which piece, into what, why",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "3.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "Five minutes in, pairs are on Elena’s diagram. The chart has one word on it: your “unbundle.”",
+   "means": "Collect and Display (MLR 2) has slipped. None of the students’ own words are up, so the discussion of Diego and Elena has nothing of theirs to point back to.",
+   "say": "Say that again? I want your words on our chart.",
+   "dont": "Fill the chart later with your own phrases.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The teacher listens for, and scribes, the student output",
+   "rehearse": true,
+   "criteria": [
+    "Wrote down a student’s words while they were still talking",
+    "Got two or three phrases up before question 3",
+    "Didn’t fill the chart later with your own phrases"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "3.3",
+   "kind": "im-misconception",
+   "see": "On 0.3 − 0.05 a student stops: “There’s nothing to take the 5 from.”",
+   "means": "They see the empty hundredths place. Next is seeing 3 tenths as 2 tenths and 10 hundredths, or as 30 hundredths.",
+   "say": "Draw 3 tenths. How could you take away 5 hundredths?",
+   "dont": "Write the zero in for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If students struggle to subtract two numbers that do not have the same number of decimal digits (such as in questions 3a and 3d), consider representing the subtraction with base-ten diagrams.",
+   "rehearse": false
+  },
+  {
+   "id": "m8",
+   "activityId": "3.3",
+   "kind": "student-thinking",
+   "see": "For 1.03 − 0.06 a student crosses out the 1, writes 13 over the 3, and gets 0.07.",
+   "means": "They unbundled 1 one straight into 10 hundredths. 1 one is 10 tenths, so 9 tenths are missing: the answer is 0.97.",
+   "say": "How many tenths is 1 one? Where are they now?",
+   "dont": "Do the second unbundling for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "3.1",
+   "type": "error",
+   "says": "“12.09 is the same as 12.9. The zeros don’t matter.”",
+   "why": "A rule about end zeros is stretched to every zero.",
+   "shows": "They know some zeros can go. Which ones is the next step.",
+   "from": "im",
+   "evidence": "they might also mistakenly think 12.09 is equal 12.9"
+  },
+  {
+   "activityId": "3.1",
+   "type": "build",
+   "says": "“2.405 isn’t 2.45. It’s 405 thousandths, not 45 hundredths.”",
+   "why": "They read each digit by its place.",
+   "shows": "The idea Elena’s diagram needs in 3.3: 0.4 is 0.40.",
+   "from": "im",
+   "evidence": "405 thousandths does not have the same value as 45 hundredths"
+  },
+  {
+   "activityId": "3.2",
+   "type": "error",
+   "says": "“0.2 + 0.05 is 0.07.”",
+   "why": "The last digits are lined up, so tenths and hundredths are added as one unit.",
+   "shows": "They can add digits. Naming each digit’s unit is the step.",
+   "from": "im",
+   "evidence": "Digits that represent unlike units were combined, so the sum would be off."
+  },
+  {
+   "activityId": "3.2",
+   "type": "build",
+   "says": "“Jada’s square is 10 of Andre’s rectangles.”",
+   "why": "They see 10 thousandths bundle into 1 hundredth.",
+   "shows": "Bundling, the reverse of today’s unbundling.",
+   "from": "im",
+   "evidence": "A square represents 1 hundredth. A small rectangle represents 1 thousandth."
+  },
+  {
+   "activityId": "3.3",
+   "type": "error",
+   "says": "“Noah’s right. 4 take away 3 is 1.”",
+   "why": "They match the digits 4 and 3 without their places.",
+   "shows": "They can subtract digits and read a diagram. Units are the next step.",
+   "from": "im",
+   "evidence": "He removed 3 tenths not 3 hundredths."
+  },
+  {
+   "activityId": "3.3",
+   "type": "almost",
+   "says": "“0.3 − 0.05: there’s nothing to take the 5 from.”",
+   "why": "0.3 has no hundredths digit, so the 5 hundredths seem to have nowhere to come from.",
+   "shows": "They line up the places. Seeing 0.3 as 0.30 is the last step.",
+   "from": "im",
+   "evidence": "If students struggle to subtract two numbers that do not have the same number of decimal digits"
+  },
+  {
+   "activityId": "3.3",
+   "type": "almost",
+   "says": "“1.03 − 0.06 is 0.07.”",
+   "why": "They unbundled the 1 one straight into 10 hundredths, skipping the tenths.",
+   "shows": "They know to unbundle. Doing it one place at a time is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.3",
+   "type": "build",
+   "says": "“Diego broke 1 tenth into 10 hundredths, then took away 3.”",
+   "why": "They see 1 tenth and 10 hundredths as the same amount.",
+   "shows": "The lesson’s idea, unbundling, in their words.",
+   "from": "im",
+   "evidence": "Since 10 hundredths is 1 tenth, 1 rectangle can be replaced with 10 squares."
+  },
+  {
+   "activityId": "3.3",
+   "type": "stretch",
+   "says": "“Elena made all 40 hundredths. 0.4 is 0.40.”",
+   "why": "They unbundle every tenth, which is writing a zero at the end.",
+   "shows": "Why a zero at the end doesn’t change the value.",
+   "from": "im",
+   "evidence": "Four rectangles is 4 tenths, which is equal to 40 hundredths."
+  },
+  {
+   "activityId": "3.3",
+   "type": "language",
+   "says": "“He made it into little ones.”",
+   "why": "The idea is ahead of the words tenth, hundredths and unbundle.",
+   "shows": "They see what Diego did to the rectangle.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Pairs get two diagrams for 0.4 − 0.03. Diego trades 1 of 4 rectangles for 10 squares and crosses out 3 squares. Noah crosses out 3 of his 4 rectangles. Then Elena’s diagram, and four differences.",
+  "question": "How will most pairs judge Noah’s diagram, and what will they say?",
+  "countQuestion": "How many pairs will say Noah took away tenths, not hundredths?",
+  "countUnit": "pairs will say Noah took away tenths, not hundredths.",
+  "tell": "If few do, the 3 in 0.03 read as 3 of anything. That is the fourth moment you’ll rehearse: ask “3 tenths or 3 hundredths?” before anyone unbundles.",
+  "activityIds": [
+   "3.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR2: Collect and Display",
+  "phase": "launch",
+  "produceToday": [
+   "unbundle",
+   "tenths",
+   "hundredths"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "While pairs judge the diagrams, they point to the rectangle that was unbundled and the squares it became; you write their words on the chart. They can work it out first in any language they share with a partner.",
+    "frame": "I can’t take ___ from ___, so I unbundle one ___ into ten ___.",
+    "does": "They can point to a rectangle and a square and say which is a tenth and which a hundredth.",
+    "reaching": "Naming what was unbundled and what it became: 1 tenth into 10 hundredths.",
+    "stretch": "I unbundle because there are not enough ___ to take away ___."
+   },
+   "developing": {
+    "entry": "They tell their partner why Diego’s diagram works and Noah’s doesn’t, then use one phrase from the chart. They can work it out first in any language they share with a partner.",
+    "frame": "There are not enough ___ to take away ___, so I unbundle one ___ into ten ___.",
+    "does": "They can say which diagram is right in short phrases, such as “Diego, he took squares.”",
+    "reaching": "Saying why to unbundle, not enough hundredths, and what becomes what.",
+    "stretch": "First I unbundle one ___ into ten ___, and then I take away ___, so ___."
+   },
+   "expanding": {
+    "entry": "In the class discussion they compare Diego’s and Elena’s ways and say how each shows up in a vertical calculation. They can work it out first in any language they share with a partner.",
+    "frame": "Unbundling one ___ into ten ___ lets me take away ___, which means ___.",
+    "does": "They can explain Diego’s diagram in their own words.",
+    "reaching": "Comparing Diego’s and Elena’s ways and saying why both give the same difference.",
+    "stretch": "Writing a zero at the end of ___ keeps its value, so ___ is the same as ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "3.2",
+   "note": "Optional. Cut it first; IM says so, to give more time to subtracting in 3.3."
+  },
+  {
+   "activityId": "3.1",
+   "note": "Keep it short: the mental sum, then the three true-or-false calls."
+  },
+  {
+   "activityId": "3.3",
+   "note": "Never cut question 3 or the Diego and Elena discussion. If time is tight, take Elena’s diagram as a class."
+  }
+ ],
+ "neverCut": [
+  "Judging Noah’s diagram: tenths or hundredths?",
+  "Saying how 1 tenth becomes 10 hundredths",
+  "Question 3, especially 0.3 − 0.05 and 0.02 − 0.007",
+  "Comparing Diego’s and Elena’s ways at the end"
+ ],
+ "inClass": {
+  "launch": "“Is each diagram right? Tell your partner why.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m5",
+   "m3",
+   "m7"
+  ]
+ },
+ "beforeClass": [
+  "For the diagrams: have base-ten blocks or the paper squares and rectangles from Lesson 2 ready.",
+  "Put out graph paper for lining up digits in vertical calculations.",
+  "For Collect and Display: put up chart paper and have a marker ready.",
+  "Know the answers: 0.37; then 0.25, 1.7, 0.97 and 0.013."
+ ]
+}

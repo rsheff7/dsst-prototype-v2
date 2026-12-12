@@ -20,6 +20,7 @@ test('plainMath: dollars, percent, operators, display style', () => {
 
 test('plainMath: a compound part of a fraction keeps its grouping', () => {
   assert.equal(plainMath('\\(\\frac{s \\boldcdot a}{s \\boldcdot b}\\)'), '(s · a)/(s · b)');
+  assert.equal(plainMath('\\((0.3) \\boldsymbol \\boldcdot (0.0001)\\)'), '(0.3) · (0.0001)');
   assert.equal(plainMath('\\(\\frac{2c}{2b}\\)'), '2c/2b');
 });
 

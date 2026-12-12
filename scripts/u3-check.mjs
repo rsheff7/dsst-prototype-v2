@@ -186,7 +186,10 @@ for (const f of premoFiles) {
   // The crux's language support lives inside IM's support for the crux.
   if (crux) {
     const ell = crux.ell.find((e) => findRoutine(e.routine) === findRoutine(p.cruxLanguage?.routine ?? ''));
-    if (!ell) err(at, `cruxLanguage.routine ${p.cruxLanguage?.routine} is not IM's support for ${p.crux} (${crux.ell.map((e) => e.routine).join(', ') || 'none'})`);
+    // Where IM gives the crux no English-learner support, the routine must be one IM itself runs in the crux.
+    const own = !crux.ell.length && (crux.routines ?? []).some((r) => /^MLR/.test(r) && findRoutine(r) === findRoutine(p.cruxLanguage?.routine ?? ''));
+    if (own) warn(at, `cruxLanguage.routine ${p.cruxLanguage?.routine}: IM gives ${p.crux} no English-learner support; using the routine IM runs in it`);
+    else if (!ell) err(at, `cruxLanguage.routine ${p.cruxLanguage?.routine} is not IM's support for ${p.crux} (${crux.ell.map((e) => e.routine).join(', ') || 'none'})`);
     else if (ell.phase !== p.cruxLanguage.phase) err(at, `cruxLanguage.phase is ${p.cruxLanguage.phase}; IM places it at ${ell.phase}`);
     for (const b of BANDS) if (!p.cruxLanguage?.byBand?.[b]?.entry) err(at, `cruxLanguage.byBand.${b} has no entry`);
   }

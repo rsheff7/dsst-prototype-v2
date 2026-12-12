@@ -1,0 +1,327 @@
+{
+  "code": "6.5.7",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Comprehend how the phrase “partial products” (in spoken and written language) refers to decomposing a multiplication problem.",
+    "Coordinate area diagrams and vertical calculations that represent the same decimal multiplication problem.",
+    "Use an area diagram to represent and justify (orally and in writing) how to find the product of two decimals."
+  ],
+  "clo": {
+    "content": "Students will find a product of two decimals by splitting each factor by place value in an area diagram, and match each partial product to a vertical calculation.",
+    "language": "Students will justify, out loud and in writing, how each region’s area is a partial product, using “partial product,” “area,” “tenths” and “hundredths.”"
+  },
+  "frames": [
+    "I decompose ___ into ___ and ___ by place value.",
+    "The area of each region is a partial product, so ___ by ___ gives ___."
+  ],
+  "lessonSynthesis": [
+    "We can use the area of a rectangle to represent products of decimals, just as we have done so with whole numbers. The calculations of partial products and their sum can also be performed numerically and without a diagram. The numbers in a vertical calculation correspond closely to the partial areas in the diagram.",
+    "How can a rectangle help us represent the product of two numbers? (The sides of a rectangle can represent the factors, and the area of the rectangle represents the product.)",
+    "How do we use a rectangle to help us find the product of two numbers? (We can decompose each factor by place value—tens, ones, tenths, hundredths, etc., partition the rectangle into regions, and find the areas of these regions. The sum of these partial areas is the product of the two numbers. This method can be used with whole numbers and decimals.)",
+    "How are the numbers in vertical calculations related to those in area diagrams? (The numbers in vertical calculations reflect the partial areas in diagram. These partial areas are added to find the product of the two factors.)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "The big rectangle represents 6.72 because \\((4 \\boldcdot 1) + (0.2 \\boldcdot 1) + (4 \\boldcdot 0.6) + (0.2 \\boldcdot 0.6) = 4 + 0.2 + 2.4 + 0.12 = 6.72\\).",
+        "[diagram: an area diagram. The top side is split into 4 and 0.2; the left side into 1 and 0.6. The four regions are labeled 4, 0.2, 2.4 and 0.12.]"
+      ],
+      "strongSentence": "I decompose 4.2 into 4 and 0.2 and 1.6 into 1 and 0.6 by place value. The area of each region is a partial product, so 4 by 1 gives 4, 0.2 by 1 gives 0.2, 4 by 0.6 gives 2.4 and 0.2 by 0.6 gives 0.12. They add up to 6.72.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 52,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "7.1": {
+      "stamp": "Check a product against its factors: 6.8 × 2.3 is about 7 × 2, so about 14. Rounding first, then moving a decimal point, gives an estimate that is far too small.",
+      "exemplar": {
+        "imResponse": [
+          "1. 14. Possible strategy: Round 6.8 to 7 and 2.3 to 2, and multiply. \\(7 \\boldcdot 2 = 14\\)",
+          "2. 560. Possible strategy: Round 74 to 70 and 8.1 to 8, and multiply. \\(70 \\boldcdot 8 = 560\\)",
+          "3. 16.6. Possible strategy: Round 0.09 to 0.1, and multiply. \\(166 \\boldcdot (0.1) = 16.6\\)",
+          "4. 6.5. Possible strategy: Round 3.4 to 3 and 1.9 to 2, and multiply. \\(3 \\boldcdot 2 = 6\\), and 6.5 is closest to 6."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "I decompose ___ into ___ and ___ by place value.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Round each factor to a whole number and multiply: 7 × 2 = 14, 70 × 8 = 560, 3 × 2 = 6, so 6.5.",
+        "Round 0.09 to 0.1: 166 × 0.1 = 16.6.",
+        "Reason about size: 0.09 is less than 1, so the product is less than 166."
+      ],
+      "pairs": [
+        {
+          "error": "Choosing 56 for 74 × 8.1: rounding to 70 × 8 = 560, then moving the decimal point one place.",
+          "bpq": "Is 56 a reasonable product of 70 and 8?"
+        },
+        {
+          "error": "Choosing 166 for 166 × 0.09, thinking multiplying never makes a number smaller.",
+          "bpq": "Is 0.09 more or less than 1? So is the product more or less than 166?"
+        }
+      ],
+      "reads": {
+        "r1": "There are four multiplications, each with three possible estimates. We choose the best one.",
+        "r2": "6.8 × 2.3, 74 × 8.1, 166 × 0.09 and 3.4 × 1.9. Each has three choices that differ by a factor of 10.",
+        "r3": "Round each factor and multiply. Or think about whether a factor is more or less than 1."
+      },
+      "monitor": {
+        "directionsCfs": "Give a signal when you have an answer and a reason. Say your reason with the factors: “___ is about ___, so the product is about ___.”",
+        "grouping": "Whole class: one problem at a time, 30 seconds of quiet think time each, a signal, then discussion (IM).",
+        "strategies": "Who rounds each factor and multiplies (7 × 2 = 14). Who rounds 0.09 to 0.1. Who reasons that 0.09 is less than 1. Who moves a decimal point in an estimate, such as 56 (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which estimate did you choose, and why?",
+          "Who can restate that reasoning in a different way?",
+          "How did the factors help you estimate?",
+          "Is 56 a reasonable product of 70 and 8?"
+        ],
+        "stamps": [
+          "An estimate should be close to the product of the rounded factors: 74 × 8.1 is about 70 × 8, 560.",
+          "Multiplying by a number less than 1, like 0.09, gives a product less than the other factor."
+        ]
+      },
+      "responses": [
+        "Ask: “Is 56 a reasonable product of 70 and 8?” If they stall: “Is 74 times 8.1 more or less than 70 times 8?” Let the student choose again.",
+        "Ask: “Is 0.09 more or less than 1?” Then: “So is the product more or less than 166?” Let the student round 0.09 to 0.1 and choose."
+      ]
+    },
+    "7.2": {
+      "stamp": "Partial products are products of parts of the factors. Each is the area of a region: 24 × 13 is 200 + 40 + 60 + 12, or 240 + 72 in Calculation B, so 312.",
+      "exemplar": {
+        "imResponse": [
+          "1. Answers vary. Sample responses:",
+          "a. Similarities: They show the same rectangle with the same area. The sum of all the partial products is the same in all cases.",
+          "b. Differences: Some side lengths are broken up by place value, others are not. Some have two sub-rectangles, others have four sub-rectangles.",
+          "c. I would use the method as in Diagram 1. I would break both numbers into tens and ones because it is easier to multiply tens by tens and ones by ones. If I broke up only one number into tens and ones; the other number is still not friendly enough to multiply quickly.",
+          "2. Answers vary. Sample responses:",
+          "a. In Calculation A, 12 is \\(3 \\boldcdot 4\\), 60 is \\(3 \\boldcdot 20\\), 40 is \\(10 \\boldcdot 4\\), and 200 is \\(10 \\boldcdot 20\\).",
+          "b. In Calculation B, 72 is \\(12 + 60\\), and 240 is \\(40 + 200\\). We can also see 72 as \\(3 \\boldcdot 24\\) and 240 as \\(10 \\boldcdot 24\\).",
+          "c. Calculation A corresponds to Diagram 1. Calculation B corresponds to Diagram 2.",
+          "d. Diagram 1 shows 4 sub-rectangles; their areas are the partial products in the calculation: 12, 60, 40, 200. This makes sense because the side lengths of those rectangles are the numbers multiplied to get the partial products. Diagram 2 shows 2 sub-rectangles; their areas are the partial products of 72 and 240. The area of the bottom rectangle is the sum of \\(12 + 60\\), and the area of the top rectangle is the sum of \\(40 + 200\\).",
+          "3. a.",
+          "[diagram: two vertical calculations of 18 times 14. Left: 18, × 14, then 72 and + 18 (the 18 written one place to the left), total 252. Right: 18, × 14, then 72 and + 180, total 252.]",
+          "b.",
+          "[diagram: an area diagram. The top side is split into 10 and 8; the left side into 10 and 4. The four regions are labeled 100, 80, 40 and 32.]",
+          "\\(100 + 80 + 40 + 32 = 252\\)",
+          "4. No response required."
+        ],
+        "strongSentence": "I decompose 24 into 20 and 4 and 13 into 10 and 3 by place value. The area of each region is a partial product, so 10 by 20 gives 200, 10 by 4 gives 40, 3 by 20 gives 60 and 3 by 4 gives 12. Calculation B adds them in pairs: 72 and 240, so 312.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 58,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Diagram 1: split both factors by place value. 200 + 40 + 60 + 12 = 312.",
+        "Calculation B: multiply 24 by each part of 13. 3 × 24 = 72 and 10 × 24 = 240.",
+        "For 18 × 14: 72 + 180 = 252, and the diagram’s 100 + 80 + 40 + 32 = 252."
+      ],
+      "pairs": [
+        {
+          "error": "Not seeing where Calculation B’s 72 and 240 are in the diagrams.",
+          "bpq": "Shade the 60 and 12 one color. What do they make?"
+        },
+        {
+          "error": "Matching Calculation B to Diagram 3, which also has two regions.",
+          "bpq": "Where do you see 72 in Diagram 3?"
+        }
+      ],
+      "reads": {
+        "r1": "There are three diagrams of the same rectangle, and two ways to write a multiplication. We compare them.",
+        "r2": "The rectangle is 24 units by 13 units. Diagram 1 has four regions; Diagrams 2 and 3 have two. Calculation A has four partial products; Calculation B has two.",
+        "r3": "Find the area of each region and match it to a number in a calculation. Or multiply 24 by each part of 13."
+      },
+      "monitor": {
+        "directionsCfs": "When you match, name the region: “The region that is ___ by ___ has an area of ___.”",
+        "grouping": "Pairs: 3–5 minutes on the first questions, a short class discussion, 3–5 minutes on the second, then quiet time for the rest (IM).",
+        "strategies": "Who matches each partial product in Calculation A to a region of Diagram 1. Who sees 72 as 3 × 24 and 240 as 10 × 24. Who finds 18 × 14 both ways and compares. Note who explains the matches clearly, to share (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Why might the numbers in blue be called partial products?",
+          "What calculation would give us the 72? What about the 240?",
+          "Why is it fine to write 24 without the zero at the end?"
+        ],
+        "stamps": [
+          "A partial product is the product of parts of the factors, and the area of one region.",
+          "Calculation B multiplies 24 by each digit of 13: 3 × 24 = 72 and 10 × 24 = 240."
+        ]
+      },
+      "responses": [
+        "Ask the pair to shade the 60 and 12 one color, and the 200 and 40 another (IM). Then: “What do the 60 and 12 make?” Let them find the 72.",
+        "Ask: “Where do you see 72 in Diagram 3?” Let the student find 260 and 52, then look for a diagram that shows 72."
+      ]
+    },
+    "7.3": {
+      "stamp": "Area diagrams work for decimals too. 2.4 × 1.3 splits into 2, 0.4, 0.6 and 0.12, which add to 3.12. Each is a partial product in the vertical calculation.",
+      "exemplar": {
+        "imResponse": [
+          "1. a. See next part for a completely labeled rectangle.",
+          "b.",
+          "[diagram: an area diagram. The top side is split into 2 and 0.4; the left side into 1 and 0.3. The four regions are labeled 2, 0.4, 0.6 and 0.12.]",
+          "c. The area of the rectangle is the sum of the sub-rectangles, which is 3.12: \\(2 + 0.4 + 0.6 + 0.12 = 3.12\\).",
+          "2. a. In Calculation A:",
+          "\\(0.12 = (0.4) \\boldcdot (0.3)\\)",
+          "\\(0.6 = 2 \\boldcdot (0.3)\\)",
+          "\\(0.4 = (0.4) \\boldcdot 1\\)",
+          "\\(2 = 2 \\boldcdot 1\\)",
+          "In Calculation B: \\(0.72 = (0.3) \\boldcdot (2.4)\\) and \\(2.4 = 1 \\boldcdot (2.4)\\).",
+          "b. Sample reasonings:",
+          "The numbers are lined up so that digits in the same place value are aligned (for example, the 1 in 0.12, the 6 in 0.6, and the 4 in 0.4 are all in the tenths place).",
+          "The numbers are lined up this way so that like base-ten units can be easily added.",
+          "3. The sum of the sub-rectangles is 4.65, so that is the value of the product \\((3.1) \\boldcdot (1.5)\\). \\(3 + 0.1 + 1.5 + 0.05 = 4.65\\).",
+          "[diagram: an area diagram. The top side is split into 3 and 0.1; the left side into 1 and 0.5. The four regions are labeled 3, 0.1, 1.5 and 0.05.]",
+          "4.",
+          "[diagram: a vertical calculation. 3.1, × 1.5, then the partial products 0.05, 1.5, 0.1 and + 3, total 4.65.]"
+        ],
+        "strongSentence": "I decompose 2.4 into 2 and 0.4 and 1.3 into 1 and 0.3 by place value. The area of each region is a partial product, so 2 by 1 gives 2, 0.4 by 1 gives 0.4, 2 by 0.3 gives 0.6 and 0.4 by 0.3 gives 0.12. They add up to 3.12.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 52,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Label each region’s area and add: 2 + 0.4 + 0.6 + 0.12 = 3.12.",
+        "Calculation B: multiply 2.4 by each part of 1.3. 0.3 × 2.4 = 0.72 and 1 × 2.4 = 2.4.",
+        "Think 24 × 13 = 312. Each side is a tenth as long, so the product is a hundredth: 3.12.",
+        "For 3.1 × 1.5: regions 3, 0.1, 1.5 and 0.05 add to 4.65, with digits lined up by place value."
+      ],
+      "pairs": [
+        {
+          "error": "Labeling the 2 by 0.3 region 0.06 or 6, not 0.6.",
+          "bpq": "2 times 3 tenths. How many tenths is that?"
+        },
+        {
+          "error": "Labeling the 0.1 by 0.5 corner of 3.1 × 1.5 as 0.5, not 0.05.",
+          "bpq": "1 tenth of 5 tenths. Is that tenths or hundredths?"
+        },
+        {
+          "error": "Lining up partial products by their last digits, not by place value.",
+          "bpq": "Which digit is in the tenths place? Line those up."
+        },
+        {
+          "error": "Language: pointing from a region to a partial product without saying why they match.",
+          "bpq": "Which two sides make this region? What is its area?"
+        }
+      ],
+      "reads": {
+        "r1": "A rectangle stands for a multiplication of decimals. Its area is the product.",
+        "r2": "The top is 2 and 0.4, for 2.4; the side is 1 and 0.3, for 1.3. Each region is one piece of the area.",
+        "r3": "Find each region’s area and add them. Or think of 24 times 13 and make it a hundredth. Or write the tenths as fractions."
+      },
+      "monitor": {
+        "directionsCfs": "Split each factor by place value, and name each region’s area as a partial product: “I decompose ___ into ___ and ___ by place value.”",
+        "grouping": "Pairs: 1–2 minutes of quiet think time to label the diagram, a class check that every region is labeled correctly, partner talk on the calculations, then 7–8 minutes of quiet work (IM).",
+        "strategies": "Who labels each region and adds. Who sees 0.72 as 0.3 × 2.4 and 2.4 as 1 × 2.4. Who connects to 24 × 13 = 312. Who lines up digits by place value for 3.1 × 1.5."
+      },
+      "synthesis": {
+        "prompts": [
+          "Where is each number in Calculation A in the diagram? Why is it there?",
+          "How does the diagram for 2.4 × 1.3 compare to that for 24 × 13?",
+          "How are the two calculations similar? How are they different?",
+          "In each calculation, why are the numbers below the line lined up the way they are?"
+        ],
+        "stamps": [
+          "Each partial product is the area of one region. 4 tenths times 3 tenths is 12 hundredths, 0.12.",
+          "Each factor is a tenth of 24 or 13, so the product is a hundredth of 312: 3.12."
+        ]
+      },
+      "responses": [
+        "Ask: “2 times 3 tenths. How many tenths is that?” If they stall: “Is this region bigger or smaller than the 0.12 corner?” Let the student fix the label.",
+        "Ask: “1 tenth of 5 tenths. Is that tenths or hundredths?” Point to the 0.12 corner in the first diagram for comparison. Let the student relabel the corner.",
+        "Ask: “Which digit is in the tenths place? Line those up.” Then: “Does your total match the areas in your diagram?” Let the student rewrite the column.",
+        "Ask: “Which two sides make this region? What is its area?” Offer their level’s supports, or have them trace the sides and circle the number in one color."
+      ]
+    },
+    "7.4": {
+      "stamp": "Split each factor into base-ten units first: 2.5 is 2 and 0.5, 1.2 is 1 and 0.2. The regions are 0.1, 0.4, 0.5 and 2, so 2.5 × 1.2 = 3.",
+      "exemplar": {
+        "imResponse": [
+          "1. a.",
+          "[diagram: the area diagram labeled. The top boxes hold 2 and 0.5; the left boxes hold 1 and 0.2. Region D is labeled 2, region C 0.5, region B 0.5 and region A 0.10.]",
+          "b. A: \\((0.5) \\boldcdot (0.2) = 0.1\\), B: \\((2) \\boldcdot (0.2) = 0.4\\), C: \\((0.5) \\boldcdot 1 = 0.5\\), D: \\(2 \\boldcdot 1 = 2\\)",
+          "c. \\(0.1 + 0.4 + 0.5 + 2 = 3\\), so \\((2.5) \\boldcdot (1.2) = 3\\)",
+          "2. a.",
+          "[diagram: Calculation A, 2.5 × 1.2 with partial products 0.10, 0.4, 0.5 and + 2.0, total 3.00; the boxes beside them read A, B, C, D. Calculation B, 2.5 × 1.2 with 0.5 and + 2.5, total 3.00; the boxes read A + B and C + D.]",
+          "b. \\(0.5 = (0.2) \\boldcdot (2.5)\\) and \\(2.5 = (1.0) \\boldcdot (2.5)\\)"
+        ],
+        "strongSentence": "I decompose 2.5 into 2 and 0.5 and 1.2 into 1 and 0.2 by place value. The area of each region is a partial product, so 0.5 by 0.2 gives 0.1 and 2 by 0.2 gives 0.4. In Calculation B, 0.5 is 0.2 times 2.5: regions A and B.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 49,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Split by place value: 2.5 is 2 and 0.5, 1.2 is 1 and 0.2.",
+        "Find each region: A is 0.1, B is 0.4, C is 0.5, D is 2. They add to 3.",
+        "Calculation B: 0.2 × 2.5 = 0.5 is A + B, and 1 × 2.5 = 2.5 is C + D."
+      ],
+      "pairs": [
+        {
+          "error": "Splitting 1.2 into 0.6 and 0.6, not 1 and 0.2.",
+          "bpq": "What are 1.2’s ones? Its tenths?"
+        },
+        {
+          "error": "Writing C beside Calculation B’s 0.5, since region C is 0.5 too.",
+          "bpq": "Which digit of 1.2 made this row?"
+        }
+      ],
+      "reads": {
+        "r1": "We label an area diagram for a multiplication of decimals, then match it to two calculations.",
+        "r2": "The product is 2.5 × 1.2. The side boxes and the regions A, B, C and D are blank. Each boxed number in the calculations is the area of one or more regions.",
+        "r3": "Split each factor into ones and tenths, find each region’s area, and add. Then find which regions each calculation row holds."
+      },
+      "monitor": {
+        "directionsCfs": "Split each factor into its base-ten units: “I decompose ___ into ___ and ___ by place value.”",
+        "grouping": "Pairs: 1–2 minutes to make sense of the diagram, then 5 minutes of quiet work and a class discussion (IM).",
+        "strategies": "Who splits the sides by place value (2 and 0.5, 1 and 0.2). Who finds A, B, C and D and adds to 3. Who matches 0.5 to A + B and 2.5 to C + D. If needed, have a pair who split by place value share (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you decide which factor goes on which side?",
+          "How did you find each region’s area?",
+          "In Calculation B, which two numbers make 0.5? Which regions is that?"
+        ],
+        "stamps": [
+          "The blue 0.5 is A + B: 0.2 times 2.5.",
+          "The blue 2.5 is C + D: 1 times 2.5."
+        ]
+      },
+      "responses": [
+        "Ask: “What are 1.2’s ones? Its tenths?” If they stay stuck, give one label and let them find the other (IM).",
+        "Ask: “Which digit of 1.2 made this row?” Then: “Which regions are 0.2 tall?” Let the student write A + B."
+      ]
+    }
+  }
+}

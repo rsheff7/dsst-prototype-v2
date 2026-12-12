@@ -1,0 +1,401 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 7.3, the only activity IM doesn’t mark optional (7.2 and 7.4 are optional). It carries goals 2 and 3 and the learning target, and IM’s only English-learner support, Compare and Connect (MLR 7), sits in its closing discussion.",
+  "Testable object: the labeled diagram, the 2.4 by 1.3 area diagram with every region’s area written in (2, 0.4, 0.6, 0.12). The rest of 7.3 tests it: each number in Calculations A and B has to be found in it, and the 3.1 by 1.5 diagram repeats the labeling with no help.",
+  "IM’s own moments used: the 56 misconception in 7.1, the shading move for Calculation B in 7.2, the side-length misconception in 7.4, and Compare and Connect’s display and its “how 0.1 is represented” prompt in 7.3.",
+  "Premo’s moments, with no basis in IM’s misconceptions (7.3 has none): the 2 by 0.3 region labeled “0.06” (m3), digits lined up by their last digit (m4), the pointing student (m6), Calculation B matched to Diagram 3 (m8), and the 0.5 in 7.4’s Calculation B read as region C (m5). Region C’s area is also 0.5, which is why m5 seemed likely. A reviewer should check these.",
+  "Patterns 3, 4, 5, 6 and 9 are Premo’s. Pattern 5 (0.1 × 0.5 labeled 0.5) is the corner of the 3.1 by 1.5 diagram; IM’s answer is 0.05.",
+  "Math checked: 7.1 6.8 × 2.3 = 15.64, 74 × 8.1 = 599.4, 166 × 0.09 = 14.94, 3.4 × 1.9 = 6.46; 7.2 24 × 13 = 312 = 200 + 40 + 60 + 12 = 240 + 72 = 260 + 52, 18 × 14 = 252 = 100 + 80 + 40 + 32 = 72 + 180; 7.3 2 + 0.4 + 0.6 + 0.12 = 3.12 = 0.72 + 2.4, 3.1 × 1.5: 3 + 0.1 + 1.5 + 0.05 = 4.65; 7.4 A 0.1, B 0.4, C 0.5, D 2, total 3, 0.2 × 2.5 = 0.5, 1 × 2.5 = 2.5; cool-down 4 + 0.2 + 2.4 + 0.12 = 6.72.",
+  "IM looks wrong in two places (IM’s text is kept): the 7.4 response diagram labels region B “0.5”, but B is 2 by 0.2, so 0.4, as IM’s own response b says; and the 7.2 synthesis says “The 24 is the product of 10 and 24” for the 240 in Calculation B (the line before asks about the 240). The 7.3 synthesis’s first answer opens a parenthesis it never closes.",
+  "Compare and Connect in 7.3: IM gives no minutes for the displays. The cut note says where the time comes from.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "7.3",
+ "cruxWhy": "7.3 is where the lesson’s idea is used on decimals. Each region of the diagram is a partial product, and the same numbers fill a vertical calculation. It is the only activity IM doesn’t mark optional, and goals 2 and 3 are about it. IM’s language support, Compare and Connect (MLR 7), sits in its closing discussion.",
+ "object": {
+  "name": "the labeled diagram",
+  "what": "The 2.4 by 1.3 area diagram with each region’s area written in: 2, 0.4, 0.6 and 0.12. Calculations A and B test it: every number in them must be found in the diagram."
+ },
+ "goal": "Students find a product of decimals by splitting each factor by place value in an area diagram. They match each partial product to a number in a vertical calculation.",
+ "rigorCheck": "Does every student still label each region of the 2.4 by 1.3 diagram, and find every number in Calculations A and B in it?",
+ "watchFor": {
+  "7.1": "A student picks 56 for 74 × 8.1, moving the decimal point in an estimate.",
+  "7.2": "A pair can’t find Calculation B’s 72 in Diagram 1.",
+  "7.3": "The 2 by 0.3 region labeled “0.06” or “6,” not 0.6.",
+  "7.4": "Boxes for 1.2 that read 0.6 and 0.6, not 1 and 0.2."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "7.1",
+   "kind": "im-misconception",
+   "see": "A student picks 56 for 74 × 8.1: “70 times 8 is 560, then one decimal place.”",
+   "means": "They rounded well, then used the count-the-decimal-places rule on an estimate. 74 × 8.1 is more than 70 × 8.",
+   "say": "Is 56 a reasonable product of 70 and 8?",
+   "dont": "Tell them the answer is 560.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students might mix together an estimation strategy (e.g., rounding the factors) and the method of “counting the number of decimal places” (which is applied to precise calculations) and put the decimal point in their estimate.",
+   "rehearse": true,
+   "criteria": [
+    "Asked about the size of the product, not the rule",
+    "Kept the student’s own 70 and 8",
+    "Didn’t give them 560"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "7.2",
+   "kind": "im-misconception",
+   "see": "A pair can’t say where Calculation B’s 72 and 240 are in the diagrams.",
+   "means": "They found Diagram 1’s four areas. 72 is two of them together: the bottom strip, 60 and 12.",
+   "say": "Shade the 60 and 12 one color. What do they make?",
+   "dont": "Point to Diagram 2 for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If students have trouble seeing the correspondence between the diagram and the numbers in Calculation B, consider asking them to shade the areas 60 and 12 in one color and the areas 200 and 40 in another color.",
+   "rehearse": true,
+   "criteria": [
+    "Had them color the two areas, as IM suggests",
+    "Asked what the two areas make together",
+    "Didn’t point to the matching diagram for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "7.2",
+   "kind": "student-thinking",
+   "see": "A student says Calculation B goes with Diagram 3: “Both have two parts.”",
+   "means": "Right that B has two partial products. Diagram 3 splits 24, not 13, so its parts are 260 and 52.",
+   "say": "Where do you see 72 in Diagram 3?",
+   "dont": "Say “No, Diagram 2.”",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m3",
+   "activityId": "7.3",
+   "kind": "student-thinking",
+   "see": "On the 2.4 by 1.3 diagram, a student labels the 2 by 0.3 region “0.06.”",
+   "means": "They copied the two decimal places of the 0.12 IM gave. 2 times 3 tenths is 6 tenths, 0.6.",
+   "say": "2 times 3 tenths. How many tenths is that?",
+   "dont": "Tell them to count decimal places.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Named the region’s sides in tenths",
+    "Let the student say the area",
+    "Didn’t hand them a decimal-place rule"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "7.3",
+   "kind": "language",
+   "routine": "MLR7: Compare and Connect",
+   "see": "A student points from the 0.6 region to the 0.6 in Calculation A: “This goes with that.”",
+   "means": "They see the match. The words for it aren’t there yet: the 2 by 0.3 region’s area is the partial product 0.6.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me. Which two sides make this region? What’s its area?",
+     "move": "They point to the 2 and the 0.3 on the sides, then the 0.6, and say or write it with their level’s frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "Trace the region’s two sides with a finger, then circle the region and its number in Calculation A in one color."
+    },
+    "developing": {
+     "say": "Which two sides make this region? What’s its area? Use the frame.",
+     "move": "With “The area of each region is a partial product, so ___ by ___ gives ___,” they tell a partner, then label their display. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "Which two sides make this region? Why is its area 0.6?",
+     "move": "They explain in their own words on their display, hear a classmate’s version, and make theirs clearer once. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level about the region’s sides and area",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "7.3",
+   "kind": "student-thinking",
+   "see": "In Calculation A for 3.1 × 1.5, a student lines up 0.05, 1.5, 0.1 and 3 by their last digits.",
+   "means": "They line up right edges, as with whole numbers. Tenths go under tenths, so like units add.",
+   "say": "Which digit is in the tenths place? Line those up.",
+   "dont": "Rewrite the column for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m10",
+   "activityId": "7.3",
+   "kind": "run-routine",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Every pair has an area diagram and a vertical calculation for 3.1 × 1.5.",
+   "means": "Compare and Connect puts two pairs’ work side by side. IM asks what is the same and different, and how 0.1 shows up in each method.",
+   "say": "Show how you found 3.1 times 1.5, with and without a diagram.",
+   "runSheet": [
+    {
+     "step": "Each pair makes a display of 3.1 × 1.5: their area diagram and their calculation, labeled so another pair can follow it."
+    },
+    {
+     "step": "Pairs swap displays and read each other’s work in quiet think time.",
+     "minutes": 3
+    },
+    {
+     "step": "Ask: “What is the same and what is different about your two ways?”"
+    },
+    {
+     "step": "Ask: “How is 0.1 shown in the diagram? In the calculation?”"
+    }
+   ],
+   "dont": "Skip the quiet reading and have pairs present instead.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Invite students to create a visual display that clearly shows how they calculated",
+   "rehearse": true,
+   "criteria": [
+    "Got both the diagram and the calculation onto each display",
+    "Gave quiet time to read another pair’s work",
+    "Asked where 0.1 shows up in each method"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "7.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Two pairs swap displays and say “Same answer, 4.65,” then stop.",
+   "means": "Matching answers isn’t comparing. The 0.1 is a side, the 0.1 region and part of 0.05, in both methods.",
+   "say": "Where is the 0.1 in their diagram? In their calculation?",
+   "dont": "Accept matching answers as the comparison.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Invite students to look for what is the same and what is different about their approaches, and to identify how 0.1 is represented in each method.",
+   "rehearse": true,
+   "criteria": [
+    "Moved them past the matching answer",
+    "Sent them to find 0.1 in both displays",
+    "Didn’t accept “same answer” as the comparison"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "7.4",
+   "kind": "im-misconception",
+   "see": "A student writes 0.6 and 0.6 in the boxes beside 1.2.",
+   "means": "They split 1.2 into two equal parts. Base-ten units split it into 1 and 0.2.",
+   "say": "What are 1.2’s ones? Its tenths?",
+   "dont": "Fill in the boxes for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If students label side lengths with numbers that are not single-digit multiples of powers of ten, remind them to work with base-ten units as practiced in the previous lesson."
+  },
+  {
+   "id": "m5",
+   "activityId": "7.4",
+   "kind": "student-thinking",
+   "see": "Beside Calculation B’s 0.5, a student writes “C.”",
+   "means": "Region C’s area is 0.5 too. But B’s 0.5 is 0.2 times all of 2.5: regions A and B together.",
+   "say": "Which digit of 1.2 made this row?",
+   "dont": "Write “A + B” in the box for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "7.1",
+   "type": "error",
+   "says": "“56. 70 times 8 is 560, and there’s one decimal place.”",
+   "why": "The decimal-place rule is used on an estimate.",
+   "shows": "They round sensibly. Checking size against the factors is the next step.",
+   "from": "im",
+   "evidence": "they move the decimal point in 560 one place to the left and choose 56 as their answer"
+  },
+  {
+   "activityId": "7.1",
+   "type": "build",
+   "says": "“6.8 is about 7 and 2.3 is about 2, so about 14.”",
+   "why": "They round each factor and multiply.",
+   "shows": "They judge a product by the size of its factors.",
+   "from": "im",
+   "evidence": "Round 6.8 to 7 and 2.3 to 2, and multiply."
+  },
+  {
+   "activityId": "7.2",
+   "type": "build",
+   "says": "“72 is 3 times 24, and 240 is 10 times 24.”",
+   "why": "They see Calculation B multiply 24 by each part of 13.",
+   "shows": "The link to the multiplication algorithm.",
+   "from": "im",
+   "evidence": "We can also see 72 as \\(3 \\boldcdot 24\\) and 240 as \\(10 \\boldcdot 24\\)."
+  },
+  {
+   "activityId": "7.2",
+   "type": "almost",
+   "says": "“Calculation B goes with Diagram 3. Both have two parts.”",
+   "why": "They count regions, not which factor is split.",
+   "shows": "They know B has two partial products.",
+   "from": "premo"
+  },
+  {
+   "activityId": "7.3",
+   "type": "error",
+   "says": "The 2 by 0.3 region labeled “0.06.”",
+   "why": "They copy the two decimal places of the given 0.12.",
+   "shows": "They multiply 2 by 3 correctly. Naming the unit, tenths, is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "7.3",
+   "type": "error",
+   "says": "The 0.1 by 0.5 corner of 3.1 × 1.5 labeled “0.5.”",
+   "why": "They multiply 1 by 5 and keep one decimal place.",
+   "shows": "The right region and the right digits. Tenths times tenths is hundredths: 0.05.",
+   "from": "premo"
+  },
+  {
+   "activityId": "7.3",
+   "type": "almost",
+   "says": "Calculation A with 0.05, 1.5, 0.1 and 3 lined up by their last digits.",
+   "why": "Whole-number habit: line up the right edge.",
+   "shows": "Every partial product is right. Only the place-value line-up is off.",
+   "from": "premo"
+  },
+  {
+   "activityId": "7.3",
+   "type": "build",
+   "says": "“0.72 is the bottom strip: 0.3 times 2.4.”",
+   "why": "They read Calculation B’s row as a whole strip of the diagram.",
+   "shows": "How a vertical calculation groups partial products.",
+   "from": "im",
+   "evidence": "In Calculation B: \\(0.72 = (0.3) \\boldcdot (2.4)\\) and \\(2.4 = 1 \\boldcdot (2.4)\\)."
+  },
+  {
+   "activityId": "7.3",
+   "type": "stretch",
+   "says": "“It’s 24 times 13, 312, but each side is a tenth as long, so 3.12.”",
+   "why": "They connect the decimal diagram to the whole-number one.",
+   "shows": "Why the decimal point moves two places.",
+   "from": "im",
+   "evidence": "the decimal product is one hundredth of the whole-number product"
+  },
+  {
+   "activityId": "7.3",
+   "type": "language",
+   "says": "Points from a region to a number in Calculation A: “This goes with that.”",
+   "why": "The idea is ahead of the words.",
+   "shows": "They see that each region’s area is a partial product.",
+   "from": "premo"
+  },
+  {
+   "activityId": "7.4",
+   "type": "error",
+   "says": "0.6 and 0.6 in the boxes beside 1.2.",
+   "why": "They split the side into equal parts, not base-ten units.",
+   "shows": "They know the two boxes must add to 1.2.",
+   "from": "im",
+   "evidence": "If students label side lengths with numbers that are not single-digit multiples of powers of ten"
+  },
+  {
+   "activityId": "7.4",
+   "type": "build",
+   "says": "“0.5 is A plus B: 0.2 times 2.5.”",
+   "why": "They see one row of Calculation B as two regions.",
+   "shows": "The algorithm’s rows are strips of the diagram.",
+   "from": "im",
+   "evidence": "the blue 0.5, represented by the area of A + B in the diagram, is the product of 0.2 and 2.5"
+  }
+ ],
+ "predict": {
+  "context": "Students label a 2.4 by 1.3 area diagram, with one region’s area, 0.12, given. Then they find each number of two vertical calculations in it, and draw and label their own diagram for 3.1 × 1.5.",
+  "question": "How will most students label the regions of their 3.1 by 1.5 diagram?",
+  "countQuestion": "How many students will label all four regions with the right place value?",
+  "countUnit": "students will label all four regions correctly.",
+  "tell": "If few do, regions are being labeled by digits, not by tenths and hundredths. That is the third moment you’ll rehearse: the 2 by 0.3 region labeled “0.06.”",
+  "activityIds": [
+   "7.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR7: Compare and Connect",
+  "phase": "synthesis",
+  "produceToday": [
+   "partial product",
+   "area",
+   "tenths",
+   "hundredths"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "When pairs read another pair’s display, they point to a region and its number in the calculation, and say or write its sides and area. They can work it out first in any language they share with a partner.",
+    "frame": "The region that is ___ by ___ has an area of ___.",
+    "does": "They can point to a region and read its two sides, like 2 and 0.3.",
+    "reaching": "Saying a region’s area and naming it as a partial product.",
+    "stretch": "Its area is ___ because ___ times ___ is ___."
+   },
+   "developing": {
+    "entry": "They tell the other pair which region each number in their calculation comes from, and whether their own display shows it the same way. They can work it out first in any language they share with a partner.",
+    "frame": "I decompose ___ into ___ and ___ by place value.",
+    "does": "They can tell a partner, in short phrases, how they got one region’s area.",
+    "reaching": "Matching each partial product to its region, with the frame, on both displays.",
+    "stretch": "The partial products add up to ___ because the regions together make the whole rectangle."
+   },
+   "expanding": {
+    "entry": "They compare the two displays aloud: what is the same, what is different, and where 0.1 shows up in each method. They can work it out first in any language they share with a partner.",
+    "frame": "Each partial product is the area of the region ___, which is why ___.",
+    "does": "They can explain their whole diagram and calculation in their own words.",
+    "reaching": "Comparing two methods and saying why both give the same product, using “partial product.”",
+    "stretch": "In general, splitting by place value works because ___, so the decimal point ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "7.4",
+   "note": "Optional practice of 7.3’s idea. Cut it first, and give its 10 minutes to 7.3’s displays."
+  },
+  {
+   "activityId": "7.2",
+   "note": "Optional whole-number review. If you cut it, show the 24 by 13 Diagram 1 when 7.3’s discussion compares it with 2.4 by 1.3."
+  },
+  {
+   "activityId": "7.1",
+   "note": "Keep it to 30 seconds a problem. Skip the partner problem at the end."
+  },
+  {
+   "activityId": "7.3",
+   "note": "IM gives 20 minutes, 7–8 of them quiet work, and no minutes for Compare and Connect. Keep displays to the 3.1 × 1.5 work, and use minutes from 7.4."
+  }
+ ],
+ "neverCut": [
+  "Labeling every region of the 2.4 by 1.3 diagram",
+  "Finding each calculation number in the diagram",
+  "Drawing and labeling the 3.1 by 1.5 diagram",
+  "Asking how 0.1 shows up in each method"
+ ],
+ "inClass": {
+  "launch": "“Label every region with its area. Then find each one in the calculations.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m3",
+   "m6",
+   "m11"
+  ]
+ },
+ "beforeClass": [
+  "Graph paper for 7.3, to line up digits in vertical calculations (IM).",
+  "Rulers for the cool-down (IM).",
+  "For Compare and Connect: one sheet of paper per pair for a display, and two colors of marker.",
+  "Know the answers: 2, 0.4, 0.6 and 0.12, total 3.12; 3, 0.1, 1.5 and 0.05, total 4.65."
+ ]
+}

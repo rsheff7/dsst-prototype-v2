@@ -1,0 +1,406 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Drafted 2026-12-12.",
+  "Crux is 6.2, the lesson’s only required activity. 6.1 is a warm-up and 6.3 is optional (15 minutes). Both IM goals are met in 6.2: question 1 asks students to judge Elena’s and Noah’s methods (goal 1); question 2 asks them to place the decimal point using 21 · 47 = 987 (goal 2). IM’s English-learner support for 6.2, MLR1 Stronger and Clearer Each Time, sits in its synthesis, so cruxLanguage uses it at that phase.",
+  "Testable object: the decimal-point explanation, what each student writes for question 2. The partner rounds test it, and cool-down question 1 asks for the same move with 135 · 42 = 5,670.",
+  "Upstream failures (m2, m3): students take Elena’s divisor from counting decimal places or copy her 1,000, instead of reasoning from what she multiplied by. m2 rests on IM’s own launch question, “What might be her reason for dividing 345 by 1,000?” Both upstream moments sit in 6.2 itself, before question 2; the warm-up does not feed the crux directly.",
+  "IM lists no anticipated misconceptions for 6.1 or 6.2. Premo’s: m1 (0.3 · 0.2 on the 0.6 list), m3 (48 ÷ 1,000), m7 (0.987 for (0.021) · (4.7)), m11 (whole side lengths on each square in 6.3), the language moment m6 and the teacher move m8. A reviewer should check them.",
+  "IM lists only MLR1 for 6.2 (no Think Pair Share), so the rehearsed routine breakdown (m5) is of MLR1, from the catalog’s breakdown.",
+  "IM’s 6.2 support quotes the partner question as “Can you say more about why you think Elena do that?” (“do” for “did”). Premo’s text writes “did”; IM’s line is unchanged.",
+  "All six rehearsed moments are in 6.2, the crux: m2 and m3 upstream (question 1), m7, m4, m5 and m6 at question 2 and its synthesis.",
+  "Math checked: 0.23 × 100 = 23, 1.5 × 10 = 15, 23 × 15 = 345, 345 ÷ 1,000 = 0.345; 16 × 3 = 48, 48 ÷ 10,000 = 0.0048; 987 ÷ 100 = 9.87, 987 ÷ 1,000 = 0.987, 987 ÷ 10,000 = 0.0987; 0.3 × 0.2 = 0.06; 0.1 × 0.1 = 0.01, 8 × 0.01 = 0.08, 8 × 100 = 800, 8 × 0.0001 = 0.0008."
+ ],
+ "crux": "6.2",
+ "cruxWhy": "6.2 is the lesson’s only required activity, and both of IM’s goals are met there. Students judge Elena’s and Noah’s methods, then justify where the decimal point goes using \\(21 \\boldcdot 47 = 987\\). IM’s language support, Stronger and Clearer Each Time (MLR 1), sits in its closing discussion.",
+ "object": {
+  "name": "the decimal-point explanation",
+  "what": "What each student writes for question 2: what they multiplied the factors by, and so what they divide 987 by. The partner rounds test it; cool-down question 1 asks for it again."
+ },
+ "goal": "Students multiply decimals by making whole-number factors or by writing fractions, and justify where the decimal point goes in the product.",
+ "rigorCheck": "Does every student still write a decimal-point explanation for question 2 and make it clearer with partners?",
+ "watchFor": {
+  "6.1": "\\(0.3 \\boldcdot 0.2\\) on a list of expressions for 0.6.",
+  "6.2": "A student says Elena divides by 1,000 “because there are three decimal places.”",
+  "6.3": "A student says each square is 0.1 square unit."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "6.1",
+   "kind": "student-thinking",
+   "see": "A student’s list for 0.6 includes \\(0.3 \\boldcdot 0.2\\).",
+   "means": "They multiplied 3 × 2 = 6 and kept one decimal place. Tenths times tenths make hundredths, so \\(0.3 \\boldcdot 0.2\\) is 0.06.",
+   "say": "Write each as a fraction. What do you get?",
+   "dont": "Cross it off without a reason.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m2",
+   "activityId": "6.2",
+   "kind": "student-thinking",
+   "see": "At the pause, you ask why Elena divides 345 by 1,000. A student says: “Because there are three decimal places.”",
+   "means": "They know Lesson 5’s rule for placing the point. IM wants the reason: Elena multiplied by 100 and 10, so 345 is 1,000 times too big.",
+   "say": "What did Elena multiply 0.23 and 1.5 by?",
+   "dont": "Accept the count of places as the reason.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "What might be her reason for dividing 345 by 1,000?",
+   "rehearse": true,
+   "criteria": [
+    "Asked what Elena multiplied each factor by",
+    "Let the student connect 100 and 10 to 1,000",
+    "Didn’t accept counting places as the reason"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "6.2",
+   "kind": "student-thinking",
+   "see": "For \\((0.16) \\boldcdot (0.03)\\), a pair writes that Elena would multiply both by 100, then divide 48 by 1,000.",
+   "means": "They copied Elena’s last step from \\((0.23) \\boldcdot (1.5)\\). This time she multiplied by 100 twice, so she divides by 10,000.",
+   "say": "What did she multiply by this time? So what does she undo?",
+   "dont": "Tell them to count four places.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what Elena multiplied by in this problem",
+    "Let them find the new number to divide by",
+    "Didn’t give a place-counting rule"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "6.2",
+   "kind": "teacher-move",
+   "see": "A pair asks you: “Which method is the right one?”",
+   "means": "Both are correct; the task says so. Question 1 asks which makes more sense to them, and why.",
+   "say": "Both are right. Which makes more sense to you? Why?",
+   "dont": "Pick one for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Both calculations were correct."
+  },
+  {
+   "id": "m7",
+   "activityId": "6.2",
+   "kind": "student-thinking",
+   "see": "For \\((0.021) \\boldcdot (4.7)\\), a student writes 0.987.",
+   "means": "They undid the 1,000 for 0.021 but not the 10 for 4.7. Both factors were multiplied, so 987 is 10,000 times too big.",
+   "say": "What did you multiply 4.7 by? Did you undo that too?",
+   "dont": "Tell them to count four decimal places.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked about each factor, one at a time",
+    "Let them find the missing 10 themselves",
+    "Didn’t give a place-counting rule"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "6.2",
+   "kind": "run-routine",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "Every student has written how they got \\((0.021) \\boldcdot (4.7)\\). The first partner round is about to start.",
+   "means": "Stronger and Clearer gives students 2–3 partners in a row, so their written explanation gets clearer each time. IM uses it for the decimal-point explanations.",
+   "say": "Find a partner. Ask why they divide by that number.",
+   "runSheet": [
+    {
+     "step": "Each student has their written explanation for question 2."
+    },
+    {
+     "step": "Students meet 2–3 partners in a row to share and get feedback."
+    },
+    {
+     "step": "Partners ask the posted questions: “Can you say more about why Elena did that?” and “Why do you think Noah would do that?”"
+    },
+    {
+     "step": "Students revise their writing from the feedback.",
+     "minutes": 2
+    }
+   ],
+   "dont": "Skip the rounds and have one student read an answer to the class.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Give students time to meet with 2–3 partners, to share and get feedback on their responses.",
+   "rehearse": true,
+   "criteria": [
+    "Started from each student’s own written explanation",
+    "Posted questions for partners to ask",
+    "Gave time to revise the writing at the end"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "6.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "Two partners both wrote 0.0987 for \\((0.021) \\boldcdot (4.7)\\). One says: “Same,” and they stop.",
+   "means": "Matching answers isn’t feedback. The round works when partners press for why the product is divided by 10,000.",
+   "say": "Same answer. Now ask why they divided by 10,000.",
+   "dont": "Let the round end on matching answers.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "students should be pressed for details, and encouraged to press each other for details.",
+   "rehearse": true,
+   "criteria": [
+    "Asked partners to press for the reason",
+    "Pointed them to the number they divided by",
+    "Didn’t end the round on matching answers"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "6.2",
+   "kind": "language",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "A student’s explanation for \\((0.021) \\boldcdot (4.7)\\) reads: “0.0987. You move it 4.”",
+   "means": "The answer and the shift are right. The words for why aren’t there yet: the factors were multiplied by 1,000 and 10, so divide by 10,000.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me. What did you multiply each number by?",
+     "move": "They point from 0.021 to 21 and from 4.7 to 47, and write the number on each arrow. Then they say or write the sentence with their support. They can work it out first in any language they share with a partner.",
+     "nonverbal": "Draw an arrow from 0.021 to 21 and from 4.7 to 47, with a blank on each arrow for them to fill."
+    },
+    "developing": {
+     "say": "What did you multiply by? So what do you divide by?",
+     "move": "With their support, they tell a partner what they multiplied by and why they divide by 10,000. Then they add it to their writing. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write × above each factor and ÷ beside 987, then point to where the decimal point goes."
+    },
+    "expanding": {
+     "say": "Why 4 places? Where does that come from?",
+     "move": "They explain in their own words why the product is divided by 10,000. Then they make it clearer once after a partner’s question. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They circle each factor, write what it was multiplied by, and point to the matching division."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level why the point moves",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "6.3",
+   "kind": "im-misconception",
+   "see": "A student writes \\((0.1) \\boldcdot (0.1) = 0.1\\), just like \\(1 \\boldcdot 1 = 1\\).",
+   "means": "They carried the whole-number fact over. A tenth of a tenth is a hundredth: \\(\\frac{1}{10} \\boldcdot \\frac{1}{10} = \\frac{1}{100}\\).",
+   "say": "Write 0.1 as a fraction. Now multiply.",
+   "dont": "Tell them it’s 0.01.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students might think that \\((0.1) \\boldcdot (0.1) = 0.1\\) (just like \\(1 \\boldcdot 1=1\\))."
+  },
+  {
+   "id": "m11",
+   "activityId": "6.3",
+   "kind": "student-thinking",
+   "see": "For \\((0.04) \\boldcdot (0.02)\\), a student labels every square 0.04 across and 0.02 down.",
+   "means": "They put the whole side length on each square. 4 squares make 0.04 across, so each square is 0.01.",
+   "say": "How many squares across? What is each one worth?",
+   "dont": "Write 0.01 on the squares for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "6.1",
+   "type": "build",
+   "says": "\\(6 \\boldcdot 0.1\\) and \\(0.1 \\boldcdot 6\\).",
+   "why": "They switched the order of the factors.",
+   "shows": "The commutative property, which IM wants everyone to see.",
+   "from": "im",
+   "evidence": "\\(0.1\\boldcdot6\\) and \\(6\\boldcdot0.1\\) are both equal to 0.6 because multiplication is commutative."
+  },
+  {
+   "activityId": "6.1",
+   "type": "error",
+   "says": "\\(0.3 \\boldcdot 0.2\\) on the list.",
+   "why": "3 × 2 = 6, with one decimal place kept.",
+   "shows": "They know \\(3 \\boldcdot 0.2\\) is 0.6. Two decimal factors is the new step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.2",
+   "type": "almost",
+   "says": "“Elena divides by 1,000 because there are three decimal places.”",
+   "why": "Lesson 5’s rule for placing the point.",
+   "shows": "They can place the point. The reason, what she multiplied by, is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.2",
+   "type": "error",
+   "says": "“Elena would divide 48 by 1,000” for \\((0.16) \\boldcdot (0.03)\\).",
+   "why": "They copied her last step, not her reason.",
+   "shows": "They can follow Elena’s steps in order.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.2",
+   "type": "build",
+   "says": "Noah: \\(\\frac{16}{100} \\boldcdot \\frac{3}{100} = \\frac{48}{10,000}\\), so 0.0048.",
+   "why": "The denominators show how small each factor is.",
+   "shows": "Writing decimals as fractions to find the product.",
+   "from": "im",
+   "evidence": "Noah might write 0.16 as \\(\\frac{16}{100}\\) and 0.03 as \\(\\frac{3}{100}\\)"
+  },
+  {
+   "activityId": "6.2",
+   "type": "build",
+   "says": "“I multiplied 2.1 and 4.7 by 10 each, so I divide 987 by 100: 9.87.”",
+   "why": "They undo what they multiplied by.",
+   "shows": "Elena’s method, with its reason.",
+   "from": "im",
+   "evidence": "Multiply each of the original factors by 10 (making a product of 100), and then divide 987 by 100."
+  },
+  {
+   "activityId": "6.2",
+   "type": "error",
+   "says": "0.987 for \\((0.021) \\boldcdot (4.7)\\).",
+   "why": "They undid the 1,000 but not the 10.",
+   "shows": "They know to undo the multiplying.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.2",
+   "type": "almost",
+   "says": "“Noah’s way is easier.” No reason given.",
+   "why": "They have a preference but haven’t said what makes the method useful.",
+   "shows": "They tried both methods and can compare them.",
+   "from": "im",
+   "evidence": "Ask if they preferred one method over the other and, if so, which one and why."
+  },
+  {
+   "activityId": "6.2",
+   "type": "stretch",
+   "says": "“Both divide by 1,000. Noah’s 1,000 is his denominator.”",
+   "why": "They see the two methods are the same math.",
+   "shows": "IM’s key point: the methods are equivalent.",
+   "from": "im",
+   "evidence": "For Noah, 1,000 is the denominator of his fraction."
+  },
+  {
+   "activityId": "6.2",
+   "type": "language",
+   "says": "“You move it 4.”",
+   "why": "The idea is ahead of the words.",
+   "shows": "They see the shift in place value.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.3",
+   "type": "error",
+   "says": "\\((0.1) \\boldcdot (0.1) = 0.1\\)",
+   "why": "\\(1 \\boldcdot 1 = 1\\), carried over to tenths.",
+   "shows": "They know area is side times side.",
+   "from": "im",
+   "evidence": "Some students might think that \\((0.1) \\boldcdot (0.1) = 0.1\\) (just like \\(1 \\boldcdot 1=1\\))."
+  },
+  {
+   "activityId": "6.3",
+   "type": "build",
+   "says": "“Each square is 0.01, and there are 8, so 0.08.”",
+   "why": "They find one square’s area, then count squares.",
+   "shows": "The area diagram as a way to multiply decimals.",
+   "from": "im",
+   "evidence": "There are 8 squares in the rectangle, so the area of the rectangle is \\(8 \\boldcdot (0.01) = 0.08\\) square units."
+  },
+  {
+   "activityId": "6.3",
+   "type": "almost",
+   "says": "Every square labeled 0.04 across and 0.02 down.",
+   "why": "They wrote the whole side length on each square.",
+   "shows": "They know the rectangle is 0.04 by 0.02.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "After judging Elena’s and Noah’s methods for \\((0.23) \\boldcdot (1.5)\\), students use \\(21 \\boldcdot 47 = 987\\) to find three products and explain each one.",
+  "question": "What will most students write to explain \\((0.021) \\boldcdot (4.7)\\)?",
+  "countQuestion": "How many students will say what the factors were multiplied by, not only count decimal places?",
+  "countUnit": "students will say what the factors were multiplied by.",
+  "tell": "If few do, the pause after question 1 didn’t land why Elena divides by 1,000. That’s the first moment you’ll rehearse.",
+  "activityIds": [
+   "6.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR1: Stronger and Clearer Each Time",
+  "phase": "synthesis",
+  "produceToday": [
+   "factor",
+   "product",
+   "multiply by",
+   "divide by",
+   "decimal point"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In each partner round, they show the arrows from each factor to its whole number, then say or write the sentence with their support. They can work it out first in any language they share with a partner.",
+    "frame": "I multiply the factors by ___ and ___ to make whole numbers.",
+    "does": "They can multiply whole numbers and name the factors they multiplied.",
+    "reaching": "Saying what each factor was multiplied by, and so what the product is divided by.",
+    "stretch": "The product is ___ times too big because I multiplied ___ by ___ and ___ by ___."
+   },
+   "developing": {
+    "entry": "In each round, they read their explanation with their support and add one reason they heard. They can work it out first in any language they share with a partner.",
+    "frame": "To make the factors whole numbers, I multiply by ___, so the product is ___ times too big.",
+    "does": "They can tell a partner, in short phrases, how they got one product.",
+    "reaching": "Linking the divisor to what they multiplied by, and saying where the point moves.",
+    "stretch": "Both methods divide by ___: one undoes multiplying by ___, and the other uses the denominator ___."
+   },
+   "expanding": {
+    "entry": "In each round, they explain why the product is divided, then make it clearer once after a partner’s question. They can work it out first in any language they share with a partner.",
+    "frame": "Since I multiplied the factors by ___ to get whole numbers, I divide the product by ___, which puts the decimal point ___.",
+    "does": "They can explain one method in their own words.",
+    "reaching": "Justifying the decimal point with what the factors were multiplied by, for any pair of decimals.",
+    "stretch": "In general, if the factors are multiplied by ___ and ___, the product must be divided by ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "6.3",
+   "note": "Optional. Cut it first. IM says the next lesson keeps using area diagrams, so show one 0.1 by 0.1 square there if you cut it."
+  },
+  {
+   "activityId": "6.1",
+   "note": "Keep the 15-second timer. List only the different expressions, then point out two that switch the order."
+  },
+  {
+   "activityId": "6.2",
+   "note": "IM gives 20 minutes. Never cut the pause after question 1, the written explanations, or the partner rounds. If short, do two rounds, not three."
+  }
+ ],
+ "neverCut": [
+  "The pause after question 1: why Elena divides by 1,000",
+  "Every student writing a decimal-point explanation for question 2",
+  "At least two partner rounds on that explanation",
+  "Time to revise the writing after the rounds"
+ ],
+ "inClass": {
+  "launch": "“Study one method. Then explain it to your partner.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m2",
+   "m4",
+   "m6"
+  ]
+ },
+ "beforeClass": [
+  "Display Elena’s and Noah’s methods for \\((0.23) \\boldcdot (1.5)\\) for all to see.",
+  "For Stronger and Clearer: post the partner questions, “Can you say more about why Elena did that?” and “Why do you think Noah would do that?”",
+  "Post the frame IM suggests: “___’s method makes more sense to me because…”",
+  "Know the answers: 0.0048; 9.87, 0.987 and 0.0987."
+ ]
+}

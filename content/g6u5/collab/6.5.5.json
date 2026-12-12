@@ -1,0 +1,184 @@
+{
+ "code": "6.5.5",
+ "status": "draft",
+ "reviewNotes": [
+  "Matched by Claude on 2026-12-12 for review. Each of Prep's 4B misconceptions (v13 pairs, by index) is linked to the Premo moment and pattern that describe the same student thinking. Prep's wording stays on screen; the moment adds what it means, what to say and what to avoid.",
+  "5.1 pair 1 (810 is 100 times 0.81) has no moment or pattern, so Collab shows only Prep's question and response for it.",
+  "5.2 pair 2 (36 × 0.1 = 360) and 5.3 pair 1 (0.6 × 0.5 = 3.0) have a pattern but no moment.",
+  "5.3 pair 0 (picking by the 6 and the 5): m5 and pat7 match. m6 and m7 run and catch the Clarify, Critique, Correct routine on the same flawed justification, so they stay under More, as in 6.3.10. m9 (who shares first) and m11 (vertical calculation, IM's misconception with no Prep pair) are under More.",
+  "Strategies: 5.1 strategy 2 = pat1; 5.2 strategy 0 = pat4, strategy 3 = pat6 (Jada's rule with a reason); 5.3 strategy 0 = pat10, strategy 2 = pat11, strategy 3 = pat12 (the last question, where the factors' decimal places set the product's)."
+ ],
+ "activities": {
+  "5.1": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m1",
+     "pattern": 0,
+     "text": {
+      "pair": "Saying 0.81 × 10 is 0.810, adding a zero",
+      "moment": "A student says: “0.81 times 10 is 0.810.",
+      "pattern": "“0.81 times 10 is 0.810. Add a zero.”"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": null,
+     "pattern": null,
+     "text": {
+      "pair": "Saying 810 is 100 times 0.81, counting o"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 2,
+     "pattern": 1,
+     "text": {
+      "strategy": "Build up: 810 is 10 times 81, and 81 is ",
+      "pattern": "“810 is 10 times 81, and 81 is 100 times"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  },
+  "5.2": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m2",
+     "pattern": 2,
+     "text": {
+      "pair": "Unsure what to do when the other factor ",
+      "moment": "A student finishes 36 × (0.1), then stop",
+      "pattern": "Stops at (24.5) × (0.1): “There’s alread"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m3",
+     "pattern": 3,
+     "text": {
+      "pair": "Moving the decimal point one place for 0",
+      "moment": "For (9.2) × (0.01), a student writes 0.9",
+      "pattern": "“(9.2) × (0.01) = 0.92.”"
+     }
+    },
+    {
+     "pair": 2,
+     "moment": null,
+     "pattern": 5,
+     "text": {
+      "pair": "Thinking multiplying always makes a numb",
+      "pattern": "“36 × (0.1) = 360.”"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 4,
+     "text": {
+      "strategy": "Times \\(\\frac{1}{10}\\) is divide by 10: ",
+      "pattern": "“Times \\(\\frac{1}{10}\\) is the same as d"
+     }
+    },
+    {
+     "strategy": 3,
+     "pattern": 6,
+     "text": {
+      "strategy": "Jada’s rule, with a reason: times 0.001 ",
+      "pattern": "“Times 0.001 divides by 1,000, so the po"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m4"
+    ],
+    "patterns": []
+   }
+  },
+  "5.3": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m5",
+     "pattern": 7,
+     "text": {
+      "pair": "Picking expressions by the 6 and the 5, ",
+      "moment": "A pair circles all seven expressions: “T",
+      "pattern": "“They all have a 6 and a 5, so they’re a"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": null,
+     "pattern": 8,
+     "text": {
+      "pair": "Giving 0.6 × 0.5 one decimal place: 3.0,",
+      "pattern": "“0.6 × 0.5 = 3.0.”"
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m10",
+     "pattern": 9,
+     "text": {
+      "pair": "Writing 0.35 for 0.7 × 0.05: a tenth tim",
+      "moment": "For (0.7) × (0.05), a student writes 0.3",
+      "pattern": "“0.7 × 0.05 = 0.35.”"
+     }
+    },
+    {
+     "pair": 3,
+     "moment": "m8",
+     "pattern": 13,
+     "text": {
+      "pair": "Language: “the zeros are in the wrong pl",
+      "moment": "Asked why B isn’t equivalent, a student ",
+      "pattern": "“The zeros are in the wrong place.”"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 10,
+     "text": {
+      "strategy": "Tenths in words: 0.6 is 6 tenths and 0.5",
+      "pattern": "“6 tenths times 5 tenths is 30 hundredth"
+     }
+    },
+    {
+     "strategy": 2,
+     "pattern": 11,
+     "text": {
+      "strategy": "Whole numbers, then fractions: 6 × 5 × \\",
+      "pattern": "“6 × 5 × \\(\\frac{1}{100}\\): 30 hundredth"
+     }
+    },
+    {
+     "strategy": 3,
+     "pattern": 12,
+     "text": {
+      "strategy": "The last question the same way: \\(\\frac{",
+      "pattern": "“0.3 and 0.02 have three decimal places "
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m6",
+     "m7",
+     "m9",
+     "m11"
+    ],
+    "patterns": []
+   }
+  }
+ }
+}

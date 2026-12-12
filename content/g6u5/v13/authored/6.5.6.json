@@ -1,0 +1,107 @@
+{
+  "code": "6.5.6",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two: “To make the factors whole numbers, I multiply by ___, so the product is ___ times too big.” and “I divide ___ by ___, so the decimal point moves ___ places to the left.”",
+    "Math checked by hand: cool-down 1.35 × 100 = 135, 4.2 × 10 = 42, 100 × 10 = 1,000, 5,670 ÷ 1,000 = 5.67; 22 × 4 = 88, 88 ÷ 1,000 = 0.088. 6.1: 6 × 0.1 = 0.6, 3 × 0.2 = 0.6, 0.3 × 0.2 = 0.06. 6.2: 0.23 × 100 = 23, 1.5 × 10 = 15, 23 × 15 = 345, 345 ÷ 1,000 = 0.345; 16 × 3 = 48, 48 ÷ 10,000 = 0.0048; 987 ÷ 100 = 9.87, 987 ÷ 1,000 = 0.987, 987 ÷ 10,000 = 0.0987. 6.3: 0.1 × 0.1 = 0.01, 8 × 0.01 = 0.08; 10 × 10 = 100, 8 × 100 = 800; 0.01 × 0.01 = 0.0001, 8 × 0.0001 = 0.0008.",
+    "6.1 has no strong sentence: a list of expressions doesn’t fit the frame, so the card shows IM’s response (fallback), as for 6.3.13’s warm-up.",
+    "6.3 pairs authored (the plan has 2 misconceptions and 3 back-pocket questions). “How many squares are in the rectangle?” is in the synthesis prompts.",
+    "6.3 is optional in IM; it is authored in full anyway. Its strong sentence uses frame 2 to turn 8 hundredths into 0.08."
+  ],
+  "clo": {
+    "content": "Students will multiply decimals by making whole-number factors or by writing fractions, and judge which method makes more sense to them.",
+    "language": "Students will justify, out loud and in writing, where the decimal point goes in a product, using “factor,” “product,” “multiply by,” “divide by” and “decimal point.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "To make the factors whole numbers, I multiply by 100 and by 10, so the product is 1,000 times too big. I divide 5,670 by 1,000, so the decimal point moves 3 places to the left: 5.67. For question 2, I divide 88 by 1,000, so the answer is c, 0.088.",
+    "mathChecked": true
+  },
+  "activities": {
+    "6.1": {
+      "stamp": "Many expressions equal 0.6, such as \\(6 \\boldcdot 0.1\\), \\(\\frac{6}{10}\\) and \\(3 \\boldcdot 0.2\\). Switching the order of the factors doesn’t change the product.",
+      "monitor": {
+        "directionsCfs": "Write as many as you can in 15 seconds. No adding or subtracting. Be ready to say why yours equals 0.6.",
+        "grouping": "Alone: a 15-second timer, then the whole class lists every different expression (IM).",
+        "strategies": "Who multiplies by a tenth (\\(6 \\boldcdot 0.1\\)). Who writes a fraction (\\(\\frac{6}{10}\\)). Who splits 6 into factors (\\(3 \\boldcdot 0.2\\)). Who switches the order of factors: share those to show the commutative property (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Does everyone agree each expression equals 0.6? How do you know?",
+          "Which two expressions use the same factors in a different order?",
+          "Is \\(0.3 \\boldcdot 0.2\\) equal to 0.6? How could you check?"
+        ],
+        "stamps": [
+          "\\(0.1 \\boldcdot 6\\) and \\(6 \\boldcdot 0.1\\) are both 0.6: multiplication is commutative.",
+          "Tenths times tenths make hundredths, so \\(0.3 \\boldcdot 0.2\\) is 0.06, not 0.6."
+        ]
+      },
+      "responses": [
+        "Ask: “Write each as a fraction. What do you get?” If they stall: “Is a tenth of a tenth bigger or smaller than a tenth?” Let the student find \\(\\frac{6}{100}\\) and cross it off themselves.",
+        "Ask: “Does the order of the factors change the product?” Let the student check that \\(6 \\boldcdot 0.1\\) and \\(0.1 \\boldcdot 6\\) are both 0.6."
+      ]
+    },
+    "6.2": {
+      "stamp": "To multiply decimals, make the factors whole numbers, multiply, then divide by what you multiplied by. Or write fractions. Both divide 345 by 1,000 for \\((0.23) \\boldcdot (1.5)\\).",
+      "strongSentence": "To make the factors whole numbers, I multiply by 1,000 and by 10, so the product is 10,000 times too big. I divide 987 by 10,000, so the decimal point moves 4 places to the left: \\((0.021) \\boldcdot (4.7)\\) is 0.0987. In the same way, \\((2.1) \\boldcdot (4.7)\\) is 9.87 and \\(21 \\boldcdot (0.047)\\) is 0.987.",
+      "mathChecked": true,
+      "monitor": {
+        "directionsCfs": "In each explanation, say what you multiplied each factor by and what you divide by: “To make the factors whole numbers, I multiply by ___, so the product is ___ times too big.”",
+        "grouping": "Pairs: each student studies one method and explains it to their partner, 5–6 minutes. Pause for a brief class discussion. Then 7–8 minutes of quiet time on question 2 (IM).",
+        "strategies": "At the pause, invite a student from each camp, Elena’s and Noah’s (IM). On question 2, note who says what each factor was multiplied by, who only counts decimal places, and who writes 0.987."
+      },
+      "synthesis": {
+        "prompts": [
+          "Why might Elena multiply 0.23 by 100 and 1.5 by 10? Why divide 345 by 1,000?",
+          "How is Noah’s method different from Elena’s? Where does his 1,000 come from?",
+          "Which method did you use in question 2? Which do you prefer, and why?",
+          "Why do you divide 987 by 10,000 for \\((0.021) \\boldcdot (4.7)\\)?"
+        ],
+        "stamps": [
+          "The two methods are the same math: both divide by 1,000. For Noah it is his denominator; for Elena it undoes multiplying by 100 and 10.",
+          "Divide the whole-number product by what you multiplied the factors by: 987 ÷ 10,000 = 0.0987."
+        ]
+      },
+      "responses": [
+        "Ask: “What did Elena multiply 0.23 and 1.5 by?” If they stall: “So how many times bigger is 345 than the real product?” Let the student connect 100 and 10 to 1,000.",
+        "Ask: “What did she multiply by this time? So what does she undo?” Let the student find the new number to divide 48 by.",
+        "Ask: “What did you multiply 4.7 by? Did you undo that too?” If they stall: “Which factor did you change to get 47?” Let the student fix the product."
+      ]
+    },
+    "6.3": {
+      "stamp": "A 0.1 by 0.1 square has area \\(\\frac{1}{10} \\boldcdot \\frac{1}{10} = \\frac{1}{100}\\), or 0.01 square unit. The same 2 by 4 rectangle can show 0.08, 800 or 0.0008.",
+      "strongSentence": "Each 0.1 by 0.1 square is \\(\\frac{1}{100}\\) square unit, and there are 8. I divide 8 by 100, so the decimal point moves 2 places to the left: \\((0.4) \\boldcdot (0.2) = 0.08\\).",
+      "mathChecked": true,
+      "pairs": [
+        {
+          "error": "Thinking \\((0.1) \\boldcdot (0.1) = 0.1\\), just like \\(1 \\boldcdot 1 = 1\\) (IM).",
+          "bpq": "Write 0.1 as a fraction. Now multiply."
+        },
+        {
+          "error": "Labeling each square with the whole side length, 0.04 and 0.02.",
+          "bpq": "How many squares across? What is each one worth?"
+        }
+      ],
+      "monitor": {
+        "directionsCfs": "Find the area of one square first, then the rectangle. Explain with “Each square is ___ square unit, and there are ___.”",
+        "grouping": "Alone, then pairs: 5 minutes of quiet work time, 2–3 minutes with a partner, then the whole class (IM).",
+        "strategies": "Who writes 0.1 as \\(\\frac{1}{10}\\) to find each square’s area. Who counts 8 squares and multiplies. Who labels the sides 10 and 0.01 correctly. Pick a few with correct reasoning to share (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Why is each square not 0.1 square unit?",
+          "How many squares are in the rectangle? How does that help?",
+          "If each square is 1 cm by 1 cm, what is the rectangle’s area in square millimeters? In square meters?"
+        ],
+        "stamps": [
+          "The area of each square times the number of squares gives the rectangle’s area: \\(8 \\boldcdot (0.01) = 0.08\\).",
+          "One rectangle can show many products, like 0.08, 800 and 0.0008."
+        ]
+      },
+      "responses": [
+        "Ask: “Write 0.1 as a fraction. Now multiply.” If they stall: “If you cut a tenth into 10 equal parts, how big is each part?” Let the student find \\(\\frac{1}{100}\\).",
+        "Ask: “How many squares across? What is each one worth?” If they stall: “If 4 squares make 0.04, what does 1 square make?” Let the student relabel the squares."
+      ]
+    }
+  }
+}

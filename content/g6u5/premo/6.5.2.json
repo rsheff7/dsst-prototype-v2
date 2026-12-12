@@ -1,0 +1,436 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "IM marks the whole lesson optional, and 2.2, 2.3 and 2.4 are all optional activities, so the checker allows an optional activity as the crux (as in 6.3.2).",
+  "Crux is 2.3 (Finding Sums in Different Ways), not 2.2 or 2.4. IM’s goal 1 (compare vertical calculations and base-ten diagrams) and goal 3 (bundling 10 like units into 1 of the next place) both land in 2.3: students draw 0.38 + 0.69, calculate it vertically, and check one against the other. 2.3 is also the only activity that addresses 6.NS.B.3 with addition, and it holds IM’s only English-learner support, Compare and Connect (MLR 7). 2.2 sets up the pieces; 2.4 is subtraction with no unbundling.",
+  "Testable object: the 0.38 + 0.69 diagram (2.3, second question: “Can you find the sum without bundling?”). The third question tests it: calculate vertically and check against the diagram. The upstream failure is 2.2’s 0.4 + 0.7: a student who writes 11 tenths as “0.11” will write 9 tenths and 17 hundredths as “0.917.”",
+  "IM’s own moments used: 2.1’s skip-counting misconception (m1), 2.2’s place-value terms (m2), 2.3’s trouble drawing the bundle (m5), Compare and Connect with 6.03 + 0.098 (m8), and 2.4’s pause to compare diagrams (m11).",
+  "Premo’s moments: m3 (“0.11” for 0.4 + 0.7), m4 (“carry the one,” the language moment), m6 (“0.917”), m7 (6.03 over 0.098 lined up by the last digit), m9 (the Compare and Connect breakdown, from IM’s routine definition) and m10 (crossing out 14 squares in 1.26 − 0.14). Errors in m3, m6, m7 and m10 are Premo’s predictions; IM names no error for 2.2’s sums, 2.3’s third and fourth questions, or 2.4.",
+  "The web page prints a digital version of 2.2 and 2.3 (Han’s 0.25, 0.43, 0.06 + 0.07) before the print version the Teacher Guide uses (Han’s 0.025, 0.004, 0.006 + 0.007). The IM layer takes the print version, and everything here uses its numbers. m2 (Han’s 0.025 drawn as 0.25) is a guess that digital-version habits may show up; a reviewer may drop it.",
+  "Math checked: 0.38 + 0.69: 8 + 9 = 17 hundredths, so 1 tenth and 7 hundredths; 3 + 6 + 1 = 10 tenths, so 1 one and 0 tenths; 1.07. 0.4 + 0.7 = 11 tenths = 1.1. 0.006 + 0.007 = 13 thousandths = 0.013. 2.59 + 0.312 = 2.902. 6.03 + 0.098: 3 + 9 = 12 hundredths, so 1 tenth and 2 hundredths; 0 + 0 + 1 = 1 tenth; 6.128. 2.4: 0.05 − 0.02 = 0.03, 0.024 − 0.003 = 0.021, 1.26 − 0.14 = 1.12. Cool-down: 0.025 + 0.17 = 0.195.",
+  "Looks wrong in IM (kept as written, for corrections.json): 2.2 Launch says “physical pattern blocks,” likely base-ten blocks, and asks how the medium square relates to “the large rectangle,” a piece the print version doesn’t have (its pieces are a large square and a medium rectangle). 2.2 Teacher Guide response 2 reads “20 of the thousandths and can be replaced” (stray “and”). 2.2’s misconception says “proceding.” 2.1’s Launch says “1–2 minute.”",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "2.3",
+ "cruxWhy": "2.3 is where the two methods meet: students draw 0.38 + 0.69, calculate it vertically, and check one against the other. IM’s goals on comparing the methods and on bundling both land here. IM’s language support for the lesson, Compare and Connect (MLR 7), sits in 2.3’s closing discussion.",
+ "object": {
+  "name": "the 0.38 + 0.69 diagram",
+  "what": "Each student’s base-ten drawing of 0.38 + 0.69, with their answer to “Can you find the sum without bundling?” The next question tests it: calculate vertically and check against the diagram."
+ },
+ "goal": "Students add and subtract decimals with base-ten diagrams and vertical calculations, combining like units. They say how each method shows 10 of a unit bundled into 1 of the next.",
+ "rigorCheck": "Does every student still draw the 0.38 + 0.69 diagram, check the vertical calculation against it, and hear where both bundles happened?",
+ "watchFor": {
+  "2.1": "Counting up by 0.1 ten times, without seeing 10 × 0.1.",
+  "2.2": "“0.11” for 0.4 + 0.7: 11 tenths written as two digits.",
+  "2.3": "“0.917” under the 0.38 + 0.69 diagram: 17 hundredths not bundled.",
+  "2.4": "Trying to cross out 14 small squares for 0.14, when there are only 6."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "2.1",
+   "kind": "im-misconception",
+   "see": "A student counts “0.1, 0.2, 0.3…” up to 1 for the rectangle, then starts counting again for the next part.",
+   "means": "Counting works, but each part is a fresh count. The pattern, 10 times the small unit each time, isn’t visible yet.",
+   "say": "Ten squares make the rectangle. Can you write that as multiplication?",
+   "dont": "Tell them the pattern before they write the multiplication.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "To help these students see a pattern connected to their skip counting, ask them to also write the multiplication expression that relates the value of each of the smaller units to that of the larger unit they compose."
+  },
+  {
+   "id": "m2",
+   "activityId": "2.2",
+   "kind": "im-misconception",
+   "see": "For Han’s 0.025, a student draws 2 medium rectangles and 5 medium squares.",
+   "means": "They drew 0.25. Which piece is which place, or which digit is in which place, isn’t solid yet.",
+   "say": "Read 0.025 aloud. Which piece is one thousandth?",
+   "dont": "Redraw it for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If they are unclear about the terms tenths, hundredths, thousandths, and ten thousandths, review place value before proceding with the activity.",
+   "rehearse": true,
+   "criteria": [
+    "Had them read the number aloud first",
+    "Sent them to the piece key, not to my drawing",
+    "Didn’t redraw it for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "2.2",
+   "kind": "student-thinking",
+   "see": "For 0.4 + 0.7, a student draws 11 medium rectangles and writes “0.11.”",
+   "means": "Adding the tenths was right: 11 tenths. Written as two digits after the point, it reads as 11 hundredths.",
+   "say": "You have 11 tenths. Can you bundle ten of them?",
+   "dont": "Tell them the answer is 1.1.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Named what they got right: 11 tenths",
+    "Asked about bundling ten of them",
+    "Didn’t give them the answer"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "2.3",
+   "kind": "language",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Pointing at the small 1 above the 2 in 0.26, a student says: “You carry the one.”",
+   "means": "They know the step. The words for what the 1 is, 1 tenth made from 10 hundredths, aren’t there yet.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to it in the diagram. What is this 1?",
+     "move": "They point from the small 1 to the bundled rectangle. Then they say or write: “In the diagram, I bundle ten ___ into one ___.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "Circle the ten squares and draw an arrow to the small 1; they write the unit on each."
+    },
+    "developing": {
+     "say": "What is that 1 worth? Where is it in the diagram?",
+     "move": "With “In the base-ten diagram, I bundle ___ into ___. In the vertical calculation, I show it by ___,” they tell a partner, then write it. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "How do the diagram and the 1 show the same bundle?",
+     "move": "They compare the two methods aloud with “whereas,” hear a partner’s version, and make theirs clearer once. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say “it’s 1 tenth” for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what the 1 is worth",
+    "Matched the way in to the student’s level",
+    "Didn’t name the tenth for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "2.3",
+   "kind": "im-misconception",
+   "see": "A student has drawn 17 squares for 0.38 + 0.69 and stopped, unsure how to show a bundle.",
+   "means": "Drawing a bundle is harder than doing one. Trading real pieces shows 10 hundredths becoming 1 tenth.",
+   "say": "Use the paper pieces. Trade ten squares for one rectangle.",
+   "dont": "Draw the circle and the arrow for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If students have difficulty drawing the diagrams to represent bundling, it might be helpful for them to work with actual base-ten blocks, paper printouts of base-ten blocks, or digital base-ten blocks so that they can physically trade 10 hundredths for 1 tenth or 10 tenths for 1 whole."
+  },
+  {
+   "id": "m6",
+   "activityId": "2.3",
+   "kind": "student-thinking",
+   "see": "A student’s 0.38 + 0.69 diagram shows 9 rectangles and 17 squares. Under it: “0.917.”",
+   "means": "The diagram is right: 9 tenths and 17 hundredths is the sum. Writing 17 in one place pushes its 7 into thousandths.",
+   "say": "Can 17 hundredths fit in one place? What can you bundle?",
+   "dont": "Cross out 0.917 and write 1.07.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Started from what their diagram got right",
+    "Asked them to bundle, not to fix the digits",
+    "Didn’t write the sum for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "2.3",
+   "kind": "student-thinking",
+   "see": "For 6.03 + 0.098, a student writes 6.03 above 0.098 with the 3 over the 8.",
+   "means": "They lined up the last digits, not the units. 3 hundredths now sits over 8 thousandths.",
+   "say": "Which digits are hundredths? Are they lined up?",
+   "dont": "Rewrite the numbers in line for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m8",
+   "activityId": "2.3",
+   "kind": "run-routine",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Pairs have finished 0.38 + 0.69. You put up 6.03 + 0.098 three ways: base-ten blocks, a diagram, and a vertical calculation.",
+   "means": "Compare and Connect puts one bundle in three representations, so students compare how each shows it. IM says to draw attention to how the bundling is shown.",
+   "say": "Find the bundle in each one. How does each show it?",
+   "runSheet": [
+    {
+     "step": "Show 6.03 + 0.098 three ways: base-ten blocks, a diagram, and a vertical calculation."
+    },
+    {
+     "step": "Ask where the bundling happened, and how each representation shows it."
+    },
+    {
+     "step": "Point to each: pieces traded in the blocks, hundredths circled in the diagram, the 1 written in the vertical calculation."
+    },
+    {
+     "step": "Throughout, repeat and record students’ words for bundle and place value."
+    }
+   ],
+   "dont": "Show the sum and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask students to identify where the bundling occurred and how it is shown in each representation.",
+   "rehearse": true,
+   "criteria": [
+    "Put all three representations up together",
+    "Asked where the bundle is in each one",
+    "Kept the talk on how each shows it, not only the sum"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "2.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Students say “They all get 6.128,” and nobody says where the bundle is.",
+   "means": "A matching answer isn’t a comparison. Compare and Connect works when students say how each representation shows the bundle.",
+   "say": "Same answer. Where is the bundle in each one?",
+   "dont": "Agree that they match and close the discussion.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "as they identify, compare, and contrast different mathematical approaches, representations, and language.",
+   "rehearse": true,
+   "criteria": [
+    "Asked students to compare how each shows the bundle",
+    "Went through one representation at a time",
+    "Didn’t close on “they match”"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "2.4",
+   "kind": "student-thinking",
+   "see": "For 1.26 − 0.14, a student tries to cross out 14 small squares. There are only 6.",
+   "means": "0.14 is 14 hundredths, so they read it right. Here it works better as 1 tenth and 4 hundredths: no unbundling needed.",
+   "say": "0.14 is how many tenths? How many hundredths?",
+   "dont": "Cross out the tenth for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m11",
+   "activityId": "2.4",
+   "kind": "routine-breakdown",
+   "routine": "Think Pair Share",
+   "see": "At the pause after the third question, partners say “1.12, same” and go on without showing diagrams.",
+   "means": "IM’s pause is for comparing diagrams and calculations, and fixing where they differ. Matching answers skip that.",
+   "say": "Show your partner your diagram. Where did you cross out?",
+   "dont": "Let pairs skip the share because their answers match.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask them to pause after the third question, share their diagrams and calculations with a partner, and resolve any differences before finishing the activity."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "2.1",
+   "type": "almost",
+   "says": "“0.1, 0.2, 0.3… 1.” Counting each square.",
+   "why": "Skip counting is what they know for finding a total.",
+   "shows": "They know each square’s value. Next is seeing 10 of them as 10 × 0.1.",
+   "from": "im",
+   "evidence": "Some students may continually use skip counting (by 10, by 0.1, etc.) to find the value of the rectangle and the square, rather than making connections to place value."
+  },
+  {
+   "activityId": "2.1",
+   "type": "build",
+   "says": "“Ten 0.01s make 0.1. It’s always 10 times.”",
+   "why": "They see the same ×10 in every row.",
+   "shows": "The idea of 2.1: each place is 10 times the place to its right.",
+   "from": "im",
+   "evidence": "each decimal place value is 10 times the value of the unit to its right"
+  },
+  {
+   "activityId": "2.2",
+   "type": "error",
+   "says": "“0.4 + 0.7 = 0.11.”",
+   "why": "11 tenths written as two digits after the point.",
+   "shows": "They added like units: 4 tenths and 7 tenths. Bundling 10 tenths into 1 one is the new step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.2",
+   "type": "build",
+   "says": "“13 thousandths, or 1 hundredth and 3 thousandths.”",
+   "why": "They trade 10 small rectangles for 1 medium square.",
+   "shows": "Bundling, before the word is formal: the same number, fewer pieces.",
+   "from": "im",
+   "evidence": "13 thousandths or 1 hundredth and 3 thousandths, 0.013"
+  },
+  {
+   "activityId": "2.2",
+   "type": "error",
+   "says": "Han’s 0.025 drawn as 2 rectangles and 5 squares.",
+   "why": "They read 0.025 as 0.25, or mix up which piece is which place.",
+   "shows": "They match digits to pieces. Which place each digit is in is the gap.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.3",
+   "type": "error",
+   "says": "“0.38 + 0.69 = 0.917.”",
+   "why": "9 tenths and 17 hundredths, written digit by digit.",
+   "shows": "Their diagram combined like units correctly. Bundling 10 hundredths is the missing step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.3",
+   "type": "almost",
+   "says": "“0.107”: 10 rectangles and 7 squares, written as is.",
+   "why": "They bundled the hundredths, then wrote 10 tenths in one place.",
+   "shows": "One bundle done. The second, 10 tenths into 1 one, is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.3",
+   "type": "build",
+   "says": "“17 hundredths is 1 tenth and 7 hundredths. Then 10 tenths is 1 one.”",
+   "why": "They bundle in both places and say which unit each is.",
+   "shows": "Both bundles, named by place value: what the synthesis asks for.",
+   "from": "im",
+   "evidence": "There is a total of 17 hundredths, and 10 hundredths can be bundled to make 1 tenth."
+  },
+  {
+   "activityId": "2.3",
+   "type": "stretch",
+   "says": "“Drawing works for small numbers. The vertical calculation works for any.”",
+   "why": "They weigh the two methods, not only use them.",
+   "shows": "Choosing a tool: IM’s synthesis focus.",
+   "from": "im",
+   "evidence": "The algorithm works well in all cases, but it is more abstract and requires that all bundling be recorded in the right places."
+  },
+  {
+   "activityId": "2.3",
+   "type": "language",
+   "says": "“You carry the one.”",
+   "why": "The procedure’s name, without the unit.",
+   "shows": "They know where the 1 goes. Saying it is 1 tenth is the next step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.3",
+   "type": "error",
+   "says": "6.03 written over 0.098 with the 3 above the 8.",
+   "why": "Lined up by the last digit, as with whole numbers.",
+   "shows": "They know digits go in columns. Columns of the same unit is the gap.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.4",
+   "type": "error",
+   "says": "Trying to cross out 14 squares from 6 for 1.26 − 0.14.",
+   "why": "They read 0.14 as 14 hundredths, which is true.",
+   "shows": "They know its value. Seeing it as 1 tenth and 4 hundredths is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.4",
+   "type": "build",
+   "says": "“Line up the decimal points, so tenths are under tenths.”",
+   "why": "They connect the points to the units.",
+   "shows": "The idea of 2.4: subtract like units, as in addition.",
+   "from": "im",
+   "evidence": "Aligning the points helps us align digits with the same place value."
+  },
+  {
+   "activityId": "2.4",
+   "type": "language",
+   "says": "“Zero point zero two four minus zero point zero zero three.”",
+   "why": "They read each digit, not its unit.",
+   "shows": "They can read every digit in order. Naming units, 24 thousandths, is next.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "After drawing sums with base-ten pieces in 2.2, pairs see two ways to add 0.26 + 0.07. Then each student draws 0.38 + 0.69, says whether they can find the sum without bundling, calculates it vertically, and checks one against the other.",
+  "question": "What will most students’ 0.38 + 0.69 diagram look like?",
+  "countQuestion": "How many students will bundle twice: hundredths into a tenth, then tenths into a one?",
+  "countUnit": "students will bundle twice.",
+  "tell": "If few do, ten of a unit didn’t read as one of the next. That starts in 2.2 with 0.4 + 0.7: the second moment you’ll rehearse.",
+  "activityIds": [
+   "2.2",
+   "2.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR7: Compare and Connect",
+  "phase": "synthesis",
+  "produceToday": [
+   "bundle",
+   "place value",
+   "base-ten diagram",
+   "vertical calculation",
+   "tenths",
+   "hundredths"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "When the three ways to add 6.03 + 0.098 go up, they point to the bundle in each, then say or write what was bundled. They can work it out first in any language they share with a partner.",
+    "frame": "In the diagram, I bundle ten ___ into one ___.",
+    "does": "They can name a piece and its unit, like “a square, one hundredth.”",
+    "reaching": "Naming what was bundled into what, and where each method shows it.",
+    "stretch": "In the diagram I circle ___, and in the vertical calculation I write ___."
+   },
+   "developing": {
+    "entry": "They tell a partner where the bundle is in two of the three ways, and how each shows it. They can work it out first in any language they share with a partner.",
+    "frame": "In the base-ten diagram, I bundle ___ into ___. In the vertical calculation, I show it by ___.",
+    "does": "They can say in short phrases how they added one place.",
+    "reaching": "Saying the bundle in both methods with the frame, by unit.",
+    "stretch": "The vertical calculation is quicker when ___, but the diagram shows why ___."
+   },
+   "expanding": {
+    "entry": "They compare two of the three ways aloud: how each shows the bundle, and which is clearer. They can work it out first in any language they share with a partner.",
+    "frame": "The base-ten diagram shows the bundle as ___, whereas the vertical calculation ___.",
+    "does": "They can explain their own sum in their own words.",
+    "reaching": "Comparing how two methods show one bundle, using “place value.”",
+    "stretch": "In general, whenever a place has ten or more ___, we bundle them, which means ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "2.4",
+   "note": "Optional, and the cool-down is addition. Cut it first if short; ask its question about lining up decimal points in the lesson synthesis."
+  },
+  {
+   "activityId": "2.2",
+   "note": "If short, do the first question and the three sums only. Keep 0.4 + 0.7: it feeds 2.3."
+  },
+  {
+   "activityId": "2.1",
+   "note": "Keep it to 5 minutes: record the four multiplication equations and move on."
+  },
+  {
+   "activityId": "2.3",
+   "note": "IM gives 15 minutes: 4–5 in pairs on the first question, 7–8 quiet, then the discussion. Keep Three Reads quick and the second sum in question 4 short."
+  }
+ ],
+ "neverCut": [
+  "Drawing 0.38 + 0.69 before calculating it",
+  "Checking the vertical calculation against the diagram",
+  "Saying where both bundles happened: hundredths and tenths",
+  "Quiet time in 2.3 before the discussion"
+ ],
+ "inClass": {
+  "launch": "“Draw it first. Then calculate, and check one against the other.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m6",
+   "m4",
+   "m8"
+  ],
+  "sequence": [
+   "Base-ten blocks: 12 hundredths traded for 1 tenth and 2 hundredths",
+   "The diagram: 10 hundredths circled and bundled",
+   "The vertical calculation: the 1 written above the tenths place"
+  ]
+ },
+ "beforeClass": [
+  "Print and cut the Squares and Rectangles blackline master, one set per student.",
+  "Put out graph paper for lining up digits in 2.3, 2.4 and the cool-down.",
+  "For Compare and Connect: have 6.03 + 0.098 ready as blocks, a diagram and a vertical calculation.",
+  "Know the answers: 1.07, 2.902 and 6.128 in 2.3; 0.03, 0.021 and 1.12 in 2.4."
+ ]
+}

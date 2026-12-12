@@ -1,0 +1,152 @@
+{
+ "code": "6.5.6",
+ "status": "draft",
+ "reviewNotes": [
+  "Matched by Claude on 2026-12-12 for review. Each of Prep's 4B misconceptions (v13 pairs, by index) is linked to the Premo moment and pattern that describe the same student thinking. Prep's 4A strategies (v13 strategies, by index) are linked to the Premo patterns that describe the same approach.",
+  "6.1 pair 1 (thinking the order changes the product) has no moment or pattern; pattern 0 is the correct switched-order expressions, so it is linked to strategy 0 instead.",
+  "6.2: pair 0 = m2 and pattern 2 (counting places as the reason); pair 1 = m3 and pattern 3 (48 ÷ 1,000); pair 2 = m7 and pattern 6 (0.987). Strategy 1 (Noah’s method) = pattern 4; strategy 3 (from 21 · 47 = 987) = pattern 5. Strategy 0 (Elena’s method) has no pattern of its own.",
+  "6.2 More: m8 (which method is right, a teacher move), m4 and m5 (running Stronger and Clearer and its breakdown), m6 and pattern 9 (“You move it 4”, language with no Prep pair), pattern 7 (a preference with no reason) and pattern 8 (both divide by 1,000, a stretch).",
+  "6.3: pair 0 = m10 and pattern 10 (IM’s misconception); pair 1 = m11 and pattern 12. Strategy 0 = pattern 11."
+ ],
+ "activities": {
+  "6.1": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m1",
+     "pattern": 1,
+     "text": {
+      "pair": "Writing \\(0.3 \\boldcdot 0.2\\), multiplyi",
+      "moment": "A student’s list for 0.6 includes \\(0.3 ",
+      "pattern": "\\(0.3 \\boldcdot 0.2\\) on the list."
+     }
+    },
+    {
+     "pair": 1,
+     "moment": null,
+     "pattern": null,
+     "text": {
+      "pair": "Thinking \\(6 \\boldcdot 0.1\\) and \\(0.1 \\"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 0,
+     "text": {
+      "strategy": "Multiply by a tenth: \\(6 \\boldcdot 0.1\\)",
+      "pattern": "\\(6 \\boldcdot 0.1\\) and \\(0.1 \\boldcdot "
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  },
+  "6.2": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m2",
+     "pattern": 2,
+     "text": {
+      "pair": "Saying Elena divides by 1,000 because of",
+      "moment": "At the pause, you ask why Elena divides ",
+      "pattern": "“Elena divides by 1,000 because there ar"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m3",
+     "pattern": 3,
+     "text": {
+      "pair": "Dividing 48 by 1,000 for \\((0.16) \\boldc",
+      "moment": "For \\((0.16) \\boldcdot (0.03)\\), a pair ",
+      "pattern": "“Elena would divide 48 by 1,000” for \\(("
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m7",
+     "pattern": 6,
+     "text": {
+      "pair": "Writing 0.987 for \\((0.021) \\boldcdot (4",
+      "moment": "For \\((0.021) \\boldcdot (4.7)\\), a stude",
+      "pattern": "0.987 for \\((0.021) \\boldcdot (4.7)\\)."
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 1,
+     "pattern": 4,
+     "text": {
+      "strategy": "Noah’s method: write each decimal as a f",
+      "pattern": "Noah: \\(\\frac{16}{100} \\boldcdot \\frac{3"
+     }
+    },
+    {
+     "strategy": 3,
+     "pattern": 5,
+     "text": {
+      "strategy": "From \\(21 \\boldcdot 47 = 987\\): 9.87 (di",
+      "pattern": "“I multiplied 2.1 and 4.7 by 10 each, so"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m8",
+     "m4",
+     "m5",
+     "m6"
+    ],
+    "patterns": [
+     7,
+     8,
+     9
+    ]
+   }
+  },
+  "6.3": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m10",
+     "pattern": 10,
+     "text": {
+      "pair": "Thinking \\((0.1) \\boldcdot (0.1) = 0.1\\)",
+      "moment": "A student writes \\((0.1) \\boldcdot (0.1)",
+      "pattern": "\\((0.1) \\boldcdot (0.1) = 0.1\\)"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m11",
+     "pattern": 12,
+     "text": {
+      "pair": "Labeling each square with the whole side",
+      "moment": "For \\((0.04) \\boldcdot (0.02)\\), a stude",
+      "pattern": "Every square labeled 0.04 across and 0.0"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 11,
+     "text": {
+      "strategy": "Each 0.1 by 0.1 square is \\(\\frac{1}{10}",
+      "pattern": "“Each square is 0.01, and there are 8, s"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  }
+ }
+}
