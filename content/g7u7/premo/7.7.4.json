@@ -11,7 +11,8 @@
   "Math checked by hand. Warm-up (A, B, C, D in order; AB and CD short, BC long): CD + BC = BD true; AB + BD = AD, which is less than CD + AD, false; AC − AB = BC, which is longer than AB, false; BD − CD = BC = AC − AB, true. Card 1: c = 56; a + c = 90, a = 34; a + b + c = 180, b = 180 − 34 − 56 = 90; from d: e = 180 − 124 = 56 = c. Card 2: z = 63; x = z = 63 (vertical); d + x = 180, d = 117; c + d = 180, c = 63; a = 90; b = 180 − 90 − 63 = 27; around the point 117 + 63 + 63 + 90 + 27 = 360. 4.3: B g + h = 180; A g = h; D h + h + (angle across from g) = 90, so 2h + g = 90; E g + h + 48 = 180; C g + h + 35 = 180, with g across from the angle between 35 and h. Extension: 3:00 is 90; 2:20 is 120 − 70 = 50; 40 degrees apart at 5:20 (160 − 120) and 6:40 (240 − 200), and no other whole-minute time. Cool-down: AOC = DOF = 120; 40 + BOC = 120, BOC = 80; COD + 120 = 180, COD = 60; check 40 + 80 + 60 = 180 along AD.",
   "Premo text writes “degrees” in words, not the degree sign, and angle names in plain letters. Equations use plain +, − and =.",
   "IM’s 4.2 support writes “Display the follow sentence frames” (for “following”), and the cool-down response says “with angles DOF” (plural). Kept as IM writes them.",
-  "IM’s cards are pictures. Premo’s cards say in words what each card shows and asks; the TG file’s notes describe them in full."
+  "IM’s cards are pictures. Premo’s cards say in words what each card shows and asks; the TG file’s notes describe them in full.",
+  "Persona review, 2026-12-12: moments put in class order (the demonstration m4, then m3, m5, m6 on the first cards, then m2 on the second cards), so the rehearsal list matches the plan’s card order. The predict tell now points to m2 as the last 4.2 moment rehearsed."
  ],
  "crux": "4.2",
  "cruxWhy": "4.2 is where pairs chain vertical, complementary and supplementary angles to find angle b, explaining each step to a partner. The cool-down asks the same of a circle’s angles. IM runs it as an info gap.",
@@ -42,43 +43,6 @@
     "Sent the student to the piece that is left",
     "Asked them to compare that piece with AB",
     "Didn’t say true or false for them"
-   ]
-  },
-  {
-   "id": "m2",
-   "activityId": "4.2",
-   "kind": "im-misconception",
-   "see": "A pair on the second cards knows z is 63 and x is 63. The problem-card partner says: “x is way down at the bottom. It can’t help with b.”",
-   "means": "They look for angles that touch b. Angles d and x sit at different crossings, but the card says they are supplementary. That links the two halves.",
-   "say": "Do supplementary angles have to be next to each other?",
-   "dont": "Trace the path from z to b for them.",
-   "from": "im",
-   "sayFrom": "premo",
-   "evidence": "For the second set of cards, students may struggle to find the connection between the lower half of the figure and the upper half. Remind them that supplementary angles do not need to be next to one another, but they can be.",
-   "rehearse": true,
-   "criteria": [
-    "Pointed the pair to a fact that links the two halves",
-    "Reminded them that supplementary angles can be apart",
-    "Didn’t trace the path to b for them"
-   ]
-  },
-  {
-   "id": "m3",
-   "activityId": "4.2",
-   "kind": "routine-breakdown",
-   "routine": "MLR4: Information Gap Cards",
-   "see": "A data-card partner turns the first card around and reads all four facts aloud. Their partner writes 90 for b.",
-   "means": "The pair has the answer, but nobody asked for a fact or said how they would use it. That talk is the point of the info gap.",
-   "say": "Cards face down. Share one fact. How would you use it?",
-   "dont": "Let them move on because b is right.",
-   "from": "im",
-   "sayFrom": "premo",
-   "evidence": "Do not show or read your card to your partner.",
-   "rehearse": true,
-   "criteria": [
-    "Had the pair start again with cards hidden",
-    "Had the problem-card partner explain each fact’s use",
-    "Didn’t let a right answer end the talk"
    ]
   },
   {
@@ -115,6 +79,25 @@
     "Showed the talk once before pairs started",
     "Had problem-card partners explain how they use each fact",
     "Checked each pair’s work before the second set"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "4.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR4: Information Gap Cards",
+   "see": "A data-card partner turns the first card around and reads all four facts aloud. Their partner writes 90 for b.",
+   "means": "The pair has the answer, but nobody asked for a fact or said how they would use it. That talk is the point of the info gap.",
+   "say": "Cards face down. Share one fact. How would you use it?",
+   "dont": "Let them move on because b is right.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Do not show or read your card to your partner.",
+   "rehearse": true,
+   "criteria": [
+    "Had the pair start again with cards hidden",
+    "Had the problem-card partner explain each fact’s use",
+    "Didn’t let a right answer end the talk"
    ]
   },
   {
@@ -160,6 +143,24 @@
    "dont": "Tell them they’re right and move on.",
    "from": "premo",
    "sayFrom": "premo"
+  },
+  {
+   "id": "m2",
+   "activityId": "4.2",
+   "kind": "im-misconception",
+   "see": "A pair on the second cards knows z is 63 and x is 63. The problem-card partner says: “x is way down at the bottom. It can’t help with b.”",
+   "means": "They look for angles that touch b. Angles d and x sit at different crossings, but the card says they are supplementary. That links the two halves.",
+   "say": "Do supplementary angles have to be next to each other?",
+   "dont": "Trace the path from z to b for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "For the second set of cards, students may struggle to find the connection between the lower half of the figure and the upper half. Remind them that supplementary angles do not need to be next to one another, but they can be.",
+   "rehearse": true,
+   "criteria": [
+    "Pointed the pair to a fact that links the two halves",
+    "Reminded them that supplementary angles can be apart",
+    "Didn’t trace the path to b for them"
+   ]
   },
   {
    "id": "m7",
@@ -308,7 +309,7 @@
   "question": "What will pairs’ paths to b look like, and which relationship will they name for each step?",
   "countQuestion": "How many pairs will reach b on the second card with a reason for every step?",
   "countUnit": "pairs will reach b on the second card with a reason for every step.",
-  "tell": "If few do, pairs will stall where the card links the lower crossing to the upper one. Ask if supplementary angles must be next to each other: the second moment you’ll rehearse.",
+  "tell": "If few do, pairs will stall where the card links the lower crossing to the upper one. Ask if supplementary angles must be next to each other: the last 4.2 moment you’ll rehearse.",
   "activityIds": [
    "4.2"
   ]
