@@ -1,0 +1,424 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 9.2 (Amusement Park Rides), the lesson’s only required activity. 9.1 is the warm-up and 9.3 is optional. 9.2 is where IM formally introduces “solution to an inequality” and where the endpoint question comes up.",
+  "Testable object: the High Bounce number line, each pair’s inequality and graph for “between 55 and 72 inches tall.” IM asks the teacher to check that inequalities and graphs match students’ reasoning about 55 and 72, and to monitor for one student who included them and one who did not. Question 3 (Han’s cousin, 55 inches) tests it.",
+  "Goal: IM gives three learning goals. The cool-down tests all three; its first part (select the solutions to w < 1) is goal 3, substitution. The plan’s CLO is built on goal 3, which also matches IM’s unit language progression for Lesson 9 (justify reasoning about solutions).",
+  "Crux language routine: IM’s English-learner support for 9.2 is MLR1 Stronger and Clearer, in the synthesis, on the prompt “What does it mean to be a solution to an inequality?” The run-routine (m4) and breakdown (m5) follow it.",
+  "IM gives both readings of “between 55 and 72” as right, as long as the inequality and graph match. The moments never call one reading correct; m9 is the teacher’s urge to settle it.",
+  "IM’s own moments: inequality and graph not matching (m2), which graphs to share (m3), the MLR1 rounds (m4, m5), and the 9.3 card mix-up (m10). Premo’s: Jada must be wrong (m1), the language moment (m6), 59 for Priya (m7), Kiran on the Climb-A-Thon (m8), and the teacher move (m9).",
+  "Math checked: Priya rides the Climb-A-Thon (under 60) but not the Twirl-O-Coaster (58 minimum) or the High Bounce (above 55), so she is under 55: 53. 59 is at least 58; 56 is between 55 and 72. Jada, 56: High Bounce and Climb-A-Thon, not the Twirl-O-Coaster. Kiran, 60: High Bounce and Twirl-O-Coaster; 60 < 60 is false. 65.5, 65 and 74 are between 64 and 75. Cool-down: -5, 0, 0.9 and -1.3 are less than 1; 5 is not; 3, -4, 0 and 2,300 are greater than -5.",
+  "IM text that looks wrong (unchanged): the 9.2 extension answer says all three rides overlap “between 58 and 60, not including 58 and 60,” but IM’s own Twirl-O-Coaster graph has a closed circle at 58, so 58 is included (and 58 is a whole number that works). IM’s synthesis asks how many solutions the High Bounce has but lists 58.1, 58.01, … which fit the Twirl-O-Coaster’s 58 minimum; the idea (infinitely many) holds for either ride. Premo’s content avoids both lines.",
+  "9.3’s blackline master (the inequality and number cards) is not in IM’s web pages or the Teacher Guide pages, so no moment or pattern names a card’s inequality or number."
+ ],
+ "crux": "9.2",
+ "cruxWhy": "9.2 is where IM formally names a solution to an inequality: a value that makes it true. Students test heights against ride rules, and the High Bounce’s “between 55 and 72” forces a choice about the endpoints. IM’s language support for 9.2 is Stronger and Clearer, in the synthesis.",
+ "object": {
+  "name": "the High Bounce number line",
+  "what": "Each pair’s inequality and graph for “between 55 and 72 inches tall”: open or closed circles at 55 and 72. Han’s cousin, 55 inches tall, tests whether the inequality, the graph and the answer agree."
+ },
+ "goal": "Students decide whether a number is a solution to an inequality by putting it in and checking that the statement is true. They graph the solutions and see that there can be infinitely many.",
+ "rigorCheck": "Does every student still graph the High Bounce, and test Han’s cousin’s 55 inches against their own inequality?",
+ "watchFor": {
+  "9.1": "A student says Jada can’t be right: “There’s only one answer.”",
+  "9.2": "An inequality that leaves 55 out, with a filled circle that puts it in.",
+  "9.3": "Each clue giver flips a different number card."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "9.1",
+   "kind": "student-thinking",
+   "see": "A student writes B > A, then says: “Jada is wrong. There’s only one answer for each blank.”",
+   "means": "They found a true statement, which is the hard part. They expect one answer, as with equations; inequalities can have many.",
+   "say": "Jada found three. Can you find a second one?",
+   "dont": "List the other two ways for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked for another true statement, not a reason Jada is right",
+    "Sent the student back to the points on the line",
+    "Didn’t list the other ways for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "9.2",
+   "kind": "im-misconception",
+   "see": "For the High Bounce, a student writes h > 55 and h < 72, then draws filled circles at 55 and 72.",
+   "means": "They read the rule and graphed it, both reasonable. The inequality leaves 55 and 72 out, but the filled circles put them in.",
+   "say": "Is 55 a solution to h > 55? What does your circle say?",
+   "dont": "Fix their circles, or tell them which reading of “between” is right.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "As students work, take note that students’ inequalities and graphs should match their reasoning on the inclusion or exclusion of the endpoints 55 and 72.",
+   "rehearse": true,
+   "criteria": [
+    "Had the student test 55 in their own inequality",
+    "Asked what their circle says about 55",
+    "Didn’t choose a reading of “between” for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "9.2",
+   "kind": "which-work-first",
+   "see": "Pairs split on Han’s cousin. One pair drew open circles at 55 and 72. Another drew closed circles and says Kiran is right.",
+   "means": "Both readings of “between” are fair. The discussion works when each pair’s graph matches its inequality and its answer about the cousin.",
+   "say": "Show us your High Bounce line. Is 55 a solution?",
+   "dont": "Call on one pair and announce the right reading.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Monitor for one student who included 55 and 72 as a solution and one student who did not.",
+   "rehearse": true,
+   "criteria": [
+    "Called both pairs, one with open circles and one with closed",
+    "Asked each pair whether 55 is a solution to their inequality",
+    "Didn’t rule one reading of “between” wrong"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "9.2",
+   "kind": "run-routine",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "Graphs for the High Bounce have been shared. You are about to discuss what a solution to an inequality is.",
+   "means": "Stronger and Clearer gives students rounds with partners, so their writing gets clearer each time. IM uses it here to firm up what a solution to an inequality means.",
+   "say": "Write it down: what does it mean to be a solution?",
+   "runSheet": [
+    {
+     "step": "Each student writes an answer to “What does it mean to be a solution to an inequality?” and an inequality with a solution."
+    },
+    {
+     "step": "Students read their writing to a partner. The partner asks a question and checks the inequality and solution."
+    },
+    {
+     "step": "Students share with a second partner, adding ideas and words each time."
+    },
+    {
+     "step": "Students revise their writing. Two read theirs aloud."
+    }
+   ],
+   "dont": "Skip the rounds and read one good definition to the class.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "ask students to write a response to the prompt “What does it mean to be a solution to an inequality?” and ask them to provide an example of an inequality and a solution to it.",
+   "rehearse": true,
+   "criteria": [
+    "Started from each student’s own written answer and example",
+    "Had partners check the example inequality and its solution",
+    "Left time to revise after the second partner"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "9.2",
+   "kind": "language",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "In the second round, a student reads: “A solution is a height that’s good. Like 56 for the High Bounce. It’s in there.”",
+   "means": "The thinking is right: 56 fits the High Bounce rule. The words for why, put it in and the statement is true, aren’t theirs yet.",
+   "byBand": {
+    "emerging": {
+     "say": "Put 56 in for h. Is it true?",
+     "move": "They point to h in h > 55, write 56 over it, and say or write “true.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write 56 in place of h in each High Bounce inequality and circle true or false."
+    },
+    "developing": {
+     "say": "Is 56 a solution? How do you know?",
+     "move": "With the supports for their level, they tell a partner that 56 is a solution because 56 > 55 and 56 < 72 are true. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They put a dot at 56 on their High Bounce line and point to the shaded part."
+    },
+    "expanding": {
+     "say": "Say what makes 56 a solution, then give one that isn’t.",
+     "move": "They say a solution makes the inequality true, test 56, and test a height that makes it false. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They plot 56 and a height outside the shading, and point to each."
+    }
+   },
+   "dont": "Say “56 makes the inequality true” for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level to put 56 into the inequality",
+    "Matched the way in to the student’s level",
+    "Didn’t say the reason for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "9.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "A student reads: “A solution is the answer.” The partner says, “Yeah, good,” and both sit back.",
+   "means": "Stronger and Clearer works when partners press for details. “The answer” has no inequality, no example and no test, and agreeing gives the writer nothing to add.",
+   "say": "Ask for their example. Is their number a solution? How do they know?",
+   "dont": "Let the round end on “Yeah, good.”",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Partner can ask clarifying questions as well as confirm that their partner has written an inequality and has a correct solution.",
+   "rehearse": true,
+   "criteria": [
+    "Gave the listener a question to ask, not a verdict",
+    "Had the pair check the example inequality and solution",
+    "Didn’t let the round end on agreement"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "9.2",
+   "kind": "student-thinking",
+   "see": "For Priya’s height, a student circles 59 inches: “59 < 60, so she can ride the Climb-A-Thon.”",
+   "means": "They tested the ride Priya can go on, which is half the job. Priya also can’t ride the other two, and 59 meets the Twirl-O-Coaster’s 58 minimum.",
+   "say": "Can Priya ride the Twirl-O-Coaster at 59 inches? Check it.",
+   "dont": "Cross out 59 and point to 53.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m8",
+   "activityId": "9.2",
+   "kind": "student-thinking",
+   "see": "A student writes that Kiran, 60 inches tall, can ride all three rides, the Climb-A-Thon too.",
+   "means": "They read “under 60” as 60 or less. Putting 60 into h < 60 gives 60 < 60, which is false.",
+   "say": "Put 60 in for h in h < 60. Is that true?",
+   "dont": "Tell them under means less than.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m9",
+   "activityId": "9.2",
+   "kind": "teacher-move",
+   "see": "The class splits on Han’s cousin, and you feel the pull to say, “Between means 55 is not included.”",
+   "means": "IM says both readings of “between” belong in the discussion. The math is making the inequality, the graph and the answer agree.",
+   "say": "Both can be right. Does each graph match its inequality?",
+   "dont": "Settle “between” for the class.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "There is ambiguity in the language “between x and y,” so both interpretations should be included in the discussion."
+  },
+  {
+   "id": "m10",
+   "activityId": "9.3",
+   "kind": "im-misconception",
+   "see": "In one group, each clue giver flips their own number card and gives a clue about it.",
+   "means": "They misread the directions. There is one mystery number per round, and every clue is about that number.",
+   "say": "How many mystery numbers are there this round?",
+   "dont": "Take over the group and deal the cards yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some groups may misunderstand the directions, thinking that each person giving clues is supposed to take a different number card from the stack."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "9.1",
+   "type": "build",
+   "says": "C > A, C > B and B > A: “The point on the right is bigger.”",
+   "why": "They read order from the number line, not from the letters.",
+   "shows": "They can compare any two points by position, including negatives.",
+   "from": "im",
+   "evidence": "The first point should be to the right of the second point."
+  },
+  {
+   "activityId": "9.1",
+   "type": "almost",
+   "says": "“Jada is wrong. There’s only one answer.”",
+   "why": "Equations they have solved had one answer, so they expect one here.",
+   "shows": "They found a true statement. Finding more is the next step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.1",
+   "type": "build",
+   "says": "A = -11, B = -5, C = -2, D = 0, E = 5, F = 9.",
+   "why": "They place negatives left of 0 and positives right of it, in order.",
+   "shows": "They can name values that fit positions on a number line.",
+   "from": "im",
+   "evidence": "List a possible value for each letter on the number line based on its location."
+  },
+  {
+   "activityId": "9.2",
+   "type": "build",
+   "says": "High Bounce: h > 55 and h < 72, open circles at 55 and 72.",
+   "why": "They read “between” as not including the ends, and their graph agrees.",
+   "shows": "They can write two inequalities for one rule and graph them to match.",
+   "from": "im",
+   "evidence": "take note that students’ inequalities and graphs should match their reasoning on the inclusion or exclusion of the endpoints 55 and 72."
+  },
+  {
+   "activityId": "9.2",
+   "type": "build",
+   "says": "“Between includes 55. Han’s cousin can ride.” Closed circles at 55 and 72.",
+   "why": "They read “between” as including the ends, and their graph agrees.",
+   "shows": "They decide about endpoints and make the graph say the same thing.",
+   "from": "im",
+   "evidence": "If one interprets the restriction to include the endpoints, then Han’s cousin will be able to go on the High Bounce."
+  },
+  {
+   "activityId": "9.2",
+   "type": "error",
+   "says": "h > 55 and h < 72, with filled circles at 55 and 72.",
+   "why": "They graph the numbers in the rule without asking whether 55 itself is allowed.",
+   "shows": "They can mark the boundaries and shade between them.",
+   "from": "im",
+   "evidence": "Take time to make sure students’ inequalities and number lines match their reasoning."
+  },
+  {
+   "activityId": "9.2",
+   "type": "error",
+   "says": "Priya could be 59: “59 < 60, so she can ride the Climb-A-Thon.”",
+   "why": "They test one condition and stop.",
+   "shows": "They can test a height against an inequality by substituting.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.2",
+   "type": "almost",
+   "says": "“Kiran can ride the Climb-A-Thon. He’s 60, and it’s under 60.”",
+   "why": "They read “under 60” as 60 or less.",
+   "shows": "They check each ride. The boundary itself is the next thing to test.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.2",
+   "type": "build",
+   "says": "Jada can go on the High Bounce because 56 > 55 and 56 < 72 are both true.",
+   "why": "They substitute the height into each inequality and check both.",
+   "shows": "They can justify a solution with true statements, the lesson’s goal.",
+   "from": "im",
+   "evidence": "Jada can go on the High Bounce because"
+  },
+  {
+   "activityId": "9.2",
+   "type": "stretch",
+   "says": "“65.5 works too. Any height between 64 and 75.”",
+   "why": "They see that solutions don’t have to be whole numbers.",
+   "shows": "They are close to infinitely many solutions.",
+   "from": "im",
+   "evidence": "Any heights between 64 and 75 inches, not including 64 and 75, are possible responses."
+  },
+  {
+   "activityId": "9.2",
+   "type": "stretch",
+   "says": "“58.1, 58.01, 58.001… you can keep going. There’s no end.”",
+   "why": "They keep finding heights closer and closer to the boundary.",
+   "shows": "They see why an inequality can have infinitely many solutions.",
+   "from": "im",
+   "evidence": "There are infinitely many solutions because 58.1, 58.01, 58.001, 58.0001, etc. are all allowable heights in inches."
+  },
+  {
+   "activityId": "9.2",
+   "type": "language",
+   "says": "“A solution is a height that’s good. Like 56. It’s in there.”",
+   "why": "The idea is ahead of the words.",
+   "shows": "They know 56 fits the High Bounce rule and can point to it on the graph.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.3",
+   "type": "build",
+   "says": "“Give a clue that rules out the most cards first.”",
+   "why": "They think about which numbers each inequality keeps and which it removes.",
+   "shows": "They see an inequality as a set of solutions, not one number.",
+   "from": "im",
+   "evidence": "what made an inequality more helpful?"
+  },
+  {
+   "activityId": "9.3",
+   "type": "error",
+   "says": "Each clue giver flips a different number card.",
+   "why": "They misread the directions: one mystery number per round.",
+   "shows": "They are ready to give clues; the rules need one more look.",
+   "from": "im",
+   "evidence": "thinking that each person giving clues is supposed to take a different number card from the stack."
+  }
+ ],
+ "predict": {
+  "context": "Pairs write an inequality for each ride and graph it on a number line. The High Bounce rule says “between 55 and 72 inches tall.” Next comes Han’s cousin, who is 55 inches tall.",
+  "question": "What will students’ High Bounce number lines show at 55 and 72?",
+  "countQuestion": "How many students’ High Bounce inequality and circles will say the same thing about 55?",
+  "countUnit": "students’ inequality and circles will match.",
+  "tell": "If few match, the inequality leaves 55 out while the circle puts it in, or the reverse. Have them test 55 in their own inequality: the second moment you’ll rehearse.",
+  "activityIds": [
+   "9.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR1: Stronger and Clearer Each Time",
+  "phase": "synthesis",
+  "produceToday": [
+   "solution",
+   "is a solution to",
+   "true",
+   "false",
+   "infinitely many solutions"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "They write an inequality and a number, put the number in for the letter, and say or write “true” or “false.” They can work it out first in any language they share with a partner.",
+    "frame": "___ is a solution because ___ is true.",
+    "does": "They can compare two numbers and say which is greater.",
+    "reaching": "Saying a number is a solution because putting it in makes a true statement.",
+    "stretch": "___ is a solution to ___ because ___ is true, so ___."
+   },
+   "developing": {
+    "entry": "They read their example to a partner and say why their number is a solution, testing it in the inequality. They can work it out first in any language they share with a partner.",
+    "frame": "___ is a solution to ___ because ___ is true.",
+    "does": "They can test a number in one inequality and say true or false.",
+    "reaching": "Justifying with the true or false statement, for a solution and for a number that isn’t one.",
+    "stretch": "___ is a solution to both ___ and ___, because ___ and ___ are both true."
+   },
+   "expanding": {
+    "entry": "They say what a solution is in general, then test one number that is a solution and one that isn’t. They can work it out first in any language they share with a partner.",
+    "frame": "If ___ is a solution to ___, then ___ is true, which means ___.",
+    "does": "They can explain in their own words why a height fits a ride.",
+    "reaching": "Defining a solution to an inequality and saying why there can be infinitely many.",
+    "stretch": "There are infinitely many solutions to ___, because ___, and ___ is one of them."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "9.3",
+   "note": "IM marks it optional. Cut it first; the 9.2 synthesis covers checking a solution by substituting and on the graph."
+  },
+  {
+   "activityId": "9.1",
+   "note": "Share 2 possibilities for each question, as IM suggests. Skip the extra __+__>__ question."
+  },
+  {
+   "activityId": "9.2",
+   "note": "Never cut the High Bounce graph, Han’s cousin, or the Stronger and Clearer rounds. If short, take one or two of Jada, Kiran and question 6."
+  }
+ ],
+ "neverCut": [
+  "Every pair graphing the High Bounce",
+  "Han’s cousin tested against each pair’s inequality",
+  "Sharing one open-circle graph and one closed",
+  "Writing what a solution to an inequality is"
+ ],
+ "inClass": {
+  "launch": "“Just as a solution to an equation was a value of the variable that made the equation true, a solution to an inequality is a value of the variable that makes the inequality true.”",
+  "launchFrom": "im",
+  "momentIds": [
+   "m2",
+   "m3",
+   "m5"
+  ],
+  "sequence": [
+   "A pair with open circles at 55 and 72: Han is right",
+   "A pair with closed circles at 55 and 72: Kiran is right",
+   "Both pairs test 55 in their own inequality"
+  ]
+ },
+ "beforeClass": [
+  "For 9.1: display the number line with points A to F, D at 0.",
+  "For 9.2: display the ride table. Have the three blank number lines printed, or have students draw them.",
+  "For 9.2’s synthesis: post the prompt “What does it mean to be a solution to an inequality?” and the supports for each level.",
+  "Colored pencils, only for the extension (IM).",
+  "If you teach 9.3: print and cut one set of inequality cards and one set of number cards per group of 4 (IM)."
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "code": "6.7.8",
+ "status": "draft",
+ "reviewNotes": [
+  "Matched by Claude on 2026-12-12 for review. Each of Prep's 4B misconceptions (v13 pairs, by index) is linked to the Premo moment and pattern that describe the same student thinking.",
+  "8.1: pair 0 (“shorter” with no “less than”) = m1 and pattern 0; pair 1 (inches, not feet) has no Premo moment or pattern. Strategy 2 (the child, less than 5 feet 10 inches) = pattern 1.",
+  "8.2: pair 0 (open circle for the magician) = m2 and pattern 2; pair 1 (shaded boat line) = m3 and pattern 3; pair 2 (open circle for the scale) has no Premo moment or pattern. Strategy 3 (the scale) = pattern 4. 'More': pattern 5 (too many to list), a stretch with no Prep strategy.",
+  "8.3: pair 0 (flipped minimum) = m6 and pattern 6; pair 1 (19 > 12, true) = m8 and pattern 7; pair 2 (open circle at 6) = m9 and pattern 9. Strategy 3 (putting 19 in) = pattern 8. 'More': m4 and m5 run Co-Craft Questions; m7 (“It’s too tall”) is the language moment, with pattern 11; pattern 10 (between 6 and 12, both true) has no Prep strategy."
+ ],
+ "activities": {
+  "8.1": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m1",
+     "pattern": 0,
+     "text": {
+      "pair": "Saying “shorter” and stopping, with no “",
+      "moment": "A student says: “The child is shorter th",
+      "pattern": "“The child is shorter than the man.”"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": null,
+     "pattern": null,
+     "text": {
+      "pair": "Answering in inches, or with no unit, wh"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 2,
+     "pattern": 1,
+     "text": {
+      "strategy": "The child (IM): shorter than the man, so",
+      "pattern": "“The child’s height is less than 5 feet "
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  },
+  "8.2": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m2",
+     "pattern": 2,
+     "text": {
+      "pair": "Reading “at least 9” as more than 9: an ",
+      "moment": "A pair matches the magician story with “",
+      "pattern": "Magician: “more than 9”, with an open ci"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m3",
+     "pattern": 3,
+     "text": {
+      "pair": "Shading a solid line for the fishing boa",
+      "moment": "On the boat’s number line, a pair shades",
+      "pattern": "Boat: a solid shaded line from 0 up to 9"
+     }
+    },
+    {
+     "pair": 2,
+     "moment": null,
+     "pattern": null,
+     "text": {
+      "pair": "Reading “up to 9 kilograms” as less than"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 3,
+     "pattern": 4,
+     "text": {
+      "strategy": "Scale, up to 9 kilograms: \\(x < 9\\), and",
+      "pattern": "Scale: a closed circle at 9, shaded left"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": [
+     5
+    ]
+   }
+  },
+  "8.3": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m6",
+     "pattern": 6,
+     "text": {
+      "pair": "Flipping the minimum: “the hoop cannot b",
+      "moment": "For the minimum, a student writes “6 fee",
+      "pattern": "Minimum 6 feet: “the hoop cannot be tall"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m8",
+     "pattern": 7,
+     "text": {
+      "pair": "Checking 19 by writing \\(19 > 12\\) is tr",
+      "moment": "For the 19-foot question, a student writ",
+      "pattern": "“\\(19 > 12\\) is true, so it agrees with "
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m9",
+     "pattern": 9,
+     "text": {
+      "pair": "Writing only \\(h > 6\\), with an open cir",
+      "moment": "A student writes only \\(h > 6\\) and draw",
+      "pattern": "\\(h > 6\\) only, with an open circle at 6"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 3,
+     "pattern": 8,
+     "text": {
+      "strategy": "Putting 19 in (IM): \\(19 < 12\\) is false",
+      "pattern": "“With \\(h = 19\\), \\(h < 12\\) says \\(19 <"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m4",
+     "m5",
+     "m7"
+    ],
+    "patterns": [
+     10,
+     11
+    ]
+   }
+  }
+ }
+}

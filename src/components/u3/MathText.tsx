@@ -110,7 +110,16 @@ const startsRow = (l: string | undefined) => !!l && /^\|/.test(l.trim());
 // counts as a row when a row follows it, or when it has three or more cells.
 const isRow = (l: string, next?: string) =>
   startsRow(l) || (/ \| /.test(l) && !/[.?!:]$/.test(l.trim()) && (startsRow(next) || l.split(' | ').length > 2));
-const cells = (l: string) => l.trim().replace(/^\|\s?/, '').split(/\s*\|\s*/);
+// Absolute-value bars inside maths (Unit 7's \(|-250|\)) are not cell borders: split
+// only on bars outside \( … \).
+const cells = (l: string) => {
+  const spans: string[] = [];
+  const masked = l.trim().replace(/\\\([\s\S]*?\\\)/g, (m) => `\u0000${spans.push(m) - 1}\u0000`);
+  return masked
+    .replace(/^\|\s?/, '')
+    .split(/\s*\|\s*/)
+    .map((c) => c.replace(/\u0000(\d+)\u0000/g, (_, i: string) => spans[Number(i)]));
+};
 
 /**
  * A run of IM lines as IM prints them: paragraphs, and tables where IM's

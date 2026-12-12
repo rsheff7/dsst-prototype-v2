@@ -1,0 +1,449 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 6.3.7, 6.5.12 and 6.7.3.",
+  "Crux is 4.2, not 4.3. 4.2 is where students order the whole set, and where the negative side is new work: IM’s misconception, its synthesis numbers and its one English-learner support (Collect and Display, MLR 2) are all there. The cool-down’s part a is the same task with new numbers. 4.3 is IM’s practice of the comparison language (“Students practice using relational language”), and its frames are MLR 8 in the launch.",
+  "Task purposes: 4.2 is read as mastery, from IM’s lesson narrative (“This lesson solidifies…”); 4.3 as practice using language. So no activity has new mathematics, and the checker allows a mastery crux. A reviewer may prefer “new-concept” for 4.2, since ordering negative fractions and decimals is first done here.",
+  "IM gives three learning goals. The cool-down tests goal 3 (part a, ordering eight numbers) and goal 1 (part b, a sentence comparing -2.7 and 4.5). The crux and the CLO rest on goal 3, which 4.2 teaches. Goal 1 is carried by 4.3’s moments and stamp and by the cool-down look-for. Goal 2 (all negatives are less than all positives) is in the lesson synthesis ideas.",
+  "Testable object: the card line, each pair’s ordered row of cards. The first set is checked before the second set arrives (IM’s launch), so the negative set tests whether the pair can extend the line to the left in the right order.",
+  "The Teacher Guide does not print the cards or say which set each card is in. IM says the first set is positive numbers and the second negative ones; the Premo text never says which set 0 is in.",
+  "IM’s own moments used: checking the first set before the second (m4), the increasing-absolute-value misconception (m6), Collect and Display (m8, m9), “bigger” and “smaller” (m10), fitting between known numbers (m7), the symbols misconception (m2), the warm-up’s chosen pairs (m1). Premo’s: \\(\\frac{19}{24}\\) and \\(\\frac{19}{21}\\) (m3), \\(\\frac83\\) (m5), the Take Turns breakdown (m13), the tick value and opposites in 4.3 (m11, m12).",
+  "Math checked by hand: 9.02 < 9.2; 6.050 = 6.05; 9/40 = 0.225 < 0.4; 19/24 < 19/21; 16/17 > 11/12; 9/8 = 1.125, between 1 and 2; -9/8 between -2 and -1; 8/3 ≈ 2.67, between 2.5 and 3; -23 < -22½ < -22. 4.3: M, N, P, R are 5 and 2 units left and 5 and 8 units right of 0, so P = 2½ gives ticks of ½ and R = 4; N = -0.4 gives ticks of 0.2, R = 1.6; R = 200 gives ticks of 25, M = -125; M = -15 gives ticks of 3, R = 24. Cool-down: -3 < -2.5 < -0.75 < -0.375 < 0.25 < 3.1 < 3.2 < 6.",
+  "IM’s 4.3 synthesis asks about “problem 2”; the Teacher Guide letters the questions a and b, so problem 2 is b, the values of the points. The Premo text says “the second question.”",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "4.2",
+ "cruxWhy": "4.2 is where students order a whole set, then add the negative numbers to it. IM’s misconception, its discussion numbers and its language support, Collect and Display (MLR 2), are all in 4.2. The cool-down’s part a is the same task with new numbers.",
+ "object": {
+  "name": "the card line",
+  "what": "Each pair’s ordered row of cards, least to greatest. You check the first set before the second set arrives; the negative cards test whether the line extends left in the right order."
+ },
+ "goal": "Students order rational numbers, positive and negative, fractions and decimals, from least to greatest. They explain each place by position: less than, to the left of.",
+ "rigorCheck": "Does every pair still build the card line, get the first set checked, and place the negative cards themselves before the class discussion?",
+ "watchFor": {
+  "4.1": "“9.02 is greater than 9.2. It has more digits.”",
+  "4.2": "The negative cards laid out -1, -2, -3 from left to right.",
+  "4.3": "Calling N and P opposites because one is negative and one is positive."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "4.1",
+   "kind": "student-thinking",
+   "see": "A student writes 9.02 > 9.2: “It has more digits.”",
+   "means": "They compared the decimals like whole numbers, 902 and 92. IM chose this pair for that. 9.2 has 2 tenths; 9.02 has none.",
+   "say": "How many tenths does each number have?",
+   "dont": "Tell them to add a zero and compare.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The numbers in each pair have been purposefully chosen based on misunderstandings students typically have when comparing.",
+   "rehearse": true,
+   "criteria": [
+    "Asked about tenths, not digits",
+    "Let them find which has more tenths",
+    "Didn’t give them a trick with zeros"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "4.1",
+   "kind": "im-misconception",
+   "see": "A student has 12 and 19 written, and stares at the blank: “Which one is the greater sign?”",
+   "means": "They know which number is greater. The symbol is what they need back.",
+   "say": "Here’s 3 < 5. Which side faces the greater number?",
+   "dont": "Fill in the symbol for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may not remember the inequality symbols that represent the phrases: greater than, less than, and equal to. Show these students each of the inequality symbols in an example that they can refer back to as they work."
+  },
+  {
+   "id": "m3",
+   "activityId": "4.1",
+   "kind": "student-thinking",
+   "see": "A student writes \\(\\frac{19}{24} > \\frac{19}{21}\\): “24 is more than 21.”",
+   "means": "They compared the denominators like whole numbers. Both have 19 pieces, and a twenty-fourth is the smaller piece.",
+   "say": "Which piece is bigger: a twenty-first or a twenty-fourth?",
+   "dont": "Turn them into decimals for the student.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m4",
+   "activityId": "4.2",
+   "kind": "teacher-move",
+   "see": "A pair says “Done!” with the first set. You hold the second set, and three more hands are up.",
+   "means": "IM says to check the first set before the second. A wrong first line hides the negative-side errors the second set is meant to show.",
+   "say": "Walk me through it. Why does this one go here?",
+   "dont": "Hand over the second set without checking.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "When a group finishes ordering, check their ordering before giving them the second set of cards.",
+   "rehearse": true,
+   "criteria": [
+    "Checked the first line before handing over the second set",
+    "Asked the pair to explain a placement",
+    "Sent waiting pairs to compare with a checked pair"
+   ]
+  },
+  {
+   "id": "m13",
+   "activityId": "4.2",
+   "kind": "routine-breakdown",
+   "routine": "Take Turns",
+   "see": "One partner places every card while the other watches.",
+   "means": "Take Turns means each partner places a card and says why. Without it, half the class doesn’t order anything.",
+   "say": "Your turn. Place the next card and say why it goes there.",
+   "dont": "Let the faster partner finish the set.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "limits the phenomenon where one student takes over and the other does not participate."
+  },
+  {
+   "id": "m5",
+   "activityId": "4.2",
+   "kind": "student-thinking",
+   "see": "A pair puts \\(\\frac83\\) between 2 and 2.5.",
+   "means": "They know \\(\\frac83\\) is 2 and some more. The extra is \\(\\frac23\\), which is more than a half, so it goes between 2.5 and 3.",
+   "say": "How many wholes are in \\(\\frac83\\)? What’s left over?",
+   "dont": "Move the card for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m6",
+   "activityId": "4.2",
+   "kind": "im-misconception",
+   "see": "A pair lays the negative cards left of the positives as -1, -2, -3, -5 … -23, reading left to right.",
+   "means": "They copied the order of the positive line. On the negative side, the number farther from 0 is farther left, so it is less.",
+   "say": "Draw a number line, 5 each side of 0. Where does -5 go?",
+   "dont": "Flip the negative cards for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may place negative numbers in order of increasing absolute value on the left side of 0. Ask these students to draw a number line that goes 5 units right and 5 units left of 0.",
+   "rehearse": true,
+   "criteria": [
+    "Sent them to draw the number line, as IM says",
+    "Asked where a negative number sits, not which is bigger",
+    "Let the pair reorder the cards themselves"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "4.2",
+   "kind": "student-thinking",
+   "see": "A pair puts \\(\\text-\\frac98\\) between \\(\\text-\\frac14\\) and 0: “It’s a fraction, so it’s close to 0.”",
+   "means": "They read every fraction as less than 1. \\(\\frac98\\) is more than 1, so \\(\\text-\\frac98\\) is between -2 and -1.",
+   "say": "Is \\(\\frac98\\) more or less than 1? So where’s its opposite?",
+   "dont": "Tell them which two cards it goes between.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "One strategy to look for is fitting new numbers between known numbers (e.g., \\(\\text-\\frac98\\) is between -1 and -2)."
+  },
+  {
+   "id": "m8",
+   "activityId": "4.2",
+   "kind": "run-routine",
+   "routine": "MLR2: Collect and Display",
+   "see": "Both sets are down. Every pair has a card line from -23 to 100, and a blank number line is on the board.",
+   "means": "Collect and Display writes students’ own words where the class can use them. IM says to highlight “greater than,” “less than,” “to the right of” and “to the left of.”",
+   "say": "How did you decide where \\(\\text-22\\frac12\\) goes?",
+   "runSheet": [
+    {
+     "step": "Students you noticed share how they placed \\(\\text-\\frac98\\), \\(\\frac98\\), \\(\\frac83\\) and \\(\\text-22\\frac12\\)."
+    },
+    {
+     "step": "Ask: “How does placing negative numbers compare to placing positive numbers?” Partners talk first."
+    },
+    {
+     "step": "Write students’ words and phrases on the number line display as they say them."
+    },
+    {
+     "step": "Highlight “greater than,” “less than,” “to the right of” and “to the left of.”"
+    },
+    {
+     "step": "As a class, order -23, \\(\\text-22\\frac12\\) and -22 on the display. Leave it up."
+    }
+   ],
+   "dont": "Write a neat rule of your own instead of their words.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "During the class discussion record words and phrases that students use to explain how to order negative numbers.",
+   "rehearse": true,
+   "criteria": [
+    "Called on the students noticed while pairs worked",
+    "Wrote students’ own words on the number line display",
+    "Highlighted the four position phrases"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "4.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "A student says “\\(\\text-22\\frac12\\) is more negative, so it goes first,” and the display stays blank.",
+   "means": "Unwritten, the class’s words for the negative side are gone before 4.3. Collect and Display keeps them up to reuse.",
+   "say": "Say that again. I’m writing your words on the line.",
+   "dont": "Sum it up yourself as “less than.”",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The teacher listens for, and scribes, the student output",
+   "rehearse": true,
+   "criteria": [
+    "Wrote the student’s words as they said them",
+    "Added “to the left of” or “less than” beside their words",
+    "Didn’t replace their words with a summary"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "4.2",
+   "kind": "language",
+   "routine": "MLR2: Collect and Display",
+   "see": "A student puts \\(\\text-22\\frac12\\) left of -22 and says: “It’s smaller, so it goes this way.”",
+   "means": "The placement is right. “Smaller” could mean closer to 0, so the words “less than” and “to the left of” are the step.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me which is less. Which way is it?",
+     "move": "They point to the card that is to the left, then say or write it with the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "Draw an arrow pointing left under the cards, labeled “less,” and have them tap the card it points toward."
+    },
+    "developing": {
+     "say": "Which is less? To the left of what? Finish the frame.",
+     "move": "With “___ is less than ___ because it is to the left of ___ on the number line,” they tell a partner, then say it for the display. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "Smaller, or less? Say why, using the number line.",
+     "move": "They explain in their own words why the card is less, even though 22½ is more than 22. They hear a partner’s version and make theirs clearer once. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Pay attention to proper use and understanding of “less” or “greater,” and improper use of “bigger” or “smaller.”",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: which is less, and why",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "4.3",
+   "kind": "student-thinking",
+   "see": "For “\\(P\\) is \\(2\\frac12\\),” a student writes \\(R\\) is \\(5\\frac12\\): “Three more ticks.”",
+   "means": "They counted each tick as 1. From 0 to \\(P\\) is 5 ticks for \\(2\\frac12\\), so each tick is a half.",
+   "say": "How many ticks from 0 to P? So what is one tick?",
+   "dont": "Tell them each tick is a half.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m12",
+   "activityId": "4.3",
+   "kind": "student-thinking",
+   "see": "A student writes: “N and P are opposites. One is negative and one is positive.”",
+   "means": "They have half the idea: opposite sides of 0. Opposites are also the same distance from 0. N is 2 ticks away; P is 5.",
+   "say": "Count the ticks from 0 to N, then from 0 to P.",
+   "dont": "Point to M for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "4.1",
+   "type": "error",
+   "says": "“9.02 > 9.2. It has more digits.”",
+   "why": "They compared the digits as whole numbers, 902 and 92.",
+   "shows": "They compare whole numbers well. Place value after the point is the step.",
+   "from": "im",
+   "evidence": "The numbers in each pair have been purposefully chosen based on misunderstandings students typically have when comparing."
+  },
+  {
+   "activityId": "4.1",
+   "type": "error",
+   "says": "“\\(\\frac{19}{24} > \\frac{19}{21}\\), because 24 is more than 21.”",
+   "why": "They compared denominators like whole numbers.",
+   "shows": "They see the numerators match. Piece size is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.1",
+   "type": "build",
+   "says": "“\\(\\frac{16}{17}\\) is greater: both are one piece from a whole, and \\(\\frac{1}{17}\\) is less than \\(\\frac{1}{12}\\).”",
+   "why": "They compared how far each is from 1.",
+   "shows": "They reason about size, not digits. Fitting between known numbers in 4.2 grows from this.",
+   "from": "im",
+   "evidence": "\\(\\frac{16}{17} > \\frac{11}{12}\\) because both fractions are 1 unit from a whole and \\(\\frac{1}{17}\\) is less than \\(\\frac{1}{12}\\)."
+  },
+  {
+   "activityId": "4.2",
+   "type": "error",
+   "says": "Negative cards laid out -1, -2, -3 … -23 from left to right.",
+   "why": "They copied the order of the positive line.",
+   "shows": "They ordered the numbers without signs correctly. Direction on the negative side is the step.",
+   "from": "im",
+   "evidence": "Some students may place negative numbers in order of increasing absolute value on the left side of 0."
+  },
+  {
+   "activityId": "4.2",
+   "type": "error",
+   "says": "-22 placed left of \\(\\text-22\\frac12\\): “\\(22\\frac12\\) is more than 22.”",
+   "why": "They compared the numbers without their signs.",
+   "shows": "They know \\(22\\frac12\\) is more than 22. Which way that goes for negatives is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.2",
+   "type": "almost",
+   "says": "\\(\\frac83\\) placed between 2 and 2.5.",
+   "why": "They found the whole number part of \\(\\frac83\\) but not the size of the rest.",
+   "shows": "The right interval, 2 to 3. Comparing \\(\\frac23\\) with a half is the last step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.2",
+   "type": "build",
+   "says": "“\\(\\text-\\frac98\\) is between -2 and -1.”",
+   "why": "They fit a new card between cards already placed.",
+   "shows": "The strategy IM looks for: reasoning from known numbers.",
+   "from": "im",
+   "evidence": "One strategy to look for is fitting new numbers between known numbers (e.g., \\(\\text-\\frac98\\) is between -1 and -2)."
+  },
+  {
+   "activityId": "4.2",
+   "type": "stretch",
+   "says": "“\\(22\\frac12\\) is to the right of 22, so its opposite, \\(\\text-22\\frac12\\), is to the left of -22.”",
+   "why": "They used opposites: same distance from 0, other side.",
+   "shows": "A way to order any negative from its positive opposite.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.2",
+   "type": "language",
+   "says": "“\\(\\text-22\\frac12\\) is smaller.”",
+   "why": "“Smaller” is the word they have for size.",
+   "shows": "The order is right. “Less than” and “to the left of” are the words to add.",
+   "from": "im",
+   "evidence": "Pay attention to proper use and understanding of “less” or “greater,” and improper use of “bigger” or “smaller.”"
+  },
+  {
+   "activityId": "4.3",
+   "type": "build",
+   "says": "“M and P are opposites.”",
+   "why": "They saw M and P are each 5 ticks from 0, on opposite sides.",
+   "shows": "Opposites as the same distance from 0.",
+   "from": "im",
+   "evidence": "\\(M\\) and \\(P\\) are opposites."
+  },
+  {
+   "activityId": "4.3",
+   "type": "error",
+   "says": "“N and P are opposites.”",
+   "why": "They checked the sides of 0, not the distance.",
+   "shows": "They know opposites are on opposite sides. Equal distance is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.3",
+   "type": "almost",
+   "says": "\\(R\\) is \\(5\\frac12\\) when \\(P\\) is \\(2\\frac12\\).",
+   "why": "They counted each tick as 1 past P.",
+   "shows": "They counted the ticks right. The value of one tick is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.3",
+   "type": "stretch",
+   "says": "“The new fraction’s top is the two neighbors’ tops added.”",
+   "why": "They looked for a pattern across the lists in the extension.",
+   "shows": "A general rule, built from ordering fractions.",
+   "from": "im",
+   "evidence": "The numerator of a new fraction is always the sum of the two numerators of its neighbors."
+  }
+ ],
+ "predict": {
+  "context": "Pairs order a first set of cards: positive numbers from \\(\\frac14\\) to 100, some as fractions and decimals. You check it. Then they add a second set: negative numbers from -23 to \\(\\text-\\frac14\\).",
+  "question": "How will most pairs place the negative cards?",
+  "countQuestion": "How many pairs will lay the negatives out -1, -2, -3 from left to right?",
+  "countUnit": "pairs will lay the negatives out -1, -2, -3 from left to right.",
+  "tell": "If many do, they copied the positive line’s order. That is why they draw a number line, 5 each side of 0: the third moment you’ll rehearse.",
+  "activityIds": [
+   "4.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR2: Collect and Display",
+  "phase": "synthesis",
+  "produceToday": [
+   "less than",
+   "greater than",
+   "to the left of",
+   "to the right of",
+   "between"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "As the class orders -23, -22½ and -22 on the display, they point to the card on the left and say it. They can work it out first in any language they share with a partner.",
+    "frame": "___ is less than ___ because it is to the left of ___.",
+    "does": "They can point to two cards and say which is on the left.",
+    "reaching": "Saying which card is less and naming its position: to the left of the other.",
+    "stretch": "___ is greater than ___ because it is to the right of ___."
+   },
+   "developing": {
+    "entry": "They tell a partner how they placed one negative card, using position, then add their words to the display. They can work it out first in any language they share with a partner.",
+    "frame": "___ is less than ___ because it is to the left of ___ on the number line.",
+    "does": "They can tell a partner, in short phrases, where a card goes.",
+    "reaching": "Giving the reason from position with the frame, on the negative side too.",
+    "stretch": "On the negative side, the number farther from zero is to the left, so ___ is less than ___."
+   },
+   "expanding": {
+    "entry": "They compare placing negative cards with placing positive ones aloud: what is the same, and what changes? They can work it out first in any language they share with a partner.",
+    "frame": "___ is less than ___ because it is farther to the left, even though ___.",
+    "does": "They can explain in their own words why one card goes before another.",
+    "reaching": "Explaining why a negative number farther from zero is less, using position words.",
+    "stretch": "In general, ordering negative numbers is like ordering positive numbers, except that ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "4.1",
+   "note": "Keep it short: one strategy per pair when the class agrees. Spend the time on the decimal and fraction pairs, as IM says."
+  },
+  {
+   "activityId": "4.2",
+   "note": "If time is short, start pairs with fewer cards, as IM’s access note suggests. Never cut checking the first set, the negative set, or ordering -23, -22½ and -22 together."
+  },
+  {
+   "activityId": "4.3",
+   "note": "If time is short, do two of the four values in the second question together. Keep the sentences in the first question: the cool-down’s part b asks for one."
+  }
+ ],
+ "neverCut": [
+  "Checking each pair’s first set before the second",
+  "Pairs placing the negative cards themselves",
+  "Ordering -23, -22½ and -22 together on the display",
+  "The display, up for 4.3 and the cool-down"
+ ],
+ "inClass": {
+  "launch": "“Take turns. Place a card and say why it goes there.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m6",
+   "m8",
+   "m10"
+  ],
+  "sequence": [
+   "A pair who placed \\(\\text-\\frac98\\) between -2 and -1",
+   "A pair who placed \\(\\frac98\\) and \\(\\frac83\\) by fitting them between whole numbers",
+   "A pair who reasoned about \\(\\text-22\\frac12\\) and -22 from the positive side"
+  ]
+ },
+ "beforeClass": [
+  "Copy and cut the card sets, one per pair, each set on its own color if you can (IM). Keep the negative cards apart.",
+  "For Collect and Display: a blank number line on the board with room for students’ words.",
+  "Know the answers. Warm-up: <, >, >, <, =, >, <, >. Cards: -23, \\(\\text-22\\frac12\\), -22 … \\(\\text-\\frac98\\), -1, \\(\\text-\\frac14\\), 0, \\(\\frac14\\), 1, \\(\\frac98\\) … 99, 100. In 4.3: M and P are opposites; R is 4, 1.6, 200, 24."
+ ]
+}

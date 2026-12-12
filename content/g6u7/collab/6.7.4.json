@@ -1,0 +1,179 @@
+{
+ "code": "6.7.4",
+ "status": "draft",
+ "reviewNotes": [
+  "Matched by Claude on 2026-12-12 for review. Each of Prep's 4B misconceptions (v13 pairs, by index) is linked to the Premo moment and pattern that describe the same student thinking.",
+  "4.1: pair 0 (forgetting the symbols) = m2, no pattern; pair 1 (9.02 > 9.2) = m1 and pattern 0; pair 2 (19/24 > 19/21) = m3 and pattern 1. Strategy 3 (distance from a whole) = pattern 2.",
+  "4.2: pair 0 (negatives laid out -1, -2, -3) = m6 and pattern 3; pair 1 (-22 left of -22½) = pattern 4, no moment; pair 2 (-9/8 near 0) = m7, no pattern; pair 3 (8/3 between 2 and 2.5) = m5 and pattern 5. Strategy 1 (fit between) = pattern 6; strategy 3 (use opposites) = pattern 7. 'more': m4 (checking the first set), m13 (Take Turns), m8 and m9 (running Collect and Display), m10 and pattern 8 (language).",
+  "4.3: pair 0 (N and P as opposites) = m12 and pattern 10; pair 1 (R as 5½) = m11 and pattern 11; pair 2 (farther from 0 read as greater) has no Premo moment or pattern. Strategy 1 (opposites by distance) = pattern 9. 'more': pattern 12 (the extension's neighbor rule)."
+ ],
+ "activities": {
+  "4.1": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m2",
+     "pattern": null,
+     "text": {
+      "pair": "Forgetting which symbol means greater th",
+      "moment": "A student has 12 and 19 written, and sta"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m1",
+     "pattern": 0,
+     "text": {
+      "pair": "9.02 > 9.2: more digits read as greater.",
+      "moment": "A student writes 9.02 > 9.2: “It has mor",
+      "pattern": "“9.02 > 9.2. It has more digits.”"
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m3",
+     "pattern": 1,
+     "text": {
+      "pair": "\\(\\frac{19}{24} > \\frac{19}{21}\\): the g",
+      "moment": "A student writes \\(\\frac{19}{24} > \\frac",
+      "pattern": "“\\(\\frac{19}{24} > \\frac{19}{21}\\), beca"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 3,
+     "pattern": 2,
+     "text": {
+      "strategy": "Distance from a whole: \\(\\frac{16}{17}\\)",
+      "pattern": "“\\(\\frac{16}{17}\\) is greater: both are "
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  },
+  "4.2": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m6",
+     "pattern": 3,
+     "text": {
+      "pair": "Negatives laid out -1, -2, -3 … -23 from",
+      "moment": "A pair lays the negative cards left of t",
+      "pattern": "Negative cards laid out -1, -2, -3 … -23"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": null,
+     "pattern": 4,
+     "text": {
+      "pair": "-22 placed to the left of \\(\\text-22\\fra",
+      "pattern": "-22 placed left of \\(\\text-22\\frac12\\): "
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m7",
+     "pattern": null,
+     "text": {
+      "pair": "\\(\\text-\\frac98\\) placed between \\(\\text",
+      "moment": "A pair puts \\(\\text-\\frac98\\) between \\("
+     }
+    },
+    {
+     "pair": 3,
+     "moment": "m5",
+     "pattern": 5,
+     "text": {
+      "pair": "\\(\\frac83\\) placed between 2 and 2.5.",
+      "moment": "A pair puts \\(\\frac83\\) between 2 and 2.",
+      "pattern": "\\(\\frac83\\) placed between 2 and 2.5."
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 1,
+     "pattern": 6,
+     "text": {
+      "strategy": "Fit new cards between known ones: \\(\\tex",
+      "pattern": "“\\(\\text-\\frac98\\) is between -2 and -1."
+     }
+    },
+    {
+     "strategy": 3,
+     "pattern": 7,
+     "text": {
+      "strategy": "Use opposites: \\(22\\frac12\\) is to the r",
+      "pattern": "“\\(22\\frac12\\) is to the right of 22, so"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m4",
+     "m13",
+     "m8",
+     "m9",
+     "m10"
+    ],
+    "patterns": [
+     8
+    ]
+   }
+  },
+  "4.3": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m12",
+     "pattern": 10,
+     "text": {
+      "pair": "N and P called opposites: one negative, ",
+      "moment": "A student writes: “N and P are opposites",
+      "pattern": "“N and P are opposites.”"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m11",
+     "pattern": 11,
+     "text": {
+      "pair": "R given as \\(5\\frac12\\) when P is \\(2\\fr",
+      "moment": "For “\\(P\\) is \\(2\\frac12\\),” a student w",
+      "pattern": "\\(R\\) is \\(5\\frac12\\) when \\(P\\) is \\(2\\"
+     }
+    },
+    {
+     "pair": 2,
+     "moment": null,
+     "pattern": null,
+     "text": {
+      "pair": "M called greater than N because it is fa"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 1,
+     "pattern": 9,
+     "text": {
+      "strategy": "Opposites by distance: M and P are each ",
+      "pattern": "“M and P are opposites.”"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": [
+     12
+    ]
+   }
+  }
+ }
+}

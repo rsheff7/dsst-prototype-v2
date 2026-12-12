@@ -1,0 +1,432 @@
+{
+ "code": "6.7.7",
+ "title": "Comparing Numbers and Distance from Zero",
+ "section": "Negative Numbers and Absolute Value",
+ "goals": [
+  {
+   "text": "Critique comparisons (expressed using words or symbols) of rational numbers and their absolute values.",
+   "modes": []
+  },
+  {
+   "text": "Generate values that meet given conditions for their relative position and absolute value, and justify the comparisons (using words and symbols).",
+   "modes": []
+  },
+  {
+   "text": "Recognize that the value of $\\text-a$ can be positive or negative, depending on the value of $a$.",
+   "modes": []
+  }
+ ],
+ "targets": [
+  "I can explain what absolute value means in situations involving elevation.",
+  "I can use absolute values to describe elevations.",
+  "I can use inequalities to compare rational numbers and the absolute values of rational numbers."
+ ],
+ "narrative": [
+  "In this lesson, students use precise language to distinguish between order and absolute value of rational numbers (MP6). It is a common mistake for students to mix up “greater” or “less” with absolute value. A confused student might say that -18 is greater than 4 because they see 18 as being the “bigger” number. What this student means to express is \\(|\\text-18| > 4\\). The absolute value of -18 is greater than 4 because -18 is more than 4 units away from 0. In the “Submarine” activity, students visualize possible elevations of characters with sticky notes on a vertical number line. The freedom to move a sticky note within a specified range anticipates the concept of a solution to an inequality in the next section."
+ ],
+ "materials": [
+  "Pre-printed slips, cut from copies of the blackline master",
+  "Sticky notes"
+ ],
+ "preparation": [
+  "For every 4 students, create a set of 5 sticky notes that read Clare, Andre, Han, Lin, and Priya. These are for the launch of the “Submarine” activity."
+ ],
+ "standards": {
+  "buildingOn": [],
+  "addressing": [
+   "6.NS.C.6",
+   "6.NS.C.6.a",
+   "6.NS.C.7",
+   "6.NS.C.7.d"
+  ],
+  "buildingTowards": []
+ },
+ "activities": [
+  {
+   "id": "7.1",
+   "slot": "warm-up",
+   "title": "Opposites",
+   "minutes": 10,
+   "purpose": null,
+   "purposeEvidence": null,
+   "routines": [
+    "Anticipate, Monitor, Select, Sequence, Connect",
+    "Think Pair Share"
+   ],
+   "fivePractices": true,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.NS.C.6.a"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "The purpose of this warm-up is to use opposites to get students to think about distance from 0. Problem 3 also reminds students that the opposite of a negative number is positive.",
+    "Notice students who choose 0 or a negative number for \\(a\\) and how they reason about \\(\\text-a\\)."
+   ],
+   "launch": [
+    "Arrange students in groups of 2. Give students 5 minutes of quiet think time, then 2 minutes of partner discussion. Follow with whole-class discussion."
+   ],
+   "task": [
+    "\\(a\\) is a rational number. Choose a value for \\(a\\) and plot it on the number line.",
+    "[image: Blank number line, 21 evenly spaced tick marks, middle tick mark labeled zero.] [image: Expand image]",
+    "Based on where you plotted \\(a\\), plot \\(\\text- a\\) on the same number line.",
+    "What is the value of \\(\\text- a\\) that you plotted?",
+    "Noah said, “If \\(a\\) is a rational number, \\(\\text- a\\) will always be a negative number.” Do you agree with Noah? Explain your reasoning."
+   ],
+   "response": [
+    "a. Responses vary.",
+    "b. i. The point \\(\\text-a\\) will be plotted the same distance from 0 as \\(a\\), but on the opposite side of 0.",
+    "ii. Responses vary. The value of \\(\\text-a\\) has the opposite sign as the value for \\(a\\).",
+    "c. Noah is incorrect. Sample response: If \\(a\\) itself is negative, then \\(\\text-a\\) will be its opposite, which will be positive. If \\(a\\) is 0, then \\(\\text-a\\) is also 0 and neither is positive or negative."
+   ],
+   "misconceptions": [
+    "For problem 3, students might assume that \\(\\text-a\\) is always a negative number. Ask these students to start with a negative number and find its opposite. For example, starting with \\(a = \\text-3\\), we can find its opposite, \\(\\text-(\\text-3)\\), to be equal to 3."
+   ],
+   "synthesis": [
+    "The main idea of discussion is that opposites have the same distance to 0 (i.e., same absolute value) and that the opposite of a negative number is positive. Ask students to discuss their reasoning with a partner. In a whole-class discussion, ask a student who chose \\(a\\) to be positive to share their reasoning about how to plot \\(\\text-a\\) and whether they agreed with Noah in problem 3. Then, select previously identified students who chose \\(a\\) to be negative to share their thinking. If not mentioned by students, emphasize both symbolic and geometric statements of the fact that the opposite of a negative number is positive. For example, if \\(a=\\text-3\\), write \\(\\text-(\\text-3) = 3\\) and show that 3 is the opposite of -3 on the number line because they are the same distance to 0. If time allows, select a student who chose \\(a\\) to be 0 and compare to cases where \\(a\\) is negative or positive. The number 0 is its own opposite because no other number is 0 units away from 0. Sequencing the discussion to look at positive, negative, and 0 values of \\(a\\) helps students to visualize and generalize the concept of opposites for rational numbers."
+   ],
+   "extension": null,
+   "ell": [],
+   "access": []
+  },
+  {
+   "id": "7.2",
+   "slot": "activity",
+   "title": "Submarine",
+   "minutes": 15,
+   "purpose": "new-concept",
+   "purposeEvidence": "Students distinguish between absolute value and order in the context of elevation.",
+   "routines": [
+    "MLR8: Discussion Supports"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.NS.C.7"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "Students distinguish between absolute value and order in the context of elevation. Students express their ideas carefully using symbols, verbally, and using a vertical number line. Placing possible elevations on the number line serves as a transition to thinking about solutions to inequalities. Look for students who choose positive and negative elevations for Han and Lin to compare in the discussion."
+   ],
+   "launch": [
+    "Arrange students in groups of 4. Distribute one set of sticky notes to each group, where each note contains one name: Clare, Andre, Han, Lin, and Priya. Display the image for all to see throughout the activity.",
+    "[image: Vertical number line.] [image: Expand image]",
+    "Ask students to read the instructions for the task and the description of each person's elevation. Give them a few minutes to use their sticky notes, as a group, to decide where each person (except Priya) could be located.",
+    "Place Clare’s sticky note on the number line according to the completed first row of the table. Explain the completed first row of the table to students as it pertains to Clare’s description. Use precise language when explaining the symbols in the table:",
+    "One possible elevation for Clare is 150 feet because 150 is greater than -100, and it is also farther from sea level.",
+    "150 is greater than -100.",
+    "The absolute value of 150 is greater than the absolute value of -100.",
+    "Ask groups to complete the rest of the table for the other people (except Priya), and then answer the question about Priya. Note that it is possible to come up with different, correct responses that fit the descriptions. Give students 10 minutes to work followed by whole-class discussion."
+   ],
+   "task": [
+    "A submarine is at an elevation of -100 feet (100 feet below sea level). Let’s compare the elevations of these four people to that of the submarine:",
+    "Clare’s elevation is greater than the elevation of the submarine. Clare is farther from sea level than the submarine.",
+    "Andre’s elevation is less than the elevation of the submarine. Andre is farther away from sea level than the submarine.",
+    "Han’s elevation is greater than the elevation of the submarine. Han is closer to sea level than is the submarine.",
+    "Lin’s elevation is the same distance away from sea level as the submarine’s.",
+    "Complete the table as follows.",
+    "Write a possible elevation for each person.",
+    "Use \\(<\\), \\(>\\), or \\(=\\) to compare the elevation of that person to that of the submarine.",
+    "Use absolute value to tell how far away the person is from sea level (elevation 0).",
+    "As an example, the first row has been filled with a possible elevation for Clare.",
+    "| | possible elevation | compare to submarine | distance from sea level",
+    "| Clare | 150 feet | \\(150 > \\text-100\\) | \\(|150|\\) or 150 feet",
+    "| Andre | | |",
+    "| Han | | |",
+    "| Lin | | |",
+    "Priya says her elevation is less than the submarine’s and she is closer to sea level. Is this possible? Explain your reasoning."
+   ],
+   "response": [
+    "a. Responses vary. Andre could have any elevation less than -100 feet. Han could have any elevation between -100 and 100 feet. Lin could be at either -100 feet or 100 feet. Sample response:",
+    "| | possible elevation | compare to submarine | distance from sea level",
+    "| Clare | 150 feet | \\(150 > \\text-100\\) | \\(|150|\\) or 150 feet",
+    "| Andre | -250 feet | \\(\\text-250 < \\text-100\\) | \\(|\\text-250|\\) or 250 feet",
+    "| Han | 20 | \\(20 > \\text-100\\) | \\(|20|\\) or 20 feet",
+    "| Lin | 100 | \\(100 > \\text-100\\) | \\(|100|\\) or 100 feet",
+    "Sample explanations:",
+    "Andre could have an elevation of -250 feet because \\(\\text-250 < \\text-100\\) and \\(|\\text-250| > |\\text-100|\\). We can write \\(|\\text-250| = 250\\) because Andre is 250 feet away from sea level.",
+    "Han could have an elevation of 20 feet because \\(20 > \\text-100\\) and \\(|20| < |\\text-100|\\). We can write \\(|20| = 20\\) because Han is 20 feet away from sea level.",
+    "Lin could have an elevation of 100 feet because \\(|100| = |\\text-100|\\). We can write \\(|100| = 100\\) because Lin is 100 feet away from sea level.",
+    "b. It is not possible. Sample response: Priya’s description is impossible because any elevation that is less than the elevation of the submarine (below the submarine) must also be farther away from sea level."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "The purpose of the discussion is to let students practice using proper vocabulary to express ideas that distinguish order from absolute value with positive and negative numbers. Select previously identified students to share different elevations for Han and for Lin that show both positive and negative possibilities. Encourage students to explain why the elevation they chose satisfies the description in the problem. As students speak, record their statements using \\(<,>,=\\) and \\(|\\boldcdot |\\). Allow students to rearrange sticky notes on the vertical number line display. If time allows, use the sticky notes to show the range of possible solutions for each character; this will help to further prepare students for the concept of graphing solutions of an inequality on the number line."
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR8: Discussion Supports",
+     "phase": "synthesis",
+     "domains": [
+      "speaking"
+     ],
+     "principles": [
+      "cultivate-conversation"
+     ],
+     "text": "Speaking: MLR8 Discussion Supports. To support students’ use of vocabulary related to absolute value and positive and negative numbers, provide sentence frames related to each column heading. Some examples include: “_____ could have an elevation of _____ because _____,” “Comparing _____’s elevation to the submarine’s, I notice _____,” or “_____’s distance from sea level is _____ because _______.”",
+     "principleLine": "Design Principle(s): Cultivate conversation"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Access for Perception",
+     "text": "Representation: Access for Perception. Activate or supply background knowledge. Give students 1–2 minutes to review the first row of the table that shows a possible elevation for Clare. Invite 1–2 students to think aloud and share connections they make between the display with the sticky notes, and the values in the table. Record their thinking on a display of the table and keep the work visible as students work.",
+     "supports": [
+      "Organization",
+      "Attention"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7.3",
+   "slot": "optional",
+   "title": "Info Gap: Points on the Number Line",
+   "minutes": 15,
+   "purpose": "practice-language",
+   "purposeEvidence": "The info gap structure requires students to make sense of problems by determining what information is necessary, and then to ask for information they need to solve it.",
+   "routines": [
+    "MLR4: Information Gap Cards"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.NS.C.6",
+     "6.NS.C.7"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this info gap activity, students use comparisons of order and absolute value of rational numbers to determine the location of unknown points on the number line. In doing so students reinforce their understanding that a number and its absolute value are different properties. Students will also begin to understand that the distance between two numbers, while being positive, could be in either direction between the numbers. This concept is expanded on further when students study arithmetic with rational numbers in grade 7.",
+    "The info gap structure requires students to make sense of problems by determining what information is necessary, and then to ask for information they need to solve it. This may take several rounds of discussion if their first requests do not yield the information they need (MP1). It also allows them to refine the language they use and ask increasingly more precise questions until they get the information they need (MP6).",
+    "Here is the text of the cards for reference and planning:",
+    "[image: Two problem cards. Two data cards. ] [image: Expand image]"
+   ],
+   "launch": [
+    "Arrange students in groups of 2. In each group, distribute the first problem card to one student and a data card to the other student. After debriefing on the first problem, distribute the cards for the second problem, in which students switch roles."
+   ],
+   "task": [
+    "Your teacher will give you either a problem card or a data card. Do not show or read your card to your partner.",
+    "If your teacher gives you the problem card:",
+    "Silently read your card and think about what information you need to be able to answer the question.",
+    "Ask your partner for the specific information that you need.",
+    "Explain how you are using the information to solve the problem.",
+    "Continue to ask questions until you have enough information to solve the problem.",
+    "Share the problem card and solve the problem independently.",
+    "Read the data card and discuss your reasoning.",
+    "If your teacher gives you the data card:",
+    "Silently read your card.",
+    "Ask your partner “What specific information do you need?” and wait for them to ask for information.",
+    "If your partner asks for information that is not on the card, do not do the calculations for them. Tell them you don’t have that information.",
+    "Before sharing the information, ask “Why do you need that information?” Listen to your partner’s reasoning and ask clarifying questions.",
+    "Read the problem card and solve the problem independently.",
+    "Share the data card and discuss your reasoning."
+   ],
+   "response": [
+    "a. Point \\(A\\) is at \\(\\text-\\frac{1}{2}\\).",
+    "b. Point \\(Z\\) is at 3."
+   ],
+   "misconceptions": [
+    "Students may struggle to make sense of the abstract information they are given if they don't choose to draw a number line. Rather than specifically instructing them to use this strategy, consider asking them a question like “How could you keep track of the information you've learned about the points so far?”"
+   ],
+   "synthesis": [
+    "Select students with different strategies to share their approaches. Invite them to share which of the clues they thought were more helpful and which were least helpful. Ask students to explain how drawing a number line helped them and how they decided on the appropriate order for the unknown numbers."
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR4: Information Gap",
+     "phase": "launch",
+     "domains": [
+      "conversing"
+     ],
+     "principles": [
+      "cultivate-conversation"
+     ],
+     "text": "Conversing: This activity uses MLR4 Information Gap to give students a purpose for discussing information necessary to determine the location of unknown points on the number line. Display questions or question starters for students who need a starting point such as: “Can you tell me . . . (specific piece of information)”, and “Why do you need to know . . . (that piece of information)?\"",
+     "principleLine": "Design Principle(s): Cultivate Conversation"
+    }
+   ],
+   "access": [
+    {
+     "area": "Engagement",
+     "title": "Develop Effort and Persistence",
+     "text": "Engagement: Develop Effort and Persistence. Display or provide students with a physical copy of the written directions. Check for understanding by inviting students to rephrase directions in their own words. Keep the display of directions visible throughout the activity.",
+     "supports": [
+      "Memory",
+      "Organization"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7.4",
+   "slot": "optional",
+   "title": "Inequality Mix and Match",
+   "minutes": 15,
+   "purpose": "mastery",
+   "purposeEvidence": "The goal of this activity is for students to practice comparing rational numbers.",
+   "routines": [
+    "Anticipate, Monitor, Select, Sequence, Connect",
+    "MLR5: Co-Craft Questions"
+   ],
+   "fivePractices": true,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.NS.C.7.d"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "The goal of this activity is for students to practice comparing rational numbers.",
+    "Notice students who compare fractions to decimals, fractions to integers, or who compare absolute values to negative numbers."
+   ],
+   "launch": [
+    "Arrange students in groups of 2. Give students 10 minutes to work before whole-class discussion."
+   ],
+   "task": [
+    "Here are some numbers and inequality symbols. Work with your partner to write true comparison statements.",
+    "-0.7",
+    "\\(\\text{-}\\frac {3}{5}\\)",
+    "1",
+    "4",
+    "\\(|\\text-8|\\)",
+    "\\(<\\)",
+    "\\(\\text{-}\\frac {6}{3}\\)",
+    "-2.5",
+    "2.5",
+    "8",
+    "\\(|0.7|\\)",
+    "\\(=\\)",
+    "-4",
+    "0",
+    "\\(\\frac72\\)",
+    "\\(|3|\\)",
+    "\\(|\\text{-}\\frac {5}{2}|\\)",
+    "\\(>\\)",
+    "One partner should select two numbers and one comparison symbol and use them to write a true statement using symbols. The other partner should write a sentence in words with the same meaning, using the following phrases:",
+    "is equal to",
+    "is the absolute value of",
+    "is greater than",
+    "is less than",
+    "For example, one partner could write \\(4 < 8\\) and the other would write, “4 is less than 8.” Switch roles until each partner has three true mathematical statements and three sentences written down."
+   ],
+   "response": [
+    "Responses vary. Sample mathematical responses:",
+    "\\(\\text-0.7 > \\text{-}\\frac {6}{3}\\)",
+    "\\(\\frac72 < 4\\)",
+    "\\(|\\text-8| = 8\\)",
+    "Sample sentence responses:",
+    "-0.7 is greater than \\(\\text{-}\\frac {6}{3}\\).",
+    "\\(\\frac72\\) is less than 4.",
+    "The absolute value of -8 is 8."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "The goal of discussion is to allow students to use precise language when comparing rational numbers and absolute values verbally. Select previously identified students to share their responses that compare fractions to decimals, fractions to integers, or absolute values to negative numbers. Display their responses using absolute value and \\(>, <, =\\) symbols for all to see. Ask students to indicate whether they agree that each response is true, and ask students to share their reasoning about whether they agree or disagree."
+   ],
+   "extension": {
+    "task": [
+     "For each question, choose a value for each variable to make the whole statement true. (When the word and is used in math, both parts have to be true for the whole statement to be true.) Can you do it if one variable is negative and one is positive? Can you do it if both values are negative?",
+     "\\(x < y\\) and \\(|x| < y\\).",
+     "\\(a < b\\) and \\(|a| < |b|\\).",
+     "\\(c < d\\) and \\(|c| > d\\).",
+     "\\(t < u\\) and \\(|t| > |u|\\)."
+    ],
+    "response": [
+     "Answers vary. Sample responses:",
+     "a. \\(\\text-1 < 5\\) and \\(|\\text-1| < 5\\).",
+     "b. \\(\\text-2 < 3\\) and \\(|\\text-2| < |3|\\).",
+     "c. \\(\\text-12 < \\text-8\\) and \\(|\\text-12| > \\text-8\\).",
+     "d. \\(\\text-10 < \\text-1\\) and \\(|\\text-10| > |\\text-1|\\)."
+    ]
+   },
+   "ell": [
+    {
+     "routine": "MLR5: Co-Craft Questions",
+     "phase": "launch",
+     "domains": [
+      "speaking"
+     ],
+     "principles": [
+      "support-sense-making",
+      "maximize-meta-awareness"
+     ],
+     "text": "Speaking: MLR5 Co-Craft Questions. To create space for students to produce the language of mathematical questions themselves, display only the array of numbers that the students will be using in this activity. Ask students to think about the values of the numbers and write a mathematical question using two or more numbers from the array. Students may generate questions such as “How many values are greater than zero?” or “Which numbers are opposites?” Notice students that have questions about comparing and ordering the numbers and ask them to share their questions. This will help students use conversation skills to generate, choose, and improve their questions as well as develop meta-awareness of the language used in mathematical questions.",
+     "principleLine": "Design Principle(s): Support sense-making; Maximize meta-awareness"
+    }
+   ],
+   "access": [
+    {
+     "area": "Action and Expression",
+     "title": "Provide Access for Physical Action",
+     "text": "Action and Expression: Provide Access for Physical Action. Create alternatives for physically interacting with materials. Consider creating a set of cards for each of the numbers and inequality symbols that students can select from and sequence to create true comparison statements. Invite students to talk about their statements before writing them down.",
+     "supports": [
+      "Visual-spatial processing",
+      "Conceptual processing"
+     ]
+    }
+   ]
+  }
+ ],
+ "lessonSynthesis": [
+  "During this lesson, students have used precise language to distinguish absolute value from order of rational numbers. Display \\(|\\text-8|\\) and 3 questions for all to see:",
+  "“How do you say this?” (The absolute value of -8.)",
+  "“What does it mean in an elevation situation?” (It’s the distance from 8 feet below sea level to sea level.)",
+  "“What does it mean on a number line?” (It’s the distance from -8 to 0 on the number line.)",
+  "“What is its value?” (8.)",
+  "Next, display \\(|\\text-8| < 5\\) and two questions for all to see:",
+  "“How do you say this?” (The absolute value of -8 is less than 5.)",
+  "“What does it mean on a number line?” (-8 is less than 5 units away from 0.)",
+  "“Is it true?” (No, -8 is more than 5 units away from 0.)"
+ ],
+ "coolDown": {
+  "id": "7.5",
+  "title": "True or False?",
+  "minutes": 5,
+  "task": [
+   "Mark each of the following as true or false and explain how you know.",
+   "a. \\(\\text-5 < 3\\)",
+   "b. \\(\\text-5 > 3\\)",
+   "c. \\(|\\text-5| < 3\\)",
+   "d. \\(|\\text-5| > 3\\)"
+  ],
+  "response": [
+   "a. True, because -5 is farther to the left on the number line than 3.",
+   "b. False, because -5 is farther to the left on the number line than 3.",
+   "c. False, because \\(|\\text-5| = 5\\) and \\(5 > 3\\).",
+   "d. True, because \\(|\\text-5| = 5\\) and \\(5 > 3\\)."
+  ]
+ },
+ "summary": [
+  "We can use elevation to help us compare two rational numbers or two absolute values.",
+  "Suppose an anchor has an elevation of -10 meters and a house has an elevation of 12 meters. To describe the anchor having a lower elevation than the house, we can write \\(\\text-10<12\\) and say “-10 is less than 12.”",
+  "The anchor is closer to sea level than the house is to sea level (or elevation of 0). To describe this, we can write \\(|\\text-10|<|12|\\) and say “the distance between -10 and 0 is less than the distance between 12 and 0.”",
+  "We can use similar descriptions to compare rational numbers and their absolute values outside of the context of elevation.",
+  "To compare the distance of -47.5 and 5.2 from 0, we can say: \\(|\\text-47.5|\\) is 47.5 units away from 0, and \\(|5.2|\\) is 5.2 units away from 0, so \\(|\\text-47.5|>|5.2|\\).",
+  "\\(|\\text-18|>4\\) means that the absolute value of -18 is greater than 4. This is true because 18 is greater than 4."
+ ],
+ "vocabulary": {
+  "receptive": [],
+  "productive": [
+   "closer to 0",
+   "farther from 0"
+  ]
+ },
+ "languageUses": [
+  "describe"
+ ],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/1/7/7/index.html",
+  "https://im.kendallhunt.com/MS/teachers/1/7/7/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 6 Unit 7 (CC BY), transcribed from page images"
+ ]
+}

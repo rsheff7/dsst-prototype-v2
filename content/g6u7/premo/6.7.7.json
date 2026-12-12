@@ -1,0 +1,432 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 7.2, Submarine. It is the lesson’s only required activity (7.3 and 7.4 are optional), and IM’s lesson narrative names it and the mix-up the lesson is built around: “greater” or “less” confused with absolute value. 7.1 is the warm-up.",
+  "Testable object: Han’s row, the possible elevation each group writes for Han with its comparison and distance. Han is the one person whose two clues pull apart (greater than the submarine, yet closer to sea level), and IM’s synthesis asks for different Hans, positive and negative.",
+  "IM’s own moments used: Noah’s claim in 7.1 (IM’s misconception), IM’s positive-negative-0 share order in 7.1, the share order for Han and Lin in 7.2 (IM’s synthesis), the mix-up in IM’s lesson narrative (m2), IM’s frames for 7.2 (m4, m5), the no-number-line misconception and IM’s question in 7.3 (m11), and the info gap rule “Do not show or read your card” (m10).",
+  "Premo’s moments: the language moment m6, the negative distance m7, Priya at -80 (m8), and -2.5 > -0.7 in 7.4 (m12). The numbers -80 (Andre and Priya) and -50 (a negative Han) are Premo’s examples of likely student work; IM’s sample table uses -250, 20 and 100.",
+  "Crux language routine: IM’s English-learner support for 7.2 is MLR 8, Discussion Supports, in the synthesis: one frame per column heading. m4 runs it with IM’s three frames; m5 is it slipping (a bare number, no reason). The routine catalog lists no breakdown for MLR 8, so m5’s evidence is IM’s own support text.",
+  "IM’s 7.1 task has no letters on the web; IM’s misconception and synthesis call the Noah question “problem 3”. The Teacher Guide letters it c. Premo text says “the Noah question”.",
+  "The 7.3 English-learner support is extracted with a garbled routine name (“MLR4: Information Gap to give students a purpose…”); the catalog still finds MLR 4 by number. Reported, not patched.",
+  "Absolute-value bars inside IM’s table cells (“\\(|150|\\) or 150 feet”) are the same character as the table’s column bars; the app’s table splitter may break those rows. Reported for the app, not changed here.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "7.2",
+ "cruxWhy": "7.2 is where the lesson’s idea is first used: greater than the submarine is not the same as closer to sea level. IM’s lesson narrative names the mix-up the lesson is for, “greater” or “less” confused with absolute value. 7.2 is the only required activity, and IM’s language support, Discussion Supports (MLR 8), sits in its class discussion.",
+ "object": {
+  "name": "Han’s row",
+  "what": "The possible elevation each group writes for Han, with its comparison to -100 and its distance from sea level. Han must be greater than the submarine and closer to sea level. The class discussion tests it by comparing Hans above and below sea level."
+ },
+ "goal": "Students keep order and distance from 0 apart. They say which number is greater and which is farther from 0, and why, in words and symbols.",
+ "rigorCheck": "Does every group still place sticky notes, write Han’s row with both checks, and hear a Han above and below sea level compared?",
+ "watchFor": {
+  "7.1": "A student agrees with Noah: -a is always negative.",
+  "7.2": "Andre at -80: “less, because 80 is less than 100.”",
+  "7.3": "A data-card partner reads the whole card aloud.",
+  "7.4": "A pair writes -2.5 > -0.7, dropping the signs."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "7.1",
+   "kind": "im-misconception",
+   "see": "On the Noah question, a student writes: “Agree. -a has a minus sign, so it’s negative.”",
+   "means": "They read the minus sign as “negative.” It means “the opposite of”: when a is negative, -a is positive.",
+   "say": "Try a negative a. Plot it. Where is -a?",
+   "dont": "Tell them Noah is wrong.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "For problem 3, students might assume that \\(\\text-a\\) is always a negative number. Ask these students to start with a negative number and find its opposite.",
+   "rehearse": true,
+   "criteria": [
+    "Had them start from a negative value of a",
+    "Sent them to the number line to find the opposite",
+    "Didn’t tell them Noah is wrong"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "7.1",
+   "kind": "which-work-first",
+   "see": "On papers: one student chose a = 4, one chose a = -3, one chose a = 0.",
+   "means": "IM’s order is positive, then negative, then 0. The negative case answers Noah; 0 shows a number can be its own opposite.",
+   "say": "You chose a negative a. Where did -a land?",
+   "dont": "Start with the 0 or skip the negative case.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Sequencing the discussion to look at positive, negative, and 0 values of \\(a\\) helps students to visualize and generalize the concept of opposites for rational numbers.",
+   "rehearse": false
+  },
+  {
+   "id": "m2",
+   "activityId": "7.2",
+   "kind": "student-thinking",
+   "see": "A group puts Andre’s note at -80: “-80 is less than -100, because 80 is less than 100.”",
+   "means": "They compared distances from sea level, not positions. -80 is above -100, so it is greater, and it is closer to sea level.",
+   "say": "Find -80 and -100 on the number line. Which is lower?",
+   "dont": "Tell them -80 is greater.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "It is a common mistake for students to mix up “greater” or “less” with absolute value.",
+   "rehearse": true,
+   "criteria": [
+    "Sent them to the vertical number line",
+    "Asked which elevation is lower, not which number is bigger",
+    "Didn’t tell them which is greater"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "7.2",
+   "kind": "student-thinking",
+   "see": "In the distance column for Andre, a group writes “-250 feet.”",
+   "means": "They kept the sign. A distance is never negative: Andre is 250 feet from sea level, \\(|\\text-250| = 250\\).",
+   "say": "How many feet is Andre from sea level?",
+   "dont": "Cross out the minus sign for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m8",
+   "activityId": "7.2",
+   "kind": "student-thinking",
+   "see": "For Priya, a student writes: “Yes. She could be at -80. That’s less, and closer.”",
+   "means": "The same mix-up as Andre at -80. Any elevation below -100 is farther from sea level, so Priya is impossible.",
+   "say": "Put Priya’s note below the submarine. Is she closer?",
+   "dont": "Say “impossible” before they test it on the number line.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m3",
+   "activityId": "7.2",
+   "kind": "which-work-first",
+   "see": "On desks: Han at 20 feet and Han at -50 feet; Lin at 100 feet and Lin at -100 feet.",
+   "means": "IM asks for both signs. A Han below sea level shows that greater than the submarine doesn’t mean above sea level.",
+   "say": "Who put Han below sea level? Why does it work?",
+   "dont": "Show only the Hans and Lins above sea level.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Select previously identified students to share different elevations for Han and for Lin that show both positive and negative possibilities.",
+   "rehearse": true,
+   "criteria": [
+    "Showed a Han above and a Han below sea level",
+    "Showed Lin on both sides of sea level",
+    "Didn’t stop at the answers above sea level"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "7.2",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Groups have filled their tables. Their sticky notes are on the class number line.",
+   "means": "Discussion Supports give every student words for each column: the elevation, the comparison and the distance. IM gives one frame per column heading.",
+   "say": "Use the frame for your column. Say why.",
+   "runSheet": [
+    {
+     "step": "Post IM’s three frames, one under each column heading of the table."
+    },
+    {
+     "step": "Ask a group for Han: “___ could have an elevation of ___ because ___.”"
+    },
+    {
+     "step": "Ask another group: “Comparing ___’s elevation to the submarine’s, I notice ___.”"
+    },
+    {
+     "step": "Then: “___’s distance from sea level is ___ because ___.”"
+    },
+    {
+     "step": "As each student speaks, record the statement with <, >, = and absolute value bars, and move their sticky note."
+    }
+   ],
+   "dont": "Read the frames aloud and fill them in yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "provide sentence frames related to each column heading.",
+   "rehearse": true,
+   "criteria": [
+    "Posted one frame for each column",
+    "Had students give a reason with “because”",
+    "Recorded their statements in symbols"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "7.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "The frames are up, but a student answers with a number: “Han, 20.”",
+   "means": "The frame is there to carry the reason. A number alone doesn’t show that Han fits both clues.",
+   "say": "Use the frame: why could Han be at 20 feet?",
+   "dont": "Take the number and call the next group.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "To support students’ use of vocabulary related to absolute value and positive and negative numbers, provide sentence frames related to each column heading.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for the whole frame, reason included",
+    "Pointed to the frame on the board",
+    "Didn’t take the bare number and move on"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "7.2",
+   "kind": "language",
+   "routine": "MLR8: Discussion Supports",
+   "see": "A student says: “Han is bigger than the submarine but smaller from sea level.”",
+   "means": "The idea is right: Han is higher and closer. One word, bigger or smaller, is doing two jobs.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me. Which is higher? Which is closer to sea level?",
+     "move": "They point to Han’s note and the submarine on the number line, then say or write each comparison with their level’s supports. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point up to show which is higher, then hold their hands apart to show each distance to sea level."
+    },
+    "developing": {
+     "say": "Say it twice: once with greater, once with closer.",
+     "move": "With their level’s supports, they tell a partner both comparisons, then write them in Han’s row. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "Which word tells position? Which tells distance? Say it precisely.",
+     "move": "They say it in one sentence with “greater than” and “absolute value,” hear a classmate’s version, and make theirs clearer once. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level for both comparisons",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "7.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR4: Information Gap Cards",
+   "see": "A data-card partner reads the whole card aloud before any question.",
+   "means": "The info gap works only if the problem-card partner has to ask. Reading the card out hands over every clue at once.",
+   "say": "Cards stay hidden. Wait for your partner to ask.",
+   "dont": "Let them swap cards early to save time.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Do not show or read your card to your partner."
+  },
+  {
+   "id": "m11",
+   "activityId": "7.3",
+   "kind": "im-misconception",
+   "see": "A student has written down three clues about A, B, C and D, with no number line, and is stuck.",
+   "means": "The clues are about order and distance from 0. Without a number line, there is nowhere to put them.",
+   "say": "How could you keep track of the information you've learned about the points so far?",
+   "dont": "Draw the number line for them.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "Students may struggle to make sense of the abstract information they are given if they don't choose to draw a number line."
+  },
+  {
+   "id": "m12",
+   "activityId": "7.4",
+   "kind": "student-thinking",
+   "see": "A pair writes \\(\\text-2.5 > \\text-0.7\\) and “-2.5 is greater than -0.7.”",
+   "means": "They compared 2.5 and 0.7 and dropped the signs. -2.5 is farther left, so it is less.",
+   "say": "Which is farther left on the number line?",
+   "dont": "Fix the symbol for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "7.1",
+   "type": "error",
+   "says": "“Agree with Noah: -a is always negative.”",
+   "why": "The minus sign is read as “negative,” not “the opposite of.”",
+   "shows": "They know the sign moves a number to the other side of 0.",
+   "from": "im",
+   "evidence": "students might assume that \\(\\text-a\\) is always a negative number."
+  },
+  {
+   "activityId": "7.1",
+   "type": "build",
+   "says": "“a is -3, so -a is 3. Both are 3 from 0.”",
+   "why": "They plotted a negative a and found its opposite.",
+   "shows": "Opposites are the same distance from 0, the idea 7.2 uses.",
+   "from": "im",
+   "evidence": "show that 3 is the opposite of -3 on the number line because they are the same distance to 0."
+  },
+  {
+   "activityId": "7.2",
+   "type": "error",
+   "says": "Andre at -80: “-80 < -100, because 80 is less than 100.”",
+   "why": "They compare distances from sea level and drop the sign.",
+   "shows": "They see how far each is from sea level. Order with negatives is the new step.",
+   "from": "im",
+   "evidence": "It is a common mistake for students to mix up “greater” or “less” with absolute value."
+  },
+  {
+   "activityId": "7.2",
+   "type": "build",
+   "says": "Han at 20 feet: \\(20 > \\text-100\\), \\(|20|\\) or 20 feet.",
+   "why": "They found a height that fits both clues.",
+   "shows": "Han’s row with both checks, above sea level.",
+   "from": "im",
+   "evidence": "Han could have an elevation of 20 feet because \\(20 > \\text-100\\) and \\(|20| < |\\text-100|\\)."
+  },
+  {
+   "activityId": "7.2",
+   "type": "almost",
+   "says": "Lin at -100 only: \\(\\text-100 = \\text-100\\).",
+   "why": "Same distance from sea level is read as same elevation.",
+   "shows": "They found one place for Lin. The other, 100, is the opposite.",
+   "from": "im",
+   "evidence": "Lin could be at either -100 feet or 100 feet."
+  },
+  {
+   "activityId": "7.2",
+   "type": "error",
+   "says": "“-250 feet” in Andre’s distance column.",
+   "why": "The sign comes along from the elevation.",
+   "shows": "They know where Andre is. Distance as a number without a sign is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "7.2",
+   "type": "stretch",
+   "says": "“Han can be anywhere between -100 and 100.”",
+   "why": "They see the whole range, not one answer.",
+   "shows": "The idea behind the next section: a solution to an inequality is a range.",
+   "from": "im",
+   "evidence": "Han could have any elevation between -100 and 100 feet."
+  },
+  {
+   "activityId": "7.2",
+   "type": "build",
+   "says": "“Priya can’t be: anything below the submarine is farther from sea level.”",
+   "why": "They used the number line to test both clues together.",
+   "shows": "Order and distance kept apart, the lesson’s idea.",
+   "from": "im",
+   "evidence": "any elevation that is less than the elevation of the submarine (below the submarine) must also be farther away from sea level."
+  },
+  {
+   "activityId": "7.2",
+   "type": "language",
+   "says": "“Han is bigger but smaller from sea level.”",
+   "why": "One word, bigger or smaller, does two jobs.",
+   "shows": "They see both comparisons; the words for each are next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "7.3",
+   "type": "build",
+   "says": "A number line with C at -2 and D at 2, then B and A placed from them.",
+   "why": "They put each clue on a number line as they hear it.",
+   "shows": "They use order and distance from 0 as separate clues.",
+   "from": "im",
+   "evidence": "Ask students to explain how drawing a number line helped them"
+  },
+  {
+   "activityId": "7.3",
+   "type": "almost",
+   "says": "On card 2: “X is 2.” Then Y can’t be both greater and closer to 0.",
+   "why": "\\(|X| = 2\\) is read as X = 2.",
+   "shows": "They know X is 2 from 0. Trying -2 is the fix.",
+   "from": "premo"
+  },
+  {
+   "activityId": "7.4",
+   "type": "error",
+   "says": "\\(\\text-2.5 > \\text-0.7\\)",
+   "why": "They compare 2.5 and 0.7 and drop the signs.",
+   "shows": "They compare decimals correctly. Negatives reverse the order.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "A submarine is at -100 feet. Groups of four read clues about four people and place sticky notes on a vertical number line. Then they fill a table: a possible elevation for each person, a comparison to -100, and a distance from sea level. Clare’s row is done for them: 150 feet.",
+  "question": "What elevation will most groups write in Han’s row?",
+  "countQuestion": "How many groups will give Han an elevation below sea level?",
+  "countUnit": "groups will give Han an elevation below sea level.",
+  "tell": "If few do, groups read “greater than the submarine” as “above sea level” in Han’s row. The discussion needs a Han below sea level, so find one while groups work: the third moment you’ll rehearse.",
+  "activityIds": [
+   "7.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "greater than",
+   "less than",
+   "absolute value",
+   "closer to",
+   "farther from"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "When the class shares Han’s row, they point to Han’s note and the submarine. They say or write which is higher and which is closer to sea level. They can work it out first in any language they share with a partner.",
+    "frame": "___ is greater than ___ because it is higher on the number line.",
+    "does": "They can point to two notes on the number line and say which is higher.",
+    "reaching": "Saying which is greater and which is closer to sea level as two different things.",
+    "stretch": "___ is ___ than ___, but its absolute value is ___, because ___."
+   },
+   "developing": {
+    "entry": "They tell a partner why their Han fits both clues, using IM’s frame, then say it to the class. They can work it out first in any language they share with a partner.",
+    "frame": "___ could have an elevation of ___ because ___.",
+    "does": "They can say in short phrases which elevation is higher.",
+    "reaching": "Giving both comparisons in one reason, with “because.”",
+    "stretch": "Both are true: ___ is ___ than ___, and ___ is farther from zero than ___."
+   },
+   "expanding": {
+    "entry": "They explain to the class why a Han below sea level still fits, keeping position and distance apart. They can work it out first in any language they share with a partner.",
+    "frame": "Although ___ is ___ than ___, its absolute value is ___, which means ___.",
+    "does": "They can explain where an elevation is in their own words.",
+    "reaching": "Explaining why being greater and being closer to zero are different questions.",
+    "stretch": "In general, when both numbers are negative, the greater one is ___ zero, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "7.3",
+   "note": "Optional language practice. Cut it first, and give its time to 7.2’s discussion."
+  },
+  {
+   "activityId": "7.4",
+   "note": "Optional practice, with no new math. Cut it next, or keep only its class discussion."
+  },
+  {
+   "activityId": "7.1",
+   "note": "Keep it short: a positive, a negative and a 0 value of a, then move on."
+  }
+ ],
+ "neverCut": [
+  "Sticky notes on the number line in 7.2",
+  "Han’s row and Lin’s row, with both checks",
+  "The Priya question",
+  "The discussion: Hans above and below sea level"
+ ],
+ "inClass": {
+  "launch": "“One possible elevation for Clare is 150 feet because 150 is greater than -100, and it is also farther from sea level.”",
+  "launchFrom": "im",
+  "momentIds": [
+   "m2",
+   "m3",
+   "m6"
+  ],
+  "sequence": [
+   "A group with Han above sea level, such as 20 feet",
+   "A group with Han below sea level, such as -50 feet",
+   "Groups with Lin at 100 feet and at -100 feet"
+  ]
+ },
+ "beforeClass": [
+  "For 7.2: make a set of five sticky notes for every 4 students: Clare, Andre, Han, Lin and Priya.",
+  "For 7.2: display the vertical number line from -200 to 200 feet, with the submarine at -100.",
+  "For the class discussion: know the answers: Andre below -100 feet; Han between -100 and 100; Lin at 100 or -100; Priya impossible."
+ ]
+}

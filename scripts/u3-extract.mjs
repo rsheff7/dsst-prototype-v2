@@ -84,10 +84,20 @@ const ELL = /^([A-Z][A-Za-z, ]*?): (?:This activity uses )?(MLR ?\d)\s*:?\s*([A-
 const DOMAINS = ['speaking', 'listening', 'writing', 'reading', 'conversing', 'representing'];
 const PRINCIPLES = [
   ['support sense-making', 'support-sense-making'],
+  ['supporting sense-making', 'support-sense-making'],
   ['optimize output', 'optimize-output'],
   ['cultivate conversation', 'cultivate-conversation'],
   ['maximize meta-awareness', 'maximize-meta-awareness'],
 ];
+
+// IM's routine names. Where IM runs the name into its sentence ("MLR4 Information Gap to give
+// students a purpose…", 6.7.7), the name is cut at the known name.
+const MLR_NAMES = { 1: 'Stronger and Clearer Each Time', 2: 'Collect and Display', 3: 'Clarify, Critique, Correct', 4: 'Information Gap', 5: 'Co-Craft Questions', 6: 'Three Reads', 7: 'Compare and Connect', 8: 'Discussion Supports' };
+const mlrName = (mlr, text) => {
+  const known = MLR_NAMES[mlr.replace(/\D/g, '')];
+  const t = text.trim();
+  return known && t.startsWith(known) && t.length > known.length + 20 ? known : t;
+};
 
 /** Pull access and English-learner supports out of a run of lines, leaving the rest. */
 function supports(lines, phase) {
@@ -121,7 +131,7 @@ function supports(lines, phase) {
       const pLine = inl ? inl[0].trim() : lines[i + 1];
       const pl = pLine.toLowerCase();
       ell.push({
-        routine: `${e[2].replace(' ', '')}: ${e[3].trim()}`,
+        routine: `${e[2].replace(' ', '')}: ${mlrName(e[2], e[3])}`,
         phase,
         domains: DOMAINS.filter((d) => e[1].toLowerCase().includes(d)),
         principles: PRINCIPLES.filter(([k]) => pl.includes(k)).map(([, v]) => v),

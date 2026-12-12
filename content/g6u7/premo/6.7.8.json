@@ -1,0 +1,389 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux: 8.3 (How High and How Low Can It Be?). It is where students first use an inequality to test a value: does 19 feet agree with the minimum, the maximum, both? The cool-down asks the same of 487 and 742 paper clips against two inequalities. 8.2 was the other candidate: it brings in the variable, the number line and open and closed circles, and holds most of the lesson’s new notation. But the cool-down tests writing an inequality from a phrase and checking values against it, which is 8.3’s work.",
+  "Task purposes (Premo’s reading): 8.2 and 8.3 both “new-concept”. 8.2 could be read as “new-representation” (the number line with open and closed circles).",
+  "Testable object: “the two hoop inequalities”, each student’s minimum and maximum estimates for the hoop written with \\(h\\) (IM’s sample: \\(h > 6\\) and \\(h = 6\\); \\(h < 12\\) and \\(h = 12\\)). Questions d and e test them: does 19 feet, then a partner’s estimate, agree with each? IM doesn’t name the object.",
+  "IM writes a boundary that is included as two statements joined by “and” (“\\(w < 3\\) and \\(w = 3\\)”, “\\(h > 6\\) and \\(h = 6\\)”, “\\(a>16\\) \\(a=16\\)”), because ≥ and ≤ come in grade 7. A value can’t make both true at once; IM means “or”. Premo’s own lines say “6 itself is also possible” or “or equal to” instead of repeating the “and”. A reviewer should decide whether to flag this in corrections.json.",
+  "IM’s language support for 8.3 is Co-Craft Questions (MLR 5) at the launch: show only the photo, pairs write math questions about it. So the run-routine (m4) and breakdown (m5) moments use it. The planning view replaces it with Three Reads (D1) and builds Co-Craft’s move into read 3 (D1 option 3).",
+  "8.2’s student response in the Teacher Guide is only “See blackline master.” The blackline master isn’t in the pages Premo had, so the matches in the plan and here are Premo’s, worked from the four stories and IM’s synthesis: boat \\(x < 9\\), whole numbers 0 to 8; butter \\(x > 9\\); magician \\(x > 9\\) or \\(x = 9\\), whole numbers from 9; scale \\(x < 9\\) or \\(x = 9\\), from 0 to 9. The card wording itself is unknown.",
+  "IM’s moments used: the minimum and maximum misconception (8.3), the open and closed circle and continuous v. discrete topics (8.2 synthesis), the “shorter than” to “less than” move (8.1 synthesis), and both-inequalities-true (8.3 synthesis). Premo’s: “19 > 12, true”, the open circle at 6, “It’s too tall”, the shaded boat line, and the language moment’s by-level moves.",
+  "The synthesis sounds and the lesson’s “both true” examples use 10 feet, a partner’s estimate Premo chose (a real hoop is 10 feet). IM gives no value between the two estimates; question e’s answers vary.",
+  "Math checked: 8.1 4 < 6 < 12. 8.2 fewer than 9 people: 0 to 8; more than 9 ounces: any amount greater than 9; at least 9 people: 9, 10, 11 and so on; up to 9 kilograms: 0 to 9, 9 included; robot \\(w\\) up to 3, 3 included. 8.3 19 > 12, so \\(19 < 12\\) is false; 19 > 6, so \\(19 > 6\\) is true; 10 < 12 and 10 > 6. Extension: |1|, |0|, |-3| < 5; |4|, |-4|, |-7| > 3. Cool-down 487 < 1,000 true, 487 > 500 false; 742 < 1,000 and 742 > 500 both true.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "8.3",
+ "cruxWhy": "8.3 is where students first test a value against an inequality: does 19 feet agree with the minimum, the maximum, both? IM: students determine “whether or not a particular value makes an inequality true.” The cool-down asks the same of 487 and 742 paper clips. IM’s language support for 8.3 is Co-Craft Questions (MLR 5) at the launch.",
+ "object": {
+  "name": "the two hoop inequalities",
+  "what": "Each student’s minimum and maximum height for the hoop, written with \\(h\\). IM’s sample: \\(h > 6\\) and \\(h < 12\\), with 6 and 12 included. Questions d and e test them: does 19 feet, then a partner’s estimate, agree with each?"
+ },
+ "goal": "Students write an inequality for a minimum or a maximum and show its values on a number line. They decide whether a value makes it true.",
+ "rigorCheck": "Does every student still write the two hoop inequalities with \\(h\\), then check 19 feet against each one?",
+ "watchFor": {
+  "8.1": "“The child is shorter”: ask for “less than” and an inequality.",
+  "8.2": "An open circle at 9 for the magician: “at least 9” includes 9.",
+  "8.3": "A minimum written as \\(h < 6\\): “the hoop cannot be taller than” its minimum."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "8.1",
+   "kind": "student-thinking",
+   "see": "A student says: “The child is shorter than the man.”",
+   "means": "True, and a good start. IM wants the same idea with “less than”, so it can become an inequality: the child’s height is less than 5 feet 10 inches.",
+   "say": "Can you say that with “less than”?",
+   "dont": "Write the inequality on the board for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "For example, if students say, “The child is shorter than 5'10\",” ask them how we could write that statement using “greater” or “less” and using an inequality.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for the same idea with “less than”",
+    "Asked whose height is the unknown",
+    "Didn’t write the inequality for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "8.2",
+   "kind": "student-thinking",
+   "see": "A pair matches the magician story with “more than 9” and an open circle at 9.",
+   "means": "They read the direction right: more people work. “At least 9” also lets in 9 itself, so the circle at 9 is closed.",
+   "say": "Could the magician perform for exactly 9 people?",
+   "dont": "Swap the card for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Inclusion and exclusion of 9 and how to distinguish them on the number line (including open and closed circle).",
+   "rehearse": true,
+   "criteria": [
+    "Asked about exactly 9 people",
+    "Let the pair change the match themselves",
+    "Didn’t swap the card for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "8.2",
+   "kind": "student-thinking",
+   "see": "On the boat’s number line, a pair shades a solid line from 0 up to 9.",
+   "means": "The direction is right. But people come in whole numbers, so the boat’s values are points: 0, 1, 2 and so on up to 8.",
+   "say": "Can 2.5 people ride the boat? What numbers make sense?",
+   "dont": "Erase the line and draw the dots.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Differences between solutions to the people problem and the weight problem (continuous v. discrete)."
+  },
+  {
+   "id": "m4",
+   "activityId": "8.3",
+   "kind": "run-routine",
+   "routine": "MLR5: Co-Craft Questions",
+   "see": "The photo of the woman, the step ladder and the hoop is up. The questions are covered.",
+   "means": "Co-Craft Questions has pairs make sense of the photo before anyone estimates. Questions about the tallest and shortest the hoop could be set up the minimum and maximum.",
+   "say": "What math questions could you ask about this photo?",
+   "runSheet": [
+    {
+     "step": "Display just the photo of the hoop, with the questions covered. Students are in pairs."
+    },
+    {
+     "step": "Pairs say what they notice and write math questions they could ask about the photo."
+    },
+    {
+     "step": "Two or three pairs share their questions. Write them up."
+    },
+    {
+     "step": "Highlight questions about the greatest or least height, then reveal the rest of the activity."
+    }
+   ],
+   "dont": "Show the questions with the photo.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Display just the photograph for all to see, and arrange students in groups of 2. Invite groups to discuss what they notice and to write mathematical questions they could ask about the situation depicted in the photograph.",
+   "rehearse": true,
+   "criteria": [
+    "Showed the photo without the questions",
+    "Had pairs write questions before anyone shared",
+    "Pointed to questions about the greatest or least height"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "8.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR5: Co-Craft Questions",
+   "see": "As the photo goes up, students call out “10 feet!” and “20!” Nobody writes a question.",
+   "means": "Co-Craft Questions only works if students ask before they answer. A single guessed height skips the idea of a least and a greatest height.",
+   "say": "No answers yet. What question could we ask about the hoop?",
+   "dont": "Say which guess is closest.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "use this routine to help students interpret the situation before being asked to make statements about the basketball hoop.",
+   "rehearse": true,
+   "criteria": [
+    "Held off the guesses",
+    "Asked for a question about the hoop",
+    "Didn’t say which guess was closest"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "8.3",
+   "kind": "im-misconception",
+   "see": "For the minimum, a student writes “6 feet; the hoop cannot be taller than this height” and \\(h < 6\\).",
+   "means": "They know a minimum is a small number. They haven’t seen that every other possible height is greater than the minimum.",
+   "say": "Your minimum is 6. Could the hoop be taller than that?",
+   "dont": "Flip the sign for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may understand that maximum means the largest value but may have trouble with the concept that all other values are therefore less than the maximum. A similar misunderstanding may occur with the concept of minimum value.",
+   "rehearse": true,
+   "criteria": [
+    "Started from their own minimum",
+    "Asked about heights above it",
+    "Didn’t flip the sign for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "8.3",
+   "kind": "language",
+   "routine": "MLR5: Co-Craft Questions",
+   "see": "A student points at 19 on the number line: “It’s too tall. It doesn’t work.”",
+   "means": "The idea is right. The words for it aren’t there yet: 19 is greater than the maximum, so 19 doesn’t agree with \\(h < 12\\).",
+   "byBand": {
+    "emerging": {
+     "say": "Show me 19 on your number line. Is it shaded?",
+     "move": "They point to 19 on each number line and show if it is in the shaded part, then say it with the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "Thumbs up or down for each number line, then point to the greater number, 19 or 12."
+    },
+    "developing": {
+     "say": "Is 19 greater or less than your maximum? Finish the frame.",
+     "move": "With “___ is ___ than ___, so it ___ agree with ___ inequality,” they tell a partner about the maximum, then the minimum. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "Why does 19 agree with one inequality but not the other?",
+     "move": "They explain both checks in their own words, hear their partner check an estimate, and make theirs clearer once. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: how 19 compares with each estimate",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "8.3",
+   "kind": "student-thinking",
+   "see": "For the 19-foot question, a student writes: “\\(h < 12\\). \\(19 > 12\\) is true, so it agrees.”",
+   "means": "Their comparison is true, but they didn’t put 19 into their inequality. With \\(h = 19\\), \\(h < 12\\) says \\(19 < 12\\), which is false.",
+   "say": "Put 19 in for \\(h\\). What does your inequality say?",
+   "dont": "Cross out “agrees” and write “false”.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m9",
+   "activityId": "8.3",
+   "kind": "student-thinking",
+   "see": "A student writes only \\(h > 6\\) and draws an open circle at 6.",
+   "means": "The direction is right. But a minimum is a height the hoop can be, so 6 itself is possible: IM writes \\(h = 6\\) too, with a closed circle.",
+   "say": "Could the hoop be exactly 6 feet? Show me where.",
+   "dont": "Fill in the circle for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "8.1",
+   "type": "language",
+   "says": "“The child is shorter than the man.”",
+   "why": "Taller and shorter are the everyday words for heights.",
+   "shows": "They compare the heights correctly. “Less than” is the next step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "8.1",
+   "type": "build",
+   "says": "“The child’s height is less than 5 feet 10 inches.”",
+   "why": "They say the comparison with “less than”.",
+   "shows": "The words an inequality is built from, ready for a letter.",
+   "from": "im",
+   "evidence": "the child’s height is less than 5 feet 10 inches."
+  },
+  {
+   "activityId": "8.2",
+   "type": "error",
+   "says": "Magician: “more than 9”, with an open circle at 9.",
+   "why": "“At least” is read as “more than”.",
+   "shows": "They read the direction right. Whether 9 itself counts is the next step.",
+   "from": "im",
+   "evidence": "Inclusion and exclusion of 9 and how to distinguish them on the number line (including open and closed circle)."
+  },
+  {
+   "activityId": "8.2",
+   "type": "almost",
+   "says": "Boat: a solid shaded line from 0 up to 9.",
+   "why": "They treat people like a measurement.",
+   "shows": "They know the boat holds fewer than 9. Whole numbers of people is the last step.",
+   "from": "im",
+   "evidence": "Differences between solutions to the people problem and the weight problem (continuous v. discrete)."
+  },
+  {
+   "activityId": "8.2",
+   "type": "build",
+   "says": "Scale: a closed circle at 9, shaded left to 0.",
+   "why": "“Up to 9” includes 9, and weights can be any amount.",
+   "shows": "Both ideas of 8.2: whether 9 is included, and points or a line.",
+   "from": "premo"
+  },
+  {
+   "activityId": "8.2",
+   "type": "stretch",
+   "says": "“There are too many to list. The number line shows them all.”",
+   "why": "They see that a measurement can take more values than anyone can write down.",
+   "shows": "Why we write inequalities and draw number lines.",
+   "from": "im",
+   "evidence": "Advantages of using inequality statements or graphs instead of listing or describing the solutions."
+  },
+  {
+   "activityId": "8.3",
+   "type": "error",
+   "says": "Minimum 6 feet: “the hoop cannot be taller than this height”, \\(h < 6\\).",
+   "why": "A minimum is read as a limit on the top, like a maximum.",
+   "shows": "They know a minimum is a small value. Which side the other heights are on is the next step.",
+   "from": "im",
+   "evidence": "Students may understand that maximum means the largest value but may have trouble with the concept that all other values are therefore less than the maximum."
+  },
+  {
+   "activityId": "8.3",
+   "type": "almost",
+   "says": "“\\(19 > 12\\) is true, so it agrees with my maximum.”",
+   "why": "They compare the two numbers but don’t put 19 into their inequality.",
+   "shows": "A true comparison. Putting 19 in for \\(h\\) finishes it.",
+   "from": "premo"
+  },
+  {
+   "activityId": "8.3",
+   "type": "build",
+   "says": "“With \\(h = 19\\), \\(h < 12\\) says \\(19 < 12\\): false. \\(19 > 6\\) is true.”",
+   "why": "They put the value into each inequality and read it.",
+   "shows": "Testing a value against an inequality, the move the cool-down needs.",
+   "from": "im",
+   "evidence": "when \\(h = 19\\), the inequality would be \\(19 < 12\\), which is false."
+  },
+  {
+   "activityId": "8.3",
+   "type": "almost",
+   "says": "\\(h > 6\\) only, with an open circle at 6.",
+   "why": "They leave out the minimum itself.",
+   "shows": "The direction is right. Including 6 itself finishes it.",
+   "from": "premo"
+  },
+  {
+   "activityId": "8.3",
+   "type": "stretch",
+   "says": "“The hoop is between 6 and 12 feet. Those heights make both inequalities true.”",
+   "why": "They read the two inequalities together.",
+   "shows": "The values that meet a minimum and a maximum at the same time.",
+   "from": "im",
+   "evidence": "Ask students to describe the values that make both inequalities true at the same time."
+  },
+  {
+   "activityId": "8.3",
+   "type": "language",
+   "says": "“It’s too tall. It doesn’t work.”",
+   "why": "The idea is ahead of the words.",
+   "shows": "They can tell 19 is outside their maximum.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Students estimate the hoop’s minimum and maximum heights from a photo of a woman beside it with a step ladder. They fill in “taller” or “shorter” for each, then write an inequality for each with \\(h\\).",
+  "question": "What will most students write for their minimum inequality?",
+  "countQuestion": "How many students will write their minimum with “>”, so the hoop is taller than it?",
+  "countUnit": "students will write the minimum with “>”.",
+  "tell": "If few do, the minimum reads as a ceiling, not a floor, and 19 feet tests nothing. That is the fifth moment you’ll rehearse.",
+  "activityIds": [
+   "8.2",
+   "8.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR5: Co-Craft Questions",
+  "phase": "launch",
+  "produceToday": [
+   "inequality",
+   "minimum",
+   "maximum",
+   "greater than",
+   "less than"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "When the photo goes up, they point to the hoop and ask a question in words or by pointing, like “How tall?” They can work it out first in any language they share with a partner.",
+    "frame": "___ is ___ than ___. It ___ agree.",
+    "does": "They can point to the shaded part of a number line and say if a number is in it.",
+    "reaching": "Comparing a value with an estimate using “greater than” or “less than”.",
+    "stretch": "It agrees with my ___ inequality, but not my ___ inequality."
+   },
+   "developing": {
+    "entry": "They write one question about the hoop’s height with a partner, using “tallest” or “shortest”, then ask it with “maximum” or “minimum”. They can work it out first in any language they share with a partner.",
+    "frame": "___ is ___ than ___, so it ___ agree with ___ inequality.",
+    "does": "They can tell a partner, in short phrases, which number is greater.",
+    "reaching": "Saying whether a value agrees with an inequality, and why, with “greater than” or “less than”.",
+    "stretch": "Both inequalities are true for ___ because it is between the minimum and the maximum."
+   },
+   "expanding": {
+    "entry": "They write a question that needs two numbers to answer, like “What heights could the hoop be?”, and sharpen it with a partner. They can work it out first in any language they share with a partner.",
+    "frame": "___ makes my ___ inequality ___ because ___ is ___ than ___, whereas ___.",
+    "does": "They can explain their estimates and their inequality in their own words.",
+    "reaching": "Checking a value against both inequalities and saying why it agrees with one, both or neither.",
+    "stretch": "Any value between the ___ and the ___ makes both inequalities true, which means ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "8.1",
+   "note": "Keep it short: one too-high, one too-low, then the child. IM’s question about the difference from the actual heights can go."
+  },
+  {
+   "activityId": "8.2",
+   "note": "Start pairs with fewer cards (IM’s access support). The robot question can go. Keep the open and closed circle at 9."
+  },
+  {
+   "activityId": "8.3",
+   "note": "The “Are you ready for more?” absolute value questions can go. Never cut the 19-foot check or the partner’s estimate."
+  }
+ ],
+ "neverCut": [
+  "Writing the two hoop inequalities with \\(h\\)",
+  "Checking 19 feet against each inequality",
+  "Checking a partner’s estimate against both",
+  "Open and closed circles at 9 in 8.2"
+ ],
+ "inClass": {
+  "launch": "“What math questions could you ask about this photo?”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m5",
+   "m6",
+   "m7"
+  ]
+ },
+ "beforeClass": [
+  "Print and cut the blackline master: one set of 16 cards for each pair (IM).",
+  "For 8.3: be ready to display the hoop photo alone, with the questions covered.",
+  "Draw two number lines from 0 to 15 on the board for the 8.3 discussion.",
+  "Know the 8.2 answers: \\(x < 9\\) (0 to 8 people); \\(x > 9\\); 9 people or more; up to 9 kilograms.",
+  "Know the 8.3 and cool-down answers: 19 agrees with the minimum only; 487 doesn’t agree with both, 742 does."
+ ]
+}
