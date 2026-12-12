@@ -2,6 +2,7 @@
  "status": "draft",
  "reviewNotes": [
   "No person has reviewed this file.",
+  "Persona review, 2026-12-12: 7.4’s IM misconception (m7, pattern 10) was illustrated with 1.2 split as 0.6 and 0.6. 0.6 is a single-digit multiple of a power of ten, so that is not the error IM describes. It now uses 2.5 split as 1.5 and 1, which is.",
   "Crux is 7.3, the only activity IM doesn’t mark optional (7.2 and 7.4 are optional). It carries goals 2 and 3 and the learning target, and IM’s only English-learner support, Compare and Connect (MLR 7), sits in its closing discussion.",
   "Testable object: the labeled diagram, the 2.4 by 1.3 area diagram with every region’s area written in (2, 0.4, 0.6, 0.12). The rest of 7.3 tests it: each number in Calculations A and B has to be found in it, and the 3.1 by 1.5 diagram repeats the labeling with no help.",
   "IM’s own moments used: the 56 misconception in 7.1, the shading move for Calculation B in 7.2, the side-length misconception in 7.4, and Compare and Connect’s display and its “how 0.1 is represented” prompt in 7.3.",
@@ -24,7 +25,7 @@
   "7.1": "A student picks 56 for 74 × 8.1, moving the decimal point in an estimate.",
   "7.2": "A pair can’t find Calculation B’s 72 in Diagram 1.",
   "7.3": "The 2 by 0.3 region labeled “0.06” or “6,” not 0.6.",
-  "7.4": "Boxes for 1.2 that read 0.6 and 0.6, not 1 and 0.2."
+  "7.4": "Boxes for 2.5 that read 1.5 and 1, not 2 and 0.5."
  },
  "moments": [
   {
@@ -174,7 +175,7 @@
    "kind": "routine-breakdown",
    "routine": "MLR7: Compare and Connect",
    "see": "Two pairs swap displays and say “Same answer, 4.65,” then stop.",
-   "means": "Matching answers isn’t comparing. The 0.1 is a side, the 0.1 region and part of 0.05, in both methods.",
+   "means": "Matching answers isn’t comparing. The 0.1 is a side, the 0.1 by 1 region and a factor of 0.05, in both methods.",
    "say": "Where is the 0.1 in their diagram? In their calculation?",
    "dont": "Accept matching answers as the comparison.",
    "from": "im",
@@ -191,9 +192,9 @@
    "id": "m7",
    "activityId": "7.4",
    "kind": "im-misconception",
-   "see": "A student writes 0.6 and 0.6 in the boxes beside 1.2.",
-   "means": "They split 1.2 into two equal parts. Base-ten units split it into 1 and 0.2.",
-   "say": "What are 1.2’s ones? Its tenths?",
+   "see": "A student writes 1.5 and 1 in the boxes beside 2.5.",
+   "means": "Their parts add to 2.5, but 1.5 is not one base-ten unit. Base-ten units split it into 2 and 0.5.",
+   "say": "What are 2.5’s ones? Its tenths?",
    "dont": "Fill in the boxes for them.",
    "from": "im",
    "sayFrom": "premo",
@@ -300,9 +301,9 @@
   {
    "activityId": "7.4",
    "type": "error",
-   "says": "0.6 and 0.6 in the boxes beside 1.2.",
-   "why": "They split the side into equal parts, not base-ten units.",
-   "shows": "They know the two boxes must add to 1.2.",
+   "says": "1.5 and 1 in the boxes beside 2.5.",
+   "why": "They split the side into parts that add up, not into base-ten units.",
+   "shows": "They know the two boxes must add to 2.5.",
    "from": "im",
    "evidence": "If students label side lengths with numbers that are not single-digit multiples of powers of ten"
   },
@@ -393,7 +394,7 @@
   ]
  },
  "beforeClass": [
-  "Graph paper for 7.3, to line up digits in vertical calculations (IM).",
+  "Graph paper for 7.3 (IM lists it). It helps line up digits in vertical calculations.",
   "Rulers for the cool-down (IM).",
   "For Compare and Connect: one sheet of paper per pair for a display, and two colors of marker.",
   "Know the answers: 2, 0.4, 0.6 and 0.12, total 3.12; 3, 0.1, 1.5 and 0.05, total 4.65."

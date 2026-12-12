@@ -12,7 +12,8 @@
   "Math checked: 6 inches is 15.24 cm, 8 inches 20.32 cm, 12 inches 30.48 cm, so IM’s 15.2, 20.3 and 30.5 cm. 20.3 ÷ 15.2 ≈ 1.336 (calculator 1.3355263); 30.5 ÷ 15.2 ≈ 2.007, IM’s 2.007. Open-top box, square base: Box 1 5.4 × 5.4 + 4 × 5.4 × 2.7 = 29.16 + 58.32 = 87.48 ≈ 87.5; Box 2 51.84 + 103.68 = 155.52 ≈ 156; Box 3 116.64 + 233.28 = 349.92 ≈ 350. Six faces for Box 1 would be 2 × 29.16 + 58.32 = 116.64. Quotients: 7.2 ÷ 5.4 ≈ 1.33; 3.6 ÷ 2.7 ≈ 1.33; 156 ÷ 87.5 ≈ 1.78; 10.8 ÷ 5.4 = 2; 5.4 ÷ 2.7 = 2; 350 ÷ 87.5 = 4. Box 4: 4 × 4 = 16.",
   "Possible errors in IM’s text, kept as written: the 15.2 sample table prints Box 2’s paper as 20.8 cm, but 15.1’s sample gives 20.3 cm for the same 8-inch paper, and the table’s own quotient 1.34 fits 20.3 (20.8 ÷ 15.2 ≈ 1.37). Its note says “three significant digits in each case,” but the table has 1.3, 2, 2 and 4. IM’s 15.2 synthesis asks students to report “their measurements for the volume of the box”; the task measures length, height and surface area, not volume. Nothing here repeats 20.8 or “volume.”",
   "Student responses were transcribed from the Teacher Guide page images by a model, not checked by a person.",
-  "The IM layer was built with a copy of u3-extract.mjs whose activity heading allows no minutes: IM prints “## 15.1: Folding Paper Boxes” with no “(N minutes),” and the script as written drops both activities. Its minutes are null."
+  "The IM layer was built with a copy of u3-extract.mjs whose activity heading allows no minutes: IM prints “## 15.1: Folding Paper Boxes” with no “(N minutes),” and the script as written drops both activities. Its minutes are null.",
+  "2026-12-12 persona review: moments put in lesson order (the units and six-faces moments come before the group talk); m7 names its routine, MLR 8; the in-class launch adds where Day 1 ends, as 6.3.17 does; reporting Box 1’s surface area as “about 87.5” (tenths) is replaced by about 87 (nearest square centimeter) in the plan and v13 layers, since 1–2 mm errors in the lengths move the area by a few square centimeters."
  ],
  "crux": "15.2",
  "cruxWhy": "15.2 is where students calculate surface areas with decimals and test their predictions. IM’s discussion asks how accurate the measurements were and how that changes the way a result is recorded. Its MLR 8 support sits there.",
@@ -76,6 +77,35 @@
    "evidence": "If students report the quotient as a decimal, three digits (ones, tenths, hundredths) is appropriate because the measurements in the first problem have 3 digits."
   },
   {
+   "id": "m6",
+   "activityId": "15.2",
+   "kind": "im-misconception",
+   "see": "A student fills in the first table and says: “Box 1’s surface area is 87.5 centimeters.”",
+   "means": "Their area is right: the bottom plus four sides. The unit isn’t: area is in square centimeters.",
+   "say": "Centimeters or square centimeters? How do you know?",
+   "dont": "Write “sq cm” in their table for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may neglect to attend to units of measurement when calculating area. Encourage them to attend to the units being used.",
+   "rehearse": true,
+   "criteria": [
+    "Kept their surface area as right",
+    "Asked which unit fits an area",
+    "Didn’t write the unit for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "15.2",
+   "kind": "student-thinking",
+   "see": "A student writes Box 1’s surface area as 116.64 square centimeters: two squares and four sides.",
+   "means": "They know surface area adds the faces. The box is open-top, so it has one square, not two.",
+   "say": "Look inside your box. How many faces does it have?",
+   "dont": "Take off a square for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
    "id": "m4",
    "activityId": "15.2",
    "kind": "run-routine",
@@ -128,39 +158,11 @@
    ]
   },
   {
-   "id": "m6",
-   "activityId": "15.2",
-   "kind": "im-misconception",
-   "see": "A student fills in the first table and says: “Box 1’s surface area is 87.5 centimeters.”",
-   "means": "Their area is right: the bottom plus four sides. The unit isn’t: area is in square centimeters.",
-   "say": "Centimeters or square centimeters? How do you know?",
-   "dont": "Write “sq cm” in their table for them.",
-   "from": "im",
-   "sayFrom": "premo",
-   "evidence": "Students may neglect to attend to units of measurement when calculating area. Encourage them to attend to the units being used.",
-   "rehearse": true,
-   "criteria": [
-    "Kept their surface area as right",
-    "Asked which unit fits an area",
-    "Didn’t write the unit for them"
-   ]
-  },
-  {
-   "id": "m8",
-   "activityId": "15.2",
-   "kind": "student-thinking",
-   "see": "A student writes Box 1’s surface area as 116.64 square centimeters: two squares and four sides.",
-   "means": "They know surface area adds the faces. The box is open-top, so it has one square, not two.",
-   "say": "Look inside your box. How many faces does it have?",
-   "dont": "Take off a square for them.",
-   "from": "premo",
-   "sayFrom": "premo"
-  },
-  {
    "id": "m7",
    "activityId": "15.2",
    "kind": "language",
    "see": "In group talk, a student says: “Box 3’s paper is 2.007 times Box 1’s, not 2. So our prediction was wrong.”",
+   "routine": "MLR8: Discussion Supports",
    "means": "They divided well and compared with the prediction. They haven’t yet weighed 2.007 against measurement error, so a close match reads as wrong.",
    "byBand": {
     "emerging": {
@@ -368,7 +370,7 @@
   "“How does this influence the way you record a result?”"
  ],
  "inClass": {
-  "launch": "“Today we measure our boxes and test yesterday’s predictions. First, we read the task three times.”",
+  "launch": "“Today we measure our boxes and test yesterday’s predictions. First, we read the task three times.” Day 1 ends with every group’s box predictions written down and kept for Day 2.",
   "launchFrom": "premo",
   "momentIds": [
    "m6",

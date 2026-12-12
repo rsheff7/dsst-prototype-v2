@@ -163,11 +163,11 @@
         "prompts": [
           "Why might the numbers in blue be called partial products?",
           "What calculation would give us the 72? What about the 240?",
-          "Why is it fine to write 24 without the zero at the end?"
+          "How are the partial products in Calculation A different from those in Calculation B? How are they similar?"
         ],
         "stamps": [
           "A partial product is the product of parts of the factors, and the area of one region.",
-          "Calculation B multiplies 24 by each digit of 13: 3 × 24 = 72 and 10 × 24 = 240."
+          "Calculation B multiplies 24 by each part of 13: 3 × 24 = 72 and 10 × 24 = 240."
         ]
       },
       "responses": [
@@ -289,8 +289,8 @@
       ],
       "pairs": [
         {
-          "error": "Splitting 1.2 into 0.6 and 0.6, not 1 and 0.2.",
-          "bpq": "What are 1.2’s ones? Its tenths?"
+          "error": "Splitting 2.5 into 1.5 and 1, not 2 and 0.5.",
+          "bpq": "What are 2.5’s ones? Its tenths?"
         },
         {
           "error": "Writing C beside Calculation B’s 0.5, since region C is 0.5 too.",
@@ -319,7 +319,7 @@
         ]
       },
       "responses": [
-        "Ask: “What are 1.2’s ones? Its tenths?” If they stay stuck, give one label and let them find the other (IM).",
+        "Ask: “What are 2.5’s ones? Its tenths?” If they stay stuck, give one label and let them find the other (IM).",
         "Ask: “Which digit of 1.2 made this row?” Then: “Which regions are 0.2 tall?” Let the student write A + B."
       ]
     }
