@@ -241,7 +241,13 @@ function activity(block, purposes, tg) {
     alignment: alignment(header),
     narrative,
     launch: launchPart.rest,
-    task,
+    // Premo lines the TG transcription adds to a task, after the IM line they follow (or at the end):
+    // 7.8.19's info-gap card text, which IM's web page shows only as an image. Bracketed, never IM's words.
+    task: (t.taskAdd ?? []).reduce((lines, add) => {
+      const at = add.after ? lines.findIndex((l) => l.startsWith(add.after)) : -1;
+      if (add.after && at < 0) throw new Error(`${id}: taskAdd.after "${add.after}" matches no task line`);
+      return at < 0 ? [...lines, ...add.lines] : [...lines.slice(0, at + 1), ...add.lines, ...lines.slice(at + 1)];
+    }, task),
     response: t.response ?? null,
     misconceptions,
     synthesis: synthPart.rest,

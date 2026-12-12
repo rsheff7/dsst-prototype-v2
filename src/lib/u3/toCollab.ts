@@ -52,6 +52,8 @@ export function plainMath(text: string): string {
   return text
     // IM's titles and goals write some maths as $x+p=q$ (see MathText): read it as \( … \).
     .replace(/(?<![\\\w])\$(?=[a-zA-Z\\])([^$\n]*?\S)\$/g, '\\($1\\)')
+    // …and IM's titles that open on a digit ($0.75t-21$, $2(x+3)$): no spaces and a letter inside, so "$5" stays money.
+    .replace(/(?<![\\\w])\$(\d[^$\s]*[a-zA-Z][^$\s]*)\$/g, '\\($1\\)')
     .replace(/(\d)\\\((\s*\\frac)/g, '$1 \\($2')
     .replace(/\\\$/g, '$')
     .replace(/\\\(([\s\S]*?)\\\)/g, (_, tex: string) =>
@@ -175,7 +177,7 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
       success_signals: ts(strategies(a.id)),
       teacher_moves: pairs(a.id).map((p) => ({ text: t(p.bpq) })),
       causal_link: null,
-      extension: a.extension ? ts(proseLines(a.extension.task).lines).join(' ') || null : null,
+      extension: a.extension ? ts(proseLines(a.extension.task).lines).join('\n') || null : null,
     };
   });
   // As Prep counts it: optional activities aren't in the lesson's time.
@@ -425,7 +427,11 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
     decision_guide: { activities: moves },
     elsf_inference: { activities: elsf },
     mlr_inference: { activities: mlrs },
-    lesson_synthesis: { prompt: ts(proseLines(synthesis).lines).join(' '), builds_on: [], from_im: true, im_omitted: proseLines(synthesis).dropped },
+    // 6.7.19 and 7.6.23: IM gives no lesson synthesis. Without a prompt the close card vanished and the
+    // page just stopped, so say so and close on Premo's own check (from the plan, marked as not IM's).
+    lesson_synthesis: synthesis.length
+      ? { prompt: ts(proseLines(synthesis).lines).join(' '), builds_on: [], from_im: true, im_omitted: proseLines(synthesis).dropped }
+      : { prompt: `IM has no lesson synthesis for this lesson. Close with Premo’s check: ${t(plan.lessonSynthesis.check.question)}`, builds_on: [], from_im: false, im_omitted: false },
     language_notes: im.activities.map((a) => ({
       activity_id: a.id,
       barriers: ts(actPlan(a.id)?.barriers ?? []),

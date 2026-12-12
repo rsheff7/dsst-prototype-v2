@@ -321,8 +321,8 @@ function PlanActivityRow({
         </div>
       )}
 
-      {/* Tiles flow horizontally, full width */}
-      <div className="qr-activity-tilegrid px-3 py-3 flex flex-row gap-2 overflow-x-auto">
+      {/* Tiles wrap onto a second row rather than hiding the fourth and fifth crux moments off to the side. */}
+      <div className="qr-activity-tilegrid px-3 py-3 flex flex-row flex-wrap gap-2">
         {wba.tiles.map((tile, i) => (
           <PlanTile key={i} tile={tile} />
         ))}

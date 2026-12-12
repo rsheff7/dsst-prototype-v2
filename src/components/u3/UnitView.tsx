@@ -120,17 +120,17 @@ export default function UnitView({
           IM’s Check Your Readiness is a short pre-test to give before the unit starts. These are its items that point to the
           lessons built here, with what IM says to do if most students struggle.
         </p>
-        {UNIT.readinessCheck.map((r) => (
+        {/* In the order a teacher meets them: by the lesson that first needs each item, then IM's item number. */}
+        {[...UNIT.readinessCheck]
+          .sort((x, y) => Number(x.firstIn.split('.')[2]) - Number(y.firstIn.split('.')[2]) || x.item - y.item)
+          .map((r) => (
           <details key={r.item}>
             <summary>
               Item {r.item} · first needed in {r.firstIn}
             </summary>
             <div style={{ display: 'grid', gap: 8, marginTop: 8 }}>
-              {r.task.map((t, i) => (
-                <p key={i}>
-                  <MathText>{t}</MathText>
-                </p>
-              ))}
+              {/* IMLines, so IM's figures (7.7 Item 7, 7.8 Item 1) show as figures or their descriptions, not raw "[image: …]". */}
+              <IMLines lines={r.task} />
               {r.note.map((n, i) => (
                 <p key={i} className={s.muted}>
                   <MathText>{n}</MathText>

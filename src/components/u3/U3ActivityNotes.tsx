@@ -156,7 +156,7 @@ export function U3Library({ lesson }: { lesson: ImLesson }) {
       {lesson.activities.map((a) => (
         <details key={a.id} className={s.noteAct}>
           <summary>
-            {a.id} {a.title}
+            {a.id} <MathText>{a.title}</MathText>
           </summary>
           <U3ActivityNotes a={a} />
         </details>
@@ -168,7 +168,7 @@ export function U3Library({ lesson }: { lesson: ImLesson }) {
       {lesson.coolDown.task && (
         <details className={s.noteAct}>
           <summary>
-            {lesson.coolDown.id} Cool-down: {lesson.coolDown.title}
+            {lesson.coolDown.id} Cool-down: <MathText>{lesson.coolDown.title}</MathText>
           </summary>
           <IMLines lines={lesson.coolDown.task} />
           <span className={s.lab}>Student response</span>

@@ -15,6 +15,31 @@ Whether real dot plots and cards are readable at 270–343px still needs a check
 
 No console errors. ≤ and ≥ render correctly.
 
+## Status (2026-12-12, after Robert's go-ahead)
+- **Fixed on `pilot-units`:**
+  - A1: `[diagram: …]` figure descriptions in the 7.8.13, 7.8.15, 7.8.17, 7.8.18 and 7.8.19
+    cool-downs and in the 6.5, 6.6, 6.7 and 6.8 readiness items, read from the page images.
+    A scan of every pilot cool-down and crux found no others.
+  - A2: long inline maths breaks after a top-level =, +, < or >; 6.8.10, 7.6.22, 6.5.12, 6.6.14
+    and 7.6.19 hold at 375px.
+  - A3:
+    - 7.8.19's 19.2 task carries IM's printed card text, with the two roles as two lists.
+    - 7.7.11 says its cards are on IM's blackline master. This uses a new `taskAdd` field in the
+      tg file; the extractor appends the lines, bracketed as Premo's.
+  - A4: crux tiles wrap.
+  - A5: `$…$` maths that opens on a digit renders (7.6.23, 7.6.8, 7.6.18 titles).
+  - A6:
+    - Step 3 reads "Write the Closing Check" when IM has no cool-down.
+    - Empty IM synthesis blocks say so.
+    - Collab gets a close card with Premo's check.
+  - A7: Collab keeps the extension's line breaks.
+  - A8: readiness items render their figures and sort by the lesson that first needs them.
+  - The welcome button names the grade (B13, part).
+- **Open:**
+  - A6's lesson-level "optional lesson" banner (a content call).
+  - A9, the 7.6 heading.
+  - Everything in B is written up for Neil in `docs/FOR-NEIL-design-review-2026-12-12.md`.
+
 ## A. New to the pilot units
 
 ### Blockers

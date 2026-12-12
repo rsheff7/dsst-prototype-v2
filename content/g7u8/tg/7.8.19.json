@@ -12,6 +12,28 @@
       "extensionResponse": null
     },
     "19.2": {
+      "taskAdd": [
+        {
+          "lines": [
+            "[cards: IM’s problem and data cards, as printed on Teacher Guide page 330. IM’s web page shows them only as an image.]",
+            "Problem Card 1: A chewing gum company records the amount of time, in minutes, it takes for a person to find that the gum has lost its flavor for two different flavors of gum. A sample of 20 people is used for mint and another sample of 20 people is used for cinnamon gum. Is there a meaningful difference in the amount of time for the different flavors? Explain your reasoning.",
+            "Data Card 1:",
+            "The distributions are not symmetric",
+            "Mean for mint: 74.5 minutes",
+            "Median for mint: 65 minutes",
+            "IQR for mint: 20 minutes",
+            "MAD for mint: 20.9 minutes",
+            "Mean for cinnamon: 108.75 minutes",
+            "Median for cinnamon: 112.5 minutes",
+            "IQR for cinnamon: 22.5 minutes",
+            "MAD for cinnamon: 21.5 minutes",
+            "Problem Card 2: A grade 8 English teacher is interested in grammar scores for students coming from the two grade 7 English teachers. Is there a meaningful difference in the means for student scores on a pretest coming from each grade 7 teacher based on the samples? Explain your reasoning.",
+            "Data Card 2:",
+            "Scores from Teacher A: 70, 75, 80, 80, 80, 85, 85, 85, 90, 95",
+            "Scores from Teacher B: 70, 70, 70, 75, 75, 80, 80, 80, 90, 100"
+          ]
+        }
+      ],
       "response": [
         "1. There is a meaningful difference. Since the data is not symmetric, it makes sense to use the median and IQR to compare the data. The medians are more than 2 IQRs apart (\\(112.5 - 65 > 2 \\boldcdot 22.5\\)), so there is a meaningful difference between the flavors.",
         "2. No. The mean for teacher A is 83 and MAD is 5.4. The mean for teacher B is 79 and the MAD is 7. So, the difference in means is less than 2 MADs apart (\\(83 - 79 < 2 \\boldcdot 7\\))."
@@ -31,6 +53,7 @@
   "coolDown": {
     "task": [
       "Use the box plot to answer the questions.",
+      "[diagram: a box plot above a number line, 40 to 78, labeled every 2. Left whisker from 42 to 46; box from 46 to 52 with a vertical line at 48; right whisker from 52 to 55.]",
       "1. What measure of center is shown in the box plot? What measure of variability? What are the values for each of these characteristics?",
       "2. Draw another box plot with the same measure of variability that is meaningfully different from the one shown."
     ],

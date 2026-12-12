@@ -509,7 +509,7 @@ function ActivityCard({
                   For students who finish early
                 </p>
                 <div className="rounded-lg border-2 border-dashed border-line p-3">
-                  <p className="text-[13.5px] text-ink-muted leading-relaxed">{activity.extension}</p>
+                  <p className="text-[13.5px] text-ink-muted leading-relaxed whitespace-pre-line">{activity.extension}</p>
                 </div>
               </div>
             )}

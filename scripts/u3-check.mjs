@@ -314,7 +314,8 @@ for (const f of planFiles) {
   // The quick check must not give away the cool-down.
   if (ls?.check?.question && (im.coolDown.task ?? []).some((l) => l.length > 20 && ls.check.question.includes(l.slice(0, 20)))) err(at, 'lessonSynthesis.check repeats the cool-down');
   const nums = (s) => new Set((s.match(/\d+(?:\.\d+)?/g) ?? []).filter((n) => Number(n) > 2));
-  const coolNums = nums((im.coolDown.task ?? []).join(' '));
+  // Figure lines ([diagram: …] dot positions, [image: …] alt text) aren't numbers a student works with.
+  const coolNums = nums((im.coolDown.task ?? []).filter((l) => !/^\[(diagram|image)/.test(l)).join(' '));
   const shared = [...nums(ls?.check?.question ?? '')].filter((n) => coolNums.has(n));
   if (shared.length > 1) err(at, `lessonSynthesis.check reuses the cool-down’s numbers (${shared.join(', ')})`);
   if (!pl.beforeClass?.length) err(at, 'beforeClass is empty');

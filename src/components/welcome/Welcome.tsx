@@ -208,7 +208,7 @@ export default function Welcome({ units }: { units: WelcomeUnit[] }) {
         <div className={s.footIn}>
           {href && chosen && picked ? (
             <Link className={s.go} href={href} onClick={() => remember({})}>
-              Open {chosen.label} · Unit {picked.code.split('.')[1]} →
+              Open {chosen.label} · Grade {picked.code.split('.')[0]}, Unit {picked.code.split('.')[1]} →
             </Link>
           ) : (
             <span className={`${s.go} ${s.goOff}`} aria-disabled="true">

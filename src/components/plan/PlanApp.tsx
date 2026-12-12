@@ -259,6 +259,8 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
   const chosen = useMemo(() => im.activities.filter((a) => a.id === cruxId || st.activitiesSelected.includes(a.id)).map((a) => a.id), [im.activities, st.activitiesSelected, cruxId]);
   const crux = actIm(cruxId)!;
   const hasCool = (im.coolDown.task ?? []).length > 0;
+  // A lesson IM gives no cool-down (6.3.17, 6.7.19, 7.6.23, 7.7.17, 7.8.20) plans the closing check in Step 3 instead.
+  const stepName = (k: StepKey) => (k === 'coolDown' && !hasCool ? 'Write the Closing Check' : STEPS.find((x) => x.key === k)!.name);
 
   const actOf = (id: string): ActPlan => st.act[id] ?? freshAct();
   const setAct = (id: string, fn: (a: ActPlan) => Partial<ActPlan>) =>
@@ -425,9 +427,16 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
           keyIdeas: pathway.keyIdeas,
           close: (
             <div className={s.stack} style={{ gap: 6 }}>
-              <span className={s.lab}>Lesson synthesis · IM</span>
-              <IMLines lines={v13?.lessonSynthesis.length ? v13.lessonSynthesis : im.lessonSynthesis} />
-              <ImCredit />
+              {(v13?.lessonSynthesis.length ? v13.lessonSynthesis : im.lessonSynthesis).length > 0 ? (
+                <>
+                  <span className={s.lab}>Lesson synthesis · IM</span>
+                  <IMLines lines={v13?.lessonSynthesis.length ? v13.lessonSynthesis : im.lessonSynthesis} />
+                  <ImCredit />
+                </>
+              ) : (
+                // 6.7.19 and 7.6.23: IM gives no lesson synthesis, so say so rather than show an empty heading.
+                <p className={s.muted}>IM has no lesson synthesis for this lesson. Close on the learning goal and the closing check in Step 5.</p>
+              )}
             </div>
           ),
         }}
@@ -1211,7 +1220,7 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
   const seenFirst = (...keys: string[]) => keys.some((key) => !!st.reveals[key] && !st.reveals[key].withInput);
   const keyLabel = (key: string) => {
     const step = STEPS.find((x) => x.key === key);
-    if (step) return step.name;
+    if (step) return stepName(step.key);
     const [id, card] = key.split(':') as [string, ActCard];
     return `${id} ${card} ${CARD_NAME[card] ?? ''}`.trim();
   };
@@ -1781,11 +1790,11 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
     if (k === 'activities') {
       if (cursor === 'select') return btn(chosen.length ? `Start ${chosen[0]}: 4A ${CARD_NAME['4A']}` : 'Choose an activity', () => goCursor(seq[1]), !chosen.length);
       const nx = seq[curIdx + 1];
-      if (!nx) return btn(`Done · Next: Step 5 “${STEPS[4].name}”`, cardDoneNext);
+      if (!nx) return btn(`Done · Next: Step 5 “${stepName(STEPS[4].key)}”`, cardDoneNext);
       const [nid, ncard] = nx.split(':') as [string, ActCard];
       return btn(`Done · Next: ${nid !== cursor.split(':')[0] ? `${nid} ` : ''}${ncard} ${CARD_NAME[ncard]}`, cardDoneNext);
     }
-    return btn(`Next: Step ${stepIdx + 2} “${STEPS[stepIdx + 1].name}”`, nextStep);
+    return btn(`Next: Step ${stepIdx + 2} “${stepName(STEPS[stepIdx + 1].key)}”`, nextStep);
   };
   const STEP_VIEWS: Record<StepKey, () => ReactNode> = {
     endGoal: stepGoal,
@@ -1841,7 +1850,7 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
                   }}
                 >
                   <span className={p.num}>{i + 1}</span>
-                  <span className={p.label}>{x.name}</span>
+                  <span className={p.label}>{stepName(x.key)}</span>
                   <span className={p.status}>{isDone ? '✓' : isCurrent ? '●' : `${minutes(x.key, x.min)} min`}</span>
                 </button>
               );
@@ -1858,7 +1867,7 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
               }}
             >
               {Icon.play}
-              {st.started ? `Resume: ${STEPS[stepIdx].name}` : 'Start planning'}
+              {st.started ? `Resume: ${stepName(STEPS[stepIdx].key)}` : 'Start planning'}
             </button>
             <button type="button" className={p.resetIcon} aria-label="Start over" title="Start over" onClick={() => setConfirmReset(true)}>
               {Icon.reset}
@@ -1901,8 +1910,8 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
             <span className={s.eyebrow}>
               Step {stepIdx + 1} · About {minutes(x.key, x.min)} min
             </span>
-            <SecTag sec={sectionOfStep(x.key)} />
-            <h2>{x.name}</h2>
+            <SecTag sec={x.key === 'coolDown' && !hasCool ? null : sectionOfStep(x.key)} />
+            <h2>{stepName(x.key)}</h2>
           </header>
           {STEP_VIEWS[x.key]()}
           {x.key !== 'activities' && x.key !== 'record' && <div style={{ marginTop: 16 }}>{flagBox(x.key)}</div>}

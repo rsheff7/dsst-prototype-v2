@@ -1,6 +1,6 @@
 'use client';
 
-import { createContext, useContext, useEffect, useId, useRef, useState } from 'react';
+import { Fragment, createContext, useContext, useEffect, useId, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
 import { createPortal } from 'react-dom';
 import s from './u3.module.css';
@@ -80,12 +80,46 @@ function renderMath(tex: string, key: string): ReactNode {
   return out;
 }
 
+// A long expression (6.8.10's "(11-7)+(11-9)+…=12") would widen a phone screen if kept on one
+// line. It may break only after a top-level =, +, < or > (outside brackets), so each term stays whole.
+const BREAK_AFTER = 24;
+function mathChunks(tex: string): string[] {
+  if (tex.length <= BREAK_AFTER) return [tex];
+  const out: string[] = [];
+  let depth = 0;
+  let from = 0;
+  for (let j = 0; j < tex.length; j++) {
+    const c = tex[j];
+    if (c === '{' || c === '(' || c === '[') depth++;
+    else if (c === '}' || c === ')' || c === ']') depth = Math.max(0, depth - 1);
+    else if (depth === 0 && /[=+<>]/.test(c) && j > from) {
+      let end = j + 1;
+      while (tex[end] === ' ') end++;
+      out.push(tex.slice(from, end));
+      from = end;
+      j = end - 1;
+    } else if (depth === 0 && tex.startsWith('\\', j)) {
+      const cmd = /^\\(leq|geq|le|ge|neq|approx)\b/.exec(tex.slice(j));
+      if (cmd && j > from) {
+        let end = j + cmd[0].length;
+        while (tex[end] === ' ') end++;
+        out.push(tex.slice(from, end));
+        from = end;
+        j = end - 1;
+      }
+    }
+  }
+  if (from < tex.length) out.push(tex.slice(from));
+  return out.length > 1 ? out : [tex];
+}
+
 export function MathText({ children }: { children: string | null | undefined }) {
   if (!children) return null;
   // Some IM lines use $…$ around maths ($\frac14$, and in titles and goals $x+p=q$), and \% outside
   // math: read both. Only $…$ that opens on a command or a letter is maths, so "$5 and $6" stays money.
   const parts = children
     .replace(/(?<![\\\w])\$(?=[a-zA-Z\\])([^$\n]*?\S)\$/g, '\\($1\\)')
+    .replace(/(?<![\\\w])\$(\d[^$\s]*[a-zA-Z][^$\s]*)\$/g, '\\($1\\)')
     .replace(/\\\$/g, '$')
     .split(/\\\(|\\\)/)
     .map((p, i) => (i % 2 ? p : p.replace(/\\%/g, '%')));
@@ -93,9 +127,20 @@ export function MathText({ children }: { children: string | null | undefined }) 
     <>
       {parts.map((p, i) =>
         i % 2 ? (
-          <span key={i} className={s.math}>
-            {renderMath(p, String(i))}
-          </span>
+          mathChunks(p).length > 1 ? (
+            <span key={i} className={s.mathLong}>
+              {mathChunks(p).map((c, j) => (
+                <Fragment key={j}>
+                  {j > 0 && <wbr />}
+                  <span className={s.math}>{renderMath(c, `${i}.${j}`)}</span>
+                </Fragment>
+              ))}
+            </span>
+          ) : (
+            <span key={i} className={s.math}>
+              {renderMath(p, String(i))}
+            </span>
+          )
         ) : (
           p
         ),
@@ -293,7 +338,9 @@ export function IMLines({ lines, className, fill }: { lines: string[] | null | u
       const last = blocks[blocks.length - 1];
       // Short lines after a line that ends in a colon are IM's list items.
       const listing = last && ((last.kind === 'p' && /:$/.test(last.text)) || last.kind === 'ul');
-      if (listing && !/^\[image(#\d+)?:/.test(text) && text.split(/\s+/).length <= 30 && !noteFor(l)) {
+      // A line that itself ends in a colon opens a new list (7.8.19's two info-gap roles), and Premo's
+      // bracketed [diagram: …] and [cards: …] lines are paragraphs, as figures are.
+      if (listing && !/^\[(image(#\d+)?|diagram|cards):/.test(text) && !/:$/.test(text) && text.split(/\s+/).length <= 30 && !noteFor(l)) {
         if (last.kind === 'ul') last.items.push(text);
         else blocks.push({ kind: 'ul', items: [text] });
       } else {
