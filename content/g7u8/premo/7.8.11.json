@@ -1,0 +1,433 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 11.3 (Family Heights). Students compare Noah’s and Jada’s families with values, and IM’s synthesis sets the rule the unit uses: a large difference is a difference in means more than twice the larger MAD. The cool-down applies that rule to two neighborhoods. 11.2 (More Team Heights) was the other choice; it compares groups informally and reviews dot plots, means and MAD (IM: “students are only expected to informally compare the groups”), and its support, MLR8, can’t run the plan’s synthesis (MLR1 or MLR2).",
+  "IM’s English-learner support for 11.3 is MLR2 Collect and Display, at the launch: record students’ words as they compare the families, in pairs and in the discussion. The run-routine (m4) follows it; the breakdown (m8) is the teacher writing the math word in place of the student’s words.",
+  "Testable object: each pair’s family comparison, written with values (IM’s launch: “try to give some values to help back up their comparison”). The synthesis tests it: the families’ means differ by about as much as the teams’, but the difference is only about 1.2 times the larger MAD.",
+  "Goal: IM gives three learning goals. The cool-down tests goal 3 (decide whether two neighborhoods are very different from the difference in means and the larger MAD), with goal 1 (mean and MAD) on the way. The plan’s CLO is built on goal 3.",
+  "unit.json’s language progression lists Lesson 11 under describe (“observations about data sets”) and compare (“heights of two groups”). Productive terms: mean, median, dot plot; receptive: mean absolute deviation (MAD), distribution, very different, overlap. The CLO function is compare, with justify from goal 3. Precise terms: mean, median, dot plot and MAD (the rule needs it; it is receptive in unit.json, productive in Lesson 12).",
+  "IM’s own moments: showing the volleyball team is much taller (m1, IM’s warm-up purpose), comparing totals (m2, IM’s response), Elena’s center-only answer (m3, IM’s sample response, a fair answer weighed against overlap), Collect and Display and its slipping (m4, m8), the same difference as the teams (m5, IM’s synthesis), the larger MAD (m9, IM’s rule). Premo’s: the tallest person only (m6), the language moment (m7), 1.66 compared with 2 minutes (m10).",
+  "Math checked by hand. Gymnastics: sum 753, mean 62.75, median 63, MAD 29.5 ÷ 12 ≈ 2.46. Volleyball: sum 938, mean 78.17, median 79, MAD ≈ 2.31. Difference 15.42; 15.42 ÷ 2.46 ≈ 6.3. Tennis: sum 789, mean 71.73, median 73. Badminton: sum 467, mean 66.71, median 66. Totals differ by 322; means by about 5; medians by 7.",
+  "Families: Noah 360 ÷ 7 ≈ 51.43, median 52, MAD ≈ 13.22; Jada 468 ÷ 7 ≈ 66.86, median 70, MAD ≈ 7.06. Difference 15.43; 15.43 ÷ 13.22 ≈ 1.2 (with Jada’s MAD it would be about 2.2, the error in m9). Extension: 504 ÷ 9 = 56; new median 68.",
+  "11.4: A = 5, 5, 5.25, 5.5, 5.75, 6, 6.5, mean 39 ÷ 7 ≈ 5.57, MAD ≈ 0.44. B = 0.5, 0.75, 1.5, 1.5, 2, 3.75, 4.25, 5, mean 2.41, MAD ≈ 1.44. C = 3.5 (3), 4 (3), 4.25, 4.5, mean 3.91, MAD ≈ 0.30. A–C 1.66 ≈ 3.8 MADs; A–B 3.16 ≈ 2.2; B–C 1.5 ≈ 1.04. The fourth album (8, MAD 1.2) is 2.43 from A, about 2.03 times 1.2: very different, but only just. Cool-down: means 75 and 124, MADs 15 and 15.6, 49 ÷ 15.6 ≈ 3.1.",
+  "IM’s text, kept as written: 11.2 responses say the total height of each team “is 185 inches” and “is 322 inches … greater than”; both are differences of totals. 11.4 response 4 says the fourth album is very different from the others; against A it is only just over 2 MADs.",
+  "Three Reads at the 11.3 launch is tight: IM’s launch already has three weight questions and 1 minute of think time in 15 minutes. The cut keeps each read to a sentence."
+ ],
+ "crux": "11.3",
+ "cruxWhy": "11.3 is where the difference in means meets the MAD. IM’s synthesis sets the rule: a large difference is more than twice the larger MAD. The cool-down uses that rule. IM’s language support for 11.3 is Collect and Display.",
+ "object": {
+  "name": "the family comparison",
+  "what": "Each pair’s written comparison of Noah’s and Jada’s family heights, with values to back it up. IM’s discussion then tests it: is a 15.43-inch difference in means large for these families?"
+ },
+ "goal": "Students find the mean and MAD of two groups. They decide whether the groups are very different by comparing the difference in means with the larger MAD.",
+ "rigorCheck": "Does every pair still write a family comparison with values, and test it against the rule, before the cool-down?",
+ "watchFor": {
+  "11.1": "“That one is really tall. So the volleyball team is taller.”",
+  "11.2": "“Tennis is 322 inches taller.”",
+  "11.3": "“The means differ by 15.43, same as the teams. Just as different.”",
+  "11.4": "“A and C differ by 1.66. Less than 2, so not very different.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "11.1",
+   "kind": "student-thinking",
+   "see": "A student notices: “The volleyball team is taller.” Asked how they know, they point to the tallest dot.",
+   "means": "They see the difference. Showing it for the whole team, not one player, is what the lesson builds on.",
+   "say": "Is every volleyball player taller than every gymnast?",
+   "dont": "Tell them all the volleyball heights are over 70.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "the methods of showing that the volleyball team is much taller than the gymnastic team are the important discussion points."
+  },
+  {
+   "id": "m2",
+   "activityId": "11.2",
+   "kind": "student-thinking",
+   "see": "For the tennis and badminton teams, a student writes: “Tennis is 322 inches taller. Tennis wins.”",
+   "means": "Adding up worked for two teams of 12. Tennis has 11 players and badminton 7, so the totals compare team size too.",
+   "say": "How many players are on each team?",
+   "dont": "Tell them to use the mean instead.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "however, it does not make sense to compare the totals, because the tennis team had more people.",
+   "rehearse": true,
+   "criteria": [
+    "Asked how many players each team has",
+    "Let the student see what the total compares",
+    "Didn’t tell them to use the mean"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "11.2",
+   "kind": "student-thinking",
+   "see": "On Elena and Lin, a student writes: “I agree with Elena. The tennis mean is about 5 inches more.”",
+   "means": "Comparing centers is fair, as IM says. But the dot plots overlap a lot: the tallest badminton player, 73, is taller than 5 tennis players.",
+   "say": "Look at your dot plots. Is every tennis player taller?",
+   "dont": "Tell them Lin is right.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "I agree with Elena because the center of the distribution for the tennis team is greater than the center for the badminton team.",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the dot plots",
+    "Asked about overlap as well as the center",
+    "Didn’t say who is right"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "11.3",
+   "kind": "run-routine",
+   "routine": "MLR2: Collect and Display",
+   "see": "Pairs start comparing Noah’s and Jada’s families. You circulate with a blank display, listening to how they compare.",
+   "means": "Collect and Display puts students’ own words, like “taller on average” or “mixed together,” where the rule can build on them.",
+   "say": "How are you comparing the families? I’ll write your words.",
+   "runSheet": [
+    {
+     "step": "As pairs work, circulate and listen to how they compare the families (IM)."
+    },
+    {
+     "step": "Record their words and phrases on the display, as they say them (IM)."
+    },
+    {
+     "step": "In the discussion, keep recording. Write “mean,” “MAD” and “overlap” beside the phrases that use them."
+    },
+    {
+     "step": "Invite students to borrow from, or add to, the display for the rest of the lesson (IM)."
+    }
+   ],
+   "dont": "Write only the words you hoped to hear.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Record the words and phrases students use on a display for all to see.",
+   "rehearse": true,
+   "criteria": [
+    "Wrote students’ own words on the display",
+    "Listened in on pairs, not only the class",
+    "Invited students to borrow from the display"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "11.3",
+   "kind": "student-thinking",
+   "see": "A student writes: “The means differ by 15.43, same as the teams. So the families are just as different.”",
+   "means": "They compare centers well. But the families’ heights are far more spread out, so the same gap means less here.",
+   "say": "Are the families as spread out as the teams?",
+   "dont": "Give them the rule before the discussion.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The difference in means for the two families is about the same as between the two teams.",
+   "rehearse": true,
+   "criteria": [
+    "Asked about spread, not only the means",
+    "Let the student compare the two spreads",
+    "Didn’t give the rule before the discussion"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "11.3",
+   "kind": "student-thinking",
+   "see": "A student writes: “Jada’s family is taller. Her tallest is 77 and Noah’s is 71.”",
+   "means": "Two people stand in for seven. IM’s answer looks at overlap: Noah’s tallest is 22 inches taller than Jada’s shortest.",
+   "say": "What about the rest of each family?",
+   "dont": "Tell them to find the means.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m7",
+   "activityId": "11.3",
+   "kind": "language",
+   "see": "Asked to compare, a student points at the two means and says: “Jada’s family. Bigger. 15.”",
+   "means": "They found the difference in means, which matters. They need words for what the 15 is, and whether it is large.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to the two means. Which family is taller on average?",
+     "move": "They point to each family’s mean, then try the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark each family’s mean on the dot plots and point to the gap."
+    },
+    "developing": {
+     "say": "What is the 15? Say it with the frame.",
+     "move": "With the supports for their level, they say the difference in means and compare it with the MAD. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw a bar for the difference in means beside a bar for the larger MAD."
+    },
+    "expanding": {
+     "say": "Is 15 inches a big difference for these families?",
+     "move": "They say whether the difference is large, compared with how spread out the heights are. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They shade where the two families’ dot plots overlap."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what the difference means",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "11.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "In the discussion, a student says: “Their heights are kind of mixed together.” You nod and write “overlap” on the display.",
+   "means": "Their words are gone, so they can’t see or borrow them. IM collects students’ own language, then the math word goes beside it.",
+   "say": "Say that again. I’ll write your words, then add “overlap.”",
+   "dont": "Write the math word in place of the student’s words.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Invite students to borrow from—or add more language to—the display throughout the remainder of the lesson.",
+   "rehearse": true,
+   "criteria": [
+    "Wrote the student’s own words first",
+    "Added the math word beside them",
+    "Didn’t replace their words with the term"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "11.3",
+   "kind": "im-misconception",
+   "see": "Doing the families in the discussion, a student divides by Jada’s MAD: “15.43 divided by 7.06 is about 2.2. Very different.”",
+   "means": "They run the rule’s steps. IM uses the larger MAD, Noah’s 13.22, which gives about 1.2.",
+   "say": "Which family’s MAD is larger? Which one does the rule use?",
+   "dont": "Redo the division for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If the mean absolute deviation is different for each group, use the larger one for this calculation."
+  },
+  {
+   "id": "m10",
+   "activityId": "11.4",
+   "kind": "student-thinking",
+   "see": "A student writes: “A and C differ by 1.66 minutes. That’s less than 2, so not very different.”",
+   "means": "They compare the gap with 2 minutes. The rule compares it with 2 MADs: twice 0.44 is 0.88, so A and C are very different.",
+   "say": "Twice what? Which MAD goes with A and C?",
+   "dont": "Do the division for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "11.1",
+   "type": "build",
+   "says": "“The gymnastics team’s heights are all under 70 inches tall.”",
+   "why": "They read across each whole dot plot, not one dot.",
+   "shows": "They can show a difference with a value that splits the groups.",
+   "from": "im",
+   "evidence": "The gymnastics team’s heights are all under 70 inches tall."
+  },
+  {
+   "activityId": "11.2",
+   "type": "build",
+   "says": "“The mean height of the volleyball team is about 15.4 inches greater.”",
+   "why": "They find each team’s mean and subtract.",
+   "shows": "They use a measure of center to compare groups.",
+   "from": "im",
+   "evidence": "The mean height of the volleyball team is about 15.4 inches greater than the mean height of the gymnastics team"
+  },
+  {
+   "activityId": "11.2",
+   "type": "error",
+   "says": "“Tennis is 322 inches taller.”",
+   "why": "They compare totals, and the tennis team has more players.",
+   "shows": "They add carefully. Comparing groups of different sizes is next.",
+   "from": "im",
+   "evidence": "however, it does not make sense to compare the totals, because the tennis team had more people."
+  },
+  {
+   "activityId": "11.2",
+   "type": "almost",
+   "says": "“I agree with Elena. The tennis team’s center is greater.”",
+   "why": "They compare centers and leave out the overlap.",
+   "shows": "They use the center. Weighing it against the overlap is next.",
+   "from": "im",
+   "evidence": "I agree with Elena because the center of the distribution for the tennis team is greater than the center for the badminton team."
+  },
+  {
+   "activityId": "11.2",
+   "type": "stretch",
+   "says": "“I agree with Lin. Mixed together, you couldn’t tell who was on which team.”",
+   "why": "They judge the overlap, not just the centers.",
+   "shows": "They are ready for a rule that weighs center against spread.",
+   "from": "im",
+   "evidence": "If you mixed the people from both teams together into one group, you would not be able to determine who was a member of each team."
+  },
+  {
+   "activityId": "11.3",
+   "type": "error",
+   "says": "“The means differ by 15.43, same as the teams. Just as different.”",
+   "why": "They compare the means and leave out the spread.",
+   "shows": "They find and compare means. Weighing the spread is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.3",
+   "type": "build",
+   "says": "“Noah’s tallest is 22 inches taller than Jada’s shortest.”",
+   "why": "They look at how much the two families overlap.",
+   "shows": "They see the overlap the rule will measure.",
+   "from": "im",
+   "evidence": "The tallest person in Noah’s family is 22 inches taller than the shortest person in Jada’s family."
+  },
+  {
+   "activityId": "11.3",
+   "type": "language",
+   "says": "“Jada’s family. Bigger. 15.”",
+   "why": "The comparison is ahead of the words for it.",
+   "shows": "They found the difference in means. Saying what it means is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.3",
+   "type": "almost",
+   "says": "“Jada’s tallest is 77. Noah’s is 71.”",
+   "why": "Two people stand in for each family.",
+   "shows": "They compare values. Using the whole family is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.3",
+   "type": "error",
+   "says": "“15.43 divided by Jada’s MAD is about 2.2. Very different.”",
+   "why": "They divide by the smaller MAD.",
+   "shows": "They can run the rule. Choosing the larger MAD is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.3",
+   "type": "build",
+   "says": "“The difference in means is a little more than 1 time the MAD.”",
+   "why": "They divide the difference in means by the larger MAD.",
+   "shows": "They measure the gap in MADs, ready for the cool-down.",
+   "from": "im",
+   "evidence": "The difference in means is a little more than 1 time the measure of variability"
+  },
+  {
+   "activityId": "11.3",
+   "type": "stretch",
+   "says": "“With the twins, use the median: 52 and 68. Still a large difference.”",
+   "why": "Two babies of 18 inches pull Jada’s mean down to 56.",
+   "shows": "They choose a measure of center that fits the data.",
+   "from": "im",
+   "evidence": "The median of Noah’s family is 52 inches, and the new median for Jada’s family is 68 inches"
+  },
+  {
+   "activityId": "11.4",
+   "type": "error",
+   "says": "“A and C differ by 1.66. Less than 2, so not very different.”",
+   "why": "They compare the gap with 2 minutes, not 2 MADs.",
+   "shows": "They recall the 2. What it multiplies is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.4",
+   "type": "build",
+   "says": "“Dot plot A has a mean of 5.57 minutes, and dot plot C has a mean of 3.91 minutes.”",
+   "why": "They match each mean to where the dots balance.",
+   "shows": "They read a mean off a dot plot before calculating.",
+   "from": "im",
+   "evidence": "Dot plot A has a mean of 5.57 minutes, and dot plot C has a mean of 3.91 minutes."
+  }
+ ],
+ "predict": {
+  "context": "Pairs have the heights of Noah’s and Jada’s families, seven people each. They found earlier that the teams’ means differ by about 15 inches. Each pair writes a comparison with values to back it up.",
+  "question": "What values will pairs use to back up their family comparison?",
+  "countQuestion": "How many pairs will say something about spread or overlap, not only the means?",
+  "countUnit": "pairs will say something about spread or overlap.",
+  "tell": "If few do, many will say the families are as different as the teams. That is the fourth moment you’ll rehearse.",
+  "activityIds": [
+   "11.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR2: Collect and Display",
+  "phase": "launch",
+  "produceToday": [
+   "mean",
+   "median",
+   "dot plot",
+   "MAD",
+   "difference in means",
+   "overlap",
+   "times",
+   "so",
+   "because",
+   "although"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "As pairs compare, they point to each family’s mean and to the overlap. Their words go on the display. They can work it out first in any language they share with a partner.",
+    "frame": "The difference in means is ___. The larger MAD is ___. So the groups are ___.",
+    "does": "They can find which family is taller on average.",
+    "reaching": "Saying the difference in means and whether it is large.",
+    "stretch": "The difference in means is about ___ times the larger MAD, so the groups are ___."
+   },
+   "developing": {
+    "entry": "They compare the families with values, using their supports, and borrow words from the display. They can work it out first in any language they share with a partner.",
+    "frame": "The difference in means is about ___ times the larger MAD, so the groups are ___ because ___.",
+    "does": "They can find and subtract the two means.",
+    "reaching": "Comparing the difference in means with the spread.",
+    "stretch": "The means differ by about the same amount, but ___ because the MADs ___."
+   },
+   "expanding": {
+    "entry": "They say whether the difference is large for these groups, and revise their comparison with words from the display. They can work it out first in any language they share with a partner.",
+    "frame": "Although ___ has the greater mean, the groups are ___ because the difference in means is ___ times the larger MAD.",
+    "does": "They can explain what the MAD says about each group.",
+    "reaching": "Justifying very different or not with the rule, not just the means.",
+    "stretch": "Using the median instead of the mean, ___ because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "11.1",
+   "note": "If short, hear two noticings and one wondering. Keep how the dot plots show the volleyball team is taller."
+  },
+  {
+   "activityId": "11.2",
+   "note": "If short, do the volleyball question together and give pairs the tennis and badminton dot plots. Keep Elena and Lin."
+  },
+  {
+   "activityId": "11.3",
+   "note": "If short, ask one of IM’s three weight questions and keep each of the Three Reads to one sentence. Never cut the family comparison or the rule."
+  },
+  {
+   "activityId": "11.4",
+   "note": "Optional in IM. If short, skip it; keep the rule from 11.3 on the board for the cool-down."
+  }
+ ],
+ "neverCut": [
+  "Each pair writes the family comparison",
+  "Writing students’ own words on the display",
+  "Dividing the difference in means by the larger MAD",
+  "IM’s rule: more than twice the larger MAD"
+ ],
+ "inClass": {
+  "launch": "Compare the families. Give values that back up your comparison.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m5",
+   "m7",
+   "m8"
+  ],
+  "sequence": [
+   "A pair who made dot plots and looked at the overlap",
+   "A pair who compared the means",
+   "A pair who also found the MADs to account for the spread"
+  ]
+ },
+ "beforeClass": [
+  "A blank display for students’ words as they compare the families (IM’s Collect and Display).",
+  "The teams’ dot plots from the warm-up, ready to show again (IM).",
+  "Calculators for students who need them (IM)."
+ ]
+}

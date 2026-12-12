@@ -1,0 +1,62 @@
+{
+  "section": "Probabilities of Multi-step Events",
+  "activities": {
+    "10.1": {
+      "response": [
+        "3.6; Strategies vary. Possible strategies: \\(4.2 \\div 2 + 3 \\div 2\\) or \\(7.2 \\div 2\\).",
+        "3.6; Strategies vary. Possible strategies: Since there are three addends with an additional 3.6 in the parentheses and the divisor is one greater than in the previous problem, the result is the same as in the first problem (or \\(10.8 \\div 3\\)).",
+        "3.6; Strategies vary. Possible strategies: Since you are adding an additional 3.6 to the addends from the previous problem and there are now four addends with a divisor of 4, the result will be the same as in the previous problem (or \\(14.4 \\div 4\\)).",
+        "3.6; Strategies vary. Possible strategies: Since you are adding an additional 3.6 to the addends from the previous problem and there are now five addends with a divisor of 5, the result will be the same as in the previous problem (or \\(18 \\div 5\\))."
+      ],
+      "extensionResponse": null
+    },
+    "10.2": {
+      "response": [
+        "1. Answers vary.",
+        "2. Answers vary. Sample response: I estimate the probability to be \\(\\frac{3}{9}\\) since 3 of our 9 simulations had more than 2 white offspring.",
+        "3. If we did more trials, I expect the estimate to improve."
+      ],
+      "extensionResponse": [
+        "Answers vary. Sample response: Flip 4 coins. If they are all heads, that offspring is albino. Do this 5 times to represent the 5 offspring. Repeat this process many times to simulate many groups of 5 offspring and estimate the probability based on the cumulative fraction of groups that have at least 2 albino offspring."
+      ]
+    },
+    "10.3": {
+      "response": [
+        "Answers vary. Some sample responses:",
+        "1. Flip 5 coins. Heads represents a girl and tails represents a boy. If the coins land with 4 heads and 1 tail it will match the situation. After doing this 10 times, 1 of them had this result, so the probability should be about 0.1. It is fairly unusual.",
+        "2. Spin 3 spinners that each have 75% of the circle marked as “working” and 25% as “not working.” If all three of the spinners land on “not working,” the fire is undetected. After doing this 10 times, this never happened. Since it it possible, the estimate should be between 0 and 0.1. It is not a safety problem for the factory since fires are so rare and when there is a fire, at least one of the detectors will usually work.",
+        "3. In a bag, there are 9 slips of paper that say “brakes work” and 1 that says “defective brakes.” Draw one paper out, replace it, and repeat for each of the five cars. If all 5 cars have working brakes, the dealer is ok. After doing this 10 times, this happened 6 times. The dealership should be concerned since having defective brakes is a big problem and the probability is only about 0.6 that none of the cars have this problem.",
+        "4. In a bag there are 6 slips of paper that say “eagle” and 4 that say “no eagle.” Draw one paper out, replace it, and repeat for each of the five days. If at least 2 days have an eagle, we will get to name one. After doing this 10 times, this happened 7 times. There is a probability of about 0.7 that the class will get to name an eagle.",
+        "5. In a bag there are 2 slips of paper that say “stay overnight” and 8 that say “release.” Draw one paper out, replace it, and repeat for each of the five animals. If at least 3 of the animals have to stay overnight, the hospital will have a problem. After doing this 10 times, this happened once. There is a probability of about 0.1 that the hospital will not have enough space for the animals."
+      ],
+      "extensionResponse": null
+    }
+  },
+  "coolDown": {
+    "task": [
+      "Elena is programming a video game. She needs to simulate the power-up that the player gets when they reach a certain level. The computer can run a program to return a random integer between 1 and 100. Elena wants the best power-up to be rewarded 15% of the time.",
+      "Explain how Elena could use the computer to simulate the player getting the best power-up at least 2 out of 3 times."
+    ],
+    "response": [
+      "Answers vary. Sample response: Elena could have the computer generate 3 random integers between 1 and 100. If at least 2 of the numbers are between 1 and 15, then the player got the best power-up at least twice. She could repeat this process many times and estimate the probability as the proportion of trials for which at least 2 of the numbers are between 1 and 15."
+    ]
+  },
+  "pages": [
+    185,
+    187,
+    188,
+    189,
+    190,
+    191
+  ],
+  "notes": [
+    "Printed page = image file page − 2: p-187.png is printed 185 (10.1 response), p-189.png is 187 (10.2 task and responses 1–2), p-190.png is 188 (10.2 response 3, extension and its response), p-191.png and p-192.png are 189–190 (10.3 responses and the computed probabilities), p-193.png is 191 (cool-down task and response). The lesson runs image pages p-185.png to p-197.png (printed 183–195); the other pages hold IM text already on the web pages, the student lesson summary and the practice problems.",
+    "10.1 response: the four responses are printed as bullets, given here one per line.",
+    "10.2 is printed in its Print version: groups of 3 get 2 coins, “you can flip a coin twice for each baby mouse,” and each student is told to “Simulate 3 litters of 5 baby mice and record your results in the table.” IM’s web page gives a Digital version first (two coins flipped at once or the applet, and “Have each person in the group simulate a litter of 5 offspring”).",
+    "10.2 response 2 says “more than 2 white offspring”; the task asks for at least 2. Printed so.",
+    "10.3: the five situations are on the Designing Simulations blackline master, which is not in the Teacher Guide. They are known here only from IM’s sample responses and its computed probabilities (printed after the activity synthesis as a numbered list 1–5: \\(\\frac{5}{32} \\approx 0.16\\), \\(\\frac{1}{64} \\approx 0.02\\), \\(\\frac{59049}{100000} \\approx 0.59\\), \\(\\frac{2072}{3125} \\approx 0.66\\), \\(\\frac{181}{3125} \\approx 0.06\\)).",
+    "10.3 response 2: “Since it it possible” is printed so.",
+    "10.3 response 4 uses 6 “eagle” slips and 4 “no eagle” (0.6 a day); IM’s computed probability for situation 4, \\(\\frac{2072}{3125}\\), is at least 2 of 5 days at 0.4 a day. At 0.6 a day it would be about 0.91. One of the two is printed wrong; the blackline master would settle it.",
+    "10.3 has no extension. The lesson has no optional activity."
+  ]
+}

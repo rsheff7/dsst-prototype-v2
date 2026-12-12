@@ -1,0 +1,421 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 7.7.6 and 7.7.1.",
+  "Crux is 7.3 (Swinging the Sides Around). 7.2 is plausible: it is where students find the third side must be more than 1 and less than 9 inches. But 7.3 is where the hinge becomes a circle and the third corner is found where two circles intersect, and the cool-down asks students to finish Elena’s triangle from her two circles and to read circles that do not meet.",
+  "IM’s English-learner support for 7.3 is MLR7 Compare and Connect, in the synthesis, and IM lists the routine for 7.3. The run-routine (m9) follows IM’s support: compare building with strips and drawing with circles, and link the hinge to the circle. m10 (comparing materials, not the hinge and the circle) is Premo’s reading of it. Three Reads is in the plan as for every crux.",
+  "Testable object: the third-side list. In 7.2 every group records the triangles with a 5-inch and a 4-inch side, and IM’s synthesis swings the 4-inch strip through all of them. 7.3 tests whether students see that swing as a circle and use two circles to fix the third corner.",
+  "Goal: IM gives three goals. The cool-down tests goal 1 (explain in writing how circles locate the point where the sides meet) in both questions; question 2 also touches goal 2 (no triangle). The CLO rests on goal 1. Goals 2 and 3 are 7.2’s work.",
+  "unit.json’s language progression has no entry for Lesson 7, so the CLO function (explain) comes from IM’s goal 1. Terminology for Lesson 7: compass and different triangle receptive; intersect, identical copy and segment productive.",
+  "IM’s own moments: Lin in a straight line (m1); the two compasses (m2); repeated triangles (m3); “not 4 or 5” (m4); only 8 and 2 (m5); two triangles from the two crossing points (m7, from IM’s synthesis answer); Compare and Connect (m9). Premo’s: sides drawn by eye (m6), the language moment (m8) and the routine slipping (m10). IM lists no misconceptions for 7.3.",
+  "Math checked by hand. Warm-up: Lin 3 m from a slide 5 m from the swings is 5 − 3 = 2 m to 5 + 3 = 8 m from the swings. 7.2: with sides 5 and 4, the third side is more than 1 and less than 9; strips 3, 4, 5, 6 and 8 work, 9 lies flat (5 + 4 = 9). Extension: 9 and 5 give more than 4 and less than 14. 7.3: 3 + 3 = 6, more than 4, so the 4, 3, 3 triangle exists; the two crossing points give mirror-image triangles. Cool-down: 3 + 4 = 7, more than 5, so the circles cross; 3 + 4 = 7, less than 8, so the circle around B sits inside the circle around A and they never meet.",
+  "IM’s text: 7.3’s synthesis answer reads “Less the 7 inches” (for “less than”), and a question reads “these side length.” Premo copies neither. The IM layer’s 7.3 launch is the digital one (Trace feature); the print launch (blackline master, strips joined 3–4–3) is in the source and is used in beforeClass and the plan.",
+  "Premo text writes no degree signs or TeX. IM’s questions are not numbered in the web text; Premo’s cards say what each asks."
+ ],
+ "crux": "7.3",
+ "cruxWhy": "7.3 is where the strip hinge becomes a circle, and students find the third corner where two circles intersect. The cool-down asks the same of Elena’s drawing. IM’s language support for 7.3 is Compare and Connect, in the synthesis.",
+ "object": {
+  "name": "the third-side list",
+  "what": "Each group’s record from 7.2 of triangles with a 5-inch and a 4-inch side. The third sides are 3, 4, 5, 6 and 8 inches; the 9-inch strip lies flat. 7.3 draws every possible end of a swinging side at once, as a circle."
+ },
+ "goal": "Students see that the ends of a side swinging on a hinge make a circle, and find a triangle’s third corner where two circles intersect. They explain it in writing.",
+ "rigorCheck": "Does every group still make the third-side list, and does every student still trace both circles and explain in writing where they intersect?",
+ "watchFor": {
+  "7.1": "“She’s 8 meters from the swings. 5 plus 3.”",
+  "7.2": "“The longest it can be is 8. The shortest is 2.”",
+  "7.3": "“There are two triangles. One on top, one underneath.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "7.1",
+   "kind": "im-misconception",
+   "see": "A student draws the swings, the slide and Lin in one line: “She’s 8 meters from the swings. 5 plus 3.”",
+   "means": "Their distance is right for that one place. They assumed Lin stands in line with the swings and the slide.",
+   "say": "Which direction is Lin from the slide? Does it say?",
+   "dont": "Tell them she could be anywhere and draw the circle for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students might assume that the swings, the slide, and Lin are all on a straight line, and that she must be 8 meters away. Ask these students if the problem tells us which direction Lin is from the slide.",
+   "rehearse": true,
+   "criteria": [
+    "Asked about the direction, not the distance",
+    "Let the student find another place for Lin",
+    "Didn’t draw the circle for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "7.1",
+   "kind": "im-misconception",
+   "see": "In the synthesis a student hears “compass” and asks: “Do we need to know which way is north?”",
+   "means": "They know the compass for directions from the launch. The synthesis means the tool that draws circles. One name, two tools.",
+   "say": "Same name, two tools. Which one draws a circle?",
+   "dont": "Carry on and let the two meanings blur.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may confuse the type of compass discussed in the Launch and the type of compass discussed in the Activity Synthesis. Consider displaying a sample object or image of each of them and explain that the same name refers to two different tools."
+  },
+  {
+   "id": "m3",
+   "activityId": "7.2",
+   "kind": "im-misconception",
+   "see": "A group’s list has 3, 4, 5 and 5, 4, 3 as two different triangles.",
+   "means": "They built and recorded carefully. The same three side lengths in a different order make an identical copy.",
+   "say": "Build both. Can you lay one on top of the other?",
+   "dont": "Cross out their repeats for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may think that there are more than 5 possible triangles they can build, because they don’t realize that some of the triangles they have listed are identical copies of other triangles on their list, with the side lengths written in a different order."
+  },
+  {
+   "id": "m4",
+   "activityId": "7.2",
+   "kind": "im-misconception",
+   "see": "A group skips the 4-inch and 5-inch strips: “Those don’t count. Then it has two 4-inch sides.”",
+   "means": "They read “one side of 4 inches” as exactly one. A triangle with sides 5, 4 and 4 inches still has a 5-inch side and a 4-inch side.",
+   "say": "Does it still have a 5-inch and a 4-inch side?",
+   "dont": "Let them leave the 4-inch and 5-inch strips out.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Explain that the triangle is acceptable as long as at least one side is 5 inches long and at least one side is 4 inches."
+  },
+  {
+   "id": "m5",
+   "activityId": "7.2",
+   "kind": "im-misconception",
+   "see": "Asked about lengths not in their set, a group writes: “2 and 7. Nothing longer than 8 or shorter than 2.”",
+   "means": "They found new whole-number lengths, which is right. They haven’t pictured lengths between whole numbers, like 8.5.",
+   "say": "Could the third side be between 8 and 9 inches?",
+   "dont": "Tell them fractions count and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may think that 8 is the longest the third side can be and 2 would be the shortest (if they were given a strip of that length), because they don’t realize that there could be fractional side lengths.",
+   "rehearse": true,
+   "criteria": [
+    "Asked about a length between two whole numbers",
+    "Had the group swing the 4-inch strip to check",
+    "Didn’t give them the rule"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "7.3",
+   "kind": "student-thinking",
+   "see": "For two triangles with a 4-inch base and a 3-inch side, a student draws the 3-inch sides by eye. They end off the circle.",
+   "means": "They know what the triangle needs. They haven’t used the circle: every point on it is exactly 3 inches from the hinge.",
+   "say": "Where can a 3-inch side from that end finish?",
+   "dont": "Measure their sides and mark them wrong.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m7",
+   "activityId": "7.3",
+   "kind": "student-thinking",
+   "see": "A pair draws a triangle above the segment and one below it: “Two triangles. One on top, one underneath.”",
+   "means": "They found both points where the circles intersect, which is right. The two triangles are identical copies, so there is one triangle.",
+   "say": "Flip the bottom one over the segment. What do you see?",
+   "dont": "Tell them it’s really one triangle.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "It looked like there were 2 different triangles, but they are identical copies, so there’s really only 1 unique triangle.",
+   "rehearse": true,
+   "criteria": [
+    "Had the pair flip or trace one triangle onto the other",
+    "Asked whether the side lengths are the same",
+    "Didn’t tell them there is only one triangle"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "7.3",
+   "kind": "language",
+   "see": "A student points at the crossing point: “It’s there. Where they cross.”",
+   "means": "They found the third corner, which is right. They need to say what each circle shows, and why the corner goes there.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to one circle. What does it show? Use the frame.",
+     "move": "They trace one circle with a finger, name the end it goes around, then point to where the circles intersect. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They swing a 3-inch strip around its hinge, then touch the point where both circles meet."
+    },
+    "developing": {
+     "say": "What does each circle show? Why is the corner there?",
+     "move": "With the supports for their level, they tell a partner each circle’s radius and why the corner is where they intersect. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They lay a 3-inch strip from each end of the segment to the crossing point."
+    },
+    "expanding": {
+     "say": "Explain it so someone who missed today could draw it.",
+     "move": "They explain in writing how to find the third corner, then say why the point on the other side gives the same triangle. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw both circles with a compass and mark the crossing points on both sides."
+    }
+   },
+   "dont": "Say the sentence for them and have them copy it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what each circle shows",
+    "Matched the way in to the student’s level",
+    "Didn’t write the explanation for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "7.3",
+   "kind": "run-routine",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Work time is over. A 4-inch strip joined to two 3-inch strips is ready to display, with a few pairs’ drawings.",
+   "means": "Compare and Connect puts building with strips beside drawing with circles. IM asks what is the same and different, and links the hinge to the circle.",
+   "say": "What is the same about building and drawing? What differs?",
+   "runSheet": [
+    {
+     "step": "Display the 4-inch strip joined to two 3-inch strips, the short strips parallel (IM)."
+    },
+    {
+     "step": "Ask how you know where to put the strips to build the triangle, and where to draw its sides (IM)."
+    },
+    {
+     "step": "Ask what is the same and what is different about building and drawing (IM)."
+    },
+    {
+     "step": "Point to the link: opening the hinge, and drawing the circle with a compass (IM)."
+    }
+   ],
+   "dont": "Show the hinge and the circle and explain the link yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask students “What is the same and what is different?” about the approaches.",
+   "rehearse": true,
+   "criteria": [
+    "Showed the strips beside students’ drawings",
+    "Asked what is the same and what is different",
+    "Linked the hinge to the circle through students’ answers"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "7.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Asked what is the same, students say: “One is cardboard and one is pencil.” “The strips are easier.” Nobody mentions the circle.",
+   "means": "They compare the materials, which is a start. The routine works when they link opening the hinge to drawing the circle.",
+   "say": "Where is the hinge in your drawing? Point to it.",
+   "dont": "Accept “one is cardboard” and move to the next question.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Draw students' attention to the connections between building and drawing such as: opening the hinge between the cardboard strips and drawing the circle using the compass.",
+   "rehearse": true,
+   "criteria": [
+    "Moved students from materials to the hinge and the circle",
+    "Had a student point to the hinge in a drawing",
+    "Didn’t accept a list of materials as the comparison"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "7.1",
+   "type": "error",
+   "says": "“She’s 8 meters from the swings. 5 plus 3.”",
+   "why": "They put the swings, the slide and Lin in one line.",
+   "shows": "They add distances along a line correctly. Picturing other directions is next.",
+   "from": "im",
+   "evidence": "Some students might assume that the swings, the slide, and Lin are all on a straight line, and that she must be 8 meters away."
+  },
+  {
+   "activityId": "7.1",
+   "type": "build",
+   "says": "“She could be anywhere on a circle around the slide.”",
+   "why": "They picture Lin 3 meters from the slide in every direction.",
+   "shows": "They see that a set distance from a point makes a circle, the idea 7.3 uses.",
+   "from": "im",
+   "evidence": "Lin could be at any position along a circle that is centered on the slide and has a radius of 3 meters."
+  },
+  {
+   "activityId": "7.2",
+   "type": "error",
+   "says": "“We made seven triangles. 3, 4, 5 and 5, 4, 3 are both on our list.”",
+   "why": "They record each build, not each different triangle.",
+   "shows": "They record carefully. Checking for identical copies is next.",
+   "from": "im",
+   "evidence": "some of the triangles they have listed are identical copies of other triangles on their list, with the side lengths written in a different order."
+  },
+  {
+   "activityId": "7.2",
+   "type": "error",
+   "says": "“Not the 4 or 5 strip. Then two sides are the same.”",
+   "why": "They read “one side of 4 inches” as exactly one.",
+   "shows": "They read the task closely. Reading it as “at least one” is next.",
+   "from": "im",
+   "evidence": "Some students may think that the third side of the triangle cannot be 4 or 5 inches, because then the triangle would have two sides of that length instead of the one asked for in the question."
+  },
+  {
+   "activityId": "7.2",
+   "type": "almost",
+   "says": "“The longest the third side can be is 8. The shortest is 2.”",
+   "why": "They think only of whole-number strips.",
+   "shows": "They see there is a longest and a shortest. Lengths between whole numbers are next.",
+   "from": "im",
+   "evidence": "Some students may think that 8 is the longest the third side can be and 2 would be the shortest"
+  },
+  {
+   "activityId": "7.2",
+   "type": "build",
+   "says": "“The 9-inch strip doesn’t work. It makes a straight line.”",
+   "why": "They try it and see the 5-inch and 4-inch strips lie flat along it.",
+   "shows": "They see the two sides must reach past the third, IM’s goal.",
+   "from": "im",
+   "evidence": "We could not use the 9 inch side to make a triangle, because it is a straight line when we connect it."
+  },
+  {
+   "activityId": "7.2",
+   "type": "stretch",
+   "says": "“It could be 8.5 or 1.5. Anything between 1 and 9 inches.”",
+   "why": "They picture the 4-inch strip swinging, not only the strips in the set.",
+   "shows": "They see a range of third sides, not a list.",
+   "from": "im",
+   "evidence": "any fractional length between 1 and 9 inches"
+  },
+  {
+   "activityId": "7.3",
+   "type": "build",
+   "says": "“It’s a circle. The end is always 3 inches from the hinge. A compass does that.”",
+   "why": "They watch the strip’s end as it swings.",
+   "shows": "They use what a circle is, the idea the crux needs.",
+   "from": "im",
+   "evidence": "A circle is all the points that are the same distance away from a center point. A compass can be used to draw this."
+  },
+  {
+   "activityId": "7.3",
+   "type": "error",
+   "says": "“I drew the 3-inch side to about here.”",
+   "why": "They draw by eye instead of ending the side on the circle.",
+   "shows": "They know the triangle needs a 3-inch side. Using the circle is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "7.3",
+   "type": "almost",
+   "says": "“There are two triangles. One on top, one underneath.”",
+   "why": "They find both points where the circles intersect.",
+   "shows": "They read the drawing fully. Seeing the two are identical copies is next.",
+   "from": "im",
+   "evidence": "It looked like there were 2 different triangles, but they are identical copies"
+  },
+  {
+   "activityId": "7.3",
+   "type": "language",
+   "says": "“It’s there. Where they cross.”",
+   "why": "The reasoning is ahead of the words for it.",
+   "shows": "They found the corner. Saying what each circle shows is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "7.3",
+   "type": "build",
+   "says": "“The corner goes where both circles intersect. It’s 3 inches from each end.”",
+   "why": "They read each circle as every place one side could end.",
+   "shows": "They locate the third corner with circles, IM’s goal.",
+   "from": "im",
+   "evidence": "Find the point where both circles intersect."
+  },
+  {
+   "activityId": "7.3",
+   "type": "stretch",
+   "says": "“If the short sides were too short, the circles wouldn’t even touch.”",
+   "why": "They picture the drawing with other lengths.",
+   "shows": "They link the circles to when no triangle is possible.",
+   "from": "im",
+   "evidence": "In this activity, students also consider what their drawing would look like if the two shorter sides were too short to make a triangle with the third given side length."
+  }
+ ],
+ "predict": {
+  "context": "Pairs trace where one 3-inch strip can end and draw two triangles. Then they trace with the other strip and draw the 4, 3, 3 triangle where the marks meet.",
+  "question": "What will pairs’ drawings show? Will they say why the third corner goes where it does?",
+  "countQuestion": "How many pairs will find the third corner where the circles intersect, and say why?",
+  "countUnit": "pairs will find the third corner where the circles intersect, and say why.",
+  "tell": "If few do, pairs will count two triangles or say only “where they cross.” Ask them to flip one triangle onto the other: the first crux moment you’ll rehearse.",
+  "activityIds": [
+   "7.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR7: Compare and Connect",
+  "phase": "synthesis",
+  "produceToday": [
+   "circle",
+   "radius",
+   "segment",
+   "intersect",
+   "third side",
+   "hinge",
+   "so",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In partner talk, they trace a circle with a finger and point to where the circles intersect. In the synthesis, they point to the hinge in a drawing. They can work it out first in any language they share with a partner.",
+    "frame": "The circle shows where the ___ could end. The corner is where the circles ___.",
+    "does": "They can trace each circle and point to where the circles meet.",
+    "reaching": "Saying what each circle shows, and so where the corner goes.",
+    "stretch": "I draw a circle around each end of the ___, so ___."
+   },
+   "developing": {
+    "entry": "In partner talk, they explain the corner with their supports. In the synthesis, they say what is the same and different about building and drawing. They can work it out first in any language they share with a partner.",
+    "frame": "I draw a circle with radius ___ around each end of the segment. The third corner is where the circles ___, because ___.",
+    "does": "They can say where the corner is and name each circle’s radius.",
+    "reaching": "Explaining why the corner is where the circles intersect: it is the right distance from both ends.",
+    "stretch": "If the circles do not ___, there is no triangle, because ___."
+   },
+   "expanding": {
+    "entry": "In the synthesis, they explain aloud how building with strips and drawing with circles match, then write the steps. They can work it out first in any language they share with a partner.",
+    "frame": "To find the third corner, I ___, because each circle shows ___.",
+    "does": "They can explain the steps for drawing the triangle in their own words.",
+    "reaching": "Explaining why the crossing point on the other side gives an identical copy, not a new triangle.",
+    "stretch": "The two crossing points give ___ triangles, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "7.1",
+   "note": "If short, share one or two diagrams, then ask only the closest and farthest questions. Keep it to 5 minutes."
+  },
+  {
+   "activityId": "7.2",
+   "note": "If short, skip the extension and take fewer shares. Never cut the triangles shown in order, or swinging the 4-inch strip."
+  },
+  {
+   "activityId": "7.3",
+   "note": "Three Reads is tight in 15 minutes: keep each read to one question. Never cut tracing both circles or the triangle where they intersect."
+  }
+ ],
+ "neverCut": [
+  "Every group makes the third-side list",
+  "Swinging the 4-inch strip in 7.2’s synthesis",
+  "Both circles traced in 7.3",
+  "The third corner explained in writing"
+ ],
+ "inClass": {
+  "launch": "Your 4-inch strip swung like a hinge. What shape did its end make?",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m8",
+   "m7",
+   "m10"
+  ],
+  "sequence": [
+   "A pair whose traced mark is a full circle",
+   "A pair who drew two triangles from one circle",
+   "A pair who found both crossing points"
+  ]
+ },
+ "beforeClass": [
+  "The Swinging the Sides Around blackline master, a 4-inch segment: 1 copy for every 2 students (IM).",
+  "The cardboard strips and metal paper fasteners from the previous lesson: two sets per group of 4 for 7.2 (IM).",
+  "Compasses and geometry toolkits (IM).",
+  "A 5-inch strip fastened to a 4-inch strip for 7.2’s synthesis, and a 4-inch strip joined to two 3-inch strips for 7.3’s (IM).",
+  "Colored pencils: three colors per pair for 7.3."
+ ]
+}

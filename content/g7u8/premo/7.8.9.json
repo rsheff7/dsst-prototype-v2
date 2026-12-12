@@ -1,0 +1,443 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 9.3 (Cubes and Coins): pairs write the sample space in an assigned structure, then find probabilities for two number cubes and three quarters. It is the longest activity (20 minutes) and the one where students write a sample space on their own. 9.2 reuses a sample space written in Lesson 8. 9.4 is optional. The cool-down asks for 9.3’s move: a two-step sample space (a number cube and ten cards), then the outcomes in the event.",
+  "IM’s English-learner support for 9.3 is MLR8 Discussion Supports, in the synthesis (restate or revoice, then ask the original speaker if the restating was accurate). The run-routine (m9) follows it; the breakdown (m10) is a restatement that gives only the answer.",
+  "Testable object: the written sample space, each pair’s list, table or tree. IM assigns the structure in the launch, and both of IM’s misconceptions are about it (2 then 3 is not 3 then 2; HHT is not HTH). Every count in the two-cube questions tests it.",
+  "Goal: IM gives two learning goals. The cool-down tests goal 2 (use the sample space to find the probability of a compound event, and explain the reasoning). Goal 1 (choose a structure and justify the choice) is 9.3’s launch discussion and the lesson synthesis; the expanding stretch line carries it.",
+  "unit.json’s language progression does not list Lesson 9, so languageUses is []. Its terminology lists one productive term, “tree (diagram).” The CLO function is explain, from goal 2. Precise terms: “sample space” (goal 2) and “tree diagram” (the productive term).",
+  "IM’s own moments: 2 then 3 is not 3 then 2 (m4) and HHT is not HTH (m5), IM’s misconceptions; Discussion Supports (m9, m10), IM’s support; replacing the card in 9.4 (m11), IM’s misconception. Premo’s: “it’s all 8s” (m1), 4 colors and 5 numbers added to 9 (m2), only red left out (m3), exactly one even and at least one even read as the same (m6), “Same number. Six. Thirty-six.” (m8), the impossible event (m7).",
+  "Math checked by hand: warm-up: (8+8+8+8)÷3 is 32÷3, not 8; 50÷5 is 10; 30÷6 is 5. 9.2: 4 × 5 is 20 outcomes; green and 3 is 1; blue and odd is B1, B3, B5, 3; not red and not 2 is 3 colors × 4 numbers, 12. 9.3: coin and cube 12 outcomes; T6 is 1; heads and odd is 3. Two cubes 36: same number 6; exactly one even 3×3 + 3×3 = 18; at least one even 36 − 9 = 27; sum of 8 is 2-6, 3-5, 4-4, 5-3, 6-2, 5 outcomes; sum of 13 is 0. Three quarters: 8 outcomes, all the same is HHH and TTT, 2. 9.4: 5 × 4 = 20; RW or WR 2; a black card 8; no black 4 × 3 = 12; blue 0; same color 0; different colors 20. Extension: 3/25 with replacement, 2/20 without. Cool-down: 6 × 10 = 60, matches 1 to 6, 6.",
+  "IM’s 9.3 response 2d says “there are 8 outcomes where the sum is 8” beside 5/36 and a list of 5 outcomes. The count is 5. Premo uses 5 throughout. The tg file keeps IM’s wording.",
+  "IM’s 9.3 synthesis asks about “at least 1 coin not match the others,” then explains the relation with “either ‘at least one heads’ or ‘all tails,’” which are different events. The idea (the two probabilities add to 1) holds for both pairs; Premo uses the matching pair: all the same, 2/8, and not all the same, 6/8.",
+  "IM’s 9.3 task gives no question numbers on the web page; Premo’s cards say what each question asks.",
+  "Timing: 9.3 is 20 minutes: 2 minutes on the first problem, a whole-class look at the three structures, 10 minutes of partner work, then the discussion. Three Reads before the two-cube questions adds about 2 minutes; the cut note drops to two reads. A reviewer should check it fits.",
+  "IM’s lesson synthesis prints “Now that you’ve have plenty of practice”; IM’s 9.2 launch prints “Give students of 5 minutes.” Neither changes the maths."
+ ],
+ "crux": "9.3",
+ "cruxWhy": "9.3 is where pairs write their own sample space and count the outcomes in each event. The cool-down asks for the same two steps. IM’s language support for 9.3 is Discussion Supports, in the synthesis.",
+ "object": {
+  "name": "the written sample space",
+  "what": "Each pair’s list, table or tree of every outcome: first the coin and number cube, then two number cubes. The class then counts the outcomes in each event from it."
+ },
+ "goal": "Students use the sample space of a multi-step experiment to find the probability of an event. They explain it as the outcomes in the event out of all the equally likely outcomes.",
+ "rigorCheck": "Does every pair write its own sample space and count the outcomes in each event from it, before the class compares answers?",
+ "watchFor": {
+  "9.1": "“The first one is true. It’s all 8s.”",
+  "9.2": "“4 colors and 5 numbers is 9 outcomes. Green and 3 is 1 out of 9.”",
+  "9.3": "“A sum of 8 is 2 and 6, 3 and 5, 4 and 4. That’s 3 out of 36.”",
+  "9.4": "“There are 25 outcomes. Red and red is one of them.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "9.1",
+   "kind": "student-thinking",
+   "see": "A student says the first equation is true: “It’s all 8s.”",
+   "means": "They see 8 on both sides. Four 8s divided by 3 is not 8; it would be 8 only if they divided by 4.",
+   "say": "How many 8s are added? What do you divide by?",
+   "dont": "Tell them it’s false and move to the next problem.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m2",
+   "activityId": "9.2",
+   "kind": "student-thinking",
+   "see": "A student writes: “4 colors and 5 numbers is 9 outcomes. Green and 3 is 1 out of 9.”",
+   "means": "They add the outcomes of each spinner. Each color goes with each of the 5 numbers, so there are 4 groups of 5, or 20 outcomes.",
+   "say": "Which numbers can go with green? And with red?",
+   "dont": "Tell them to multiply 4 by 5.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what can go with one color",
+    "Let the student find all the outcomes for each color",
+    "Didn’t give them the rule to multiply"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "9.2",
+   "kind": "student-thinking",
+   "see": "For any color but red and any number but 2, a student writes 15 out of 20.",
+   "means": "They left out red but kept the 2s. The event needs both: 3 colors with 4 numbers, 12 outcomes.",
+   "say": "Is yellow and 2 in the event?",
+   "dont": "Cross out the outcomes with 2 for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked about one outcome that should be left out",
+    "Sent the student back to both parts of the question",
+    "Didn’t cross out the outcomes for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "9.3",
+   "kind": "im-misconception",
+   "see": "For a sum of 8, a student writes: “2 and 6, 3 and 5, 4 and 4. That’s 3 out of 36.”",
+   "means": "They count 2 and 6 once. On two cubes, 2 then 6 and 6 then 2 are different outcomes, so there are 5.",
+   "say": "One cube red, one blue. Is 2 and 6 one outcome?",
+   "dont": "List the missing outcomes for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may not recognize that rolling a 2 then a 3 is different from rolling a 3 then a 2.",
+   "rehearse": true,
+   "criteria": [
+    "Asked the student to tell the two cubes apart",
+    "Sent them back to their written sample space",
+    "Didn’t list the missing outcomes for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "9.3",
+   "kind": "im-misconception",
+   "see": "For Jada’s three quarters, a student writes: “All heads, all tails, two heads, or two tails. 2 out of 4.”",
+   "means": "They group outcomes by how many heads. The groups are not equally likely: HHT, HTH and THH are three outcomes.",
+   "say": "Flip one at a time. What can the first show?",
+   "dont": "Draw the tree for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Similarly, some students may think that HHT counts the same as HTH and THH."
+  },
+  {
+   "id": "m6",
+   "activityId": "9.3",
+   "kind": "student-thinking",
+   "see": "A student writes 18 out of 36 for exactly one even, and 18 out of 36 again for at least one even.",
+   "means": "They read “at least one” as “exactly one.” At least one also counts both cubes even: 9 more outcomes.",
+   "say": "Does “at least one” include both cubes even?",
+   "dont": "Tell them the answer is 27.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m7",
+   "activityId": "9.3",
+   "kind": "student-thinking",
+   "see": "For a sum of 13, a student writes: “Can’t do it. There is no 13.”",
+   "means": "The event has no outcomes, so its probability is 0. They found the event is impossible.",
+   "say": "How many outcomes have a sum of 13?",
+   "dont": "Tell them to skip it.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m8",
+   "activityId": "9.3",
+   "kind": "language",
+   "see": "A student explains the same number on both cubes: “Same number. Six. Thirty-six.”",
+   "means": "The count is right. They need to say which outcomes are in the event, and that the 36 are all equally likely.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to the outcomes with the same number. How many?",
+     "move": "They point to each double in their sample space and count, then try the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They circle the doubles in their table or tree and write the count beside it."
+    },
+    "developing": {
+     "say": "Which outcomes are in the event? Use the frame.",
+     "move": "With the supports for their level, they name the doubles and say how many outcomes are in the sample space. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They circle the doubles and write the number in the event over the number in the sample space."
+    },
+    "expanding": {
+     "say": "Why is it the event out of the sample space?",
+     "move": "They say the outcomes are equally likely, so the probability is the fraction of outcomes in the event. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They shade the doubles in their table and label the shaded part and the whole."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level which outcomes are in the event",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "9.3",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Pairs have finished. You bring the class together, and a pair explains how it counted the outcomes for one question.",
+   "means": "Discussion Supports have a listener restate the reasoning in precise words. The original speaker checking the restatement is what keeps the counting visible.",
+   "say": "Who can restate how they counted? Then check with them.",
+   "runSheet": [
+    {
+     "step": "A pair explains how it counted the outcomes in the sample space and in the event."
+    },
+    {
+     "step": "Partners restate what they heard to each other first."
+    },
+    {
+     "step": "One or two students restate it for the class, in precise words."
+    },
+    {
+     "step": "Ask the original speaker: did they say your thinking accurately?"
+    },
+    {
+     "step": "Point to the words that made it clear, like “sample space” or “equally likely.”"
+    }
+   ],
+   "dont": "Restate it yourself and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "For each response or observation that is shared, ask students to restate and/or revoice what they heard using precise mathematical language.",
+   "rehearse": true,
+   "criteria": [
+    "Had partners restate to each other first",
+    "Asked the original speaker to check the restatement",
+    "Didn’t restate the reasoning yourself"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "9.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "A pair explains at least one even. Asked to restate, a student says: “They got 27 out of 36.” You start to call the next pair.",
+   "means": "The restatement gives the answer, not how they counted. Without the reasoning, the class can’t check the sample space.",
+   "say": "That’s their answer. How did they count the 27?",
+   "dont": "Accept the answer and call the next pair.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask the original speaker if their peer was accurately able to restate their thinking.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for how they counted, not the answer",
+    "Asked the original speaker to check the restatement",
+    "Didn’t move on after the answer alone"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "9.4",
+   "kind": "im-misconception",
+   "see": "A student writes 25 outcomes for the five cards, with red and red as one of them.",
+   "means": "They put the first card back. Without putting it back, the second card can’t match the first: 20 outcomes.",
+   "say": "Red is in your hand. What can come next?",
+   "dont": "Cross out the doubles for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may misread the problem and think that they replace the card before picking the next one."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "9.1",
+   "type": "error",
+   "says": "“The first one is true. It’s all 8s.”",
+   "why": "They see 8 on both sides, not how many 8s or what they divide by.",
+   "shows": "They look at the numbers. Matching the count to the divisor is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.2",
+   "type": "error",
+   "says": "“4 colors and 5 numbers is 9 outcomes. Green and 3 is 1 out of 9.”",
+   "why": "They add the outcomes of the two spinners.",
+   "shows": "They know a probability is outcomes out of a total. Pairing every color with every number is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.2",
+   "type": "almost",
+   "says": "“The probability is 1/20, because there are 20 outcomes.”",
+   "why": "The reason names the sample space but not the event.",
+   "shows": "They have the right probability. Saying the 1 outcome in the event is next.",
+   "from": "im",
+   "evidence": "because there are 20 outcomes” can be improved with the phrase"
+  },
+  {
+   "activityId": "9.2",
+   "type": "build",
+   "says": "“Blue and an odd number: B1, B3, B5. That’s 3 out of 20.”",
+   "why": "They list the outcomes in the event from the sample space.",
+   "shows": "They can find the outcomes an everyday description stands for.",
+   "from": "im",
+   "evidence": "since there are 3 outcomes that have blue and an odd number."
+  },
+  {
+   "activityId": "9.3",
+   "type": "error",
+   "says": "“A sum of 8 is 2 and 6, 3 and 5, 4 and 4. That’s 3 out of 36.”",
+   "why": "They count 2 and 6 and 6 and 2 as one outcome.",
+   "shows": "They find the pairs with the right sum. Telling the two cubes apart is next.",
+   "from": "im",
+   "evidence": "Some students may not recognize that rolling a 2 then a 3 is different from rolling a 3 then a 2."
+  },
+  {
+   "activityId": "9.3",
+   "type": "error",
+   "says": "“All heads, all tails, two heads, or two tails. So 2 out of 4.”",
+   "why": "They group the outcomes by how many heads, as if the groups were equally likely.",
+   "shows": "They see the two ways to match. Flipping one coin at a time is next.",
+   "from": "im",
+   "evidence": "Similarly, some students may think that HHT counts the same as HTH and THH."
+  },
+  {
+   "activityId": "9.3",
+   "type": "almost",
+   "says": "“Exactly one even is 18 out of 36. At least one even is the same.”",
+   "why": "They read “at least one” as “exactly one.”",
+   "shows": "They count exactly one even correctly. Adding both cubes even is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.3",
+   "type": "build",
+   "says": "“Six times six is 36. I didn’t list them all.”",
+   "why": "Each number on the first cube goes with each of 6 on the second.",
+   "shows": "They can find the size of the sample space without writing every outcome.",
+   "from": "im",
+   "evidence": "The number of outcomes in the sample space for the number cubes could be found using"
+  },
+  {
+   "activityId": "9.3",
+   "type": "build",
+   "says": "“A sum of 13 can’t happen, so the probability is 0.”",
+   "why": "No outcome in the sample space is in the event.",
+   "shows": "They link an impossible event to a probability of 0.",
+   "from": "im",
+   "evidence": "since it is impossible to get two values whose sum is 13."
+  },
+  {
+   "activityId": "9.3",
+   "type": "stretch",
+   "says": "“Even first: 6 ways each. Odd first: only 3 each. So 18 and 9, 27.”",
+   "why": "They count the event by the first cube, without listing it.",
+   "shows": "They use the structure of the sample space to count an event.",
+   "from": "im",
+   "evidence": "I knew there would be 6 for each time an even was rolled first and only 3 for each time an odd number was rolled first"
+  },
+  {
+   "activityId": "9.3",
+   "type": "stretch",
+   "says": "“All the same is 2/8, so not all the same is 6/8. Together they make 1.”",
+   "why": "Every outcome is in one event or the other, never both.",
+   "shows": "They are ready to find a probability from the one that is left over.",
+   "from": "im",
+   "evidence": "together the sum of their probabilities must be 100% or 1."
+  },
+  {
+   "activityId": "9.3",
+   "type": "language",
+   "says": "“Same number. Six. Thirty-six.”",
+   "why": "The count is ahead of the words for it.",
+   "shows": "They have the right count. “6 outcomes in the sample space have…” is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.4",
+   "type": "error",
+   "says": "“There are 25 outcomes. Red and red is one of them.”",
+   "why": "They put the first card back before picking again.",
+   "shows": "They pair every card with every card. Taking out the first card is next.",
+   "from": "im",
+   "evidence": "Students may misread the problem and think that they replace the card before picking the next one."
+  },
+  {
+   "activityId": "9.4",
+   "type": "build",
+   "says": "“I used a tree. The first card changes what the second can be.”",
+   "why": "Each branch shows only the cards left after the first pick.",
+   "shows": "They choose a structure for a reason, and can justify it.",
+   "from": "im",
+   "evidence": "I used a tree, since it was easier to keep track of how the first card selected would affect what was possible for the second card."
+  }
+ ],
+ "predict": {
+  "context": "Pairs roll two number cubes in their heads. They write the sample space, then find the probability of a sum of 8 and four other events.",
+  "question": "How will students count the outcomes with a sum of 8?",
+  "countQuestion": "How many students will count 2 then 6 and 6 then 2 as different outcomes?",
+  "countUnit": "students will count 2 then 6 and 6 then 2 as different outcomes.",
+  "tell": "If few do, their sample space has gaps, and their counts will be short. That is the third moment you’ll rehearse.",
+  "activityIds": [
+   "9.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "sample space",
+   "tree diagram",
+   "outcomes in the event",
+   "equally likely",
+   "the probability is",
+   "out of"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "During work time, they circle the outcomes in each event on their written sample space and count them. In the synthesis, they restate to a partner first. They can work it out first in any language they share with a partner.",
+    "frame": "There are ___ outcomes in the event, out of ___ in the sample space.",
+    "does": "They can count outcomes they can point to.",
+    "reaching": "Saying how many outcomes are in the event and in the sample space.",
+    "stretch": "The probability is ___ because ___ outcomes out of ___ have ___."
+   },
+   "developing": {
+    "entry": "During work time, they tell their partner which outcomes are in each event, with their supports. In the synthesis, they restate a classmate’s counting. They can work it out first in any language they share with a partner.",
+    "frame": "The probability of ___ is ___, because ___ outcomes in the sample space have ___.",
+    "does": "They can find a probability and name the count.",
+    "reaching": "Explaining a probability as the outcomes in the event out of the outcomes in the sample space.",
+    "stretch": "___ then ___ is a different outcome from ___ then ___, so I count both."
+   },
+   "expanding": {
+    "entry": "During work time, they explain each count and check it against their structure. In the synthesis, they restate a classmate’s reasoning and say which structure helped. They can work it out first in any language they share with a partner.",
+    "frame": "Out of ___ equally likely outcomes in the sample space, ___ are in the event, so the probability is ___.",
+    "does": "They can explain a probability from the sample space.",
+    "reaching": "Justifying a count with the structure of the sample space, and choosing the structure.",
+    "stretch": "A ___ works better than a ___ for this experiment, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "9.1",
+   "note": "If short, gather one or two strategies per problem, as IM suggests. Keep the first equation."
+  },
+  {
+   "activityId": "9.2",
+   "note": "If short, keep the notice and wonder to 1 minute and discuss the third question only."
+  },
+  {
+   "activityId": "9.3",
+   "note": "If short, read the two-cube questions twice, not three times, and drop the sum of 13. Keep the sum of 8 and Jada’s quarters."
+  },
+  {
+   "activityId": "9.4",
+   "note": "IM marks this activity optional. Cut it first; it protects time for 9.3."
+  }
+ ],
+ "neverCut": [
+  "Each pair writes its own sample space",
+  "The sum of 8: 2 then 6 is not 6 then 2",
+  "Jada’s quarters: HHT is not HTH",
+  "Restate, then check with the original speaker"
+ ],
+ "inClass": {
+  "launch": "Write the sample space first. Then count the outcomes in the event.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m4",
+   "m8",
+   "m10"
+  ],
+  "sequence": [
+   "A list for the coin and number cube",
+   "A table for the coin and number cube",
+   "A tree for the coin and number cube"
+  ]
+ },
+ "beforeClass": [
+  "Have Lesson 8’s list, table and tree for the coin and number cube ready to display (IM).",
+  "Decide which pairs get a tree, a table or a list for the first problem (IM).",
+  "Optional: spinners for 9.2 and five colored cards for 9.4, for students who want to see them (IM)."
+ ]
+}

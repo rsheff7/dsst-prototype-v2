@@ -1,0 +1,431 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 10.3 (Designing Simulations): each group designs and runs a simulation for its own multi-step situation. It is IM’s longest activity (20 minutes) and, in IM’s narrative, “a culmination of all the work students have done with probability in this unit.” The cool-down asks for the same move: design a simulation for at least 2 power-ups out of 3. 10.2 (Breeding Mice) has no English-learner support and no MLR, so it could not carry the crux language routine anyway.",
+  "IM’s English-learner support for 10.3 is MLR8 Discussion Supports, in the synthesis, with frames “This simulation was designed so that . . .” and “The simulation and the actual event have the same probabilities because . . . .” and the listener’s press questions. The run-routine (m9) follows it; the breakdown (m10) is a group reporting results with no reason, and nobody pressing.",
+  "Testable object: each group’s simulation plan (tool, what each outcome stands for, what one trial is, what counts as the event). IM asks for it in the task (“Organize it so it can be followed by others”) and tests it in the synthesis (“all important outcomes should be represented with the same probability as stated in the situation”).",
+  "Goal: IM gives two learning goals. The cool-down tests goal 1 (describe a multi-step experiment that simulates a compound event, and justify that it represents the situation), so the CLO is built on it. Goal 2 (perform a simulation, explain how to improve it) is 10.2 and the running part of 10.3.",
+  "unit.json’s language progression lists Lesson 10 under describe (“a simulation used to model a situation”) and explain (“how to use a simulation to answer questions about the situation”). It has no terminology entry for Lesson 10, so there are no productive terms. The CLO function is describe, from goal 1 and the progression; justify is goal 1’s second verb. “Simulation” and “trial” are taken from IM’s task, responses and cool-down.",
+  "The five situations are on IM’s blackline master, which is not in the sources or the Teacher Guide. Premo knows them only from IM’s sample responses (girls and boys, fire detectors, the cars’ brakes, an eagle, the animal hospital). Moments use only what those responses say: 9 “brakes work” slips and 1 “defective brakes” for 5 cars; 3 detectors that each work 75% of the time.",
+  "IM’s own moments: the MLR8 frames and the listener’s press (m9, m10). Everything else is Premo’s: “the last one is bigger” (m1), one coin per mouse (m2), mice not litters (m3), “at least 2” read as more than 2 (m4), slips not put back (m5), a coin for a 75% detector (m6), one draw as the whole trial (m7), “Bag. Slips. Ten times. Six.” (m8), “never happened, so 0” (m11). IM lists no misconceptions for this lesson.",
+  "Math checked: warm-up, each sum is 7.2, 10.8, 14.4 and 18, and each quotient is 3.6. Mice: two heads is 1/4, the same as 25%; at least 2 white out of 5 is 1 − (3/4)^5 − 5(1/4)(3/4)^4 = 376/1024 = 47/128, about 0.37, as IM says. Extension: four heads is 1/16. 10.3, IM’s computed probabilities: exactly 4 heads in 5 coins is 5/32; all 3 detectors fail is (1/4)^3 = 1/64; all 5 cars work is 0.9^5 = 0.59049; at least 3 of 5 animals at 0.2 is 0.05792 = 181/3125. Cool-down: 15 out of 100 is 15%.",
+  "IM’s 10.3 sample response 4 uses 6 “eagle” slips and 4 “no eagle” (0.6 a day), but IM’s computed probability 2072/3125 is at least 2 of 5 days at 0.4 a day; at 0.6 it would be about 0.91. One of the two is wrong; the blackline master would settle it. Premo doesn’t build on the eagle.",
+  "IM’s 10.2 sample response 2 says “more than 2 white offspring”; the task asks for at least 2. m4 is about that misreading. IM’s 10.3 response 2 prints “Since it it possible.”",
+  "IM gives 10.2 in a Digital and a Print version. The IM layer took the digital launch (“Explain to students the applet provides them with two coins.”) but the print task (“Simulate 3 litters of 5 baby mice”). The print launch is “Provide 2 coins for each group.” Premo follows the print version: 2 coins per group, each student simulating 3 litters."
+ ],
+ "crux": "10.3",
+ "cruxWhy": "10.3 is where each group designs and runs a simulation for its own situation with several steps. The cool-down asks for the same design. IM’s language support for 10.3 is Discussion Supports, in the synthesis.",
+ "object": {
+  "name": "the simulation plan",
+  "what": "Each group’s written plan for its situation: the tool, what each outcome stands for, what one trial is, and what counts as the event. Others must be able to follow it."
+ },
+ "goal": "Students design a simulation for a situation with several steps and justify that it represents the situation. Each outcome has the same probability as the real one, and one trial covers every step.",
+ "rigorCheck": "Does every group write a simulation plan, run trials from it, and say why its probabilities match the situation?",
+ "watchFor": {
+  "10.1": "“The last one has more numbers, so it’s bigger.”",
+  "10.2": "“One coin: heads is white, tails is brown.”",
+  "10.3": "“We drew one slip: brakes work, so the dealer is ok.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "10.1",
+   "kind": "student-thinking",
+   "see": "On the last problem, a student says: “It has more numbers to add, so it must be bigger.”",
+   "means": "They see the sum grow but not the divisor. Each step adds 3.6 and divides by one more, so the answer stays 3.6.",
+   "say": "What did we add this time? What do we divide by?",
+   "dont": "Tell them all the answers are 3.6.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m2",
+   "activityId": "10.2",
+   "kind": "student-thinking",
+   "see": "A student flips one coin for each mouse: “Heads is white, tails is brown.”",
+   "means": "One coin makes white fur 1 out of 2, twice the real chance. Heads twice is 1 out of 4, the same as 25%.",
+   "say": "What is the chance of white fur? And of heads?",
+   "dont": "Hand them the second coin.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked the student to compare the two chances",
+    "Let the student find why one coin is too likely",
+    "Didn’t fix the rule for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "10.2",
+   "kind": "student-thinking",
+   "see": "A group writes its estimate: “4 white mice out of 15, so 4/15.”",
+   "means": "They count mice, not litters. One trial is a litter of 5. The estimate is litters with at least 2 white mice out of all litters.",
+   "say": "What does one row of your table stand for?",
+   "dont": "Tell them to count the yes answers.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what one row of the table stands for",
+    "Let the group recount by litters",
+    "Didn’t write the fraction for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "10.2",
+   "kind": "student-thinking",
+   "see": "A litter has exactly 2 white mice. A student writes “no”: “It needs more than 2.”",
+   "means": "“At least 2” includes 2. IM’s own sample answer says “more than 2,” so send them to the task’s words.",
+   "say": "Does “at least 2” include 2?",
+   "dont": "Change their “no” to “yes.”",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m5",
+   "activityId": "10.3",
+   "kind": "student-thinking",
+   "see": "A group with the cars draws five slips from the bag of 10 and keeps them out.",
+   "means": "Without putting slips back, the chance changes for each car as slips run out. IM’s sample puts the slip back each time.",
+   "say": "After one draw, is the chance for the next car the same?",
+   "dont": "Tell them to put the slip back.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m6",
+   "activityId": "10.3",
+   "kind": "student-thinking",
+   "see": "For the three detectors, a student writes: “Flip a coin. Heads, it works. Tails, it doesn’t.”",
+   "means": "Two outcomes, wrong chances. Each detector works 75% of the time, but heads is 50%.",
+   "say": "How often does a detector work? How often is heads?",
+   "dont": "Hand them a spinner marked 75%.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m7",
+   "activityId": "10.3",
+   "kind": "student-thinking",
+   "see": "For the cars, a group draws one slip, reads “brakes work,” and writes: “The dealer is ok.”",
+   "means": "They ran one car, not one trial. One trial is all 5 cars. The dealer is ok only if all 5 draws say “brakes work.”",
+   "say": "How many cars does the dealer have? What is one trial?",
+   "dont": "Tell them to draw five times.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what one trial is in their situation",
+    "Let the group decide how many draws make a trial",
+    "Didn’t set the number of draws for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "10.3",
+   "kind": "language",
+   "see": "A student presents the cars: “Bag. Slips. Ten times. Six.”",
+   "means": "The work is there. They need to say what each slip stands for, what one trial is, and what 6 out of 10 means.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to one slip. What does it stand for?",
+     "move": "They point to a slip and a car, then try the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They hold up one slip, point to one car on the plan, and count five draws on their fingers."
+    },
+    "developing": {
+     "say": "What does each slip stand for? Say it with the frame.",
+     "move": "With the supports for their level, they say what each slip stands for and what one trial is. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw the bag, label the slips, and circle the five draws that make one trial."
+    },
+    "expanding": {
+     "say": "Why do the probabilities match? What does six mean?",
+     "move": "They say why the slips give each car the same probability, and what 6 out of 10 trials estimates. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write each car’s chance beside the slips’ chance, and the results as a fraction."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what each slip stands for",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "10.3",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Groups have run their trials. You bring the class together, and each group shares its situation, its simulation and its results.",
+   "means": "Discussion Supports give the presenters a way to justify and the listeners a way to press. The press is where the class checks the probabilities match.",
+   "say": "Listeners, ask them why the probabilities match.",
+   "runSheet": [
+    {
+     "step": "Display IM’s frames: “This simulation was designed so that . . .” and “The simulation and the actual event have the same probabilities because . . . .”"
+    },
+    {
+     "step": "Have a group share its situation, its simulation and its results."
+    },
+    {
+     "step": "Ask a listener to press with IM’s question: “Can you explain why the probabilities of the simulation and actual event match?”"
+    },
+    {
+     "step": "Ask: “Is there another simulation that could provide the same probability?”"
+    },
+    {
+     "step": "Point to the words that made it precise, like “one trial” or “same probabilities.”"
+    }
+   ],
+   "dont": "Explain each group’s simulation for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "To help students explain why their chosen method works, provide sentence frames such as:",
+   "rehearse": true,
+   "criteria": [
+    "Put the frames up before the first group shared",
+    "Had a listener press the group with a question",
+    "Didn’t explain a group’s simulation yourself"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "10.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "A group says: “We used a bag. It happened 6 times out of 10.” Nobody asks a question. You start to call the next group.",
+   "means": "Nobody has heard why the bag matches the cars. Without the listener’s press, the class never checks the probabilities.",
+   "say": "Can you explain why the probabilities of the simulation and actual event match?",
+   "dont": "Call the next group before anyone asks why.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "As partners are sharing, encourage the listener to press for more explanation by asking:",
+   "rehearse": true,
+   "criteria": [
+    "Stopped before calling the next group",
+    "Had a listener ask for the group’s reason",
+    "Didn’t accept results with no reason"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "10.3",
+   "kind": "student-thinking",
+   "see": "For the detectors, a group writes: “It never happened in 10 trials, so the probability is 0.”",
+   "means": "Not seeing it in 10 trials doesn’t make it impossible. IM’s answer: it is possible, so the estimate is between 0 and 0.1.",
+   "say": "Could all three fail at once? Is it impossible?",
+   "dont": "Tell them the actual probability.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "10.1",
+   "type": "build",
+   "says": "“It’s 3.6 again. We added another 3.6 and divided by one more.”",
+   "why": "They compare each problem with the one before.",
+   "shows": "They see why the quotient stays the same, the idea behind the mean.",
+   "from": "im",
+   "evidence": "Since you are adding an additional 3.6 to the addends from the previous problem"
+  },
+  {
+   "activityId": "10.1",
+   "type": "error",
+   "says": "“The last one has more numbers, so it’s bigger.”",
+   "why": "They watch the sum, not the divisor.",
+   "shows": "They track the sum. Dividing by one more is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.2",
+   "type": "error",
+   "says": "“One coin: heads is white, tails is brown.”",
+   "why": "White or brown is two outcomes, so one coin seems enough.",
+   "shows": "They name the outcomes. Matching the 25% is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.2",
+   "type": "build",
+   "says": "“Two heads is 1 out of 4. That’s the same as 25% for white fur.”",
+   "why": "They compare the chance of the coins with the mouse’s chance.",
+   "shows": "They see why two coins can stand for one mouse.",
+   "from": "im",
+   "evidence": "The probability of getting HH on two coins is the same as the probability of getting a single offspring with white fur."
+  },
+  {
+   "activityId": "10.2",
+   "type": "error",
+   "says": "“4 white mice out of 15, so 4/15.”",
+   "why": "They count mice, not litters.",
+   "shows": "They count the white mice. One litter as one trial is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.2",
+   "type": "almost",
+   "says": "“Simulation 2 has 2 white mice. That’s not more than 2, so no.”",
+   "why": "They read “at least 2” as more than 2.",
+   "shows": "They check each litter. The meaning of “at least” is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.2",
+   "type": "stretch",
+   "says": "“Combine the whole class’s litters. More trials, better estimate.”",
+   "why": "They know a few trials give a rough estimate.",
+   "shows": "They are ready to improve an estimate with many trials.",
+   "from": "im",
+   "evidence": "Repeat the experiment many more times or combine the data from the class."
+  },
+  {
+   "activityId": "10.2",
+   "type": "stretch",
+   "says": "“A spinner with 25% white and 75% brown would work too.”",
+   "why": "They look for another tool with the same chance.",
+   "shows": "They see many simulations can match one situation.",
+   "from": "im",
+   "evidence": "A spinner with 25% of the circle labeled “white” and 75% labeled “brown.”"
+  },
+  {
+   "activityId": "10.3",
+   "type": "build",
+   "says": "“9 slips say brakes work and 1 says defective. Draw, put it back, five times.”",
+   "why": "They match each car’s chance and run every car in one trial.",
+   "shows": "Their plan matches the probabilities and covers every step.",
+   "from": "im",
+   "evidence": "In a bag, there are 9 slips of paper that say “brakes work” and 1 that says “defective brakes.”"
+  },
+  {
+   "activityId": "10.3",
+   "type": "error",
+   "says": "“We drew one slip: brakes work, so the dealer is ok.”",
+   "why": "They treat one step as the whole trial.",
+   "shows": "They match the chance for one car. One trial for all 5 cars is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "error",
+   "says": "“Flip a coin for each detector. Heads, it works.”",
+   "why": "Works or doesn’t is two outcomes, so a coin seems enough.",
+   "shows": "They name the outcomes. Matching the 75% is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "almost",
+   "says": "“It never happened in 10 trials, so the probability is 0.”",
+   "why": "They read their results as the actual probability.",
+   "shows": "They use their trials. Possible but rare is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "language",
+   "says": "“Bag. Slips. Ten times. Six.”",
+   "why": "The plan is ahead of the words for it.",
+   "shows": "They ran a fair plan. “Each slip stands for…” is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "stretch",
+   "says": "“Three spinners, 75% working. If all three land on not working, the fire is undetected.”",
+   "why": "They build one trial from three steps, each with its own spinner.",
+   "shows": "They can design a trial with several steps and name the event.",
+   "from": "im",
+   "evidence": "If all three of the spinners land on “not working,” the fire is undetected."
+  }
+ ],
+ "predict": {
+  "context": "Groups of 3 each get one situation from IM’s slips, with several steps, like 5 cars or 3 fire detectors. They design a simulation, run it, and share their results.",
+  "question": "What will groups count as one trial of their simulation?",
+  "countQuestion": "How many groups will make one trial cover every step, like all 5 cars?",
+  "countUnit": "groups will make one trial cover every step, like all 5 cars.",
+  "tell": "If few do, groups will run one step and call it the answer, like one slip for the cars. That is the third moment you’ll rehearse.",
+  "activityIds": [
+   "10.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "simulation",
+   "trial",
+   "stands for",
+   "same probabilities",
+   "This simulation was designed so that",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "During work time, they draw the plan and label what each outcome stands for. In the synthesis, they share with IM’s first frame. They can work it out first in any language they share with a partner.",
+    "frame": "In our simulation, ___ stands for ___.",
+    "does": "They can name a tool and what one outcome stands for.",
+    "reaching": "Saying what each outcome stands for.",
+    "stretch": "One trial is ___, and the event is ___."
+   },
+   "developing": {
+    "entry": "During work time, they tell the group what each outcome stands for and what one trial is, with their supports. In the synthesis, they share with IM’s frames. They can work it out first in any language they share with a partner.",
+    "frame": "This simulation was designed so that ___ stands for ___. One trial is ___.",
+    "does": "They can describe a tool, its outcomes and one trial.",
+    "reaching": "Justifying that each outcome has the same probability as the real one.",
+    "stretch": "The event happened in ___ out of ___ trials, so the probability is about ___."
+   },
+   "expanding": {
+    "entry": "During work time, they check the plan’s probabilities against the situation. In the synthesis, they justify the plan, report the estimate, and press other groups. They can work it out first in any language they share with a partner.",
+    "frame": "The simulation and the actual event have the same probabilities because ___. In ___ out of ___ trials, ___.",
+    "does": "They can justify a plan and report its results.",
+    "reaching": "Explaining how the results answer the situation’s question, and how to improve the estimate.",
+    "stretch": "Another simulation that could provide the same probability is ___, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "10.1",
+   "note": "If short, do the first two problems and hear one strategy for each."
+  },
+  {
+   "activityId": "10.2",
+   "note": "If short, each student simulates one litter and the group pools its three, as IM’s digital version does."
+  },
+  {
+   "activityId": "10.3",
+   "note": "If short, read the slip twice, not three times, and run 10 trials, as IM’s sample does. Keep each group’s reason the probabilities match."
+  }
+ ],
+ "neverCut": [
+  "Each group writes a simulation plan",
+  "One trial covers every step",
+  "Why the probabilities match",
+  "A listener presses each group"
+ ],
+ "inClass": {
+  "launch": "Your simulation must match the situation: same probabilities, and one trial for every step.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m7",
+   "m8",
+   "m10"
+  ],
+  "sequence": [
+   "A plan whose probabilities match, like 9 and 1 slips for the cars",
+   "A coin for a detector that works 75% of the time, if a group made one",
+   "Another simulation for the same situation, from the class"
+  ]
+ },
+ "beforeClass": [
+  "Print and cut the situations from the Designing Simulations blackline master: one for each group of 3 (IM).",
+  "2 coins for every 3 students, for Breeding Mice (IM).",
+  "Set out number cubes, paper bags, snap cubes, paper clips, protractors, compasses, rulers and scissors (IM).",
+  "For the synthesis: IM’s frames “This simulation was designed so that . . .” and “The simulation and the actual event have the same probabilities because . . . .” ready to display (IM)."
+ ]
+}

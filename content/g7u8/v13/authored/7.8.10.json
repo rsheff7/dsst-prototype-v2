@@ -1,0 +1,106 @@
+{
+  "code": "7.8.10",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two, built on IM’s MLR8 frames for 10.3. Frame 1 (“This simulation was designed so that ___ stands for ___. One trial is ___.”) is used for 10.2, 10.3 and the cool-down. 10.1 (a number talk on division) has no strong sentence: no frame fits it, so it takes the fallback path, as 7.8.7’s warm-up does.",
+    "Checked by hand: 10.1: 7.2, 10.8, 14.4 and 18 divided by 2, 3, 4 and 5 are each 3.6. 10.2: two heads is 1 out of 4, the same as 25%; at least 2 white of 5 is 47/128, about 0.37. 10.3: 9 of 10 slips is 90% per car; all 5 cars working is 0.9^5, about 0.59, IM’s computed probability. Cool-down: 15 out of 100 is 15%.",
+    "Pairs come from the plan’s misconceptions and back-pocket questions, in order (one to one in every activity)."
+  ],
+  "clo": {
+    "content": "Students will design simulations for situations with several steps, and use them to estimate probabilities.",
+    "language": "Students will describe and justify, out loud and in writing, a simulation and what one trial stands for."
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "This simulation was designed so that a number from 1 to 15 stands for the best power-up, since 15 out of 100 is 15%. One trial is 3 numbers; the event is at least 2 numbers from 1 to 15.",
+    "mathChecked": true
+  },
+  "activities": {
+    "10.1": {
+      "stamp": "Adding one more 3.6 and dividing by one more keeps the answer at 3.6.",
+      "reads": {
+        "r1": "Four division problems, done in your head, one at a time.",
+        "r2": "Each problem adds one more number and divides by one more.",
+        "r3": "Find each value, and a strategy you can explain."
+      },
+      "monitor": {
+        "directionsCfs": "Find each value in your head. Signal when you have an answer and a strategy.",
+        "grouping": "Whole class: 30 seconds of quiet think time for each problem, then a signal, then the discussion (IM).",
+        "strategies": "Who splits the sum. Who adds first, then divides. Who uses the problem before."
+      },
+      "synthesis": {
+        "prompts": [
+          "What did you notice about the answers to these questions?",
+          "How could we use the number we are dividing by each time to explain why the answers are all the same?"
+        ],
+        "stamps": [
+          "Since you are adding an additional 3.6 to the addends from the previous problem and there are now four addends with a divisor of 4, the result will be the same as in the previous problem (IM).",
+          "Adding a number equal to the answer, and dividing by one more, keeps the answer the same."
+        ]
+      },
+      "responses": [
+        "Ask: “What did we add this time? What do we divide by?” Let the student see the divisor grows with the sum."
+      ]
+    },
+    "10.2": {
+      "stamp": "Two coins can stand for one mouse because two heads has the same probability as white fur, 1 out of 4. One trial is a litter of 5.",
+      "strongSentence": "This simulation was designed so that two heads stands for a mouse with white fur, since both have a probability of 1/4. One trial is a litter of 5 mice.",
+      "mathChecked": true,
+      "reads": {
+        "r1": "A scientist breeds mice. Each baby has a 25% chance of white fur. We simulate litters.",
+        "r2": "Each row is a litter of 5 mice; the last column asks if at least 2 have white fur.",
+        "r3": "Flip twice for each mouse, mark each litter, then estimate the probability."
+      },
+      "monitor": {
+        "directionsCfs": "Flip two coins for each mouse. Two heads is white fur. Mark each litter yes or no.",
+        "grouping": "Groups of 3, 2 coins each: 5–7 minutes of group work, then the whole class (IM).",
+        "strategies": "Who flips two coins for each mouse. Who counts mice instead of litters. Who pools the group’s litters."
+      },
+      "synthesis": {
+        "prompts": [
+          "How could we get a better estimate than what you got in your group?",
+          "Notice that we used a two-part experiment (flipping two coins) to represent a single thing (one offspring). Why was this ok to do?",
+          "Can you think of another method that would work to simulate a single offspring?"
+        ],
+        "stamps": [
+          "The probability of getting HH on two coins is the same as the probability of getting a single offspring with white fur (IM).",
+          "More litters, from the group or the class, give a better estimate."
+        ]
+      },
+      "responses": [
+        "Ask: “What is the chance of white fur? And of heads?” If they stall: “Which happens more often: heads, or a mouse with white fur?” Let the student fix the rule.",
+        "Ask: “What does one row of your table stand for?” If they stall: “How many litters did your group simulate?” Let the group recount by litters.",
+        "Ask: “Does “at least 2” include 2?” Let the student reread the task and fix the mark."
+      ]
+    },
+    "10.3": {
+      "stamp": "A simulation represents a situation when each step has the same probability as the real one, and one trial covers every step.",
+      "strongSentence": "This simulation was designed so that a slip that says “brakes work” stands for a car with working brakes, 9 of the 10 slips. One trial is 5 draws, putting the slip back each time.",
+      "mathChecked": true,
+      "monitor": {
+        "directionsCfs": "Write a plan others can follow. Say it with: “This simulation was designed so that ___ stands for ___. One trial is ___.”",
+        "grouping": "Groups of 3, one situation each: 15 minutes of group work, then the whole class (IM).",
+        "strategies": "Who matches each step’s probability. Who runs one step as the whole trial. Who puts the slip back."
+      },
+      "synthesis": {
+        "prompts": [
+          "Can you explain why the probabilities of the simulation and actual event match?",
+          "Is there another simulation that could provide the same probability?",
+          "What is one trial in your simulation?"
+        ],
+        "stamps": [
+          "All important outcomes should be represented with the same probability as stated in the situation (IM).",
+          "One trial covers every step of the situation, like all 5 cars or all 3 detectors."
+        ]
+      },
+      "responses": [
+        "Ask: “How many cars does the dealer have? What is one trial?” If they stall: “If another car had defective brakes, would your plan notice?” Let the group decide what one trial is.",
+        "Ask: “How often does a detector work? How often is heads?” Let the student change the tool.",
+        "Ask: “After one draw, is the chance for the next car the same?” Let the group decide to put the slip back.",
+        "Ask: “Could all three fail at once? Is it impossible?” Let the group see rare is not impossible.",
+        "Ask: “Can you explain why the probabilities of the simulation and actual event match?” Let the group give its reason before the next group.",
+        "Ask: “What does each slip stand for? Say it with the frame.” If they stall: “Which slip stands for a car with defective brakes?” Let the student say the sentence."
+      ]
+    }
+  }
+}

@@ -1,0 +1,427 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 8.2 (Lists, Tables, and Trees). Students compare Elena’s list, Kiran’s table and Priya’s tree, say which they prefer, then find four sample spaces. IM’s synthesis links the table’s “2 rows of 6” to 2 times 6, which the cool-down needs (10 times 10). 8.3 (How Many Sandwiches?) was the other choice: it counts by multiplying, but it is practice of the idea 8.2 builds (IM: “students practice using their understanding”), and its support, MLR8, can’t run the plan’s synthesis (MLR1 or MLR2).",
+  "IM’s English-learner support for 8.2 is MLR2 Collect and Display, on “Which method do you prefer for this situation?”, in the pause after the first two questions. The extractor places it at the launch. The run-routine (m4) follows it; the breakdown (m6) is the catalog’s: students’ words go unrecorded, so only the tally is on the board.",
+  "Testable object: each student’s method comparison, the written answers to the first two questions (same, different, which they prefer and why). The poll and the display test it in the pause; the four new sample spaces test whether the comparison holds up.",
+  "Goal: IM gives three learning goals. The cool-down tests goal 2 (the number of outcomes for a point with coordinates 1 to 10, and how many have equal coordinates). The plan’s CLO is built on goal 2. Goal 1 (compare methods) is the crux’s language work; goal 3 (interpret or create a list, table or tree) runs through 8.2.",
+  "unit.json’s language progression lists Lesson 8 under compare (“methods for writing sample spaces”). Its productive term is “sample space”; receptive is “tree (diagram).” The CLO function is compare. Precise terms: sample space, outcome and tree diagram (goal 3 names it).",
+  "IM’s own moments: the meal list with no order (m1, IM’s warm-up synthesis), Collect and Display and its slipping (m4, m6), reading Priya’s tree (m3, IM’s misconception), a table for three coins (m7, IM’s synthesis), “none” as a cheese (m9) and writing out the whole sandwich sample space (m10), both IM’s misconceptions. Premo’s: 3 plus 2 plus 3 (m2), the language moment (m5), the clock without a.m. and p.m. (m8).",
+  "Math checked: warm-up, 3 main courses × 2 sides × 3 drinks = 18. 8.2: coin and cube 2 × 6 = 12; three coins 8 (HHH to TTT); Han 3 shirts × 3 pants = 9; spinners 4 × 5 = 20; clock 12 × 2 = 24. 8.3: 3 × 4 × 4 × 5 × 5 = 1,200; without the “none” cheese 3 × 4 × 3 × 5 × 5 = 900; vegetables without order 15 pairs, 3 × 4 × 4 × 15 = 720. Extension 2 × 3 × 4 = 24. Cool-down 10 × 10 = 100; 10 have equal coordinates.",
+  "IM’s text, kept as written: 8.2 response 3b says “green shirt”; the task gives Han a gray shirt. 8.3 responses 2 and 3: IM counts 12 sandwiches for Andre (3 breads × 4 cheeses) out of 1,200. But the 1,200 counts the two vegetables in order, so lettuce-then-tomatoes and tomatoes-then-lettuce are both in it: 24 of 1,200 (1/50) on IM’s count, or 12 of 720 if order doesn’t matter. Nothing here builds on Andre’s numbers; a reviewer should check.",
+  "Three Reads at the 8.2 launch is tight: IM gives 5 minutes for the first questions, then a pause. The cut keeps each read to a sentence."
+ ],
+ "crux": "8.2",
+ "cruxWhy": "8.2 is where students meet the list, the table and the tree, and compare them. IM’s synthesis then links the table’s 2 rows of 6 to 2 times 6. The cool-down counts outcomes the same way. IM’s language support for 8.2 is Collect and Display.",
+ "object": {
+  "name": "the method comparison",
+  "what": "Each student’s written answers to the first two questions in 8.2. What is the same and different about Elena’s list, Kiran’s table and Priya’s tree? Which do they prefer, and why?"
+ },
+ "goal": "Students write the sample space of a multi-step experiment with a list, a table or a tree. They find the number of outcomes and explain how they know.",
+ "rigorCheck": "Does every student still write a method comparison, and hear it collected and revised, before finding the four sample spaces?",
+ "watchFor": {
+  "8.1": "“3 plus 2 plus 3. 8 meals.”",
+  "8.2": "“The tree shows 14 things. The list shows 12.”",
+  "8.3": "“900. None isn’t a kind of cheese.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "8.1",
+   "kind": "student-thinking",
+   "see": "A student’s meals jump around: “chicken, salad, milk; pasta, applesauce, water; chicken, salad, milk.” One meal is written twice.",
+   "means": "They are finding real meals. With no order, they can’t tell what is repeated or when they are done.",
+   "say": "How did you know you didn’t repeat any meals?",
+   "dont": "Show them how to organize the list.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "“How did you know you didn’t repeat any meals?”",
+   "rehearse": true,
+   "criteria": [
+    "Asked how they know no meal repeats",
+    "Let the student find an order that works",
+    "Didn’t organize the list for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "8.1",
+   "kind": "student-thinking",
+   "see": "A student writes: “3 + 2 + 3 = 8 meals.”",
+   "means": "They counted every choice, which matters. But a meal is one of each, and each main course goes with every side and drink.",
+   "say": "Pick grilled chicken. How many meals start with it?",
+   "dont": "Tell them to multiply.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Had the student build meals from one main course",
+    "Let them count the meals for that one",
+    "Didn’t tell them to multiply"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "8.2",
+   "kind": "im-misconception",
+   "see": "On what is the same, a student writes: “The tree shows 14 things. The list shows 12.”",
+   "means": "They counted every label on Priya’s tree: H, T and twelve numbers. One outcome is a whole path, like H then 1.",
+   "say": "Start at the left. Where does one path end?",
+   "dont": "Count the paths for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may have trouble interpreting the tree diagram.",
+   "rehearse": true,
+   "criteria": [
+    "Had the student follow one path to its end",
+    "Let them name the outcome that path shows",
+    "Didn’t count the paths for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "8.2",
+   "kind": "run-routine",
+   "routine": "MLR2: Collect and Display",
+   "see": "Pairs have answered the first two questions. You pause the class, poll for the favorite method and start collecting reasons.",
+   "means": "Collect and Display puts students’ own reasons on a display. Revising them moves “neater” toward what each method shows about the outcomes.",
+   "say": "Which method do you prefer? I’ll write your reason.",
+   "runSheet": [
+    {
+     "step": "After 5 minutes, pause the class. Poll: list, table or tree? Display the results (IM)."
+    },
+    {
+     "step": "Ask at least one student for each method why it is their favorite (IM)."
+    },
+    {
+     "step": "Write their words and phrases on the display, as they say them (IM)."
+    },
+    {
+     "step": "Have students revise one phrase, as IM does: from “neater” to what the table shows about the outcomes."
+    },
+    {
+     "step": "Send them back for 5 minutes on the four experiments. Leave the display up (IM)."
+    }
+   ],
+   "dont": "Rewrite students’ reasons in better words as you collect them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "write down the words and phrases students use to explain their reasoning.",
+   "rehearse": true,
+   "criteria": [
+    "Wrote students’ own reasons on the display",
+    "Heard a reason for each method",
+    "Asked students to revise a phrase"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "8.2",
+   "kind": "language",
+   "see": "In the poll, a student gives a reason: “Table. Neater.”",
+   "means": "They have a real preference. They need to say what the table shows: every outcome in the sample space, each once.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to one outcome in the table. Now in the list?",
+     "move": "They find the same outcome in two methods, then try the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point to the same outcome in the list, the table and the tree."
+    },
+    "developing": {
+     "say": "What do both show? Say it with the frame.",
+     "move": "With the supports for their level, they say what two methods share and why they prefer one. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They circle the same outcome in two methods and draw an arrow between them."
+    },
+    "expanding": {
+     "say": "When is the table more useful than the list?",
+     "move": "They say which method is more useful for this experiment, and when it would not be. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw the table’s rows beside the tree’s branches and match each row to a branch."
+    }
+   },
+   "dont": "Say the better phrase for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what the table shows",
+    "Matched the way in to the student’s level",
+    "Didn’t say the phrase for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "8.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "In the poll, students give reasons aloud: “The tree is easy to follow.” You tally the votes but write none of their words.",
+   "means": "The tally shows what students like, not why. With no words on the display, there is nothing to revise or point back to later.",
+   "say": "Say that again. I’ll write your words up here.",
+   "dont": "Keep only the tally and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "As students review the language collected in the visual display, encourage students to revise and improve how ideas are communicated.",
+   "rehearse": true,
+   "criteria": [
+    "Stopped to write the student’s reason",
+    "Kept the student’s own words",
+    "Didn’t leave only the tally"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "8.2",
+   "kind": "student-thinking",
+   "see": "For the three coins, a student makes a table: “HH, HT, TH, TT.”",
+   "means": "They reuse Kiran’s table, which worked for two steps. A table has two sides, so the penny has nowhere to go.",
+   "say": "Where does the penny go in your table?",
+   "dont": "Tell them to draw a tree.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "A table would not work since there are three parts."
+  },
+  {
+   "id": "m8",
+   "activityId": "8.2",
+   "kind": "student-thinking",
+   "see": "For the clock, a student writes: “12 outcomes, one for each hour.”",
+   "means": "They listed the first step only. The second step, a.m. or p.m., doubles each hour.",
+   "say": "Is 3 a.m. the same outcome as 3 p.m.?",
+   "dont": "Tell them to times by 2.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m9",
+   "activityId": "8.3",
+   "kind": "im-misconception",
+   "see": "A student writes: “900. None isn’t a kind of cheese.”",
+   "means": "They multiply, which is right. But no cheese is a choice, and it makes a different sandwich.",
+   "say": "Is a sandwich with no cheese a different sandwich?",
+   "dont": "Tell them to use 4 for cheese.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may not count the “none” option for cheese as a distinct choice."
+  },
+  {
+   "id": "m10",
+   "activityId": "8.3",
+   "kind": "im-misconception",
+   "see": "A student is writing every sandwich: “Italian, tuna, provolone, lettuce, lettuce. Italian, tuna, provolone, lettuce, tomatoes…”",
+   "means": "Listing is how they found sample spaces in 8.2. Here the list is well over 1,000 long.",
+   "say": "How many sandwiches start with Italian and tuna?",
+   "dont": "Give them the multiplication.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may attempt to write out the entire sample space."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "8.1",
+   "type": "build",
+   "says": "“Chicken, salad, milk. Chicken, salad, juice… 6 meals start with chicken.”",
+   "why": "They fix one main course and go through every side and drink.",
+   "shows": "They organize so nothing repeats, ready for lists and trees.",
+   "from": "premo"
+  },
+  {
+   "activityId": "8.1",
+   "type": "build",
+   "says": "“3 groups of 6. There are 18 different meals.”",
+   "why": "Each main course has the same 6 side-and-drink pairs.",
+   "shows": "They see the structure that multiplying will use.",
+   "from": "im",
+   "evidence": "There are 18 different meals."
+  },
+  {
+   "activityId": "8.1",
+   "type": "error",
+   "says": "“3 plus 2 plus 3. 8 meals.”",
+   "why": "They count the choices, not the meals.",
+   "shows": "They know every choice counts. Building whole meals is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "8.1",
+   "type": "almost",
+   "says": "“I wrote meals until I ran out: 16.”",
+   "why": "With no order, some meals are missed or repeated.",
+   "shows": "They know what a meal is. An order to check it is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "8.2",
+   "type": "build",
+   "says": "“They all show the 12 possible outcomes.”",
+   "why": "They match outcomes across the list, the table and the tree.",
+   "shows": "They see one sample space in three methods.",
+   "from": "im",
+   "evidence": "They all show the 12 possible outcomes"
+  },
+  {
+   "activityId": "8.2",
+   "type": "error",
+   "says": "“The tree shows 14 things. The list shows 12.”",
+   "why": "They count every label on the tree, not the paths.",
+   "shows": "They compare counts across methods. Reading a path is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "8.2",
+   "type": "language",
+   "says": "“Table. Neater.”",
+   "why": "The preference is ahead of the words for it.",
+   "shows": "They chose a method. Saying what it shows is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "8.2",
+   "type": "error",
+   "says": "“Dime and nickel in a table: HH, HT, TH, TT.”",
+   "why": "A table has two sides, so the penny drops out.",
+   "shows": "They reuse a method that worked. When it fits is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "8.2",
+   "type": "build",
+   "says": "“Elena’s list. It’s quick, and I am careful.”",
+   "why": "The coin and cube have only 12 outcomes.",
+   "shows": "They choose a method for the size of the sample space.",
+   "from": "im",
+   "evidence": "I might use Elena’s method since it is quick and I am careful."
+  },
+  {
+   "activityId": "8.2",
+   "type": "stretch",
+   "says": "“Kiran’s table is 2 rows of 6. That’s 2 times 6.”",
+   "why": "They read the table’s structure as a product.",
+   "shows": "They are ready to count outcomes without listing them.",
+   "from": "im",
+   "evidence": "Note the connection of Kiran’s table structure of “2 rows of 6 outcomes”"
+  },
+  {
+   "activityId": "8.3",
+   "type": "error",
+   "says": "“900. None isn’t a kind of cheese.”",
+   "why": "They drop “none” as a choice.",
+   "shows": "They multiply the choices. Counting every option is next.",
+   "from": "im",
+   "evidence": "Some students may not count the “none” option for cheese as a distinct choice."
+  },
+  {
+   "activityId": "8.3",
+   "type": "almost",
+   "says": "“Italian, tuna, provolone, lettuce, lettuce. Italian, tuna…”",
+   "why": "Listing worked for the sample spaces in 8.2.",
+   "shows": "They build outcomes in order. Counting the groups is next.",
+   "from": "im",
+   "evidence": "Some students may attempt to write out the entire sample space."
+  },
+  {
+   "activityId": "8.3",
+   "type": "build",
+   "says": "“3 times 4 times 4 times 5 times 5 is 1,200.”",
+   "why": "Each choice splits every path from the choice before.",
+   "shows": "They count a large sample space without writing it out.",
+   "from": "im",
+   "evidence": "1,200 options since"
+  },
+  {
+   "activityId": "8.3",
+   "type": "almost",
+   "says": "“720. Lettuce then tomatoes is the same sandwich.”",
+   "why": "They count the two vegetables without order.",
+   "shows": "They question what makes outcomes different, as IM notes.",
+   "from": "im",
+   "evidence": "there are only 720 sandwiches possible"
+  }
+ ],
+ "predict": {
+  "context": "Pairs have looked at Elena’s list, Kiran’s table and Priya’s tree for flipping a coin, then rolling a number cube. Each student writes what is the same, what is different, and which method they prefer.",
+  "question": "What will students give as the reason for the method they prefer?",
+  "countQuestion": "How many students will give a reason about the outcomes, not only neatness or speed?",
+  "countUnit": "students will give a reason about the outcomes.",
+  "tell": "If few do, the poll will collect “neater” and “easier.” That is the fifth moment you’ll rehearse.",
+  "activityIds": [
+   "8.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR2: Collect and Display",
+  "phase": "launch",
+  "produceToday": [
+   "sample space",
+   "outcome",
+   "tree diagram",
+   "list",
+   "table",
+   "both",
+   "but",
+   "because",
+   "groups of"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In the poll, they point to the method they prefer and to one outcome in it. Their words go on the display. They can work it out first in any language they share with a partner.",
+    "frame": "The ___ and the ___ both show every outcome. I prefer the ___.",
+    "does": "They can find the same outcome in the list, the table and the tree.",
+    "reaching": "Saying what two methods share and which they prefer.",
+    "stretch": "Both the ___ and the ___ show every outcome, but the ___ is ___."
+   },
+   "developing": {
+    "entry": "In the poll, they give a reason for their method with their supports. They revise a phrase on the display. They can work it out first in any language they share with a partner.",
+    "frame": "Both the ___ and the ___ show every outcome in the sample space, but the ___ is ___ because ___.",
+    "does": "They can count the outcomes each method shows.",
+    "reaching": "Comparing two methods and giving a reason for their choice.",
+    "stretch": "A ___ would not work for ___ because ___."
+   },
+   "expanding": {
+    "entry": "In the poll, they say when their method is useful and borrow words from the display for a revised reason. They can work it out first in any language they share with a partner.",
+    "frame": "The ___ is more useful than the ___ for this experiment because ___.",
+    "does": "They can explain why each method shows every outcome once.",
+    "reaching": "Saying when each method is useful, not just which they like.",
+    "stretch": "Without listing them, there are ___ outcomes, because each of the ___ branches splits into ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "8.1",
+   "note": "If short, hear two ways of organizing. Keep IM’s questions: how do you know you counted all, and repeated none?"
+  },
+  {
+   "activityId": "8.2",
+   "note": "If short, keep each of the Three Reads to one sentence, and hear one reason per method in the poll. Never cut the written method comparison."
+  },
+  {
+   "activityId": "8.3",
+   "note": "If short, ask IM’s question on how the tree connects to the count. Keep 1,200 and why."
+  }
+ ],
+ "neverCut": [
+  "Each student writes the method comparison",
+  "Writing students’ reasons on the display",
+  "Revising one phrase on the display",
+  "Linking 2 rows of 6 to 2 times 6"
+ ],
+ "inClass": {
+  "launch": "Compare the list, the table and the tree. Then choose one, and say why.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m3",
+   "m5",
+   "m6"
+  ],
+  "sequence": [
+   "A student who always used a list",
+   "A student who always used a tree",
+   "A student who changed methods for different questions"
+  ]
+ },
+ "beforeClass": [
+  "A blank display for the poll results and students’ reasons (IM’s Collect and Display).",
+  "Priya’s tree drawn large, so students can follow one path to its end.",
+  "A graphic organizer for comparing the three methods, for students who need it (IM)."
+ ]
+}

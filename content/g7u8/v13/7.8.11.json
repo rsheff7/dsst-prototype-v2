@@ -1,0 +1,303 @@
+{
+  "code": "7.8.11",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Calculate the mean and mean absolute deviation for a data set, and interpret (orally) these measures.",
+    "Compare and contrast (orally and in writing) populations represented on dot plots in terms of their shape, center, spread, and visual overlap.",
+    "Justify (in writing) whether two populations are “very different” based on the difference in their means expressed as a multiple of the mean absolute deviation."
+  ],
+  "clo": {
+    "content": "Students will compare two groups with their means and MADs, and decide whether the groups are very different.",
+    "language": "Students will compare, in writing, two groups using the mean and the MAD, and justify whether they are very different."
+  },
+  "frames": [
+    "The difference in means is about ___ times the larger MAD, so the groups are ___ because ___.",
+    "The dot plots overlap ___, so ___."
+  ],
+  "lessonSynthesis": [
+    "Consider asking these questions for discussion:",
+    "“What does a dot plot tell you?”",
+    "“What are some measures of center, and how are they calculated?”",
+    "“Why is a measure of center useful for comparing two groups?”",
+    "“Why is a measure of variability also needed when comparing two groups?”",
+    "“What is the general rule we will use to determine whether two groups have a large difference or not?”"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "Neighborhood 1: Mean = 75. MAD = 15.",
+        "Neighborhood 2: Mean = 124. MAD = 15.6.",
+        "They are very different since the difference in means is 49, which is more than 3 times the larger MAD."
+      ],
+      "strongSentence": "The difference in means is about 3 times the larger MAD, so the groups are very different because 49 is more than twice 15.6.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": true,
+        "words": 24,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "11.1": {
+      "stamp": "One way to show a group is taller: a height that splits them, like 70 inches.",
+      "exemplar": {
+        "imResponse": [
+          "Things students may notice:",
+          "The volleyball team is much taller than the gymnastics team.",
+          "The gymnastics team’s heights are all under 70 inches tall.",
+          "The volleyball team’s heights are all over 70 inches tall.",
+          "Things students may wonder:",
+          "How much taller are the volleyball players?",
+          "Are players on volleyball teams usually that much taller than gymnasts or is this just for these two teams?",
+          "What are the heights of the female volleyball players?"
+        ],
+        "strongSentence": "The dot plots overlap nowhere, so the volleyball team is much taller: every gymnast is under 70 inches and every volleyball player is over 70.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 25,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Find a height that splits the teams: the gymnasts are all under 70 inches, the volleyball players all over 70 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Pointing to one tall player as the proof the volleyball team is taller.",
+          "bpq": "Is every volleyball player taller than every gymnast?"
+        }
+      ],
+      "reads": {
+        "r1": "Two dot plots of heights in inches: a women’s gymnastics team and a men’s volleyball team.",
+        "r2": "Each dot is one player. The heights run from 56 to 84 inches.",
+        "r3": "Say one thing you notice and one thing you wonder."
+      },
+      "monitor": {
+        "directionsCfs": "Look at the two dot plots. Think of at least one thing you notice and one thing you wonder.",
+        "grouping": "Pairs: 1 minute of quiet think time, 1 minute with a partner, then the whole class (IM).",
+        "strategies": "Who shows the difference with the whole team. Who points to one tall player."
+      },
+      "synthesis": {
+        "prompts": [
+          "Do you agree or disagree? How do the dot plots show it?",
+          "How could we show that the volleyball team is much taller?"
+        ],
+        "stamps": [
+          "The volleyball team’s heights are all over 70 inches tall (IM).",
+          "No calculating yet: the next activity compares these teams more closely (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Is every volleyball player taller than every gymnast?” Let the student find a height that splits the teams."
+      ]
+    },
+    "11.2": {
+      "stamp": "To compare groups, look at center and spread together. Totals mislead when groups differ in size.",
+      "exemplar": {
+        "imResponse": [
+          "1. Answers vary. Sample responses:",
+          "The total height of the volleyball team is 185 inches, or about 15 feet 5 inches, greater than the total height of the gymnastics team, because I added up everyone on each team and \\(938 - 753 = 185\\).",
+          "The mean height of the volleyball team is about 15.4 inches greater than the mean height of the gymnastics team, because \\(753 \\div 12 = 62\\frac{3}{4}\\), \\(938 \\div 12 = 78\\frac{1}{6}\\), and \\(78\\frac{1}{6} - 62\\frac{3}{4} = 15\\frac{5}{12}\\), or about 15.4 inches.",
+          "The median height of the volleyball team is 16 inches greater than the median height of the gymnastics team, and this may be more important than the difference in the means because the shape of the distribution for the volleyball team is not symmetric.",
+          "The tallest person on the volleyball team is 12 inches taller than the tallest person on the gymnastics team.",
+          "The shortest person on the volleyball team is 16 inches taller than the shortest person on the gymnastics team.",
+          "The tallest person on the volleyball team is 25 inches taller than the shortest person on the gymnastics team.",
+          "The shortest person on the volleyball team is 3 inches taller than the tallest person on the gymnastics team.",
+          "2. The center of the distribution as well as the minimum and maximum heights for the tennis team are all greater than the center, minimum, and maximum for the badminton team; however, there is a lot of overlap between the two distributions. Unlike with the gymnastics and volleyball teams, the tallest person on the badminton team is taller than the shortest person on the tennis team.",
+          "The total height of the tennis team is 322 inches, or 26 feet 10 inches, greater than the total height of the badminton team; however, it does not make sense to compare the totals, because the tennis team had more people.",
+          "The mean height of the tennis team is about 5 inches greater than the mean height of the badminton team.",
+          "The median height of the tennis team is 7 inches greater than the median height of the badminton team.",
+          "The tallest person on the tennis team is only 3 inches taller than the tallest person on the badminton team.",
+          "The shortest person on the tennis team is 4 inches taller than the shortest person on the badminton team.",
+          "The tallest person on the tennis team is 14 inches taller than the shortest person on the badminton team.",
+          "The shortest person on the tennis team is actually 7 inches shorter than the tallest person on the badminton team, because there is so much overlap between the two distributions.",
+          "3. Answers vary. Sample responses:",
+          "I agree with Elena because the center of the distribution for the tennis team is greater than the center for the badminton team.",
+          "I agree with Lin because the two distributions overlap so much. Some of the people on the badminton team were taller than some of the people on the tennis team. The difference in centers is not big enough to matter. If you mixed the people from both teams together into one group, you would not be able to determine who was a member of each team."
+        ],
+        "strongSentence": "The dot plots overlap a lot, so the tennis team is only a little taller: its mean is about 5 inches greater, but some badminton players are taller.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 28,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Find each team’s mean and subtract: about 15.4 inches (IM).",
+        "Judge the overlap: mixed together, the tennis and badminton players couldn’t be told apart (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Comparing totals when the teams have different numbers of players (IM).",
+          "bpq": "How many players are on each team?"
+        },
+        {
+          "error": "Agreeing with Elena on the center alone, with no look at the overlap.",
+          "bpq": "Look at your dot plots. Is every tennis player taller?"
+        }
+      ],
+      "reads": {
+        "r1": "Compare the heights of two pairs of teams: gymnastics and volleyball, then tennis and badminton.",
+        "r2": "Each list is the players’ heights in inches. Tennis has 11 players; badminton has 7.",
+        "r3": "Say how much taller, make dot plots, and decide whether you agree with Elena or Lin."
+      },
+      "monitor": {
+        "directionsCfs": "Compare the teams. Make dot plots for tennis and badminton. Then decide whether you agree with Elena or Lin, and explain.",
+        "grouping": "Pairs: 10 minutes of partner work, then the whole class (IM). Each partner may draw one dot plot (IM).",
+        "strategies": "Who compares totals. Who finds means or medians. Who looks at how much the dot plots overlap."
+      },
+      "synthesis": {
+        "prompts": [
+          "What are some ways we can compare groups of things?",
+          "How much do the tennis and badminton dot plots overlap?"
+        ],
+        "stamps": [
+          "Some groups have a rather clear difference, while others may be more alike (IM).",
+          "The mean is a measure of center; the MAD measures how spread out the data are (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “How many players are on each team?” If they stall: “If badminton added four more players, what would happen to its total?” Let the student see what the total compares.",
+        "Ask: “Look at your dot plots. Is every tennis player taller?” If they stall: “Which badminton players are taller than some tennis players?” Let the student weigh the overlap."
+      ]
+    },
+    "11.3": {
+      "stamp": "A difference in means is large only compared with the spread. IM’s rule: more than twice the larger MAD.",
+      "exemplar": {
+        "imResponse": [
+          "The mean height of Noah’s family members is about 51.43 inches. The mean height of Jada’s family members is about 66.86 inches, which is greater than for Noah’s family. The difference between these means is \\(66.86 - 51.43\\), or 15.4 inches.",
+          "There is also some overlap in the heights of the two families. The tallest person in Noah’s family is 22 inches taller than the shortest person in Jada’s family."
+        ],
+        "strongSentence": "The difference in means is about 1.2 times the larger MAD, so the groups are not very different because the families’ heights overlap a lot.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 25,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Find each family’s mean and subtract: 15.43 inches (IM).",
+        "Look at the overlap: Noah’s tallest is 22 inches taller than Jada’s shortest (IM).",
+        "Divide the difference in means by the larger MAD: a little more than 1 time (IM).",
+        "With the twins added, use the median: 52 and 68 inches (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Saying the families are just as different as the teams, since the means differ by the same amount (IM).",
+          "bpq": "Are the families as spread out as the teams?"
+        },
+        {
+          "error": "Comparing only the tallest person in each family.",
+          "bpq": "What about the rest of each family?"
+        },
+        {
+          "error": "Giving the difference as a bare number: “Jada’s family. Bigger. 15.”",
+          "bpq": "What is the 15? Say it with the frame."
+        },
+        {
+          "error": "Dividing by the smaller MAD, Jada’s, in IM’s rule (IM).",
+          "bpq": "Which family’s MAD is larger? Which one does the rule use?"
+        },
+        {
+          "error": "Writing the math word on the display in place of the student’s words.",
+          "bpq": "Say that again. I’ll write your words, then add “overlap.”"
+        }
+      ],
+      "reads": {
+        "r1": "Two families, Noah’s and Jada’s. We compare how tall the family members are.",
+        "r2": "Each number is one person’s height in inches. Each family has seven people.",
+        "r3": "A comparison of the two families, explained or shown, with values to back it up (IM)."
+      },
+      "monitor": {
+        "directionsCfs": "Compare the heights of the two families, with values that back you up. Say it with: “The difference in means is about ___ times the larger MAD, so the groups are ___ because ___.”",
+        "grouping": "Pairs: 1 minute of quiet think time, partner work, then the whole class (IM).",
+        "strategies": "Who makes dot plots and looks at the overlap. Who computes the means. Who also computes the MADs (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Are the two families very different in height? What values back you up?",
+          "How many times the larger MAD is the difference in means?"
+        ],
+        "stamps": [
+          "The difference in means is a little more than 1 time the measure of variability (IM).",
+          "A large difference is a difference in means more than twice the larger MAD (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Are the families as spread out as the teams?” If they stall: “Who in Noah’s family is taller than someone in Jada’s?” Let the student compare the spreads.",
+        "Ask: “What about the rest of each family?” Let the student use every height, not just the tallest.",
+        "Ask: “What is the 15? Say it with the frame.” If they stall: “Which family is taller on average, and by how much?” Let the student say whether it is large.",
+        "Ask: “Which family’s MAD is larger? Which one does the rule use?” Let the student redo the division.",
+        "Ask: “Say that again. I’ll write your words, then add ‘overlap.’” Write the student’s words first, then the term beside them."
+      ]
+    },
+    "11.4": {
+      "stamp": "On a dot plot, mark the mean and 2 MADs each way. Another mean inside that segment is not very different.",
+      "exemplar": {
+        "imResponse": [
+          "1. a. Dot plot A has a mean of 5.57 minutes, and dot plot C has a mean of 3.91 minutes.",
+          "b. Dot plot B has a mean of 2.41 minutes.",
+          "2. a. Dot plot C has a MAD of 0.30 minutes, and dot plot A has a MAD of 0.44 minutes.",
+          "b. Dot plot B has a MAD of 1.44 minutes.",
+          "3. Since dot plot B has such a large mean absolute deviation, it is hard to say that it is very different from dot plot C, but it is very different from dot plot A. Since the MADs are much smaller for the other two albums, it is easier to say that the length of the tracks from dot plot C and dot plot A are very different.",
+          "4. The large mean for the fourth album makes it very different from the others even with a large MAD."
+        ],
+        "strongSentence": "The difference in means is about 3.8 times the larger MAD, so the groups are very different because every song on A is longer than every song on C.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 29,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Match the means by where the dots sit: A is 5.57, C is 3.91 (IM).",
+        "Compare each pair of albums with twice the larger MAD."
+      ],
+      "pairs": [
+        {
+          "error": "Comparing the difference in means with 2 minutes, not 2 MADs.",
+          "bpq": "Twice what? Which MAD goes with A and C?"
+        }
+      ],
+      "reads": {
+        "r1": "Three dot plots show the lengths of songs, in minutes, on three albums.",
+        "r2": "Two means, 5.57 and 3.91, and two MADs, 0.30 and 0.44, are given.",
+        "r3": "Match them, calculate the rest, and decide which albums are very different."
+      },
+      "monitor": {
+        "directionsCfs": "Match each mean and MAD to a dot plot. Calculate the missing ones. Then decide which albums are very different.",
+        "grouping": "Pairs: 5 minutes of partner work, then the whole class (IM). Optional (IM).",
+        "strategies": "Who matches the means by eye. Who calculates first. Who compares with 2 MADs."
+      },
+      "synthesis": {
+        "prompts": [
+          "Before calculating any of the values, would you have guessed that dot plots B and C would not be very different, but A would be very different from the other two? Explain your reasoning."
+        ],
+        "stamps": [
+          "If any of the means (triangles) are within 2 MADs (the line segment) of the mean of another group, then there is not a large difference between the two groups (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Twice what? Which MAD goes with A and C?” If they stall: “What did the rule say the difference is more than twice of?” Let the student compare with twice the larger MAD."
+      ]
+    }
+  }
+}

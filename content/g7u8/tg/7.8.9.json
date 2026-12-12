@@ -1,0 +1,74 @@
+{
+  "section": "Probabilities of Multi-step Events",
+  "activities": {
+    "9.1": {
+      "response": [
+        "Explanations vary. Sample responses:",
+        "False, since \\((8+8+8+8) = 4 \\boldsymbol{\\cdot} 8\\) and \\(4 \\boldsymbol{\\cdot} 8 \\div 3\\) is not 8.",
+        "True, since \\((10+10+10+10+10) = 5 \\boldsymbol{\\cdot} 10\\) and \\(5 \\boldsymbol{\\cdot} 10 \\div 5 = 10\\).",
+        "True, since \\((6+4+6+4+6+4) = (10+10+10) = 3 \\boldsymbol{\\cdot} 10\\) and \\(3 \\boldsymbol{\\cdot} 10 \\div 6 = 10 \\div 2 = 5\\)."
+      ],
+      "extensionResponse": null
+    },
+    "9.2": {
+      "response": [
+        "1. \\(\\frac{1}{20}\\), since there is only 1 outcome in the event and there are 20 equally likely outcomes in the sample space.",
+        "2. \\(\\frac{3}{20}\\), since there are 3 outcomes that have blue and an odd number.",
+        "3. \\(\\frac{12}{20}\\), since there are 12 outcomes that have any color besides red and any number besides 2."
+      ],
+      "extensionResponse": null
+    },
+    "9.3": {
+      "response": [
+        "1. a. \\(\\frac{1}{12}\\), since there is only 1 outcome in the sample space that matches the criteria.",
+        "b. \\(\\frac{3}{12}\\), since there are 3 outcomes in the sample space that have heads and an odd number.",
+        "2. a. \\(\\frac{6}{36}\\), since there are 6 outcomes where the same number is showing and the sample space contains 36 equally likely outcomes.",
+        "b. \\(\\frac{18}{36}\\), since there are 18 outcomes where exactly one of the cubes shows an even number.",
+        "c. \\(\\frac{27}{36}\\), since there are 27 outcomes where at least one of the cubes shows an even number.",
+        "d. \\(\\frac{5}{36}\\), since there are 8 outcomes where the sum is 8 (2 and 6, 3 and 5, 4 and 4, 5 and 3, 6 and 2).",
+        "e. 0, since it is impossible to get two values whose sum is 13.",
+        "3. \\(\\frac{2}{8}\\), since there are 2 ways to get the coins showing the same side (all heads or all tails) and 8 outcomes in the sample space."
+      ],
+      "extensionResponse": null
+    },
+    "9.4": {
+      "response": [
+        "1. Sample space: RY, RG, RW, RB, YR, YG, YW, YB, GR, GY, GW, GB, WR, WY, WG, WB, BR, BY, BG, BW. There are 20 different outcomes.",
+        "2. Answers vary. Sample response. I used a tree, since it was easier to keep track of how the first card selected would affect what was possible for the second card.",
+        "3. a. \\(\\frac{2}{20} = \\frac{1}{10}\\), because there are 2 outcomes that have those 2 cards (RW and WR), and the outcomes in the sample space are equally likely.",
+        "b. \\(\\frac{8}{20} = \\frac{2}{5}\\), because there are 8 outcomes that have a black card (RB, YB, GB, WB, BR, BY, BG, BW).",
+        "c. \\(\\frac{12}{20} = \\frac{3}{5}\\), because there are 12 outcomes that do not have a black card.",
+        "d. 0, because there are no blue cards in the deck.",
+        "e. 0, because there is only 1 card of each color and you cannot pick the same card twice if you don’t put the first one back.",
+        "f. 1, because all of the possible outcomes have two different colors."
+      ],
+      "extensionResponse": [
+        "You are more likely to win if you put the card back.",
+        "If you put it back, you can win with these outcomes: 35, 44, or 53. Since this way has 25 equally likely outcomes in the sample space, the probability of winning is \\(\\frac{3}{25} = 0.12\\). If you do not put it back, you can win with these outcomes: 35 or 53. Since this way has 20 equally likely outcomes in the sample space, the probability of winning is \\(\\frac{2}{20} = 0.1\\)."
+      ]
+    }
+  },
+  "coolDown": {
+    "task": [
+      "Lin plays a game that involves a standard number cube and a deck of ten cards numbered 1 through 10. If both the cube and card have the same number, Lin gets another turn. Otherwise, play continues with the next player.",
+      "What is the probability that Lin gets another turn?"
+    ],
+    "response": [
+      "\\(\\frac{6}{60}\\) (or equivalent), since there are 6 outcomes for which the numbers match and 60 equally likely outcomes in the sample space (\\(6 \\boldsymbol{\\cdot} 10 = 60\\))."
+    ]
+  },
+  "pages": [
+    168,
+    170,
+    174,
+    177,
+    178,
+    179
+  ],
+  "notes": [
+    "Printed page = image file page − 2: p-170.png is printed 168 (9.1 response), p-172.png is 170 (9.2 response), p-176.png is 174 (9.3 response), p-179.png is 177 (9.4 response and extension response), p-180.png is 178 (cool-down task), p-181.png is 179 (cool-down response). The lesson runs image pages p-168.png to p-184.png (printed 166–182); the other pages hold IM text already on the web pages, the student lesson summary and the practice problems.",
+    "9.3 response 2d prints “there are 8 outcomes where the sum is 8” beside \\(\\frac{5}{36}\\) and a list of 5 outcomes. Kept as printed.",
+    "9.4 response 2: “Sample response.” is printed with a period, not a colon.",
+    "9.4 is IM’s optional activity. Its extension response is the only extension in the lesson."
+  ]
+}

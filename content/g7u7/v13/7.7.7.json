@@ -1,0 +1,246 @@
+{
+  "code": "7.7.7",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Explain (in writing) how to use circles to locate the point where the sides of a triangle with known side lengths should meet.",
+    "Use manipulatives to justify when it is not possible to make a triangle with three given side lengths.",
+    "Use manipulatives to show that there is a minimum and maximum length the third side of a triangle could be, given the other two side lengths."
+  ],
+  "clo": {
+    "content": "Students will find which side lengths make a triangle, and find a triangle’s third corner where two circles intersect.",
+    "language": "Students will explain, in writing, how circles around each end of a segment show where the third corner goes."
+  },
+  "frames": [
+    "I draw a circle with radius ___ around each end of the segment. The third corner is where the circles ___, because ___.",
+    "The circles ___ intersect, so ___ triangle with these side lengths."
+  ],
+  "lessonSynthesis": [
+    "When you are given side lengths and asked to draw a triangle, how can you get started? (Hold one length fixed and swing the other around in a circle.)",
+    "If you draw one side of the triangle with circles (of the correct radius for the other two side lengths) on each end, what does it look like when it is impossible to make a triangle? (The two circles do not intersect, or they intersect at a point on the first line segment.)",
+    "If you draw one side of the triangle with circles on each end, and the circles do cross, they will cross twice. Why do we say there’s only one possible triangle instead of two? (The two triangles are identical copies.)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. Elena should put a point where the two circles intersect and draw line segments connecting that point to points \\(A\\) and \\(B\\) to finish her triangle.",
+        "2. Elena’s drawing means that there is no way to draw a triangle with these side lengths. The circles do not intersect, because the side lengths of 3 inches and 4 inches are too short to make a triangle with the third side of 8 inches."
+      ],
+      "strongSentence": "Elena should mark a point where the circles intersect and draw segments from it to A and B. For 4, 3 and 8 inches, the circles do not intersect, so there is no triangle with these side lengths.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": true,
+        "words": 38,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "7.1": {
+      "stamp": "When one point is fixed, all the places a set distance from it make a circle.",
+      "exemplar": {
+        "imResponse": [
+          "1. Answers vary. See diagram.",
+          "[diagram: a point labeled swings on the left and a point labeled slide to its right, joined by a segment labeled 5 meters. A dashed circle is centered on the slide. A segment labeled 3 meters runs from the slide up to a point on the circle labeled Possible location for Lin.]",
+          "2. There is no way to know for sure, because we don’t know what direction Lin is from the slide. She could be anywhere between 2 and 8 meters away from the swings.",
+          "3. Lin could be at any position along a circle that is centered on the slide and has a radius of 3 meters."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "I draw a circle with radius ___ around each end of the segment. The third corner is where the circles ___, because ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Draw the swings and the slide 5 meters apart, then put Lin 3 meters from the slide in any direction (IM).",
+        "Put Lin past the slide, in line with the swings: 8 meters away. Put her between them: 2 meters (IM).",
+        "See every place Lin could be makes a circle around the slide, with radius 3 meters (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Assuming the swings, the slide and Lin are in one straight line, so she is 8 meters away (IM).",
+          "bpq": "Which direction is Lin from the slide? Does it say?"
+        },
+        {
+          "error": "Mixing up the compass for directions with the compass for drawing circles (IM).",
+          "bpq": "Which compass do we mean: the one for directions, or the one for circles?"
+        }
+      ],
+      "reads": {
+        "r1": "We draw a park with swings, a slide and Lin, and find where Lin could be.",
+        "r2": "The slide is 5 meters east of the swings. Lin is 3 meters from the slide, in a direction we aren’t told.",
+        "r3": "Draw one place for Lin, measure to the swings, then look for other places 3 meters from the slide."
+      },
+      "monitor": {
+        "directionsCfs": "Draw one place for Lin. Then find other places she could be (IM).",
+        "grouping": "Pairs: 2 minutes of quiet work, then partners, then the whole class (IM).",
+        "strategies": "Who comes up with different places for Lin, and who sees there are many (IM). Who puts her in line at 8 meters."
+      },
+      "synthesis": {
+        "prompts": [
+          "Do we know for sure where Lin is?",
+          "What shape is made by all the possible locations where Lin could be?",
+          "What is the closest Lin could be to the swings?",
+          "What is the farthest Lin could be away from the swings?"
+        ],
+        "stamps": [
+          "We don’t know which direction Lin is from the slide, so all her places make a circle around it (IM).",
+          "The closest Lin could be to the swings is 2 m; the farthest is 8 m (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Which direction is Lin from the slide? Does it say?” If they stall: “Could Lin stand 3 meters north of the slide?” Let the student draw it.",
+        "Ask: “Which compass do we mean: the one for directions, or the one for circles?” If they stall, show both tools (IM). Let the student choose."
+      ]
+    },
+    "7.2": {
+      "stamp": "The two shorter sides of a triangle must add to more than the longest side. With 5-inch and 4-inch sides, the third side is between 1 and 9 inches.",
+      "exemplar": {
+        "imResponse": [
+          "1. There are 5 possible triangles, with the third side measuring 3 inches, 4 inches, 5 inches, 6 inches, or 8 inches.",
+          "2. Yes. The third side could be 2 inches, 7 inches, or any fractional length between 1 and 9 inches. Sample responses:",
+          "[diagram: two triangles, each with a base labeled 5 in. The first has its other sides labeled 4 in and 2 in. The second has its other sides labeled 4 in and 3.5 in.]",
+          "3. Yes. We could not use the 9 inch side to make a triangle, because it is a straight line when we connect it."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "I draw a circle with radius ___ around each end of the segment. The third corner is where the circles ___, because ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Fasten the 5-inch and 4-inch strips, then try each other strip as the third side: 3, 4, 5, 6 and 8 inches work (IM).",
+        "See the 9-inch strip lies flat: the 5-inch and 4-inch strips make a straight line along it (IM).",
+        "Picture lengths not in the set: 2 inches, 7 inches, or any fractional length between 1 and 9 (IM).",
+        "Hold the 5-inch strip still and swing the 4-inch strip like a hinge (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Listing the same triangle twice, with the side lengths in a different order (IM).",
+          "bpq": "Build both. Can you lay one on top of the other?"
+        },
+        {
+          "error": "Thinking the third side can’t be 4 or 5 inches, because a length would repeat (IM).",
+          "bpq": "Does it still have a 5-inch and a 4-inch side?"
+        },
+        {
+          "error": "Thinking 8 inches is the longest and 2 the shortest, missing fractional lengths (IM).",
+          "bpq": "Could the third side be between 8 and 9 inches?"
+        }
+      ],
+      "reads": {
+        "r1": "We build triangles from strips that all have a 5-inch side and a 4-inch side.",
+        "r2": "The third side is the one we choose. Our set of strips has some lengths, but not every length.",
+        "r3": "Try each strip as the third side, record what works, then think about lengths not in the set."
+      },
+      "monitor": {
+        "directionsCfs": "Record the side lengths of each triangle you build. Is it different from one already on your list?",
+        "grouping": "Groups of 4: two sets of strips and fasteners, 7–10 minutes of group work, then the whole class (IM).",
+        "strategies": "Who finds different third sides, who uses precise words for how the sides move, and who links it to Lin’s circle (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "What do you notice about the triangles?",
+          "Why was it impossible to use the 9 inch side to create a triangle?",
+          "What is the longest the third side of the triangle could be?",
+          "What is the shortest the third side of the triangle could be?",
+          "What happens when the third side is 1 inch or 9 inches?"
+        ],
+        "stamps": [
+          "With sides of 5 and 4 inches, the third side is more than 1 inch and less than 9 inches (IM).",
+          "If we hold one strip fixed, all the places where the other strip could end form a circle (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Build both. Can you lay one on top of the other?” If they stall, turn one triangle with them. Let the student decide if it is new.",
+        "Ask: “Does it still have a 5-inch and a 4-inch side?” If they stall, say at least one side of each is enough (IM). Let the student build it.",
+        "Ask: “Could the third side be between 8 and 9 inches?” If they stall: “What happens as you open the 4-inch strip a little more?” Let the student find the range."
+      ]
+    },
+    "7.3": {
+      "stamp": "A side swinging on a hinge draws a circle. A triangle’s third corner is where the circles around each end of a segment intersect.",
+      "exemplar": {
+        "imResponse": [
+          "1. Students draw the circle shown on the right side of the diagram.",
+          "2. A circle is all the points that are the same distance away from a center point. A compass can be used to draw this.",
+          "3. Answers vary. Possible response: Students draw the small red triangle and the large blue triangle shown in the diagram.",
+          "4. Students draw the circle shown on the left side of the diagram.",
+          "5. Answers vary. Possible response: Students draw the green or yellow triangle shown in the diagram.",
+          "[diagram: a black horizontal segment (the 4-inch base) with a dashed circle centered on each endpoint, each circle passing 3 inches from its center. The circles cross at one point above the segment and one below it. A small red triangle and a large blue triangle each use the base and a 3-inch side from the right endpoint to a point on the right-hand circle. A green triangle joins both endpoints to the crossing point above the segment; a yellow triangle joins them to the crossing point below.]"
+        ],
+        "strongSentence": "I draw a circle with radius 3 inches around each end of the segment. The third corner is where the circles intersect, because each circle shows where a 3-inch side could end. The point below the segment gives an identical copy.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 41,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Trace with the right 3-inch strip: its end draws a circle around the right end of the segment (IM).",
+        "Use two points on that circle for two triangles with a 4-inch base and a 3-inch side (IM).",
+        "Trace with the left strip too, and mark where the two circles intersect: that point makes the 4, 3, 3 triangle (IM).",
+        "Picture the drawing if the two short sides were too short: the circles would not meet (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Drawing the 3-inch sides by eye, not ending them on the circle.",
+          "bpq": "Where can a 3-inch side from that end finish?"
+        },
+        {
+          "error": "Counting the triangles above and below the segment as two different triangles (IM).",
+          "bpq": "Flip the bottom one over the segment. What do you see?"
+        },
+        {
+          "error": "Saying “where they cross” without what each circle shows.",
+          "bpq": "What does each circle show? Why is the corner there?"
+        }
+      ],
+      "reads": {
+        "r1": "We draw a triangle from its side lengths, using strips on a paper segment.",
+        "r2": "A 4-inch segment on the paper, a 4-inch strip and two 3-inch strips. The triangle has sides 4, 3 and 3 inches.",
+        "r3": "Swing one 3-inch strip on its hinge and mark where its end can go. Then do the other one."
+      },
+      "monitor": {
+        "directionsCfs": "Explain in writing: “I draw a circle with radius ___ around each end of the segment. The third corner is where the circles ___, because ___.”",
+        "grouping": "Pairs: one blackline master copy, the 4-inch strip fastened between two 3-inch strips, compasses; Three Reads, work time, then the whole class (IM).",
+        "strategies": "Whose traced mark is a full circle, and who finds both crossing points. Who draws sides by eye. Who says only “where they cross.”"
+      },
+      "synthesis": {
+        "prompts": [
+          "If you want to build a triangle with these side lengths, how do you know at what angle to position the cardboard strips?",
+          "How can you know where to draw the sides?",
+          "We have seen with the cardboard strips that an unknown angle works like a hinge. How is that represented in your drawing?",
+          "How many different triangles could we draw once we had traced a circle on each side?"
+        ],
+        "stamps": [
+          "The hinge is a circle centered on the endpoint of one segment, with a radius the length of the other segment (IM).",
+          "The circles cross twice, but the two triangles are identical copies, so there is one triangle (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Where can a 3-inch side from that end finish?” If they stall, have them lay the strip from the end to the circle. Let the student redraw it.",
+        "Ask: “Flip the bottom one over the segment. What do you see?” If they stall: “Are the side lengths the same?” Let the student decide.",
+        "Ask: “What does each circle show? Why is the corner there?” If they stall: “How far is that point from each end?” Let the student say it with the frame."
+      ]
+    }
+  }
+}

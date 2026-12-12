@@ -1,0 +1,314 @@
+{
+  "code": "7.8.9",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Choose a method for representing the sample space of a compound event, and justify (orally) the choice.",
+    "Use the sample space to determine the probability of a compound event, and explain (orally, in writing, and using other representations) the reasoning."
+  ],
+  "clo": {
+    "content": "Students will use sample spaces to find the probability of events in experiments with more than one step.",
+    "language": "Students will explain, in writing, a probability using the sample space and a tree diagram."
+  },
+  "frames": [
+    "The probability of ___ is ___, because ___ outcomes in the sample space have ___.",
+    "There are ___ groups of ___, so ___."
+  ],
+  "lessonSynthesis": [
+    "These discussion questions will help students reflect on their learning:",
+    "“When the outcomes in the sample space are equally likely, how is the size of the sample space used to calculate the probability of an event?”",
+    "“Now that you’ve have plenty of practice, do you have a favorite method for writing out the sample space?” “Are there times that one strategy for writing out the sample space makes more sense than others?”"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "\\(\\frac{6}{60}\\) (or equivalent), since there are 6 outcomes for which the numbers match and 60 equally likely outcomes in the sample space (\\(6 \\boldsymbol{\\cdot} 10 = 60\\))."
+      ],
+      "strongSentence": "The probability of Lin getting another turn is 6/60, because 6 outcomes in the sample space have the same number on the cube and the card.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 26,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "9.1": {
+      "stamp": "Dividing a sum of equal numbers by how many there are gives that number back. Dividing by a different count does not.",
+      "exemplar": {
+        "imResponse": [
+          "Explanations vary. Sample responses:",
+          "False, since \\((8+8+8+8) = 4 \\boldsymbol{\\cdot} 8\\) and \\(4 \\boldsymbol{\\cdot} 8 \\div 3\\) is not 8.",
+          "True, since \\((10+10+10+10+10) = 5 \\boldsymbol{\\cdot} 10\\) and \\(5 \\boldsymbol{\\cdot} 10 \\div 5 = 10\\).",
+          "True, since \\((6+4+6+4+6+4) = (10+10+10) = 3 \\boldsymbol{\\cdot} 10\\) and \\(3 \\boldsymbol{\\cdot} 10 \\div 6 = 10 \\div 2 = 5\\)."
+        ],
+        "strongSentence": "There are 4 groups of 8, so the sum is 32. Divided by 3, that is not 8, so the first equation is false.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 24,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Rewrite the repeated addition as multiplication, 4 × 8, then divide by 3 (IM).",
+        "See five 10s divided by 5 as 10 (IM).",
+        "Pair each 6 with a 4 to make three 10s, then divide by 6 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Seeing 8 on both sides of the first equation: “It’s all 8s,” so it is true.",
+          "bpq": "How many 8s are added? What do you divide by?"
+        },
+        {
+          "error": "Calling the third false because no 5 appears inside the brackets.",
+          "bpq": "What do one 6 and one 4 make? How many of those?"
+        }
+      ],
+      "reads": {
+        "r1": "Three equations. Decide if each is true or false, and say why.",
+        "r2": "Sums of repeated numbers, divided by a number.",
+        "r3": "Give a reason for each, not just true or false."
+      },
+      "monitor": {
+        "directionsCfs": "Decide if each equation is true or false. Give a signal when you have an answer and a strategy.",
+        "grouping": "Whole class: 30 seconds of quiet think time for each problem, then a signal (IM).",
+        "strategies": "Who rewrites the sum as multiplication. Who pairs 6s with 4s. Who says it’s true because it’s all 8s."
+      },
+      "synthesis": {
+        "prompts": [
+          "Who can restate ___’s reasoning in a different way?",
+          "Do you agree or disagree? Why?"
+        ],
+        "stamps": [
+          "The first is false: four 8s divided by 3 is not 8.",
+          "The third is true: three 10s divided by 6 is 5."
+        ]
+      },
+      "responses": [
+        "Ask: “How many 8s are added? What do you divide by?” Let the student see that four 8s divided by 3 is not 8.",
+        "Ask: “What do one 6 and one 4 make? How many of those?” Let the student find three 10s, then divide."
+      ]
+    },
+    "9.2": {
+      "stamp": "When the outcomes are equally likely, the probability of an event is the outcomes in the event out of the outcomes in the sample space.",
+      "exemplar": {
+        "imResponse": [
+          "1. \\(\\frac{1}{20}\\), since there is only 1 outcome in the event and there are 20 equally likely outcomes in the sample space.",
+          "2. \\(\\frac{3}{20}\\), since there are 3 outcomes that have blue and an odd number.",
+          "3. \\(\\frac{12}{20}\\), since there are 12 outcomes that have any color besides red and any number besides 2."
+        ],
+        "strongSentence": "The probability of blue and an odd number is 3/20, because 3 outcomes in the sample space have blue and an odd number: B1, B3 and B5.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 27,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Use Lesson 8’s sample space for the spinners and count the outcomes in each event (IM).",
+        "Find the 20 outcomes as 4 groups of 5, the multiplication idea from an earlier lesson (IM).",
+        "List the outcomes in the event: blue and odd is B1, B3, B5."
+      ],
+      "pairs": [
+        {
+          "error": "Adding the outcomes of the two spinners: 4 and 5 make 9 outcomes.",
+          "bpq": "Which numbers can go with green? And with red?"
+        },
+        {
+          "error": "Leaving out red but keeping the 2s: 15 out of 20.",
+          "bpq": "Is yellow and 2 in the event?"
+        },
+        {
+          "error": "Giving only the sample space as the reason: “1/20, because there are 20 outcomes” (IM).",
+          "bpq": "How many outcomes are in the event?"
+        }
+      ],
+      "reads": {
+        "r1": "Two spinners: one with colors, one with numbers. We spin each once.",
+        "r2": "Four equal color parts and five equal number parts.",
+        "r3": "Find the probability of three events, using the sample space."
+      },
+      "monitor": {
+        "directionsCfs": "Use the sample space for the two spinners. Count the outcomes in each event, then give the probability.",
+        "grouping": "Pairs: 1 minute to notice and wonder, 5 minutes of quiet work, then partner and whole class (IM).",
+        "strategies": "Who counts from Lesson 8’s sample space. Who multiplies 4 by 5. Who adds the spinners’ outcomes."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you calculate the number of outcomes in the sample space?",
+          "For each problem, how many outcomes were in the event that was described? How did you count them?"
+        ],
+        "stamps": [
+          "The probability is 1/20, because there is only 1 outcome in the event, and there are 20 equally likely outcomes in the sample space (IM).",
+          "Each of the 4 colors goes with each of the 5 numbers, so there are 20 outcomes."
+        ]
+      },
+      "responses": [
+        "Ask: “Which numbers can go with green? And with red?” If they stall: “If you spin green, what could the number spinner show?” Let the student pair every color with every number.",
+        "Ask: “Is yellow and 2 in the event?” If they stall: “Which outcomes have a 2 in them?” Let the student leave out red and the 2s.",
+        "Ask: “How many outcomes are in the event?” Let the student give the event and the sample space as the reason."
+      ]
+    },
+    "9.3": {
+      "stamp": "Write the sample space, then count the outcomes in the event. On two cubes, 2 then 6 and 6 then 2 are different outcomes.",
+      "exemplar": {
+        "imResponse": [
+          "1. a. \\(\\frac{1}{12}\\), since there is only 1 outcome in the sample space that matches the criteria.",
+          "b. \\(\\frac{3}{12}\\), since there are 3 outcomes in the sample space that have heads and an odd number.",
+          "2. a. \\(\\frac{6}{36}\\), since there are 6 outcomes where the same number is showing and the sample space contains 36 equally likely outcomes.",
+          "b. \\(\\frac{18}{36}\\), since there are 18 outcomes where exactly one of the cubes shows an even number.",
+          "c. \\(\\frac{27}{36}\\), since there are 27 outcomes where at least one of the cubes shows an even number.",
+          "d. \\(\\frac{5}{36}\\), since there are 8 outcomes where the sum is 8 (2 and 6, 3 and 5, 4 and 4, 5 and 3, 6 and 2).",
+          "e. 0, since it is impossible to get two values whose sum is 13.",
+          "3. \\(\\frac{2}{8}\\), since there are 2 ways to get the coins showing the same side (all heads or all tails) and 8 outcomes in the sample space."
+        ],
+        "strongSentence": "The probability of a sum of 8 is 5/36, because 5 outcomes in the sample space have a sum of 8. They are 2 and 6, 3 and 5, 4 and 4, 5 and 3, and 6 and 2.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 39,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Count from the assigned list, table or tree: 1 of 12 for tails and 6 (IM).",
+        "Find the size of the sample space by multiplying: 6 × 6 is 36 (IM).",
+        "Count an event by the first cube: 6 for each even first, 3 for each odd first (IM).",
+        "See no outcome has a sum of 13, so the probability is 0 (IM).",
+        "Use the event left over: all the same is 2/8, so not all the same is 6/8 (IM).",
+        "Draw a tree for Jada’s quarters: 8 outcomes, 2 of them all the same (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Counting 2 then 6 and 6 then 2 as one outcome: a sum of 8 is 3 out of 36 (IM).",
+          "bpq": "One cube red, one blue. Is 2 and 6 one outcome?"
+        },
+        {
+          "error": "Counting HHT, HTH and THH as one outcome: “2 out of 4” for Jada’s quarters (IM).",
+          "bpq": "Flip one at a time. What can the first show?"
+        },
+        {
+          "error": "Reading “at least one even” as “exactly one even”: 18 out of 36 for both.",
+          "bpq": "Does “at least one” include both cubes even?"
+        },
+        {
+          "error": "Restating only the answer: “They got 27 out of 36.”",
+          "bpq": "That’s their answer. How did they count the 27?"
+        },
+        {
+          "error": "Giving the count with no words for it: “Same number. Six. Thirty-six.”",
+          "bpq": "Which outcomes are in the event? Use the frame."
+        },
+        {
+          "error": "Leaving the sum of 13 blank: “Can’t do it. There is no 13.”",
+          "bpq": "How many outcomes have a sum of 13?"
+        }
+      ],
+      "reads": {
+        "r1": "Flipping a coin and rolling a number cube, rolling two number cubes, and flipping three quarters (IM).",
+        "r2": "A side and a number, like tails and 6; a number on each cube; three sides, like HHT.",
+        "r3": "Exactly one even is one cube only. At least one even includes both. Same number means both cubes match."
+      },
+      "monitor": {
+        "directionsCfs": "Write the sample space in your structure first. Say it with: “The probability of ___ is ___, because ___ outcomes in the sample space have ___.”",
+        "grouping": "Pairs, each assigned a list, table or tree: 2 minutes on the first problem, a class pause, then 10 minutes (IM).",
+        "strategies": "Who writes the full table for two cubes. Who multiplies 6 by 6. Who counts 2 and 6 only once."
+      },
+      "synthesis": {
+        "prompts": [
+          "Did you have a method for finding the number of outcomes in the sample space or event that was more efficient than just counting them?",
+          "One of the events had a probability of zero. What does this mean?",
+          "What would be the probability of an event that was certain?"
+        ],
+        "stamps": [
+          "The sample space for two number cubes has 6 groups of 6, or 36 outcomes, without writing them all.",
+          "An impossible event has probability 0; a certain event has probability 1."
+        ]
+      },
+      "responses": [
+        "Ask: “One cube red, one blue. Is 2 and 6 one outcome?” If they stall: “If the red cube shows 6, what must the blue cube show?” Let the student find the missing outcomes.",
+        "Ask: “Flip one at a time. What can the first show?” Let the student draw the tree and count 8 outcomes.",
+        "Ask: “Does “at least one” include both cubes even?” Let the student add the outcomes with both cubes even.",
+        "Ask: “That’s their answer. How did they count the 27?” Let the class hear the counting before the next pair.",
+        "Ask: “Which outcomes are in the event? Use the frame.” If they stall: “Can you point to one outcome with the same number?” Let the student say the sentence.",
+        "Ask: “How many outcomes have a sum of 13?” Let the student see an impossible event has probability 0."
+      ]
+    },
+    "9.4": {
+      "stamp": "Without putting the first card back, the second pick has one fewer card, so the sample space has 20 outcomes, not 25.",
+      "exemplar": {
+        "imResponse": [
+          "1. Sample space: RY, RG, RW, RB, YR, YG, YW, YB, GR, GY, GW, GB, WR, WY, WG, WB, BR, BY, BG, BW. There are 20 different outcomes.",
+          "2. Answers vary. Sample response. I used a tree, since it was easier to keep track of how the first card selected would affect what was possible for the second card.",
+          "3. a. \\(\\frac{2}{20} = \\frac{1}{10}\\), because there are 2 outcomes that have those 2 cards (RW and WR), and the outcomes in the sample space are equally likely.",
+          "b. \\(\\frac{8}{20} = \\frac{2}{5}\\), because there are 8 outcomes that have a black card (RB, YB, GB, WB, BR, BY, BG, BW).",
+          "c. \\(\\frac{12}{20} = \\frac{3}{5}\\), because there are 12 outcomes that do not have a black card.",
+          "d. 0, because there are no blue cards in the deck.",
+          "e. 0, because there is only 1 card of each color and you cannot pick the same card twice if you don’t put the first one back.",
+          "f. 1, because all of the possible outcomes have two different colors."
+        ],
+        "strongSentence": "There are 5 groups of 4, so the sample space has 20 outcomes. The probability of a black card is 8/20, because 8 outcomes in the sample space have a black card.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 32,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Use a tree, since the first card changes what the second can be (IM).",
+        "Find the 20 outcomes as 5 groups of 4.",
+        "Count the outcomes in each event from the list: 8 with a black card (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Putting the first card back: 25 outcomes, with red and red as one (IM).",
+          "bpq": "Red is in your hand. What can come next?"
+        },
+        {
+          "error": "Counting white and red once, not RW and WR.",
+          "bpq": "Which card came first? Could it have come second?"
+        }
+      ],
+      "reads": {
+        "r1": "Five cards of different colors. Pick one, keep it, and pick another.",
+        "r2": "Red, yellow, green, white and black, one card of each.",
+        "r3": "Write the sample space, then find the probability of six events."
+      },
+      "monitor": {
+        "directionsCfs": "Write the sample space without putting the first card back. Then find each probability from it.",
+        "grouping": "Pairs: 5–7 minutes of quiet work, then partner and whole class (IM).",
+        "strategies": "Who draws a tree. Who puts the card back and gets 25. Who counts white and red once."
+      },
+      "synthesis": {
+        "prompts": [
+          "What would change about your calculations if the experiment required replacing the first card before picking a second card?",
+          "What do you notice about the sum of the probability of getting a black card and the probability of not getting a black card?"
+        ],
+        "stamps": [
+          "If the first card went back, there would be 25 outcomes in the sample space.",
+          "Since you either get a black card or not, together their probabilities should be 1 or 100% (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Red is in your hand. What can come next?” Let the student see the second card can’t match the first.",
+        "Ask: “Which card came first? Could it have come second?” Let the student count RW and WR."
+      ]
+    }
+  }
+}

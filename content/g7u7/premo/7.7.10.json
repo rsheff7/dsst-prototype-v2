@@ -1,0 +1,439 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 7.7.9 and 7.7.1.",
+  "Crux is 10.2 (Revisiting How Many Can You Draw?). 10.3 (Three Angles) is plausible: it has two results, many scaled copies and none. But 10.2 is two side lengths and an angle, the case IM’s goal 2 and the cool-down (Noah’s 30-degree angle with 4 cm and 6 cm sides) test, and it is where one set gives four triangles and the other only one.",
+  "IM’s English-learner support for 10.2 is MLR5 Co-craft Questions, at the launch, and IM lists MLR5 for 10.2. The run-routine (m3) follows IM’s support: show only the statement about the 40-degree angle and the 4 cm and 5 cm sides, and have students write questions before they draw. m4 (questions that use the numbers but not the conditions) is Premo’s reading of IM’s listen-for. Three Reads is in the plan as for every crux, read on the same statement.",
+  "Testable object: the warm-up triangle. In 10.1 every student draws a 40-degree angle with two 5 cm sides and closes it. 10.2’s first set keeps the 40 degrees but gives 4 cm and 5 cm sides, and doesn’t say the angle goes between them. Most students will copy the warm-up and put it there.",
+  "Goal: IM gives two goals. The cool-down (finish Noah’s triangle; is there a different one?) tests goal 2, justifying in writing whether two side lengths and an angle determine one unique triangle. The CLO rests on goal 2. Goal 1 (draw, and describe orally how many) is the drawing in 10.2 and 10.3.",
+  "unit.json’s language progression names Lesson 10 for “justify: whether or not measurements determine unique triangles,” which is the crux. Terminology for Lesson 10: protractor and compass, productive; no receptive terms. Precise terms are IM’s “unique triangle,” “side length” and “angle measure” (Lesson 6’s productive list), and “compass.”",
+  "IM’s own moments: the compass used only for circles (m1); a compass reason for the third side (m2); Co-craft Questions (m3, m4); turned copies counted as different (m5); stuck at one triangle, write the order (m6); the circle crossing the ray twice (m8); Lin’s technique in 10.3 (m10). Premo’s: the language moment (m7), the 100 degrees put at an end (m9) and the 100-degree set blamed on measuring (m11).",
+  "Math checked by hand. 10.1: two 5 cm sides at 40 degrees give a third side of about 3.4 cm, shorter. 10.2 first set: the 40 between 4 and 5 gives a third side of 3.2 (angles 87 and 53); the 40 at an end of the 5 cm side and across from the 4 gives two triangles (53.5 and 86.5, or 126.5 and 13.5; third sides 6.2 and 1.4); the 40 across from the 5 gives one (30.9 and 109.1, third side 7.4). Four in all, as IM prints. Second set: the 100 must go between the 6 cm sides (two angles across from equal sides are equal, and two 100s are too many), so one triangle, angles 40 and 40, third side 9.19. 10.3: 50, 60, 70 gives scaled copies; 50, 60, 100 gives none. Cool-down: Noah’s 30 degrees with 4 and 6 also gives four triangles: between the sides, across from the 6, or two across from the 4.",
+  "IM’s text: 10.1’s printed response numbers its answer to question 3 as “2.” 10.3’s printed extension response says “pointy end of ruler” where a compass is meant. The IM layer’s 10.3 task and extension are IM’s digital version (applet), though the response and extension response are the print version (index card); see the report. Premo text writes “degrees” in words, and Premo’s cards say what each set gives rather than its number."
+ ],
+ "crux": "10.2",
+ "cruxWhy": "10.2 is where students draw two side lengths and an angle more than once and justify whether the set determines a unique triangle. The cool-down asks the same of Noah’s triangle. IM’s language support for 10.2 is Co-craft Questions, at the launch.",
+ "object": {
+  "name": "the warm-up triangle",
+  "what": "Each student’s 40-degree angle from 10.1 with two 5 cm sides, closed into a triangle. 10.2’s first set keeps the 40 degrees with 4 cm and 5 cm sides, and asks whether the angle must go between them."
+ },
+ "goal": "Students draw triangles from two side lengths and an angle, or three angles, and find one triangle, more than one, or none. They justify, in writing, whether two sides and an angle determine a unique triangle.",
+ "rigorCheck": "Does every student still draw the warm-up triangle, then draw the first set more than one way and justify whether it determines a unique triangle?",
+ "watchFor": {
+  "10.1": "“Shorter. It just looks shorter.”",
+  "10.2": "“Only one triangle. The 40-degree angle goes between the sides.”",
+  "10.3": "“50, 60 and 70 make a unique triangle. Every one has the same angles.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "10.1",
+   "kind": "student-thinking",
+   "see": "A student rules both sides at 5 cm and leaves the compass in the box: “A compass is for circles. I don’t need it.”",
+   "means": "Their sides are right. IM’s warm-up is a reminder that a compass carries a length, not just draws circles. They need that in 10.2.",
+   "say": "Set your compass to 5 cm. Where else can it put that length?",
+   "dont": "Let the ruler stand in for the compass and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The purpose of this warm-up is to remind students that a compass is useful for transferring a length in general, and not just for drawing circles.",
+   "rehearse": true,
+   "criteria": [
+    "Had the student set the compass to the side length",
+    "Asked where else the compass could carry that length",
+    "Didn’t let the ruler stand in for the compass"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "10.1",
+   "kind": "student-thinking",
+   "see": "Asked about the third side, a student says: “Shorter. It just looks shorter.”",
+   "means": "The answer is right. IM wants a compass reason: a 5 cm circle around one end, and the other end falls inside it.",
+   "say": "How could your compass prove it’s shorter?",
+   "dont": "Accept “it looks shorter” and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "monitor for students who can clearly explain how they can use the compass to compare the length of the third side.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for a compass reason, not a look",
+    "Had them draw the circle around one end",
+    "Didn’t explain the circle for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "10.2",
+   "kind": "run-routine",
+   "routine": "MLR5: Co-craft Questions",
+   "see": "Pairs are seated with toolkits. Only the statement is up: one angle measures 40 degrees, one side 4 cm, one side 5 cm. The task is covered.",
+   "means": "Co-craft Questions (MLR 5) has students ask about the measures before they draw. Questions about where the angle goes, or how many triangles, set up the task.",
+   "say": "What math questions could you ask with this information?",
+   "runSheet": [
+    {
+     "step": "Display just the statement: a 40-degree angle, a 4 cm side and a 5 cm side (IM)."
+    },
+    {
+     "step": "Students write possible mathematical questions that could be asked with this information (IM)."
+    },
+    {
+     "step": "Partners compare questions; one or two groups share with the class (IM)."
+    },
+    {
+     "step": "Listen for how the given conditions are used in the questions (IM). Then reveal the task."
+    }
+   ],
+   "dont": "Show the task with the statement.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Invite students to write down possible mathematical questions that could be asked with this information.",
+   "rehearse": true,
+   "criteria": [
+    "Showed only the statement, with the task covered",
+    "Had students write questions before anyone shared",
+    "Listened for how the conditions were used"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "10.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR5: Co-craft Questions",
+   "see": "Pairs share: “What is the perimeter?” “How long is the third side?” Nobody asks where the 40-degree angle goes, or how many triangles.",
+   "means": "The questions use the numbers, not the conditions as a set. IM listens for how the conditions are used: that is what leads to the task.",
+   "say": "What doesn’t the statement tell us? Ask about that.",
+   "dont": "Read out the task’s question and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Listen for the ways the given conditions are used or referenced in students’ questions.",
+   "rehearse": true,
+   "criteria": [
+    "Sent pairs back to what the statement leaves open",
+    "Let pairs write one more question themselves",
+    "Didn’t read out the task’s question for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "10.2",
+   "kind": "im-misconception",
+   "see": "A student shows two drawings for the first set. Both have the 40-degree angle between the 4 cm and 5 cm sides; one is flipped: “Two triangles. Done.”",
+   "means": "They are looking for more than one triangle, which is the task. A flipped copy is still the same triangle.",
+   "say": "Trace one. Does it fit on the other?",
+   "dont": "Count both and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Prompt them to use tracing paper to check whether their two triangles are really different (not identical copies)."
+  },
+  {
+   "id": "m6",
+   "activityId": "10.2",
+   "kind": "im-misconception",
+   "see": "A student has one triangle for the first set, drawn like the warm-up triangle: “That’s the only one. The 40-degree angle goes between the sides.”",
+   "means": "Their triangle is right. They put the angle between the sides, as in the warm-up. The set never says it goes there.",
+   "say": "Write the order you used. What other order could you try?",
+   "dont": "Draw the 40-degree angle at the end of the 5 cm side for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "prompt them to write down the order they already used for their measurements and then brainstorm other possible orders they could use.",
+   "rehearse": true,
+   "criteria": [
+    "Had them write the order they used",
+    "Asked for another order to try",
+    "Didn’t draw the next triangle for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "10.2",
+   "kind": "language",
+   "see": "In partner talk, a student points at two drawings for the first set: “Angle here. Angle here. More.”",
+   "means": "They found more than one triangle, which is right. They need to say where the angle sits in each, and so whether the set determines a unique triangle.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me the 40-degree angle in each. Between the sides?",
+     "move": "They point to the angle in each drawing and to the two sides beside it. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point to the angle in each drawing, then lay one on the other to show they don’t match."
+    },
+    "developing": {
+     "say": "Where is the angle in each? Say it with the frame.",
+     "move": "With the supports for their level, they tell a partner where the angle sits in each and whether the set is unique. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They trace one triangle and lay it on the other to show they are not identical copies."
+    },
+    "expanding": {
+     "say": "Justify it so someone who can’t see your drawings believes you.",
+     "move": "They justify why the first set makes more than one triangle, then say why the second set makes only one. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They sketch the first set’s triangles side by side and mark the 40-degree angle in each."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level where the angle sits in each drawing",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "10.2",
+   "kind": "student-thinking",
+   "see": "A student draws the 5 cm side, the 40-degree angle at its right end, and a 4 cm compass circle at the left end: “It crosses the ray twice. Which one is right?”",
+   "means": "Both are. Each crossing is a third corner, so this one order makes two different triangles.",
+   "say": "Try both points. Is each one a triangle?",
+   "dont": "Tell them to pick the nearer point.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Notice that this ray intersects the circle twice. Each one of these points could be the third vertex of the triangle."
+  },
+  {
+   "id": "m9",
+   "activityId": "10.2",
+   "kind": "student-thinking",
+   "see": "For the second set, a student puts the 100-degree angle at one end of a 6 cm side: “The other 6 cm side won’t reach the ray.”",
+   "means": "That is right: this order makes no triangle. It is why the 100 degrees must go between the two 6 cm sides.",
+   "say": "So where can the 100-degree angle go?",
+   "dont": "Tell them they measured wrong.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m10",
+   "activityId": "10.3",
+   "kind": "im-misconception",
+   "see": "A student draws a 50-degree angle, then stops: “Where does the 60 go? There’s no side length.”",
+   "means": "They are right that no side length is given. Lin’s method lets them slide the second angle along a side.",
+   "say": "Remember Lin’s method. Can you slide the 60-degree angle along?",
+   "dont": "Give them a side length to use.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If students struggle to get started, remind them of Lin’s technique of using the protractor and a ruler to make an angle that can move along a line."
+  },
+  {
+   "id": "m11",
+   "activityId": "10.3",
+   "kind": "student-thinking",
+   "see": "A student erases a third try at 50, 60 and 100 degrees: “The 100 never fits. I keep measuring wrong.”",
+   "means": "They found the result: no triangle has these angles. They think it is their mistake.",
+   "say": "Draw the 50 and the 60. What is the third angle?",
+   "dont": "Tell them to start over more carefully.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "10.1",
+   "type": "build",
+   "says": "“Shorter. With my compass at 5 cm on one end, the other end is inside the circle.”",
+   "why": "They use the compass to carry the 5 cm length.",
+   "shows": "They can use a compass to compare lengths, IM’s point.",
+   "from": "im",
+   "evidence": "the end of the other side of the angle is inside, so the distance between the two ends must be less than 5 cm."
+  },
+  {
+   "activityId": "10.1",
+   "type": "almost",
+   "says": "“Shorter. It just looks shorter.”",
+   "why": "They judge by eye.",
+   "shows": "They have the right answer. A compass reason is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.2",
+   "type": "error",
+   "says": "“Two triangles: the 40 between the 4 and the 5, and the same one flipped.”",
+   "why": "They count a turned copy as a new triangle.",
+   "shows": "They look for more than one triangle. Checking with tracing paper is next.",
+   "from": "im",
+   "evidence": "Some students may draw two different orientations of the same triangle for the first set of conditions"
+  },
+  {
+   "activityId": "10.2",
+   "type": "almost",
+   "says": "“Only one triangle. The 40-degree angle goes between the sides.”",
+   "why": "They draw the first set like the warm-up triangle.",
+   "shows": "They can draw a triangle from the set. Trying another order is next.",
+   "from": "im",
+   "evidence": "If students struggle to create more than one triangle from the first set of conditions"
+  },
+  {
+   "activityId": "10.2",
+   "type": "build",
+   "says": "“I put the 40 at the end of the 5 cm side. My compass circle crosses the ray twice.”",
+   "why": "They change the order and use the compass to find the third corner.",
+   "shows": "They see one order can make two triangles, IM’s point.",
+   "from": "im",
+   "evidence": "Notice that this ray intersects the circle twice."
+  },
+  {
+   "activityId": "10.2",
+   "type": "stretch",
+   "says": "“Four triangles: the 40 between the sides, across from the 5 cm side, or two across from the 4.”",
+   "why": "They try every place the angle can go.",
+   "shows": "They find all the triangles the first set allows.",
+   "from": "im",
+   "evidence": "There are 4 different triangles that can be drawn from the given conditions."
+  },
+  {
+   "activityId": "10.2",
+   "type": "build",
+   "says": "“Two 6 cm sides and 100 degrees: only one triangle. The 100 has to go between them.”",
+   "why": "They try other orders and none closes.",
+   "shows": "They see this set determines a unique triangle.",
+   "from": "im",
+   "evidence": "There was no other way I could draw it."
+  },
+  {
+   "activityId": "10.2",
+   "type": "error",
+   "says": "“Neither set is unique. You can always change the order.”",
+   "why": "They carry the first set’s result to the second without drawing it.",
+   "shows": "They know order matters. Testing each order is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.2",
+   "type": "language",
+   "says": "“Angle here. Angle here. More.”",
+   "why": "The reasoning is ahead of the words for it.",
+   "shows": "They know the set is not unique. Saying where the angle sits is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "build",
+   "says": "“My 50, 60, 70 triangles are scaled copies. I can make them any size.”",
+   "why": "No side length is given, so they draw it bigger and smaller.",
+   "shows": "They see why three angles make many triangles.",
+   "from": "im",
+   "evidence": "All the possible triangles are scaled copies of each other."
+  },
+  {
+   "activityId": "10.3",
+   "type": "error",
+   "says": "“50, 60 and 70 make a unique triangle. Every one has the same angles.”",
+   "why": "They check the angles and not the side lengths.",
+   "shows": "They compare angle measures. Checking side lengths too is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "almost",
+   "says": "“My 100 never fits. I must have measured wrong.”",
+   "why": "They expect every set to make a triangle.",
+   "shows": "They drew it carefully. Seeing that no triangle fits is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "build",
+   "says": "“Once I draw the 50 and the 60, the third angle is always 70. I can’t make it 100.”",
+   "why": "They draw two angles and measure the third.",
+   "shows": "They can say why some conditions make no triangle.",
+   "from": "im",
+   "evidence": "once the first two angles are drawn, the third angle is already set."
+  },
+  {
+   "activityId": "10.3",
+   "type": "stretch",
+   "says": "“The first set adds to 180 degrees. The second adds to 210.”",
+   "why": "They add the angles of each set.",
+   "shows": "They notice the angle sum, which IM allows but doesn’t require.",
+   "from": "im",
+   "evidence": "Students are not expected to learn that the angles must sum to 180 degrees in a triangle, but are not barred from noticing this fact."
+  }
+ ],
+ "predict": {
+  "context": "Students draw as many triangles as they can from a 40-degree angle, a 4 cm side and a 5 cm side. Then they try two 6 cm sides and a 100-degree angle. They decide which set determines a unique triangle.",
+  "question": "The warm-up triangle had its 40-degree angle between two sides. What will students draw for the first set? Will they say why?",
+  "countQuestion": "How many students will draw more than one triangle for the first set, and say why?",
+  "countUnit": "students will draw more than one triangle for the first set, and say why.",
+  "tell": "If few do, students will copy the warm-up triangle and stop at one. Have them write the order they used and try another: a crux moment you’ll rehearse.",
+  "activityIds": [
+   "10.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR5: Co-craft Questions",
+  "phase": "launch",
+  "produceToday": [
+   "unique triangle",
+   "side length",
+   "angle measure",
+   "compass",
+   "determine",
+   "between",
+   "at the end of",
+   "across from",
+   "so",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In Co-craft Questions, they point to the angle and sides in the statement and ask “how many?” In partner talk, they point to the angle in each drawing. They can work it out first in any language they share with a partner.",
+    "frame": "I drew ___ different triangles, so these measurements ___ determine a unique triangle.",
+    "does": "They can draw a set more than once and show whether the triangles match.",
+    "reaching": "Saying how many triangles they drew, and so whether the set is unique.",
+    "stretch": "The angle measure is between the side lengths in one triangle, but ___ in the other."
+   },
+   "developing": {
+    "entry": "In Co-craft Questions, they write one question with a partner. In partner talk, they justify one set with their supports. They can work it out first in any language they share with a partner.",
+    "frame": "These measurements ___ determine a unique triangle, because the angle measure ___.",
+    "does": "They can say whether a set is unique and point to where the angle sits.",
+    "reaching": "Justifying with the conditions: where the angle measure can go, and so how many triangles.",
+    "stretch": "One set makes one triangle, because ___. The other makes more than one, because ___."
+   },
+   "expanding": {
+    "entry": "In Co-craft Questions, they ask about where the angle goes. In the synthesis, they justify both sets aloud to two partners in a row. They can work it out first in any language they share with a partner.",
+    "frame": "The measurements determine ___ triangles, because the angle measure can be ___ the side lengths.",
+    "does": "They can justify in their own words why a set makes more than one triangle.",
+    "reaching": "Justifying both sets, and linking where the angle can go to one triangle or more.",
+    "stretch": "If the angle had to go between the side lengths, there would be ___, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "10.1",
+   "note": "If short, skip partner talk and take one compass reason in the synthesis. Keep it to 5 minutes."
+  },
+  {
+   "activityId": "10.2",
+   "note": "Co-craft Questions and Three Reads take about 4 minutes: keep each read to one question and take one or two pairs’ questions. Never cut the first set drawn more than one way, or the circle crossing the ray twice."
+  },
+  {
+   "activityId": "10.3",
+   "note": "If short, show IM’s sample triangles for the first set and spend the time on why the second set can’t be drawn."
+  }
+ ],
+ "neverCut": [
+  "Every student draws the warm-up triangle",
+  "The compass reason for the third side",
+  "The first set drawn more than one way",
+  "The circle crossing the ray twice, shown",
+  "Each set justified, not only counted"
+ ],
+ "inClass": {
+  "launch": "Your warm-up triangle had the 40 degrees between the sides. Must the angle always go there?",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m4",
+   "m6",
+   "m7"
+  ],
+  "sequence": [
+   "A student whose two drawings of the first set are the same triangle, flipped",
+   "A student whose compass circle crossed the ray twice",
+   "A student who found only one triangle for the second set, and why"
+  ]
+ },
+ "beforeClass": [
+  "Compasses and geometry toolkits, with rulers marked in centimeters, protractors and tracing paper (IM).",
+  "The statement for Co-craft Questions on its own slide, with the task covered (IM).",
+  "Practice IM’s demonstration once: a 5 cm segment, a 4 cm circle at the left end, a 40-degree ray at the right end.",
+  "Optional: copies of IM’s How Many Can You Draw? blackline master (IM)."
+ ]
+}

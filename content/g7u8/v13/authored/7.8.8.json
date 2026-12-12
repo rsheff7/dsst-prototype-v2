@@ -1,0 +1,107 @@
+{
+  "code": "7.8.8",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two. Frame 1 (“Both the ___ and the ___ show every outcome in the sample space, but the ___ is ___ because ___.”) is used for 8.2; frame 2 (“The sample space has ___ groups of ___, so there are ___ outcomes.”) for 8.1, 8.3 and the cool-down.",
+    "Checked by hand: 8.1: 2 sides × 3 drinks = 6 pairs for each main course, 3 groups of 6 = 18 (IM: 18). 8.2: the table is 2 rows of 6, the tree 2 groups of 6, 12 outcomes, as Elena’s list. 8.3: 3 × 4 × 4 = 48, 48 × 5 = 240, 240 × 5 = 1,200, as IM’s synthesis. Cool-down: 10 × 10 = 100; 10 outcomes, (1,1) to (10,10), have equal coordinates.",
+    "Pairs come from the plan’s misconceptions and back-pocket questions, in order (one to one in every activity)."
+  ],
+  "clo": {
+    "content": "Students will write sample spaces as lists, tables and trees, and find how many outcomes they have.",
+    "language": "Students will compare, in writing, lists, tables and tree diagrams that show a sample space, and justify the number of outcomes."
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "The sample space has 10 groups of 10, so there are 100 outcomes. In 10 of them, like (3,3), the two coordinates are the same.",
+    "mathChecked": true
+  },
+  "activities": {
+    "8.1": {
+      "stamp": "An order, like one main course at a time, shows every meal is counted once.",
+      "strongSentence": "The sample space has 3 groups of 6, so there are 18 outcomes: each main course goes with 6 pairs of a side and a drink.",
+      "mathChecked": true,
+      "reads": {
+        "r1": "A meal is one main course, one side dish and one drink. How many meals are possible?",
+        "r2": "3 main courses, 2 side dishes and 3 drinks, in a table.",
+        "r3": "Count every meal once, and organize your work so others can follow it."
+      },
+      "monitor": {
+        "directionsCfs": "Find how many different meals are possible. Organize your work so someone else can check it.",
+        "grouping": "Pairs: 1 minute of quiet think time, 3 minutes of partner talk, then the whole class (IM).",
+        "strategies": "Who goes one main course at a time. Who lists meals in no order. Who adds the choices."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you know you counted all of the different possible meals?",
+          "How did you know you didn’t repeat any meals?"
+        ],
+        "stamps": [
+          "There are 18 different meals (IM).",
+          "Going one main course at a time shows no meal is missed or repeated."
+        ]
+      },
+      "responses": [
+        "Ask: “Pick grilled chicken. How many meals start with it?” If they stall: “Chicken and salad: which drinks could go with them?” Let the student build whole meals.",
+        "Ask: “How did you know you didn’t repeat any meals?” If they stall: “Which meals start with grilled chicken?” Let the student find an order."
+      ]
+    },
+    "8.2": {
+      "stamp": "A list, a table and a tree each show every outcome in the sample space once. In a tree, one path is one outcome.",
+      "strongSentence": "Both the table and the tree show every outcome in the sample space, but the table is clearer because it has 2 rows of 6.",
+      "mathChecked": true,
+      "monitor": {
+        "directionsCfs": "Write what is the same and different about the three methods, and which you prefer and why. Say it with: “Both the ___ and the ___ show every outcome in the sample space, but the ___ is ___ because ___.”",
+        "grouping": "Pairs: 5 minutes of work, the class poll, 5 more minutes of quiet work, then the whole class (IM).",
+        "strategies": "Who always uses a list. Who always uses a tree. Who changes methods for different questions (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which method do you prefer for this situation?",
+          "Would each of Elena’s, Kiran’s, and Priya’s methods work for flipping the different coins?",
+          "Count the number of outcomes in each sample space. Is there a way to find the number of outcomes without writing all the possibilities?"
+        ],
+        "stamps": [
+          "A table would not work since there are three parts (IM).",
+          "Kiran’s table is 2 rows of 6 and Priya’s tree is 2 groups of 6, so there are 2 times 6 outcomes."
+        ]
+      },
+      "responses": [
+        "Ask: “Start at the left. Where does one path end?” If they stall: “If you follow H to the top 1, which outcome is that?” Let the student count paths.",
+        "Ask: “What do both show? Say it with the frame.” If they stall: “Where is Tails 4 in the table?” Let the student say what the table shows.",
+        "Ask: “Where does the penny go in your table?” Let the student choose a method that has room for three parts.",
+        "Ask: “Is 3 a.m. the same outcome as 3 p.m.?” Let the student add the second step.",
+        "Ask: “Say that again. I’ll write your words up here.” Write the reason as the student says it, then go on."
+      ]
+    },
+    "8.3": {
+      "stamp": "Each choice splits every path from the choice before, so the number of outcomes is the product of the choices.",
+      "strongSentence": "The sample space has 240 groups of 5, so there are 1,200 outcomes: 3 breads, 4 proteins, 4 cheeses, then 5 vegetables twice.",
+      "mathChecked": true,
+      "reads": {
+        "r1": "A sandwich shop makes sandwiches with one bread, one protein, one cheese and two vegetables.",
+        "r2": "3 breads, 4 proteins, 4 cheese choices with “none,” and 5 vegetables. A vegetable can be picked twice.",
+        "r3": "Find how many sandwiches are possible without writing them all. Then answer Andre’s questions."
+      },
+      "monitor": {
+        "directionsCfs": "Find how many different sandwiches are possible, and explain how. You do not need to write them all.",
+        "grouping": "5 minutes of quiet work, then the whole class (IM).",
+        "strategies": "Who multiplies the choices. Who starts to list every sandwich. Who leaves out “none.”"
+      },
+      "synthesis": {
+        "prompts": [
+          "Describe how the tree of sandwich options would look without drawing it out.",
+          "How is the tree connected to the calculation of the size of the sample space?",
+          "If the two veggie choices had to be different, would there be a higher or lower total number of possible sandwiches?"
+        ],
+        "stamps": [
+          "There are 240 groups of 5 veggies for the last option, giving a total of 1,200 outcomes (IM).",
+          "If the two vegetables had to be different, there would be fewer sandwiches (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Is a sandwich with no cheese a different sandwich?” If they stall: “Italian, tuna, no cheese, lettuce, tomatoes: is that on your count?” Let the student change the count.",
+        "Ask: “How many sandwiches start with Italian and tuna?” Let the student count groups instead of writing every sandwich."
+      ]
+    }
+  }
+}
