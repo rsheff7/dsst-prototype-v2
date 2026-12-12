@@ -1,0 +1,400 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 16.3 (Studying Blinks), not 16.2. Both are new-representation: 16.2 meets the box plot on the floor with the class’s own name lengths; 16.3 draws one on paper from IM’s data and asks what fraction each part holds. The cool-down reads range, minimum, IQR and quarters off two box plots, which is 16.3’s work.",
+  "The crux-language rule fits 16.3: IM’s English-learner support for 16.3 is MLR3 Clarify, Critique, Correct, in the synthesis (a flawed box plot with the median right and the quartiles not averaged). 16.2’s support is MLR2 Collect and Display. The run sheet (m4) and breakdown (m5) follow IM’s MLR3 text.",
+  "Testable object: the five-number summary. The class writes one for its name lengths in 16.2; pairs find one for the blinks in 16.3 (3, 12, 15, 21, 51). The box plot is drawn from it, and IM’s flawed box plot tests its quartiles.",
+  "Goal: IM gives three goals. The cool-down tests goal 3 (task 1: range, minimum, IQR, a quarter of the values) and goal 1 (task 2: match box plots to dot plots). The CLO is built on goal 3; goal 1 is in 16.3’s synthesis and the stretch lines.",
+  "The unit’s language progression names Lesson 16 under represent and interpret (“data using box plots,” “box plots”). IM’s terms for Lesson 16: box plot and whisker (receptive), median and IQR (productive). The CLO function, describe, comes from IM’s goal 3.",
+  "IM gives no anticipated misconceptions for 16.2 or 16.3. IM’s own moments: the MLR3 run sheet (m4) and the quartiles not averaged (m5), from IM’s English-learner support. Premo’s: 18 as the middle (m1), the median as halfway between shortest and longest name (m2), a long whisker as more people (m3), 1/3 for each part (m6), the language moment (m7) and the five numbers read as data values (m8).",
+  "IM’s MLR3 support says “use 11 for Q1 and 22 for Q2.” With the median shown correctly at 15, the 22 must be the third quartile (the 15th and 16th values are 20 and 22). Premo’s text says Q3. A reviewer should confirm.",
+  "IM’s 16.3 response 1c says Q3 is “the average of the 25th and 26th values.” There are 20 values; it is the 15th and 16th. Premo’s text avoids the ordinal.",
+  "Math checked from the page images. Puppies: 25 weights, median 17, mean 16.92, Q1 16, Q3 18, IQR 2; 8 of 25 at 18 ounces. Blinks: 20 values, median 15 (14 and 16), Q1 12 (11 and 13), Q3 21 (20 and 22), IQR 9; 5 values in each whisker, 10 in the box.",
+  "Cool-down, read by position: box plot A is 0, 2, 3, 5, 16 and B is 0, 2, 3.5, 8, 15. Recomputed from the dot plots (50 dots each): data set 2 gives A, data set 1 gives B. Ranges 16 and 15, IQRs 3 and 6; 2 to 5 holds half of A’s data, not a quarter.",
+  "16.2 uses the class’s own name lengths (from Lesson 13), so Premo’s 16.2 moments use no numbers.",
+  "Timing: 16.3 is 15 minutes with the dot plot, quartiles, the box plot, the fraction question and the flawed box plot. Three Reads must be quick; the flawed box plot can replace IM’s optional article question."
+ ],
+ "crux": "16.3",
+ "cruxWhy": "16.3 is where students draw a box plot from data and say what fraction of the data each part holds. That is IM’s goal 3 and the cool-down’s first task. IM’s language support for 16.3 is Clarify, Critique, Correct, in the synthesis.",
+ "object": {
+  "name": "the five-number summary",
+  "what": "The minimum, Q1, median, Q3 and maximum of a data set. The class writes one for its name lengths in 16.2, then pairs find one for the blinks: 3, 12, 15, 21, 51."
+ },
+ "goal": "Students draw a box plot from a five-number summary and describe its parts. The box runs from Q1 to Q3 and holds the middle half of the data; each whisker holds a quarter.",
+ "rigorCheck": "Does every pair still find Q1 and Q3 by averaging the middle pair, and say what fraction each part holds, before the flawed box plot?",
+ "watchFor": {
+  "16.1": "“The middle weight is 18. Most puppies are 18.”",
+  "16.2": "A student points at a long whisker: “Most of the class is out there.”",
+  "16.3": "“Q1 is 11 and Q3 is 22.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "16.1",
+   "kind": "student-thinking",
+   "see": "A student writes: “The middle weight is 18. Most puppies are 18.”",
+   "means": "They take the most common weight as the middle. Eight puppies weigh 18 ounces, but the 13th of the 25 weights is 17.",
+   "say": "How many weights are below 18? How many above?",
+   "dont": "Tell them the median is 17.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m2",
+   "activityId": "16.2",
+   "kind": "student-thinking",
+   "see": "In the 4–5 minutes on the five-number summary, a student writes the median as halfway between the shortest and longest name.",
+   "means": "They found the middle of the range, not the middle of the data. The median is the middle value of the lengths in order.",
+   "say": "Put the lengths in order. What’s in the middle?",
+   "dont": "Circle the median on their list for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the lengths in order",
+    "Had them count in to the middle value",
+    "Didn’t mark the median for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "16.2",
+   "kind": "student-thinking",
+   "see": "On the taped box plot, a student points at the longer whisker: “Most of the class is out there.”",
+   "means": "They read a longer whisker as more people. A whisker’s length shows how far apart the values are, not how many there are.",
+   "say": "Count the people on that whisker. Now count the box.",
+   "dont": "Tell them each whisker is a quarter.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Had the student count people, not measure tape",
+    "Asked them to compare the whisker with the box",
+    "Didn’t tell them the fraction"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "16.3",
+   "kind": "run-routine",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "Pairs have drawn their blink box plots and found the fractions. IM’s flawed box plot is ready: median 15, but 11 for Q1 and 22 for Q3.",
+   "means": "Clarify, Critique, Correct (MLR 3) gives pairs a flawed box plot to fix. The 11 and 22 are what students get if they don’t average the two middle numbers.",
+   "say": "Find the error in this box plot with your partner.",
+   "runSheet": [
+    {
+     "step": "Display a box plot of the blinks with the median at 15, but Q1 at 11 and Q3 at 22 (IM)."
+    },
+    {
+     "step": "Pairs find the error and write a correct response (IM)."
+    },
+    {
+     "step": "Listen for how they found each quartile: the two middle values of each half, averaged."
+    },
+    {
+     "step": "Two pairs read their fix. Then each student makes their sentence stronger and clearer."
+    }
+   ],
+   "dont": "Point out the wrong quartiles yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Invite students to work with a partner to identify the error and write a correct response.",
+   "rehearse": true,
+   "criteria": [
+    "Showed the flawed box plot after pairs drew their own",
+    "Had pairs find the error before anyone shared",
+    "Listened for how each quartile was found"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "16.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "Pairs look at the flawed box plot and say: “It’s fine. 11 and 22 are on the dot plot.”",
+   "means": "11 and 22 are real blink values, so the box looks right. Each quartile here is the average of two middle values: 11 and 13, then 20 and 22.",
+   "say": "Which two of the lower ten are in the middle?",
+   "dont": "Tell the class Q1 is 12.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "which are the values students might calculate if they did not average the two middle numbers.",
+   "rehearse": true,
+   "criteria": [
+    "Sent pairs back to the ten values in each half",
+    "Asked which two values sit in the middle",
+    "Didn’t give the class the right quartiles"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "16.3",
+   "kind": "student-thinking",
+   "see": "On the question about what fraction each part shows, a student writes: “1/3 each. There are 3 parts.”",
+   "means": "They split the box plot into three equal pieces. Each part holds a count of values: the box holds 10 of the 20.",
+   "say": "How many of the 20 dots are under the box?",
+   "dont": "Tell them the box is half.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Had the student count the dots under each part",
+    "Asked for a count out of all the values",
+    "Didn’t give them the fractions"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "16.3",
+   "kind": "language",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "In partner talk, a student points at the box: “These are the middle ones. Those are the rest.”",
+   "means": "They see the box as the middle of the data. They haven’t named the quartiles, the IQR or how much of the data the box holds.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to Q1 and Q3. How much data is between?",
+     "move": "They point to each side of the box, name it, and say how much of the data it holds, with their level’s frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They put a finger on each side of the box, then hold up fingers for how many quarters it covers."
+    },
+    "developing": {
+     "say": "Where does the box start and end? What’s the IQR?",
+     "move": "With the supports for their level, they tell a partner the quartiles, the IQR and how much of the data the box holds. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They label Q1, Q2 and Q3 on their box plot, then shade the box and write its fraction."
+    },
+    "expanding": {
+     "say": "Describe each part and how much data it holds.",
+     "move": "They describe the box, the median line and each whisker with the quartiles, the IQR and the fraction of data. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They bracket each part of the box plot and write its fraction of the data beside it."
+    }
+   },
+   "dont": "Say “the box is the IQR” for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level where the box starts and ends",
+    "Matched the way in to the student’s level",
+    "Didn’t describe the box plot for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "16.3",
+   "kind": "student-thinking",
+   "see": "Looking at the box plot alone, a student says: “The blinks are 3, 12, 15, 21 and 51.”",
+   "means": "They read the five numbers as data values. Only 3 and 51 are blink values; 12, 15 and 21 come from averaging.",
+   "say": "Is 12 on the list of blinks? Check.",
+   "dont": "Tell them a box plot hides the data.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "16.1",
+   "type": "build",
+   "says": "“The median birth weight is 17 ounces.”",
+   "why": "They put the 25 weights in order and find the middle one.",
+   "shows": "They can find a median from a table.",
+   "from": "im",
+   "evidence": "The median birth weight is 17 ounces."
+  },
+  {
+   "activityId": "16.1",
+   "type": "error",
+   "says": "“The middle weight is 18. Most puppies are 18.”",
+   "why": "They take the most common weight as the middle.",
+   "shows": "They read the table closely. The middle of the ordered list comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.1",
+   "type": "stretch",
+   "says": "“I wonder if a box plot could show this.”",
+   "why": "They connect the data to a display they haven’t met yet.",
+   "shows": "They are ready for today’s new display.",
+   "from": "im",
+   "evidence": "If a box plot could be used to represent the data."
+  },
+  {
+   "activityId": "16.2",
+   "type": "error",
+   "says": "Median: halfway between the shortest and longest name.",
+   "why": "They find the middle of the range, not of the data.",
+   "shows": "They know the median is a middle. Putting the data in order comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.2",
+   "type": "almost",
+   "says": "“Most of the class is on the long whisker.”",
+   "why": "They read a longer whisker as more people.",
+   "shows": "They see the whiskers as parts of the data. Counting the people comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.2",
+   "type": "build",
+   "says": "“The median is the line inside the box.”",
+   "why": "They link a number in the summary to a place on the tape.",
+   "shows": "They can connect the five-number summary to the box plot.",
+   "from": "im",
+   "evidence": "It is the line inside the box."
+  },
+  {
+   "activityId": "16.2",
+   "type": "build",
+   "says": "“About half the class is in the box.”",
+   "why": "They count the people between Q1 and Q3.",
+   "shows": "They link the box to the middle half of the data.",
+   "from": "im",
+   "evidence": "About half."
+  },
+  {
+   "activityId": "16.3",
+   "type": "error",
+   "says": "“Q1 is 11 and Q3 is 22.”",
+   "why": "They take one of the two middle values instead of averaging them.",
+   "shows": "They found the right middle pair. Averaging the pair comes next.",
+   "from": "im",
+   "evidence": "which are the values students might calculate if they did not average the two middle numbers."
+  },
+  {
+   "activityId": "16.3",
+   "type": "error",
+   "says": "“1/3 each. There are 3 parts.”",
+   "why": "They split the box plot into equal pieces, not equal counts.",
+   "shows": "They see the three parts. Counting the dots in each comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.3",
+   "type": "almost",
+   "says": "“The right whisker is longest, so it has the most blinks.”",
+   "why": "They read length as how many values.",
+   "shows": "They notice the large values are spread out. Counting comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.3",
+   "type": "language",
+   "says": "“These are the middle ones. Those are the rest.”",
+   "why": "The idea of the middle half is ahead of the words for it.",
+   "shows": "They see the box as the middle. Quartile and IQR come next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "16.3",
+   "type": "build",
+   "says": "“Q1 is 12, the average of 11 and 13.”",
+   "why": "They average the two middle values of the lower half.",
+   "shows": "They can find a quartile for an even number of values.",
+   "from": "im",
+   "evidence": "The first quartile is 12 blinks, which is the average of the 5th and 6th values."
+  },
+  {
+   "activityId": "16.3",
+   "type": "build",
+   "says": "“The box has 10 values, half the data.”",
+   "why": "They count the dots between Q1 and Q3.",
+   "shows": "They link each part of the box plot to a fraction of the data.",
+   "from": "im",
+   "evidence": "There are 10 values, which comprises"
+  },
+  {
+   "activityId": "16.3",
+   "type": "stretch",
+   "says": "“From the box plot alone, I can only tell the minimum and maximum.”",
+   "why": "They compare what the box plot and the dot plot show.",
+   "shows": "They are comparing the two displays, IM’s first goal.",
+   "from": "im",
+   "evidence": "Only the minimum and the maximum values."
+  }
+ ],
+ "predict": {
+  "context": "Pairs make a dot plot of 20 people’s blinks in one minute and find the median and both quartiles. Then they draw a box plot above the dot plot.",
+  "question": "When pairs write the five-number summary for the blinks, what will their quartiles look like?",
+  "countQuestion": "How many pairs will average the two middle values to find Q1 and Q3?",
+  "countUnit": "pairs will find Q1 as 12 and Q3 as 21.",
+  "tell": "If few do, IM’s flawed box plot will look right to them. Ask which two values sit in the middle: the fourth moment you’ll rehearse.",
+  "activityIds": [
+   "16.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR3: Clarify, Critique, Correct",
+  "phase": "synthesis",
+  "produceToday": [
+   "median",
+   "quartile",
+   "IQR",
+   "whisker",
+   "middle half",
+   "a quarter of the data"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In partner talk, they point to each side of the box and say “Q1” or “Q3.” In the fix, they point to a wrong quartile and say the right value. They can work it out first in any language they share with a partner.",
+    "frame": "The box goes from ___ to ___. It holds ___ of the data.",
+    "does": "They can point to the box, the line inside it and the whiskers.",
+    "reaching": "Naming each side of the box as a quartile, and saying the box holds half the data.",
+    "stretch": "The ___ whisker goes from ___ to ___. It holds ___ of the data."
+   },
+   "developing": {
+    "entry": "In partner talk, they tell a partner the quartiles, the IQR and how much of the data the box holds. In the fix, they say which values to average. They can work it out first in any language they share with a partner.",
+    "frame": "The box goes from the first quartile, ___, to the third quartile, ___, so the IQR is ___.",
+    "does": "They can name Q1, Q2 and Q3 on a box plot.",
+    "reaching": "Giving the IQR as the length of the box, and saying the box holds the middle half.",
+    "stretch": "The ___ whisker is longer, but it still holds ___ of the data, because ___."
+   },
+   "expanding": {
+    "entry": "In the fix, they explain which two values give each quartile. In the synthesis, they describe every part of the box plot and what it holds. They can work it out first in any language they share with a partner.",
+    "frame": "The box plot shows ___: the box holds ___ of the data, from ___ to ___, and each whisker holds ___.",
+    "does": "They can say the box is the middle of the data.",
+    "reaching": "Describing each part with its values and fraction of the data, and what a long whisker means.",
+    "stretch": "From the box plot I can tell ___, but not ___, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "16.1",
+   "note": "Hear two notices and one wonder. Show IM’s puppy dot plot only if students ask about the shape."
+  },
+  {
+   "activityId": "16.2",
+   "note": "Skip the photo. Keep the class five-number summary, the tape box and IM’s questions about the median, box and whiskers."
+  },
+  {
+   "activityId": "16.3",
+   "note": "IM’s article question can go. Never cut the fraction question or the flawed box plot."
+  }
+ ],
+ "neverCut": [
+  "The class five-number summary, agreed by all",
+  "Counting the people in the box and whiskers",
+  "Blink quartiles found by averaging the middle pair",
+  "What fraction of the data each part holds"
+ ],
+ "inClass": {
+  "launch": "Tell students that they will now draw a box plot to represent another set of data.",
+  "launchFrom": "im",
+  "momentIds": [
+   "m5",
+   "m6",
+   "m7"
+  ],
+  "sequence": [
+   "A pair who fixed Q1 and Q3 and said which values they averaged",
+   "A pair who counted 5, 10 and 5 values in the parts",
+   "A pair who said what the box plot can’t show"
+  ]
+ },
+ "beforeClass": [
+  "Each student’s index card from the Finding the Middle activity, plus extra cards (IM).",
+  "One copy of the class name-length data for each student (IM).",
+  "Five index cards labeled minimum, Q1, Q2, Q3 and maximum (IM).",
+  "A number line of thin tape on the floor, whole numbers a shoulder-width apart, and a roll of wide tape (IM).",
+  "For 16.3: the blank grid for each pair, and a flawed blink box plot to display: median 15, Q1 at 11, Q3 at 22."
+ ]
+}

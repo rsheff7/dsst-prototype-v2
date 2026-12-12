@@ -1,0 +1,438 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Lesson 18 is the unit’s Let’s Put it to Work lesson, and its shape is unusual. IM marks all three activities (18.2, 18.3, 18.4) optional and says the lesson “may be shortened to fit time constraints.” The times add to 70 minutes with the warm-up and cool-down. There are no practice problems and no anticipated misconceptions.",
+  "Crux is 18.4 (Will the Yellow Perch Survive?). The checker allows an optional crux because the lesson has no regular activity. 18.4 is IM’s culminating activity, 30 minutes, and carries goal 2: choose mean or median for a distribution that is not symmetrical, and justify it.",
+  "Why not 18.2: it carries goal 2 too (mean and MAD against median and IQR), but IM gives it no English-learner support and its only routine is Notice and Wonder, not an MLR, so the crux-language rule rules it out. 18.3 carries goal 1 (displays) with MLR2 Collect and Display.",
+  "Goal: IM gives two goals. The cool-down tests both: question 1 asks what a dot plot and a histogram each show (goal 1), question 2 asks mean and MAD or median and IQR (goal 2). The CLO is built on goal 2, the one the crux carries and the cool-down’s final question asks.",
+  "Testable object: the perch histogram, each group’s six bars from IM’s table. Its shape, the median estimate, the mean prediction and the mean-or-median choice all rest on it, as the 300 square feet does in 6.3.17.",
+  "IM’s English-learner support for 18.4 is MLR8 Discussion Supports during the group presentations, so cruxLanguage sits at the synthesis. The run sheet (m10) uses IM’s two frames; the breakdown (m11) uses IM’s “supporting evidence” sentence.",
+  "Every student-thinking moment and pattern marked premo is Premo’s: IM lists no misconceptions in this lesson. IM’s own text: the MLR8 moments (m10, m11) and the build and stretch patterns quoted from IM’s responses.",
+  "Math checked. Mai’s data: sum 90, mean 9; distances 7, 6, 11, 9, 4, 16, 8, 9, 1, 3 sum 74, MAD 7.4; ordered 0, 0, 1, 2, 5, 10, 12, 15, 20, 25: median 7.5, Q1 1, Q3 15, IQR 14. MAD line 1.6 to 16.4.",
+  "Perch: 5 + 7 + 14 + 20 + 24 + 30 = 100. 46 fish under 20 cm, 70 under 25 cm, so the 50th and 51st are in the 20 to 25 bar. With bar middles, the mean is about 19.6 cm, below the median. Cool-down: 25 values, median 2, Q1 1, Q3 3, mean 2.28.",
+  "IM’s 18.4 response histogram, read from the page image, draws the 5–10 and 10–15 bars at 9 and 12, not the table’s 7 and 14. Premo’s text uses the table’s numbers. IM’s 18.3 response puts 25 in the 20–25 bar of the histogram with bars 5 wide; Premo’s text avoids those heights.",
+  "IM’s median estimate, 22–23 cm, is high if lengths spread evenly through the 20 to 25 bar (about 21 cm). Premo’s text says the median is in the 20 to 25 bar and quotes IM’s estimate only as IM’s.",
+  "IM calls the same ten values Mai’s data in 18.2 and Jada’s in 18.3. Premo follows each activity’s name.",
+  "m9 (“adult”) is a fair answer, not an error: IM’s sample says “old,” but the median sits inside IM’s adult range of 10 to 25 cm. The moment rehearses not marking it wrong.",
+  "Did not fit: the six-step shape assumes one class period; this lesson is 70 minutes as printed. The cuts say what to drop. 18.3 (goal 1, displays) has no rehearsed moment, because the crux and the CLO are goal 2."
+ ],
+ "crux": "18.4",
+ "cruxWhy": "18.4 is IM’s culminating activity. Students draw the perch histogram, then choose mean or median from its shape and justify it: IM’s goal 2 and the cool-down’s last question. IM’s language support for 18.4 is Discussion Supports, during the presentations.",
+ "object": {
+  "name": "the perch histogram",
+  "what": "Each group’s histogram of the 100 yellow perch: six bars, 5 centimeters wide, from IM’s table. The shape, the median and the mean-or-median choice all rest on it."
+ },
+ "goal": "Students choose between the mean and the median, and between MAD and IQR, from the shape of a distribution. They justify the choice out loud and in writing.",
+ "rigorCheck": "Does every group still draw the perch histogram from the table, and choose mean or median from its shape with a reason?",
+ "watchFor": {
+  "18.1": "“How many bears were in the study?”: one answer, no variability.",
+  "18.2": "“Mai usually has about 9 problems a day.” Only one day is close to 9.",
+  "18.3": "The MAD line drawn from the triangle to the right only.",
+  "18.4": "“The median is 15 cm. It’s the middle of 0 to 30.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "18.1",
+   "kind": "student-thinking",
+   "see": "A student writes: “How many bears were in the study?”",
+   "means": "One number answers it, and the answer doesn’t vary. The box plots don’t show it either.",
+   "say": "Would the answer vary? Can the box plots answer it?",
+   "dont": "Rewrite the question for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m2",
+   "activityId": "18.2",
+   "kind": "student-thinking",
+   "see": "On the question about what the mean and MAD tell you, a student writes: “Mai usually has about 9 problems a day.”",
+   "means": "The mean of 9 is right as a fair share. But the MAD of 7.4 says the days sit far from 9: only one day, 10, is close.",
+   "say": "Which days were close to 9? What does the MAD tell you?",
+   "dont": "Tell them to use the median instead.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to Mai’s ten values",
+    "Asked what the MAD of 7.4 says about the days",
+    "Didn’t tell them which measure to use"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "18.2",
+   "kind": "student-thinking",
+   "see": "On the MAD, a student writes: “The MAD is 74.”",
+   "means": "They found each distance from 9 and added them. The MAD is the mean of those distances, so it needs one more step.",
+   "say": "74 is the total distance. What is the average distance?",
+   "dont": "Divide by 10 for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m4",
+   "activityId": "18.3",
+   "kind": "student-thinking",
+   "see": "On the dot plot, a student draws the MAD line from the triangle at 9 out to the right only.",
+   "means": "They know the MAD is a distance from the mean. The task asks for the line on the left and right sides.",
+   "say": "The task says left and right. Where does the left side end?",
+   "dont": "Draw the left half for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m5",
+   "activityId": "18.4",
+   "kind": "student-thinking",
+   "see": "On how many fish were measured, a student writes: “6. There are six rows.”",
+   "means": "They counted the length groups. Each row counts many fish, and the number of fish column adds to 100.",
+   "say": "What does the 14 in the third row count?",
+   "dont": "Tell them to add the column.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Pointed the student to one row’s number of fish",
+    "Asked what that number counts",
+    "Didn’t add the column for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "18.4",
+   "kind": "student-thinking",
+   "see": "On the median estimate, a student writes: “15 cm. It’s the middle of 0 to 30.”",
+   "means": "They found the middle of the axis, not the middle fish. With 100 fish, the median sits between the 50th and 51st; 46 fish are under 20 cm.",
+   "say": "Which fish is the middle one? Count fish from the shortest.",
+   "dont": "Point to the 20 to 25 bar.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked for the middle fish, not the middle of the axis",
+    "Had the student count fish from the shortest bar",
+    "Didn’t point to the bar for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "18.4",
+   "kind": "student-thinking",
+   "see": "On the prediction, a student writes: “The mean is bigger. The tallest bar is on the right.”",
+   "means": "They see the peak on the right, as IM does. But the shorter fish on the left pull the mean down, below the median.",
+   "say": "Which fish pull the mean away from the middle fish?",
+   "dont": "Tell them the mean is less.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m8",
+   "activityId": "18.4",
+   "kind": "language",
+   "routine": "MLR8: Discussion Supports",
+   "see": "In group talk, a student says: “Median. Because the graph goes like this,” and traces a ramp in the air.",
+   "means": "The choice is right, and they see the shape. They haven’t named the shape or said what it does to the mean.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me the tall bars and the short bars. Which measure?",
+     "move": "They point to the tall bars, then the short bars, and say their choice with their level’s frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point to the tallest bar, then the short bars on the left, then hold up a card: mean or median."
+    },
+    "developing": {
+     "say": "Is the histogram symmetrical? So which is less, mean or median?",
+     "move": "With the supports for their level, they tell a partner the shape and which measure is less. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark the median bar with a sticky note and draw an arrow to the left for the mean."
+    },
+    "expanding": {
+     "say": "Name the shape, then say how it moves the mean.",
+     "move": "They say the data is not symmetrical, the short fish pull the mean down, so the median is typical. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They sketch the histogram’s outline and mark where the mean and the median fall."
+    }
+   },
+   "dont": "Say “it’s not symmetrical” for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level about the shape and what it does to the mean",
+    "Matched the way in to the student’s level",
+    "Didn’t name the shape for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "18.4",
+   "kind": "student-thinking",
+   "see": "On a typical age, a student writes: “Adult. The median is about 22, between 10 and 25.”",
+   "means": "A fair reading of IM’s adult range. IM’s sample says “old”: 22 is near the top of that range, and 30 fish are 25 cm or longer.",
+   "say": "Where in the adult range is 22? What about the longest fish?",
+   "dont": "Mark “adult” wrong.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m10",
+   "activityId": "18.4",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Groups are ready to present. You put 2–3 groups together, as IM suggests.",
+   "means": "Discussion Supports (MLR 8) gives groups IM’s frames, so each claim comes with evidence: the histogram, the median or the mean.",
+   "say": "Use a frame. Then name your evidence from the histogram.",
+   "runSheet": [
+    {
+     "step": "Before anyone presents, post IM’s frames: “Based on the histogram, I think _____ because . . .” and “I think _____ is/is not something to worry about because . . .”"
+    },
+    {
+     "step": "Put 2–3 groups together. Each presenter uses a frame and names one piece of evidence from their display."
+    },
+    {
+     "step": "Listeners ask one clarifying question. Later groups share only new insights (IM)."
+    },
+    {
+     "step": "Scribe the evidence words on the board for the synthesis."
+    }
+   ],
+   "dont": "Let a group read out answers with no because.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "During the group presentations, provide students with sentence frames such as",
+   "rehearse": true,
+   "criteria": [
+    "Posted IM’s frames before the first group spoke",
+    "Had each presenter name evidence from the data",
+    "Had listeners ask a clarifying question"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "18.4",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "A group presents: “We think it’s something to worry about because the fish are old.” Nobody mentions the histogram or the median.",
+   "means": "Discussion Supports has slipped. The frame is used, but the because has no data in it. IM wants the measures as evidence.",
+   "say": "What in your histogram shows the fish are old?",
+   "dont": "Add the evidence for them and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "use mathematical language such as mean, median, mean absolute deviation, and interquartile range as supporting evidence during their presentation.",
+   "rehearse": true,
+   "criteria": [
+    "Asked the group for evidence from the data",
+    "Let the group find it on their own display",
+    "Didn’t supply the evidence yourself"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "18.1",
+   "type": "build",
+   "says": "“What is a typical head length for male bears?”",
+   "why": "They ask about a group, where the answers vary.",
+   "shows": "They can write a statistical question a box plot answers.",
+   "from": "im",
+   "evidence": "What is a typical head length, in inches, for male bears in the data set?"
+  },
+  {
+   "activityId": "18.1",
+   "type": "error",
+   "says": "“How many bears were in the study?”",
+   "why": "One number answers it, and it doesn’t vary.",
+   "shows": "They read the study closely. Variability in the answer is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.2",
+   "type": "almost",
+   "says": "“Mai usually has about 9 problems a day.”",
+   "why": "They read the mean as a typical day, without the MAD.",
+   "shows": "They can find and interpret the mean. What the MAD adds is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.2",
+   "type": "build",
+   "says": "“Median and IQR. More days had not much homework, and the median is lower.”",
+   "why": "They choose a pair of measures from how the values sit.",
+   "shows": "They link the choice of measure to the data, as the crux asks.",
+   "from": "im",
+   "evidence": "There are more days where not much homework was given, and the median is lower than the mean."
+  },
+  {
+   "activityId": "18.3",
+   "type": "error",
+   "says": "The MAD line drawn from the triangle at 9 to the right only.",
+   "why": "They know the MAD is a distance from the mean.",
+   "shows": "They can place the mean. Distance on both sides is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.3",
+   "type": "build",
+   "says": "“The box plot. About three-quarters of the days had 15 or fewer problems.”",
+   "why": "They read a quartile from the box plot and say what it means.",
+   "shows": "They can say what a display shows about a typical day.",
+   "from": "im",
+   "evidence": "It shows that for about three-quarters of the days Jada's class had 15 or fewer problems"
+  },
+  {
+   "activityId": "18.3",
+   "type": "stretch",
+   "says": "“With only 10 values, use the dot plot. Grouping loses information.”",
+   "why": "They weigh what a histogram hides against what it shows.",
+   "shows": "They choose a display from the size of the data set.",
+   "from": "im",
+   "evidence": "With only 10 values in the data set, the individual values should be used to gain accuracy"
+  },
+  {
+   "activityId": "18.4",
+   "type": "error",
+   "says": "“6 fish. There are six rows.”",
+   "why": "They count the length groups, not the fish in them.",
+   "shows": "They can read the table’s rows. Each row’s count is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.4",
+   "type": "error",
+   "says": "“The median is 15 cm. It’s the middle of 0 to 30.”",
+   "why": "They find the middle of the axis, not the middle fish.",
+   "shows": "They know the median is a middle. Counting the fish is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.4",
+   "type": "error",
+   "says": "“The mean is bigger. The tallest bar is on the right.”",
+   "why": "They let the peak decide where the mean sits.",
+   "shows": "They see the shape. What the short fish do to the mean is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.4",
+   "type": "build",
+   "says": "“About 22–23 cm. The 50th and 51st fish are in the 20 to 25 group.”",
+   "why": "They count fish to the middle of the data.",
+   "shows": "They can estimate a median from a histogram.",
+   "from": "im",
+   "evidence": "I look in the table for where the 50th and 51st value would be"
+  },
+  {
+   "activityId": "18.4",
+   "type": "build",
+   "says": "“The mean is less than the median. The shorter fish pull it down.”",
+   "why": "They link the shape to where the mean sits.",
+   "shows": "They can justify the median from the shape, the crux’s goal.",
+   "from": "im",
+   "evidence": "the values that are to the left of the median (or less than the median) would pull the average down."
+  },
+  {
+   "activityId": "18.4",
+   "type": "language",
+   "says": "“Median. Because the graph goes like this.”",
+   "why": "The choice is ahead of the words for the shape.",
+   "shows": "They see the shape. “Not symmetrical” and the mean’s pull are next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.4",
+   "type": "almost",
+   "says": "“Adult. 22 is between 10 and 25.”",
+   "why": "They compare the median with IM’s adult range.",
+   "shows": "They use a measure as evidence. Where in the range it sits is next.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Groups get a table of 100 yellow perch lengths, in six groups 5 centimeters wide. They draw a histogram, describe its shape, estimate the median and choose mean or median.",
+  "question": "When groups estimate the median from the perch histogram, where will they put it?",
+  "countQuestion": "How many groups will put the median in the 20 to 25 centimeter bar?",
+  "countUnit": "groups will put the median in the 20 to 25 centimeter bar.",
+  "tell": "If few do, groups are finding the middle of the axis, not the middle fish. Ask which fish is the middle one: the third moment you’ll rehearse.",
+  "activityIds": [
+   "18.4"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "mean",
+   "median",
+   "symmetrical",
+   "histogram",
+   "typical",
+   "peak"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "During the presentations, they point to the tall bars and the short bars on the group’s display, and say their choice with their level’s frame. They can work it out first in any language they share with a partner.",
+    "frame": "I would use the ___ because the data is ___.",
+    "does": "They can point to where most fish are on the histogram.",
+    "reaching": "Choosing mean or median and saying why, from the shape.",
+    "stretch": "The mean is ___ than the median because ___."
+   },
+   "developing": {
+    "entry": "They present with IM’s frame, “Based on the histogram, I think ___ because…”, and name one measure as evidence. They can work it out first in any language they share with a partner.",
+    "frame": "I would use the ___ because the data is ___, so the mean is ___ the median.",
+    "does": "They can say most fish are long, in short phrases.",
+    "reaching": "Linking the shape to where the mean sits, compared with the median.",
+    "stretch": "Since the data is not symmetrical, the ___ values pull the mean ___, so I would use the ___."
+   },
+   "expanding": {
+    "entry": "They present the group’s choice with two pieces of evidence, the shape and the median, and answer a listener’s clarifying question. They can work it out first in any language they share with a partner.",
+    "frame": "The ___ describes a typical value better because the data is not symmetrical: the ___ values pull the mean ___.",
+    "does": "They can say the data is not symmetrical, so the median is better.",
+    "reaching": "Explaining how the short fish pull the mean down, and what that means for survival.",
+    "stretch": "Although the mean uses every value, the median ___ because ___; this means a typical ___ is ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "18.1",
+   "note": "Keep it to one question each and a quick trade. The synthesis can hear two questions."
+  },
+  {
+   "activityId": "18.3",
+   "note": "Cut 18.3 first if time is short: it carries the displays goal, not today’s crux. The cool-down’s first question still asks about displays."
+  },
+  {
+   "activityId": "18.2",
+   "note": "If short, give the mean, MAD, median and IQR and go straight to which pair is better. Never cut that last question."
+  },
+  {
+   "activityId": "18.4",
+   "note": "Never cut the perch histogram, the median or the mean-or-median choice. If short, groups present to one other group only (IM)."
+  }
+ ],
+ "neverCut": [
+  "Each group draws the perch histogram",
+  "The median from the middle fish",
+  "Mean or median, with a reason from the shape",
+  "Groups present with evidence from the data"
+ ],
+ "inClass": {
+  "launch": "Tell students that they will now look at an example in which data analysis could be used to help conservation efforts.",
+  "launchFrom": "im",
+  "momentIds": [
+   "m5",
+   "m6",
+   "m11"
+  ],
+  "sequence": [
+   "A group that chose the median because the data is not symmetrical",
+   "A group that predicted the mean is less than the median",
+   "A group that said whether the fish are something to worry about"
+  ]
+ },
+ "beforeClass": [
+  "Straightedges for drawing box plots and histograms (IM).",
+  "Preview IM’s background on the yellow perch, to read aloud at the 18.4 launch (IM).",
+  "Tools for a visual display, one set for every 3–4 students (IM).",
+  "For Discussion Supports: write IM’s two presentation frames on the board.",
+  "For Collect and Display: board space for two columns, with no headings yet."
+ ]
+}

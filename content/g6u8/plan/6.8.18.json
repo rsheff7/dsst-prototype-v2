@@ -1,0 +1,697 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 18.4, as in Premo’s layer. IM marks all three activities optional; 18.4 is the culminating activity and carries goal 2. IM’s English-learner support for 18.4 is MLR8 Discussion Supports during the presentations, so the run sheet and breakdown follow IM’s two frames.",
+  "CLO: imGoal is IM goal 2, copied verbatim. The cool-down tests both goals; its last question (mean and MAD or median and IQR) is goal 2, the goal 18.4 carries. Goal 1 (displays) is 18.3 and the cool-down’s first question.",
+  "Function: justify, from IM’s goal 2 (“justify the choice”) and the unit progression’s Lesson 18 item, “which summaries and graphs best represent given data sets.” The progression also names interpret for histograms (Lessons 6 and 18).",
+  "Precise terms: mean, median, histogram and symmetrical. IM’s productive terms for Lesson 18 are dot plot, histogram and box plot; mean and median are the crux’s choice, and symmetrical is IM’s word in the 18.4 response and the student summary.",
+  "Three Reads at the 18.4 launch is the planning view’s standard; IM lists no Three Reads. Read 1 carries IM’s background on the yellow perch.",
+  "Synthesis is MLR2 Collect and Display, during IM’s group presentations: evidence words scribed in two columns, with the precise terms added beside them.",
+  "Exemplar checked: 100 fish; 46 under 20 cm and 70 under 25 cm, so the median is in the 20 to 25 bar; the mean, about 19.6 cm with bar middles, is less. Posted sentence uses the second cookie example from IM’s student summary (mean 21 grams, median 23). The lesson-synthesis check uses the same cookies and shares no number above 2 with the cool-down.",
+  "IM’s 18.4 response histogram draws the 5–10 and 10–15 bars at 9 and 12; the table says 7 and 14. The plan uses the table. IM’s 18.3 histogram with bars 5 wide puts 25 in the 20–25 bar; the plan gives no heights for it.",
+  "NEW student work, Premo’s: every moment and pattern marked premo, the board words in the synthesis card, and the presentation in the breakdown. IM lists no misconceptions for this lesson.",
+  "Non-crux activities carry no language supports (D7). 18.3 depends on 18.2’s measures; its dependsOn note gives them."
+ ],
+ "story": "Lesson 18 puts the unit to work. Students compute and choose measures of center and spread, choose displays, and use a histogram to judge whether a fish population is at risk.",
+ "previous": "In Lesson 17 students used box plots and the IQR to compare data sets. Today they choose between mean and median, and between displays, for real data.",
+ "clo": {
+  "imGoal": "Recognize that different measures of center and variability offer different insights into a data set. Choose an appropriate measure of center and variability to describe a data set, and justify the choice (orally and in writing).",
+  "function": "justify",
+  "functions": [
+   "Justify/support",
+   "Interpret"
+  ],
+  "demand": "Choose mean or median for a typical value and justify the choice with the shape of the distribution and where each measure sits.",
+  "mortar": [
+   "because",
+   "so",
+   "since",
+   "which means",
+   "although"
+  ],
+  "noticing": "Compare “I’d use the median because the graph goes like this” with “because the data is not symmetrical.” What does naming the shape add?",
+  "board": {
+   "content": "We will choose the measure that best describes a typical value, using the shape of the data.",
+   "language": "We will justify, out loud and in writing, why the “mean” or the “median” better describes a data set."
+  },
+  "mode": "out loud and in writing",
+  "precise": [
+   "mean",
+   "median",
+   "histogram",
+   "symmetrical"
+  ],
+  "informal": [
+   "typical",
+   "peak",
+   "pull",
+   "most of the fish",
+   "middle fish"
+  ],
+  "exemplar": "I would use the median because the data is not symmetrical, so the mean is less than the median. The histogram peaks on the right, and the few short fish pull the mean down.",
+  "lookFor": "Each answer says the histogram groups the values, so only the dot plot gives exact values. It chooses the median and IQR because the data is not symmetrical.",
+  "posted": {
+   "sentence": "I would use the median because the data is not symmetrical, so the mean is less than the median: 21 grams against 23."
+  },
+  "progressionNote": "IM’s unit progression names justify for Lesson 18 (which summaries and graphs best represent given data sets), the verb the objective uses. It also names interpret for histograms."
+ },
+ "activities": [
+  {
+   "id": "18.1",
+   "strategies": [
+    "Ask about a typical value: a typical head length for male bears (IM).",
+    "Compare two groups: do female bears generally have longer heads than male bears? (IM)",
+    "Compare variability: which head widths vary more, male or female (IM).",
+    "Read an extreme: the widest male head width is 10 inches (IM)."
+   ],
+   "barriers": [
+    "Four box plots on two axes: head length on top, head width below.",
+    "“Statistical question” is from Lesson 2; students may need the idea of variability again."
+   ],
+   "misconceptions": [
+    "Writing a question with one answer and no variability, such as how many bears were in the study.",
+    "Reading a head width box plot on the head length axis."
+   ],
+   "backPocket": [
+    "Would the answer vary? Can the box plots answer it?",
+    "Which axis is that box plot above: length or width?"
+   ],
+   "momentIds": [
+    "m1"
+   ],
+   "grouping": "Pairs: one partner writes two head length questions, the other two head width questions. Two minutes quiet, two minutes to trade (IM).",
+   "monitor": "Listen for questions that expect variability and can be answered from the box plots. Note one to revise for the synthesis.",
+   "momentCriteria": {
+    "m1": [
+     "Asked whether the answer would vary",
+     "Asked whether the box plots can answer it",
+     "Didn’t rewrite the question for them"
+    ]
+   }
+  },
+  {
+   "id": "18.2",
+   "strategies": [
+    "Add the ten values and share them: 90 problems over 10 days, mean 9 (IM).",
+    "Find each distance from 9, then their mean: MAD 7.4 (IM).",
+    "Order the values: median 7.5, Q1 1, Q3 15, IQR 14 (IM).",
+    "Choose the median and IQR: more days had little homework, and the median is lower than the mean (IM)."
+   ],
+   "barriers": [
+    "Two days with 0 problems: they count as values.",
+    "Four measures in one task, each needing its own steps."
+   ],
+   "misconceptions": [
+    "Reading the mean of 9 as a usual day, without what the MAD of 7.4 says.",
+    "Giving the MAD as 74: adding the distances without finding their mean."
+   ],
+   "backPocket": [
+    "Which days were close to 9? What does the MAD tell you?",
+    "74 is the total distance. What is the average distance?"
+   ],
+   "momentIds": [
+    "m2"
+   ],
+   "grouping": "Pairs: Notice and Wonder on the data, then 8–10 minutes on the task, alone or together. Think quietly about the last question first (IM).",
+   "monitor": "Find one student who chooses mean and MAD and one who chooses median and IQR, each with a reason, to share (IM)."
+  },
+  {
+   "id": "18.3",
+   "strategies": [
+    "Dot plot: two dots at 0, one at each other value, a triangle at 9 and the MAD line each side (IM).",
+    "Box plot from the five numbers: 0, 1, 7.5, 15 and 25 (IM).",
+    "Histogram with bars 10 wide: 5, 3 and 2 values (IM).",
+    "Choose the box plot: about three-quarters of the days had 15 or fewer problems (IM).",
+    "Choose the dot plot: with only 10 values, keep every value (IM)."
+   ],
+   "barriers": [
+    "Bar width: the same data looks different with bars 10, 5 and 2 wide.",
+    "Which bar a value on an edge belongs to, such as 20."
+   ],
+   "misconceptions": [
+    "Drawing the MAD line from the triangle to the right only.",
+    "Choosing the histogram with the narrowest bars because it has the most detail."
+   ],
+   "backPocket": [
+    "The task says left and right. Where does the left side end?",
+    "How is that histogram different from the dot plot?"
+   ],
+   "momentIds": [
+    "m4"
+   ],
+   "grouping": "Groups of 3–4 with straightedges: 4–5 quiet minutes on the dot plot and box plot, then one histogram each (IM).",
+   "monitor": "Find clear displays, students who see each display gives a different insight, and students arguing for different displays (IM).",
+   "momentCriteria": {
+    "m4": [
+     "Pointed to the task’s words, left and right",
+     "Let the student find where the left side ends",
+     "Didn’t draw the line for them"
+    ]
+   },
+   "dependsOn": {
+    "activityId": "18.2",
+    "note": "18.3 uses 18.2’s mean, MAD and five-number summary. If 18.2 is skipped, give them: mean 9, MAD 7.4, and 0, 1, 7.5, 15, 25."
+   }
+  },
+  {
+   "id": "18.4",
+   "strategies": [
+    "Draw six bars, each 5 centimeters wide, to the table’s heights: 5, 7, 14, 20, 24, 30 (IM).",
+    "Add the number of fish column: 100 fish (IM).",
+    "Describe the shape: not symmetrical, with a peak at 25 to 30 cm (IM).",
+    "Count to the 50th and 51st fish: in the 20 to 25 group, about 22–23 cm (IM).",
+    "Predict the mean is less than the median: the shorter fish pull it down (IM).",
+    "Choose the median; call a typical fish old, so there is something to worry about (IM)."
+   ],
+   "barriers": [
+    "Words: “perch,” “sample,” “survive,” “conservation.”",
+    "A table of length groups, not single lengths: the exact values are lost.",
+    "Length stands for age: the longer the fish, the older it is (IM)."
+   ],
+   "misconceptions": [
+    "Counting six fish, one per row, instead of adding the column.",
+    "Putting the median in the middle of the axis, 15 cm, not at the middle fish.",
+    "Predicting the mean is greater, because the tallest bar is on the right.",
+    "Choosing the median without saying what in the histogram shows it."
+   ],
+   "backPocket": [
+    "What does the 14 in the third row count?",
+    "Which fish is the middle one? Count fish from the shortest.",
+    "Which fish pull the mean away from the middle fish?",
+    "Based on the histogram, what tells you to use the median?"
+   ],
+   "momentIds": [
+    "m5",
+    "m6",
+    "m8"
+   ],
+   "grouping": "Groups of 3–4 with straightedges: 7–8 quiet minutes on the first three questions, then 10–12 minutes to discuss, finish and prepare a presentation (IM).",
+   "monitor": "Check each perch histogram’s bar heights, then where groups put the median. Listen for “not symmetrical” and for the mean’s pull. Scribe evidence words for the synthesis."
+  }
+ ],
+ "crux": {
+  "threeReads": [
+   {
+    "focus": "The situation",
+    "say": "Listen as I read. What are people worried about, and why?",
+    "listenFor": "That yellow perch might not survive: past samples were mostly old fish."
+   },
+   {
+    "focus": "Quantities and units",
+    "say": "Read it again. What does each row of the table count?",
+    "listenFor": "How many fish have a length in that group, in centimeters. Adults are usually 10 to 25 centimeters."
+   },
+   {
+    "focus": "Ways to answer",
+    "say": "Read the questions. What will you make first, then decide?",
+    "listenFor": "A histogram from the table first. Then the shape, the median, mean or median, and young, adult or old."
+   }
+  ],
+  "release": {
+   "successCriteria": "Choose mean or median for a typical length. Give the reason from the histogram’s shape.",
+   "say": "Choose mean or median. Give your reason from the shape.",
+   "talkMoments": [
+    "After 7–8 quiet minutes, group members compare their histograms and median estimates.",
+    "Before presenting, each group agrees on mean or median and its reason, using the supports for their level."
+   ],
+   "byBand": {
+    "emerging": {
+     "supports": [
+      "I would use the ___ because the data is ___.",
+      "Most of the values are ___. A few values are ___."
+     ],
+     "frame": "I would use the ___ because the data is ___.",
+     "stretch": "The mean is ___ than the median because ___.",
+     "nonverbal": "They point to the tallest bar, then the short bars on the left, then hold up a card: mean or median."
+    },
+    "developing": {
+     "supports": [
+      "I would use the ___ because the data is ___, so the mean is ___ the median.",
+      "Based on the ___, I think ___ because ___."
+     ],
+     "frame": "I would use the ___ because the data is ___, so the mean is ___ the median.",
+     "stretch": "Since the data is not symmetrical, the ___ values pull the mean ___, so I would use the ___.",
+     "nonverbal": "They mark the median bar with a sticky note and draw an arrow to the left for the mean."
+    },
+    "expanding": {
+     "supports": [
+      "The ___ describes a typical value better because the data is not symmetrical: the ___ values pull the mean ___."
+     ],
+     "bank": [
+      "mean",
+      "median",
+      "histogram",
+      "symmetrical",
+      "peak",
+      "which means",
+      "although"
+     ],
+     "frame": "The ___ describes a typical value better because the data is not symmetrical: the ___ values pull the mean ___.",
+     "stretch": "Although the mean uses every value, the median ___ because ___; this means a typical ___ is ___.",
+     "nonverbal": "They sketch the histogram’s outline and mark where the mean and the median fall."
+    }
+   }
+  },
+  "synthesis": {
+   "routine": "MLR2: Collect and Display",
+   "steps": [
+    "As groups present, scribe their evidence words in two columns: what the histogram shows, and what it means for the fish.",
+    "Write “median,” “mean” and “not symmetrical” beside students’ words, not in place of them.",
+    "Ask which measure describes a typical perch length, and what in the histogram says so.",
+    "Tell students IM’s ending: newer samples had more smaller, younger fish. Leave the board up."
+   ],
+   "prompt": "Mean or median for a typical perch length? What in the histogram tells you?",
+   "sounds": "I would use the median because the data is not symmetrical, so the mean is less than the median. The histogram peaks on the right, and the few short fish pull the mean down."
+  }
+ },
+ "rehearsal": [
+  {
+   "id": "math:18.1",
+   "activityId": "18.1",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the warm-up yourself",
+   "where": "Before class. Try the warm-up students start with.",
+   "show": [
+    "In one study on wild bears, researchers measured the head lengths and head widths, in inches, of 143 wild bears. The ages of the bears ranged from newborns (0 years) to 15 years. The box plots summarize the data from the study.",
+    "Head length, male bears: whisker from 9 to 12.5, box from 12.5 to 15.5 with the median at 13.5, whisker to 18.5. Female bears: 10, 12, 12.5, 13.5, 15.5.",
+    "Head width, male bears: 4, 5.5, 6.5, 8, 10. Female bears: 4.5, 5, 6, 6.5, 7.5.",
+    "Write four statistical questions that could be answered using the box plots: two questions about the head length and two questions about the head width.",
+    "Use the box plots to answer each question."
+   ],
+   "ask": "Write two questions about head length and two about head width. Then answer them.",
+   "aim": "Know questions that expect variability, and read their answers off the box plots.",
+   "notes": [
+    "IM’s sample questions: a typical male head length (about 13.5 inches); do female bears have longer heads (no); which head widths vary more (male).",
+    "The widest male head width is 10 inches. Male head widths have about twice the range of female ones."
+   ],
+   "checks": [
+    "Wrote questions whose answers vary from bear to bear",
+    "Read a typical male head length of about 13.5 inches",
+    "Found the widest male head width, 10 inches"
+   ]
+  },
+  {
+   "id": "m1",
+   "activityId": "18.1",
+   "kind": "moment",
+   "momentId": "m1",
+   "type": "student",
+   "name": "A student writes a one-answer question",
+   "where": "About 2 minutes into Activity 18.1. Students are writing questions in quiet work time.",
+   "show": [
+    "The four bear box plots, head length and head width.",
+    "Their page: “How many bears were in the study?”"
+   ],
+   "student": "A student wrote: “How many bears were in the study?”",
+   "ask": "What do you say to this student?",
+   "aim": "The student rewrites it as a question whose answer varies from bear to bear.",
+   "say": [
+    "Would the answer vary? Can the box plots answer it?"
+   ],
+   "goingOn": "They read the study closely: it names a count. One number answers it, and the box plots don’t show it.",
+   "avoid": "Rewriting the question for them.",
+   "ifNot": "What could you ask about the male bears’ head lengths?",
+   "checks": [
+    "Asked whether the answer would vary",
+    "Asked whether the box plots can answer it",
+    "Didn’t rewrite the question for them"
+   ]
+  },
+  {
+   "id": "math:18.2",
+   "activityId": "18.2",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the homework task yourself",
+   "where": "Before class. Solve the task students do next.",
+   "show": [
+    "Over a two-week period, Mai recorded the number of math homework problems she had each school day.",
+    "| 2 | 15 | 20 | 0 | 5 | 25 | 1 | 0 | 10 | 12",
+    "The mean number of math homework problems",
+    "The mean absolute deviation (MAD)",
+    "Interpret the mean and MAD. What do they tell you about the number of homework problems Mai had over these two weeks?",
+    "The median, quartiles, maximum, and minimum of Mai’s data",
+    "The interquartile range (IQR)",
+    "Which pair of measures of center and variability—mean and MAD, or median and IQR—do you think summarizes the distribution of Mai’s math homework assignments better? Explain your reasoning."
+   ],
+   "ask": "Find all four measures. Which pair summarizes Mai’s homework better?",
+   "aim": "Know every measure, and a reason for each pair.",
+   "notes": [
+    "IM’s answers: mean 9, MAD 7.4, median 7.5, Q1 1, Q3 15, minimum 0, maximum 25, IQR 14.",
+    "IM’s sample choice: median and IQR, since more days had little homework and the median is lower than the mean."
+   ],
+   "checks": [
+    "Got a mean of 9 and a MAD of 7.4",
+    "Got a median of 7.5, Q1 of 1, Q3 of 15 and an IQR of 14",
+    "Chose a pair and gave a reason from the data"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "18.2",
+   "kind": "moment",
+   "momentId": "m2",
+   "type": "student",
+   "name": "A student calls 9 problems a usual day",
+   "where": "About 8 minutes into Activity 18.2. Students are on the question about what the mean and MAD tell them.",
+   "show": [
+    "Mai’s ten days: 2, 15, 20, 0, 5, 25, 1, 0, 10, 12.",
+    "Their page: “Mean 9, MAD 7.4. Mai usually has about 9 problems a day.”"
+   ],
+   "student": "A student wrote that Mai usually has about 9 problems a day.",
+   "ask": "What do you say to this student?",
+   "aim": "The student says the days sit far from 9, as the MAD shows.",
+   "say": [
+    "Which days were close to 9? What does the MAD tell you?"
+   ],
+   "goingOn": "The mean is right as a fair share. But the MAD of 7.4 says the days sit far from 9.",
+   "avoid": "Telling them to use the median instead.",
+   "ifNot": "How many of Mai’s days were within 2 problems of 9?",
+   "checks": [
+    "Sent the student back to Mai’s ten values",
+    "Asked what the MAD of 7.4 says about the days",
+    "Didn’t tell them which measure to use"
+   ]
+  },
+  {
+   "id": "math:18.3",
+   "activityId": "18.3",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the displays task yourself",
+   "where": "Before class. Draw the displays students draw next.",
+   "show": [
+    "Jada wanted to know whether a dot plot, a histogram, or a box plot would best summarize the center, variability, and other aspects of her homework data.",
+    "| 2 | 15 | 20 | 0 | 5 | 25 | 1 | 0 | 10 | 12",
+    "Use the axis to make a dot plot to represent the data. Mark the position of the mean, which you calculated earlier, on the dot plot using a triangle (\\(\\Delta\\)). From the triangle, draw a horizontal line segment to the left and right sides to represent the MAD.",
+    "Draw a box plot that represents Jada’s homework data.",
+    "Work with your group to draw three histograms to represent Jada’s homework data. The width of the bars in each histogram should represent a different number of homework problems, which are specified as follows.",
+    "Which of the five representations should Jada use to summarize her data? Should she use a dot plot, box plot, or one of the histograms? Explain your reasoning."
+   ],
+   "ask": "Draw the dot plot, the box plot and the histogram with bars 10 wide. Which display would you choose?",
+   "aim": "Know each display, and one reason for a choice.",
+   "notes": [
+    "IM’s answers: the dot plot has two dots at 0 and a triangle at 9. The box plot runs 0, 1, 7.5, 15, 25.",
+    "Bars 10 wide hold 5, 3 and 2 values. IM accepts the dot plot, the box plot, or bars 10 or 5 wide, with a reason."
+   ],
+   "checks": [
+    "Put the triangle at 9 and drew the MAD line both ways",
+    "Drew the box from 1 to 15, the median at 7.5, whiskers to 0 and 25",
+    "Gave bars of 5, 3 and 2 for bars 10 wide"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "18.3",
+   "kind": "moment",
+   "momentId": "m4",
+   "type": "student",
+   "name": "A student draws half the MAD line",
+   "where": "About 4 minutes into Activity 18.3. Students are drawing the dot plot in quiet time.",
+   "show": [
+    "Their dot plot: two dots at 0, one at each other value, a triangle at 9.",
+    "A line from the triangle out to the right only."
+   ],
+   "student": "A student drew the MAD line from the triangle to the right only.",
+   "ask": "What do you say to this student?",
+   "aim": "The student draws the MAD on both sides of the mean.",
+   "say": [
+    "The task says left and right. Where does the left side end?"
+   ],
+   "goingOn": "They know the MAD is a distance from the mean. Values sit on both sides of 9.",
+   "avoid": "Drawing the left half for them.",
+   "ifNot": "Is a day with 2 problems near the mean, or far from it?",
+   "checks": [
+    "Pointed to the task’s words, left and right",
+    "Let the student find where the left side ends",
+    "Didn’t draw the line for them"
+   ]
+  },
+  {
+   "id": "math:18.4",
+   "activityId": "18.4",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the perch task yourself",
+   "where": "Before class. Solve the task students do at the crux.",
+   "show": [
+    "Scientists studying the yellow perch, a species of fish, believe that the length of a fish is related to its age. This means that the longer the fish, the older it is. Adult yellow perch vary in size, but they are usually between 10 and 25 centimeters.",
+    "| length of fish in centimeters | number of fish",
+    "| 0 to less than 5 | 5",
+    "| 5 to less than 10 | 7",
+    "| 10 to less than 15 | 14",
+    "| 15 to less than 20 | 20",
+    "| 20 to less than 25 | 24",
+    "| 25 to less than 30 | 30",
+    "Use the data to make a histogram that shows the lengths of the captured yellow perch. Each bar should contain the lengths shown in each row in the table.",
+    "How many fish were measured? How do you know?",
+    "How would you describe the shape of the distribution?",
+    "Estimate the median length for this sample. Describe how you made this estimate.",
+    "Predict whether the mean length of this sample is greater than, less than, or nearly equal to the median length for this sample of fish? Explain your prediction.",
+    "Would you use the mean or the median to describe a typical length of the fish being studied? Explain your reasoning.",
+    "Would you describe a typical age for the yellow perch in this sample as: “young,” “adult,” or “old”? Explain your reasoning.",
+    "Some researchers are concerned about the survival of the yellow perch. Do you think the lengths (or the ages) of the fish in this sample are something to worry about? Explain your reasoning."
+   ],
+   "ask": "Draw the histogram. Where is the median? Mean or median, and why?",
+   "aim": "Know the histogram, the median’s bar, and why the mean is less.",
+   "notes": [
+    "IM’s answers: 100 fish. Not symmetrical, with a peak at 25 to 30 cm. The median is in the 20 to 25 group; IM estimates 22–23 cm.",
+    "The mean is less than the median, so use the median. IM calls a typical fish old: something to worry about."
+   ],
+   "checks": [
+    "Drew six bars to the heights 5, 7, 14, 20, 24 and 30",
+    "Found 100 fish and put the median in the 20 to 25 group",
+    "Chose the median because the mean is pulled lower"
+   ]
+  },
+  {
+   "id": "launch:18.4",
+   "activityId": "18.4",
+   "kind": "rounds",
+   "type": "routine",
+   "routine": "MLR6: Three Reads",
+   "language": true,
+   "name": "Read the perch problem three times",
+   "where": "Start of Activity 18.4. The perch table is up; the questions are covered.",
+   "show": [
+    "Scientists studying the yellow perch, a species of fish, believe that the length of a fish is related to its age. This means that the longer the fish, the older it is. Adult yellow perch vary in size, but they are usually between 10 and 25 centimeters.",
+    "Scientists at the Great Lakes Water Institute caught, measured, and released yellow perch at several locations in Lake Michigan. The following summary is based on a sample of yellow perch from one of these locations."
+   ],
+   "ask": "Read the problem aloud three times. Ask one question after each read.",
+   "aim": "Students know what each row counts and what they will make first.",
+   "rounds": [
+    {
+     "ask": "You’ve read it once. What do you ask?",
+     "aim": "Students say why people worry about the perch, with no numbers."
+    },
+    {
+     "ask": "You’ve read it twice. What do you ask?",
+     "aim": "Students say what one row counts, with units, and that longer means older."
+    },
+    {
+     "ask": "You’ve read it three times. What do you ask?",
+     "aim": "Students say they will draw a histogram first, then decide."
+    }
+   ],
+   "checks": [
+    "Read 1: asked what people worry about, with no numbers yet",
+    "Read 2: asked what one row counts, in centimeters",
+    "Read 3: asked what they will make first, without solving"
+   ],
+   "why": "The background is long, and the table gives groups, not lengths. Knowing that each row counts fish makes the 100 and the median possible.",
+   "runIt": [
+    "Read 1: give IM’s background on the yellow perch, then read the scientists’ belief. Ask what people worry about.",
+    "Read 2: read the summary and show the table. Ask what one row counts.",
+    "Read 3: uncover the questions. Ask what they will make first.",
+    "Then give the supports and send groups to quiet work."
+   ]
+  },
+  {
+   "id": "release:18.4",
+   "activityId": "18.4",
+   "kind": "release",
+   "type": "send",
+   "routine": "MLR8: Discussion Supports",
+   "language": true,
+   "name": "Send groups to the perch histogram",
+   "where": "About 4 minutes into Activity 18.4. Three Reads just ended. Next, 7–8 quiet minutes on the first three questions.",
+   "ask": "What must every group’s answer include? What do you tell the class?",
+   "aim": "Students know they must choose mean or median and say why from the shape.",
+   "say": [
+    "Choose mean or median. Give your reason from the shape."
+   ],
+   "notes": [
+    "Success criteria: Choose mean or median for a typical length. Give the reason from the histogram’s shape.",
+    "When groups talk: after quiet time, on histograms and medians; then before presenting.",
+    "They use the supports for their level, posted by level."
+   ],
+   "checks": [
+    "Named the choice, mean or median, as the first must",
+    "Named the shape of the histogram as the reason",
+    "Pointed to the supports for each level on the board"
+   ],
+   "sounds": "I would use the median because the data is not symmetrical, so the mean is less than the median. The histogram peaks on the right, and the few short fish pull the mean down.",
+   "why": "The choice is today’s goal, and the shape is its evidence. Naming both now means groups present a reason, not only an answer."
+  },
+  {
+   "id": "m5",
+   "activityId": "18.4",
+   "kind": "moment",
+   "momentId": "m5",
+   "type": "student",
+   "name": "A student counts six fish",
+   "where": "About 7 minutes into Activity 18.4. Students are in quiet work on how many fish were measured.",
+   "show": [
+    "| 10 to less than 15 | 14",
+    "Their page: “6. There are six rows.”"
+   ],
+   "student": "A student wrote that 6 fish were measured, one for each row.",
+   "ask": "What do you say to this student?",
+   "aim": "The student sees each row counts fish and finds the total.",
+   "say": [
+    "What does the 14 in the third row count?"
+   ],
+   "goingOn": "They read the table’s rows correctly. Each row is a length group holding many fish.",
+   "avoid": "Telling them to add the column.",
+   "ifNot": "How many fish are between 10 and 15 centimeters long?",
+   "checks": [
+    "Pointed the student to one row’s number of fish",
+    "Asked what that number counts",
+    "Didn’t add the column for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "18.4",
+   "kind": "moment",
+   "momentId": "m6",
+   "type": "student",
+   "name": "A student finds the middle of the axis",
+   "where": "About 10 minutes into Activity 18.4. Students are estimating the median from their histograms.",
+   "show": [
+    "The perch histogram: bars of 5, 7, 14, 20, 24 and 30, from 0 to 30 centimeters.",
+    "Their page: “Median: 15 cm. It’s the middle of 0 to 30.”"
+   ],
+   "student": "A student wrote that the median is 15 cm, the middle of 0 to 30.",
+   "ask": "What do you say to this student?",
+   "aim": "The student counts fish to the middle fish and finds its bar.",
+   "say": [
+    "Which fish is the middle one? Count fish from the shortest."
+   ],
+   "goingOn": "They know the median is a middle. They found the middle of the axis, not the middle fish.",
+   "avoid": "Pointing to the 20 to 25 bar.",
+   "ifNot": "How many fish are shorter than 20 centimeters?",
+   "checks": [
+    "Asked for the middle fish, not the middle of the axis",
+    "Had the student count fish from the shortest bar",
+    "Didn’t point to the bar for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "18.4",
+   "kind": "levels",
+   "type": "language",
+   "momentId": "m8",
+   "language": true,
+   "name": "Help a student say why the median",
+   "where": "About 16 minutes into Activity 18.4. Groups are discussing the last questions. The supports for each level are on the board.",
+   "show": [
+    "The perch histogram: short bars on the left, the tallest bar at 25 to 30 centimeters.",
+    "The supports for each level are on the board."
+   ],
+   "student": "A student says: “Median. Because the graph goes like this,” and traces a ramp in the air.",
+   "ask": "What do you say to this student?",
+   "aim": "The student names the shape and says how it moves the mean.",
+   "say": [
+    "Is the histogram symmetrical? So which is less, mean or median?"
+   ],
+   "goingOn": "The choice is right, and they see the shape. They haven’t named it or said what it does to the mean.",
+   "ifNot": "Where are the few short fish, and what do they do to the mean?",
+   "sounds": "I would use the median because the data is not symmetrical, so the mean is less than the median. The histogram peaks on the right, and the few short fish pull the mean down.",
+   "checks": [
+    "Asked every level about the shape and what it does to the mean",
+    "Gave their level’s supports or a way in without words",
+    "Didn’t name the shape for them"
+   ]
+  },
+  {
+   "id": "synth:18.4",
+   "activityId": "18.4",
+   "kind": "synthesis",
+   "type": "routine",
+   "routine": "MLR2: Collect and Display",
+   "language": true,
+   "name": "Finish on the board",
+   "where": "About 24 minutes into Activity 18.4. Groups are presenting in twos and threes. Their evidence words are in two columns, with no headings.",
+   "show": [
+    "On the board:",
+    "First column · “tallest bar at the end,” “most fish are long,” “the middle fish is in 20 to 25.”",
+    "Second column · “mostly old fish,” “not many young ones,” “worried.”"
+   ],
+   "ask": "What do you ask about the columns? Then what do you write beside them?",
+   "aim": "Students say which measure is typical and why, then hear the terms.",
+   "notes": [
+    "Write “not symmetrical,” “median” and “mean” beside the first column, not in place of students’ words.",
+    "IM’s ending: newer samples showed more smaller, younger fish."
+   ],
+   "say": [
+    "Mean or median for a typical perch length? What in the histogram tells you?"
+   ],
+   "checks": [
+    "Asked for the choice and its evidence before naming terms",
+    "Added the terms beside students’ words",
+    "Told students what newer samples showed"
+   ],
+   "sounds": "I would use the median because the data is not symmetrical, so the mean is less than the median. The histogram peaks on the right, and the few short fish pull the mean down.",
+   "why": "IM’s presentations ask for evidence such as mean and median. Collect and Display puts students’ own evidence words beside those terms.",
+   "runIt": [
+    "As groups present, scribe their evidence words in two columns: what the histogram shows, and what it means for the fish.",
+    "Write “not symmetrical,” “median” and “mean” beside the first column. Keep students’ words up.",
+    "Ask which measure is typical and what in the histogram says so.",
+    "Tell students IM’s ending about newer samples. Leave the board up."
+   ]
+  }
+ ],
+ "lessonSynthesis": {
+  "ideas": [
+   "The mean and MAD give a fair share and a typical distance from it: for Mai, 9 problems and 7.4.",
+   "The median and IQR give the middle value and the spread of the middle half: for Mai, 7.5 and 14.",
+   "When data is not symmetrical, the median often describes a typical value better. The perch median is in the 20 to 25 bar.",
+   "Dot plots, box plots and histograms show the same data in different ways. Which helps depends on what we want to know."
+  ],
+  "pointTo": "Point to the 18.4 board: groups’ evidence words, with “not symmetrical,” “median” and “mean” beside them. Then ask IM’s questions about Noah’s mean and Lin’s median.",
+  "check": {
+   "question": "In IM’s summary, a second batch of 30 cookies has a mean of 21 grams and a median of 23. A few cookies are much lighter. Which describes a typical cookie, and why?",
+   "sounds": "I would use the median because the data is not symmetrical, so the mean is less than the median. The few light cookies pull the mean down."
+  }
+ },
+ "beforeClass": [
+  "Straightedges for drawing box plots and histograms (IM).",
+  "Preview IM’s background on the yellow perch, to read aloud at the 18.4 launch (IM).",
+  "Tools for a visual display, one set for every 3–4 students (IM).",
+  "For Discussion Supports: write IM’s two presentation frames on the board.",
+  "For the release: have the supports for your students’ levels ready to post or hand out.",
+  "For Collect and Display: board space for two columns, with no headings yet."
+ ],
+ "cuts": [
+  {
+   "activityId": "18.1",
+   "note": "Keep it to one question each and a quick trade. The synthesis can hear two questions."
+  },
+  {
+   "activityId": "18.3",
+   "note": "Cut 18.3 first if time is short: it carries the displays goal, not today’s crux. The cool-down’s first question still asks about displays."
+  },
+  {
+   "activityId": "18.2",
+   "note": "If short, give the mean, MAD, median and IQR and go straight to which pair is better. Never cut that last question."
+  },
+  {
+   "activityId": "18.4",
+   "note": "Never cut the perch histogram, the median or the mean-or-median choice. If short, groups present to one other group only (IM)."
+  }
+ ]
+}

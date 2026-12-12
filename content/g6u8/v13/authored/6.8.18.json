@@ -1,0 +1,140 @@
+{
+  "code": "6.8.18",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two. Frame 1 (“I would use the ___ because the data is ___, so the mean is ___ the median.”) is used for the cool-down, 18.2 and 18.4; frame 2 (“Based on the ___, I think ___ because ___.”, IM’s MLR8 frame made portable) for 18.3.",
+    "18.1 has no strong sentence, so it shows IM’s response (fallback), as the Unit 3 content review decided for warm-ups.",
+    "Checked by hand: Mai’s data mean 9 (90 ÷ 10), MAD 7.4 (74 ÷ 10), median 7.5, Q1 1, Q3 15, IQR 14; mean greater than median. Perch: 100 fish, 46 under 20 cm, 70 under 25 cm, median in the 20 to 25 group; mean about 19.6 cm with bar middles, less than the median. Cool-down: 25 values, median 2, Q1 1, Q3 3, IQR 2, mean 57 ÷ 25 = 2.28, more than the median.",
+    "IM’s 18.4 response histogram draws bars of 9 and 12 where the table gives 7 and 14; IM’s 18.3 histogram with bars 5 wide puts 25 in the 20–25 bar. Premo’s text uses the table and gives no heights for the bars 5 wide.",
+    "Pairs come from the plan’s misconceptions and back-pocket questions, in order (one to one in all four activities)."
+  ],
+  "clo": {
+    "content": "Students will choose the measure of center and variability that best describes a data set, using the shape of its distribution.",
+    "language": "Students will justify, out loud and in writing, why the mean or the median better describes a typical value, using the shape of the data."
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "1. I disagree: the dot plot shows every value, but the histogram groups them, so it only gives estimates. 2. I would use the median because the data is not symmetrical, so the mean is more than the median. A few larger values pull the mean up, so the median and IQR fit better.",
+    "mathChecked": true
+  },
+  "activities": {
+    "18.1": {
+      "stamp": "A statistical question expects variability in its answer. A box plot answers questions about a typical value, how two groups compare, and how spread out each group is.",
+      "reads": {
+        "r1": "Researchers measured the heads of 143 wild bears. Box plots show head length and head width for male and female bears.",
+        "r2": "Each box plot shows five numbers, in inches. Head length is on the top axis, head width on the bottom.",
+        "r3": "Write two statistical questions each, trade, check they are statistical, and answer them from the box plots."
+      },
+      "monitor": {
+        "directionsCfs": "Write questions whose answers vary from bear to bear and that the box plots can answer. Remember the units (IM).",
+        "grouping": "Pairs: one partner writes two head length questions, the other two head width questions. Two minutes quiet, two minutes to trade (IM).",
+        "strategies": "Who asks about a typical value, who compares male and female bears, and who asks about variability. Note one question that needs revising."
+      },
+      "synthesis": {
+        "prompts": [
+          "Share a question about head length. Is it a statistical question?",
+          "How would you find the answer from the box plots?",
+          "How could we rewrite this question so it is a statistical question?"
+        ],
+        "stamps": [
+          "A statistical question is answered with data in which we expect variability.",
+          "Box plots let us compare a typical value and the spread of two groups."
+        ]
+      },
+      "responses": [
+        "Ask: “Would the answer vary? Can the box plots answer it?” If they stall: “What could you ask about the male bears’ head lengths?” Let the student rewrite it.",
+        "Ask: “Which axis is that box plot above: length or width?” Then: “So what does its middle line tell you?” Let the student read it again."
+      ]
+    },
+    "18.2": {
+      "stamp": "The mean and MAD, and the median and IQR, give different pictures of the same data. When most days had little homework and a few had a lot, the median and IQR describe it better.",
+      "strongSentence": "I would use the median because the data is not symmetrical, so the mean is more than the median: 9 against 7.5. More days had little homework, and the IQR of 14 shows the wide spread.",
+      "mathChecked": true,
+      "reads": {
+        "r1": "Mai wrote down how many math homework problems she had each school day for two weeks.",
+        "r2": "Ten values, in problems per day: 2, 15, 20, 0, 5, 25, 1, 0, 10, 12. Two days had none.",
+        "r3": "Find the mean and MAD, then the median, quartiles and IQR, and choose which pair describes her homework better."
+      },
+      "monitor": {
+        "directionsCfs": "Find all four measures, then choose a pair: “I would use the ___ because the data is ___, so the mean is ___ the median.”",
+        "grouping": "Pairs: Notice and Wonder on the data, then 8–10 minutes on the task, alone or together. Think quietly about the last question first (IM).",
+        "strategies": "Who includes the two 0 days. Who divides the distances by 10 for the MAD. Find one student choosing mean and MAD and one choosing median and IQR, each with a reason (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "What do the mean of 9 and MAD of 7.4 tell us?",
+          "What do the median of 7.5 and IQR of 14 tell us?",
+          "Which pair summarizes Mai’s homework better? Why?",
+          "Is “a typical number of problems” easier to answer now?"
+        ],
+        "stamps": [
+          "Measures of center and spread do not always paint a full picture of a data set; interpret them with care (IM).",
+          "Here most days had little homework, so the median, 7.5, sits below the mean, 9."
+        ]
+      },
+      "responses": [
+        "Ask: “Which days were close to 9? What does the MAD tell you?” If they stall: “How many of Mai’s days were within 2 problems of 9?” Let the student say what the MAD shows.",
+        "Ask: “74 is the total distance. What is the average distance?” Then: “How many days share that 74?” Let the student finish the MAD."
+      ]
+    },
+    "18.3": {
+      "stamp": "A dot plot, a box plot and histograms show the same data in different ways. Each gives a different insight; the box plot and wider bars summarize it most easily.",
+      "strongSentence": "Based on the box plot, I think Jada should use it because it shows that for about three-quarters of the days, she had 15 or fewer problems.",
+      "mathChecked": true,
+      "reads": {
+        "r1": "Jada wants to know which display best summarizes her homework data: a dot plot, a box plot or a histogram.",
+        "r2": "The same ten values, in problems per day. Mean 9, MAD 7.4, and the five numbers 0, 1, 7.5, 15, 25.",
+        "r3": "Draw the dot plot, the box plot and three histograms with bars 10, 5 and 2 wide, then choose one."
+      },
+      "monitor": {
+        "directionsCfs": "Draw each display, then choose one: “Based on the ___, I think ___ because ___.”",
+        "grouping": "Groups of 3–4 with straightedges: 4–5 quiet minutes on the dot plot and box plot, then one histogram each (IM).",
+        "strategies": "Find clear displays, students who see each display gives a different insight, and students arguing for different displays (IM). Check the MAD line runs both ways from 9."
+      },
+      "synthesis": {
+        "prompts": [
+          "What information can we get from this display?",
+          "Does it give us a meaningful snapshot of the distribution?",
+          "What characteristics of a different data set would make this representation more useful?",
+          "Which display should Jada choose? Why?"
+        ],
+        "stamps": [
+          "None of the displays is ill-suited, but the box plot and the histogram with bars 10 wide summarize the distribution most easily (IM).",
+          "Each display gives a different insight into the same data."
+        ]
+      },
+      "responses": [
+        "Ask: “The task says left and right. Where does the left side end?” If they stall: “Is a day with 2 problems near the mean, or far from it?” Let the student draw the left side.",
+        "Ask: “How is that histogram different from the dot plot?” Then: “What does a wider bar let you see?” Let the student weigh detail against summary."
+      ]
+    },
+    "18.4": {
+      "stamp": "The perch lengths are not symmetrical: most fish are long, and a few short fish pull the mean below the median. So the median describes a typical fish better.",
+      "strongSentence": "I would use the median because the data is not symmetrical, so the mean is less than the median. The histogram peaks on the right, and the few short fish pull the mean down.",
+      "mathChecked": true,
+      "monitor": {
+        "directionsCfs": "Choose mean or median and give the reason from the shape: “I would use the ___ because the data is ___, so the mean is ___ the median.”",
+        "grouping": "Groups of 3–4: Three Reads, then 7–8 quiet minutes on the first three questions, then 10–12 minutes to discuss, finish and prepare to present (IM).",
+        "strategies": "Check each perch histogram’s bar heights, then where groups put the median: the middle fish, or the middle of the axis. Listen for “not symmetrical” and the mean’s pull. Scribe evidence words."
+      },
+      "synthesis": {
+        "prompts": [
+          "Mean or median for a typical perch length? What in the histogram tells you?",
+          "Where did you put the median, and how did you find it?",
+          "Would you call a typical fish young, adult or old? Why?",
+          "Should researchers be worried? What is your evidence?"
+        ],
+        "stamps": [
+          "When a distribution is not symmetrical, the median is often a better measure of center than the mean.",
+          "Several years later, newer samples showed more of the fish were smaller or younger (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “What does the 14 in the third row count?” If they stall: “How many fish are between 10 and 15 centimeters long?” Let the student find the total.",
+        "Ask: “Which fish is the middle one? Count fish from the shortest.” If they stall: “How many fish are shorter than 20 centimeters?” Let the student find the median’s bar.",
+        "Ask: “Which fish pull the mean away from the middle fish?” Then: “Are there more short fish or long ones?” Let the student revise the prediction.",
+        "Ask: “Based on the histogram, what tells you to use the median?” If they stall: “Is the histogram symmetrical?” Let the student say the reason with their level’s supports."
+      ]
+    }
+  }
+}

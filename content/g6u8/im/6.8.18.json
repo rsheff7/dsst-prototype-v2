@@ -1,0 +1,420 @@
+{
+ "code": "6.8.18",
+ "title": "Using Data to Solve Problems",
+ "section": "Let's Put it to Work",
+ "goals": [
+  {
+   "text": "Recognize that different graphical displays offer different insights into a distribution. Choose an appropriate graphical display to represent a data set, and justify the choice (orally and in writing).",
+   "modes": [
+    "orally",
+    "in writing"
+   ]
+  },
+  {
+   "text": "Recognize that different measures of center and variability offer different insights into a data set. Choose an appropriate measure of center and variability to describe a data set, and justify the choice (orally and in writing).",
+   "modes": [
+    "orally",
+    "in writing"
+   ]
+  }
+ ],
+ "targets": [
+  "I can decide whether mean and MAD or median and IQR would be more appropriate for describing the center and spread of a data set.",
+  "I can draw an appropriate graphical representation for a set of data.",
+  "I can explain what the mean and MAD or the median and IQR tell us in the context of a situation and use them to answer questions."
+ ],
+ "narrative": [
+  "This lesson is a good opportunity for students to use the information they have learned in the unit and apply it to different situations, but may be shortened to fit time constraints.",
+  "In this lesson, students compare the center and spread of different distributions. They determine what these different measures (mean and MAD or median and IQR) represent in context. They select an appropriate representation for the distribution based on the structure of the data, an appropriate set of measures of center and spread, and interpret their meaning in the context (MP4).",
+  "For students who are curious why we are asking them to compute measures of center and variation by hand when computers would be more efficient and accurate, tell them that understanding the meaning of the values and knowing what questions to ask are skills computers have not yet mastered. By practicing with calculations on small data sets, students are becoming familiar with these measures as well as questioning skills so they can correctly interpret results from computers in the future. If students do not raise the question themselves, this point may be left until the topics are revisited in later grades."
+ ],
+ "materials": [
+  "Straightedges",
+  "Tools for creating a visual display"
+ ],
+ "preparation": [
+  "Provide access to straightedges for students to use when drawing box plots. Preview the background information about the yellow perch fish for the main activity. Prepare tools for creating a visual display, one set for every 3–4 students."
+ ],
+ "standards": {
+  "buildingOn": [],
+  "addressing": [
+   "6.SP.A.2",
+   "6.SP.B",
+   "6.SP.B.5.c",
+   "6.SP.B.5.d"
+  ],
+  "buildingTowards": []
+ },
+ "activities": [
+  {
+   "id": "18.1",
+   "slot": "warm-up",
+   "title": "Wild Bears",
+   "minutes": 5,
+   "purpose": null,
+   "purposeEvidence": null,
+   "routines": [
+    "Think Pair Share"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.SP.A.2"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "This warm-up allows students to review two important ideas of this unit: interpreting data in a box plot and writing statistical questions based on a data set. Students write statistical questions based on given box plots, then trade questions to answer questions written by another student."
+   ],
+   "launch": [
+    "Arrange students in groups of 2. Tell students that, for the first question, one partner should write two questions about the head lengths and the other partner should write two questions about the head widths. For the second question, they should exchange and review each other's questions. If their partner's question does not seem to be a statistical question, suggest a revision so that it becomes a statistical question, and then answer the question. Remind students to consider units of measurement.",
+    "Give students 2 minutes of quiet work time for the first question and 2 minutes for collaboration afterwards."
+   ],
+   "task": [
+    "In one study on wild bears, researchers measured the head lengths and head widths, in inches, of 143 wild bears. The ages of the bears ranged from newborns (0 years) to 15 years. The box plots summarize the data from the study.",
+    "[image: Two sets of two box plots from 2 to 10 by 2's. Top set labeled head length in inches. Bottom set labeled head width in inches.] [image: Expand image]",
+    "Description: <p>Two sets of two box plots from 2 to 10 by 2's. Top set labeled head length in inches. Bottom set labeled head width in inches. Top set, top box plot labeled male bears. Whisker from 9 to 12 point 5. Box from 12 point 5 to 15 point 5 with vertical line at 13 point 5. Whisker from 15 point 5 to 18 point 5. Bottom box plot labeled female bears. Whisker from 10 to 12. Box from 12 to 13 point 5 with vertical line at 12 point 5. Whisker from 13 point 5 to 15 point 5. Bottom set, top box plot labeled male bears. Whisker from 4 to 5 point 5. Box from 5 point 5 to 8 with vertical line 6 point 5. Whisker from 8 to 10. Bottom box plot whisker from 4 point 5 to 5. Box from 5 to 6 point 5 with vertical line at 6. Whisker from 6 point 5 to 7 point 5.</p>",
+    "Write four statistical questions that could be answered using the box plots: two questions about the head length and two questions about the head width.",
+    "Trade questions with your partner.",
+    "Decide if each question is a statistical question.",
+    "Use the box plots to answer each question."
+   ],
+   "response": [
+    "1. Answers vary. Sample statistical questions:",
+    "What is a typical head length, in inches, for male bears in the data set?",
+    "Do female bears generally have longer heads than male bears?",
+    "Which data set shows more variability in head widths: male bears or female bears?",
+    "What is the widest head width, in inches, for male bears?",
+    "How do the ranges of head widths compare? Which group—male bears or female bears—has a larger range, and by how much?",
+    "2. Answers vary. Sample responses to the questions above:",
+    "A typical head length for male bears is about 13.5 inches.",
+    "No, female bears generally have shorter heads than male bears.",
+    "The data for male bears show more variability in head width.",
+    "The widest head width for male bears is 10 inches.",
+    "Male bears have a larger range of head widths; it is nearly twice as large as female bears' range of head widths. The range for male bears is about 6 inches, and the range for female bears is a little over 3 inches."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Ask several students to share their questions about the head width and head length. Record and display their responses for all to see. After each student shares, ask the class if they agree or disagree it is a statistical question. If they agree, ask how they would find the answer, or for the answer itself. If they disagree, ask how they could rewrite the question so it is a statistical question."
+   ],
+   "extension": null,
+   "ell": [],
+   "access": []
+  },
+  {
+   "id": "18.2",
+   "slot": "optional",
+   "title": "Math Homework (Part 1)",
+   "minutes": 15,
+   "purpose": "application",
+   "purposeEvidence": "They interpret mean, MAD, median, and IQR in the context of a situation.",
+   "routines": [
+    "Notice and Wonder"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.SP.B.5.c",
+     "6.SP.B.5.d"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this activity, students compare and contrast different measures of center and variability for data sets that have gaps and are not symmetrical. They interpret mean, MAD, median, and IQR in the context of a situation. Unlike many of the data sets students have seen so far, this one shows values that could roughly divide into three parts: the days when there is little or no homework, the days when there is a moderate number of homework problems, and the days when the assignment is relatively large. Because of this distribution, finding a typical number of homework problems (or whether it would be helpful to identify a typical number) is not obvious, prompting students to interpret measures of center and spread more carefully (MP2).",
+    "As students work and discuss, identify at least one student or group that decides that the mean and MAD are appropriate measures of center and spread and can explain their reasoning, and another that decides to go with the median and IQR and could support their choice. Invite them to share during whole-class discussion."
+   ],
+   "launch": [
+    "Keep students in groups of 2. Give students a moment of quiet time to look at the data on homework problems and identify at least one thing they notice and one thing they wonder. Give them another brief moment to share their observation and question with their partner. Then, ask a few students to share their responses with the class.",
+    "Students are likely to notice that the data values are quite different, that there are some days with no homework and others with quite a few problems, that there is not an obvious cluster, or that the number of problems could be roughly grouped into three kinds (a little, moderate, and a lot). They are likely to wonder why the numbers are so spread out and varied.",
+    "Briefly discuss the following questions to encourage students to think about the data contextually:",
+    "“Why might the homework assignment data show this distribution? What are some possible explanations?” (When only one problem was assigned, the problem might be particularly challenging or might require considerable work or collaboration. Another possibility: there might be an upcoming exam, so the homework load was reduced. When many problems were assigned, the problems might be quick exercises with short answers, or the assignment might be review materials for an entire chapter.)",
+    "“How might we describe ‘a typical number of homework problems’ in this case?”",
+    "“Which do you predict would be higher: the mean or the median number of problems? Why?”",
+    "Next, give students 8–10 minutes to complete the task, either independently or collaboratively. Ask students to think quietly about the last question before discussing their response with their partner.",
+    "If students are using the digital activities, they will need to enter the data points in the column “A” for the applet to “list”, “sort”, etc. The applet allows for students to populate their own mean, Q1 and Q3 values."
+   ],
+   "task": [
+    "Over a two-week period, Mai recorded the number of math homework problems she had each school day.",
+    "2",
+    "15",
+    "20",
+    "0",
+    "5",
+    "25",
+    "1",
+    "0",
+    "10",
+    "12",
+    "Calculate the following. Show your reasoning.",
+    "The mean number of math homework problems",
+    "The mean absolute deviation (MAD)",
+    "Interpret the mean and MAD. What do they tell you about the number of homework problems Mai had over these two weeks?",
+    "Find or calculate the following values and show your reasoning.",
+    "The median, quartiles, maximum, and minimum of Mai’s data",
+    "The interquartile range (IQR)",
+    "Which pair of measures of center and variability—mean and MAD, or median and IQR—do you think summarizes the distribution of Mai’s math homework assignments better? Explain your reasoning."
+   ],
+   "response": [
+    "1. a. The mean is 9 homework problems per day. \\(\\frac{2+15+20+0+5+25+1+0+10+12}{10} = \\frac{90}{10} = 9\\).",
+    "b. The MAD is 7.4 homework problems per day. This is computed using the absolute deviations from the mean: 7, 6, 11, 9, 4, 16, 8, 9, 1, 3. The average of these deviations is \\(\\frac{7+6+11+9+4+16+8+9+1+3}{10} = \\frac{74}{10}\\).",
+    "2. The mean tells us that a typical number of homework problems given in a day is 9. Since the MAD is 7.4, which is almost as large as the mean, the data is widely spread out. There is a lot of variation in the number of homework problems given each day.",
+    "3. a. The data listed in order is: 0, 0, 1, 2, 5, 10, 12, 15, 20, 25. This means that Q1 is 1, Q2, or the median, is 7.5 (the average of the 5th and 6th data points), and Q3 is 15. The minimum is 0, and the maximum is 25.",
+    "b. The IQR is 14, which is the difference between Q3 and Q1.",
+    "4. Answers vary. Sample response: Both the MAD and IQR show the large variability in the data, and the mean and median are pretty close in value. I think the median and IQR better summarize the center and spread of the data. There are more days where not much homework was given, and the median is lower than the mean."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Briefly discuss students’ interpretations of the measures they just calculated:",
+    "“What do the mean of 9 and MAD of 7.4 tell us? How can we interpret them in this context?”",
+    "“What do the median of 7.5 and IQR of 14 tell us?”",
+    "Then, select two or more previously identified students to share their responses about which measures of center and spread are appropriate for summarizing the data set. After each person shares, briefly poll the class to see if others reasoned about the measures the same way. Sum up by asking:",
+    "“Now that you have two pairs of measures of center and spread, how would you respond if someone asked you, ‘What is a typical number of homework problems for Mai’s class?’ Is the question easier to answer now?”",
+    "Students should walk away with increased awareness that, in some cases, measures of center and spread do not always paint a full picture of what the actual data set entails, and that the measures should be interpreted with care."
+   ],
+   "extension": null,
+   "ell": [],
+   "access": []
+  },
+  {
+   "id": "18.3",
+   "slot": "optional",
+   "title": "Math Homework (Part 2)",
+   "minutes": 15,
+   "purpose": "mastery",
+   "purposeEvidence": "Here, they show the same data set using three different kinds of graphical representations—a dot plot, a box plot, and histograms using different bin sizes—and decide which are more useful or more appropriate for communicating the distribution.",
+   "routines": [
+    "MLR2: Collect and Display"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.SP.B"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In the previous activity, students considered appropriate measures of center and spread for describing distributions. Here, they show the same data set using three different kinds of graphical representations—a dot plot, a box plot, and histograms using different bin sizes—and decide which are more useful or more appropriate for communicating the distribution.",
+    "As students work and discuss, identify those who draw clear graphical displays, those who noticed that the different displays offer different insights about the data distribution, and those who advocate for using different representations to display Jada's data. Ask them to share with the class later."
+   ],
+   "launch": [
+    "Arrange students in groups of 3–4. Provide access to straightedges.",
+    "Explain to students that they will now represent Jada's homework data graphically and think about which representation(s) might appropriately communicate the distribution of her data. Give students 4–5 quiet minutes to draw a dot plot and a box plot (the first two questions), and then another 4–5 minutes to collaborate on drawing histograms with different bin sizes. Ask each student in a group to be in charge of one histogram with a particular bin size. After all representations are drawn, students should analyze them and discuss the last question in their group.",
+    "Classes using the digital version have an applet to create the statistical graphs. Data must be entered as a list, in curved brackets, separated by commas. Choices for histogram settings appear when that graph is selected."
+   ],
+   "task": [
+    "Jada wanted to know whether a dot plot, a histogram, or a box plot would best summarize the center, variability, and other aspects of her homework data.",
+    "2",
+    "15",
+    "20",
+    "0",
+    "5",
+    "25",
+    "1",
+    "0",
+    "10",
+    "12",
+    "Use the axis to make a dot plot to represent the data. Mark the position of the mean, which you calculated earlier, on the dot plot using a triangle (\\(\\Delta\\)). From the triangle, draw a horizontal line segment to the left and right sides to represent the MAD.",
+    "Draw a box plot that represents Jada’s homework data.",
+    "Work with your group to draw three histograms to represent Jada’s homework data. The width of the bars in each histogram should represent a different number of homework problems, which are specified as follows.",
+    "The width of one bar represents 10 problems. [image#2: Grid. Horizontal axis, number of math problems. 0 to 30 by tens. Vertical axis, 0 to 5 by ones.] [image: Expand image]",
+    "[image#2: Grid. Horizontal axis, number of math problems. 0 to 30 by tens. Vertical axis, 0 to 5 by ones.]",
+    "The width of one bar represents 5 problems. [image#2: Grid. Horizontal axis, number of math problems. 0 to 30 by fives. Vertical axis, 0 to 5 by ones.] [image: Expand image]",
+    "[image#2: Grid. Horizontal axis, number of math problems. 0 to 30 by fives. Vertical axis, 0 to 5 by ones.]",
+    "The width of one bar represents 2 problems. [image#2: Grid. Horizontal axis, number of math problems. 0 to 30 by twos. Vertical axis, 0 to 5 by ones.] [image: Expand image]",
+    "[image#2: Grid. Horizontal axis, number of math problems. 0 to 30 by twos. Vertical axis, 0 to 5 by ones.]",
+    "Which of the five representations should Jada use to summarize her data? Should she use a dot plot, box plot, or one of the histograms? Explain your reasoning."
+   ],
+   "response": [
+    "1. [diagram: a dot plot of “number of math problems,” 0 to 26, labeled every 2. Dots: 2 at 0, 1 each at 1, 2, 5, 10, 12, 15, 20 and 25. A red triangle sits at 9. No MAD segment is drawn.]",
+    "2. [diagram: a box plot on a grid of “number of math problems,” 0 to 26, labeled every 2. Whisker from 0 to 1; box from 1 to 15 with a line at 7.5; whisker from 15 to 25.]",
+    "3. [diagram: a histogram of “number of math problems,” 0 to 30, bars 10 wide. Heights: 5 for 0–10, 3 for 10–20, 2 for 20–30.]",
+    "[diagram: a histogram of “number of math problems,” 0 to 30, bars 5 wide. Heights: 4 for 0–5, 1 for 5–10, 2 for 10–15, 1 for 15–20, 2 for 20–25, none for 25–30.]",
+    "[diagram: a histogram of “number of math problems,” 0 to 30, bars 2 wide. Heights: 3 for 0–2, 1 for 2–4, 1 for 4–6, 1 each for 10–12, 12–14 and 14–16, 1 for 20–22, 1 for 24–26; the rest empty.]",
+    "4. Answers vary. Sample responses:",
+    "Jada should use the dot plot. Because it shows all the data points, we could use it to find the mean and MAD, or the median and IQR, to summarize the data.",
+    "Jada should use the box plot. It shows that for about three-quarters of the days Jada's class had 15 or fewer problems, so we know that days with more than 15 problems are not typical.",
+    "Jada should use the histogram with a bin size of 10 or 5. All the histograms more or less communicate the distribution, but the last one (where one bar represents 2 problems) is not much different from the dot plot. The first histogram (where one bar represents 10 problems) is helpful because tells us that on most days Jada's class had fewer than 20 problems. The second histogram (where one bar represents 5 problems) gives us more detail but is at the same time harder to summarize or describe. We can see that one half of the days the class had fewer than 10 problems, and the other half they had 10 or more problems. (A sample counter-argument: With only 10 values in the data set, the individual values should be used to gain accuracy rather than combining them into groups and losing that information.)"
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Invite previously identified students to share their dot plot, box plot, and histograms. Display their drawings for all to see. Then, select several students or groups to share their response to the last question (which representation should Jada choose?) and their explanation. If not already mentioned by students, discuss the different insights that each display offers, or different challenges it poses. (Some possible observations are listed under Student Response section.) For instance, consider asking the following questions about each data display:",
+    "“What information can we get from this display?”",
+    "“Does it give us a meaningful snapshot of the distribution?”",
+    "“What characteristics of a different data set would make this representation more useful?”",
+    "Help students see that, in this case, none of the representations here are ill-suited to represent the data set, but a couple of them (e.g. the box plot, or the first histogram with a bin size of 10) allow us to describe the distribution the data set more easily because of how they summarize the data values in some ways."
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR2: Collect and Display",
+     "phase": "synthesis",
+     "domains": [
+      "listening",
+      "representing"
+     ],
+     "principles": [
+      "support-sense-making",
+      "maximize-meta-awareness"
+     ],
+     "text": "Representing, Listening: MLR2 Collect and Display. As students discuss which representation Jada should choose, collect students’ responses in a graphic organizer, such as a Venn diagram, and display for all to see. Throughout the remainder of the lesson, continue to update collected student language and remind students to borrow language from the display as needed. Chart language related to dot plot, box plot, and histogram representations. This will help students to use mathematical language during paired and group discussions.",
+     "principleLine": "Design Principle(s): Support sense-making; Maximize meta-awareness"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Internalize Comprehension",
+     "text": "Representation: Internalize Comprehension. Use color coding and annotations to highlight differences between how dot plots, box plots, and histograms represent the data.",
+     "supports": [
+      "Visual-spatial processing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "18.4",
+   "slot": "optional",
+   "title": "Will the Yellow Perch Survive?",
+   "minutes": 30,
+   "purpose": "application",
+   "purposeEvidence": "In this culminating activity, students use what they have learned in the unit to answer statistical questions about a species of fish in the Great Lakes region.",
+   "routines": [
+    "Group Presentations",
+    "MLR8: Discussion Supports"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.SP.B"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this culminating activity, students use what they have learned in the unit to answer statistical questions about a species of fish in the Great Lakes region. They use a histogram to represent the given data distribution, decide on appropriate measures of center and variability, and use their analyses to draw conclusions about a certain fish population."
+   ],
+   "launch": [
+    "Tell students that they will now look at an example in which data analysis could be used to help conservation efforts. Provide students with the following background information.",
+    "The yellow perch is a freshwater fish that is a popular food for people in the Great Lakes region (Minnesota, Wisconsin, Michigan, Illinois, Indiana, Ohio, Pennsylvania, and New York). In past research, samples of yellow perch taken from the Great Lakes seemed to be mostly male and mostly old. People worried that yellow perch might not survive and efforts were made to limit commercial and individual fishing in order to try to increase in the number of younger fish. An important part of these efforts is to periodically check the typical age of the fish in the Great Lakes.",
+    "The Wisconsin Department of Natural Resources and the Great Lakes Water Institute collected data from samples of yellow perch in Lake Michigan. Students at Rufus King High School in Milwaukee, Wisconsin participated in the research. They evaluated the data and presented their findings in a student-conducted press conference. Explain to students that, in this task, they will investigate some of the same questions that these students addressed in their research.",
+    "Arrange students in groups of 3–4. Provide access to straightedges. Give students 7–8 minutes of quiet work time for the first three questions, and then 10–12 minutes to discuss their responses, complete the remainder of the task, and prepare a brief presentation on their response to the last set of questions.",
+    "Give each group access to tools for creating a visual display. Ask them to support their conclusions with specific pieces of evidence, such as their histogram, their analysis of the distribution, measures of center and spread, etc."
+   ],
+   "task": [
+    "Scientists studying the yellow perch, a species of fish, believe that the length of a fish is related to its age. This means that the longer the fish, the older it is. Adult yellow perch vary in size, but they are usually between 10 and 25 centimeters.",
+    "Scientists at the Great Lakes Water Institute caught, measured, and released yellow perch at several locations in Lake Michigan. The following summary is based on a sample of yellow perch from one of these locations.",
+    "| length of fish in centimeters | number of fish",
+    "| 0 to less than 5 | 5",
+    "| 5 to less than 10 | 7",
+    "| 10 to less than 15 | 14",
+    "| 15 to less than 20 | 20",
+    "| 20 to less than 25 | 24",
+    "| 25 to less than 30 | 30",
+    "Use the data to make a histogram that shows the lengths of the captured yellow perch. Each bar should contain the lengths shown in each row in the table.",
+    "[image: A blank grid. Labeled fish length in centimeters.Horizontal axis 0 to 30 by 5's. Vertical axis 0 to 40 by 5's.] [image: Expand image]",
+    "How many fish were measured? How do you know?",
+    "Use the histogram to answer the following questions.",
+    "How would you describe the shape of the distribution?",
+    "Estimate the median length for this sample. Describe how you made this estimate.",
+    "Predict whether the mean length of this sample is greater than, less than, or nearly equal to the median length for this sample of fish? Explain your prediction.",
+    "Would you use the mean or the median to describe a typical length of the fish being studied? Explain your reasoning.",
+    "Based on your work so far:",
+    "Would you describe a typical age for the yellow perch in this sample as: “young,” “adult,” or “old”? Explain your reasoning.",
+    "Some researchers are concerned about the survival of the yellow perch. Do you think the lengths (or the ages) of the fish in this sample are something to worry about? Explain your reasoning."
+   ],
+   "response": [
+    "1. [diagram: a histogram of “fish length in centimeters,” 0 to 30, bars 5 wide, vertical axis 0 to 30 labeled every 5. Heights as printed: 5 for 0–5, 9 for 5–10, 12 for 10–15, 20 for 15–20, 24 for 20–25, 30 for 25–30.]",
+    "2. 100 fish were measured. The numbers of fish in all length groups add up to 100.",
+    "3. Answers vary. Sample responses:",
+    "a. The data is not symmetrical and has a peak in the range 25–30 cm.",
+    "b. I estimate the median to be 22–23 cm. I look in the table for where the 50th and 51st value would be and see that it is in the “20 to less than 25 cm” group.",
+    "c. I predict the mean to be less than the median. Because the data has a peak on the right, the average should be closer to the right as well, but the values that are to the left of the median (or less than the median) would pull the average down.",
+    "d. I would use the median, because it would better describe where the center of the data is (the data is not symmetric).",
+    "4. a. I would describe a typical fish as “old” because its length is on the higher end of the range of adult sizes.",
+    "b. The lengths seem to be something to worry about. If the yellow perch in the Great Lakes tend to be old, and there are not many young fish around, the species might not survive."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "To allow all groups a chance to present, consider putting 2–3 groups together and asking them to present their work to each other. Groups that are not the first to present should focus on sharing new insights that have not been mentioned by the preceding groups. Invite students who are not presenting to attend carefully to the reasoning of the presenting group and to ask clarifying questions.",
+    "If time permits, highlight some conclusions that students drew about whether the fish in the sample were young, adult age, or old, and whether researchers should be worried.",
+    "Tell students that several years after the students at Rufus King High School participated in the research, newer samples of yellow perch showed more favorable length-age distributions: more of the the fish were smaller or younger."
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR8: Discussion Supports",
+     "phase": "synthesis",
+     "domains": [
+      "speaking"
+     ],
+     "principles": [
+      "support-sense-making",
+      "maximize-meta-awareness"
+     ],
+     "text": "Speaking: MLR8 Discussion Supports. During the group presentations, provide students with sentence frames such as: “Based on the histogram, I think _____ because . . .” or “I think _____ is/is not something to worry about because . . .”. This will help students articulate their ideas, and use mathematical language such as mean, median, mean absolute deviation, and interquartile range as supporting evidence during their presentation.",
+     "principleLine": "Design Principle(s): Support sense-making; Maximize meta-awareness"
+    }
+   ],
+   "access": []
+  }
+ ],
+ "lessonSynthesis": [
+  "In this lesson we practice finding measures of center and variability (mean, MAD, median, and IQR) and making sense of them in the context of the given situation. We notice that they give us different insights into the distribution of a data set.",
+  "“What do the mean and MAD tell us?” (The mean tells us the fair share or balance point of the distribution and the MAD tells us the average distance a value is from the mean.)",
+  "“How do we interpret this statement: ‘Noah's mean number of homework problems per day is 10 and the MAD is 6.’?” (If we were to distribute Noah’s assignments so that the number of problems he has each day is the same, he would have 10 per day. The MAD of 6 tells us that there is some variability in the number of problems assigned, so not all days have exactly 10 problems assigned. The average distance between the number of problems assigned and the mean of 10 is 6.)",
+  "“What do the median and IQR tell us?” (The median tells us the value for which half the data set is equal to or greater and half the data set is equal to or less and the IQR tells us the range for the middle half of the data set.)",
+  "“How do we interpret this statement: ‘Lin's median number of homework problems per day is 10 and the IQR is 6.’?” (One half of Lin’s assignments involve 10 or fewer problems, and the other half involve 10 or more problems. The IQR tells us that half of Lin's assignments are between 7 and 13 problems.)",
+  "We also looked at different ways to graphically represent a numerical distribution.",
+  "“What are the ways we can represent a data set?” (Dot plot, histogram, box plot.)",
+  "“Which representations are helpful for summarizing a distribution?” (It varies depending on the distribution we're studying and what information we want to know.)"
+ ],
+ "coolDown": {
+  "id": "18.5",
+  "title": "Time Spent on Chores",
+  "minutes": 5,
+  "task": [
+   "Lin surveyed her classmates on the number of hours they spend doing chores each week. She represented her data with a dot plot and a histogram.",
+   "[diagram: a dot plot of “hours spent on chores per week,” 0 to 6 by ones. Dots: 1 at 0, 9 at 1, 6 at 2, 4 at 3, 2 at 4, 2 at 5, 1 at 6.]",
+   "[diagram: a histogram of “hours spent on chores per week,” 0 to 8, bars 2 wide, vertical axis 0 to 10 labeled every 2. Heights: 10 for 0–2, 10 for 2–4, 4 for 4–6, 1 for 6–8.]",
+   "1. Lin thinks that she could find the median, the minimum, and the maximum of the data set using both the dot plot and the histogram. Do you agree? Explain your reasoning.",
+   "2. Should Lin use the mean and MAD or the median and IQR to summarize her data? Explain your reasoning."
+  ],
+  "response": [
+   "Answers vary. Samples responses.",
+   "1. Disagree. The dot plot makes it possible to find the median, the minimum, and the maximum fairly easily since it shows each data value individually. The histogram makes it possible to estimate these values, but it is impossible to tell the exact values because the data points are grouped together.",
+   "2. Lin should use the median and IQR as the data is not approximately symmetrical and has values far from the center. There are a few larger values are not similar to most of the other values."
+  ]
+ },
+ "summary": [
+  "The dot plot shows the distribution of 30 cookie weights in grams.",
+  "Description: <p>A box plot and a histogram for \"cookie weights in grams\". The numbers 8 through 34, in increments of two, are indicated. The box plot is above the dot plot. The five-number summary for the box plot is as follows: Minimum value, 9. Maximum value, 34. Q1, 16. Q2, 20.5. Q3, 26. For the dot plot a triangle is indicated at 21 grams. A horizontal line is drawn below the triangle and begins at 15.4 and ends at 26.6. The data for the dot plot are as follows: 9 grams, 1 dot. 10 grams, 1 dot. 11 grams, 2 dots. 12 grams, 1 dot. 14 grams, 1 dot. 16 grams, 2 dots. 17 grams, 1 dot. 18 grams, 2 dots. 19 grams, 1 dot. 20 grams, 3 dots. 21 grams, 1 dot. 22 grams, 3 dots. 23 grams, 1 dot. 24 grams, 2 dots. 26 grams, 2 dots. 28 grams, 1 dot. 30 grams, 1 dot. 32 grams, 2 dots. 33 grams, 1 dot. 34 grams, 1 dot.</p>",
+  "The mean cookie weight, marked by the triangle, is 21 grams. This tells us that if the weights of all of the cookies were redistributed so they all had the same weight, each cookie would weigh 21 grams. The MAD is 5.6 grams, which suggests that a cookie typically weighs between 15.4 grams and 26.6 grams.",
+  "The box plot for the same data set is shown above the dot plot. The median shows that half of the weights are greater than or equal to 20.5 grams, and half are less than or equal to 20.5 grams. The box shows that the IQR is 10 and that the middle half of the cookies weigh between 16 and 26 grams.",
+  "In this case, the median weight is very close to the mean weight, and the IQR is about twice the MAD. This tells us that the two pairs of measures of center and spread are very similar.",
+  "Now let’s look at another example of 30 different cookies.",
+  "Description: <p>A box plot and a dot plot for \"cookie weights in grams\". The numbers 8 through 34, in increments of two, are indicated. For the box plot: The minimum value is 9 and the maximum value is 26. Q1 has a value of 20, Q2 has a value of 23, and Q3 has a vlaue of 24. For the dot plot: A triangle is indicated at 21 grams. A line indicates the distance from 17.6 to 24.4 grams. The data is as follows: 9 grams, 1 dot. 10 grams, 1 dot. 13 grams, 1 dot. 14 grams, 1 dot. 16 grams, 1 dot. 17 grams, 1 dot. 19 grams, 1 dot. 20 grams, 2 dots. 21 grams, 2 dots. 22 grams, 3 dots. 23 grams, 6 dots. 24 grams, 5 dots. 25 grams, 4 dots. 26 grams, 1 dot.</p>",
+  "Here the mean is 21 grams, and the MAD is 3.4 grams. This suggests that a cookie typically weighs between 17.6 and 24.4 grams. The median cookie weight is 23 grams, and the box plot shows that the middle half of the data are between 20 and 24 grams. These two pairs of measures paint very different pictures of the variability of the cookie weights.",
+  "The median (23 grams) is closer to the middle of the big cluster of values. If we were to ignore the smaller cookies, the median and IQR would give a more accurate picture of how much a cookie typically weighs.",
+  "When a distribution is not symmetrical, the median and IQR are often better measures of center and spread than the mean and MAD. However the decision on which pair of measures to use depends on what we want to know about the group we are investigating."
+ ],
+ "vocabulary": {
+  "receptive": [],
+  "productive": [
+   "dot plot",
+   "histogram",
+   "box plot"
+  ]
+ },
+ "languageUses": [
+  "justify",
+  "interpret"
+ ],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/1/8/18/index.html",
+  "https://im.kendallhunt.com/MS/teachers/1/8/18/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 6 Unit 8 (CC BY), transcribed from page images"
+ ]
+}

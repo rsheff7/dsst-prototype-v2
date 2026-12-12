@@ -1,0 +1,252 @@
+{
+  "code": "6.8.16",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Compare and contrast (orally) a dot plot and a box plot that represent the same data set.",
+    "Create a box plot to represent a data set.",
+    "Describe (orally) the parts of a box plot that correspond with each number in the five-number summary, the range, and the IQR of a data set."
+  ],
+  "clo": {
+    "content": "Students will draw a box plot from a five-number summary and say what each part shows.",
+    "language": "Students will describe, out loud, the parts of a box plot: the quartiles, the IQR, the median line and the whiskers."
+  },
+  "frames": [
+    "The box goes from the first quartile, ___, to the third quartile, ___, so the IQR is ___.",
+    "The median is ___, the line inside the box. Each whisker holds ___ of the data."
+  ],
+  "lessonSynthesis": [
+    "In the lesson we see another way to graphically represent a numerical data set. Review with students:",
+    "“How is a box plot made?” (The box is a rectangle with the left side at Q1 and the right side at Q3. The line inside the box is the median. The “whiskers” on the sides extend to the minimum and maximum values of the data set.)",
+    "“What does a box plot tell you about the shape, center, and spread of a distribution?” (The median is the line in the middle, which tells you about the center. The IQR is the width of the box in the middle, which tells you about the spread. You can also tell if the distribution is roughly symmetrical.)",
+    "“Why is it useful to use a dot plot and a box plot together?” (The dot plot shows the actual data values while the box plot tells the story of the data in fourths.)",
+    "“How can the box plot be helpful in comparing two data sets?” (You could compare the minimum and maximum values, where the median falls, and how the data is distributed among the four quarters.)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. a. Disagree",
+        "b. Agree",
+        "c. Agree.",
+        "d. Disagree",
+        "2. Box plot A goes with data set 2. Box plot B goes with data set 1. Sample reasonings:",
+        "The maximum values tell which box plot goes with which dot plot.",
+        "The middle half of the points in data set 1 are more spread out compared to those in data set 2, so box plot B, which has a longer box, goes with data set 1.",
+        "Three quarters of the points in data set 2 are between 0 and 5, which matches box and left whisker in box plot A."
+      ],
+      "strongSentence": "1. Disagree, agree, agree, disagree. In box plot A, the box goes from the first quartile, 2, to the third quartile, 5, so the IQR is 3; in B it is 6. From 2 to 5 is half the data. 2. Box plot A goes with data set 2: its maximum is 16.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 53,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "16.1": {
+      "stamp": "The median is the middle value of the data in order: 17 ounces for the puppies. The most common weight, 18 ounces, is not the middle.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Sample responses:",
+          "Students may notice:",
+          "The median birth weight is 17 ounces.",
+          "The median looks like it's the same as the mean.",
+          "Almost a third of the puppies weigh 18 ounces.",
+          "There are no gaps in the data or values that are very far from the center.",
+          "There are 25 puppies.",
+          "Students may wonder:",
+          "If the IQR is less than 1.",
+          "If a box plot could be used to represent the data.",
+          "If a dot plot could be used to represent this data."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "The box goes from the first quartile, ___, to the third quartile, ___, so the IQR is ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Find the middle of the 25 weights in order: 17 ounces (IM).",
+        "Notice that almost a third of the puppies weigh 18 ounces (IM).",
+        "Notice no gaps and no values far from the center (IM).",
+        "Wonder if a box plot or a dot plot could show the data (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Taking the most common weight, 18, as the middle.",
+          "bpq": "How many weights are below 18? How many above?"
+        }
+      ],
+      "reads": {
+        "r1": "Birth weights of all the puppies born at a kennel last month.",
+        "r2": "Each number is one puppy’s weight in ounces; 25 puppies in all.",
+        "r3": "Say one thing you notice and one thing you wonder about the distribution."
+      },
+      "monitor": {
+        "directionsCfs": "Notice one thing and wonder one thing about the puppy weights: their features, center or spread (IM).",
+        "grouping": "Pairs: 1 minute of quiet time, 1 minute with a partner, then a whole-class discussion (IM).",
+        "strategies": "Who notices the median or the most common weight. Who wonders about the IQR, a dot plot or a box plot. Pick a few to share (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "What did you notice about the center of the puppy weights?",
+          "Did anyone notice or wonder the same thing?",
+          "Which shows the center and spread more easily, the table or the dot plot?",
+          "Which makes the median easier to find?"
+        ],
+        "stamps": [
+          "Focus on the features, center, and spread of the distribution (IM).",
+          "The median, 17 ounces, is the middle of the 25 weights in order."
+        ]
+      },
+      "responses": [
+        "Ask: “How many weights are below 18? How many above?” If they stall: “If all 25 puppies lined up by weight, which one stands in the middle?” Let the student find the median."
+      ]
+    },
+    "16.2": {
+      "stamp": "A box plot shows the five-number summary. The box runs from Q1 to Q3 with a line at the median; the whiskers reach the minimum and maximum.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "The box goes from the first quartile, ___, to the third quartile, ___, so the IQR is ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Order the name lengths; find the median, then the median of each half for Q1 and Q3.",
+        "Agree on the five numbers as a class before anyone stands (IM).",
+        "Link each number to the tape: the median is the line inside the box; Q1 and Q3 are its sides (IM).",
+        "Count the people in the box: about half the class (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Taking the median as halfway between the shortest and longest name.",
+          "bpq": "Put the lengths in order. What’s in the middle?"
+        },
+        {
+          "error": "Reading a longer whisker as more people.",
+          "bpq": "Count the people on that whisker. Now count the box."
+        }
+      ],
+      "reads": {
+        "r1": "The class’s own data: the number of letters in each student’s name.",
+        "r2": "Each value is one student’s name length; the five numbers summarize the class.",
+        "r3": "Write the minimum, Q1, Q2, Q3 and maximum, then pause for the floor."
+      },
+      "monitor": {
+        "directionsCfs": "Write the five-number summary in order: minimum, Q1, median, Q3, maximum (IM).",
+        "grouping": "Alone for 4–5 minutes on the five-number summary, then the whole class on the floor number line (IM).",
+        "strategies": "Who orders the lengths first. Who finds Q1 and Q3 as the medians of each half. Who takes the middle of the range instead."
+      },
+      "synthesis": {
+        "prompts": [
+          "Where can the median be seen in the box plot?",
+          "Where can the IQR be seen in the box plot?",
+          "What do the whiskers represent?",
+          "How many people are part of the box? About what fraction of the class is that?"
+        ],
+        "stamps": [
+          "A box plot is a representation of a data set that shows the five-number summary (IM).",
+          "The box holds about half the data; each whisker holds about a quarter."
+        ]
+      },
+      "responses": [
+        "Ask: “Put the lengths in order. What’s in the middle?” If they stall: “How many lengths should sit on each side of the median?” Let the student find the median.",
+        "Ask: “Count the people on that whisker. Now count the box.” If they stall: “Which whisker has more people standing on it?” Let the student say what a whisker holds."
+      ]
+    },
+    "16.3": {
+      "stamp": "Each part of a box plot holds a share of the data: a quarter in each whisker and half in the box. The box’s length is the IQR, 21 − 12 = 9 blinks.",
+      "exemplar": {
+        "imResponse": [
+          "1. a.",
+          "[diagram: a dot plot of “number of blinks,” 0 to 55, labeled every 5. Dots: 1 each at 3, 6 and 8; 2 at 11; 1 at 13; 4 at 14; 1 each at 16 and 18; 3 at 20; 1 each at 22, 24, 32, 36 and 51.]",
+          "b. 15. The median is 15 blinks, which is the average of the 10th and 11th values.",
+          "c. 12. The first quartile is 12 blinks, which is the average of the 5th and 6th values. The third quartile is 21 blinks, which is the average of the 25th and 26th values.",
+          "d. 3, 51. The minimum data point is 3 blinks, and the maximum data point is 51 blinks.",
+          "2.",
+          "[diagram: the same dot plot with a box plot above it, labeled Q1, Q2 and Q3. Left whisker from 3 to 12; box from 12 to 21 with a vertical line at 15; right whisker from 21 to 51.]",
+          "3. a. \\(\\frac{1}{4}\\). The left whisker contains all the data values from the minimum to Q1. There are 5 points, which represents \\(\\frac{1}{4}\\) of the data.",
+          "b. \\(\\frac{1}{2}\\). The box contains the values in between the 1st and 3rd quartile. There are 10 values, which comprises \\(\\frac{1}{2}\\) of the data.",
+          "c. \\(\\frac{1}{4}\\). The right whisker contains all the data values from Q3 to the maximum. There are 5 points, which represents \\(\\frac{1}{4}\\) of the data."
+        ],
+        "strongSentence": "The box goes from the first quartile, 12 blinks, to the third quartile, 21 blinks, so the IQR is 9. The median is 15, the line inside the box. Each whisker holds a quarter of the data.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 37,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Make the dot plot: 20 dots from 3 to 51 blinks (IM).",
+        "Average the two middle values: median 15, Q1 12, Q3 21 (IM).",
+        "Draw the box from 12 to 21 with a line at 15, and whiskers to 3 and 51 (IM).",
+        "Count the values in each part: 5, 10 and 5, so a quarter, half and a quarter (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Taking one middle value instead of the average: Q1 as 11, Q3 as 22 (IM).",
+          "bpq": "Which two of the lower ten are in the middle?"
+        },
+        {
+          "error": "Giving each part a third because there are three parts.",
+          "bpq": "How many of the 20 dots are under the box?"
+        },
+        {
+          "error": "Calling the box “the middle ones” without the quartiles, the IQR or a fraction.",
+          "bpq": "Where does the box start and end? What’s the IQR?"
+        }
+      ],
+      "reads": {
+        "r1": "How many times each of 20 people blinked while watching a video for one minute.",
+        "r2": "One person’s blinks in one minute. The 20 values are in order, from smallest to largest.",
+        "r3": "A dot plot, then the median, the quartiles, the minimum and the maximum. Later, a box plot above the dot plot."
+      },
+      "monitor": {
+        "directionsCfs": "Find each quartile from the two middle values. Then say what each part holds: “The box goes from the first quartile, ___, to the third quartile, ___, so the IQR is ___.”",
+        "grouping": "Pairs: Three Reads, 4–5 minutes of quiet work and a minute to discuss, a pause for the box plot, then 4–5 minutes to finish (IM).",
+        "strategies": "Check Q1, Q2 and Q3 in the first 3–5 minutes (IM). Who averages the middle pair, and who takes one value. Who counts the dots in each part. Note pairs to share the fix."
+      },
+      "synthesis": {
+        "prompts": [
+          "How many data values are included in each part of the box plot?",
+          "This box plot has an error. What would you change, and why?",
+          "If you just look at the box plot, can you tell what any of the data values are?",
+          "What can the dot plot show that the box plot can’t?"
+        ],
+        "stamps": [
+          "There are 5 data values in each part of the box plot (IM).",
+          "A box plot shows only the minimum and maximum values; the dot plot shows every value."
+        ]
+      },
+      "responses": [
+        "Ask: “Which two of the lower ten are in the middle?” If they stall: “Which two blink values are in the middle of the lower ten?” Let the student average them.",
+        "Ask: “How many of the 20 dots are under the box?” If they stall: “How many dots sit under the left whisker?” Let the student name each fraction.",
+        "Ask: “Where does the box start and end? What’s the IQR?” If they stall: “Which two numbers mark the sides of the box?” Let the student describe it with their level’s supports."
+      ]
+    }
+  }
+}
