@@ -9,9 +9,9 @@
     "lint": "eslint",
     "check:eld": "node --test --experimental-strip-types src/lib/eld/eld.test.ts",
     "check:prep": "node --test --experimental-strip-types src/lib/prep/prepModel.test.ts",
-    "check:u3": "node scripts/u3-check.mjs && UNIT=6.5 node scripts/u3-check.mjs && UNIT=6.6 node scripts/u3-check.mjs && node --test --experimental-strip-types src/lib/u3/marks.test.ts",
+    "check:u3": "node scripts/u3-check.mjs && UNIT=6.5 node scripts/u3-check.mjs && UNIT=6.6 node scripts/u3-check.mjs && UNIT=6.7 node scripts/u3-check.mjs && node --test --experimental-strip-types src/lib/u3/marks.test.ts",
     "check:release": "npm run check && node scripts/collab-match-check.mjs --release",
-    "check:collab": "node scripts/collab-match-check.mjs && node --experimental-strip-types scripts/collab-output-check.ts && UNIT=6.5 node scripts/collab-match-check.mjs && UNIT=6.5 node --experimental-strip-types scripts/collab-output-check.ts && UNIT=6.6 node scripts/collab-match-check.mjs && UNIT=6.6 node --experimental-strip-types scripts/collab-output-check.ts && node --test --experimental-strip-types src/lib/u3/toCollab.test.ts",
+    "check:collab": "node scripts/collab-match-check.mjs && node --experimental-strip-types scripts/collab-output-check.ts && UNIT=6.5 node scripts/collab-match-check.mjs && UNIT=6.5 node --experimental-strip-types scripts/collab-output-check.ts && UNIT=6.6 node scripts/collab-match-check.mjs && UNIT=6.6 node --experimental-strip-types scripts/collab-output-check.ts && UNIT=6.7 node scripts/collab-match-check.mjs && UNIT=6.7 node --experimental-strip-types scripts/collab-output-check.ts && node --test --experimental-strip-types src/lib/u3/toCollab.test.ts",
     "check": "npm run check:eld && npm run check:prep && npm run check:u3 && npm run check:collab",
     "release": "node scripts/release.mjs"
   },

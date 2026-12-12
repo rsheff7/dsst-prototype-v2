@@ -1,0 +1,474 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 6.3.7 and 6.7.3.",
+  "Crux is 17.3, not 17.2. 17.2 is where students first meet the idea, in the florist’s bunches; 17.3 is where IM introduces the terms “common multiple” and “least common multiple” (its purpose sentence) and where its synthesis asks for a way to find the least common multiple of any two numbers. The cool-down tests exactly that: the least common multiple of 6 and 9, then the term and the method in students’ own words. 17.4 applies it in context.",
+  "IM gives three learning goals. The cool-down tests goal 1 (the term, part b) and goal 2 (how to find it, parts a and b). The crux and the plan’s CLO rest on goal 2, which the cool-down’s part b asks for directly. Goal 3 (listing multiples in a real-world situation) is carried by 17.2 and 17.4.",
+  "Testable object: the meaning guess, each student’s answer to 17.3’s first question, “What do you think the term ‘least common multiple’ means?”, written from the stem’s 6, 8 and 24. Questions b and c test it. A guess of “multiply them” fails on 10 and 8 (80 is common, 40 is least), though it happens to work for 7 and 9 (63). The stem already breaks it: 6 times 8 is 48, not 24.",
+  "IM gives this lesson no anticipated misconceptions. IM’s own moments used: the warm-up’s point that students notice the multiples 4 and 6 share (m8), Think Pair Share in 17.2 (m4, from IM’s routine definition), the Collect and Display support in 17.3 (m5, m6), the share order in 17.4 (m14). Every other moment and most patterns are Premo’s: the uncircled 4 (m7), 12 × 8 as the only order (m1), the smallest given in flowers (m2), the swapped bunches (m3), multiplying for the least common multiple (m10), a common factor for a multiple (m11), the nod (m12), the language moment (m9), moving Diego to 20 (m15), and 17 prizes (m16).",
+  "Math checked by hand: multiples of 4 to 26 are 4, 8, 12, 16, 20, 24 and of 6 are 6, 12, 18, 24, common 12 and 24. Multiples of 12 to 100: 12, 24, 36, 48, 60, 72, 84, 96; of 8: 8 to 96; common 24, 48, 72, 96, so 2 and 3, 4 and 6, 6 and 9, 8 and 12 bunches. 12 bunches of roses and 8 of lilies are 144 roses and 64 lilies. 6 × 8 = 48. LCM(10, 8) = 40, common multiples under 100 are 40 and 80; LCM(7, 9) = 63. 17.4: 23 is not a multiple of 5, 9 or 12; 24, 25 and 27 are; 20 is a multiple of 5 but ahead of 23; 36 = 9 × 4 = 12 × 3, not a multiple of 5; 45 = 5 × 9; prizes 10 + 5 + 4 = 19, given to 17 customers. Cool-down: LCM(6, 9) = 18.",
+  "Possible errors in IM’s text, kept as written: (1) 17.4’s activity narrative says prizes go to every “5th, 9th, and 15th customer”; the task and IM’s Three Reads support say every 12th gets cake. Premo’s text uses 12. (2) 17.3’s extension asks for the least common multiple of 4 and 24, but IM’s response b and c work with 4 and 12 (the answer for 4 and 24 is 24). (3) 17.3 response b lists 100 among the multiples of 10 “less than 100.”",
+  "Collect and Display is IM’s support for 17.3, placed in the launch (IM: “While pairs are working”), so cruxLanguage.phase is launch, as in 6.7.12.",
+  "IM gives 17.3 ten minutes: 5 of quiet work and 2 of partner talk, plus Three Reads, the release and the class discussion. It is tight; the cut note says so.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "17.3",
+ "cruxWhy": "17.3 is where the lesson’s idea gets its names: common multiple and least common multiple. IM introduces both terms here, and the cool-down asks for them in students’ own words. IM’s language support, Collect and Display (MLR 2), runs while pairs work.",
+ "object": {
+  "name": "the meaning guess",
+  "what": "Each student’s written answer to “What do you think the term ‘least common multiple’ means?” Questions b and c test it: does the guess give 40 for 10 and 8?"
+ },
+ "goal": "Students find the least common multiple of two whole numbers by listing multiples of each until one is on both lists. They explain the method in their own words.",
+ "rigorCheck": "Does every student still write a meaning guess, test it on 10 and 8, and say a way that works for any two numbers?",
+ "watchFor": {
+  "17.1": "Noticing each list on its own, not the numbers circled on both.",
+  "17.2": "“8 bunches of roses and 12 of lilies” as the only order.",
+  "17.3": "“80: you just multiply them” for 10 and 8.",
+  "17.4": "Moving Diego to 20, ahead of him, not farther back."
+ },
+ "moments": [
+  {
+   "id": "m7",
+   "activityId": "17.1",
+   "kind": "student-thinking",
+   "see": "A student circles 8, 12, 16, 20 and 24, but not 4.",
+   "means": "They think a multiple has to be bigger than the number. IM’s launch: 10 is a multiple of 5 because 10 is 5 times 2. And 4 is 4 times 1.",
+   "say": "What times 4 makes 4?",
+   "dont": "Circle the 4 for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m8",
+   "activityId": "17.1",
+   "kind": "student-thinking",
+   "see": "A pair shares: “The 4s go up by 4. The 6s go up by 6.” Nothing about numbers circled twice.",
+   "means": "They noticed each list on its own. IM says the point of the warm-up is the numbers both lists share, 12 and 24.",
+   "say": "Which numbers did you circle on both lists?",
+   "dont": "Point to 12 and 24 yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "it is important for students to notice the multiples 4 and 6 have in common and wonder what other multiples they would have in common if the counting sequence continued.",
+   "rehearse": true,
+   "criteria": [
+    "Took their noticing as true",
+    "Sent them back to both lists for the shared numbers",
+    "Didn’t point to the shared numbers yourself"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "17.2",
+   "kind": "routine-breakdown",
+   "routine": "Think Pair Share",
+   "see": "Hands go up before anyone has listed a single multiple.",
+   "means": "Think Pair Share starts with quiet work. Without it, the first answer becomes everyone’s.",
+   "say": "Pencils first. List the roses by 12s on your own.",
+   "dont": "Take the first hand.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students have quiet time to think about a problem and work on it individually"
+  },
+  {
+   "id": "m1",
+   "activityId": "17.2",
+   "kind": "student-thinking",
+   "see": "A student writes 12 × 8 = 96 and stops: “8 bunches of roses and 12 bunches of lilies.”",
+   "means": "That order works: 96 of each. Multiplying always gives a match, but not every match, and not the smallest. The smallest is 24 of each.",
+   "say": "That works. Is there a smaller order with the same number?",
+   "dont": "Tell them 24 is smaller.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Said their order works",
+    "Asked for a smaller order that also matches",
+    "Didn’t name the smaller number for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "17.2",
+   "kind": "student-thinking",
+   "see": "For the smallest order, a student writes “24.”",
+   "means": "24 is the smallest number of each flower. The question asks for bunches: 2 bunches of roses and 3 bunches of lilies.",
+   "say": "24 flowers. How many bunches of roses is that? Of lilies?",
+   "dont": "Write the 2 and 3 for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m3",
+   "activityId": "17.2",
+   "kind": "student-thinking",
+   "see": "A student writes “12 bunches of roses and 8 bunches of lilies.”",
+   "means": "They paired the numbers the other way round. That is 144 roses and 64 lilies: not the same, and over 100 roses.",
+   "say": "How many roses is that? How many lilies?",
+   "dont": "Swap the numbers for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m5",
+   "activityId": "17.3",
+   "kind": "run-routine",
+   "routine": "MLR2: Collect and Display",
+   "see": "Quiet work has started. Pairs are listing multiples of 10 and 8. You hear “the same” and “times.”",
+   "means": "Collect and Display writes students’ own words where everyone can see them. IM says to collect their phrases and pictures for least common multiple.",
+   "say": "Tell your partner what “least common multiple” means to you.",
+   "runSheet": [
+    {
+     "step": "Start a chart titled “Least common multiple” where every pair can see it."
+    },
+    {
+     "step": "Circulate. Write the phrases you hear as pairs work, like “the same,” “the smallest,” “multiply.”"
+    },
+    {
+     "step": "Sketch the lists of multiples and number lines you see students use."
+    },
+    {
+     "step": "In the class discussion, point back to the chart as students describe their process."
+    },
+    {
+     "step": "Leave the chart up for the lesson synthesis and the cool-down."
+    }
+   ],
+   "dont": "Post your own definition before pairs have talked.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "While pairs are working, circulate and listen to student talk about the meaning of and reason about least common multiple.",
+   "rehearse": true,
+   "criteria": [
+    "Wrote students’ phrases on the chart as they worked",
+    "Added the lists and number lines students used",
+    "Kept your own definition off the chart until they had talked"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "17.3",
+   "kind": "student-thinking",
+   "see": "For 10 and 8, a student writes “80. You just multiply them.”",
+   "means": "80 is a common multiple, but not the least: 40 is on both lists too. The first line breaks the rule as well: 6 times 8 is 48, not 24.",
+   "say": "Is 80 on both lists? Is anything smaller on both?",
+   "dont": "Tell them multiplying is wrong.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Agreed that 80 is on both lists",
+    "Sent them back to their lists for a smaller one",
+    "Let the lists, not you, break the rule"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "17.3",
+   "kind": "student-thinking",
+   "see": "A student’s meaning guess: “The smallest number that goes into both, like 2 for 6 and 8.”",
+   "means": "That is a common factor, from Lesson 16. A multiple of 6 comes from counting by 6s: 6, 12, 18, 24.",
+   "say": "Is 2 a multiple of 6? Count by 6s for me.",
+   "dont": "Say “that’s a factor” and move on.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m12",
+   "activityId": "17.3",
+   "kind": "teacher-move",
+   "see": "A student asks, “It’s 40, right?” and you are about to nod.",
+   "means": "Their lists can settle it. A nod skips the check they need for 7 and 9 next.",
+   "say": "What do your lists say? Is 40 on both?",
+   "dont": "Say yes.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m6",
+   "activityId": "17.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "A pair says, “40 is the first one in both,” and the chart stays blank.",
+   "means": "Unwritten, their words are gone before the class discussion. Collect and Display keeps them up for everyone to borrow.",
+   "say": "Say that again. I’m writing it on our chart.",
+   "dont": "Write “least common multiple” instead of their words.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The teacher listens for, and scribes, the student output",
+   "rehearse": true,
+   "criteria": [
+    "Wrote the pair’s own words on the chart",
+    "Added the math term beside their words",
+    "Didn’t swap their words for the term"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "17.3",
+   "kind": "language",
+   "routine": "MLR2: Collect and Display",
+   "see": "A student points to 40 on both lists: “This one. It’s in both, and it’s first.”",
+   "means": "The idea is there: the first number on both lists. The words “common multiple” and “least” aren’t there yet.",
+   "byBand": {
+    "emerging": {
+     "say": "Which number is on both lists? Show me the first one.",
+     "move": "They point to the first number on both lists, then say or write it with their frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "Have them draw a line between matching numbers on the two lists, then circle the first match."
+    },
+    "developing": {
+     "say": "How did you find it? Finish the frame.",
+     "move": "With “To find the least common multiple of ___ and ___, I list the multiples of each until ___,” they tell a partner, then write it. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "How would you find it for any two numbers? Use the chart.",
+     "move": "They explain their way in their own words, say why 80 is common but not least, then make it clearer once. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: how did you find it",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m15",
+   "activityId": "17.4",
+   "kind": "student-thinking",
+   "see": "For Diego, a student writes: “Move to 20. 20 is a multiple of 5.”",
+   "means": "Customer 20 does get a bagel, but 20 is ahead of 23. Farther back in line is a bigger number: 24, 25 or 27.",
+   "say": "Is 20 farther back than 23, or ahead of him?",
+   "dont": "Tell them the answer is 24.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m14",
+   "activityId": "17.4",
+   "kind": "which-work-first",
+   "see": "On desks: lists of 1 to 50 with marks, numbers worked two at a time, and multiples in different colors.",
+   "means": "IM’s order: skip counting on a 1-to-50 list first, then pairs of numbers, then marks in different shapes or colors.",
+   "say": "Start us off. How did you find who gets a prize?",
+   "dont": "Let the neatest work go first.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Sequence their presentations in the order they are presented in the Activity Narrative."
+  },
+  {
+   "id": "m16",
+   "activityId": "17.4",
+   "kind": "student-thinking",
+   "see": "For the total, a student writes “17 prizes.”",
+   "means": "17 customers get a prize. Customers 36 and 45 each get two, so there are 19 prizes.",
+   "say": "How many prizes does customer 36 get? Customer 45?",
+   "dont": "Add the two extra prizes for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "17.1",
+   "type": "build",
+   "says": "“4 and 6 both have 12 and 24.”",
+   "why": "They compared the two lists, not just each one.",
+   "shows": "The idea of a common multiple, before it has a name.",
+   "from": "im",
+   "evidence": "4 and 6 have common multiples of 12, 24"
+  },
+  {
+   "activityId": "17.1",
+   "type": "almost",
+   "says": "Circles 8, 12, 16, 20 and 24, but not 4.",
+   "why": "They think a multiple must be bigger than the number.",
+   "shows": "They skip count well. 4 is 4 times 1 is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.2",
+   "type": "almost",
+   "says": "“8 bunches of roses and 12 bunches of lilies: 96 of each.”",
+   "why": "Multiplying 12 by 8 always gives the same number of each.",
+   "shows": "They know the totals must match. Finding every order and the smallest is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.2",
+   "type": "error",
+   "says": "“12 bunches of roses and 8 bunches of lilies.”",
+   "why": "They paired each flower with the other’s bunch size.",
+   "shows": "They see that 12 and 8 go together. Counting the flowers of each kind is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.2",
+   "type": "build",
+   "says": "“24, 48, 72, 96. Every time it’s 24 more.”",
+   "why": "They found every number on both lists up to 100.",
+   "shows": "The pattern IM confirms in the class discussion, and the start of least common multiple.",
+   "from": "im",
+   "evidence": "each time there are 24 more of each flower added."
+  },
+  {
+   "activityId": "17.3",
+   "type": "error",
+   "says": "“The least common multiple of 10 and 8 is 80. You multiply.”",
+   "why": "The product is always a common multiple, and for 7 and 9 it is the least.",
+   "shows": "They know 80 is on both lists. Checking for a smaller one is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.3",
+   "type": "error",
+   "says": "“For 6 and 8 it’s 2. 2 goes into both.”",
+   "why": "Lesson 16’s common factors are fresh, and the words sound alike.",
+   "shows": "They know “common” means shared by both. Multiples come from counting by the number.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.3",
+   "type": "almost",
+   "says": "“7 and 9 don’t have one. They never match.”",
+   "why": "They stopped listing before 63.",
+   "shows": "They are listing and comparing. Going on to 100 is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.3",
+   "type": "build",
+   "says": "“Least common multiple is the smallest multiple that numbers share.”",
+   "why": "They put least, common and multiple together from the lists.",
+   "shows": "The lesson’s idea, in IM’s own sample words.",
+   "from": "im",
+   "evidence": "Least common multiple is the smallest multiple that numbers share."
+  },
+  {
+   "activityId": "17.3",
+   "type": "stretch",
+   "says": "“If one number is a multiple of the other, the bigger one is the least common multiple.”",
+   "why": "They tried pairs like 10 and 20 in IM’s extension.",
+   "shows": "A shortcut IM’s extension asks about, and why the product isn’t always the answer.",
+   "from": "im",
+   "evidence": "If one number is a multiple of another, then it must also be the least common multiple"
+  },
+  {
+   "activityId": "17.3",
+   "type": "language",
+   "says": "“40 is the first one that’s in both.”",
+   "why": "The idea is ahead of the words.",
+   "shows": "They found the least common multiple. The term is the word to add.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.4",
+   "type": "build",
+   "says": "“Jada gets a muffin and cake. 36 is a multiple of 9 and of 12.”",
+   "why": "They checked 36 against each prize’s list.",
+   "shows": "A common multiple, used in context.",
+   "from": "im",
+   "evidence": "36 is a multiple of 9 and of 12"
+  },
+  {
+   "activityId": "17.4",
+   "type": "almost",
+   "says": "“Diego should move up to 20.”",
+   "why": "They found a multiple of 5 in the other direction.",
+   "shows": "They check multiples. “Farther back” means a bigger number is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.4",
+   "type": "almost",
+   "says": "“17 prizes.”",
+   "why": "They counted customers, so 36 and 45 count once each.",
+   "shows": "They spotted the customers who get two prizes. Counting prizes is the step.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "After the florist problem, students read “The least common multiple of 6 and 8 is 24.” They write what they think the term means. Then they list multiples of 10 and 8, and of 7 and 9, under 100.",
+  "question": "What will most students write for what “least common multiple” means?",
+  "countQuestion": "How many students will find the least common multiple of 10 and 8 by multiplying?",
+  "countUnit": "students will multiply.",
+  "tell": "If many do, their meaning guess is “multiply them,” and the lists for 10 and 8 will test it. That is the fourth moment you’ll rehearse.",
+  "activityIds": [
+   "17.2",
+   "17.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR2: Collect and Display",
+  "phase": "launch",
+  "produceToday": [
+   "multiple",
+   "common multiple",
+   "least common multiple",
+   "on both lists",
+   "until"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "While pairs list, they point to the first number on both lists and say or write it for the chart. They can work it out first in any language they share with a partner.",
+    "frame": "The least common multiple of ___ and ___ is ___.",
+    "does": "They can skip count and point to a number that is on two lists.",
+    "reaching": "Naming the first number on both lists as the least common multiple.",
+    "stretch": "___ is the least common multiple because it is the first number on both lists."
+   },
+   "developing": {
+    "entry": "They tell a partner how they found the number on both lists, then add their words to the chart. They can work it out first in any language they share with a partner.",
+    "frame": "To find the least common multiple of ___ and ___, I list the multiples of each until ___.",
+    "does": "They can tell a partner, in short phrases, which numbers are on both lists.",
+    "reaching": "Saying the steps with the frame, and keeping common multiple and least common multiple apart.",
+    "stretch": "___ is a common multiple too, but it is not the least because ___."
+   },
+   "expanding": {
+    "entry": "They explain their way to a partner, say why one common multiple is the least, and add words to the chart. They can work it out first in any language they share with a partner.",
+    "frame": "The least common multiple of ___ and ___ is ___ because ___, even though ___ is also a common multiple.",
+    "does": "They can explain in their own words how they found a number on both lists.",
+    "reaching": "Explaining why the product is not always the least common multiple.",
+    "stretch": "In general, to find the least common multiple of two whole numbers, ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "17.1",
+   "note": "Keep it short: a few noticings, then the numbers circled on both lists."
+  },
+  {
+   "activityId": "17.2",
+   "note": "If time is short, skip the snap cube share. Keep finding all four orders and the smallest."
+  },
+  {
+   "activityId": "17.3",
+   "note": "IM gives 17.3 10 minutes: 5 of quiet work and 2 of partner talk. Keep Three Reads to about a minute. Never cut the meaning guess or the class discussion."
+  },
+  {
+   "activityId": "17.4",
+   "note": "If time is short, do Diego and Jada, then take the prize total together. IM gives no cut here; this is Premo’s."
+  }
+ ],
+ "neverCut": [
+  "Quiet work before partners talk in 17.3",
+  "The meaning guess, written before the lists",
+  "The lists for 10 and 8: they test the guess",
+  "A way to find it for any two numbers"
+ ],
+ "inClass": {
+  "launch": "“Write what you think it means first. Then let your lists test it.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m5",
+   "m10",
+   "m6"
+  ]
+ },
+ "beforeClass": [
+  "Two colors of snap cubes, 100 of each, for students who want them in 17.2. Use shapes, not colors, for students with visual impairment (IM).",
+  "For Collect and Display: board space for a chart titled “Least common multiple.”",
+  "Know the answers. 17.2: 2 and 3, 4 and 6, 6 and 9, 8 and 12 bunches; the smallest is 2 and 3. 17.3: 40, then 63. 17.4: yes, 24; muffin and cake; 19 prizes."
+ ]
+}
