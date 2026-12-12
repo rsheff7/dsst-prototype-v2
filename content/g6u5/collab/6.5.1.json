@@ -1,0 +1,139 @@
+{
+ "code": "6.5.1",
+ "status": "draft",
+ "reviewNotes": [
+  "Matched by Claude on 2026-12-12 for review. Each of Prep's 4B misconceptions (v13 pairs, by index) is linked to the Premo moment and pattern that describe the same student thinking.",
+  "1.1: pair 0 ($1.85 to $1) = m1 and pattern 0; pair 1 (about $10, so yes) = m11 and pattern 1. Strategies: strategy 2 (the exact $10.05) = pattern 2; strategy 3 ($5 minus 5 cents) = pattern 3.",
+  "1.2: pair 0 (1 bag for 8 ears) = m9 and pattern 4; pair 1 (remainder) = m3 and pattern 5; pair 2 (\\(33\\frac{1}{3}\\) cents) = m8, no pattern; pair 3 (28.134) = m10 and pattern 8. Strategies: strategy 1 (round, then multiply) = pattern 6; strategy 2 (two budget checks) = pattern 7; strategy 4 (predict without exact costs) = pattern 9.",
+  "1.2 'more': m2 (quantities before estimating) has no Prep misconception; m6 and pattern 10 are the language moment; m4, m5 and m7 are about running the routine and choosing who shares."
+ ],
+ "activities": {
+  "1.1": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m1",
+     "pattern": 0,
+     "text": {
+      "pair": "Rounding $1.85 to $1 because 1 is the do",
+      "moment": "A student writes “3 + 1 + 0 = 4, so two ",
+      "pattern": "“$1.85 is about $1.”"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m11",
+     "pattern": 1,
+     "text": {
+      "pair": "Calling the second order a yes because t",
+      "moment": "For 1 pretzel, 1 drink and 5 bags of pop",
+      "pattern": "“About $5 and about $5 is $10, so yes.”"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 2,
+     "pattern": 2,
+     "text": {
+      "strategy": "Second order, exact: 3.25 + 1.85 = 5.10 ",
+      "pattern": "“$3.25 + $1.85 = $5.10, and 5 × $0.99 = "
+     }
+    },
+    {
+     "strategy": 3,
+     "pattern": 3,
+     "text": {
+      "strategy": "Use the structure: 5 bags at $0.99 is $5",
+      "pattern": "“5 bags at $0.99 is $5 minus 5 cents.”"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  },
+  "1.2": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m9",
+     "pattern": 4,
+     "text": {
+      "pair": "Buying 1 bag of 6 when 8 are needed (IM:",
+      "moment": "A pair needs 8 ears of corn, sold $2.00 ",
+      "pattern": "“1 bag of corn” for 8 ears, sold 6 to a "
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m3",
+     "pattern": 5,
+     "text": {
+      "pair": "Leaving a remainder: “33 cents and a rem",
+      "moment": "Finding the price of one ear of corn ($2",
+      "pattern": "“33 cents and a remainder of 2 cents” fo"
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m8",
+     "pattern": null,
+     "text": {
+      "pair": "Writing a unit cost as \\(33\\frac{1}{3}\\)",
+      "moment": "A pair writes “\\(33\\frac{1}{3}\\) cents” "
+     }
+    },
+    {
+     "pair": 3,
+     "moment": "m10",
+     "pattern": 8,
+     "text": {
+      "pair": "Adding dollars and cents apart without t",
+      "moment": "For the two most expensive items, a stud",
+      "pattern": "“23.56 + 5.78 = 28.134.”"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 1,
+     "pattern": 6,
+     "text": {
+      "strategy": "Round each price to a whole dollar, then",
+      "pattern": "“Beef: 4 · 6 = 24, and 24 ÷ 8 = 3 per pe"
+     }
+    },
+    {
+     "strategy": 2,
+     "pattern": 7,
+     "text": {
+      "strategy": "Check the budget two ways: estimated tot",
+      "pattern": "“$4.50 per person is less than $6.25, so"
+     }
+    },
+    {
+     "strategy": 4,
+     "pattern": 9,
+     "text": {
+      "strategy": "Predict without exact costs: if every pr",
+      "pattern": "“Every estimate is too high and it’s sti"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m2",
+     "m6",
+     "m4",
+     "m7",
+     "m5"
+    ],
+    "patterns": [
+     10
+    ]
+   }
+  }
+ }
+}

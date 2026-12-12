@@ -41,7 +41,17 @@ const walk = (x: unknown, at: string, out: [string, string][]) => {
 const codes = fs
   .readdirSync(path.join(ROOT, 'im'))
   .map((f) => f.replace(/\.json$/, ''))
-  .sort((a, b) => Number(a.split('.')[2]) - Number(b.split('.')[2]));
+  .sort((a, b) => Number(a.split('.')[2]) - Number(b.split('.')[2]))
+  // A lesson still being built (extracted, no Premo layer or plan yet) is skipped, unless the unit lists it as built.
+  .filter((code) => {
+    if (exists(`premo/${code}.json`) && exists(`plan/${code}.json`)) return true;
+    if (read('unit.json').built.includes(code)) {
+      fail(code, 'listed as built in unit.json but premo/ or plan/ is missing');
+      return false;
+    }
+    console.log(`${code}: not built yet, skipped`);
+    return false;
+  });
 
 for (const code of codes) {
   const im = read(`im/${code}.json`);

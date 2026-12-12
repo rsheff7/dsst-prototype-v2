@@ -1,0 +1,91 @@
+{
+  "code": "6.5.1",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4): frame 1 “I rounded ___ to ___, so the estimate is about ___.” and frame 2 “The exact cost is ___, because ___. That is ___ than the estimate.” Every strong sentence uses both.",
+    "Math checked by hand: cool-down 4 × 5.90 = 23.60, 4 × 5.89 = 23.56, 5.89 + 1.45 = 7.34; 1.1 3 + 2 + 1 = 6, 3.25 + 1.85 + 0.99 = 6.09, × 2 = 12.18, 3.25 + 1.85 = 5.10, 5 × 0.99 = 4.95, 5.10 + 4.95 = 10.05, 5 × 1 = 5; 1.2 50 ÷ 8 = 6.25, 4 × 6 = 24, 24 ÷ 8 = 3, 4 × 5.89 = 23.56, 2 × 2.89 = 5.78, 23.56 + 5.78 = 29.34, 36 ÷ 8 = 4.50, 200 ÷ 6 = 33 r 2, 2 bags × 6 = 12 ears ≥ 8.",
+    "Pairs: the plan’s misconception and back-pocket lists line up one to one for both activities, so they are written out here in the same order.",
+    "1.2 is the crux: its reads come from the plan’s Three Reads, so none are authored for it.",
+    "Doubt: IM’s cool-down asks for a strategy, not an estimate. The cool-down strong sentence uses frame 1 for IM’s own rounding step ($5.89 to $5.90), which fits."
+  ],
+  "clo": {
+    "content": "Students will estimate costs by rounding prices, find exact costs by adding and multiplying decimals, and check them against a $50 budget.",
+    "language": "Students will explain out loud and in writing how they rounded to estimate and how they found the exact cost, using “estimate,” “exact cost” and “round.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "I rounded $5.89 to $5.90, so the estimate is about 4 × 5.90 = $23.60. The exact cost is $23.56, because $5.89 is 1 cent less and 4 × 1 cent is 4 cents. That is less than the estimate. For $5.89 + $1.45, I added $6 and $1.34 to get $7.34.",
+    "mathChecked": true
+  },
+  "activities": {
+    "1.1": {
+      "stamp": "Round to the closer dollar to estimate, and find the exact cost when the estimate is too close to call. 1 pretzel, 1 drink and 5 bags of popcorn cost $10.05, not $10.",
+      "strongSentence": "I rounded $0.99 to $1, so the estimate is about $5 for 5 bags of popcorn. The exact cost is $4.95, because 5 × 0.99 = 4.95. That is less than the estimate, but with $5.10 for the pretzel and drink it is $10.05, over $10.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Rounding $1.85 to $1 because 1 is the dollar amount in front of the decimal point (IM).", "bpq": "Is $1.85 closer to $1 or to $2?" },
+        { "error": "Calling the second order a yes because the estimate is about $10.", "bpq": "Your estimate is about $10. Is that enough to be sure?" }
+      ],
+      "reads": {
+        "r1": "Clare buys snacks at a concession stand and can spend no more than $10. We check whether two orders fit.",
+        "r2": "Pretzels $3.25, drinks $1.85, popcorn $0.99. At least one of each, no more than $10. Order 1: 2 of each. Order 2: 1, 1 and 5.",
+        "r3": "Round each price to a whole dollar and add. If the estimate is close to $10, add the exact prices."
+      },
+      "monitor": {
+        "directionsCfs": "Say if Clare could buy it, and how you know: “I rounded ___ to ___, so the estimate is about ___.”",
+        "grouping": "On their own: 2–3 minutes of quiet work time, then a whole-class discussion (IM).",
+        "strategies": "Who rounds to the closer dollar, and who keeps only the dollars in front of the decimal point (IM). Who finds the exact $10.05. Choose students with different strategies to share."
+      },
+      "synthesis": {
+        "prompts": [
+          "Who can restate ___’s reasoning in a different way?",
+          "How did you round $1.85? Why?",
+          "Was an estimate enough for the second question? Why not?",
+          "Did anyone solve the problem in a different way?"
+        ],
+        "stamps": [
+          "Round to the closer dollar: $1.85 is about $2, so two of each is about $12, more than $10.",
+          "When the estimate is close, find the exact cost: $5.10 + $4.95 = $10.05, 5 cents over."
+        ]
+      },
+      "responses": [
+        "Ask: “Is $1.85 closer to $1 or to $2?” If they stall: “Would $1 buy a drink that costs $1.85?” Let the student round each price again and recheck.",
+        "Ask: “Your estimate is about $10. Is that enough to be sure?” Then: “What is the exact cost of 5 bags of popcorn?” Let the student add the exact prices."
+      ]
+    },
+    "1.2": {
+      "stamp": "Round prices to estimate what a menu costs, in total or per guest, and find exact costs to check. The budget is 50 ÷ 8 = $6.25 per guest.",
+      "strongSentence": "I rounded $5.89 to $6, so the estimate is about $24 for 4 pounds of beef. The exact cost is $23.56, because 4 × 5.89 = 23.56. That is less than the estimate.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Buying 1 bag of 6 when 8 are needed (IM: quantity sold in bulk).", "bpq": "How many come in one bag? Is that enough for 8 guests?" },
+        { "error": "Leaving a remainder: “33 cents and a remainder of 2 cents” for one ear of corn (IM).", "bpq": "Can the 2 cents be shared among the 6 ears too?" },
+        { "error": "Writing a unit cost as \\(33\\frac{1}{3}\\) cents instead of rounding to the nearest cent (IM).", "bpq": "Can a store charge part of a cent? What is it to the nearest cent?" },
+        { "error": "Adding dollars and cents apart without trading 100 cents for a dollar: 23.56 + 5.78 = 28.134.", "bpq": "How many dollars is 134 cents?" }
+      ],
+      "monitor": {
+        "directionsCfs": "Say how you rounded, then the exact cost and how you found it: “I rounded ___ to ___, so the estimate is about ___.”",
+        "grouping": "Pairs (IM): a minute to read the task, a minute to look through the circular, then 15 minutes of quiet work time. Choose items in the first 5–7 minutes. Save at least 10 minutes to share.",
+        "strategies": "In the first 2–3 minutes, check pairs chose amounts before estimating (IM). Track who checks the total against $50 and who checks per guest against $6.25 (IM). Note who rounds down, and who finds exact costs."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you decide how much of each item to get?",
+          "Did you look at total estimated cost, or estimated cost per person? Why?",
+          "What is the same and what is different about the two ways?",
+          "How did you find the exact cost? Is it more or less than your estimate, and why?"
+        ],
+        "stamps": [
+          "Check a budget two ways: the estimated total against $50, or the cost per guest against $6.25.",
+          "If you round a price up, the exact cost is less than the estimate: 4 × 5.89 = 23.56, less than 4 × 6 = 24."
+        ]
+      },
+      "responses": [
+        "Ask: “How many come in one bag? Is that enough for 8 guests?” Let the student see 1 bag is 6 ears, so 8 ears need 2 bags.",
+        "Say: “Your division is right.” Ask: “Can the 2 cents be shared among the 6 ears too?” Let the student see each ear is a bit over 33 cents.",
+        "Say: “\\(33\\frac{1}{3}\\) cents is correct.” Ask: “Can a store charge part of a cent? What is it to the nearest cent?” Let the student write $0.33.",
+        "Ask: “How many dollars is 134 cents?” Let the student trade 100 cents for a dollar: 28 + 1.34 = 29.34."
+      ]
+    }
+  }
+}

@@ -267,8 +267,8 @@ function lesson(n) {
     vocabulary: unit.terminology[code] ?? { receptive: [], productive: [] },
     languageUses: unit.languageProgression.filter((u) => u.items.some((i) => i.lessons.includes(code))).map((u) => u.use),
     sources: [
-      `https://im.kendallhunt.com/MS/teachers/1/3/${n}/index.html`,
-      `https://im.kendallhunt.com/MS/teachers/1/3/${n}/preparation.html`,
+      `https://im.kendallhunt.com/MS/teachers/${UNIT[0] - 5}/${UNIT[2]}/${n}/index.html`,
+      `https://im.kendallhunt.com/MS/teachers/${UNIT[0] - 5}/${UNIT[2]}/${n}/preparation.html`,
       ...(tg ? [`IM 6–8 Math Teacher Guide, Grade ${UNIT[0]} Unit ${UNIT[2]} (CC BY), transcribed from page images`] : []),
     ],
   };

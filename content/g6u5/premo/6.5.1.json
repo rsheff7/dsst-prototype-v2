@@ -1,0 +1,409 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Unit opener with one activity after the warm-up, so 1.2 (Planning a Dinner Party) is the crux by default. It also carries both IM goals and the lesson narrative’s point: students “make reasoned estimates and then compare them to actual calculated values.” IM’s only English-learner support, Compare and Connect (MLR 7), is in 1.2’s closing discussion.",
+  "Task purpose for 1.2 is “application” (Premo’s reading): IM says the lesson “activates students’ previous experiences with the four operations” (MP4); nothing new is taught.",
+  "Testable object: the estimated total, the worksheet each pair fills with rounded subtotals and cost per person. Question 4 (exact cost of the two most expensive items) and question 5 (can you predict without exact costs?) test it. IM doesn’t name it.",
+  "Menus vary by circular, so every number here comes from IM’s own task and its sample menu (beef $5.89 a pound, corn $2.00 for a bag of 6, fries $2.89 a bag, ice cream $2.29 a tub). Teachers will see other prices on desks.",
+  "IM’s moments used: rounding $1.85 to $1.00 (1.1 narrative), deciding quantities before estimating (1.2 access support), bulk quantities (1.2 launch), the remainder and fraction misconceptions, the two budget checks and the share order (1.2 narrative and synthesis). Premo’s: “about $10, so yes” in 1.1, the 28.134 regrouping error, the language moment and its by-level moves.",
+  "IM’s remainder example looks wrong: “if lemons cost $1 for 6, students may write \"16 cents and a remainder of 2 cents\"”. 100 ÷ 6 is 16 r 4. m3 uses IM’s corn instead ($2.00 for 6: 200 ÷ 6 = 33 r 2). IM’s fraction misconception has a missing number after “$” (web page and print). For corrections.json.",
+  "IM’s second sample answer to question 5 refers to “the table for question 1” (it is question 2) and says “the first three estimates are all too high” and “the last two … too low”. In IM’s table only beef and fries are rounded up; corn ($2.00) is exact and only ice cream is rounded down. Not repeated here. For corrections.json.",
+  "The Teacher Guide’s cool-down launch (print only) says: remind students the sums and products “should be exact”, not $6 and $2. It is not in the IM layer, so it is not quoted; the plan’s look-for follows it.",
+  "Math checked: 1.1 3.25 + 1.85 + 0.99 = 6.09, × 2 = 12.18; 3 + 1 + 0 = 4, × 2 = 8; 3.25 + 1.85 = 5.10, 5 × 0.99 = 4.95, total 10.05. 1.2 50 ÷ 8 = 6.25; 4 × 5.89 = 23.56; 2 × 2.89 = 5.78; 23.56 + 5.78 = 29.34; 200 ÷ 6 = 33 r 2 = \\(33\\frac{1}{3}\\); 24 + 4 + 6 + 2 = 36, 36 ÷ 8 = 4.50. Exact sample total 23.56 + 4.00 + 5.78 + 2.29 = 35.63.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "1.2",
+ "cruxWhy": "1.2 is the lesson’s one main activity and carries both IM goals: estimate and calculate with money, and explain the strategy. IM’s narrative says students “make reasoned estimates and then compare them to actual calculated values.” IM’s language support, Compare and Connect (MLR 7), sits in 1.2’s closing discussion.",
+ "object": {
+  "name": "the estimated total",
+  "what": "The worksheet each pair fills for its menu: each price rounded, times the amount needed, then the cost per person, added up. Question 4 tests it: the exact cost of the two most expensive items, set beside the estimate."
+ },
+ "goal": "Students round prices to estimate what a menu costs, in total and per person, and check it against a $50 budget. They find exact costs and explain how they did it.",
+ "rigorCheck": "Does every pair still estimate its menu with rounded prices, set one exact cost beside the estimate, and hear the two budget checks compared?",
+ "watchFor": {
+  "1.1": "“$1.85 is about $1”: only the dollars in front of the decimal point.",
+  "1.2": "A pair fills the subtotal column with the quantity column still blank."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "1.1",
+   "kind": "student-thinking",
+   "see": "A student writes “3 + 1 + 0 = 4, so two of each is about $8. Yes.”",
+   "means": "They kept only the dollars in front of the decimal point: $1.85 became $1 and $0.99 became $0. Every estimate is too low, so the answer flips. Two of each is $12.18.",
+   "say": "Is $1.85 closer to $1 or to $2?",
+   "dont": "Round the prices for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Others may round to $1.00 because “1” is the dollar amount in front of the decimal point.",
+   "rehearse": true,
+   "criteria": [
+    "Asked which whole dollar is closer",
+    "Sent them back to the prices",
+    "Didn’t round the prices for them"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "1.1",
+   "kind": "student-thinking",
+   "see": "For 1 pretzel, 1 drink and 5 bags of popcorn, a student writes “about $5 + $5 = $10, so yes.”",
+   "means": "The estimate is right, but too close to $10 to decide. The exact cost, $5.10 + $4.95 = $10.05, is 5 cents over.",
+   "say": "About $10. Is that enough to be sure?",
+   "dont": "Tell them the answer is no.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m2",
+   "activityId": "1.2",
+   "kind": "student-thinking",
+   "see": "A pair has written “beef, corn, fries, ice cream” and is filling the subtotal column. The quantity column is blank.",
+   "means": "There is nothing to price yet. How much 8 guests need comes first: the subtotal is the price times that amount.",
+   "say": "How much beef do 8 guests need?",
+   "dont": "Fill in the quantities for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Check to make sure groups have decided how much of each item on their menu is needed prior to estimating the subtotal and cost per person.",
+   "rehearse": true,
+   "criteria": [
+    "Asked about the amount for 8 guests",
+    "Sent them to the quantity column first",
+    "Didn’t fill in the quantities for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "1.2",
+   "kind": "im-misconception",
+   "see": "A pair needs 8 ears of corn, sold $2.00 for a bag of 6, and writes “1 bag, $2.”",
+   "means": "One bag holds 6 ears, so 8 guests need 2 bags: $4. The store sells in bulk, not by the ear.",
+   "say": "How many ears in one bag? Enough for 8?",
+   "dont": "Tell them to buy 2 bags.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Consider reviewing serving size and going over the second example in the table, in which the quantity sold is in bulk."
+  },
+  {
+   "id": "m3",
+   "activityId": "1.2",
+   "kind": "im-misconception",
+   "see": "Finding the price of one ear of corn ($2.00 for a bag of 6), a pair writes “33 cents and a remainder of 2 cents.”",
+   "means": "200 ÷ 6 is right. The 2 cents left over can be shared too, so each ear is a bit over 33 cents, about $0.33.",
+   "say": "Can the 2 cents be shared among the 6 ears too?",
+   "dont": "Tell them to drop the remainder.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "When dividing prices to determine unit cost, students might not know what to make of a remainder in this context.",
+   "rehearse": true,
+   "criteria": [
+    "Treated the division as right",
+    "Asked what to do with the leftover cents",
+    "Didn’t tell them to drop the remainder"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "1.2",
+   "kind": "im-misconception",
+   "see": "A pair writes “\\(33\\frac{1}{3}\\) cents” for one ear of corn.",
+   "means": "That is exact and correct. Prices are in whole cents, so it rounds to 33 cents, or $0.33.",
+   "say": "Can a store charge part of a cent? To the nearest cent?",
+   "dont": "Mark it wrong.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Prompt them to think about rounding these numbers to the nearest cent."
+  },
+  {
+   "id": "m10",
+   "activityId": "1.2",
+   "kind": "student-thinking",
+   "see": "For the two most expensive items, a student writes “23.56 + 5.78 = 28.134.”",
+   "means": "Adding dollars and cents apart works: 23 + 5 = 28, and 56 + 78 = 134 cents. But 134 cents is $1.34, so the total is $29.34.",
+   "say": "How many dollars is 134 cents?",
+   "dont": "Line up the numbers for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m6",
+   "activityId": "1.2",
+   "kind": "language",
+   "routine": "MLR7: Compare and Connect",
+   "see": "A student points at the worksheet: “It’s 36. It’s good.”",
+   "means": "They know the menu fits. The words for how they rounded, and how the exact cost compares, aren’t there yet.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me one price you rounded. Up or down?",
+     "move": "They point to a price and the whole dollar they used, then say or write the estimate and the exact cost with the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "Draw an arrow up or down beside each rounded price, then circle the exact cost and the estimate for one item."
+    },
+    "developing": {
+     "say": "How did you round? Is the exact cost more or less?",
+     "move": "With “I rounded ___ to ___, so the estimate is about ___,” they tell a partner about one item, then say how the exact cost compares. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "How did you estimate, and how does the exact cost compare?",
+     "move": "They explain one item’s estimate and exact cost in their own words, hear a partner’s version, and make theirs clearer once. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: the estimate and the exact cost",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "1.2",
+   "kind": "run-routine",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Pairs have filled their worksheets and found the exact cost of their two most expensive items.",
+   "means": "Compare and Connect puts the two budget checks side by side so students compare them, not just show them. IM says to emphasize the language for estimating and calculating with decimals.",
+   "say": "Look at both menus. What is the same? What is different?",
+   "runSheet": [
+    {
+     "step": "A pair who checked the estimated total against $50 shows its worksheet, then a pair who checked cost per guest against $6.25.",
+     "minutes": 3
+    },
+    {
+     "step": "Ask what is the same and what is different about each approach. Partners talk.",
+     "minutes": 2
+    },
+    {
+     "step": "Ask: “Did you look at total estimated cost, or estimated cost per person? Why?”",
+     "minutes": 2
+    },
+    {
+     "step": "A pair shows its exact cost beside its estimate. Ask: “Was your estimate too high or too low? How do you know?”",
+     "minutes": 2
+    },
+    {
+     "step": "Throughout, repeat and record students’ words for rounding, estimating and exact cost."
+    }
+   ],
+   "dont": "Let each pair read its menu, then move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Use this routine when students present their menu and share strategies for meeting the budget constraint.",
+   "rehearse": true,
+   "criteria": [
+    "Showed both budget checks, total and per guest",
+    "Asked what is the same and what is different",
+    "Set an exact cost beside an estimate"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "1.2",
+   "kind": "which-work-first",
+   "see": "On desks: some pairs checked their total against $50, some their cost per guest against $6.25.",
+   "means": "IM wants both ways heard, so the class can compare them. Neither is the right one.",
+   "say": "Start us off. How did you check your budget?",
+   "dont": "Show only the per-guest way because it’s quicker.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Select previously identified students to share two ways of meeting the budget constraint (by comparing total cost or by comparing cost per guest)."
+  },
+  {
+   "id": "m5",
+   "activityId": "1.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Pairs read their menus aloud one after another, and no one compares how they checked the budget.",
+   "means": "Showing isn’t comparing. Compare and Connect works when students say how two approaches are alike and how they differ.",
+   "say": "Who checked the total? Who checked per guest? Which was easier?",
+   "dont": "Thank each pair and call the next.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "as they identify, compare, and contrast different mathematical approaches, representations, and language.",
+   "rehearse": true,
+   "criteria": [
+    "Asked students to compare two menus",
+    "Pointed them to how the budget checks differ",
+    "Didn’t move to the next pair without a comparison"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "1.1",
+   "type": "error",
+   "says": "“$1.85 is about $1.”",
+   "why": "They read only the dollars in front of the decimal point.",
+   "shows": "They know the 1 means dollars. Rounding to the closer dollar is the next step.",
+   "from": "im",
+   "evidence": "Others may round to $1.00 because “1” is the dollar amount in front of the decimal point."
+  },
+  {
+   "activityId": "1.1",
+   "type": "almost",
+   "says": "“About $5 and about $5 is $10, so yes.”",
+   "why": "The estimate is good, but $10 is the limit, so “about” can’t decide.",
+   "shows": "They can estimate a sum. Knowing when to be exact is the next step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "1.1",
+   "type": "build",
+   "says": "“$3.25 + $1.85 = $5.10, and 5 × $0.99 = $4.95. That’s $10.05, so no.”",
+   "why": "They found the exact cost because the estimate was too close.",
+   "shows": "Adding and multiplying decimals exactly, and when it is needed.",
+   "from": "im",
+   "evidence": "No, one pretzel and one drink cost $5.10. Five bags of popcorn cost $4.95."
+  },
+  {
+   "activityId": "1.1",
+   "type": "stretch",
+   "says": "“5 bags at $0.99 is $5 minus 5 cents.”",
+   "why": "They see $0.99 as 1 cent less than $1.",
+   "shows": "Using the structure of the number to calculate exactly in their head.",
+   "from": "premo"
+  },
+  {
+   "activityId": "1.2",
+   "type": "error",
+   "says": "“1 bag of corn” for 8 ears, sold 6 to a bag.",
+   "why": "They priced one bag without asking if it is enough.",
+   "shows": "They can read the advertised price. Matching packs to guests is new.",
+   "from": "im",
+   "evidence": "Consider reviewing serving size and going over the second example in the table, in which the quantity sold is in bulk."
+  },
+  {
+   "activityId": "1.2",
+   "type": "almost",
+   "says": "“33 cents and a remainder of 2 cents” for one ear.",
+   "why": "Whole-number division leaves the remainder as cents.",
+   "shows": "The right division. Sharing the last 2 cents finishes it.",
+   "from": "im",
+   "evidence": "Prompt them to think about how the remainder could be divided as well."
+  },
+  {
+   "activityId": "1.2",
+   "type": "build",
+   "says": "“Beef: 4 · 6 = 24, and 24 ÷ 8 = 3 per person.”",
+   "why": "They rounded $5.89 to $6 before multiplying and dividing.",
+   "shows": "Estimating a product and a quotient with money.",
+   "from": "im",
+   "evidence": "Determine estimated costs: rounding"
+  },
+  {
+   "activityId": "1.2",
+   "type": "build",
+   "says": "“$4.50 per person is less than $6.25, so we’re on budget.”",
+   "why": "They compared cost per guest instead of the total.",
+   "shows": "One of IM’s two budget checks, and why it works.",
+   "from": "im",
+   "evidence": "or by comparing cost per guest to $6.25"
+  },
+  {
+   "activityId": "1.2",
+   "type": "almost",
+   "says": "“23.56 + 5.78 = 28.134.”",
+   "why": "They added dollars and cents apart but didn’t trade 100 cents for a dollar.",
+   "shows": "A good strategy. 134 cents is $1.34, so the total is $29.34.",
+   "from": "premo"
+  },
+  {
+   "activityId": "1.2",
+   "type": "stretch",
+   "says": "“Every estimate is too high and it’s still under $6.25, so the real cost fits.”",
+   "why": "They rounded up on purpose so the estimate is safe.",
+   "shows": "Predicting the budget without exact costs, IM’s question 5.",
+   "from": "im",
+   "evidence": "all estimates per guest could be made too large"
+  },
+  {
+   "activityId": "1.2",
+   "type": "language",
+   "says": "“It’s 36. It’s good.”",
+   "why": "The idea is ahead of the words.",
+   "shows": "They know the menu fits the $50 budget.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Pairs plan a dinner for 8 guests on a $50 budget from a grocery circular: 1 main dish, 2 sides, 1 dessert. They decide how much of each to buy, then fill a worksheet with estimated subtotals and cost per person.",
+  "question": "How will most pairs round the prices on their worksheet?",
+  "countQuestion": "How many pairs will round each price to the closer whole dollar?",
+  "countUnit": "pairs will round to the closer whole dollar.",
+  "tell": "If few do, prices were read by the dollars in front of the decimal point, so estimates run low. That starts in the warm-up: the first moment you’ll rehearse.",
+  "activityIds": [
+   "1.1",
+   "1.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR7: Compare and Connect",
+  "phase": "synthesis",
+  "produceToday": [
+   "estimate",
+   "exact cost",
+   "round",
+   "about"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "When pairs show their menus, they point to one price and the whole dollar they used. They say or write the estimate and the exact cost. They can work it out first in any language they share with a partner.",
+    "frame": "I rounded ___ to ___. The estimate is about ___.",
+    "does": "They can point to a price and say or write the numbers, like $5.89 and $6.",
+    "reaching": "Saying how they rounded, and whether the exact cost is more or less.",
+    "stretch": "I rounded ___ up, so the exact cost is less than the estimate."
+   },
+   "developing": {
+    "entry": "They tell a classmate how another pair estimated and checked its budget, and whether theirs did the same. They can work it out first in any language they share with a partner.",
+    "frame": "I rounded ___ to ___, so the estimate is about ___.",
+    "does": "They can tell a partner, in short phrases, how they got one subtotal.",
+    "reaching": "Saying the estimate and the exact cost with the frame, and how they compare.",
+    "stretch": "I found the exact cost by ___, and it is ___ than the estimate because I rounded ___."
+   },
+   "expanding": {
+    "entry": "They compare another pair’s menu with theirs aloud: how each estimated, how each checked the budget, and which way was easier. They can work it out first in any language they share with a partner.",
+    "frame": "To find the exact cost, I ___, which is ___ than my estimate because ___.",
+    "does": "They can explain their whole worksheet in their own words.",
+    "reaching": "Comparing two budget checks and saying why both work, using “estimate” and “exact cost.”",
+    "stretch": "Whereas the estimate rounds ___, the exact cost ___, so the estimate is too ___ by ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "1.1",
+   "note": "Keep it short: one way for each question, then move on. Make sure someone shares the exact $10.05."
+  },
+  {
+   "activityId": "1.2",
+   "note": "IM’s own cut: pre-select some items, such as the main dish, so pairs choose faster. Never cut question 4, the exact cost, or the class comparison of budget checks."
+  }
+ ],
+ "neverCut": [
+  "Deciding quantities before estimating",
+  "The estimated total and cost per person",
+  "Question 4: the exact cost of two items",
+  "Comparing the two budget checks as a class"
+ ],
+ "inClass": {
+  "launch": "“Decide how much of each first. Then round and estimate.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m2",
+   "m4",
+   "m6"
+  ],
+  "sequence": [
+   "A pair who checked the estimated total against $50",
+   "A pair who checked cost per guest against $6.25",
+   "A pair whose exact cost came out more than its estimate"
+  ]
+ },
+ "beforeClass": [
+  "Pick up grocery circulars, one per pair, or set up grocery ads online (IM).",
+  "For Compare and Connect: board space for two worksheets side by side.",
+  "Know the answers: warm-up $12.18 and $10.05; $6.25 per guest; IM’s sample exact cost, $29.34."
+ ]
+}

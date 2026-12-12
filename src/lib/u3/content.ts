@@ -24,6 +24,7 @@ import im14 from '../../../content/u3/im/6.3.14.json';
 import im15 from '../../../content/u3/im/6.3.15.json';
 import im16 from '../../../content/u3/im/6.3.16.json';
 import im17 from '../../../content/u3/im/6.3.17.json';
+import im6_5_1 from '../../../content/g6u5/im/6.5.1.json';
 import premo1 from '../../../content/u3/premo/6.3.1.json';
 import premo2 from '../../../content/u3/premo/6.3.2.json';
 import premo3 from '../../../content/u3/premo/6.3.3.json';
@@ -41,6 +42,7 @@ import premo14 from '../../../content/u3/premo/6.3.14.json';
 import premo15 from '../../../content/u3/premo/6.3.15.json';
 import premo16 from '../../../content/u3/premo/6.3.16.json';
 import premo17 from '../../../content/u3/premo/6.3.17.json';
+import premo6_5_1 from '../../../content/g6u5/premo/6.5.1.json';
 import img1 from '../../../content/u3/images/6.3.1.json';
 import img2 from '../../../content/u3/images/6.3.2.json';
 import img3 from '../../../content/u3/images/6.3.3.json';
@@ -58,6 +60,7 @@ import img14 from '../../../content/u3/images/6.3.14.json';
 import img15 from '../../../content/u3/images/6.3.15.json';
 import img16 from '../../../content/u3/images/6.3.16.json';
 import img17 from '../../../content/u3/images/6.3.17.json';
+import img6_5_1 from '../../../content/g6u5/images/6.5.1.json';
 
 const IMAGES: Record<string, Record<string, string>> = {
   '6.3.1': img1,
@@ -77,6 +80,7 @@ const IMAGES: Record<string, Record<string, string>> = {
   '6.3.15': img15,
   '6.3.16': img16,
   '6.3.17': img17,
+  '6.5.1': img6_5_1,
 };
 
 export const UNIT = unitJson as unknown as Unit;
@@ -109,6 +113,7 @@ const IM: Record<string, ImLesson> = {
   '6.3.15': im15 as unknown as ImLesson,
   '6.3.16': im16 as unknown as ImLesson,
   '6.3.17': im17 as unknown as ImLesson,
+  '6.5.1': im6_5_1 as unknown as ImLesson,
 };
 const PREMO: Record<string, PremoLesson> = {
   '6.3.1': premo1 as unknown as PremoLesson,
@@ -128,6 +133,7 @@ const PREMO: Record<string, PremoLesson> = {
   '6.3.15': premo15 as unknown as PremoLesson,
   '6.3.16': premo16 as unknown as PremoLesson,
   '6.3.17': premo17 as unknown as PremoLesson,
+  '6.5.1': premo6_5_1 as unknown as PremoLesson,
 };
 
 /** Lessons with both layers, in unit order. */

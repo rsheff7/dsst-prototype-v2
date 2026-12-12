@@ -20,6 +20,7 @@ import v14 from '../../../content/u3/v13/6.3.14.json';
 import v15 from '../../../content/u3/v13/6.3.15.json';
 import v16 from '../../../content/u3/v13/6.3.16.json';
 import v17 from '../../../content/u3/v13/6.3.17.json';
+import v6_5_1 from '../../../content/g6u5/v13/6.5.1.json';
 
 const V13: Record<string, V13Lesson> = {
   '6.3.1': v1 as unknown as V13Lesson,
@@ -39,6 +40,7 @@ const V13: Record<string, V13Lesson> = {
   '6.3.15': v15 as unknown as V13Lesson,
   '6.3.16': v16 as unknown as V13Lesson,
   '6.3.17': v17 as unknown as V13Lesson,
+  '6.5.1': v6_5_1 as unknown as V13Lesson,
 };
 
 export const getV13 = (code: string): V13Lesson | null => V13[code] ?? null;
