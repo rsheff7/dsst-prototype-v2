@@ -1,0 +1,454 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 18.3 (Organizing Work). Students use the distributive property with negative terms, filling one box per term, and the synthesis connects ½(8y − x − 12) with ½(8y + −x + −12). The cool-down’s second question asks the same of 5(−2x − 3). 18.1 is the warm-up; 18.2 is the other activity.",
+  "18.2 was the other candidate: it carries IM goal 2 and the lesson synthesis builds on it. But IM writes that students “recall” the idea there; it is Building On 7.NS.A.1.c and Building Towards 7.EE.A.1, while 18.3 Addresses 7.EE.A.1. 18.3’s synthesis also brings 18.2’s idea back.",
+  "IM’s English-learner support for 18.3 is MLR7 Compare and Connect, in the synthesis. The run-routine (m7) follows IM’s support; the breakdown (m12) is answers read out with the last two questions never compared.",
+  "Testable object: each student’s filled-in boxes for the second and third questions. IM’s synthesis tests them: it shows one product at a time, then asks how students approached the last question and highlights that the two questions have the same answer.",
+  "Goal: IM gives two learning goals. The cool-down tests both: question 1 (select all expressions equivalent to 4 − x) rests on rewriting subtraction and the commutative property; question 2 (5(−2x − 3)) is the distributive property with negative coefficients. Goal 1 names both properties, so the CLO is built on it. Goal 2 is 18.2 and the lesson synthesis.",
+  "unit.json has no language-progression entry for Lesson 18, and no productive terms (only “term”, receptive). So the CLO function comes from IM goal 1, which starts “Explain”. Precise terms are Premo’s choice from IM’s text: “term” (the lesson’s glossary word), “distributive property” and “opposite” (“adding the opposite”).",
+  "IM gives no anticipated misconceptions for any activity in this lesson. IM’s own moments: the Number Talk running out of time (m2, IM’s narrative), “add negative 10” not coming up (m3, IM’s synthesis), Kiran’s rewrite (m4, IM’s 18.2 response), the area doubt (m10, IM’s launch), Compare and Connect (m7) and its breakdown (m12). Premo’s: 10 − −30 as −20 (m1), “you can’t switch them” (m5), 4y − ½x − −6 (m8), 4y + −½x + 6 (m9) and the language moment (m11).",
+  "Math checked: warm-up, −30 + −10 and −10 + −30 are −40; −30 − 10 is −30 + −10, so −40; 10 − −30 is 10 + 30, so 40. 18.2: 7¾ + 3⅚ − 1¾ is 9⅚ (7¾ − 1¾ is 6). Kiran’s 7¾ + 1¾ − 3⅚ is 9½ − 3⅚, which is 5⅔, so it is not equivalent. 7¾ + −1¾ + 3⅚ is 9⅚.",
+  "18.3: launch, 2 · 5 + 2 · 3 is 16, and 2(5 + 3) is 16. ½(8y + x + 12) is 4y + ½x + 6; ½(8y + −x + −12) is 4y + −½x + −6; ½(8y − x − 12) is 4y − ½x − 6, the same. m8’s 4y − ½x − −6 is 4y − ½x + 6, so the sign is used twice. Extension: (3 + 17 + 9 + 11) ÷ 4 is 10; the four dates x − 7, x + 7, x − 1, x + 1 add to 4x.",
+  "Lesson synthesis: x + 2 − 3x − 10 is −2x − 8, and x + 3x − 2 − 10 is 4x − 12, so they are not equivalent; x + −3x + 2 + −10 is −2x − 8. Cool-down: 4 − x is 4 + −x and −x + 4 (b, c); x − 4, −4 + x and 4 + x are not. 5(−2x − 3) is −10x − 15.",
+  "IM’s text: the 18.2 English-learner support says “communicative property of addition”; it means the commutative property. Kiran’s rewrite in 18.2 is not equivalent, by design: IM’s response names the mistake. IM’s 18.3 synthesis writes ½(8y + -x + -12) with plain minus signs where the task uses raised negatives.",
+  "Mode: IM goal 1 says “orally, in writing, and using other representations”; the checker reads it as “in writing”, as in 7.6.11. The CLO’s mode is “in writing”.",
+  "Equations and expressions are written in plain text in this file (no TeX), with “−” for negatives and subtraction and ½, ¾, ⅚ for fractions, so Collab shows them as they are."
+ ],
+ "crux": "18.3",
+ "cruxWhy": "18.3 is where students use the distributive property with negative terms, one box per term. The cool-down asks the same of 5(−2x − 3). IM’s language support for 18.3 is Compare and Connect, in the synthesis.",
+ "object": {
+  "name": "each student’s filled-in boxes",
+  "what": "Each student’s boxes for ½(8y + −x + −12) and ½(8y − x − 12): ½ times each term, sign and all, and the expression they make. The synthesis compares the two."
+ },
+ "goal": "Students use the distributive property on expressions with negative terms, like ½(8y − x − 12), multiplying one term at a time. They explain why subtracting a term is adding its opposite.",
+ "rigorCheck": "Does every student still fill each box with its sign and say why the last two questions have the same answer?",
+ "watchFor": {
+  "18.1": "Reading 10 − −30 as 10 − 30, and saying −20.",
+  "18.2": "Accepting Kiran’s 7¾ + 1¾ − 3⅚: numbers moved, sign left behind.",
+  "18.3": "Writing 4y − ½x − −6: one minus sign used twice."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "18.1",
+   "kind": "student-thinking",
+   "see": "On the last problem, a student signals: “10 − −30 is −20. Ten take away thirty.”",
+   "means": "They read subtracting −30 as subtracting 30. Subtracting −30 is the same as adding 30, so 10 − −30 is 40.",
+   "say": "What could you add instead of subtracting −30?",
+   "dont": "Tell them two negatives make a positive.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked the student to rewrite the subtraction as an addition",
+    "Let them find the value themselves",
+    "Didn’t give them a sign rule to memorize"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "18.1",
+   "kind": "routine-breakdown",
+   "routine": "Number Talk",
+   "see": "Three minutes in, the class is still sharing ways to do −30 + −10. Nobody has seen 10 − −30.",
+   "means": "The Number Talk has spent its time on the easiest problem. IM says to gather two or three strategies per problem and save time for the last.",
+   "say": "One more way for this one, then the last problem.",
+   "dont": "Hear every strategy for every problem.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Consider gathering only two or three different strategies per problem, saving most of the time for the final question."
+  },
+  {
+   "id": "m3",
+   "activityId": "18.1",
+   "kind": "teacher-move",
+   "see": "Every strategy shared for −30 − 10 counts back on a number line. No one says “add negative 10.”",
+   "means": "The idea the lesson needs later hasn’t come up. IM says to mention it, and that subtraction isn’t commutative, even if students don’t.",
+   "say": "Subtract 10 can be rewritten add negative 10. Does that match?",
+   "dont": "Leave it unsaid because no student said it.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Mention these points even if students do not bring them up."
+  },
+  {
+   "id": "m4",
+   "activityId": "18.2",
+   "kind": "student-thinking",
+   "see": "A student writes Kiran’s rewrite as their answer: “7¾ + 1¾ − 3⅚. Same numbers, so it’s equivalent.”",
+   "means": "They moved the numbers but left the subtraction sign in place. Now 3⅚ is subtracted, not 1¾, and the value drops from 9⅚ to 5⅔.",
+   "say": "Which number was subtracted at the start? Which is subtracted now?",
+   "dont": "Tell them Kiran is wrong.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "What doesn’t work is moving the numbers but leaving the subtraction sign in the same place.",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the original expression",
+    "Let them find which number is now subtracted",
+    "Didn’t judge Kiran’s rewrite for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "18.2",
+   "kind": "student-thinking",
+   "see": "A student says: “You can’t switch them. Lin said 2 − 3 isn’t 3 − 2.”",
+   "means": "They are right that subtraction isn’t commutative. They haven’t used Kiran’s idea: rewritten as adding −1¾, it is addition, which is.",
+   "say": "What did Kiran say 2 − 3 is equal to?",
+   "dont": "Agree with Lin and move on.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m6",
+   "activityId": "18.2",
+   "kind": "student-thinking",
+   "see": "A student writes 7¾ + 3⅚ + −1¾, then reorders it as 7¾ + 1¾ + −3⅚.",
+   "means": "They rewrote the subtraction, then moved the negative sign to a different number. The sign has to stay with the 1¾.",
+   "say": "Which number had the negative sign before you reordered?",
+   "dont": "Move the sign back for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m7",
+   "activityId": "18.3",
+   "kind": "run-routine",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Quiet work is ending. Some students filled the boxes for the last question directly. Others rewrote 8y − x − 12 as 8y + −x + −12 first.",
+   "means": "Compare and Connect (MLR 7) sets the last two questions side by side. IM says to ask what is the same and what is different.",
+   "say": "Let’s compare your boxes for the last two questions.",
+   "runSheet": [
+    {
+     "step": "Show one student’s boxes for the second question, one product at a time (IM)."
+    },
+    {
+     "step": "Ask students to share how they approached the last question (IM)."
+    },
+    {
+     "step": "Call a student who rewrote 8y − x − 12 as 8y + −x + −12 first."
+    },
+    {
+     "step": "Ask: “What is the same and what is different?” about the two questions (IM)."
+    },
+    {
+     "step": "Connect: subtracting a term is adding its opposite, so the answers match (IM)."
+    }
+   ],
+   "dont": "Read out each answer and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Use this routine when students present their expressions.",
+   "rehearse": true,
+   "criteria": [
+    "Chose students’ boxes for both questions before the discussion",
+    "Asked students to compare the last two questions",
+    "Connected subtracting a term to adding its opposite"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "18.3",
+   "kind": "student-thinking",
+   "see": "For the last question, a student’s boxes read 4y, −½x, −6. Below them they write: 4y − ½x − −6.",
+   "means": "They put each sign in the box and kept the minus in front too. Each sign got used twice: 4y − ½x − −6 is 4y − ½x + 6.",
+   "say": "Read the last box. Then read the end of your expression.",
+   "dont": "Cross out the extra minus for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked the student to compare the box with the expression",
+    "Let them find the sign they used twice",
+    "Didn’t fix the expression for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "18.3",
+   "kind": "student-thinking",
+   "see": "In the second question, a student writes 4y + −½x + 6: “Half of 12 is 6.”",
+   "means": "They multiplied ½ by 12, not by −12. The term above the box is −12, so the box holds −6.",
+   "say": "What term is above the last box?",
+   "dont": "Write the negative sign in for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m10",
+   "activityId": "18.3",
+   "kind": "student-thinking",
+   "see": "A student stops at the second diagram: “A side can’t be −x long. This isn’t a real rectangle.”",
+   "means": "They tie the boxes to area. IM says area doesn’t work well with negative numbers, but the distributive property still holds.",
+   "say": "The boxes organize the work. Multiply ½ by each term anyway.",
+   "dont": "Agree that the question can’t be done.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Tell students that when we are working with negative numbers, thinking about area doesn’t work so well, but the distributive property still holds when there are negative numbers."
+  },
+  {
+   "id": "m11",
+   "activityId": "18.3",
+   "kind": "language",
+   "routine": "MLR7: Compare and Connect",
+   "see": "In the discussion, a student explains the last question: “4y − ½x − 6. Same as before, just with minuses.”",
+   "means": "The answer is right, but “just with minuses” hides why. Subtracting x is adding the opposite, −x, so the boxes hold the same products.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to each box. What did you multiply?",
+     "move": "They point to each box and say the product with “I multiply ___ by ___.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "They circle each minus sign together with the term after it, in one color."
+    },
+    "developing": {
+     "say": "Which terms are negative? What did you multiply in each box?",
+     "move": "With the supports for their level, they say each term with its sign, then the product in its box. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write “+ −” above each subtraction sign, then point to each box."
+    },
+    "expanding": {
+     "say": "Say why the last two questions have the same answer.",
+     "move": "They explain that subtracting a term is adding its opposite, so both sets of boxes hold the same products. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write both expressions one above the other and draw an arrow from each minus to its negative term."
+    }
+   },
+   "dont": "Say “subtracting is adding the opposite” for them and move on.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what was multiplied in each box",
+    "Matched the way in to the student’s level",
+    "Didn’t give the reason for them"
+   ]
+  },
+  {
+   "id": "m12",
+   "activityId": "18.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Two students read out answers: “4y + −½x + −6.” “4y − ½x − 6.” Nobody says they are the same.",
+   "means": "Compare and Connect (MLR 7) has slipped: answers are shared, but the two questions are never compared, so nothing connects them.",
+   "say": "What is the same and what is different?",
+   "dont": "Thank each student and call the next.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "Help students connect how the expressions that have a subtraction operation are equivalent to expressions that add its additive inverse.",
+   "rehearse": true,
+   "criteria": [
+    "Asked students to compare the last two questions",
+    "Pointed them to where the two answers connect",
+    "Didn’t move on after the answers alone"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "18.1",
+   "type": "build",
+   "says": "“−30 − 10 is −40. Subtracting 10 is the same as adding −10.”",
+   "why": "They rewrite subtraction as adding the opposite.",
+   "shows": "They have the idea this lesson uses on expressions.",
+   "from": "im",
+   "evidence": "because subtracting 10 is the same as adding -10"
+  },
+  {
+   "activityId": "18.1",
+   "type": "error",
+   "says": "“10 − −30 is −20.”",
+   "why": "They read subtracting −30 as subtracting 30.",
+   "shows": "They can subtract whole numbers. Subtracting a negative is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.1",
+   "type": "build",
+   "says": "“−10 + −30 is −40, because addition is commutative.”",
+   "why": "They see the second sum is the first, switched.",
+   "shows": "They know addition can be done in any order.",
+   "from": "im",
+   "evidence": "because addition is commutative."
+  },
+  {
+   "activityId": "18.2",
+   "type": "error",
+   "says": "7¾ + 1¾ − 3⅚, written as equivalent.",
+   "why": "They move the numbers but leave the subtraction sign in place.",
+   "shows": "They see that 7¾ and 1¾ are easy to combine. Moving the sign with its number is next.",
+   "from": "im",
+   "evidence": "What doesn’t work is moving the numbers but leaving the subtraction sign in the same place."
+  },
+  {
+   "activityId": "18.2",
+   "type": "build",
+   "says": "7¾ + 3⅚ + (−1¾)",
+   "why": "They rewrite subtracting 1¾ as adding −1¾.",
+   "shows": "They can turn subtraction into addition.",
+   "from": "im",
+   "evidence": "Students recall that subtracting a number (or expression) is the same as adding its additive inverse."
+  },
+  {
+   "activityId": "18.2",
+   "type": "almost",
+   "says": "“You can’t switch them. 2 − 3 isn’t 3 − 2.”",
+   "why": "They know subtraction isn’t commutative, as Lin says.",
+   "shows": "They know order matters in subtraction. Adding the opposite first is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.2",
+   "type": "error",
+   "says": "7¾ + 3⅚ + −1¾, reordered as 7¾ + 1¾ + −3⅚.",
+   "why": "They move the negative sign to a different number.",
+   "shows": "They can rewrite subtraction. Keeping the sign with its number is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.2",
+   "type": "stretch",
+   "says": "“7¾ + −1¾ is 6, so the whole thing is 9⅚.”",
+   "why": "They reorder the addition to make the sum easy.",
+   "shows": "They use the commutative property to make a calculation simpler.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.3",
+   "type": "build",
+   "says": "½(8y + x + 12) and 4y + ½x + 6",
+   "why": "They write the area as a product and as a sum of the parts.",
+   "shows": "They can use the distributive property with positive terms.",
+   "from": "im",
+   "evidence": "Remind students that thinking about area gives us a way to understand the distributive property."
+  },
+  {
+   "activityId": "18.3",
+   "type": "error",
+   "says": "4y + −½x + 6",
+   "why": "They multiply ½ by 12, not by −12.",
+   "shows": "They multiply every term. Keeping each term’s sign is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.3",
+   "type": "error",
+   "says": "4y − ½x − −6",
+   "why": "They put each sign in the box and keep the minus in front too.",
+   "shows": "They multiply ½ by −12 correctly. Using each sign once is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "18.3",
+   "type": "almost",
+   "says": "“A side can’t be −x long. That’s not a real rectangle.”",
+   "why": "They tie the boxes to area.",
+   "shows": "They know how area works. That the boxes still organize the work is next.",
+   "from": "im",
+   "evidence": "even with negative numbers where thinking in terms of area breaks down."
+  },
+  {
+   "activityId": "18.3",
+   "type": "build",
+   "says": "“8y − x − 12 is 8y + −x + −12, so it’s the same answer.”",
+   "why": "They rewrite subtraction as adding the opposite first.",
+   "shows": "They connect the warm-up to expressions.",
+   "from": "im",
+   "evidence": "Highlight responses where students noticed that"
+  },
+  {
+   "activityId": "18.3",
+   "type": "language",
+   "says": "“4y − ½x − 6. Same as before, just with minuses.”",
+   "why": "The work is ahead of the words for negative terms.",
+   "shows": "They see the two questions match. Naming the opposite is next.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Students fill boxes to multiply ½ by each term of ½(8y + −x + −12), then ½(8y − x − 12). Then the class compares the two.",
+  "question": "What will students write in the boxes, and below them, for ½(8y − x − 12)?",
+  "countQuestion": "How many students will get the same answer for the last two questions?",
+  "countUnit": "students will get the same answer for the last two questions.",
+  "tell": "If few do, the slips are likely signs, like 4y − ½x − −6. Ask them to read the last box: the fourth moment you’ll rehearse.",
+  "activityIds": [
+   "18.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR7: Compare and Connect",
+  "phase": "synthesis",
+  "produceToday": [
+   "term",
+   "distributive property",
+   "opposite",
+   "negative",
+   "each",
+   "so",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In the discussion, they point to their boxes and say the product in each one. They can work it out first in any language they share with a partner.",
+    "frame": "I multiply ___ by each term. The products are ___, ___ and ___.",
+    "does": "They can fill a box and point to its term.",
+    "reaching": "Saying each term with its sign, one box at a time.",
+    "stretch": "Subtracting ___ is adding ___, so I multiply ___ by ___."
+   },
+   "developing": {
+    "entry": "In the discussion, they say each product with their supports, then how the last two questions are alike. They can work it out first in any language they share with a partner.",
+    "frame": "I used the distributive property: I multiplied ___ by each term, so I got ___.",
+    "does": "They can say an expression and one product they found.",
+    "reaching": "Saying why a subtracted term goes in its box as a negative.",
+    "stretch": "The last two questions have the same answer because subtracting a term is adding its opposite, ___."
+   },
+   "expanding": {
+    "entry": "In the discussion, they explain their boxes and compare them with a classmate’s for the other question. They can work it out first in any language they share with a partner.",
+    "frame": "Using the distributive property, I multiplied ___ by each term, sign and all, to get ___. This matches ___ because ___.",
+    "does": "They can explain how they used the distributive property.",
+    "reaching": "Connecting subtracting a term with adding its opposite, across both questions.",
+    "stretch": "This works for any expression with subtraction because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "18.1",
+   "note": "If short, gather one strategy per problem and save the time for 10 − −30. Keep “add negative 10.”"
+  },
+  {
+   "activityId": "18.2",
+   "note": "If short, skip working out Lin’s way with common denominators. Keep the rewrite and the reordering."
+  },
+  {
+   "activityId": "18.3",
+   "note": "Three Reads is tight in 15 minutes: one question per read. If short, keep the launch rectangle brief. Never cut comparing the last two questions."
+  }
+ ],
+ "neverCut": [
+  "Comparing the last two questions",
+  "Filling each box with its term’s sign",
+  "Rewriting subtraction as adding the opposite",
+  "Sharing a strategy for 10 − −30"
+ ],
+ "inClass": {
+  "launch": "Fill one box at a time: ½ times the term above it, sign and all.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m8",
+   "m11",
+   "m12"
+  ],
+  "sequence": [
+   "A student’s boxes for the second question, one product at a time",
+   "A student who filled the boxes for the last question directly",
+   "A student who rewrote the subtraction as adding the opposite first"
+  ]
+ },
+ "beforeClass": [
+  "For the warm-up: the four problems, to show one at a time (IM).",
+  "For the warm-up: sticky notes or mini whiteboards, for students who need them (IM).",
+  "For 18.2: the expression 7¾ + 3⅚ − 1¾, for all to see (IM).",
+  "For 18.3: the rectangle with sides 2 and 5 + 3, for all to see, with room for the partial products (IM).",
+  "For 18.3: space on the board beside each question to write students’ words.",
+  "For the lesson synthesis: x + 2 − 3x − 10 and x + 3x − 2 − 10, for all to see (IM)."
+ ]
+}

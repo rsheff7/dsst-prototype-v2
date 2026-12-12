@@ -1,0 +1,578 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 15.3, as in Premo’s layer. IM’s English-learner support for 15.3 is MLR7 Compare and Connect, in the synthesis. Per D1 the synthesis runs as MLR2 Collect and Display, and IM’s questions (what is the same and what is different; which numbers check the direction) are its last moves, as in 7.6.9. The Three Reads card reads the directions and the four inequalities, since every crux has one.",
+  "CLO: imGoal is IM goal 3, copied verbatim. It is the goal the cool-down tests (decide whether each solution is x < 2.5 or x > 2.5). Its mode is IM’s: orally, so “out loud”.",
+  "Function: justify, from unit.json’s language progression for Lesson 15 (“reasoning about solutions to inequalities”). Precise terms: “open circle” and “closed circle” are unit.json’s productive term for Lesson 15 (“open / closed circle”); “boundary” and “test” are from IM’s text (“boundary point”, “test a value”).",
+  "Frames are in words with no digits, so they work for all four 15.3 inequalities, the cool-down and the lesson-synthesis check.",
+  "Exemplar checked: −4x + 5 = 25 gives −4x = 20, so −5; at 0, 5 ≥ 25 is false, so x ≤ −5, closed circle. Posted sentence uses 15.3’s third inequality, 3(x + 4) > 17.4: boundary 1.8; at 0, 12 > 17.4 is false, so x > 1.8, open circle. Lesson-synthesis check uses IM’s summary example 3(10 − 2x) < 18: boundary 2; at 0, 30 < 18 is false, so x > 2. It shares no number above 2 with the cool-down.",
+  "Timing: 15.3 is 15 minutes in IM: 5–10 minutes of quiet work, partner sharing, then a whole-class discussion. Three Reads at the launch adds to it; keep each read to one question. A reviewer should check it fits.",
+  "Talk moments: IM’s launch gives partner sharing after quiet work, then the whole-class discussion.",
+  "NEW student work, Premo’s: 4 left out of the warm-up (m2), the −3(x − 4/3) sign slip (m8), “It’s less than, so I shaded left” (m10), the open circle at −5, and the words on the synthesis card beside −4x + 5 ≥ 25.",
+  "Non-crux activities carry no language supports (D7)."
+ ],
+ "story": "Lesson 14 found boundaries for inequalities in contexts. Lesson 15 solves inequalities without context, many with negatives, by finding the boundary and testing a value; Lesson 16 interprets them.",
+ "previous": "In Lessons 13 and 14, students tested values in inequalities and graphed solutions. Today they find the boundary first, then test one value.",
+ "clo": {
+  "imGoal": "Generalize (orally) that you can solve an inequality of the form $px+q \\gt r$ or $px+q \\lt r$ by solving the equation $px+q=r$ and then testing a value to determine the direction of the inequality in the solution.",
+  "function": "justify",
+  "functions": [
+   "Justify/support"
+  ],
+  "demand": "Justify which side of the boundary holds the solutions: name the boundary, the value tested, and whether it made the inequality true.",
+  "mortar": [
+   "when",
+   "so",
+   "because"
+  ],
+  "noticing": "Compare “It’s less than, so I shaded left” with “I tested 0, and the inequality was true, so the solutions are less than 7/2.” Which one shows why?",
+  "board": {
+   "content": "We will solve inequalities by finding the boundary, then testing a value on one side.",
+   "language": "We will justify out loud which side holds the solutions, using “boundary,” “test” and “closed circle.”"
+  },
+  "mode": "out loud",
+  "precise": [
+   "boundary",
+   "test",
+   "open circle",
+   "closed circle"
+  ],
+  "informal": [
+   "flip the sign",
+   "the switch point",
+   "the dot",
+   "shade that way",
+   "it works"
+  ],
+  "exemplar": "I solved −4x + 5 = 25 to find the boundary, −5. When I tested 0, the inequality was false, so the solutions are less than or equal to the boundary, with a closed circle.",
+  "lookFor": "Picks x < 2.5 for −4x + 5 > −5 and x > 2.5 for −25 > −5(x + 2.5). Tests a value on one side of 2.5, like 0.",
+  "posted": {
+   "sentence": "The boundary is 1.8. I tested 0, and the inequality was false, so the solutions are greater than 1.8, with an open circle."
+  }
+ },
+ "activities": [
+  {
+   "id": "15.1",
+   "strategies": [
+    "Test each value in −x ≥ −4: −3 gives 3 ≥ −4, which is true.",
+    "Compare with x ≥ 4: the solutions go in the opposite direction (IM).",
+    "Find where both sides are equal, at 4, then test a point on each side (IM)."
+   ],
+   "barriers": [
+    "Negatives make the solutions hard to predict (IM).",
+    "Reading ≥ as “greater than” and leaving out the boundary."
+   ],
+   "misconceptions": [
+    "Predicting x ≥ −4 because of the negative signs (IM: incorrect because of the sign).",
+    "Leaving out 4: reading ≥ as >, so −4 ≥ −4 seems false."
+   ],
+   "backPocket": [
+    "Test −4.001 and 4.001. Which one makes it true?",
+    "Read the symbol aloud. Is −4 equal to −4?"
+   ],
+   "momentIds": [
+    "m1"
+   ],
+   "grouping": "3 minutes of quiet work, then a whole-class discussion (IM).",
+   "monitor": "Look for predictions that are wrong because of the sign (IM). Note who leaves out 4."
+  },
+  {
+   "id": "15.2",
+   "strategies": [
+    "Find where x − 3 equals −2 in the table: that value, 1, is the boundary (IM).",
+    "Test one number past the boundary instead of the whole table (IM).",
+    "Predict first, then check the prediction with the table."
+   ],
+   "barriers": [
+    "Reading the two rows of a table at different times (IM).",
+    "The table shows only whole numbers; values between them are solutions too (IM)."
+   ],
+   "misconceptions": [
+    "Writing x > 2, where x − 3 first passes −2 in the table (IM).",
+    "Graphing only whole-number solutions (IM).",
+    "Turning the last two questions into “with a negative, flip the sign” (IM: resist this).",
+    "Predicting x < −3 for −2x < 6, carried over from 2x < 6."
+   ],
+   "backPocket": [
+    "Is 1.1 a solution? Test it.",
+    "Is 2.5 a solution too? What about 10?",
+    "How could you check that with one test value?",
+    "Test −4 in −2x < 6. Is it a solution?"
+   ],
+   "momentIds": [
+    "m3"
+   ],
+   "grouping": "5–10 minutes of quiet work, with optional pauses after each question, then a whole-class discussion (IM).",
+   "monitor": "Note who writes x > 2, who graphs only dots, and whose −2x < 6 table changes their prediction."
+  },
+  {
+   "id": "15.3",
+   "strategies": [
+    "Solve the related equation for the boundary, then test a value on one side (IM).",
+    "Test a value on each side to confirm, like 0 and −7 for −4x + 5 ≥ 25 (IM).",
+    "Extension: write inequalities whose solution is x > −10, like −5x < 50 (IM)."
+   ],
+   "barriers": [
+    "Negative coefficients make the direction hard to predict (IM).",
+    "Fractions and decimals in the equations; IM allows calculators (IM).",
+    "Words: “boundary,” “test,” “open circle,” “closed circle.”"
+   ],
+   "misconceptions": [
+    "Copying the symbol: x ≥ −5 for −4x + 5 ≥ 25, without testing a value.",
+    "A sign slip in −3(x − 4/3) ≤ 6: writing −3x − 4, so the boundary comes out −10/3.",
+    "Choosing the side from the symbol: “It’s less than, so I shaded left.”",
+    "An open circle at −5 for −4x + 5 ≥ 25."
+   ],
+   "backPocket": [
+    "Is 0 a solution? Test it.",
+    "What is −3 times −4/3?",
+    "What number did you test? Was the inequality true?",
+    "Is −5 itself a solution? Test it."
+   ],
+   "momentIds": [
+    "m7",
+    "m10",
+    "m9"
+   ],
+   "grouping": "Three Reads, then pairs: 5–10 minutes of quiet work, share with a partner, then a whole-class discussion (IM).",
+   "monitor": "Look for the moment each student finds the boundary, then tests a number (IM). Choose students who tested different values."
+  }
+ ],
+ "crux": {
+  "threeReads": [
+   {
+    "focus": "The task",
+    "say": "Listen as I read. What will you do with each inequality?",
+    "listenFor": "Solve the related equation, test values, and graph the solutions (IM)."
+   },
+   {
+    "focus": "What the inequalities show",
+    "say": "Look at the four inequalities again. What do you notice?",
+    "listenFor": "Negatives, fractions, a decimal, parentheses; ≥ and ≤ as well as < and >."
+   },
+   {
+    "focus": "How to work",
+    "say": "Read once more. What two steps do the first two questions show?",
+    "listenFor": "Solve the equation to find the boundary, then test a value like 0 (IM)."
+   }
+  ],
+  "release": {
+   "successCriteria": "For each inequality, find the boundary, test a value, and graph the solutions. Say which number you tested.",
+   "say": "Find the boundary, then test a number and write it down.",
+   "talkMoments": [
+    "When quiet work ends, partners share their boundaries and test values, using the supports for their level (IM).",
+    "In the whole-class discussion, students justify which side holds the solutions, using the supports for their level."
+   ],
+   "byBand": {
+    "emerging": {
+     "supports": [
+      "The boundary is ___. I tested ___, and it was ___.",
+      "It is a ___ circle."
+     ],
+     "frame": "The boundary is ___. I tested ___, and it was ___.",
+     "stretch": "The boundary is ___. I tested ___, and it was ___, so the solutions are ___.",
+     "nonverbal": "They circle the boundary on the number line and write the test value with a check or a cross."
+    },
+    "developing": {
+     "supports": [
+      "The boundary is ___. I tested ___, and the inequality was ___, so the solutions are ___.",
+      "It is a ___ circle because the boundary ___ a solution."
+     ],
+     "frame": "The boundary is ___. I tested ___, and the inequality was ___, so the solutions are ___.",
+     "stretch": "It is a ___ circle because the boundary ___ make the inequality true.",
+     "nonverbal": "They mark the test value on the number line and write true or false above it."
+    },
+    "expanding": {
+     "supports": [
+      "I solved ___ to find the boundary, ___. When I tested ___, the inequality was ___, so the solutions are ___ the boundary."
+     ],
+     "bank": [
+      "boundary",
+      "test",
+      "solution",
+      "open circle",
+      "closed circle",
+      "true",
+      "false",
+      "so",
+      "because"
+     ],
+     "frame": "I solved ___ to find the boundary, ___. When I tested ___, the inequality was ___, so the solutions are ___ the boundary.",
+     "stretch": "Any value on one side gives the same result, so one test is enough because ___.",
+     "nonverbal": "They write the test beside the graph and label the circle open or closed."
+    }
+   }
+  },
+  "synthesis": {
+   "routine": "MLR2: Collect and Display",
+   "steps": [
+    "For each question, ask one student to show and explain their process (IM). Write their words beside it, as said.",
+    "Mark when they find the boundary, then when they test a number (IM). Write “boundary” and “test” beside those words.",
+    "Ask partners what is the same and what is different between the processes (IM).",
+    "Ask which numbers can be used to check the direction of the solution (IM).",
+    "Point out that every process ends by testing which side holds the solutions."
+   ],
+   "prompt": "What is the same and what is different?",
+   "sounds": "Both found the boundary, −5, first. One tested 0 and got false. The other tested −7 and got true. Both chose the left side."
+  }
+ },
+ "lessonSynthesis": {
+  "ideas": [
+   "Solving the related equation gives the boundary between solutions and non-solutions (IM).",
+   "Testing one value tells you which side holds the solutions (IM).",
+   "A closed circle includes the boundary; an open circle leaves it out."
+  ],
+  "pointTo": "Point to the students’ words beside each process. Then ask how they would describe to someone how to solve any inequality (IM).",
+  "check": {
+   "question": "How would you solve 3(10 − 2x) < 18? Say the boundary and your test.",
+   "sounds": "The boundary is 2. I tested 0, and the inequality was false, so the solutions are greater than 2, with an open circle."
+  }
+ },
+ "beforeClass": [
+  "For 15.2: a table of x and x + 2, for all to see (IM).",
+  "For 15.3: calculators for students who need them (IM).",
+  "For 15.3: space on the board to show each student’s process, one per question.",
+  "For the release: have the supports for your students’ levels ready to post or hand out.",
+  "For the lesson synthesis: a persistent display for the class’s procedure and an example (IM)."
+ ],
+ "cuts": [
+  {
+   "activityId": "15.1",
+   "note": "If short, test only 4 and 4.001 together, then graph. Keep the comparison with x ≥ 4."
+  },
+  {
+   "activityId": "15.2",
+   "note": "If short, do the first question and the −2x < 6 table. Keep the question: do you need the whole table?"
+  },
+  {
+   "activityId": "15.3",
+   "note": "Three Reads is tight in 15 minutes: one question per read. If short, share only the first and third questions. Never cut the test step."
+  }
+ ],
+ "rehearsal": [
+  {
+   "id": "math:15.1",
+   "activityId": "15.1",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the warm-up yourself",
+   "where": "Before class. Try the warm-up students start with.",
+   "show": [
+    "Here is an inequality: −x ≥ −4.",
+    "Predict what you think the solutions on the number line will look like.",
+    "Select all the values that are solutions to −x ≥ −4: 3, −3, 4, −4, 4.001, −4.001",
+    "Graph the solutions to the inequality on the number line."
+   ],
+   "ask": "Predict, then test each value. Then graph the solutions.",
+   "aim": "Know which values work, and why the graph points left.",
+   "notes": [
+    "IM: a, b, c, d and f are solutions: 3, −3, 4, −4 and −4.001.",
+    "IM: a filled-in circle at 4 and all points to its left, the same graph as x ≤ 4."
+   ],
+   "checks": [
+    "Selected every value but 4.001",
+    "Graphed a closed circle at 4 with the ray to the left",
+    "Said how the graph differs from x ≥ 4"
+   ]
+  },
+  {
+   "id": "m1",
+   "activityId": "15.1",
+   "kind": "moment",
+   "momentId": "m1",
+   "type": "student",
+   "name": "A student predicts the wrong direction",
+   "where": "About 2 minutes into Activity 15.1. Students have written predictions and are testing values.",
+   "show": [
+    "−x ≥ −4",
+    "The student’s prediction: a ray from −4 to the right."
+   ],
+   "student": "A student says: “x is at least −4. Shade from −4 to the right.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student tests values and finds the solutions go left from 4.",
+   "say": [
+    "Test −4.001 and 4.001. Which one makes it true?"
+   ],
+   "goingOn": "They read −x ≥ −4 as x ≥ −4. The solutions are x ≤ 4: everything from 4 to the left.",
+   "avoid": "Telling them to flip the symbol because of the negatives.",
+   "ifNot": "What is the opposite of −4.001?",
+   "checks": [
+    "Asked the student to test values near the boundary",
+    "Let them compare the prediction with what they found",
+    "Didn’t give them a rule about negatives"
+   ]
+  },
+  {
+   "id": "math:15.2",
+   "activityId": "15.2",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the tables task yourself",
+   "where": "Before class. Complete the three tables students fill in.",
+   "show": [
+    "Let’s investigate the inequality x − 3 > −2. Complete the table for x from −4 to 4.",
+    "For which values of x is it true that x − 3 = −2? That x − 3 > −2? Graph the solutions.",
+    "Here is an inequality: 2x < 6. Predict, complete the table, and graph the solutions.",
+    "Here is an inequality: −2x < 6. Predict, complete the table, and graph the solutions.",
+    "How are the solutions to 2x < 6 different from the solutions to −2x < 6?"
+   ],
+   "ask": "Complete each table. Find the boundary, then the solutions, and graph them.",
+   "aim": "Know each boundary and why −2x < 6 goes the other way.",
+   "notes": [
+    "IM: x − 3 runs −7 to 1; x − 3 = −2 when x = 1; the solutions are x > 1, open circle.",
+    "IM: 2x < 6 for values less than 3; −2x < 6 for values greater than −3."
+   ],
+   "checks": [
+    "Got x > 1, values less than 3, and values greater than −3",
+    "Graphed open circles at 1, 3 and −3",
+    "Tested a value between 1 and 2"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "15.2",
+   "kind": "moment",
+   "momentId": "m3",
+   "type": "student",
+   "name": "A student skips the values between 1 and 2",
+   "where": "About 6 minutes into Activity 15.2. Students are in quiet work on the first question.",
+   "show": [
+    "x − 3 > −2",
+    "The table: at 1, x − 3 is −2; at 2, it is −1.",
+    "The student’s answer: x > 2."
+   ],
+   "student": "A student says: “At 2 it’s −1. That’s the first one bigger than −2.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student tests a value between 1 and 2 and moves the boundary.",
+   "say": [
+    "Is 1.1 a solution? Test it."
+   ],
+   "goingOn": "They read only the whole numbers in the table. Values between 1 and 2 work too, so the solutions are x > 1.",
+   "avoid": "Telling them the answer is x > 1.",
+   "ifNot": "Are there numbers between 1 and 2?",
+   "checks": [
+    "Asked the student to test a value between 1 and 2",
+    "Let them move the boundary themselves",
+    "Didn’t give them x > 1"
+   ]
+  },
+  {
+   "id": "math:15.3",
+   "activityId": "15.3",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the four inequalities yourself",
+   "where": "Before class. Solve the task students do at the crux.",
+   "show": [
+    "Let’s investigate −4x + 5 ≥ 25. Solve −4x + 5 = 25.",
+    "Is −4x + 5 ≥ 25 true when x is 0? What about when x is 7? What about when x is −7?",
+    "Let’s investigate 4/3 x + 3 < 23/3. Solve 4/3 x + 3 = 23/3. Is it true when x is 0?",
+    "Solve the inequality 3(x + 4) > 17.4 and graph the solutions on the number line.",
+    "Solve the inequality −3(x − 4/3) ≤ 6 and graph the solutions on the number line."
+   ],
+   "ask": "For each one, find the boundary, test a value, and graph the solutions.",
+   "aim": "Know each boundary, the test that decides the side, and each circle.",
+   "notes": [
+    "IM: −5; no, no, yes; a closed circle at −5 and all values to the left.",
+    "IM: 7/2; yes; an open circle at 7/2 and all values to the left.",
+    "IM: x > 1.8, open circle; x ≥ −2/3, closed circle, all values to the right."
+   ],
+   "checks": [
+    "Got x ≤ −5, x < 7/2, x > 1.8 and x ≥ −2/3",
+    "Tested a value on one side of each boundary",
+    "Used closed circles for ≥ and ≤, open circles for < and >"
+   ]
+  },
+  {
+   "id": "launch:15.3",
+   "activityId": "15.3",
+   "kind": "rounds",
+   "type": "routine",
+   "routine": "MLR6: Three Reads",
+   "language": true,
+   "name": "Read the four inequalities three times",
+   "where": "Start of Activity 15.3. The task is up. Students sit in pairs with their own paper.",
+   "show": [
+    "Let’s investigate −4x + 5 ≥ 25. Solve −4x + 5 = 25.",
+    "Is −4x + 5 ≥ 25 true when x is 0? What about when x is 7? What about when x is −7?",
+    "Solve the inequality 3(x + 4) > 17.4 and graph the solutions on the number line.",
+    "Solve the inequality −3(x − 4/3) ≤ 6 and graph the solutions on the number line."
+   ],
+   "ask": "Read the task three times. Ask one question after each read. Nobody solves yet.",
+   "aim": "Students know the two steps and notice the negatives before solving.",
+   "rounds": [
+    {
+     "ask": "You’ve read it once. What do you ask?",
+     "aim": "Students say they will solve, test values and graph."
+    },
+    {
+     "ask": "You’ve read it twice. What do you ask?",
+     "aim": "Students notice negatives, fractions, a decimal, and ≥ or ≤."
+    },
+    {
+     "ask": "You’ve read it three times. What do you ask?",
+     "aim": "Students name the steps: find the boundary, then test a value."
+    }
+   ],
+   "checks": [
+    "Read 1: asked what they will do",
+    "Read 2: asked what they notice about the inequalities",
+    "Read 3: asked for the two steps the first questions show"
+   ],
+   "why": "The negatives are where the direction goes wrong. Naming the two steps first sets up the comparison in the synthesis.",
+   "runIt": [
+    "Read 1: read the directions aloud. Ask what they will do.",
+    "Read 2: point to the four inequalities. Ask what they notice.",
+    "Read 3: read the first two questions again. Ask for the two steps.",
+    "Keep each read to one question; then start quiet work."
+   ]
+  },
+  {
+   "id": "release:15.3",
+   "activityId": "15.3",
+   "kind": "release",
+   "type": "send",
+   "routine": "MLR8: Discussion Supports",
+   "language": true,
+   "name": "Send students to find the boundary and test",
+   "where": "About 2 minutes into Activity 15.3. Three Reads just ended. Next come 5–10 minutes of quiet work.",
+   "ask": "What must every student write for each inequality? What do you tell the class?",
+   "aim": "Students write a boundary and a test value for each inequality.",
+   "say": [
+    "Find the boundary, then test a number and write it down."
+   ],
+   "notes": [
+    "Success criteria: For each inequality, find the boundary, test a value, and graph the solutions. Say which number you tested.",
+    "When students talk: with a partner after quiet work, and in the whole-class discussion.",
+    "They use the supports for their level, posted by level."
+   ],
+   "checks": [
+    "Told students to write the value they tested",
+    "Pointed to the supports for each level on the board",
+    "Told partners to compare test values when they share"
+   ],
+   "sounds": "The boundary is −5. I tested 0, and the inequality was false, so the solutions are less than or equal to −5.",
+   "why": "IM’s synthesis highlights the boundary, then the test. A written test value gives every student something to justify."
+  },
+  {
+   "id": "m7",
+   "activityId": "15.3",
+   "kind": "moment",
+   "momentId": "m7",
+   "type": "student",
+   "name": "A student copies the symbol",
+   "where": "About 5 minutes into Activity 15.3. Students are in quiet work.",
+   "show": [
+    "−4x + 5 ≥ 25",
+    "The student’s page: −4x + 5 = 25, x = −5, so x ≥ −5."
+   ],
+   "student": "A student says: “I got −5, and the sign is ≥, so x ≥ −5.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student tests a value and finds the solutions are on the other side.",
+   "say": [
+    "Is 0 a solution? Test it."
+   ],
+   "goingOn": "They copy the symbol from the inequality. 0 is greater than −5, but 5 ≥ 25 is false, so the solutions are x ≤ −5.",
+   "avoid": "Telling them to flip the sign.",
+   "ifNot": "What does −4x + 5 come to when x is 0?",
+   "checks": [
+    "Asked the student to test a value on one side of −5",
+    "Let them find that 0 doesn’t make it true",
+    "Didn’t give them a flip rule"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "15.3",
+   "kind": "levels",
+   "type": "language",
+   "momentId": "m10",
+   "language": true,
+   "name": "Help a student justify the side",
+   "where": "About 10 minutes into Activity 15.3. The discussion has started. A student is explaining the second inequality.",
+   "show": [
+    "4/3 x + 3 < 23/3",
+    "The student’s graph: an open circle at 7/2, shaded to the left.",
+    "The supports for each level are on the board."
+   ],
+   "student": "A student says: “7/2. It’s less than, so I shaded left.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student names the boundary, the test value, and the result.",
+   "say": [
+    "What number did you test? Was the inequality true?"
+   ],
+   "goingOn": "The graph is right, but the reason is the symbol, not a test. The class can’t see that 0 was checked.",
+   "ifNot": "What happens when you put 0 in for x?",
+   "sounds": "The boundary is 7/2. I tested 0, and the inequality was true, so the solutions are less than 7/2.",
+   "checks": [
+    "Asked every level for the boundary and the test value",
+    "Gave their level’s supports or a way in without words",
+    "Didn’t give the justification for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "15.3",
+   "kind": "moment",
+   "momentId": "m9",
+   "type": "decision",
+   "name": "Compare processes, not four answers",
+   "where": "About 11 minutes into Activity 15.3. One student per question has shown an answer.",
+   "show": [
+    "On the board: x ≤ −5, x < 7/2, x > 1.8 and x ≥ −2/3, one per question."
+   ],
+   "student": "A student says: “We all got the same answers. Can we go on?”",
+   "ask": "The class has seen four answers. What do you do now?",
+   "aim": "Students compare how each process checked the direction.",
+   "say": [
+    "Which numbers can be used to check the direction of the solution?"
+   ],
+   "why": "IM asks students to compare how each boundary and direction was found. Answers alone hide the test step.",
+   "checks": [
+    "Asked how each student checked the direction",
+    "Pointed to the test step in two processes",
+    "Didn’t move on after the answers alone"
+   ]
+  },
+  {
+   "id": "synth:15.3",
+   "activityId": "15.3",
+   "kind": "synthesis",
+   "type": "routine",
+   "routine": "MLR2: Collect and Display",
+   "language": true,
+   "name": "Connect the processes on the board",
+   "where": "About 13 minutes into Activity 15.3. Students’ words are beside each process. Two tests for the first question are up.",
+   "show": [
+    "−4x + 5 ≥ 25",
+    "Beside it, one student’s words: “I got −5. Then I tried 0, and 5 isn’t at least 25.”",
+    "Beside it, another’s: “I got −5 and tried −7. That one worked, so left.”"
+   ],
+   "ask": "Two tests are up. What do you ask, and what do you write?",
+   "aim": "Students see both tests choose the same side of the boundary.",
+   "notes": [
+    "IM: highlight the moment each student finds the boundary, then when they test numbers on either side.",
+    "IM: ask which numbers can be used to check the direction of the solution."
+   ],
+   "say": [
+    "What is the same and what is different?"
+   ],
+   "checks": [
+    "Pointed to students’ words beside the inequality",
+    "Asked how the two tests connect",
+    "Added “boundary” and “test” beside students’ own words"
+   ],
+   "sounds": "Both found the boundary, −5, first. One tested 0 and got false. The other tested −7 and got true. Both chose the left side.",
+   "avoid": "Telling them which test value is best.",
+   "ifNot": "Which side of −5 did both tests point to?",
+   "why": "Collect and Display keeps students’ words up, so “boundary” and “test” sit beside them. IM’s questions then connect the processes.",
+   "runIt": [
+    "Write each student’s words beside the inequality, as said.",
+    "Mark the boundary step, then the test step, in each process.",
+    "Ask what is the same and what is different; write “boundary” and “test” beside their words.",
+    "Ask which numbers can check the direction of the solution."
+   ]
+  }
+ ]
+}

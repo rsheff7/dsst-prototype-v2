@@ -1,0 +1,347 @@
+{
+ "code": "7.8.6",
+ "title": "Estimating Probabilities Using Simulation",
+ "section": "Probabilities of Single Step Events",
+ "goals": [
+  {
+   "text": "Comprehend the that term “simulation” (in written and spoken language) refers to a chance experiment used to represent a real-world situation.",
+   "modes": []
+  },
+  {
+   "text": "Describe (orally and in writing) a simple chance experiment that could be used to simulate a real-world event.",
+   "modes": [
+    "orally",
+    "in writing"
+   ]
+  },
+  {
+   "text": "Perform a simulation, and use the results to estimate the probability of a simple event in a real-world situation (using words and other representations).",
+   "modes": [
+    "other representations"
+   ]
+  }
+ ],
+ "targets": [
+  "I can simulate a real-world situation using a simple experiment that reflects the probability of the actual event."
+ ],
+ "narrative": [
+  "This lesson introduces the idea of simulation. Different groups of students use different chance experiments that are designed to enable you to approximate the probability of a real world event.",
+  "Students follow a process similar to what they used in previous lessons for calculating relative frequencies (the activities in which students were rolling a 1 or 2 on a number cube or drawing a green block out of a bag). The distinction in this lesson is that the outcomes students are tracking are from an experiment designed to represent the outcome of some other experiment that would be harder to study directly. Students see that a simulation depends on the experiment used in the simulation being a reasonable stand-in for the actual experiment of interest (MP4).",
+  "This lesson works with estimating the probability of simple events in preparation for students being able to estimate the probability of compound events in upcoming lessons."
+ ],
+ "materials": [
+  "Number cubes",
+  "Paper bags",
+  "Paper clips",
+  "Pre-printed slips, cut from copies of the blackline master"
+ ],
+ "preparation": [
+  "Print and cut up slips and spinners from the Diego's Walk blackline master. Provide each group of 3 supplies for 1 type of simulation: choosing a situation slip from a bag, spinning a spinner, or rolling 2 number cubes. The supplies for each simulation include:",
+  "a paper bag containing a set of slips cut from the blackline master",
+  "a spinner cut from the blackline master, a pencil and a paper clip",
+  "2 standard number cubes"
+ ],
+ "standards": {
+  "buildingOn": [
+   "7.NS.A.2.d"
+  ],
+  "addressing": [
+   "7.SP.C",
+   "7.SP.C.5",
+   "7.SP.C.6",
+   "7.SP.C.7.b",
+   "7.SP.C.8.c"
+  ],
+  "buildingTowards": []
+ },
+ "activities": [
+  {
+   "id": "6.1",
+   "slot": "warm-up",
+   "title": "Which One Doesn’t Belong: Spinners",
+   "minutes": 5,
+   "purpose": null,
+   "purposeEvidence": null,
+   "routines": [
+    "Which One Doesn’t Belong?"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.SP.C.5",
+     "7.SP.C.7.b"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "This warm-up prompts students to compare four images. It encourages students to explain their reasoning, hold mathematical conversations, and gives you the opportunity to hear how they use terminology and talk about characteristics of the images in comparison to one another. To allow all students to access the activity, each image has one obvious reason it does not belong. Encourage students to use appropriate terminology (eg The bottom left spinner is the only one with an outcome that has a probability greater than 0.5).",
+    "During the discussion, listen for important ideas and terminology that will be helpful in upcoming work of the unit."
+   ],
+   "launch": [
+    "Arrange students in groups of 2–4. Display the image for all to see. Ask students to indicate when they have noticed which image does not belong and can explain why. Give students 2 minutes of quiet think time and then time to share their thinking with their group. After everyone has conferred in groups, ask the group to offer at least one reason each image doesn’t belong. Follow with a whole-class discussion."
+   ],
+   "task": [
+    "Which spinner doesn't belong?",
+    "[image: Four different circular spinners.] [image: Expand image]",
+    "Description: <p>Four different circular spinners. The top left spinner is divided into four equal parts: a blue section, labeled “B,” a green section, labeled “G,” a red section, labeled “R,” and a yellow section labeled \"Y.\" The pointer is in the part labeled “Y.” The top right spinner is divided into three unequal parts. The first part is blue and labeled \"B.\" It is approximately one third of the spinner. The next part is green and labeled “G.” It is approximately one fourth of the spinner. The last part is yellow and is labeled “Y.” It is approximately between four tenths and five tenths of the spinner. The pointer is in the part labeled \"Y.\" The bottom left spinner is divided into four unequal parts. The first part is red and labeled \"R.\" It is approximately one eighth of the spinner. The next part is blue and labeled \"B.\" It is approximately one twelfth of the spinner. The third part is green and labeled “G.” It is approximately one fourth of the spinner. The last part is yellow and labeled “Y.” It is approximately between five-tenths and six-tenths of the spinner. The pointer is in the part labeled \"Y.\" The bottom right spinner is divided into four unequal parts. The first part is blue and labeled \"B.\" It is approximately one fourth of the spinner. The next part is green and labeled \"G.\" It is approximately one sixth of the spinner. The next part is yellow and labeled \"Y.\" It is approximately one third of the spinner. The last part is red and labeled \"R.\" It is approximately one fourth of the spinner. The pointer is in the part labeled \"Y.\"</p>"
+   ],
+   "response": [
+    "Answers vary. Sample responses:",
+    "The top left spinner does not belong since all of the outcomes are equally likely.",
+    "The top right spinner does not belong since it only has 3 possible outcomes.",
+    "The bottom left spinner does not belong since it has an outcome that is more likely than the other three combined.",
+    "The bottom right does not belong since the green outcome is not one fourth of the circle."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Ask each group to share one reason why a particular image does not belong. Record and display the responses for all to see. After each response, ask the class if they agree or disagree. Since there is no single correct answer to the question of which one does not belong, attend to students’ explanations and ensure the reasons given are correct. During the discussion, ask students to explain the meaning of any terminology they use, such as probability. Also, press students on unsubstantiated claims."
+   ],
+   "extension": null,
+   "ell": [],
+   "access": []
+  },
+  {
+   "id": "6.2",
+   "slot": "activity",
+   "title": "Diego’s Walk",
+   "minutes": 20,
+   "purpose": "new-concept",
+   "purposeEvidence": "In this activity, students estimate the probability of a real-world event by simulating the experience with a chance experiment (MP4).",
+   "routines": [],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [
+     "7.NS.A.2.d"
+    ],
+    "addressing": [
+     "7.SP.C.6",
+     "7.SP.C.8.c"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this activity, students estimate the probability of a real-world event by simulating the experience with a chance experiment (MP4). Students see that that multiple simulation methods can result in similar estimates for the probability of the actual event."
+   ],
+   "launch": [
+    "Arrange students in groups of 3. Prepare each group with supplies for 1 type of simulation: choosing a slip from a bag, spinning a spinner, or rolling 2 number cubes. The supplies for each of these simulations include:",
+    "a bag containing a set of slips from the blackline master",
+    "a spinner cut from the blackline master, a pencil and a paper clip",
+    "2 standard number cubes",
+    "Set up the following simulation by telling the students: Diego must cross a busy intersection at a crosswalk on his way to school. Some days he is able to cross immediately or wait only a short while. Other days, he must wait for more than 1 minute for the signal to indicate he may cross the street. We will simulate his luck at this intersection using different methods and estimate his probability of waiting more than 1 minute.",
+    "Teacher note: The bag of papers and spinner are designed to have a probability of 0.7 to wait more than 1 minute. The number cubes have a probability of approximately 0.72 to wait more than 1 minute. To the extent that the students are estimating the probabilities, these are close enough to give similar results.",
+    "Give students 15 minutes for group work followed by a whole-class discussion."
+   ],
+   "task": [
+    "Your teacher will give your group the supplies for one of the three different simulations. Follow these instructions to simulate 15 days of Diego’s walk. The first 3 days have been done for you.",
+    "Simulate one day:",
+    "If your group gets a bag of papers, reach into the bag, and select one paper without looking inside.",
+    "If your group gets a spinner, spin the spinner, and see where it stops.",
+    "If your group gets two number cubes, roll both cubes, and add the numbers that land face up. A sum of 2–8 means Diego has to wait.",
+    "Record in the table whether or not Diego had to wait more than 1 minute.",
+    "Calculate the total number of days and the cumulative fraction of days that Diego has had to wait so far.",
+    "On the graph, plot the number of days and the fraction that Diego has had to wait. Connect each point by a line.",
+    "If your group has the bag of papers, put the paper back into the bag, and shake the bag to mix up the papers.",
+    "Pass the supplies to the next person in the group.",
+    "[image: A graph of two connected line segments on a coordinate grid with the origin marked “O.”] [image: Expand image]",
+    "Description: <p>A graph of two connected line segments on a coordinate grid with the origin marked “O.” The horizontal axis is labeled “day”, with the numbers 0 through 24, in increments of 2, indicated. There are vertical grid lines midway between. The vertical axis is labeled “fraction of days Diego had to wait” with the numbers 0 point 1 through 1, in increments of 0 point 1, indicated. The first line segment begins at the point with coordinates 1 comma 0 and moves upward and to the right, ending at the point with coordinates 2 comma 0 point 5. The second line segment begins where the first line ends, and moves slightly upward and to the right, ending at the point with coordinates 3 comma 0 point 6 7.</p>",
+    "| day | Does Diego have to wait more than 1 minute? | total number of days Diego had to wait | fraction of days Diego had to wait",
+    "| 1 | no | 0 | \\(\\frac{0}{1} =\\) 0.00",
+    "| 2 | yes | 1 | \\(\\frac{1}{2} =\\) 0.50",
+    "| 3 | yes | 2 | \\(\\frac{2}{3} \\approx\\) 0.67",
+    "| 4 | | |",
+    "| 5 | | |",
+    "| 6 | | |",
+    "| 7 | | |",
+    "| 8 | | |",
+    "| 9 | | |",
+    "| 10 | | |",
+    "| 11 | | |",
+    "| 12 | | |",
+    "| 13 | | |",
+    "| 14 | | |",
+    "| 15 | | |",
+    "Based on the data you have collected, do you think the fraction of days Diego has to wait after the 16th day will be closer to 0.9 or 0.7? Explain or show your reasoning.",
+    "Continue the simulation for 10 more days. Record your results in this table and on the graph from earlier.",
+    "| day | Does Diego have to wait more than 1 minute? | total number of days Diego had to wait | fraction of days Diego had to wait",
+    "| 16 | | |",
+    "| 17 | | |",
+    "| 18 | | |",
+    "| 19 | | |",
+    "| 20 | | |",
+    "| 21 | | |",
+    "| 22 | | |",
+    "| 23 | | |",
+    "| 24 | | |",
+    "| 25 | | |",
+    "What do you notice about the graph?",
+    "Based on the graph, estimate the probability that Diego will have to wait more than 1 minute to cross the crosswalk."
+   ],
+   "response": [
+    "1. Answers vary. Sample response: Probably closer to 0.7 since our fraction after 16 trials was \\(\\frac{11}{16} \\approx 0.69\\) which is closer to 0.7 than 0.9.",
+    "2. Answers vary. Sample response:",
+    "[graph: fraction of days Diego had to wait (0 to 1) against day (0 to 25). 25 points are plotted and joined: 0, 0.5, 0.67, 0.5, 0.6, 0.67, 0.57, 0.63, 0.67, 0.7, 0.73, 0.67, 0.69, 0.71, 0.73, 0.69, 0.71, 0.72, 0.68, 0.7, 0.71, 0.73, 0.74, 0.71, 0.72.]",
+    "3. Answers vary. Sample response: At the beginning, the graph jumped up and down a lot, but seems to be leveling out near the end.",
+    "4. Answers vary. Sample response: I estimate the probability to be 0.7, since the graph seems to be leveling out there."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "The purpose of this discussion is for students to understand why simulations are useful in place of actual experiments.",
+    "Select at least one group for each of the simulation methods to display the materials they used to run their simulation and explain the steps involved in using their materials.",
+    "Ask students, \"Why do you think these simulations are more useful than actually doing the experiment many times?\" (It would take a lot of time and work for Diego to walk to school more than usual, but it is easy to do the simulation many times quickly.)",
+    "Select students to share what they noticed about the graph of the fraction of days Diego had to wait as the simulated days went on."
+   ],
+   "extension": {
+    "task": [
+     "Let's look at why the values tend to not change much after doing the simulation many times.",
+     "After doing the simulation 4 times, a group finds that Diego had to wait 3 times. What is an estimate for the probability Diego has to wait based on these results?",
+     "If this group does the simulation 1 more time, what are the two possible outcomes for the fifth simulation?",
+     "For each possibility, estimate the probability Diego has to wait.",
+     "What are the differences between the possible estimates after 5 simulations and the estimate after 4 simulations?",
+     "After doing the simulation 20 times, this group finds that Diego had to wait 15 times. What is an estimate for the probability Diego has to wait based on these results?",
+     "If this group does the simulation 1 more time, what are the two possible outcomes for the twenty-first simulation?",
+     "For each possibility, estimate the probability Diego has to wait.",
+     "What are the differences between the possible estimates after 21 simulations and the estimate after 20 simulations?",
+     "Use these results to explain why a single result after many simulations does not affect the estimate as much as a single result after only a few simulations."
+    ],
+    "response": [
+     "1. \\(\\frac{3}{4}\\)",
+     "a. Either he has to wait or does not on the fifth day.",
+     "b. Estimates are either \\(\\frac{4}{5}\\) or \\(\\frac{3}{5}\\).",
+     "c. \\(\\frac{1}{20} = 0.05\\) or \\(\\frac{3}{20} = 0.15\\) since since \\(\\frac{4}{5} - \\frac{3}{4} = \\frac{1}{20}\\) and \\(\\frac{3}{4} - \\frac{3}{5} = \\frac{3}{20}\\).",
+     "2. \\(\\frac{15}{20}\\), which is equal to \\(\\frac{3}{4}\\).",
+     "a. Either he has to wait or does not on the twenty-first day.",
+     "b. Estimates are either \\(\\frac{15}{21}\\) or \\(\\frac{16}{21}\\).",
+     "c. \\(\\frac{1}{28} \\approx 0.036\\) or \\(\\frac{1}{84} \\approx 0.012\\) since \\(\\frac{15}{20} - \\frac{15}{21} = \\frac{1}{28}\\) and \\(\\frac{16}{21} - \\frac{15}{20} = \\frac{1}{84}\\).",
+     "3. Explanations vary. Sample explanation: As the number of simulations grows, the denominator of each fraction grows, while the difference in the numerators remains 1. So, differences in the estimates between one simulation and the next will not change the estimate as much after many simulations."
+    ]
+   },
+   "ell": [],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Internalize Comprehension",
+     "text": "Representation: Internalize Comprehension. Check in with students after the first 3-5 minutes of work time. Check to make sure students have attended to all parts of the simulation to record one day on the graph.",
+     "supports": [
+      "Conceptual processing",
+      "Organization"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6.3",
+   "slot": "activity",
+   "title": "Designing Experiments",
+   "minutes": 10,
+   "purpose": "application",
+   "purposeEvidence": "In this activity, students have the opportunity to design their own simulations that could be used to estimate probabilities of real-life events (MP4).",
+   "routines": [
+    "MLR8: Discussion Supports",
+    "Think Pair Share"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.SP.C"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this activity, students have the opportunity to design their own simulations that could be used to estimate probabilities of real-life events (MP4). Students attend to precision (MP6) by assigning each possible outcome for the real-life experiment to a corresponding outcome in their simulation in such a way that the pair of outcomes have the same probability. In the discussion following the activity, students are asked to articulate how these simulations could be used to estimate probabilities of certain events."
+   ],
+   "launch": [
+    "Keep students in groups of 3. Give students 5 minutes quiet work time to design their own experiments, followed by small-group discussion to compare answers for the situations and whole-class discussion.",
+    "As students work, monitor for students who are using the same chance events for multiple scenarios (for example, always using a spinner) and encourage them to think about other ways to simulate the event."
+   ],
+   "task": [
+    "For each situation, describe a chance experiment that would fairly represent it.",
+    "Six people are going out to lunch together. One of them will be selected at random to choose which restaurant to go to. Who gets to choose?",
+    "After a robot stands up, it is equally likely to step forward with its left foot or its right foot. Which foot will it use for its first step?",
+    "In a computer game, there are three tunnels. Each time the level loads, the computer randomly selects one of the tunnels to lead to the castle. Which tunnel is it?",
+    "Your school is taking 4 buses of students on a field trip. Will you be assigned to the same bus that your math teacher is riding on?"
+   ],
+   "response": [
+    "Answers vary. Sample responses:",
+    "1. Assign each person a number from 1 to 6, then roll a number cube. The person whose number is face up on the number cube is the one to choose.",
+    "2. Flip a coin. If it is heads, it should step with the left foot. If it is tails, it should step with the right.",
+    "3. Label each tunnel “left,” “right,” and “middle.” Make a spinner that has three equal sections with one of these labels in each section. Spin the spinner and the castle is behind the one the spinner lands on.",
+    "4. Assign a color to each bus. Put one block of each color in a bag, then reach in and pull out one block. If the block is red, then you are on the same bus."
+   ],
+   "misconceptions": [
+    "Students may think that the number of outcomes in the sample space must be the same in the simulation as in the real-life situation. Ask students how we could use the results from the roll of a standard number cube to represent a situation with only two equally likely outcomes. (By making use of some extra options to count as \"roll again.\")"
+   ],
+   "synthesis": [
+    "The purpose of this discussion is for students to think more deeply about the connections between the real-life experiment and the simulation.",
+    "Select partners to share the simulations they designed for each of the situations.",
+    "Some questions for discussion:",
+    "\"How could a standard number cube be used to simulate the situation with the buses?\" (Each bus is assigned a number 1 through 4. If the cube ends on 5 or 6, roll again.)",
+    "\"If one of the buses was numbered with your math teacher's favorite number and you wanted to increase the probability of that bus being selected, how could you change the simulation to do this?\" (Add more of the related outcome. For example, using the standard number cube as in the previous discussion question, the bus with the favorite number could be assigned numbers 4 and 5 while the other buses are still 1 through 3.)",
+    "Two of the tunnels in the video game lead to a swamp that ends the game. How could you use your simulation to estimate the probability of choosing one of those two tunnels? (Since all of the tunnels are equally likely to lead to the swamp, it can be assumed that \"left\" and \"right\" lead to the swamp. Spin the spinner many times and use the fraction of times it ends on \"left\" or \"right\" to estimate the probability of ending the game. It should happen \\(\\frac{2}{3}\\) or about 67% of the time.)",
+    "\"You and a friend are among the people going to lunch. How could you use the simulation you designed to estimate the probability that you or your friend will be the one to choose the restaurant?\" (My friend and I will be represented by 1 and 2 on a number cube. Roll the number cube a lot of times and find the fraction of times 1 or 2 appear, then estimate the probability that we will be the ones selected.)"
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR8: Discussion Supports",
+     "phase": "synthesis",
+     "domains": [
+      "speaking"
+     ],
+     "principles": [
+      "support-sense-making",
+      "cultivate-conversation"
+     ],
+     "text": "Speaking: MLR8 Discussion Supports. Use this routine to support whole-class discussion. After students share the simulations they designed, display the following sentence frames to help students respond: \"I agree because ….” or \"I disagree because ….” Encourage students to use mathematical language to support their response. This will support rich and inclusive discussion about how to simulate a real-world situation using a simple experiment that reflects the probability of the actual event.",
+     "principleLine": "Design Principle(s): Support sense-making, Cultivate conversation"
+    }
+   ],
+   "access": [
+    {
+     "area": "Engagement",
+     "title": "Provide Access by Recruiting Interest",
+     "text": "Engagement: Provide Access by Recruiting Interest. Leverage choice around perceived challenge. Invite students to select 2–3 of the situations to complete.",
+     "supports": [
+      "Organization",
+      "Attention",
+      "Social-emotional skills"
+     ]
+    }
+   ]
+  }
+ ],
+ "lessonSynthesis": [
+  "Consider asking these discussion questions:",
+  "\"What is a simulation?\"",
+  "\"Why might you want to run a simulation rather than the actual event?\" (Simulations are easier and usually faster to do multiple times, so using them to get an estimate of the probability of an event is sometimes preferred.)",
+  "\"If you conduct a few trial simulations of a situation and record the the fraction of outcomes for which a particular event occurs, how might you know that you have done enough simulations to have a good estimate of the probability of that event happening?\" (When the fractions seem to not be changing very much based on how accurate you want your estimate to be.)"
+ ],
+ "coolDown": {
+  "id": "6.4",
+  "title": "Video Game Weather",
+  "minutes": 5,
+  "task": [
+   "In a video game, the chance of rain each day is always 30%. At the beginning of each day in the video game, the computer generates a random integer between 1 and 50. Explain how you could use this number to simulate the weather in the video game."
+  ],
+  "response": [
+   "Answers vary. Sample response: If the number is between 1 and 15, the video game should create a rainy day. If the number is between 16 and 50, the video game should not create a rainy day."
+  ]
+ },
+ "summary": [
+  "Sometimes it is easier to estimate a probability by doing a simulation. A simulation is an experiment that approximates a situation in the real world. Simulations are useful when it is hard or time-consuming to gather enough information to estimate the probability of some event.",
+  "For example, imagine Andre has to transfer from one bus to another on the way to his music lesson. Most of the time he makes the transfer just fine, but sometimes the first bus is late and he misses the second bus. We could set up a simulation with slips of paper in a bag. Each paper is marked with a time when the first bus arrives at the transfer point. We select slips at random from the bag. After many trials, we calculate the fraction of the times that he missed the bus to estimate the probability that he will miss the bus on a given day."
+ ],
+ "vocabulary": {
+  "receptive": [],
+  "productive": []
+ },
+ "languageUses": [
+  "describe"
+ ],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/2/8/6/index.html",
+  "https://im.kendallhunt.com/MS/teachers/2/8/6/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 7 Unit 8 (CC BY), transcribed from page images"
+ ]
+}

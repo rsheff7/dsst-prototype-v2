@@ -1,0 +1,272 @@
+{
+  "code": "7.6.17",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Critique (orally) the solution to an inequality, including whether fractional or negative values are reasonable.",
+    "Determine what information is needed to solve a problem involving a quantity constrained by a maximum or minimum acceptable value. Ask questions to elicit that information.",
+    "Write and solve an inequality of the form $px+q \\gt r$ or $px+q \\lt r$ to answer a question about a situation with a constraint."
+  ],
+  "clo": {
+    "content": "Students will write and solve inequalities for real situations, like a mover loading an elevator.",
+    "language": "Students will justify out loud whether a solution makes sense in the situation, using inequality, solution and whole number."
+  },
+  "frames": [
+    "The solution to the inequality is ___. It can’t be ___ because ___, so the answer is ___.",
+    "___ makes the inequality true, but it doesn’t make sense because ___."
+  ],
+  "lessonSynthesis": [
+    "In the last few lessons, students have seen a variety of situations in which inequalities described situations. Ask students to think about a career they might be interested in pursuing and have them write a few sentences about the usefulness of inequalities in the work of that profession, including at least one example. Ask them to think about whether inequalities are sometimes more helpful than equations, and if so, why."
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. \\(x \\geq 55.25\\) means Elena has to put more than 55 movies on her hard drive. This doesn’t make sense because there should be a maximum limit on movies rather than a minimum limit.",
+        "2. The correct inequality is \\(8x + 58 \\leq 500\\). The number 8 represents the size of each movie. The variable \\(x\\) represents the number of movies that Elena downloads. The \\(\\leq 500\\) represents that the number of gigabytes can’t exceed 500."
+      ],
+      "strongSentence": "Elena’s solution x ≥ 55.25 means at least 56 movies, but the drive has a maximum. For 8x + 58 ≤ 500, the solution to the inequality is x ≤ 55.25. It can’t be 56 because 56 movies need 506 gigabytes, so the answer is 55 movies or fewer.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 49,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "17.1": {
+      "stamp": "A value can make an inequality true and still not make sense. 14 sandwiches cost more than $83, and −4 sandwiches can’t be ordered.",
+      "exemplar": {
+        "imResponse": [
+          "He can order 12, 2, and maybe 9.5 sandwiches.",
+          "13.86: Probably not: it is unlikely a sandwich shop would sell precisely .86 of a sandwich.",
+          "14: No. The solution of \\(x \\leq 13.86\\) means that 14 sandwiches would cost more than the $83 the group can spend.",
+          "12: Yes. The solution of \\(x \\leq 13.86\\) means that 12 sandwiches will cost less than (or equal to) $83.",
+          "9.5: Possibly. The sandwich shop may sell half sandwiches for half the price of a whole sandwich.",
+          "2: Yes. At a glance, 2 sandwiches will cost much less than $83.",
+          "-4: No. Though -4 \\(\\leq 13.86\\) and -4 is a numerical solution to the inequality, it does not make sense to order -4 sandwiches."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "The solution to the inequality is ___. It can’t be ___ because ___, so the answer is ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Test each value in the inequality: is it 13.86 or less (IM)?",
+        "Find the cost: 14 sandwiches cost more than $83, and 12 cost less (IM).",
+        "Ask whether each value makes sense for sandwiches: part or negative orders (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Rounding 13.86 up to 14 sandwiches, since you can’t order part of one (IM).",
+          "bpq": "What would 14 sandwiches cost?"
+        },
+        {
+          "error": "Calling −4 sandwiches valid because −4 is less than 13.86.",
+          "bpq": "Can he order −4 sandwiches?"
+        },
+        {
+          "error": "Ruling out 9.5 for certain: IM says a shop may sell half sandwiches.",
+          "bpq": "Could a shop sell half a sandwich?"
+        }
+      ],
+      "reads": {
+        "r1": "A stage manager is ordering sandwiches with the money the cast and crew gave him.",
+        "r2": "He has $83, sandwiches cost $5.99 each, and he found x ≤ 13.86.",
+        "r3": "Decide which orders are valid, and say why each invalid one doesn’t work."
+      },
+      "monitor": {
+        "directionsCfs": "Select all the valid statements. Be ready to say why the others don’t work (IM).",
+        "grouping": "Pairs: 2 minutes of quiet work, 1 minute to compare with a partner, then a whole-class poll (IM).",
+        "strategies": "Who tests each value in the inequality, and who asks whether it makes sense for sandwiches. Who rounds 13.86 up to 14."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which statements are valid?",
+          "Why don’t the invalid statements work?",
+          "Does −4 make the inequality true? Does it make sense?",
+          "Could 9.5 sandwiches ever work?"
+        ],
+        "stamps": [
+          "He doesn’t have enough money to order 14 sandwiches. He has to order a number of sandwiches that is less than or equal to 13.86 (IM).",
+          "Even though −4 makes the inequality true, it doesn’t make sense to order −4 sandwiches."
+        ]
+      },
+      "responses": [
+        "Ask: “What would 14 sandwiches cost?” If they stall: “How much money does he have to spend?” Let the student compare the cost with $83.",
+        "Ask: “Can he order −4 sandwiches?” Let the pair decide whether a true value makes sense.",
+        "Ask: “Could a shop sell half a sandwich?” Let the student decide when 9.5 might work."
+      ]
+    },
+    "17.2": {
+      "stamp": "Solve the inequality, then ask what the solution means. Boxes come whole and the limit can’t be passed, so round down: 37 or fewer.",
+      "exemplar": {
+        "imResponse": [
+          "1. \\(48b + 185 \\leq 2{,}000\\), where \\(b\\) is the number of identical boxes.",
+          "2. \\(b \\leq 37.8125\\) so the mover can put 37 or fewer boxes on the elevator.",
+          "3. Number line shows whole numbers 37 or less.",
+          "4. Answers vary. Sample response: 37 or fewer boxes."
+        ],
+        "strongSentence": "For 48b + 185 ≤ 2000, the solution to the inequality is b ≤ 37.8125. It can’t be 38 because 38 boxes and the mover weigh 2009 pounds, so the answer is 37 boxes or fewer.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 36,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Write the total weight, boxes plus mover, at most 2000: 48b + 185 ≤ 2000 (IM).",
+        "Solve as with an equation: subtract 185, then divide by 48, so b ≤ 37.8125 (IM).",
+        "Round down to 37, since more would go over the weight limit (IM).",
+        "Graph dots on the whole numbers up to 37, or a ray read as whole numbers only (IM).",
+        "Guess and check: try 37 and 38 boxes with the mover."
+      ],
+      "pairs": [
+        {
+          "error": "Leaving out the mover: 48b ≤ 2000, so 41 boxes.",
+          "bpq": "Hold the numbers. Who rides in the elevator?"
+        },
+        {
+          "error": "Writing ≥ for “at most”: 48b + 185 ≥ 2000.",
+          "bpq": "Is 2000 pounds the most or the least it can carry?"
+        },
+        {
+          "error": "Rounding 37.8125 up to 38 boxes (IM: which way to round).",
+          "bpq": "Would 38 boxes and the mover go over 2000 pounds?"
+        },
+        {
+          "error": "Taking 5.5 or a negative number of boxes as an answer (IM).",
+          "bpq": "Can the mover load half a box?"
+        },
+        {
+          "error": "Answering “37.8125” with no meaning for the mover.",
+          "bpq": "What does 37.8125 mean for the mover?"
+        }
+      ],
+      "reads": {
+        "r1": "A mover is loading boxes in an elevator (IM).",
+        "r2": "Number of boxes, weight of each box, weight limit of the elevator, weight of the mover (IM).",
+        "r3": "The weight of the boxes and the mover together, kept within the elevator’s limit (IM)."
+      },
+      "monitor": {
+        "directionsCfs": "Write and solve the inequality, then tell the mover: “The solution to the inequality is ___. It can’t be ___ because ___, so the answer is ___.”",
+        "grouping": "Books closed: quiet think time, 1–2 minutes with a partner, then the class shares questions. Books open: partners check each other’s inequality (IM).",
+        "strategies": "What information students say they need (IM). Who leaves out the mover’s 185 pounds. Who rounds 37.8125 up to 38."
+      },
+      "synthesis": {
+        "prompts": [
+          "How can we represent the solution on a number line? Is 5.5 a solution?",
+          "How did you know which way to round?",
+          "Which type of inequality would you use for no more than, or no less than?",
+          "What other limitations does the situation place on the solutions?"
+        ],
+        "stamps": [
+          "Round down, otherwise you’ve gone over the weight limit (IM).",
+          "Only whole, positive numbers of boxes make sense, so the mover can load 37 or fewer boxes."
+        ]
+      },
+      "responses": [
+        "Ask: “Hold the numbers. Who rides in the elevator?” Let the pair add everything the elevator carries.",
+        "Ask: “Is 2000 pounds the most or the least it can carry?” Let the student choose the sign again.",
+        "Ask: “Would 38 boxes and the mover go over 2000 pounds?” If they stall: “What do 38 boxes weigh, with the mover?” Let the student decide which way to round.",
+        "Ask: “Can the mover load half a box?” Let the student decide which numbers make sense.",
+        "Ask: “What does 37.8125 mean for the mover?” If they stall: “Can the mover load 37.8125 boxes?” Let the student give the mover an answer."
+      ]
+    },
+    "17.3": {
+      "stamp": "Choose what the variable stands for, then ask what each solution means. Loads come whole; a frame’s width can be any positive number up to the limit.",
+      "exemplar": {
+        "imResponse": [
+          "1. a. \\(\\text-1.65x + 50 \\geq 15\\), \\(x \\leq 21\\frac{7}{33}\\).",
+          "b. Number lines may vary. Some may have a closed (or open?) circle at a point representing \\(21\\frac{7}{33}\\), with an arrow extending to the left. Some may have closed dots on each integer less than 22.",
+          "c. Noah’s family can wash 21 or fewer loads of laundry before having to add more money to the card (assuming they don’t also use the card to pay for drying the clothes).",
+          "2. a. \\(14 + 2w \\leq 65\\), \\(w \\leq 25.5\\).",
+          "b. All number lines will have a closed circle at \\(w = 25.5\\). Some may have arrows extending indefinitely to the left. Others may extend an arrow to the left, but stop at zero.",
+          "c. Elena can choose widths between very close to zero and 25.5 centimeters."
+        ],
+        "strongSentence": "For Noah’s problem, the solution to the inequality is x ≤ 21 7/33. It can’t be 22 because 22 makes the inequality false, so the answer is 21 loads or fewer.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 31,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Choose the quantity that varies and a letter for it: loads, or the frame’s width (IM).",
+        "Ask the data-card partner for each piece of information, and say why you need it (IM).",
+        "Noah: −1.65x + 50 ≥ 15, so x ≤ 21 7/33, and 21 or fewer loads (IM).",
+        "Elena: 14 + 2w ≤ 65, so w ≤ 25.5, and widths from near 0 to 25.5 centimeters (IM).",
+        "Show each solution in words, as an inequality and as a graph (IM).",
+        "Decide which answers must be whole numbers: loads must, widths need not (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Not knowing where to start (IM).",
+          "bpq": "What quantity changes? Choose a letter for it."
+        },
+        {
+          "error": "Dividing by −1.65 without reversing the inequality: x ≥ 21 7/33.",
+          "bpq": "Try 22 in your inequality. Is it true?"
+        },
+        {
+          "error": "Rounding Noah’s 21 7/33 up to 22 loads.",
+          "bpq": "Would 22 loads still work before adding money?"
+        },
+        {
+          "error": "Taking −10 or 0 centimeters as a width for Elena’s frame (IM).",
+          "bpq": "Can the width of the frame be −10 centimeters?"
+        },
+        {
+          "error": "Reading out the whole data card, so nobody asks a question.",
+          "bpq": "What specific information do you need? Why?"
+        }
+      ],
+      "reads": {
+        "r1": "One partner has a problem card; the other has the data it needs.",
+        "r2": "Ask for the information you need, and say why you need it.",
+        "r3": "Write and solve an inequality, then show the solution in words and on a graph."
+      },
+      "monitor": {
+        "directionsCfs": "Ask for what you need and say why. Show your solution in words, as an inequality and as a graph (IM).",
+        "grouping": "Pairs: one problem card and one data card, following the Info Gap steps; then a new set, roles switched (IM).",
+        "strategies": "Which questions partners ask, and why they need each answer (IM). Who reverses the sign for Noah. Who allows negative widths."
+      },
+      "synthesis": {
+        "prompts": [
+          "In Noah’s problem, is 1.5 loads of laundry a solution to the inequality?",
+          "In Elena’s problem, can the width of the frame be −10 centimeters? 0? 0.1?",
+          "Which situations are discrete (have only whole-number solutions)?",
+          "In Noah’s problem, should we round up or down?"
+        ],
+        "stamps": [
+          "Noah’s family can wash 21 or fewer loads of laundry before having to add more money to the card (IM).",
+          "Some situations take only whole numbers, like loads. Others, like a width, take any positive number up to the limit."
+        ]
+      },
+      "responses": [
+        "Ask: “What quantity changes? Choose a letter for it.” Let the student start from the variable.",
+        "Ask: “Try 22 in your inequality. Is it true?” Let the student find where the sign went wrong.",
+        "Ask: “Would 22 loads still work before adding money?” Let the student decide which way to round.",
+        "Ask: “Can the width of the frame be −10 centimeters?” If they stall: “Could Elena make a frame 0 centimeters wide?” Let the pair find the lower limit.",
+        "Ask: “What specific information do you need? Why?” Let the problem-card partner ask for each piece."
+      ]
+    }
+  }
+}

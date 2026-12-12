@@ -1,0 +1,445 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 17.2 (Elevator). Students say what they need to know, write and solve an inequality, then decide what its solution means for the mover: round down, whole and positive boxes. The cool-down asks the same of Elena’s movies. 17.1 is the warm-up; 17.3 is the Info Gap.",
+  "17.3 was the other choice: it carries the language progression’s “need for specific information.” 17.2 won because the cool-down tests interpreting a solution, and because 17.3’s cards are in the blackline master, which neither the web pages nor the Teacher Guide print.",
+  "IM’s English-learner support for 17.2 is MLR6 Three Reads, at the launch. The extractor did not split it out (its label is “Reading; Representing:”, with a semicolon), so im/ shows it in 17.2’s launch and 17.2’s ell list is empty. MLR6 is in 17.2’s routines, so the checker accepts it with a warning. The run-routine (m3) follows IM’s three reads; the breakdown (m4) is the catalog’s “calculating on the first read.”",
+  "Testable object: each student’s answer to the mover. IM’s fourth question asks for it; IM’s synthesis tests it (is 5.5 a solution, which way to round, what other limits).",
+  "Goal: IM gives three learning goals. The cool-down (explain how you know Elena made a mistake from her solution, then fix it) tests goal 1, critiquing a solution in context; its second part touches goal 3. So the CLO is built on goal 1. Goal 2 (what information is needed) is 17.2’s launch and 17.3.",
+  "unit.json’s language progression lists Lesson 17 under justify: “the need for specific information in order to write and solve inequalities.” The function is justify; the plan adds Interact/critique, from goal 1. The productive term is “inequality”; “solution” and “whole number” are Premo’s choice from IM’s text.",
+  "IM’s own moments: 14 sandwiches (m1, IM’s misconception), −4 sandwiches (m2, IM’s response), Three Reads (m3) and its breakdown (m4), rounding to 38 (m6) and 5.5 boxes (m8), both IM’s synthesis, the Info Gap card read aloud (m9, IM’s directions) and −10 centimeters (m11, IM’s synthesis). Premo’s: ≥ for “at most” (m5), the language moment (m7) and Noah’s sign (m10).",
+  "Math checked: 17.1, 5.99x ≤ 83 gives x ≤ 13.856…, 13.86; 14 sandwiches cost $83.86, 12 cost $71.88. 17.2, 48b + 185 ≤ 2000, 48b ≤ 1815, b ≤ 37.8125; 37 boxes and the mover weigh 1961 pounds, 38 weigh 2009. Leaving out the mover: 2000 ÷ 48 = 41.67, so 41 boxes, which with the mover is 2153 pounds.",
+  "17.3: −1.65x + 50 ≥ 15 gives −1.65x ≥ −35, x ≤ 35 ÷ 1.65 = 21 7/33; at 21, 50 − 34.65 = 15.35; at 22, 13.70, so 22 fails. Not reversing the sign gives x ≥ 21 7/33. 14 + 2w ≤ 65 gives 2w ≤ 51, w ≤ 25.5. Extension: 129 + 21x > 420, x > 13.86, 14 months. Cool-down: 8x + 58 ≤ 500 gives 8x ≤ 442, x ≤ 55.25, so 55 movies (498 GB); 56 is 506.",
+  "Unsure: 17.3’s card data. IM’s answers give only the inequalities, so Premo uses no numbers from the cards beyond them. IM’s misconception for Elena mentions the area of a rectangle, but 14 + 2w ≤ 65 reads like a perimeter. A reviewer with the blackline master should check.",
+  "IM’s text: 17.1’s synthesis reads “don’t work.Record” (no space); its warm-up narrative reads “reasoning about the how a sandwich shop sells”. The cool-down answer says x ≥ 55.25 means “more than 55 movies”; in whole movies that is 56 or more. Nothing changed.",
+  "Inequalities are written in plain text here (no TeX), with “−” for negatives and ≤ and ≥ as characters, so Collab shows them as they are."
+ ],
+ "crux": "17.2",
+ "cruxWhy": "17.2 is where students write an inequality for a real limit and decide what its solution means: whole boxes, round down, at least one. The cool-down asks the same about Elena’s movies. IM’s language support for 17.2 is Three Reads.",
+ "object": {
+  "name": "each student’s answer to the mover",
+  "what": "How many boxes each student would tell the mover to load, with the inequality behind it and why the answer isn’t 37.8125 or 38. The synthesis tests it."
+ },
+ "goal": "Students write and solve an inequality for a situation with a limit, like 48b + 185 ≤ 2000. Then they justify which solutions make sense there.",
+ "rigorCheck": "Does every student still write an inequality for the elevator and say how many boxes they would tell the mover, and why?",
+ "watchFor": {
+  "17.1": "Rounding 13.86 up to 14 sandwiches.",
+  "17.2": "Leaving out the mover’s 185 pounds, or rounding 37.8125 up to 38.",
+  "17.3": "Taking −10 centimeters as a width for Elena’s frame."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "17.1",
+   "kind": "im-misconception",
+   "see": "A student marks “round up and order 14” as valid: “You can’t order 13.86 sandwiches, so it’s 14.”",
+   "means": "They round to the nearest whole number. But 14 sandwiches cost $83.86, more than $83, so 14 is not a solution.",
+   "say": "What would 14 sandwiches cost?",
+   "dont": "Tell them to round down.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "It may be helpful for these students to use a calculator to find the cost of 14 sandwiches to see that is not a solution to the inequality.",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student to the cost of the order",
+    "Let them compare that cost with $83",
+    "Didn’t give them a rule about rounding"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "17.1",
+   "kind": "student-thinking",
+   "see": "A pair marks “order −4 sandwiches” as valid: “−4 is less than 13.86, so it works.”",
+   "means": "They test the number in the inequality, which is good. But −4 sandwiches makes no sense in this situation.",
+   "say": "Can he order −4 sandwiches?",
+   "dont": "Say negative numbers never count.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Even though -4 makes the inequality true, that value doesn’t make sense in this context."
+  },
+  {
+   "id": "m3",
+   "activityId": "17.2",
+   "kind": "run-routine",
+   "routine": "MLR6: Three Reads",
+   "see": "Books are closed. The mover scenario is up, with no numbers. Partners sit together.",
+   "means": "Three Reads (MLR 6) makes sure students know the situation and its quantities before anyone solves. IM asks what you would need to know first.",
+   "say": "What is this situation about?",
+   "runSheet": [
+    {
+     "step": "Read 1: read the scenario aloud, books closed. Ask what it is about (IM)."
+    },
+    {
+     "step": "Read 2: ask what can be counted or measured, and what they would need to know (IM)."
+    },
+    {
+     "step": "Give 1–2 minutes with a partner. Record a few students’ questions for all to see (IM)."
+    },
+    {
+     "step": "Read 3: books open. Read the problems; partners brainstorm how to write an inequality (IM)."
+    },
+    {
+     "step": "Invite a quick sketch of the quantities. Then start work."
+    }
+   ],
+   "dont": "Open books first and let pairs start calculating.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "Use this routine to support reading comprehension of this word problem, without solving it for students.",
+   "rehearse": true,
+   "criteria": [
+    "Kept books closed until the third read",
+    "Recorded the questions students said they need answered",
+    "Asked for ways to write an inequality before work time"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "17.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR6: Three Reads",
+   "see": "Books open for the third read. A pair is already dividing: “2000 divided by 48 is about 41. Done.”",
+   "means": "They calculate before they know what is asked. Dividing 2000 by 48 also leaves out the mover’s own 185 pounds.",
+   "say": "Hold the numbers. Who rides in the elevator?",
+   "dont": "Tell them they forgot the mover.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "To ensure that students know what they are being asked to do",
+   "rehearse": true,
+   "criteria": [
+    "Paused the calculating without judging it",
+    "Brought the pair back to everything the elevator carries",
+    "Didn’t point out the missing weight for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "17.2",
+   "kind": "student-thinking",
+   "see": "A student writes 48b + 185 ≥ 2000: “It says at most 2000, so it’s the bigger one.”",
+   "means": "They link “most” with “greater than.” At most 2000 means the total can’t go over 2000, so it is ≤.",
+   "say": "Is 2000 pounds the most or the least it can carry?",
+   "dont": "Flip the sign for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m6",
+   "activityId": "17.2",
+   "kind": "student-thinking",
+   "see": "A student writes b ≤ 37.8125, then “38 boxes. 37.8 rounds to 38.”",
+   "means": "They round to the nearest whole number. But 38 boxes and the mover weigh 2009 pounds, over the limit.",
+   "say": "Would 38 boxes and the mover go over 2000 pounds?",
+   "dont": "Tell them to always round down.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "(Round down, otherwise you’ve gone over the weight limit.)",
+   "rehearse": true,
+   "criteria": [
+    "Asked the student to test 38 boxes against the limit",
+    "Let them decide which way to round",
+    "Didn’t give a rule to always round down"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "17.2",
+   "kind": "language",
+   "routine": "MLR6: Three Reads",
+   "see": "In the synthesis, a student answers the mover: “37.8125.”",
+   "means": "The solving is right, but the number tells the mover nothing. It doesn’t say 37 or fewer boxes, or why not 38.",
+   "byBand": {
+    "emerging": {
+     "say": "How many boxes? Point to it on your number line.",
+     "move": "They point to 37 on their number line and say it with “The answer is ___ because ___.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "They circle the whole numbers up to 37 on their number line."
+    },
+    "developing": {
+     "say": "What does 37.8125 mean for the mover?",
+     "move": "With the supports for their level, they say the solution, why it can’t be 38, and the answer. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They cross out 38 on the number line, then point to 37."
+    },
+    "expanding": {
+     "say": "Tell the mover the answer, and why not 38.",
+     "move": "They say the solution, the answer for the mover, and why only whole numbers make sense. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark dots on the whole numbers up to 37 and label the weight limit."
+    }
+   },
+   "dont": "Say “37 boxes” for them and move on.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what the number means for the mover",
+    "Matched the way in to the student’s level",
+    "Didn’t give the mover’s answer for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "17.2",
+   "kind": "student-thinking",
+   "see": "A student’s number line is shaded from 37.8125 all the way left. They say: “5.5 works. So does −3.”",
+   "means": "They graph the inequality’s solution, which is right. But the mover can’t load half a box or a negative number of boxes.",
+   "say": "Can the mover load half a box?",
+   "dont": "Erase their ray and draw dots for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "(Not in the context of this problem; you can’t have a half a box.)"
+  },
+  {
+   "id": "m9",
+   "activityId": "17.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR4: Information Gap Cards",
+   "see": "A data-card partner reads the whole card aloud. The problem-card partner writes it all down and asks nothing.",
+   "means": "Info Gap (MLR 4) has slipped: nobody had to decide what information they need, or say why.",
+   "say": "What specific information do you need? Why?",
+   "dont": "Let them carry on because they are solving.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Do not show or read your card to your partner."
+  },
+  {
+   "id": "m10",
+   "activityId": "17.3",
+   "kind": "student-thinking",
+   "see": "For Noah’s problem a student writes −1.65x ≥ −35, so x ≥ 21 7/33: “22 or more loads.”",
+   "means": "They divided by a negative number without reversing the inequality. Each load uses money, so more loads can’t be the answer.",
+   "say": "Try 22 in your inequality. Is it true?",
+   "dont": "Tell them to flip the sign.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m11",
+   "activityId": "17.3",
+   "kind": "student-thinking",
+   "see": "A pair writes for Elena’s frame: “w ≤ 25.5, so any width under 25.5 works, even −10.”",
+   "means": "They solved it correctly. But a frame’s width can’t be negative or zero, so the solutions that make sense are above 0.",
+   "say": "Can the width of the frame be −10 centimeters?",
+   "dont": "Write w > 0 on their page.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "In Elena’s problem, can the width of the frame be -10 centimeters?",
+   "rehearse": true,
+   "criteria": [
+    "Asked the pair whether that width could be real",
+    "Let them find the lower limit themselves",
+    "Didn’t write the limit on their page"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "17.1",
+   "type": "error",
+   "says": "“He can round up to 14. You can’t order 13.86 sandwiches.”",
+   "why": "They round to the nearest whole number.",
+   "shows": "They know sandwiches come whole. Checking the cost of 14 is next.",
+   "from": "im",
+   "evidence": "Some students may think of 13.86 sandwiches as 14 whole sandwiches because it rounds to that number"
+  },
+  {
+   "activityId": "17.1",
+   "type": "almost",
+   "says": "“−4 works, because −4 is less than 13.86.”",
+   "why": "They test the number in the inequality, but not in the situation.",
+   "shows": "They can test a value. Asking if it makes sense is next.",
+   "from": "im",
+   "evidence": "-4 is a numerical solution to the inequality"
+  },
+  {
+   "activityId": "17.1",
+   "type": "build",
+   "says": "“12 works: 12 sandwiches cost less than $83.”",
+   "why": "They check what the order would cost.",
+   "shows": "They connect the solution to the money he has.",
+   "from": "im",
+   "evidence": "12 sandwiches will cost less than (or equal to) $83."
+  },
+  {
+   "activityId": "17.2",
+   "type": "error",
+   "says": "48b ≤ 2000, so b ≤ 41.67. “41 boxes.”",
+   "why": "They leave out the mover’s 185 pounds.",
+   "shows": "They write and solve an inequality. Everything the elevator carries is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.2",
+   "type": "error",
+   "says": "“It says at most 2000, so 48b + 185 ≥ 2000.”",
+   "why": "They link “most” with “greater than.”",
+   "shows": "They find the total weight. What “at most” means is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.2",
+   "type": "error",
+   "says": "b ≤ 37.8125, so “38 boxes.”",
+   "why": "They round to the nearest whole number.",
+   "shows": "They know boxes come whole. Which way to round is next.",
+   "from": "im",
+   "evidence": "“How did you know which way to round?”"
+  },
+  {
+   "activityId": "17.2",
+   "type": "almost",
+   "says": "A ray shaded from 37.8125 to the left: “5.5 works, so does −3.”",
+   "why": "They graph the solution to the inequality, not the situation.",
+   "shows": "They solve and graph. The limits the situation adds are next.",
+   "from": "im",
+   "evidence": "(You must have a positive number of boxes.)"
+  },
+  {
+   "activityId": "17.2",
+   "type": "language",
+   "says": "“37.8125.”",
+   "why": "The solving is ahead of the words for what it means.",
+   "shows": "They solved it. Saying what it means for the mover is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.2",
+   "type": "build",
+   "says": "“48b + 185 ≤ 2000. The boxes and the mover can’t go over 2000.”",
+   "why": "They name the variable and what each part stands for.",
+   "shows": "They can turn a limit into an inequality.",
+   "from": "im",
+   "evidence": "where \\(b\\) is the number of identical boxes."
+  },
+  {
+   "activityId": "17.2",
+   "type": "stretch",
+   "says": "“I put dots on 1, 2, 3, up to 37, not a whole ray.”",
+   "why": "They show only the solutions that make sense.",
+   "shows": "They see that some situations have only whole-number solutions.",
+   "from": "im",
+   "evidence": "We could plot discrete points"
+  },
+  {
+   "activityId": "17.3",
+   "type": "build",
+   "says": "“Can you tell me what Elena’s frame needs? I need it to write the inequality.”",
+   "why": "They ask for one piece of information and say why.",
+   "shows": "They know what they need before they solve.",
+   "from": "im",
+   "evidence": "Ask your partner for the specific information that you need."
+  },
+  {
+   "activityId": "17.3",
+   "type": "error",
+   "says": "−1.65x ≥ −35, so x ≥ 21 7/33.",
+   "why": "They divide by a negative without reversing the inequality.",
+   "shows": "They set up and solve the inequality. Testing a value is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.3",
+   "type": "almost",
+   "says": "“w ≤ 25.5, so −10 works too.”",
+   "why": "They trust the solution without checking the situation.",
+   "shows": "They solved it. Asking what a width can be is next.",
+   "from": "im",
+   "evidence": "In Elena’s problem, can the width of the frame be -10 centimeters?"
+  },
+  {
+   "activityId": "17.3",
+   "type": "stretch",
+   "says": "“Loads come whole, but a width can be 0.1 centimeters.”",
+   "why": "They compare which situations need whole-number solutions.",
+   "shows": "They tell discrete situations from ones that are not.",
+   "from": "im",
+   "evidence": "Which situations are discrete (have only whole-number solutions)?"
+  }
+ ],
+ "predict": {
+  "context": "Students write an inequality for a mover loading 48-pound boxes into an elevator that carries at most 2000 pounds. They solve it and say how many boxes to load.",
+  "question": "What will students tell the mover?",
+  "countQuestion": "How many students will tell the mover 37 or fewer boxes, with a reason?",
+  "countUnit": "students will tell the mover 37 or fewer boxes, with a reason.",
+  "tell": "If few do, look for the mover’s own 185 pounds left out, or 37.8125 rounded up. Hold the numbers until the third read: the third moment you’ll rehearse.",
+  "activityIds": [
+   "17.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR6: Three Reads",
+  "phase": "launch",
+  "produceToday": [
+   "inequality",
+   "solution",
+   "whole number",
+   "so",
+   "because",
+   "but",
+   "can’t"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "After the second read, they point to what can be counted or measured: boxes, pounds, the limit. In the synthesis, they point to 37 on the number line. They can work it out first in any language they share with a partner.",
+    "frame": "The solution is ___. The answer is ___ because ___.",
+    "does": "They can solve the inequality and find the largest whole number.",
+    "reaching": "Saying why the answer can’t be part of a box, or over the limit.",
+    "stretch": "The solution is ___. It can’t be ___ because ___, so the answer is ___."
+   },
+   "developing": {
+    "entry": "In the partner check and the synthesis, they say the solution and what it means for the mover, with their supports. They can work it out first in any language they share with a partner.",
+    "frame": "The solution to the inequality is ___. It can’t be ___ because ___, so the answer is ___.",
+    "does": "They can say the solution and the answer for the mover.",
+    "reaching": "Saying why a value like 5.5 or 38 can’t be an answer.",
+    "stretch": "Only whole numbers make sense here because ___, so I round ___ to ___."
+   },
+   "expanding": {
+    "entry": "In the synthesis, they justify which way to round and what limits the situation puts on the solutions. They can work it out first in any language they share with a partner.",
+    "frame": "The solution to ___ is ___. In this situation, ___ makes sense but ___ doesn’t, because ___.",
+    "does": "They can solve the inequality and explain the answer for the mover.",
+    "reaching": "Naming every limit the situation puts on the solutions: whole, positive, under the limit.",
+    "stretch": "This situation is discrete because ___, so only ___ solutions make sense."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "17.1",
+   "note": "If short, poll the class and discuss only 14 and −4 sandwiches. Keep the cost of 14."
+  },
+  {
+   "activityId": "17.3",
+   "note": "If short, do one set of cards, then ask IM’s question about −10 centimeters or 1.5 loads."
+  },
+  {
+   "activityId": "17.2",
+   "note": "The closed-book brainstorm and Three Reads are tight in 15 minutes: one question per read. If short, keep the number line brief. Never cut which way to round."
+  }
+ ],
+ "neverCut": [
+  "Saying what you need to know first",
+  "Deciding which way to round, and why",
+  "Asking whether 5.5 boxes makes sense",
+  "Checking the cost of 14 sandwiches"
+ ],
+ "inClass": {
+  "launch": "Books closed. What would you need to know to answer this?",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m4",
+   "m6",
+   "m7"
+  ],
+  "sequence": [
+   "A pair who wrote 48b + 185 ≤ 2000 and named b",
+   "A student who rounded down to 37, and how they knew",
+   "A student who drew dots on whole numbers"
+  ]
+ },
+ "beforeClass": [
+  "For 17.2: the mover scenario, ready to say or display with books closed (IM).",
+  "For 17.2: space on the board to record students’ questions about what they need to know (IM).",
+  "For 17.3: print and cut the blackline master cards, one set for every 4 students (IM).",
+  "For 17.3: the Info Gap directions, displayed or on paper (IM)."
+ ]
+}

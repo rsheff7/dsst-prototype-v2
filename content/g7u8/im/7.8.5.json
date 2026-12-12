@@ -1,0 +1,318 @@
+{
+ "code": "7.8.5",
+ "title": "More Estimating Probabilities",
+ "section": "Probabilities of Single Step Events",
+ "goals": [
+  {
+   "text": "Describe (orally and in writing) reasons why the relative frequency from an experiment may not exactly match the actual probability of the event.",
+   "modes": [
+    "orally",
+    "in writing"
+   ]
+  },
+  {
+   "text": "Recognize that sometimes the outcomes in a sample space are not equally likely.",
+   "modes": []
+  },
+  {
+   "text": "Use the results from a repeated experiment to estimate the probability of an event, and justify (orally and in writing) the estimate.",
+   "modes": [
+    "orally",
+    "in writing"
+   ]
+  }
+ ],
+ "targets": [
+  "I can calculate the probability of an event when the outcomes in the sample space are not equally likely.",
+  "I can explain why results from repeating an experiment may not exactly match the expected probability for an event."
+ ],
+ "narrative": [
+  "In this lesson students compare the results from running actual trials of an experiment to the expected, calculated probabilities. They also use their data to see that additional trials usually produce more accurate results as minor differences even out after many trials.",
+  "In the first activity, students spin four different spinners to see that the outcomes in a sample space may not be equally likely, and they examine the spinners to construct arguments (MP3) about why some outcomes are more likely than others. In the next activity, students draw blocks out of a bag repeatedly and use the relative frequency to estimate the probability of getting a green block (MP8). This activity differs from the activity in the previous lesson where students were rolling a number cube repeatedly because in this lesson the students do not know the probability of getting a green block before they start the experiment.",
+  "In future lessons students will be asked to design and use simulations. Each lesson leading up to that helps prepare students by giving them hands-on experience with different types of chance experiments they could choose to use in their simulations. In this lesson students work with spinners and drawing blocks out of a bag."
+ ],
+ "materials": [
+  "Copies of blackline master",
+  "Paper bags",
+  "Paper cups",
+  "Snap cubes"
+ ],
+ "preparation": [
+  "Provide 1 set of 4 spinners cut from the Making My Head Spin blackline master for every 4 students. Each student will need a pencil and paper clip to use with the spinners.",
+  "For the How Much Green activity, prepare a paper bag containing 5 snap cubes (3 green and 2 of another matching color) for every 3–4 students."
+ ],
+ "standards": {
+  "buildingOn": [],
+  "addressing": [
+   "7.SP.C.5",
+   "7.SP.C.6",
+   "7.SP.C.7.b"
+  ],
+  "buildingTowards": []
+ },
+ "activities": [
+  {
+   "id": "5.1",
+   "slot": "warm-up",
+   "title": "Is it Likely?",
+   "minutes": 5,
+   "purpose": null,
+   "purposeEvidence": null,
+   "routines": [],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.SP.C.5"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "The purpose of this warm-up is for students to think more deeply about probabilities and what the values actually represent. In this activity, students are asked to compare the likelihood of three events with probabilities given in different formats. In the discussion, students are also asked to think about the context of the situations to see that probabilities are not the only consideration when planning a response."
+   ],
+   "launch": [
+    "Give students 2 minutes of quiet work time followed by a whole-class discussion."
+   ],
+   "task": [
+    "If the weather forecast calls for a 20% chance of light rain tomorrow, would you say that it is likely to rain tomorrow?",
+    "If the probability of a tornado today is \\(\\frac{1}{10}\\), would you say that there will likely be a tornado today?",
+    "If the probability of snow this week is 0.85, would you say that it is likely to snow this week?"
+   ],
+   "response": [
+    "1. It is not likely to rain tomorrow, but it could happen.",
+    "2. The tornado is not likely to happen today, but it could happen.",
+    "3. It is likely that it will snow this week, but it might not happen."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Ask students, \"Which situation would you worry about the most? Is that the same situation that is the most likely?\"",
+    "Note that our interpretation of the scenario influences how we feel about how likely an event is to happen. Although the likelihood of rain is higher, the implications of a tornado are much greater, so you may be more likely to worry about the tornado than the rain."
+   ],
+   "extension": null,
+   "ell": [],
+   "access": []
+  },
+  {
+   "id": "5.2",
+   "slot": "activity",
+   "title": "Making My Head Spin",
+   "minutes": 20,
+   "purpose": "new-concept",
+   "purposeEvidence": "In this activity, students return to calculating probabilities using the sample space, and they compare the calculated probabilities to the outcomes of their actual trials.",
+   "routines": [
+    "MLR8: Discussion Supports"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.SP.C.6",
+     "7.SP.C.7.b"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this activity, students return to calculating probabilities using the sample space, and they compare the calculated probabilities to the outcomes of their actual trials. Students have a chance to construct arguments (MP3) about why probability estimates based on carrying out the experiment many times might differ from the expected probability. Students use a spinner in this activity, which will be helpful when designing simulations in upcoming lessons."
+   ],
+   "launch": [
+    "Arrange students in groups of 4.",
+    "Classes using the digital curriculum have spinner applets to use if they choose to. These applets are based on the work of Terry Lee Lindenmuth in GeoGebra.",
+    "Following the teacher demonstration, give students 5 minutes of quiet work time, then 10 minutes of group work followed by a whole-class discussion."
+   ],
+   "task": [
+    "Your teacher will give you 4 spinners. Make sure each person in your group uses a different spinner.",
+    "Spin your spinner 10 times, and record your outcomes.",
+    "Did you get all of the different possible outcomes in your 10 spins?",
+    "What fraction of your 10 spins landed on 3?",
+    "Next, share your outcomes with your group, and record their outcomes.",
+    "Outcomes for spinner A:",
+    "Outcomes for spinner B:",
+    "Outcomes for spinner C:",
+    "Outcomes for spinner D:",
+    "Do any of the spinners have the same sample space? If so, do they have the same probabilities for each number to result?",
+    "For each spinner, what is the probability that it lands on the number 3? Explain or show your reasoning.",
+    "For each spinner, what is the probability that it lands on something other than the number 3? Explain or show your reasoning.",
+    "Noah put spinner D on top of his closed binder and spun it 10 times. It never landed on the number 1. How might you explain why this happened?",
+    "Han put spinner C on the floor and spun it 10 times. It never landed on the number 3, so he says that the probability of getting a 3 is 0. How might you explain why this happened?"
+   ],
+   "response": [
+    "1. Answers vary.",
+    "2. Answers vary.",
+    "3. Answers vary.",
+    "4. Answers vary.",
+    "5. Yes, spinners A and B have the same sample space. They do not have the same probabilities for the numbers, though. For example, spinner A has two 3s out of 12 equal spaces, so the probability of spinning a 3 is \\(\\frac{2}{12}\\). Spinner B only has one 3 out of 12 equal spaces, so the probability of spinning a 3 is \\(\\frac{1}{12}\\).",
+    "6. Spinner A: \\(\\frac{1}{6}\\). Spinner B: \\(\\frac{1}{12}\\). Spinner C: \\(\\frac{1}{12}\\). Spinner D: \\(\\frac{1}{4}\\). The values for spinners A, B, and C are computed by counting the number of 3s on the spinner and dividing by the number of equal sections on the spinner. For spinner B, the section for 3 is one fourth of the circle.",
+    "7. Spinner A: \\(\\frac{5}{6}\\). Spinner B: \\(\\frac{11}{12}\\). Spinner C: \\(\\frac{11}{12}\\). Spinner D: \\(\\frac{3}{4}\\). Each of these values was computed by counting the number of things that were not 3 on the spinner and dividing by the number of sections on the spinner.",
+    "8. Since the binder is sloped, gravity may have pulled the spinner so that a 1 would not show up.",
+    "9. Han might have been holding the spinner at an angle like Noah or maybe he just did not spin enough times. Since it is possible to spin a 1, the probability should not be 0."
+   ],
+   "misconceptions": [
+    "Students may think they need to have their probability estimates match the computed probability. Remind them of the activity \"Due For a Win\" to see why we might expect the estimated probability and the calculated probability to be a little different."
+   ],
+   "synthesis": [
+    "The purpose of this discussion is to think about reasons why the estimate of a probability may be different from the actual probability.",
+    "Select some students to share their responses to the last 5 questions.",
+    "Ask, \"How does your fraction of 3 spins compare to the probability you expect from just looking at the spinner?\"",
+    "Explain that although the spinners provided were designed to have equally sized sections (except for spinner D which has the angles \\(180^\\circ, 45^\\circ,\\) and \\(90^\\circ\\)), sometimes it may be difficult to determine when the sections are exactly the same size. For some situations where things are not so evenly divided, some experimenting may be needed to determine that the outcomes actually follow the probability we might expect.",
+    "There are two main reasons why the fraction of the time an event occurs may differ from the actual probability:",
+    "The simulation was designed or run poorly. Maybe the spinner sections were not equal sized when they should be or maybe the spinner was tilted.",
+    "Maybe the items being chosen from the bag were different sizes, so you were more likely to grab one than another.",
+    "Maybe the coin or number cube are not evenly weighted and are more likely to land with one side up than others.",
+    "Maybe the computer that was programmed to return a random number has a problem with the code that returns some numbers more often than others.",
+    "Not enough trials were run. As in the previous lesson, if you flip a coin once and it comes up heads, that doesn’t mean that it always will. Even if you flip it 100 times, it’s not guaranteed to land heads up exactly 50 times, so some slight deviation is to be expected."
+   ],
+   "extension": {
+    "task": [
+     "Design a spinner that has a \\(\\frac{2}{3}\\) probability of landing on the number 3. Explain how you could precisely draw this spinner."
+    ],
+    "response": [
+     "Answers vary. Sample response: First, I would draw a circle with a compass. Then I would divide the circle into 3 equal sections by using a protractor and measuring an angle of \\(120^\\circ\\) since \\(360 \\div 3 = 120\\). I would write the number 3 in two of the sections and write the number 1 in the other section."
+    ]
+   },
+   "ell": [
+    {
+     "routine": "MLR8: Discussion Supports",
+     "phase": "synthesis",
+     "domains": [
+      "speaking"
+     ],
+     "principles": [
+      "support-sense-making",
+      "cultivate-conversation"
+     ],
+     "text": "Speaking: MLR8 Discussion Supports. To help students think about reasons why the frequency of spinning a number may be different from the actual probability of spinning that number, provide sentence frames such as: “When we spun the spinner ten times, we noticed . . .”, “The probability of the spinner landing on the number three is _____ because . . .”, and “The result of our experiment is similar to or different than the actual probability because . . . .” This will support a rich and inclusive discussion about why it is reasonable to see outcomes that are slightly different than the actual probability of the situation.",
+     "principleLine": "Design Principle(s): Support sense-making; Cultivate conversation"
+    }
+   ],
+   "access": [
+    {
+     "area": "Action and Expression",
+     "title": "Internalize Executive Functions",
+     "text": "Action and Expression: Internalize Executive Functions. Following the teacher demonstration, check for understanding by inviting students to rephrase directions in their own words.",
+     "supports": [
+      "Memory",
+      "Conceptual processing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5.3",
+   "slot": "activity",
+   "title": "How Much Green?",
+   "minutes": 10,
+   "purpose": "new-concept",
+   "purposeEvidence": "In this activity, students see how to approach such problems by estimating the probability of an event using the results from repeating trials (MP8).",
+   "routines": [
+    "MLR5: Co-Craft Questions"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.SP.C.7.b"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In the previous activity, students could see the entire spinner and compute the probability to compare with their experimental results. In many contexts, it is not possible to know the entire sample space or compute an exact probability from the situation itself. For example, the probability of rain tomorrow usually cannot be exactly estimated from available information. In this activity, students see how to approach such problems by estimating the probability of an event using the results from repeating trials (MP8). In this particular example, the exact probability can be computed when the information is revealed, so students can compare their results to this value. In situations like predicting the weather, estimates may be the best thing we have available. Students gain exposure to the process of drawing blocks from a bag, which will be useful in designing simulations in future lessons."
+   ],
+   "launch": [
+    "Arrange students in groups of 3–4. Distribute 1 paper bag containing 5 snap cubes (3 green cubes and 2 cubes of some other color that match each other) to each group. 5 minutes of group work followed by a whole-class discussion."
+   ],
+   "task": [
+    "Your teacher will give you a bag of blocks that are different colors. Do not look into the bag or take out more than 1 block at a time. Repeat these steps until everyone in your group has had 4 turns.",
+    "Take one block out of the bag and record whether or not it is green.",
+    "Put the block back into the bag, and shake the bag to mix up the blocks.",
+    "Pass the bag to the next person in the group.",
+    "What do you think is the probability of taking out a green block from this bag? Explain or show your reasoning.",
+    "How could you get a better estimate without opening the bag?"
+   ],
+   "response": [
+    "1. Answers vary. Sample response: I think the probability is \\(\\frac{7}{12}\\) since we got 7 green blocks after 12 trials.",
+    "2. Answers vary. Sample response: Continuing to pick out blocks more times might get a better estimate."
+   ],
+   "misconceptions": [
+    "Some students may estimate a probability that is different from the fraction of times they draw a green block. Ask these students for a reason they chose a different value for their estimate."
+   ],
+   "synthesis": [
+    "The purpose of the discussion is to show that estimating the probability of an event can be done using repeated trials and is usually improved by including more trials.",
+    "Ask each group how many green blocks they got in their trials and display the class results for all to see.",
+    "Consider asking these discussion questions:",
+    "\"How can we use the values from the class to estimate the probability of drawing out a green block?\" (By using the data we have, we can estimate the fraction of blocks that are green.)",
+    "\"Based on the class data, what is the estimated probability of choosing a green block from the bag?\"",
+    "\"Was the probability estimated from the class data different from the probability estimate based on the data just from your group? Why?\" (Yes, since not everyone picked out the same thing each time.)",
+    "\"Some of you may have felt that there are 5 blocks in the bag. If we use that information, does that change our estimate of the probability?\" (If there are only 5 blocks, it only makes sense for the probability to be \\(0, \\frac{1}{5}, \\frac{2}{5}, \\frac{3}{5}, \\frac{4}{5},\\) or \\(\\frac{5}{5}\\).)",
+    "Allow students to open the bags and see what blocks are in there. \"What is the probability based on this observation?\" (\\(\\frac{3}{5}\\))",
+    "\"Does it match your group estimates? Does it match the class estimates?\"",
+    "\"Was the estimate from the class data more accurate than the estimates from the groups?\" (It should be since more trials are included.)"
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR5: Co-Craft Questions",
+     "phase": "launch",
+     "domains": [
+      "conversing"
+     ],
+     "principles": [
+      "maximize-meta-awareness"
+     ],
+     "text": "Conversing: MLR5 Co-Craft Questions. Before presenting the questions in this activity, provide the bag of blocks and the instructions for the experiment. Ask students to write possible mathematical questions about the situation. Then ask students to compare the questions they generated with a partner before sharing questions with the whole class. Listen for and amplify questions about estimating the probability of taking out a green block from the bag. Then reveal and ask students to work on the actual questions of the task. This will help develop students’ meta-awareness of the language used to generate questions about the probability of an event.",
+     "principleLine": "Design Principle(s): Maximize meta-awareness"
+    }
+   ],
+   "access": []
+  }
+ ],
+ "lessonSynthesis": [
+  "Consider asking these discussion questions:",
+  "\"A student repeats the process of taking blocks out of a bag and replacing them 100 times. A green block is drawn 67 times. What is a good estimate for the probability of drawing out a green block from the bag?\" (\\(\\frac{67}{100}\\))",
+  "\"A chance experiment is done a few times and the fraction of outcomes in a certain event is used as an estimate for the probability of the event. If the experiments are done carefully, how could the estimate be improved?\" (Usually, the more trials done for an experiment, the closer the estimate will be to a computed probability.)",
+  "\"A chance experiment is repeated many times, but the fraction of outcomes for which a certain event occurs does not match the actual probability of the event. What are some reasons this may happen?\" (The experiment may not have been repeated enough times. The experiment was badly done. For example, the experiment may not have been as random as originally thought. We usually expect a little difference between the estimated probability and the actual probability.)"
+ ],
+ "coolDown": {
+  "id": "5.4",
+  "title": "The Probability of Spinning B",
+  "minutes": 5,
+  "task": [
+   "Jada, Diego, and Elena each use the same spinner that has four (not necessarily equal sized) sections marked A, B, C, and D.",
+   "Jada says, \"The probability of spinning B is 0.3 because I spun 10 times, and it landed on B 3 times.\"",
+   "Diego says, \"The probability of spinning B is 20% because I spun 5 times, and it landed on B once.\"",
+   "Elena says, \"The probability of spinning B is \\(\\frac{2}{7}\\) because I spun 7 times, and it landed on B twice.\"",
+   "1. Based on their methods, which probability estimate do you think is the most accurate? Explain your reasoning.",
+   "2. Andre measures the spinner and finds that the B section takes up \\(\\frac{1}{4}\\) of the circle. Explain why none of the methods match this probability exactly."
+  ],
+  "response": [
+   "Answers vary. Sample response:",
+   "1. Jada's method is probably the most accurate since she had the most attempts.",
+   "2. Since Jada spun it 10 times, she could only get estimates in 0.1 increments. Since Diego spun it 5 times, he could only get estimates in 20% increments. Since Elena spun it 7 times, she could only get estimates in \\(\\frac{1}{7}\\) increments. If they spun the spinner more times, their results would probably get closer to \\(\\frac{1}{4}\\)."
+  ]
+ },
+ "summary": [
+  "Suppose a bag contains 5 blocks. If we select a block at random from the bag, then the probability of getting any one of the blocks is \\(\\frac15\\).",
+  "[image: A bag with 5 different colored blocks. The bag contains one yellow block, one blue block, one green block, one white block, and one red block.] [image: Expand image]",
+  "Now suppose a bag contains 5 blocks. Some of the blocks have a star, and some have a moon. If we select a block from the bag, then we will either get a star block or a moon block. The probability of getting a star block depends on how many there are in the bag.",
+  "[image: Two bags, each with 5 blocks. The bag on the left contains 4 moon blocks and one star block. The bag on the right contains 2 moon blocks and 3 star blocks.] [image: Expand image]",
+  "In this example, the probability of selecting a star block at random from the first bag is \\(\\frac15\\), because it contains only 1 star block. (The probability of getting a moon block is \\(\\frac45\\).) The probability of selecting a star block at random from the second bag is \\(\\frac35\\), because it contains 3 star blocks. (The probability of getting a moon block from this bag is \\(\\frac25\\).)",
+  "This shows that two experiments can have the same sample space, but different probabilities for each outcome."
+ ],
+ "vocabulary": {
+  "receptive": [
+   "simulation"
+  ],
+  "productive": [
+   "probability",
+   "random"
+  ]
+ },
+ "languageUses": [
+  "explain",
+  "compare"
+ ],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/2/8/5/index.html",
+  "https://im.kendallhunt.com/MS/teachers/2/8/5/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 7 Unit 8 (CC BY), transcribed from page images"
+ ]
+}

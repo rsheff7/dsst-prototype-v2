@@ -1,0 +1,420 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 6.3 (Designing Experiments): students describe a chance experiment that fairly represents each of four situations. 6.2 (Diego’s Walk) is longer and introduces simulation, but IM gives it no English-learner support and lists no MLR for it, so its language routine could not sit inside IM’s support. The cool-down asks for 6.3’s move: describe a chance experiment for a 30% chance of rain.",
+  "IM’s English-learner support for 6.3 is MLR8 Discussion Supports, in the synthesis (frames “I agree because ….” and “I disagree because ….”). The run-routine (m9) follows it; the breakdown (m10) is an “I agree” with no reason.",
+  "Testable object: each student’s stand-in experiment for each situation. IM’s synthesis tests it (“How could a standard number cube be used to simulate the situation with the buses?”), and IM’s misconception is about it (the number of outcomes must match). IM’s narrative calls a simulation a “reasonable stand-in.”",
+  "Goal: IM gives three learning goals. The cool-down tests goal 2: describe a chance experiment that could simulate a real-world event. Goal 1 (comprehend “simulation”) is the lesson synthesis; goal 3 (perform a simulation and estimate) is 6.2.",
+  "unit.json’s language progression lists Lesson 6 under describe (“chance experiments to model situations”). It has no terminology entry for Lesson 6, so there are no productive terms. The CLO function is describe, from goal 2. “Simulation” and “chance experiment” are taken from IM’s goals and glossary.",
+  "IM’s own moments: the number of outcomes must match (m6, IM’s misconception), Discussion Supports (m9, m10, IM’s support). Premo’s: “they all land on Y” (m1), four sections read as four fourths (m2), “it’s just paper” (m3), a sum of 9 counted as a wait (m4), dividing by 15 (m5), a coin for the buses (m7), “Spinner. Three.” (m8).",
+  "Math checked: two number cubes give 26 of 36 sums from 2 to 8, about 0.72, as IM’s teacher note says. IM’s sample graph is possible: 11 waits in 16 days (0.6875, about 0.69) and 18 in 25 (0.72); every point on it checked as waits so far over days so far. Warm-up: the bottom right is about 1/4, 1/6, 1/3 and 1/4, so green is not one fourth. Buses: the teacher’s bus is 1 out of 4, so a coin (1 out of 2) does not represent it. Tunnels: 2 of 3 lead to the swamp, about 67%. Cool-down: 15 of 50 is 30%.",
+  "IM’s 6.2 response 1 answers a question asked after the 15-day table with “our fraction after 16 trials.” Premo doesn’t build on it.",
+  "IM’s extension response 1c prints “since since.” The tg file keeps it."
+ ],
+ "crux": "6.3",
+ "cruxWhy": "6.3 is where students design their own stand-in experiments, giving each outcome the same chance as the real one. The cool-down asks for the same design. IM’s language support for 6.3 is Discussion Supports, in the synthesis.",
+ "object": {
+  "name": "the stand-in experiment",
+  "what": "Each student’s chance experiment for each of the four situations: what they use, and what each outcome stands for. The class then checks each outcome has the same chance as the real one."
+ },
+ "goal": "Students describe a chance experiment that can stand in for a real-world event. Each outcome stands for a real one and has the same probability.",
+ "rigorCheck": "Does every student design a stand-in experiment for each situation, and check its chances match, before the class hears the answers?",
+ "watchFor": {
+  "6.1": "“They all land on Y, so they’re the same.”",
+  "6.2": "“It’s just paper. How does it tell us about Diego?”",
+  "6.3": "“For the buses, flip a coin: heads, I’m on the teacher’s bus.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "6.1",
+   "kind": "student-thinking",
+   "see": "A student looks at the four spinners: “They all land on Y. So they’re all the same.”",
+   "means": "They read one spin as the chance. The size of each section is what tells how likely it is.",
+   "say": "If you spun many times, would Y come up as often on each?",
+   "dont": "Tell them which spinner is different.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked about many spins, not the one shown",
+    "Sent the student back to the size of each section",
+    "Didn’t name a spinner that doesn’t belong for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "6.1",
+   "kind": "student-thinking",
+   "see": "A student says the bottom right spinner has four colors, “so each one is one fourth.”",
+   "means": "They count sections and assume they are equal. Green is smaller than one fourth, and yellow is bigger.",
+   "say": "Is green the same size as blue?",
+   "dont": "Tell them the sections are different sizes.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m3",
+   "activityId": "6.2",
+   "kind": "student-thinking",
+   "see": "A student pulls a slip from the bag: “It’s just paper. How does it tell us about Diego?”",
+   "means": "They don’t yet see the bag as a stand-in. Each pull stands for one day, and the slips are made so “wait” comes up about as often as Diego waits.",
+   "say": "What does one pull from the bag stand for?",
+   "dont": "Tell them it just works and to keep going.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what one pull stands for in Diego’s walk",
+    "Let the student connect the slip to one day",
+    "Didn’t explain the simulation for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "6.2",
+   "kind": "student-thinking",
+   "see": "A group with the number cubes rolls a sum of 9 and writes “yes” for waiting.",
+   "means": "They read the rule backward. A sum of 2 to 8 means Diego waits; 9 to 12 means he doesn’t.",
+   "say": "Which sums mean Diego has to wait?",
+   "dont": "Fix the row in their table.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m5",
+   "activityId": "6.2",
+   "kind": "student-thinking",
+   "see": "On day 4, a group with 3 waits writes 3/15 in the last column.",
+   "means": "They divide by all 15 days. The fraction is waits so far out of days so far: 3 out of 4.",
+   "say": "How many days have you simulated so far?",
+   "dont": "Write the fraction for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m6",
+   "activityId": "6.3",
+   "kind": "im-misconception",
+   "see": "For the robot, a student says: “A number cube won’t work. It has six numbers, not two.”",
+   "means": "They think the simulation needs the same number of outcomes. Some numbers can stand for left, some for right, and any extras can mean roll again.",
+   "say": "Could some numbers mean left and some mean right?",
+   "dont": "Tell them to use a coin instead.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may think that the number of outcomes in the sample space must be the same in the simulation as in the real-life situation."
+  },
+  {
+   "id": "m7",
+   "activityId": "6.3",
+   "kind": "student-thinking",
+   "see": "For the buses, a student writes: “Flip a coin. Heads, I’m on the teacher’s bus. Tails, I’m not.”",
+   "means": "There are two outcomes, but they don’t match the chances. With 4 buses, the teacher’s bus is 1 out of 4; heads is 1 out of 2.",
+   "say": "With 4 buses, how likely is the teacher’s bus? And heads?",
+   "dont": "Tell them to use a spinner with four parts.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked the student to compare the two chances",
+    "Let the student change the design",
+    "Didn’t give them a design that works"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "6.3",
+   "kind": "language",
+   "see": "A student explains the tunnels design: “Spinner. Three. Left, middle, right. Spin.”",
+   "means": "The design is fair. They need to say what each outcome stands for, and why the chances match the tunnels.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to one section. Which tunnel does it stand for?",
+     "move": "They point to each section and name its tunnel, then try the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw the spinner, label each section with a tunnel, and mark the sections as equal."
+    },
+    "developing": {
+     "say": "What does each section stand for? Say it with the frame.",
+     "move": "With the supports for their level, they say what each section stands for and that each tunnel has the same chance. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw the spinner, label each tunnel, and point to the castle tunnel."
+    },
+    "expanding": {
+     "say": "Why is your spinner fair? Compare it with the tunnels.",
+     "move": "They say why each section has the same probability as its tunnel, and how many spins they would need. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw the spinner beside the three tunnels and join each section to its tunnel."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what each outcome stands for",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "6.3",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Groups have compared designs. You bring the class together, and partners share the simulations they designed.",
+   "means": "Discussion Supports give every listener a way to respond to a design. The reason after “because” is where the class checks the chances.",
+   "say": "Do you agree or disagree? Start with the frame on the board.",
+   "runSheet": [
+    {
+     "step": "Display IM’s frames: “I agree because ….” and “I disagree because ….”"
+    },
+    {
+     "step": "Have a pair share its design for one situation."
+    },
+    {
+     "step": "Ask the class to agree or disagree with a frame, and give a reason."
+    },
+    {
+     "step": "Press for the reason: does each outcome have the same chance as the real one?"
+    },
+    {
+     "step": "Point to the words that made it precise, like “simulation” or “same probability.”"
+    }
+   ],
+   "dont": "Say whether each design works yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "After students share the simulations they designed, display the following sentence frames to help students respond:",
+   "rehearse": true,
+   "criteria": [
+    "Put the frames up before the first design was shared",
+    "Asked listeners to agree or disagree with a reason",
+    "Didn’t judge each design yourself"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "6.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "A pair shares a coin for the buses. A student says “I agree” and stops. You start to call the next pair.",
+   "means": "The frame ends with “because” for a reason. Without it, nobody checks whether heads is as likely as the teacher’s bus.",
+   "say": "Agree because…? Does each outcome have the same chance?",
+   "dont": "Accept “I agree” and call the next pair.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Encourage students to use mathematical language to support their response.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for the reason after “because”",
+    "Sent the class back to the chances",
+    "Didn’t move on after a bare “I agree”"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "6.1",
+   "type": "error",
+   "says": "“They all land on Y, so they’re the same.”",
+   "why": "They read the one spin shown, not the section sizes.",
+   "shows": "They look at the outcome. Section size as chance is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.1",
+   "type": "build",
+   "says": "“The top left is the only one where all the outcomes are equally likely.”",
+   "why": "They compare section sizes.",
+   "shows": "They link equal parts to equal chances, the idea behind a fair simulation.",
+   "from": "im",
+   "evidence": "The top left spinner does not belong since all of the outcomes are equally likely."
+  },
+  {
+   "activityId": "6.1",
+   "type": "almost",
+   "says": "“The bottom right has four parts, so each is one fourth.”",
+   "why": "They count the sections and assume they are equal.",
+   "shows": "They connect parts to fractions. Checking each section’s size is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.2",
+   "type": "build",
+   "says": "“11 out of 16 is about 0.69. That’s closer to 0.7.”",
+   "why": "They use the running fraction to predict.",
+   "shows": "They can estimate a probability from simulated days.",
+   "from": "im",
+   "evidence": "Probably closer to 0.7 since our fraction after 16 trials was"
+  },
+  {
+   "activityId": "6.2",
+   "type": "error",
+   "says": "“Day 4: 3 waits, so 3/15.”",
+   "why": "They divide by all the days in the table.",
+   "shows": "They count the waits. Days so far as the bottom number is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.2",
+   "type": "stretch",
+   "says": "“It jumped a lot at first, then leveled out near 0.7.”",
+   "why": "They read the whole graph, not one point.",
+   "shows": "They are ready to estimate the probability from where it levels out.",
+   "from": "im",
+   "evidence": "At the beginning, the graph jumped up and down a lot, but seems to be leveling out near the end."
+  },
+  {
+   "activityId": "6.2",
+   "type": "almost",
+   "says": "“It’s just paper. How does it tell us about Diego?”",
+   "why": "The bag doesn’t look like a crosswalk.",
+   "shows": "They ask if the model fits. What one pull stands for is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.3",
+   "type": "build",
+   "says": "“Give each person a number from 1 to 6, then roll a number cube.”",
+   "why": "Six people, six equally likely numbers.",
+   "shows": "They match each real outcome to one in the experiment.",
+   "from": "im",
+   "evidence": "Assign each person a number from 1 to 6, then roll a number cube."
+  },
+  {
+   "activityId": "6.3",
+   "type": "build",
+   "says": "“Flip a coin. Heads is the left foot, tails is the right.”",
+   "why": "Two equally likely feet, two equally likely sides.",
+   "shows": "They pick a chance experiment with the same chances.",
+   "from": "im",
+   "evidence": "Flip a coin. If it is heads, it should step with the left foot."
+  },
+  {
+   "activityId": "6.3",
+   "type": "error",
+   "says": "“For the buses, flip a coin: heads, I’m on the teacher’s bus.”",
+   "why": "There are two results, same bus or not, so two outcomes seem enough.",
+   "shows": "They name the outcomes. Matching their chances is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.3",
+   "type": "error",
+   "says": "“A number cube won’t work. The robot only has two feet.”",
+   "why": "They think the experiment needs the same number of outcomes.",
+   "shows": "They match outcomes one to one. Rolling again is next.",
+   "from": "im",
+   "evidence": "Students may think that the number of outcomes in the sample space must be the same in the simulation as in the real-life situation."
+  },
+  {
+   "activityId": "6.3",
+   "type": "language",
+   "says": "“Spinner. Three. Left, middle, right. Spin.”",
+   "why": "The design is ahead of the words for it.",
+   "shows": "They have a fair design. “Each section stands for…” is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.3",
+   "type": "stretch",
+   "says": "“Number the buses 1 to 4. If the cube lands on 5 or 6, roll again.”",
+   "why": "They use extra outcomes to mean roll again.",
+   "shows": "They see the number of outcomes can differ if the chances match.",
+   "from": "im",
+   "evidence": "Each bus is assigned a number 1 through 4. If the cube ends on 5 or 6, roll again."
+  },
+  {
+   "activityId": "6.3",
+   "type": "stretch",
+   "says": "“Spin it many times. The fraction on left or right estimates the swamp.”",
+   "why": "They use the simulation to estimate a probability, about 2/3.",
+   "shows": "They connect today’s designs to estimating from many trials.",
+   "from": "im",
+   "evidence": "Spin the spinner many times and use the fraction of times it ends on"
+  }
+ ],
+ "predict": {
+  "context": "Groups of 3 design a chance experiment for four situations: six people choosing a restaurant, a robot’s first step, three tunnels, and four buses.",
+  "question": "What chance experiments will students design for the buses?",
+  "countQuestion": "How many students will give each outcome the same chance as the real situation?",
+  "countUnit": "students will give each outcome the same chance as the real situation.",
+  "tell": "If few do, designs will match outcomes but not chances, like a coin for the buses. That is the third moment you’ll rehearse.",
+  "activityIds": [
+   "6.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "simulation",
+   "chance experiment",
+   "stands for",
+   "same probability",
+   "I agree because",
+   "I disagree because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "During work time, they draw each design and label what each outcome stands for. In the synthesis, they agree or disagree with IM’s frame. They can work it out first in any language they share with a partner.",
+    "frame": "To simulate ___, I use a ___, and ___ stands for ___.",
+    "does": "They can name a tool for each situation.",
+    "reaching": "Saying what each outcome stands for.",
+    "stretch": "If I get ___, I ___ again, so each ___ has the same chance."
+   },
+   "developing": {
+    "entry": "During work time, they tell the group each design and what each outcome stands for, with their supports. In the synthesis, they agree or disagree and give a reason. They can work it out first in any language they share with a partner.",
+    "frame": "To simulate ___, I would use a chance experiment: ___. Each ___ stands for ___.",
+    "does": "They can describe a tool and its outcomes.",
+    "reaching": "Describing a chance experiment whose outcomes have the same chances as the real ones.",
+    "stretch": "To estimate the probability of ___, I would run the simulation many times and find the fraction of ___."
+   },
+   "expanding": {
+    "entry": "During work time, they check each design’s chances against the real situation. In the synthesis, they agree or disagree, give a reason, and suggest a fix. They can work it out first in any language they share with a partner.",
+    "frame": "A simulation of ___ could use ___, because ___ has the same probability as ___.",
+    "does": "They can describe a design and say if it is fair.",
+    "reaching": "Justifying a design by comparing each outcome’s probability with the real one.",
+    "stretch": "I disagree because ___ has a probability of ___, but ___ has ___. Instead, we could ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "6.1",
+   "note": "If short, hear one reason for each spinner. Keep the reason about the top left’s equal sections."
+  },
+  {
+   "activityId": "6.2",
+   "note": "If short, simulate 15 days and estimate from that graph. Hear one group for each method."
+  },
+  {
+   "activityId": "6.3",
+   "note": "If short, read the situations twice, not three times, and let students pick two or three situations (IM). Keep the buses."
+  }
+ ],
+ "neverCut": [
+  "Each student designs a stand-in experiment",
+  "Checking each outcome has the same chance",
+  "The buses: 1 out of 4, not a coin",
+  "Agree or disagree, with a reason"
+ ],
+ "inClass": {
+  "launch": "Your chance experiment has to stand in for the real thing. Same outcomes, same chances.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m7",
+   "m8",
+   "m10"
+  ],
+  "sequence": [
+   "A design that matches outcomes and chances, like the number cube for lunch",
+   "A coin for the buses, if a student made one",
+   "A number cube for the buses, rolling again on 5 or 6"
+  ]
+ },
+ "beforeClass": [
+  "Print and cut the slips and spinners from the Diego’s Walk blackline master (IM).",
+  "One kit for each group of 3 (IM). A kit is a paper bag of slips, a spinner with a pencil and paper clip, or 2 number cubes.",
+  "For the synthesis: IM’s frames “I agree because ….” and “I disagree because ….” ready to display (IM)."
+ ]
+}

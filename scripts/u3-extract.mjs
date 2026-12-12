@@ -80,7 +80,8 @@ function section(lines, name, stop = isHead) {
 }
 
 const ACCESS = /^(Representation|Engagement|Action and Expression): ([^.]+)\.\s*(.*)$/;
-const ELL = /^([A-Z][A-Za-z, ]*?): (?:This activity uses )?(MLR ?\d)\s*:?\s*([A-Z][^.]*?)\.\s*(.*)$/;
+// IM also writes "Reading; Representing: MLR6 …" (7.6.17) and "Conversing: Use this modified version of MLR4 …" (7.7.4).
+const ELL = /^([A-Z][A-Za-z,; ]*?): (?:This activity uses |Use this modified version of )?(MLR ?\d)\s*:?\s*([A-Z][^.]*?)\.\s*(.*)$/;
 const DOMAINS = ['speaking', 'listening', 'writing', 'reading', 'conversing', 'representing'];
 const PRINCIPLES = [
   ['support sense-making', 'support-sense-making'],

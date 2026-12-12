@@ -1,0 +1,329 @@
+{
+ "code": "7.6.18",
+ "title": "Subtraction in Equivalent Expressions",
+ "section": "Writing Equivalent Expressions",
+ "goals": [
+  {
+   "text": "Explain (orally, in writing, and using other representations) how the distributive and commutative properties apply to expressions with negative coefficients.",
+   "modes": [
+    "orally",
+    "in writing",
+    "other representations"
+   ]
+  },
+  {
+   "text": "Justify (orally and in writing) whether expressions are equivalent, including rewriting subtraction as adding the opposite.",
+   "modes": [
+    "orally",
+    "in writing"
+   ]
+  }
+ ],
+ "targets": [
+  "I can organize my work when I use the distributive property.",
+  "I can re-write subtraction as adding the opposite and then rearrange terms in an expression."
+ ],
+ "narrative": [
+  "Previously in this unit, students solved equations of the form \\(px+q=r\\) and \\(p(x+q)=r.\\) Sometimes, work has to be done on a more complicated expression to get an equation into one of these forms. And sometimes, it is desirable to rewrite an expression in an equivalent form to understand how the quantities it represents are related. This work has some pitfalls when the expression has negative numbers or subtraction. For example, it is common for people to rewrite \\(6x-5+2x\\) as \\(4x+5\\) by reading “\\(6x\\) minus” and so subtracting the \\(2x\\) from the \\(6x.\\) Another example is rewriting an expression like \\(5x-2(x+3)\\) as \\(5x-2x+6.\\) Students do not see expressions as complicated as these in this lesson (they are coming in the next few lessons), but this lesson is meant to inoculate students against errors like these by reminding them that while subtraction is not commutative, addition is, and subtraction can be rewritten as adding the opposite. So in our example, \\(6x-5+2x\\) can be rewritten \\(6x + \\text-5 + 2x\\) and then rearranged \\(6x+2x+\\text-5.\\) Likewise, \\(5x-2(x+3)\\) can be rewritten \\(5x + \\text-2(x+3)\\) before distributing -2."
+ ],
+ "materials": [],
+ "preparation": [],
+ "standards": {
+  "buildingOn": [
+   "7.NS.A.1.c"
+  ],
+  "addressing": [
+   "7.EE.A.1",
+   "7.NS.A.1"
+  ],
+  "buildingTowards": [
+   "7.EE.A.1"
+  ]
+ },
+ "activities": [
+  {
+   "id": "18.1",
+   "slot": "warm-up",
+   "title": "Number Talk: Additive Inverses",
+   "minutes": 5,
+   "purpose": null,
+   "purposeEvidence": null,
+   "routines": [
+    "MLR8: Discussion Supports",
+    "Number Talk"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.NS.A.1"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "The purpose of this Number Talk is to elicit strategies and understandings that students have for adding and subtracting signed numbers. These understandings help students develop fluency and will be helpful later in this lesson when students will need to be able to rewrite subtraction as adding the opposite. While four problems are given, it may not be possible to share every strategy. Consider gathering only two or three different strategies per problem, saving most of the time for the final question."
+   ],
+   "launch": [
+    "Display one problem at a time. Give students 30 seconds of quiet think time for each problem and ask them to give a signal when they have an answer and a strategy. Keep all problems displayed throughout the talk. Follow with a whole-class discussion."
+   ],
+   "task": [
+    "Find each sum or difference mentally.",
+    "\\(\\text-30 + \\text-10\\)",
+    "\\(\\text- 10 + \\text-30\\)",
+    "\\(\\text- 30 - 10\\)",
+    "\\(10 - \\text- 30\\)"
+   ],
+   "response": [
+    "Answers vary. Possible responses:",
+    "\\(\\text-30 + \\text-10\\) is -40, because I can represent -30 as an arrow pointing left from 0 to -30 on the number line. Adding -10 tacks on an additional 10 to the left, arriving at -40.",
+    "\\(\\text-10 + \\text-30\\) is -40, because addition is commutative.",
+    "\\(\\text-30 - 10\\) is -40, because subtracting 10 is the same as adding -10, and \\(\\text-30 + \\text-10 = \\text-40\\).",
+    "\\(10 - \\text-30\\) is 40, because subtracting -30 is the same as adding 30, and \\(10 + 30 = 40\\)."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "When it comes up, emphasize that “subtract 10” can be rewritten “add negative 10.” Also that addition is commutative but subtraction is not. Mention these points even if students do not bring them up.",
+    "Ask students to share their strategies for each problem. Record and display their responses for all to see. To involve more students in the conversation, consider asking:",
+    "“Who can restate ___’s reasoning in a different way?”",
+    "“Did anyone have the same strategy but would explain it differently?”",
+    "“Did anyone solve the problem in a different way?”",
+    "“Does anyone want to add on to _____’s strategy?”",
+    "“Do you agree or disagree? Why?”"
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR8: Discussion Supports",
+     "phase": "synthesis",
+     "domains": [
+      "speaking"
+     ],
+     "principles": [
+      "optimize-output"
+     ],
+     "text": "Speaking: MLR8 Discussion Supports.: Display sentence frames to support students when they explain their strategy. For example, \"First, I _____ because . . .\" or \"I noticed _____ so I . . . .\" Some students may benefit from the opportunity to rehearse what they will say with a partner before they share with the whole class.",
+     "principleLine": "Design Principle(s): Optimize output (for explanation)"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Internalize Comprehension",
+     "text": "Representation: Internalize Comprehension. To support working memory, provide students with sticky notes or mini whiteboards.",
+     "supports": [
+      "Memory",
+      "Organization"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "18.2",
+   "slot": "activity",
+   "title": "A Helpful Observation",
+   "minutes": 10,
+   "purpose": "resolve-mistakes",
+   "purposeEvidence": "This concept is applied to get students used to the idea that the subtraction sign has to stay with the term it is in front of.",
+   "routines": [
+    "MLR8: Discussion Supports"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [
+     "7.NS.A.1.c"
+    ],
+    "addressing": [],
+    "buildingTowards": [
+     "7.EE.A.1"
+    ]
+   },
+   "narrative": [
+    "Students recall that subtracting a number (or expression) is the same as adding its additive inverse. This concept is applied to get students used to the idea that the subtraction sign has to stay with the term it is in front of. Making this concept explicit through a numeric example will help students see its usefulness and help them avoid common errors in working with expressions that involve subtraction."
+   ],
+   "launch": [
+    "Display the expression \\(7 \\frac34 + 3 \\frac56 - 1 \\frac34\\) and ask students to evaluate. After they have had a chance to think about the expression, read through the task statement together before setting students to work."
+   ],
+   "task": [
+    "Lin and Kiran are trying to calculate \\(7 \\frac34 + 3 \\frac56 - 1 \\frac34\\). Here is their conversation:",
+    "Lin: “I plan to first add \\(7\\frac34\\) and \\(3\\frac56\\), so I will have to start by finding equivalent fractions with a common denominator.”",
+    "Kiran: “It would be a lot easier if we could start by working with the \\(1 \\frac34\\) and \\(7 \\frac34\\). Can we rewrite it like \\(7 \\frac34 + 1 \\frac34 - 3 \\frac56\\)?”",
+    "Lin: “You can’t switch the order of numbers in a subtraction problem like you can with addition; \\(2-3\\) is not equal to \\(3-2\\).”",
+    "Kiran: “That’s true, but do you remember what we learned about rewriting subtraction expressions using addition? \\(2-3\\) is equal to \\(2+(\\text-3)\\).”",
+    "Write an expression that is equivalent to \\(7 \\frac34 + 3 \\frac56 - 1 \\frac34\\) that uses addition instead of subtraction.",
+    "If you wrote the terms of your new expression in a different order, would it still be equivalent? Explain your reasoning."
+   ],
+   "response": [
+    "1. \\(7\\frac34 + 3\\frac56 + \\left(\\text-1\\frac34\\right)\\)",
+    "2. Answers vary. Sample response: It works as long as the subtraction or negative sign is moved along with the number that follows. What doesn’t work is moving the numbers but leaving the subtraction sign in the same place."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Ensure everyone agrees that \\(7\\frac34 +3 \\frac56 -1 \\frac34\\) is equivalent to \\(7\\frac34 +3 \\frac56 + \\left(\\text- 1 \\frac34\\right)\\) is equivalent to \\(7\\frac34 + \\text- 1 \\frac34 +3 \\frac56 \\). Use the language “commutative property of addition.”"
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR8: Discussion Supports",
+     "phase": "launch",
+     "domains": [
+      "speaking",
+      "conversing"
+     ],
+     "principles": [
+      "optimize-output"
+     ],
+     "text": "Conversing, Speaking: MLR8 Discussion Supports. Provide sentence frames to help students produce explanations about equivalent expressions. For example, “I agree/disagree that ____ is equivalent to \\(7 \\frac34 + 3 \\frac56 - 1 \\frac34\\) because . . . .” This will help students use the language of justification for comparing equivalent expressions related to the communicative property of addition.",
+     "principleLine": "Design Principle(s): Optimize output (for justification)"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Access for Perception",
+     "text": "Representation: Access for Perception. Read the dialogue between Lin and Kiran aloud. Students who both listen to and read the information will benefit from extra processing time. Consider having pairs of students role play the scenario together and repeat it as necessary in order to comprehend the situation.",
+     "supports": [
+      "Language"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "18.3",
+   "slot": "activity",
+   "title": "Organizing Work",
+   "minutes": 15,
+   "purpose": "new-concept",
+   "purposeEvidence": "Students learn that we can still organize our work with the distributive property in a familiar way, even with negative numbers where thinking in terms of area breaks down.",
+   "routines": [
+    "MLR7: Compare and Connect"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [
+     "7.NS.A.1.c"
+    ],
+    "addressing": [
+     "7.EE.A.1"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "Students learn that we can still organize our work with the distributive property in a familiar way, even with negative numbers where thinking in terms of area breaks down."
+   ],
+   "launch": [
+    "Display the image and ask students to write an expression for the area of the big rectangle in at least 3 different ways.",
+    "[image: Area diagram.] [image: Expand image]",
+    "Collect responses. If students simply say “16,” ask them to explain how they calculated 16 and record these processes for all to see. Remind students that thinking about area gives us a way to understand the distributive property. This diagram can be used to show that \\(2\\boldcdot 5+2\\boldcdot 3=2(5+3)\\). Be sure that students see you write the partial products in the diagram, and that they see every piece of the associated identity \\(2\\boldcdot 5+2\\boldcdot 3=2(5+3)\\).",
+    "[image#2: Area diagram.] [image: Expand image]",
+    "Tell students that when we are working with negative numbers, thinking about area doesn’t work so well, but the distributive property still holds when there are negative numbers. The expressions involved still have the same structure, and we can still organize our work the same way."
+   ],
+   "task": [
+    "Write two expressions for the area of the big rectangle.",
+    "[image: Area diagram, 1 row, 3 columns. Beside the row, 1 over 2. Above the columns, 8 y, x , 12.] [image: Expand image]",
+    "Use the distributive property to write an expression that is equivalent to \\(\\frac12(8y + \\text-x + \\text-12)\\). The boxes can help you organize your work.",
+    "[image: Area diagram, 1 row, 3 columns. Beside the row, 1 over 2, above the columns, 8 y, negative x, negative 12.] [image: Expand image]",
+    "Use the distributive property to write an expression that is equivalent to \\(\\frac12(8y - x - 12)\\)."
+   ],
+   "response": [
+    "1. \\(\\frac12(8y + x + 12)\\) and \\(4y + \\frac12 x + 6\\)",
+    "2. \\(4y + \\text-\\frac12 x + \\text-6\\)",
+    "3. \\(4y - \\frac12 x - 6\\)"
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Solicit responses to the second question and demonstrate thinking about one product at a time:",
+    "[image#3: Area diagram.] [image: Expand image]",
+    "Then ask students to share how they approached the last question. Highlight responses where students noticed that \\(\\frac12(8y - x - 12)\\) can be rewritten like \\(\\frac12(8y + -x + -12)\\) (because of what they talked about in the warm-up). So the two questions have the same answer."
+   ],
+   "extension": {
+    "task": [
+     "Here is a calendar for April 2017.",
+     "[image: A calendar for April 2 thousand 17. Monday April tenth is circled.] [image: Expand image]",
+     "Let's choose a date: the 10th. Look at the numbers above, below, and to either side of the 10th: 3, 17, 9, 11.",
+     "Average these four numbers. What do you notice?",
+     "Choose a different date that is in a location where it has a date above, below, and to either side. Average these four numbers. What do you notice?",
+     "Explain why the same thing will happen for any date in a location where it has a date above, below, and to either side."
+    ],
+    "response": [
+     "1. The average of the four numbers is 10, because \\((3 + 17 + 9 + 11) \\div 4 = 40 \\div 4 = 10\\). The average of the four surrounding numbers equals the original date chosen.",
+     "2. Answers vary. Sample response: Let's choose 21. The four numbers are 14, 28, 20, 22. The average of these is 21, because \\((14 + 28 + 20 + 22) \\div 4 = 84 \\div 4 = 21\\). The average of the four surrounding numbers equals the original date chosen.",
+     "3. Answers vary. Sample response using algebra. If the original date chosen is represented by \\(x\\), then the date above is \\(x - 7\\) because it must be 7 days prior. The date below is \\(x + 7\\) because it must be 7 days after. The date to the left is \\(x - 1\\) and the date to the right is \\(x + 1\\). The sum of these four dates is \\(x - 7 + x + 7 + x - 1 + x + 1\\) which equals \\(4x\\). To find the average, I would divide this by 4, giving the original date chosen, \\(x\\)."
+    ]
+   },
+   "ell": [
+    {
+     "routine": "MLR7: Compare and Connect",
+     "phase": "synthesis",
+     "domains": [
+      "speaking",
+      "representing"
+     ],
+     "principles": [
+      "maximize-meta-awareness"
+     ],
+     "text": "Speaking, Representing: MLR7 Compare and Connect. Use this routine when students present their expressions. Ask students “What is the same and what is different?” about the approaches and representations involving subtraction with the distributive property. Help students connect how the expressions that have a subtraction operation are equivalent to expressions that add its additive inverse. These exchanges strengthen students’ mathematical language use and reasoning with the distributive property and the subtraction operation.",
+     "principleLine": "Design Principle(s): Maximize meta-awareness"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Internalize Comprehension",
+     "text": "Representation: Internalize Comprehension. Differentiate the degree of difficulty or complexity by beginning with an example with more accessible values, such as the one given. Highlight connections between representations by recording the calculations in the boxes. In addition, consider creating a display showing a general example using only variables and keeping it as a reference throughout the remainder of the unit.",
+     "supports": [
+      "Conceptual processing"
+     ]
+    }
+   ]
+  }
+ ],
+ "lessonSynthesis": [
+  "Display two expressions like \\(x + 2 - 3x - 10\\) and \\(x + 3x - 2 - 10.\\) Ask students to think about why these expressions are not equivalent and explain to a partner. Two explanations should be highlighted:",
+  "Subtraction isn't commutative. \\(2-3x\\) and \\(3x-2\\) are not equivalent; you can't just switch terms around a subtraction sign.",
+  "Since \\(-3x\\) is the same as \\(+ \\text-3x\\), the negative sign needs to stay with the \\(3x\\) when terms are rearranged.",
+  "Ask students how they could fix the second expression to make it equivalent to the first. Ensure that everyone agrees and understands why \\(x + \\text-3x + 2 + \\text-10\\) and \\(x - 3x + 2 -10\\) are equivalent to the first expression."
+ ],
+ "coolDown": {
+  "id": "18.4",
+  "title": "Equivalent to $4-x$",
+  "minutes": 5,
+  "task": [
+   "1. Select all the expressions that are equivalent to \\(4 - x\\).",
+   "a. \\(x - 4\\)",
+   "b. \\(4 + \\text-x\\)",
+   "c. \\(\\text-x + 4\\)",
+   "d. \\(\\text-4 + x\\)",
+   "e. \\(4 + x\\)",
+   "2. Use the distributive property to write an expression that is equivalent to \\(5(\\text-2x - 3)\\). If you get stuck, use the boxes to help organize your work."
+  ],
+  "response": [
+   "1. b, c",
+   "2. \\(\\text-10x - 15\\) or equivalent"
+  ]
+ },
+ "summary": [
+  "Working with subtraction and signed numbers can sometimes get tricky. We can apply what we know about the relationship between addition and subtraction—that subtracting a number gives the same result as adding its opposite—to our work with expressions. Then, we can make use of the properties of addition that allow us to add and group in any order. This can make calculations simpler. For example:",
+  "\\(\\displaystyle \\frac58 - \\frac23 - \\frac18\\)",
+  "\\(\\displaystyle \\frac58 + \\text- \\frac23 + \\text-\\frac18\\)",
+  "\\(\\displaystyle \\frac58 + \\text-\\frac18 + \\text- \\frac23 \\)",
+  "\\(\\displaystyle \\frac48 + \\text-\\frac23\\)",
+  "We can also organize the work of multiplying signed numbers in expressions. The product \\(\\frac32(6y-2x-8)\\) can be found by drawing a rectangle with the first factor, \\(\\frac32\\), on one side, and the three terms inside the parentheses on the other side:",
+  "[image: Area diagram, one row, 3 columns. To the left of the row, 3 over 2. Starting with the first column, 6 y, negative 2 x, negative 8.] [image: Expand image]",
+  "Multiply \\(\\frac32\\) by each term across the top and perform the multiplications:",
+  "[image: Two area diagrams. ] [image: Expand image]",
+  "Description: <p>Two area diagrams. First diagram, one row, 3 columns. To the left of the row, 3 over 2. Starting with the first column, 6 y, negative 2 x, negative 8. Inside the boxes, 3 over 2 times 6 y, 3 over 2 times negative 2 x, 3 over 2 times negative 8. Second diagram, 1 row, 3 columns. To the left of the row, 3 over 2. Starting with the first column, 6 y, negative 2 x, negative 8. Inside the boxes, 9 y, negative 3 x, negative 12.</p>",
+  "Reassemble the parts to get the expanded version of the original expression: \\(\\displaystyle \\frac32(6y-2x-8)=9y-3x-12\\)"
+ ],
+ "vocabulary": {
+  "receptive": [
+   "term"
+  ],
+  "productive": []
+ },
+ "languageUses": [],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/2/6/18/index.html",
+  "https://im.kendallhunt.com/MS/teachers/2/6/18/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 7 Unit 6 (CC BY), transcribed from page images"
+ ]
+}

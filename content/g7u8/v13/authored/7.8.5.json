@@ -1,0 +1,107 @@
+{
+  "code": "7.8.5",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two: “The probability of ___ is ___, but ___ got ___ out of ___ because ___.” and “The result of our experiment is ___ the actual probability because ___.” 5.2 and the cool-down use frame 1; 5.3 uses frame 2.",
+    "Checked by hand: 5.1: 20% = 0.2 and 1/10 = 0.1 are near 0; 0.85 is near 1. 5.2: spinner C’s 3 is 1/12 (IM); no 3 in 10 spins happens about 42% of the time at 1/12. 5.3: 7/12 is about 0.58, close to 3/5 = 0.6. Cool-down: 10 spins give tenths only; 1/4 = 0.25 needs a multiple of 4 spins, so 10, 5 and 7 spins can’t give it exactly.",
+    "Pairs come from the plan’s misconceptions and back-pocket questions, in order (one to one in all three activities).",
+    "5.1 has no strong sentence on purpose, so it takes the fallback path (IM’s own response). The warm-up is about likely and not likely; a sentence in the day’s frame would force a comparison it doesn’t ask for (content review D)."
+  ],
+  "clo": {
+    "content": "Students will compare the results of spinning and drawing with the probability they expect.",
+    "language": "Students will explain, out loud and in writing, why the results of trials may not match the probability."
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "The probability of B is 1/4, but Jada got 3 out of 10 because 10 trials can only give tenths. More trials would probably get closer to 1/4.",
+    "mathChecked": true
+  },
+  "activities": {
+    "5.1": {
+      "stamp": "Probabilities near 0 are not likely and near 1 are likely, but either could still go the other way. How much we worry is a different question.",
+      "reads": {
+        "r1": "Three forecasts: light rain, a tornado, and snow. Is each one likely?",
+        "r2": "Rain is a 20% chance, the tornado 1/10, and snow 0.85.",
+        "r3": "Say whether each is likely, and why."
+      },
+      "monitor": {
+        "directionsCfs": "For each, say likely or not likely, and whether it could still happen or not.",
+        "grouping": "2 minutes of quiet work, then the whole class (IM).",
+        "strategies": "Who places each value between 0 and 1. Who rewrites all three as decimals. Who reads 0.85 as small, or the tornado as most likely."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which situation would you worry about the most?",
+          "Is that the same situation that is the most likely?"
+        ],
+        "stamps": [
+          "Our interpretation of the scenario influences how we feel about how likely an event is to happen (IM).",
+          "Rain is more likely than the tornado, but the tornado is more worrying (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Where is 0.85 between 0 and 1? Closer to which end?” If they stall: “Which is bigger, 0.85 or 0.5?” Let the student say snow is likely.",
+        "Ask: “Which situation would you worry about the most?” Then: “Is that the same situation that is the most likely?” (IM). Let the student separate worry from likely."
+      ]
+    },
+    "5.2": {
+      "stamp": "Outcomes in a sample space are not always equally likely: A and B share one but differ. Results from trials may not match the probability, because there were too few trials or the experiment was run poorly.",
+      "strongSentence": "The probability of 3 on spinner C is 1/12, but Han got 0 out of 10 because spins are random and 10 trials are few.",
+      "mathChecked": true,
+      "monitor": {
+        "directionsCfs": "Find your fraction on 3 and the spinner’s probability. Then explain: “The probability of ___ is ___, but ___ got ___ out of ___ because ___.”",
+        "grouping": "Groups of 4, one spinner each: 5 minutes quiet, 10 minutes in groups, then the whole class (IM).",
+        "strategies": "Who counts 3s and equal spaces. Who uses the size of spinner D’s section. Who explains Noah and Han with how they spun, and who with too few spins."
+      },
+      "synthesis": {
+        "prompts": [
+          "How does your fraction of 3 spins compare to the probability you expect from just looking at the spinner?",
+          "Why might Noah’s spinner never land on 1?",
+          "Han got no 3s in 10 spins. Is the probability of a 3 really 0?",
+          "What could make the fraction of trials differ from the actual probability?"
+        ],
+        "stamps": [
+          "The simulation was designed or run poorly (IM).",
+          "Not enough trials were run (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Can 10 spins give exactly one fourth? What did “Due For a Win” show?” If they stall: “If you spun 10 more times, would you get 4 again?” Let the student keep their result.",
+        "Ask: “How many 3s are on A? How many on B?” Let the student say the same sample space can have different probabilities.",
+        "Ask: “Where did Noah spin it? Could that change anything?” Let the student find the sloped binder.",
+        "Ask: “What is the probability of 3 on C? Say it with the frame.” If they stall: “How many 3s did Han get, out of how many spins?” Let the student say the sentence.",
+        "Ask: “What about your 10 spins could make it different?” Let the student give a reason from their spins."
+      ]
+    },
+    "5.3": {
+      "stamp": "We can estimate a probability from repeated trials. More trials usually give a better estimate: the class data was usually closer to the bag’s 3/5 than one group’s.",
+      "strongSentence": "The result of our experiment is close to the actual probability because 7 out of 12 green is near 3/5, and more trials would get closer.",
+      "mathChecked": true,
+      "reads": {
+        "r1": "Each person takes a block from a bag without looking, records it and puts it back.",
+        "r2": "Everyone has 4 turns. Record whether each block is green.",
+        "r3": "Estimate the probability of green, and say how to get a better estimate."
+      },
+      "monitor": {
+        "directionsCfs": "Record green or not on every turn. Then estimate: “The result of our experiment is ___ the actual probability because ___.”",
+        "grouping": "Groups of 3–4 with one bag: 5 minutes of group work, then the whole class (IM).",
+        "strategies": "Who uses the group’s fraction of green. Who gives 1/2 for green or not. Who suggests more draws."
+      },
+      "synthesis": {
+        "prompts": [
+          "How can we use the values from the class to estimate the probability of drawing out a green block?",
+          "Was the probability estimated from the class data different from the probability estimate based on the data just from your group? Why?",
+          "Was the estimate from the class data more accurate than the estimates from the groups?"
+        ],
+        "stamps": [
+          "Estimating the probability of an event can be done using repeated trials and is usually improved by including more trials (IM).",
+          "The bag holds 3 green of 5 blocks, so the probability is 3/5 (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “What made you choose 1/2 and not your group’s fraction?” (IM: ask for a reason). If they stall: “If green and not green were equally likely, about how many green would you expect?”",
+        "Ask: “Was the estimate from the class data more accurate than the estimates from the groups?” (IM). Let the student say close is a good estimate."
+      ]
+    }
+  }
+}

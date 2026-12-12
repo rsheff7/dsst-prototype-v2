@@ -1,0 +1,320 @@
+{
+ "code": "7.6.17",
+ "title": "Modeling with Inequalities",
+ "section": "Inequalities",
+ "goals": [
+  {
+   "text": "Critique (orally) the solution to an inequality, including whether fractional or negative values are reasonable.",
+   "modes": [
+    "orally"
+   ]
+  },
+  {
+   "text": "Determine what information is needed to solve a problem involving a quantity constrained by a maximum or minimum acceptable value. Ask questions to elicit that information.",
+   "modes": []
+  },
+  {
+   "text": "Write and solve an inequality of the form $px+q \\gt r$ or $px+q \\lt r$ to answer a question about a situation with a constraint.",
+   "modes": []
+  }
+ ],
+ "targets": [
+  "I can use what I know about inequalities to solve real-world problems."
+ ],
+ "narrative": [
+  "By now, students have had plenty of experience writing and solving inequalities. This lesson focuses on the modeling process (MP4), in which students start with a question they want to answer and decide on their own how they will represent the situation mathematically.",
+  "As students apply inequalities in context, they must think about how to interpret their solutions. For instance, if they find that \\(x<7\\), but \\(x\\) represents the number of students who can go on a trip, then they should realize that \\(x\\) cannot be 3.25, nor can \\(x\\) be -2."
+ ],
+ "materials": [
+  "Pre-printed slips, cut from copies of the blackline master"
+ ],
+ "preparation": [
+  "Print and cut up copies of the blackline master for the Giving Advice activity. You will need one set of cards for every 4 students."
+ ],
+ "standards": {
+  "buildingOn": [],
+  "addressing": [
+   "7.EE.B.4.b"
+  ],
+  "buildingTowards": [
+   "7.EE.B.4.b"
+  ]
+ },
+ "activities": [
+  {
+   "id": "17.1",
+   "slot": "warm-up",
+   "title": "Possible Values",
+   "minutes": 5,
+   "purpose": null,
+   "purposeEvidence": null,
+   "routines": [
+    "Think Pair Share"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [],
+    "buildingTowards": [
+     "7.EE.B.4.b"
+    ]
+   },
+   "narrative": [
+    "The purpose of this warm-up is for students to interpret an inequality in a real-world situation and reason about the quantities in its solution. Some of the statements involve reasoning about the how a sandwich shop sells its sandwiches, however, the focus of the discussion should be on the meaning of the solution to the inequality. Students should reason that they cannot order anything more than 13.86 sandwiches, but can order any amount less than 13.86 sandwiches."
+   ],
+   "launch": [
+    "Arrange students in groups of 2. Give students 2 minutes of quiet work time followed by 1 minute to compare their responses with a partner. Follow with a whole-class discussion."
+   ],
+   "task": [
+    "The stage manager of the school musical is trying to figure out how many sandwiches he can order with the $83 he collected from the cast and crew. Sandwiches cost $5.99 each, so he lets \\(x\\) represent the number of sandwiches he will order and writes \\(5.99x \\leq 83\\). He solves this to 2 decimal places, getting \\(x \\leq 13.86\\).",
+    "Which of these are valid statements about this situation? (Select all that apply.)",
+    "He can call the sandwich shop and order exactly 13.86 sandwiches.",
+    "He can round up and order 14 sandwiches.",
+    "He can order 12 sandwiches.",
+    "He can order 9.5 sandwiches.",
+    "He can order 2 sandwiches.",
+    "He can order -4 sandwiches."
+   ],
+   "response": [
+    "He can order 12, 2, and maybe 9.5 sandwiches.",
+    "13.86: Probably not: it is unlikely a sandwich shop would sell precisely .86 of a sandwich.",
+    "14: No. The solution of \\(x \\leq 13.86\\) means that 14 sandwiches would cost more than the $83 the group can spend.",
+    "12: Yes. The solution of \\(x \\leq 13.86\\) means that 12 sandwiches will cost less than (or equal to) $83.",
+    "9.5: Possibly. The sandwich shop may sell half sandwiches for half the price of a whole sandwich.",
+    "2: Yes. At a glance, 2 sandwiches will cost much less than $83.",
+    "-4: No. Though -4 \\(\\leq 13.86\\) and -4 is a numerical solution to the inequality, it does not make sense to order -4 sandwiches."
+   ],
+   "misconceptions": [
+    "Some students may think of 13.86 sandwiches as 14 whole sandwiches because it rounds to that number, and 13.86 doesn’t make sense to them in the context of sandwiches. It may be helpful for these students to use a calculator to find the cost of 14 sandwiches to see that is not a solution to the inequality. Tell these students that, although sandwich shops may not sell sandwiches in fractional pieces, the maximum amount that can be ordered is 13.86."
+   ],
+   "synthesis": [
+    "Poll the class about whether they think each statement is valid. Ask a student to explain why the invalid statements don’t work.Record and display their responses for all to see.",
+    "For each statement, students should mention the following ideas:",
+    "Even though 13.86 makes the inequality true, most sandwich shops would not let you order 13.86 sandwiches.",
+    "He doesn’t have enough money to order 14 sandwiches. He has to order a number of sandwiches that is less than or equal to 13.86.",
+    "Works.",
+    "Might be okay if the shop allows you to order sandwiches",
+    "in \\(\\frac12\\)-sandwich increments.",
+    "Works.",
+    "Even though -4 makes the inequality true, that value doesn’t make sense in this context."
+   ],
+   "extension": null,
+   "ell": [],
+   "access": []
+  },
+  {
+   "id": "17.2",
+   "slot": "activity",
+   "title": "Elevator",
+   "minutes": 15,
+   "purpose": "application",
+   "purposeEvidence": "Here, students read a question and are prompted to think about what extra information they would need to solve it (MP4). Then they write and solve inequalities to answer the question.",
+   "routines": [
+    "MLR6: Three Reads"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.EE.B.4.b"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "This problem is an introduction to the series of modeling problems in the next activity. Here, students read a question and are prompted to think about what extra information they would need to solve it (MP4). Then they write and solve inequalities to answer the question.",
+    "The context in this problem provides an opportunity for students to think about aspects of mathematical modeling like discrete versus continuous solutions and rounding. Make sure to touch on these topics in discussion before moving on to the next activity."
+   ],
+   "launch": [
+    "Ask students to close their books or devices or to leave them closed. Present this scenario verbally or display for all to see:",
+    "“A mover is loading an elevator with identical boxes. He wants to take all the boxes up the elevator at once, but he is worried about overloading the elevator. What are all the possibilities for the number of boxes the mover can take on the elevator at once?”",
+    "Give students a few minutes of quiet think time to brainstorm what information they would need to answer this question, followed by 1–2 minutes to discuss with a partner. Ask a few students to share their questions with the class and record them for all to see.",
+    "Then, ask students to open their books or devices to this activity and use the given information to help solve the problem."
+   ],
+   "task": [
+    "A mover is loading an elevator with many identical 48-pound boxes.",
+    "The mover weighs 185 pounds. The elevator can carry at most 2000 pounds.",
+    "Write an inequality that says that the mover will not overload the elevator on a particular ride. Check your inequality with your partner.",
+    "Solve your inequality and explain what the solution means.",
+    "Graph the solution to your inequality on a number line.",
+    "If the mover asked, “How many boxes can I load on this elevator at a time?” what would you tell them?"
+   ],
+   "response": [
+    "1. \\(48b + 185 \\leq 2{,}000\\), where \\(b\\) is the number of identical boxes.",
+    "2. \\(b \\leq 37.8125\\) so the mover can put 37 or fewer boxes on the elevator.",
+    "3. Number line shows whole numbers 37 or less.",
+    "4. Answers vary. Sample response: 37 or fewer boxes."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Many issues will come up in the discussion of this problem that will recur throughout the lesson. Some examples:",
+    "“How can we represent the solution on a number line? Is 5.5 a solution?” (Not in the context of this problem; you can’t have a half a box.)",
+    "“Do we want to change the number line somehow to show this?”",
+    "(We could plot discrete points, or we could simply leave it as is, but just know that for a problem with this context, we’re only going to use integer solutions.)",
+    "“Which type of inequality would you use to describe answers using no more than or no less than?” (\\(\\leq\\) and \\(\\geq\\), respectively.)",
+    "“How did you know which way to round?” (Round down, otherwise you’ve gone over the weight limit.)",
+    "“What other limitations do the contexts place on the solutions?”",
+    "(You must have a positive number of boxes.)"
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR6: Three Reads",
+     "phase": "launch",
+     "domains": [
+      "reading",
+      "representing"
+     ],
+     "principles": [
+      "support-sense-making"
+     ],
+     "text": "Reading; Representing: MLR6 Three Reads. Use this routine to support reading comprehension of this word problem, without solving it for students. In the first read, have students read a display of the description of the scenario posed in the Activity Launch. Ask students, \"What is this situation about?\" (A mover is loading boxes in an elevator.). In the second read, ask students to brainstorm the important quantities by identifying what can be counted or measured in this situation. Sample quantities include: number of boxes, size(s) of the boxes, size of the elevator, weight of each box, weight limit of the elevator, weight of the mover. In the third read, ask students to read the actual problems and work with a partner to brainstorm strategies to write an inequality that can represent the relationship among the number of boxes, the total weight of the boxes and the mover, and the weight limit of the elevator. Invite students to sketch a diagram of these quantities. This helps students connect the language in the word problem and the reasoning needed to write an inequality for this situation.",
+     "principleLine": "Design Principle(s): Support sense-making​"
+    }
+   ],
+   "access": [
+    {
+     "area": "Engagement",
+     "title": "Develop Effort and Persistence",
+     "text": "Engagement: Develop Effort and Persistence. Encourage and support opportunities for peer interactions. Prior to the whole-class discussion, invite students to share their work with a partner. Display sentence frames to support student conversation such as “I chose to use the _____ inequality sign because...”, “Why did you...?”, “I agree/disagree because…”, or “The solution means that the mover…”",
+     "supports": [
+      "Language",
+      "Social-emotional skills"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "17.3",
+   "slot": "activity",
+   "title": "Info Gap: Giving Advice",
+   "minutes": 15,
+   "purpose": "application",
+   "purposeEvidence": "In this activity, students set up and solve inequalities that represent real-life situations.",
+   "routines": [
+    "MLR4: Information Gap Cards"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.EE.B.4.b"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this activity, students set up and solve inequalities that represent real-life situations. Students will think about how to interpret their mathematical solutions. For example, if they use \\(w\\) to represent width in centimeters and find \\(w<25.5\\), does that mean \\(w=\\text-10\\) is a solution to the inequality?"
+   ],
+   "launch": [
+    "Tell students they will practice using their knowledge of inequalities to think about specific situations and interpret what their solutions mean in those situations. Ask students to represent their solution using words, an inequality, and a graph. Arrange students in groups of 2. If necessary, demonstrate the protocol for an Info Gap activity. In each group, distribute a problem card to one student and a data card to the other student. Give students who finish early a different pair of cards and ask them to switch roles."
+   ],
+   "task": [
+    "Your teacher will give you either a problem card or a data card. Do not show or read your card to your partner.",
+    "If your teacher gives you the problem card:",
+    "Silently read your card and think about what information you need to be able to answer the question.",
+    "Ask your partner for the specific information that you need.",
+    "Explain how you are using the information to solve the problem.",
+    "Continue to ask questions until you have enough information to solve the problem.",
+    "Share the problem card and solve the problem independently.",
+    "Read the data card and discuss your reasoning.",
+    "If your teacher gives you the data card:",
+    "Silently read your card.",
+    "Ask your partner “What specific information do you need?” and wait for them to ask for information.",
+    "If your partner asks for information that is not on the card, do not do the calculations for them. Tell them you don’t have that information.",
+    "Before sharing the information, ask “Why do you need that information?”",
+    "Listen to your partner’s reasoning and ask clarifying questions.",
+    "Read the problem card and solve the problem independently.",
+    "Share the data card and discuss your reasoning.",
+    "Pause here so your teacher can review your work. Ask your teacher for a new set of cards and repeat the activity, trading roles with your partner."
+   ],
+   "response": [
+    "1. a. \\(\\text-1.65x + 50 \\geq 15\\), \\(x \\leq 21\\frac{7}{33}\\).",
+    "b. Number lines may vary. Some may have a closed (or open?) circle at a point representing \\(21\\frac{7}{33}\\), with an arrow extending to the left. Some may have closed dots on each integer less than 22.",
+    "c. Noah’s family can wash 21 or fewer loads of laundry before having to add more money to the card (assuming they don’t also use the card to pay for drying the clothes).",
+    "2. a. \\(14 + 2w \\leq 65\\), \\(w \\leq 25.5\\).",
+    "b. All number lines will have a closed circle at \\(w = 25.5\\). Some may have arrows extending indefinitely to the left. Others may extend an arrow to the left, but stop at zero.",
+    "c. Elena can choose widths between very close to zero and 25.5 centimeters."
+   ],
+   "misconceptions": [
+    "If students do not know where to start, suggest that they first identify the quantity that should be variable and choose a letter to represent it.",
+    "In Elena’s problem, it may help to remind students that they know how to write a formula for the area of a rectangle."
+   ],
+   "synthesis": [
+    "As the groups report on their work, encourage other students to think and ask questions about whether the answers are plausible. If students do not naturally raise these questions, consider asking:",
+    "In Noah’s problem, is 1.5 loads of laundry a solution to the inequality?",
+    "In Elena’s problem, can the width of the frame be -10 centimeters? Can the width of the frame be 0 centimeters? How about 0.1 centimeters?",
+    "Other questions for discussion:",
+    "Which situations are discrete (have only whole-number solutions)?",
+    "In Noah’s problem, should we round up or down?"
+   ],
+   "extension": {
+    "task": [
+     "In a day care group, nine babies are five months old and 12 babies are seven months old. How many full months from now will the average age of the 21 babies first surpass 20 months old?"
+    ],
+    "response": [
+     "14 months. Right now, the sum of all their ages is 129, because \\(9 \\boldcdot 5 + 12 \\boldcdot 7 = 129\\). After \\(x\\) months, the sum of all the babies' ages will have increased by \\(21x\\). For 21 babies to have an average age of 20 months, the sum of all their ages would need to be 420 months, because \\(\\frac{420}{21} = 20\\). Solving the inequality \\(129 + 21x > 420\\) we get \\(x > 13.86\\)."
+    ]
+   },
+   "ell": [
+    {
+     "routine": "MLR4: Information Gap",
+     "phase": "launch",
+     "domains": [
+      "conversing"
+     ],
+     "principles": [
+      "cultivate-conversation"
+     ],
+     "text": "Conversing: This activity uses MLR4 Information Gap to give students a purpose for discussing information necessary for solving problems involving inequalities. Display questions or question starters for students who need a starting point such as: “Can you tell me . . . (specific piece of information)”, and “Why do you need to know . . . (that piece of information)?\"",
+     "principleLine": "Design Principle(s): Cultivate conversation"
+    }
+   ],
+   "access": [
+    {
+     "area": "Engagement",
+     "title": "Develop Effort and Persistence",
+     "text": "Engagement: Develop Effort and Persistence. Display or provide students with a physical copy of the written directions. Check for understanding by inviting students to rephrase directions in their own words. Keep the display of directions visible throughout the activity.",
+     "supports": [
+      "Memory",
+      "Organization"
+     ]
+    }
+   ]
+  }
+ ],
+ "lessonSynthesis": [
+  "In the last few lessons, students have seen a variety of situations in which inequalities described situations. Ask students to think about a career they might be interested in pursuing and have them write a few sentences about the usefulness of inequalities in the work of that profession, including at least one example. Ask them to think about whether inequalities are sometimes more helpful than equations, and if so, why."
+ ],
+ "coolDown": {
+  "id": "17.4",
+  "title": "Movies on a Hard Drive",
+  "minutes": 5,
+  "task": [
+   "Elena is trying to figure out how many movies she can download to her hard drive. The hard drive is supposed to hold 500 gigabytes of data, but 58 gigabytes are already taken up by other files. Each movie is 8 gigabytes. Elena wrote the inequality \\(8x + 58 \\geq 500\\) and solved it to find the solution \\(x \\geq 55.25\\).",
+   "1. Explain how you know Elena made a mistake based on her solution.",
+   "2. Fix Elena’s inequality and explain what each part of the inequality means."
+  ],
+  "response": [
+   "1. \\(x \\geq 55.25\\) means Elena has to put more than 55 movies on her hard drive. This doesn’t make sense because there should be a maximum limit on movies rather than a minimum limit.",
+   "2. The correct inequality is \\(8x + 58 \\leq 500\\). The number 8 represents the size of each movie. The variable \\(x\\) represents the number of movies that Elena downloads. The \\(\\leq 500\\) represents that the number of gigabytes can’t exceed 500."
+  ]
+ },
+ "summary": [
+  "We can represent and solve many real-world problems with inequalities. Whenever we write an inequality, it is important to decide what quantity we are representing with a variable. After we make that decision, we can connect the quantities in the situation to write an expression, and finally, the whole inequality.",
+  "As we are solving the inequality or equation to answer a question, it is important to keep the meaning of each quantity in mind. This helps us to decide if the final answer makes sense in the context of the situation.",
+  "For example: Han has 50 centimeters of wire and wants to make a square picture frame with a loop to hang it that uses 3 centimeters for the loop. This situation can be represented by \\(3+4s=50\\), where \\(s\\) is the length of each side (if we want to use all the wire). We can also use \\(3+4s\\leq50\\) if we want to allow for solutions that don’t use all the wire. In this case, any positive number that is less or equal to 11.75 cm is a solution to the inequality. Each solution represents a possible side length for the picture frame since Han can bend the wire at any point. In other situations, the variable may represent a quantity that increases by whole numbers, such as with numbers of magazines, loads of laundry, or students. In those cases, only whole-number solutions make sense."
+ ],
+ "vocabulary": {
+  "receptive": [],
+  "productive": [
+   "inequality"
+  ]
+ },
+ "languageUses": [
+  "justify"
+ ],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/2/6/17/index.html",
+  "https://im.kendallhunt.com/MS/teachers/2/6/17/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 7 Unit 6 (CC BY), transcribed from page images"
+ ]
+}

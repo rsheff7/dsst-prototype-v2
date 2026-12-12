@@ -1,0 +1,269 @@
+{
+  "code": "7.6.15",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Compare and contrast (orally) solutions to equations and solutions to inequalities.",
+    "Draw and label a graph on the number line that represents all the solutions to an inequality.",
+    "Generalize (orally) that you can solve an inequality of the form $px+q \\gt r$ or $px+q \\lt r$ by solving the equation $px+q=r$ and then testing a value to determine the direction of the inequality in the solution."
+  ],
+  "clo": {
+    "content": "Students will solve inequalities by finding the boundary, then testing a value on one side.",
+    "language": "Students will justify out loud which side holds the solutions, using boundary, test, open circle and closed circle."
+  },
+  "frames": [
+    "The boundary is ___. I tested ___, and the inequality was ___, so the solutions are ___.",
+    "It is a ___ circle because the boundary ___ a solution."
+  ],
+  "lessonSynthesis": [
+    "By the time students have finished this lesson, they should have a variety of methods for solving inequalities, all of which involve some kind of final decision about the direction of inequality. Students will have had some summative practice with this in the final activity and the cool-down.",
+    "Ask students to consider, “What if someone asked for your help with how to solve inequalities? What would you tell them? How would you describe to someone how to solve any inequality?” Ask them to either write this down or share their thoughts with their partner. Consider creating a persistent display showing the procedure using language the class develops, along with an example."
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. \\(x < 2.5\\)",
+        "2. \\(x > 2.5\\)"
+      ],
+      "strongSentence": "For −4x + 5 > −5, the boundary is 2.5. I tested 0, and the inequality was true, so the solutions are x < 2.5. For −25 > −5(x + 2.5), the boundary is also 2.5, but at 0 it is false, so x > 2.5.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 46,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "15.1": {
+      "stamp": "Negatives can make the solutions go the other way: −x ≥ −4 has the same solutions as x ≤ 4. Test values to be sure.",
+      "exemplar": {
+        "imResponse": [
+          "1. Answers vary.",
+          "2. a, b, c, d, f",
+          "3. A filled-in circle at 4 and all points to its left are graphed. The same graph that one would draw for \\(x \\leq 4\\)."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "The boundary is ___. I tested ___, and the inequality was ___, so the solutions are ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Test each value in −x ≥ −4: −3 gives 3 ≥ −4, which is true.",
+        "Compare with x ≥ 4: the solutions go in the opposite direction (IM).",
+        "Find where both sides are equal, at 4, then test a point on each side (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Predicting x ≥ −4 because of the negative signs (IM: incorrect because of the sign).",
+          "bpq": "Test −4.001 and 4.001. Which one makes it true?"
+        },
+        {
+          "error": "Leaving out 4: reading ≥ as >, so −4 ≥ −4 seems false.",
+          "bpq": "Read the symbol aloud. Is −4 equal to −4?"
+        }
+      ],
+      "reads": {
+        "r1": "We predict the solutions to −x ≥ −4, test six values, then graph.",
+        "r2": "The inequality has two negatives. The values sit close to 4 and −4.",
+        "r3": "Predict first, then test each value and compare with your prediction."
+      },
+      "monitor": {
+        "directionsCfs": "Predict the solutions, select the values that work, then graph them (IM).",
+        "grouping": "3 minutes of quiet work, then a whole-class discussion (IM).",
+        "strategies": "Who predicts a solution set that is wrong because of the sign (IM). Who tests 4 and 4.001. Who leaves out 4."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did your prediction differ from your final solutions?",
+          "How are the solutions to −x ≥ −4 different from the solutions to x ≥ 4?",
+          "Is 4 a solution? How do you know?",
+          "Which values did you test to be sure?"
+        ],
+        "stamps": [
+          "The solutions go in the opposite direction on the number line (IM).",
+          "Find where both sides are equal, then test points on each side."
+        ]
+      },
+      "responses": [
+        "Ask: “Test −4.001 and 4.001. Which one makes it true?” If they stall: “What is the opposite of −4.001?” Let the student redraw their prediction.",
+        "Ask: “Read the symbol aloud. Is −4 equal to −4?” Let the student decide whether 4 belongs."
+      ]
+    },
+    "15.2": {
+      "stamp": "Solving the related equation gives the boundary between solutions and non-solutions. Test one number to find the side.",
+      "exemplar": {
+        "imResponse": [
+          "1. For \\(x - 3 > \\text-2\\)",
+          "a. Table:",
+          "| \\(x\\) | -4 | -3 | -2 | -1 | 0 | 1 | 2 | 3 | 4",
+          "| \\(x - 3\\) | -7 | -6 | -5 | -4 | -3 | -2 | -1 | 0 | 1",
+          "b. \\(x = 1\\)",
+          "c. \\(x > 1\\)",
+          "d. The graph should have an open circle at \\(x = 1\\) with all values greater than 1 shaded.",
+          "2. For \\(2x < 6\\)",
+          "a. Answers vary. Any value less than 3 will work.",
+          "b. Table:",
+          "| \\(x\\) | -4 | -3 | -2 | -1 | 0 | 1 | 2 | 3 | 4",
+          "| \\(2x\\) | -8 | -6 | -4 | -2 | 0 | 2 | 4 | 6 | 8",
+          "c. The graph should have an open circle at \\(x = 3\\) with all values less than 3 shaded.",
+          "3. For \\(\\text-2x < 6\\)",
+          "a. Answers vary. Sample response: Based on the solution to \\(2x < 6\\), I predict that for \\(\\text-2x < 6\\), the solutions will be values less than -3.",
+          "b. The table may or may not match the prediction.",
+          "| \\(x\\) | -4 | -3 | -2 | -1 | 0 | 1 | 2 | 3 | 4",
+          "| \\(\\text-2x\\) | 8 | 6 | 4 | 2 | 0 | -2 | -4 | -6 | -8",
+          "c. The graph should have an open circle at \\(x = \\text-3\\), with all values greater than -3 shaded.",
+          "d. The solution to \\(2x < 6\\) is all values less than 3, but the solution to \\(\\text-2x < 6\\) is all values greater than -3."
+        ],
+        "strongSentence": "For x − 3 > −2, the boundary is 1. I tested 2, and the inequality was true, so the solutions are x > 1, with an open circle at 1.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 31,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Find where x − 3 equals −2 in the table: that value, 1, is the boundary (IM).",
+        "Test one number past the boundary instead of the whole table (IM).",
+        "Predict first, then check the prediction with the table."
+      ],
+      "pairs": [
+        {
+          "error": "Writing x > 2, where x − 3 first passes −2 in the table (IM).",
+          "bpq": "Is 1.1 a solution? Test it."
+        },
+        {
+          "error": "Graphing only whole-number solutions (IM).",
+          "bpq": "Is 2.5 a solution too? What about 10?"
+        },
+        {
+          "error": "Turning the last two questions into “with a negative, flip the sign” (IM: resist this).",
+          "bpq": "How could you check that with one test value?"
+        },
+        {
+          "error": "Predicting x < −3 for −2x < 6, carried over from 2x < 6.",
+          "bpq": "Test −4 in −2x < 6. Is it a solution?"
+        }
+      ],
+      "reads": {
+        "r1": "We complete three tables and use them to find the solutions to inequalities.",
+        "r2": "Each table runs from −4 to 4. One inequality has a negative coefficient.",
+        "r3": "Find where both sides are equal, then which side makes it true."
+      },
+      "monitor": {
+        "directionsCfs": "Complete each table, find where both sides are equal, then graph the solutions (IM).",
+        "grouping": "5–10 minutes of quiet work, with optional pauses after each question, then a whole-class discussion (IM).",
+        "strategies": "Who writes x > 2 (IM). Who graphs only whole numbers (IM). Whose −2x < 6 table changes their prediction."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which value of x makes x − 3 equal to −2?",
+          "How are the solutions to 2x < 6 different from the solutions to −2x < 6?",
+          "Do you need to complete an entire table to find the side?",
+          "If one number is a solution, what about the rest of its side?"
+        ],
+        "stamps": [
+          "Solving the associated equation gives the boundary between solutions and non-solutions (IM).",
+          "You only need to test one number on one side of the boundary (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Is 1.1 a solution? Test it.” If they stall: “Are there numbers between 1 and 2?” Let the student move the boundary.",
+        "Ask: “Is 2.5 a solution too? What about 10?” Let the student draw the ray.",
+        "Ask: “How could you check that with one test value?” Let the student test instead of using a rule.",
+        "Ask: “Test −4 in −2x < 6. Is it a solution?” Let the student revise the prediction."
+      ]
+    },
+    "15.3": {
+      "stamp": "Solve the related equation to find the boundary, then test a value to decide which side holds the solutions.",
+      "exemplar": {
+        "imResponse": [
+          "1. For \\(\\text-4x \\geq 25\\):",
+          "a. -5",
+          "b. No, no, yes",
+          "c. A closed circle at -5 and all values to the left shaded.",
+          "2. For \\(\\frac{4}{3}x + 3 < \\frac{23}{3}\\):",
+          "a. \\(\\frac{7}{2}\\) (or equivalent)",
+          "b. Yes",
+          "c. An open circle at \\(\\frac{7}{2}\\) and all values to the left shaded.",
+          "3. The solution is \\(x > 1.8\\). An open circle at 1.8 and all values to the right shaded.",
+          "4. The solution is \\(x \\geq \\text-\\frac{2}{3}\\). A closed circle at \\(\\text-\\frac{2}{3}\\) and all values to the right shaded."
+        ],
+        "strongSentence": "For −4x + 5 ≥ 25, the boundary is −5. I tested 0, and the inequality was false, so the solutions are x ≤ −5, with a closed circle at −5.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 31,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Solve the related equation for the boundary, then test a value on one side (IM).",
+        "Test a value on each side to confirm, like 0 and −7 for −4x + 5 ≥ 25 (IM).",
+        "Extension: write inequalities whose solution is x > −10, like −5x < 50 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Copying the symbol: x ≥ −5 for −4x + 5 ≥ 25, without testing a value.",
+          "bpq": "Is 0 a solution? Test it."
+        },
+        {
+          "error": "A sign slip in −3(x − 4/3) ≤ 6: writing −3x − 4, so the boundary comes out −10/3.",
+          "bpq": "What is −3 times −4/3?"
+        },
+        {
+          "error": "Choosing the side from the symbol: “It’s less than, so I shaded left.”",
+          "bpq": "What number did you test? Was the inequality true?"
+        },
+        {
+          "error": "An open circle at −5 for −4x + 5 ≥ 25.",
+          "bpq": "Is −5 itself a solution? Test it."
+        }
+      ],
+      "reads": {
+        "r1": "Solve the related equation, test values, and graph the solutions (IM).",
+        "r2": "Negatives, fractions, a decimal, parentheses; ≥ and ≤ as well as < and >.",
+        "r3": "Solve the equation to find the boundary, then test a value like 0 (IM)."
+      },
+      "monitor": {
+        "directionsCfs": "For each inequality: “The boundary is ___. I tested ___, and the inequality was ___, so the solutions are ___.”",
+        "grouping": "Three Reads, then pairs: 5–10 minutes of quiet work, share with a partner, then a whole-class discussion (IM).",
+        "strategies": "When each student finds the boundary, and when they test a number (IM). Who copies the symbol. Who slips on −3 times −4/3."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you solve this inequality?",
+          "When did you find the boundary? Which number did you test?",
+          "What is the same and what is different between the processes?",
+          "Which numbers can be used to check the direction of the solution?"
+        ],
+        "stamps": [
+          "First solve the associated equation to find the boundary, then test a value to see which side the solutions lie on (IM).",
+          "A closed circle includes the boundary; an open circle leaves it out."
+        ]
+      },
+      "responses": [
+        "Ask: “Is 0 a solution? Test it.” If they stall: “What does −4x + 5 come to when x is 0?” Let the student choose the side.",
+        "Ask: “What is −3 times −4/3?” Let the student redo the boundary.",
+        "Ask: “What number did you test? Was the inequality true?” If they stall: “What happens when you put 0 in for x?” Let the student justify the side.",
+        "Ask: “Is −5 itself a solution? Test it.” Let the student choose the circle."
+      ]
+    }
+  }
+}

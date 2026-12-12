@@ -1,0 +1,450 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 5.2 (Making My Head Spin). Students spin, find the fraction of 10 spins that landed on 3, find each spinner’s probability of 3, and explain Noah’s and Han’s results. IM’s synthesis is about why an estimate differs from the actual probability, which the cool-down’s second question tests. 5.3 (How Much Green?) was the other choice: it tests the cool-down’s first question (more trials), but it is 10 minutes and its English-learner support is Co-Craft Questions at the launch.",
+  "IM’s English-learner support for 5.2 is MLR8 Discussion Supports, in the synthesis, with three sentence frames. The run-routine (m3) follows it; the breakdown (m4) is a frame filled with “because it just is,” with no reason from the spins. The catalog lists no MLR8 breakdowns, so m4 is Premo’s reading of IM’s purpose for the frames.",
+  "Testable object: each student’s 10-spin fraction (what fraction of their 10 spins landed on 3), compared in IM’s synthesis with the probability from looking at the spinner. The cool-down asks the same comparison with three people’s spins and the measured 1/4.",
+  "Goal: IM gives three learning goals. The cool-down tests goal 1 (describe reasons the relative frequency may not match the actual probability: question 2) and goal 3 (which estimate is most accurate: question 1). The CLO is built on goal 1. Goal 2 (outcomes not equally likely) is in 5.2’s spinner questions.",
+  "unit.json’s language progression lists Lesson 5 under explain (“possible differences in experimental and theoretical probability”) and compare (“sample spaces and probably of outcomes for different spinners”). Productive terms: probability and random; receptive: simulation. IM’s goal says describe and its learning target says explain; the CLO function is explain. Precise terms: probability, random, trials.",
+  "IM’s own moments: the tornado as most worrying (m2, IM’s synthesis), the MLR8 run sheet (m3), the 10-spin fraction thought to be wrong (m5, IM’s misconception), an estimate different from the group’s fraction (m9, IM’s misconception) and class data against group data (m10, IM’s synthesis). Premo’s: 0.85 read as small (m1), the frame with no reason (m4), the language moment (m6), Noah as unlucky (m7), A and B as the same (m8).",
+  "Math checked: warm-up 20% = 0.2 and 1/10 = 0.1 are not likely; 0.85 is likely. 5.2 (IM’s responses): A two 3s of 12 equal spaces, 2/12 = 1/6, not 3 is 5/6; B one 3 of 12, 1/12 and 11/12; C 1/12 and 11/12; D’s 3 is one fourth of the circle (90 degrees), 1/4 and 3/4. A and B share a sample space with different probabilities. With a 1/12 chance, 10 spins with no 3 is common: (11/12) to the 10th is about 0.42. Extension: three 120-degree sections, 360 ÷ 3 = 120, 3 in two of them, 2/3. 5.3: 3 green of 5 blocks, 3/5; IM’s sample 7 of 12 is about 0.58, close to 0.6. Lesson synthesis: 67/100. Cool-down: Jada 3/10 = 0.3, Diego 1/5 = 20%, Elena 2/7, about 0.29; B is 1/4 = 0.25. Jada spun most. 10, 5 or 7 spins can’t give exactly 1/4: that needs a multiple of 4 spins.",
+  "IM’s text, kept as written: 5.2’s response 6 ends “For spinner B, the section for 3 is one fourth of the circle.” The same response gives B 1/12 and D 1/4, so it appears to mean spinner D. Response 9 (Han, spinner C, never a 3) ends “Since it is possible to spin a 1, the probability should not be 0”; the question is about a 3. The synthesis gives D’s angles as 180°, 45° and 90°, which sum to 315°; the blackline master is not printed, so Premo names only D’s 3 section (one fourth). Premo does not quote these lines.",
+  "Timing: 5.2 is 20 minutes: the spinner demonstration, 5 minutes quiet, 10 minutes in groups, then the discussion. Three Reads and the MLR8 discussion are tight; the cut keeps each read to a sentence and hears three students in the synthesis.",
+  "Spinner C’s sample space is not in IM’s text (only that a 3 is 1/12). Premo names no other numbers on C."
+ ],
+ "crux": "5.2",
+ "cruxWhy": "5.2 is where students compare their own spins with the probability from the spinner and explain the difference. IM’s synthesis names the two reasons. The cool-down asks for the same with Jada, Diego and Elena. IM’s language support for 5.2 is Discussion Supports, in the synthesis.",
+ "object": {
+  "name": "the 10-spin fraction",
+  "what": "Each student’s answer to the question about what fraction of their 10 spins landed on 3. In the synthesis they compare it with the probability from looking at the spinner, and explain any difference."
+ },
+ "goal": "Students compare the results of a chance experiment with the probability they expect. They explain why the two may not match: too few trials, or an experiment run poorly.",
+ "rigorCheck": "Does every student still find a 10-spin fraction and explain, with a reason, how it compares to the spinner’s probability?",
+ "watchFor": {
+  "5.1": "“0.85 is less than 1, so snow isn’t likely.”",
+  "5.2": "“I got 4 out of 10 on D. I did it wrong.”",
+  "5.3": "“1/2. It’s green or not green.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "5.1",
+   "kind": "student-thinking",
+   "see": "A student says: “0.85 is less than 1, so snow isn’t likely.”",
+   "means": "They know a probability is a number. They compare 0.85 with whole numbers, not with 0 and 1, where probabilities live.",
+   "say": "Where is 0.85 between 0 and 1? Closer to which end?",
+   "dont": "Tell them 0.85 is the same as 85%.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked where 0.85 sits between 0 and 1",
+    "Let the student say which end it is near",
+    "Didn’t convert it to a percent for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "5.1",
+   "kind": "student-thinking",
+   "see": "A student says the tornado is the most likely: “It’s the worst one.”",
+   "means": "How bad an event is feels like how likely it is. IM’s synthesis separates the two: rain is more likely, the tornado more worrying.",
+   "say": "Which situation would you worry about the most?",
+   "dont": "Tell them they are wrong and read out the numbers.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "Although the likelihood of rain is higher, the implications of a tornado are much greater, so you may be more likely to worry about the tornado than the rain."
+  },
+  {
+   "id": "m3",
+   "activityId": "5.2",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Groups have shared outcomes and answered Noah and Han. You bring the class together to compare spins with the spinners.",
+   "means": "IM’s frames help students say why a frequency can differ from the actual probability. Each reason should come from what happened in their spins.",
+   "say": "Read your 10-spin fraction. Then use a frame to compare.",
+   "runSheet": [
+    {
+     "step": "Post IM’s three frames: “When we spun the spinner ten times, we noticed . . .” and the two after it."
+    },
+    {
+     "step": "Select students to share their answers to the last 5 questions (IM)."
+    },
+    {
+     "step": "Ask IM’s question: how does your fraction of 3 spins compare to the spinner’s probability?"
+    },
+    {
+     "step": "Students answer with a frame. Ask what in their spins made the difference."
+    },
+    {
+     "step": "Name IM’s two reasons: run poorly, or not enough trials."
+    }
+   ],
+   "dont": "Give the two reasons before students have compared.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "provide sentence frames such as: “When we spun the spinner ten times, we noticed . . .”",
+   "rehearse": true,
+   "criteria": [
+    "Posted the frames before anyone shared",
+    "Had students compare their own fraction with the spinner",
+    "Named the two reasons only after students gave theirs"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "5.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "A student uses the frame: “It’s different than the actual probability because it just is.” You nod and call the next student.",
+   "means": "The frame is filled, but no reason is in it. IM wants reasons from the spins: how they were done, or how many there were.",
+   "say": "What about your 10 spins could make it different?",
+   "dont": "Accept the frame and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "To help students think about reasons why the frequency of spinning a number may be different from the actual probability of spinning that number",
+   "rehearse": true,
+   "criteria": [
+    "Pressed for a reason before calling another student",
+    "Sent the student back to how they spun",
+    "Didn’t give the reason for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "5.2",
+   "kind": "im-misconception",
+   "see": "A student with spinner D got 4 out of 10 on 3: “I did it wrong. It should be 1/4.”",
+   "means": "They found the spinner’s probability, which is right. They think 10 spins must match it. Random spins vary, as in “Due For a Win.”",
+   "say": "Can 10 spins give exactly one fourth? What did “Due For a Win” show?",
+   "dont": "Let them spin again until it matches.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may think they need to have their probability estimates match the computed probability.",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to “Due For a Win”",
+    "Kept their 4 out of 10 as real data",
+    "Didn’t let them respin to make it match"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "5.2",
+   "kind": "language",
+   "see": "On Han’s question, a student writes: “Not 0. Spin more.”",
+   "means": "They see Han is wrong and why. They need to name the probability of 3 on spinner C, Han’s 0 out of 10, and the few trials.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to the 3 on spinner C. How many 3s did Han get?",
+     "move": "They point to C’s 3, then to Han’s spins, and try the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point to the section marked three on spinner C, then show zero with a closed hand."
+    },
+    "developing": {
+     "say": "What is the probability of 3 on C? Say it with the frame.",
+     "move": "With the supports for their level, they name the probability, Han’s result and why they differ. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write the probability beside spinner C and Han’s result beside it, then circle the gap."
+    },
+    "expanding": {
+     "say": "Compare Han’s result with the probability. Give a reason.",
+     "move": "They compare Han’s result with the probability and give one of IM’s reasons, with a detail. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They sort two cards, spun badly and too few spins, and hold up the one that fits Han."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level for the probability and Han’s result",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "5.2",
+   "kind": "student-thinking",
+   "see": "On Noah’s question, a student writes: “Noah was just unlucky.”",
+   "means": "Chance is one reason, and a fair one. They missed the binder: a sloped spinner can keep a 1 from showing up.",
+   "say": "Where did Noah spin it? Could that change anything?",
+   "dont": "Tell them it was the binder.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m8",
+   "activityId": "5.2",
+   "kind": "student-thinking",
+   "see": "A student writes: “A and B have the same numbers, so the same chances.”",
+   "means": "They found that A and B share a sample space, which is right. The outcomes are not equally likely: count each number’s spaces.",
+   "say": "How many 3s are on A? How many on B?",
+   "dont": "Tell them the probabilities are different.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m9",
+   "activityId": "5.3",
+   "kind": "im-misconception",
+   "see": "The group drew 7 green out of 12. A student writes: “1/2. It’s green or not green.”",
+   "means": "They see two outcomes, green or not. They treat them as equally likely, which the group’s draws don’t show.",
+   "say": "What made you choose 1/2 and not your group’s fraction?",
+   "dont": "Tell them to write 7/12.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may estimate a probability that is different from the fraction of times they draw a green block. Ask these students for a reason they chose a different value for their estimate.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for the reason behind the estimate",
+    "Sent the student back to the group’s draws",
+    "Didn’t write the fraction for them"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "5.3",
+   "kind": "student-thinking",
+   "see": "The bags are open: 3 green of 5. A student says: “Our 7/12 was wrong.”",
+   "means": "They expect an estimate to be exact. 7/12 is close to 3/5, and the class data, with more trials, is usually closer.",
+   "say": "Was the estimate from the class data more accurate than the estimates from the groups?",
+   "dont": "Tell them their estimate was fine and move on.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "It should be since more trials are included."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "5.1",
+   "type": "build",
+   "says": "“Rain: 20%. Not likely, but it could happen.”",
+   "why": "They place 20% near 0 and keep it possible.",
+   "shows": "They read a percent as a probability.",
+   "from": "im",
+   "evidence": "It is not likely to rain tomorrow, but it could happen."
+  },
+  {
+   "activityId": "5.1",
+   "type": "error",
+   "says": "“0.85 is less than 1, so snow isn’t likely.”",
+   "why": "They compare 0.85 with whole numbers.",
+   "shows": "They read the decimal. Placing it between 0 and 1 is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.1",
+   "type": "almost",
+   "says": "“The tornado is the most likely. It’s the worst.”",
+   "why": "How bad it is feels like how likely it is.",
+   "shows": "They think about the situation, as IM’s synthesis does.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.2",
+   "type": "build",
+   "says": "“A has two 3s out of 12 equal spaces: 2/12.”",
+   "why": "They count the 3s and the equal spaces.",
+   "shows": "They find a probability from the spinner.",
+   "from": "im",
+   "evidence": "spinner A has two 3s out of 12 equal spaces"
+  },
+  {
+   "activityId": "5.2",
+   "type": "build",
+   "says": "“D’s 3 takes up one fourth of the circle: 1/4.”",
+   "why": "They use the size of the section, not a count.",
+   "shows": "They handle a spinner whose sections are not equal.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.2",
+   "type": "error",
+   "says": "“I got 4 out of 10 on D. I did it wrong.”",
+   "why": "They expect 10 spins to match the probability.",
+   "shows": "They compare spins with the spinner. Expecting some difference is next.",
+   "from": "im",
+   "evidence": "Students may think they need to have their probability estimates match the computed probability."
+  },
+  {
+   "activityId": "5.2",
+   "type": "error",
+   "says": "“A and B have the same numbers, so the same chances.”",
+   "why": "They take the same sample space to mean equally likely.",
+   "shows": "They compare sample spaces. Counting each number’s spaces is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.2",
+   "type": "almost",
+   "says": "“Noah was just unlucky.”",
+   "why": "Chance is the first reason they think of.",
+   "shows": "They expect results to vary. How the spinner was used is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.2",
+   "type": "build",
+   "says": "“Han didn’t spin enough times. It can’t be 0.”",
+   "why": "They see 10 spins as too few to rule out a 3.",
+   "shows": "They use the number of trials as a reason.",
+   "from": "im",
+   "evidence": "maybe he just did not spin enough times."
+  },
+  {
+   "activityId": "5.2",
+   "type": "language",
+   "says": "“Not 0. Spin more.”",
+   "why": "The idea is ahead of the words for it.",
+   "shows": "They see Han is wrong. Naming the probability and the trials is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.2",
+   "type": "almost",
+   "says": "“It’s different than the actual probability because it just is.”",
+   "why": "They use the frame but have no reason yet.",
+   "shows": "They see a difference. A reason from their spins is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.2",
+   "type": "stretch",
+   "says": "“Three equal parts of 120 degrees, with 3 in two of them.”",
+   "why": "They build a spinner from a probability, as in the extension.",
+   "shows": "They link section size to probability.",
+   "from": "im",
+   "evidence": "I would write the number 3 in two of the sections and write the number 1 in the other section."
+  },
+  {
+   "activityId": "5.3",
+   "type": "build",
+   "says": "“7/12, since we got 7 green blocks after 12 trials.”",
+   "why": "They use the fraction of draws that were green.",
+   "shows": "They estimate a probability from repeated trials.",
+   "from": "im",
+   "evidence": "since we got 7 green blocks after 12 trials."
+  },
+  {
+   "activityId": "5.3",
+   "type": "error",
+   "says": "“1/2. It’s green or not green.”",
+   "why": "They count two outcomes and treat them as equally likely.",
+   "shows": "They name the outcomes. Using the draws is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.3",
+   "type": "build",
+   "says": "“Keep picking blocks to get a better estimate.”",
+   "why": "More trials give more data.",
+   "shows": "They see an estimate can improve without opening the bag.",
+   "from": "im",
+   "evidence": "Continuing to pick out blocks more times might get a better estimate."
+  },
+  {
+   "activityId": "5.3",
+   "type": "almost",
+   "says": "“Our 7/12 was wrong. It’s 3/5.”",
+   "why": "They expect an estimate to be exact.",
+   "shows": "They compare the estimate with the bag. Close is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.3",
+   "type": "stretch",
+   "says": "“If there are 5 blocks, it has to be fifths. 3/5 is closest.”",
+   "why": "They combine the draws with what the bag can hold.",
+   "shows": "They use the sample space to sharpen an estimate.",
+   "from": "im",
+   "evidence": "If there are only 5 blocks, it only makes sense for the probability to be"
+  }
+ ],
+ "predict": {
+  "context": "Each student spun one spinner 10 times and found the fraction that landed on 3. Groups found each spinner’s probability of 3. Now the class compares.",
+  "question": "What will students say when their 10-spin fraction doesn’t match the spinner’s probability?",
+  "countQuestion": "How many students will give a reason from their spins, too few trials or how they spun?",
+  "countUnit": "students will give a reason from their spins.",
+  "tell": "If few do, frames will fill with “because it just is.” Press for a reason from the spins: the second moment you’ll rehearse.",
+  "activityIds": [
+   "5.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "probability",
+   "random",
+   "trials",
+   "actual probability",
+   "because",
+   "but",
+   "out of"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In the discussion, they point to the spinner’s section and to their tally. Then they say it with the frame. They can work it out first in any language they share with a partner.",
+    "frame": "We got ___ out of ___. The probability is ___.",
+    "does": "They can count their spins that landed on 3.",
+    "reaching": "Saying their result and the probability side by side.",
+    "stretch": "We got ___ out of ___, but the probability is ___ because ___."
+   },
+   "developing": {
+    "entry": "In the discussion, they read their 10-spin fraction and compare it with the probability, with their supports. They can work it out first in any language they share with a partner.",
+    "frame": "The probability of ___ is ___, but ___ got ___ out of ___ because ___.",
+    "does": "They can find the spinner’s probability and their fraction.",
+    "reaching": "Explaining the difference with one reason from the spins.",
+    "stretch": "With more trials, the fraction should get closer to ___, if the spins are random."
+   },
+   "expanding": {
+    "entry": "In the discussion, they respond to another student’s comparison and add a reason or a detail. They can work it out first in any language they share with a partner.",
+    "frame": "Our fraction, ___, is different from the probability, ___, because ___.",
+    "does": "They can compare a result with a probability.",
+    "reaching": "Explaining which of IM’s two reasons fits, with a detail from the spins.",
+    "stretch": "Even with fair, random spins, ___ trials are too few to expect exactly ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "5.1",
+   "note": "If short, hear one answer per question. Keep IM’s question about which situation worries you most."
+  },
+  {
+   "activityId": "5.2",
+   "note": "If short, keep each of the Three Reads to one sentence, and hear three students in the synthesis. Never cut the 10-spin fraction or IM’s two reasons."
+  },
+  {
+   "activityId": "5.3",
+   "note": "If short, ask two of IM’s synthesis questions, then open the bags. Keep the class estimate beside the bag’s 3/5."
+  }
+ ],
+ "neverCut": [
+  "Each student finds a 10-spin fraction",
+  "Each spinner’s probability of 3, from the spinner",
+  "Comparing the fraction with the probability, with a reason",
+  "Naming IM’s two reasons in the synthesis"
+ ],
+ "inClass": {
+  "launch": "Spin 10 times. Then compare what you got with the spinner.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m5",
+   "m6",
+   "m4"
+  ],
+  "sequence": [
+   "A student whose fraction seems far from the probability",
+   "A student who explains Noah or Han with how they spun",
+   "A student who explains with too few spins"
+  ]
+ },
+ "beforeClass": [
+  "One set of 4 spinners cut from the Making My Head Spin blackline master for every 4 students (IM).",
+  "A pencil and paper clip for each student, to spin with (IM).",
+  "A paper bag with 5 snap cubes, 3 green and 2 of another matching color, for every 3–4 students (IM).",
+  "IM’s three sentence frames for the 5.2 discussion, ready to post (IM)."
+ ]
+}
