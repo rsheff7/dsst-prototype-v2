@@ -201,8 +201,8 @@ for (const f of premoFiles) {
 const planDir = path.join(ROOT, 'plan');
 const planFiles = fs.existsSync(planDir) ? fs.readdirSync(planDir).filter((f) => f.endsWith('.json')) : [];
 const SYNTH = ['MLR1: Stronger and Clearer Each Time', 'MLR2: Collect and Display'];
-/** LaTeX to plain for comparing numbers: \(16\frac{2}{3}\) → "16 2/3". */
-const plainMath = (s) => (s ?? '').replace(/\\\(|\\\)/g, ' ').replace(/(\d)\\frac\{([^}]*)\}\{([^}]*)\}/g, '$1 $2/$3').replace(/\\frac\{([^}]*)\}\{([^}]*)\}/g, '$1/$2').replace(/,(?=\d{3})/g, '');
+/** LaTeX to plain for comparing numbers: \(16\frac{2}{3}\) → "16 2/3"; IM's brace-less \(3\frac 14\) → "3 1/4". */
+const plainMath = (s) => (s ?? '').replace(/\\\(|\\\)/g, ' ').replace(/\\frac\s*(\d)\s*(\d)(?!\d)/g, '\\frac{$1}{$2}').replace(/(\d)\\frac\{([^}]*)\}\{([^}]*)\}/g, '$1 $2/$3').replace(/\\frac\{([^}]*)\}\{([^}]*)\}/g, '$1/$2').replace(/,(?=\d{3})/g, '');
 const wordsIn = (s) => (s ?? '').replace(/\\\(|\\\)/g, ' ').split(/\s+/).filter(Boolean).length;
 for (const f of planFiles) {
   const code = f.replace(/\.json$/, '');
