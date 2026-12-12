@@ -1,0 +1,242 @@
+{
+  "code": "6.6.9",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Generate equivalent numerical expressions that are related by the distributive property, and explain (orally or using other representations) the reasoning.",
+    "Use an area diagram to make sense of equivalent numerical expressions that are related by the distributive property."
+  ],
+  "clo": {
+    "content": "Students will generate equivalent numerical expressions with the distributive property, using a rectangle split in two to see that a product and a sum name the same area.",
+    "language": "Students will explain, out loud, why a product and a sum are equivalent, using “distributive property,” “equivalent,” “product” and “sum.”"
+  },
+  "frames": [
+    "Expression ___ matches the rectangle because ___.",
+    "___ is the area as a product, and ___ is the area as a sum, so they are equivalent."
+  ],
+  "lessonSynthesis": [
+    "Arrange students in groups of 2. One partner writes a product of the form \\(a(b+c)\\) or \\(a(b-c)\\). The other partner writes an equivalent expression using the distributive property, then each student evaluates their expression. The partners compare which computation was simpler, took less time, etc. Then have one partner write a sum and the other see if they can write an equivalent expression. Evaluate, compare, repeat as time allows. (It may be necessary to give students three numbers to use for the first round, instead of asking them to think of 3 numbers to use.)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. \\(7(3 + 5) = \\boxed{21} + \\boxed{35}\\) or \\(7(3 + 5) = \\boxed{7 \\boldcdot 3} + \\boxed{7 \\boldcdot 5}\\) or equivalent",
+        "2. \\(15 - 10 = \\boxed{5}(3 - 2)\\)"
+      ],
+      "strongSentence": "\\(7(3+5)\\) is the area as a product, and \\(7 \\boldcdot 3 + 7 \\boldcdot 5\\) is the area as a sum, so they are equivalent: 21 + 35 = 56. In the same way, \\(15 - 10\\) is \\(5 \\boldcdot 3 - 5 \\boldcdot 2\\), so it equals \\(5(3 - 2)\\).",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 51,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "9.1": {
+      "stamp": "Splitting one factor makes mental math easier: \\(5 \\boldcdot 98\\) is \\(5(100 - 2)\\), or 500 − 10 = 490. Multiply each part, then add or subtract.",
+      "exemplar": {
+        "imResponse": [
+          "510, because \\(5 \\boldcdot 102 = 5(100 + 2) = 500 + 10\\)",
+          "490, because \\(5 \\boldcdot 98 = 5(100 - 2) = 500 - 10\\)",
+          "4,995, because \\(5 \\boldcdot 999 = 5(1{,}000 - 1) = 5{,}000 - 5\\)"
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "Expression ___ matches the rectangle because ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Split 102 as 100 + 2: \\(5 \\boldcdot 100 + 5 \\boldcdot 2\\), 500 + 10 = 510.",
+        "Think of 98 as 100 − 2: 500 − 10 = 490. Or as 90 + 8: 450 + 40 = 490.",
+        "Think of 999 as 1,000 − 1: 5,000 − 5 = 4,995."
+      ],
+      "pairs": [
+        {
+          "error": "Taking away 1 instead of 5 for \\(5 \\boldcdot 999\\): 4,999.",
+          "bpq": "You used five 1,000s. How many 1s come off?"
+        },
+        {
+          "error": "Splitting 98 as 90 + 8 but multiplying only the 90: 450 + 8 = 458.",
+          "bpq": "You multiplied the 90 by 5. What about the 8?"
+        }
+      ],
+      "reads": {
+        "r1": "We find three products in our heads, with no paper.",
+        "r2": "Each is 5 times a number close to a friendly one: 102, 98 and 999.",
+        "r3": "Split the number near 100 or 1,000, multiply each part by 5, then add or subtract."
+      },
+      "monitor": {
+        "directionsCfs": "Give a signal when you have an answer and a strategy. Be ready to say how you split the number.",
+        "grouping": "Whole class: 30 seconds of quiet think time per problem, a signal, then a class discussion (IM).",
+        "strategies": "Who splits with addition, \\(5(100 + 2)\\), who with subtraction, \\(5(100 - 2)\\), and who uses 90 + 8. Record two or three per problem, with both products written out (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Who thought about it a different way?",
+          "How did you split 98? Can you write that as two products?",
+          "Why is \\(5 \\boldcdot 999\\) 5,000 take away 5, not take away 1?"
+        ],
+        "stamps": [
+          "\\(5 \\boldcdot 98\\) is \\(5 \\boldcdot (90 + 8)\\) or \\(5 \\boldcdot (100 - 2)\\): split a factor and multiply each part.",
+          "This is the distributive property. We work with it for the next few lessons (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “You used five 1,000s. How many 1s come off?” Let the student find 5,000 − 5 = 4,995 themselves.",
+        "Ask: “You multiplied the 90 by 5. What about the 8?” Let the student add 5 × 8 = 40 to 450 themselves."
+      ]
+    },
+    "9.2": {
+      "stamp": "A rectangle split in two has its area as a product and as a sum: \\(6(3+2)\\) and \\(6 \\boldcdot 3 + 6 \\boldcdot 2\\) are both 30. We multiply before we add, so \\(6 \\boldcdot 3 + 2\\) is 20.",
+      "exemplar": {
+        "imResponse": [
+          "1. \\(6 \\boldcdot 3 + 6 \\boldcdot 2\\), \\(6 \\boldcdot 5\\), and \\(6(3 + 2)\\). Explanations vary. Sample responses:",
+          "These are all equal to 30.",
+          "\\(6 \\boldcdot 3 + 6 \\boldcdot 2\\) is the sum of the areas of the two pieces, and the other two expressions are just the area of the whole rectangle.",
+          "2. \\(4 \\boldcdot 5\\), \\(4 \\boldcdot 7 - 4 \\boldcdot 2\\), and \\(4(7 - 2)\\). Explanations vary. Sample responses:",
+          "These are all equal to 20.",
+          "\\(4 \\boldcdot 7 - 4 \\boldcdot 2\\) is the area of the whole rectangle minus the unshaded part, and the other two expressions are just the area of the shaded part."
+        ],
+        "strongSentence": "Figure A’s area is 30. \\(6(3+2)\\) is the area as a product, and \\(6 \\boldcdot 3 + 6 \\boldcdot 2\\) is the area as a sum, so they are equivalent. Expression \\(4(7-2)\\) matches the rectangle because the shaded piece is 7 − 2, or 5, long: its area is 20.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 50,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Find the area first: figure A is 6 by 5, so 30. Work out each expression and keep the ones that make 30.",
+        "Match each expression to a part: \\(6 \\boldcdot 5\\) and \\(6(3+2)\\) are the whole rectangle; \\(6 \\boldcdot 3 + 6 \\boldcdot 2\\) adds the two pieces.",
+        "Figure B: the shaded piece is 7 − 2, or 5, long, so its area is 20. \\(4 \\boldcdot 7 - 4 \\boldcdot 2\\) takes the white piece from the whole."
+      ],
+      "pairs": [
+        {
+          "error": "Picking \\(6 \\boldcdot 3 + 2\\) for figure A because it uses all three numbers.",
+          "bpq": "What is the whole rectangle’s area? Work yours out. Same?"
+        },
+        {
+          "error": "Picking \\(6 + 3 + 2\\) or \\(6 \\boldcdot 3 \\boldcdot 2\\): every number in the picture, one operation.",
+          "bpq": "Which part of the rectangle does this expression show?"
+        },
+        {
+          "error": "Reading figure B’s pieces as 7 and 2: picking \\(4(7+2)\\) or \\(4 \\boldcdot 7 + 4 \\boldcdot 2\\).",
+          "bpq": "Point to the 7. Which part is 7 long?"
+        }
+      ],
+      "reads": {
+        "r1": "Pick every expression that gives the area of a rectangle, and explain why.",
+        "r2": "Figure A is 6 tall, split into pieces 3 and 2 long. Figure B is 4 tall and 7 long, with a white piece 2 long. We want the shaded piece.",
+        "r3": "Work out each expression and compare it with the area. Or match each one to a part: the whole rectangle, or the pieces."
+      },
+      "monitor": {
+        "directionsCfs": "For each pick, say which part of the rectangle it shows: “Expression ___ matches the rectangle because ___.”",
+        "grouping": "Alone: 10 minutes of quiet work, then partners rehearse with IM’s frames, then a class discussion (IM).",
+        "strategies": "Who works out each expression and compares it with 30. Who matches each one to the whole or the pieces. Who picks \\(6 \\boldcdot 3 + 2\\), and who reads figure B’s pieces as 7 and 2."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which expressions match figure A? Why?",
+          "Who picked \\(6 \\boldcdot 3 + 2\\)? What does it equal?",
+          "What does the rectangle tell us about \\(6(3+2)\\) and \\(6 \\boldcdot 3 + 6 \\boldcdot 2\\)?",
+          "Which expressions match the shaded part of figure B? Why?"
+        ],
+        "stamps": [
+          "We multiply before we add, so \\(6 \\boldcdot 3 + 2\\) is 20. To add first, use parentheses: \\(6(3+2)\\).",
+          "By the distributive property, \\(6(3+2) = 6 \\boldcdot 3 + 6 \\boldcdot 2\\): a product and a sum for the same area."
+        ]
+      },
+      "responses": [
+        "Ask: “What is the whole rectangle’s area? Work yours out. Same?” If they stall: “What do you get if you multiply first, then add the 2?” Let the student find 20 and drop the pick.",
+        "Ask: “Which part of the rectangle does this expression show?” Let the student work it out, 11 or 36, and compare it with 30.",
+        "Ask: “Point to the 7. Which part is 7 long?” Let the student find the shaded length, 7 − 2, themselves."
+      ]
+    },
+    "9.3": {
+      "stamp": "The distributive property works both ways. \\(33(10 + 2)\\) is 330 + 66, and \\(9 + 12\\) is \\(3(3 + 4)\\). More than one factor can work: \\(24 - 16\\) is \\(8(3 - 2)\\) or \\(2(12 - 8)\\).",
+      "exemplar": {
+        "imResponse": [
+          "| column 1 | column 2 | column 3 | column 4 | value",
+          "| \\(5 \\boldcdot 98\\) | \\(5(100 - 2)\\) | \\(5 \\boldcdot 100 - 5 \\boldcdot 2\\) | \\(500 - 10\\) | 490",
+          "| \\(33 \\boldcdot 12\\) | \\(33(10 + 2)\\) | \\(33 \\boldcdot 10 + 33 \\boldcdot 2\\) | \\(330 + 66\\) | 396",
+          "| \\(3 \\boldcdot 6\\) | \\(3(10 - 4)\\) | \\(3 \\boldcdot 10 - 3 \\boldcdot 4\\) | \\(30 - 12\\) | 18",
+          "| \\(100 \\boldcdot 0.1\\) | \\(100(0.04 + 0.06)\\) | \\(100 \\boldcdot 0.04 + 100 \\boldcdot 0.06\\) | \\(4 + 6\\) | 10",
+          "| \\(8 \\boldcdot \\frac{3}{4}\\) | \\(8\\left(\\frac{1}{2} + \\frac{1}{4}\\right)\\) | \\(8 \\boldcdot \\frac{1}{2} + 8 \\boldcdot \\frac{1}{4}\\) | \\(4 + 2\\) | 6",
+          "| \\(3 \\boldcdot 7\\) | \\(3(3 + 4)\\) | \\(3 \\boldcdot 3 + 3 \\boldcdot 4\\) | \\(9 + 12\\) | 21",
+          "| \\(8 \\boldcdot 1\\) | \\(8(3 - 2)\\) | \\(8 \\boldcdot 3 - 8 \\boldcdot 2\\) | \\(24 - 16\\) | 8",
+          "Note that there is more than one correct response for the last row. For example, \\(24 - 16\\) could also be rewritten as \\(2(12 - 8)\\) or \\(4(6 - 4)\\)."
+        ],
+        "strongSentence": "\\(33(10 + 2)\\) is the area as a product, and \\(33 \\boldcdot 10 + 33 \\boldcdot 2\\) is the area as a sum, so they are equivalent: 330 + 66 = 396. Going back, 9 + 12 shares the factor 3, so it is \\(3(3 + 4)\\), or 21.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 49,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Start from a product: split one factor, \\(33(10 + 2)\\), and multiply each part: 330 + 66 = 396.",
+        "Start from a sum: find a factor both parts share. 9 + 12 is \\(3(3 + 4)\\), which is \\(3 \\boldcdot 7\\).",
+        "Draw two rectangles that share a side, with areas 9 and 12: the shared side is 3.",
+        "For \\(24 - 16\\), more than one factor works: \\(8(3 - 2)\\), \\(2(12 - 8)\\) or \\(4(6 - 4)\\), all 8."
+      ],
+      "pairs": [
+        {
+          "error": "Expanding rows with parentheses but stuck on rows that start from a sum, like \\(9 + 12\\).",
+          "bpq": "Draw areas 9 and 12 sharing a side. How long?"
+        },
+        {
+          "error": "Multiplying only the first part: \\(33 \\boldcdot 10 + 2\\) for \\(33(10 + 2)\\).",
+          "bpq": "Draw it 33 by 12, split at 10. Second piece?"
+        },
+        {
+          "error": "Thinking only one factor works for \\(24 - 16\\), so \\(2(12 - 8)\\) must be wrong.",
+          "bpq": "Work out both. What do you notice?"
+        }
+      ],
+      "reads": {
+        "r1": "We complete a table. Each row shows one value written four ways.",
+        "r2": "Column 1 is a product, column 2 splits a factor, column 3 is the two products, and column 4 their values. Some rows start from a sum or difference.",
+        "r3": "Split a factor and multiply each part. From a sum, find a factor both parts share. Or draw two rectangles that share a side."
+      },
+      "monitor": {
+        "directionsCfs": "For each row, say which factor you split or shared: “___ is the area as a product, and ___ is the area as a sum, so they are equivalent.”",
+        "grouping": "Alone: 10 minutes of quiet work, then a class discussion (IM).",
+        "strategies": "Who splits a factor and multiplies each part. Who works back from a sum by finding a shared factor. Who draws partitioned rectangles, and who finds more than one way to write \\(24 - 16\\) (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "What strategies did you use? Who drew partitioned rectangles?",
+          "Did you notice any interesting patterns?",
+          "Which calculations got simpler with the distributive property?",
+          "For \\(24 - 16\\), who used a different factor? Are both right?"
+        ],
+        "stamps": [
+          "To go from a sum to a product, find a factor both parts share: \\(9 + 12 = 3(3 + 4)\\).",
+          "More than one shared factor can work, and the results are equivalent: \\(8(3 - 2) = 2(12 - 8)\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “Draw areas 9 and 12 sharing a side. How long?” If they stall: “What number goes into both 9 and 12?” Let the student write the product themselves.",
+        "Ask: “Draw it 33 by 12, split at 10. Second piece?” Let the student find \\(33 \\boldcdot 2\\) and fix the row to 396.",
+        "Ask: “Work out both. What do you notice?” Let the students see both make 8, so both are right."
+      ]
+    }
+  }
+}

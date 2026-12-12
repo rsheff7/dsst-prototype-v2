@@ -1,0 +1,444 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 10.3 (Areas of Partitioned Rectangles), not 10.2. 10.2 writes the two expressions once, for one rectangle, as a set-up. 10.3 has students write both for six rectangles and test them with a number, which is IM’s goal 2 and the point of its synthesis. The cool-down asks which product and sum expressions name one rectangle’s area: 10.3’s two table columns. IM’s lesson synthesis asks about disagreements within groups, which 10.3’s task asks for.",
+  "Task purposes are Premo’s reading: 10.2 and 10.3 are both “new-concept” (the distributive property with a letter, and equivalence of the two area expressions). A reviewer could read 10.3 as mastery; the checker would then refuse it as the crux, since 10.2 is not mastery.",
+  "Testable object: the two area expressions, the area as a product and the area as a sum, written side by side for one rectangle. Students first make them in 10.2 (\\(5x + 40\\) and \\(5(x + 8)\\)); 10.3’s table asks for them six times, and its synthesis tests a pair by putting a number in for \\(x\\). IM doesn’t name the object.",
+  "IM’s English-learner support for 10.3 is MLR8: Discussion Supports at the launch: a think-aloud of Rectangle A’s row. The run-routine moment (m6) is built from it and from IM’s access support (keep the worked row on display). The catalog lists no breakdowns for MLR8, so m7 (students copy row A without looking at the rectangle) is Premo’s reading of IM’s support.",
+  "IM’s moments used: the struggling-without-a-diagram note in 10.1 (m2), the synthesis points in 10.1 and 10.2 (m1, m5), Three Reads in 10.2 (m4), the think-aloud in 10.3 (m6, m7) and the number check in 10.3’s synthesis (m12). IM gives 10.3 no misconceptions; m8 (\\(15x + 8\\)), m10 (\\(2 + x\\)), m11 (\\(3 + a + 5\\)), m3 and the language moment m9 are Premo’s.",
+  "IM looks wrong in two places, kept as written. (1) 10.3 synthesis: “they both represent the area of figure G.” There is no figure G; \\(5(3x+8)\\) and \\(15x+40\\) are Rectangle F. This layer says Rectangle F. (2) 10.3 task image description on the web page: Rectangle D’s top lengths are “each labeled 4”; the printed diagram, IM’s answers and the synthesis use \\(p\\).",
+  "Math checked: 10.1 \\(4 \\boldcdot 3 = 12\\), \\(4 \\boldcdot 2.2 = 8.8\\), \\(4 \\boldcdot \\frac{1}{5} = \\frac{4}{5}\\), \\(4 \\boldcdot \\frac{11}{4} = 11\\), \\(\\frac{11}{4} = 2\\frac{3}{4}\\). 10.2 \\(5 \\boldcdot 8 = 40\\); \\(5(x + 8) = 5x + 40\\). 10.3 A \\(3(a + 5) = 3a + 15\\); B \\(\\frac{1}{3}(6 + x) = 2 + \\frac{1}{3}x\\); C \\(r(1 + 1 + 1) = 3r\\); D \\(6(4p) = 24p = 6p + 6p + 6p + 6p\\); E \\(m(6 + 8) = 14m = 6m + 8m\\); F \\(5(3x + 8) = 15x + 40\\); with \\(x = 2\\): \\(5(6 + 8) = 70\\), \\(30 + 40 = 70\\). Extension: \\(wz = 24\\), \\(xz = 72\\), \\(xy = 18\\) give \\(x = 3w\\) and \\(A = wy = 6\\); whole numbers only for \\(w = 1, 2, 3, 6\\). Cool-down: \\(5(b + 3) = 5b + 15 = 15 + 5b\\); \\(3(5 + b) = 15 + 3b\\) and \\(3 \\boldcdot 5 + 3b\\) are not the area.",
+  "Unit file: this lesson has no terminology and no language-progression entry. The math words come from Lesson 9’s terminology (area as a product, area as a sum) and IM’s 10.3 synthesis (term, coefficient).",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "10.3",
+ "cruxWhy": "10.3 is where the lesson’s idea is used and tested. Groups write the area as a product and the area as a sum for six rectangles. Then they check with a number that each pair gives the same value. IM’s synthesis names this as the distributive property making equivalent expressions, and the cool-down asks for both kinds. IM’s language support, Discussion Supports (MLR 8), is a think-aloud at 10.3’s launch.",
+ "object": {
+  "name": "the two area expressions",
+  "what": "For one rectangle, the area as a product and the area as a sum, side by side. One is the width times the whole length; the other adds the smaller areas. Students first write them in 10.2: \\(5(x + 8)\\) and \\(5x + 40\\). 10.3 asks for them six times, and its discussion tests a pair with a number."
+ },
+ "goal": "One length of a split rectangle is a letter. Students write its area two ways: the width times the whole length, and the smaller areas added. They explain why the two are equivalent.",
+ "rigorCheck": "Does every group still write the two area expressions for all six rectangles, check them together, and test one pair with a number?",
+ "watchFor": {
+  "10.1": "“11 can’t be the area. 11 isn’t a multiple of 4.”",
+  "10.2": "The large rectangle’s area written \\(5 \\boldcdot x + 8\\), with no parentheses.",
+  "10.3": "Row F reads \\(5(3x + 8)\\) and \\(15x + 8\\): the 8 part never multiplied by 5."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "10.1",
+   "kind": "student-thinking",
+   "see": "On the last question a student writes: “No. 11 isn’t a multiple of 4.”",
+   "means": "They know the area is 4 times \\(m\\). They think \\(m\\) must be a whole number, but lengths don’t have to be whole. \\(m = \\frac{11}{4}\\) works.",
+   "say": "Does a length have to be a whole number?",
+   "dont": "Tell them \\(m = \\frac{11}{4}\\).",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Lengths don’t have to be whole numbers. Neither do areas.",
+   "rehearse": true,
+   "criteria": [
+    "Asked about whole-number lengths, not about 11",
+    "Pointed back to the lengths they just used, 2.2 and one fifth",
+    "Didn’t give them \\(\\frac{11}{4}\\)"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "10.1",
+   "kind": "im-misconception",
+   "see": "A student looks at the first question and writes nothing.",
+   "means": "A side called \\(m\\) is hard to picture. A sketch with 4 and \\(m\\) on it makes the area something to find.",
+   "say": "Sketch the rectangle. Label one side 4 and one side \\(m\\).",
+   "dont": "Write \\(4m\\) for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If students are struggling but they haven't drawn a diagram of a rectangle, suggest that they do so."
+  },
+  {
+   "id": "m3",
+   "activityId": "10.2",
+   "kind": "student-thinking",
+   "see": "For the large rectangle’s area, a group writes \\(5 \\boldcdot x + 8\\).",
+   "means": "They see a width of 5 and a length of \\(x + 8\\). Without parentheses, the 5 multiplies only the \\(x\\), so the 8 part has lost its height.",
+   "say": "Point to the 8 part. Did you multiply it by 5?",
+   "dont": "Add the parentheses for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent them back to the 8 part of the rectangle",
+    "Asked a question, then waited",
+    "Didn’t write the parentheses for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "10.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR6: Three Reads",
+   "see": "On the first read, a student calls out: “5 times 8 is 40!”",
+   "means": "Three Reads starts with what the problem is about. The first read is for the situation: two rectangles, one length unknown.",
+   "say": "No numbers yet. What is this problem about?",
+   "dont": "Write 40 on the board.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "In the first read, students read the situation with the goal of comprehending the text"
+  },
+  {
+   "id": "m5",
+   "activityId": "10.2",
+   "kind": "student-thinking",
+   "see": "A student says: “\\(5x + 40\\) and \\(5(x + 8)\\) can’t be the same. One has a 40.”",
+   "means": "They compare the symbols, not what they stand for. IM’s point: both are the area of the same region, so they must be equivalent.",
+   "say": "What area does each one describe?",
+   "dont": "Tell them the two are equal.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "These expressions must be equivalent to each other, because they each represent the area of the same region."
+  },
+  {
+   "id": "m6",
+   "activityId": "10.3",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Groups are set and the six rectangles are up. No one has started Rectangle A.",
+   "means": "Discussion Supports (MLR 8) here is a think-aloud. IM says to use math language and connect each expression you write to the part of Rectangle A it comes from.",
+   "say": "Rectangle A: the width is 3. How can I write the length?",
+   "runSheet": [
+    {
+     "step": "Point to Rectangle A’s width. Ask aloud: “If the width is 3, how can I write the length?” Write \\(a + 5\\)."
+    },
+    {
+     "step": "Ask: “What is one way to write the total area?” Write \\(3(a + 5)\\), tracing the whole length."
+    },
+    {
+     "step": "Ask: “What can be a second way?” Write \\(3a + 3 \\boldcdot 5\\), pointing to each smaller rectangle."
+    },
+    {
+     "step": "Leave row A on display for groups to use as they work."
+    }
+   ],
+   "dont": "Write row A without pointing to the rectangle.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "highlight the connection between the written expressions and the chosen partitioned rectangle",
+   "rehearse": true,
+   "criteria": [
+    "Asked each question aloud before writing",
+    "Pointed to the part of Rectangle A each expression comes from",
+    "Left row A up for groups to use"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "10.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "You write \\(3(a + 5)\\) and \\(3a + 15\\) for Rectangle A. Students copy them, and no one looks at the rectangle.",
+   "means": "The think-aloud has turned into answers to copy. Discussion Supports works when students hear how each expression matches a part of the rectangle.",
+   "say": "Before you copy: where is the \\(3a\\) in Rectangle A?",
+   "dont": "Fill in row B as a second example.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "As you talk, use mathematical language and highlight the connection between the written expressions and the chosen partitioned rectangle.",
+   "rehearse": true,
+   "criteria": [
+    "Stopped the copying to ask about the rectangle",
+    "Asked students to point to where an expression comes from",
+    "Didn’t model a second row for them"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "10.3",
+   "kind": "student-thinking",
+   "see": "Row B reads \\(\\frac{1}{3}(6 + x)\\) and \\(2 + x\\).",
+   "means": "They found \\(\\frac{1}{3}\\) of 6, the harder part. The \\(x\\) part is also \\(\\frac{1}{3}\\) tall, so its area is \\(\\frac{1}{3}x\\), not \\(x\\).",
+   "say": "How tall is the \\(x\\) part? So what is its area?",
+   "dont": "Write \\(\\frac{1}{3}x\\) for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m11",
+   "activityId": "10.3",
+   "kind": "student-thinking",
+   "see": "For Rectangle A’s area, a student writes \\(3 + a + 5\\).",
+   "means": "They added the side lengths, as for the distance around. Area multiplies the width by the length.",
+   "say": "Is that the area, or the distance around?",
+   "dont": "Write the product for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m8",
+   "activityId": "10.3",
+   "kind": "student-thinking",
+   "see": "Row F reads \\(5(3x + 8)\\) and \\(15x + 8\\).",
+   "means": "The product is right, and so is \\(15x\\). The 8 part is also 5 tall, so its area is 40, not 8.",
+   "say": "Point to the 8 part of Rectangle F. What is its area?",
+   "dont": "Write 40 in for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent them to the 8 part of Rectangle F",
+    "Asked for the area of that smaller rectangle",
+    "Didn’t write 40 in for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "10.3",
+   "kind": "language",
+   "routine": "MLR8: Discussion Supports",
+   "see": "A student points at row A and tells the group: “This one you times, this one you plus.”",
+   "means": "They see the two ways to find the area. The words for them aren’t there yet: the width times the whole length, and the smaller areas added.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me. Where is the width? The whole length?",
+     "move": "They point to the width and the whole length for the product, then to each smaller rectangle for the sum. They say or write each with their level’s supports. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They trace the whole length with a finger for the product, then tap each smaller rectangle for the sum."
+    },
+    "developing": {
+     "say": "What does each expression do with the rectangle?",
+     "move": "They tell their group what each expression does with their level’s supports, then write it beside the row. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "How does each expression find the area? Compare them.",
+     "move": "They explain both expressions in their own words, then say why the two must be equal. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: what each expression does",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m12",
+   "activityId": "10.3",
+   "kind": "teacher-move",
+   "see": "A pair puts 2 in for \\(x\\), gets 70 for both, and says: “Lucky.”",
+   "means": "IM’s point is that it isn’t luck: any number gives the same value, because both expressions are the area of Rectangle F.",
+   "say": "Try another number. Does it happen again?",
+   "dont": "Tell them it always works.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "No matter what value they choose, the expressions will yield the same value."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "10.1",
+   "type": "build",
+   "says": "“\\(4m\\), or \\(m \\boldcdot 4\\). Same thing.”",
+   "why": "They multiply width by length in either order.",
+   "shows": "IM’s point: these are equivalent expressions.",
+   "from": "im",
+   "evidence": "Both \\(4m\\) and \\(m \\boldcdot 4\\) are expressions for the area of this rectangle. These are equivalent expressions."
+  },
+  {
+   "activityId": "10.1",
+   "type": "almost",
+   "says": "“No. 11 isn’t a multiple of 4.”",
+   "why": "Lengths have been whole numbers before.",
+   "shows": "They know the area is 4 times the length. A length that isn’t whole is next.",
+   "from": "im",
+   "evidence": "Lengths don’t have to be whole numbers. Neither do areas."
+  },
+  {
+   "activityId": "10.1",
+   "type": "stretch",
+   "says": "“Yes. \\(m\\) would be \\(\\frac{11}{4}\\).”",
+   "why": "They work backwards from the area: 11 divided by 4.",
+   "shows": "They use the expression both ways, area from length and length from area.",
+   "from": "im",
+   "evidence": "\\(m\\) would have to be \\(\\frac{11}{4}\\) units"
+  },
+  {
+   "activityId": "10.2",
+   "type": "build",
+   "says": "\\(5x + 40\\) for the two rectangles.",
+   "why": "They find each area and add.",
+   "shows": "The area as a sum, with a letter.",
+   "from": "im",
+   "evidence": "\\(5x + 40\\) or \\(5x + 5 \\boldcdot 8\\)"
+  },
+  {
+   "activityId": "10.2",
+   "type": "error",
+   "says": "\\(5 \\boldcdot x + 8\\) for the large rectangle.",
+   "why": "The parentheses are left off, so the 5 multiplies only the \\(x\\).",
+   "shows": "They see the width 5 and the length \\(x + 8\\). Grouping the length is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.2",
+   "type": "almost",
+   "says": "“They can’t be the same. One has a 40, one has an 8.”",
+   "why": "They compare symbols, not the areas they stand for.",
+   "shows": "They read both expressions closely. Seeing both as one area is next.",
+   "from": "im",
+   "evidence": "These expressions must be equivalent to each other, because they each represent the area of the same region."
+  },
+  {
+   "activityId": "10.2",
+   "type": "build",
+   "says": "“The 5 is in one of them twice, and in the other once.”",
+   "why": "They notice how the two expressions are built.",
+   "shows": "The start of the distributive property with a letter.",
+   "from": "im",
+   "evidence": "The 5 appears twice in one expression and only once in the other."
+  },
+  {
+   "activityId": "10.3",
+   "type": "build",
+   "says": "\\(3(a + 5)\\) and \\(3a + 15\\) in row A.",
+   "why": "Both are the area of Rectangle A.",
+   "shows": "The two area expressions, and why they must be equal.",
+   "from": "im",
+   "evidence": "Students reason that these two expressions must be equal since they both represent the total area of the partitioned rectangle."
+  },
+  {
+   "activityId": "10.3",
+   "type": "error",
+   "says": "\\(15x + 8\\) for Rectangle F.",
+   "why": "The 5 multiplies the \\(3x\\) part but not the 8 part.",
+   "shows": "The product is right. Every part of the length gets multiplied by the width.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "error",
+   "says": "\\(2 + x\\) for Rectangle B.",
+   "why": "\\(\\frac{1}{3}\\) of 6 is found, but the \\(x\\) part keeps its height of 1.",
+   "shows": "They can take \\(\\frac{1}{3}\\) of a number. The \\(x\\) part is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "error",
+   "says": "\\(3 + a + 5\\) for Rectangle A.",
+   "why": "They add the side lengths, as for the distance around.",
+   "shows": "They read every label. Area as width times length is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "almost",
+   "says": "\\(m6 + m8\\) for Rectangle E.",
+   "why": "They write the letter before the number.",
+   "shows": "The area is right. IM reminds the class to write the coefficient first.",
+   "from": "im",
+   "evidence": "Remind students about the term “coefficient” and the convention of writing the coefficient before the variable."
+  },
+  {
+   "activityId": "10.3",
+   "type": "stretch",
+   "says": "“Put 2 in for \\(x\\). Both give 70.”",
+   "why": "They test the pair with a number.",
+   "shows": "What equivalent means: the same value for any \\(x\\).",
+   "from": "im",
+   "evidence": "if they choose 2 as the value for \\(x\\), \\(5(3 \\boldcdot 2 + 8)\\) is 70, and \\(15 \\boldcdot 2 + 40\\) is also 70."
+  },
+  {
+   "activityId": "10.3",
+   "type": "language",
+   "says": "“This one you times, this one you plus.”",
+   "why": "The idea is ahead of the words.",
+   "shows": "They see the area as a product and the area as a sum.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "After writing two expressions for one split rectangle with an \\(x\\), groups fill a table for six rectangles, A to F. For each one they write the width, the length, the area as a product and the area as a sum.",
+  "question": "How will most groups fill in the area as a sum for Rectangle F?",
+  "countQuestion": "How many groups will multiply both parts of the length by 5?",
+  "countUnit": "groups will multiply both parts by 5.",
+  "tell": "If few do, the two area expressions from 10.2 didn’t connect to the picture. That is why the think-aloud points to each part of Rectangle A: the third moment you’ll rehearse.",
+  "activityIds": [
+   "10.2",
+   "10.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "launch",
+  "produceToday": [
+   "area as a product",
+   "area as a sum",
+   "width",
+   "length",
+   "equivalent"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "During the think-aloud, they point to the part of Rectangle A that each expression comes from. Then they say or write one row with their level’s supports. They can work it out first in any language they share with a partner.",
+    "frame": "The width is ___ and the length is ___, so the area as a product is ___.",
+    "does": "They can point to a rectangle’s width and length and read the label on each.",
+    "reaching": "Saying which expression multiplies the whole length and which adds the smaller areas.",
+    "stretch": "I multiply the width by the whole length because ___."
+   },
+   "developing": {
+    "entry": "They tell their group how each expression in a row comes from the rectangle, then check the row together. They can work it out first in any language they share with a partner.",
+    "frame": "The area as a product is ___ because ___ is the width and ___ is the whole length.",
+    "does": "They can say in short phrases how they found the area of one smaller rectangle.",
+    "reaching": "Saying where each expression comes from, and why the two are equivalent.",
+    "stretch": "I checked with ___ for the variable: both expressions give ___, so they are equivalent."
+   },
+   "expanding": {
+    "entry": "They explain to the group how each expression in a row matches the rectangle, and settle any disagreement with the picture. They can work it out first in any language they share with a partner.",
+    "frame": "___ is the area as a product, whereas ___ is the area as a sum, which means ___.",
+    "does": "They can explain how they wrote their own row, in their own words.",
+    "reaching": "Comparing the two expressions and saying why they must be equal, using “equivalent.”",
+    "stretch": "In general, a number times a sum is equivalent to ___, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "10.1",
+   "note": "Keep it short: one answer per question. Keep the 11 square units question; it shows lengths don’t have to be whole."
+  },
+  {
+   "activityId": "10.2",
+   "note": "Don’t cut it: it is the first time the two area expressions use a letter. If time is tight, take the notice and wonder quickly."
+  },
+  {
+   "activityId": "10.3",
+   "note": "IM gives 20 minutes: 10 in groups, then the discussion. If short, have groups do A, B, E and F first. Never cut the number check in the discussion."
+  }
+ ],
+ "neverCut": [
+  "The two area expressions for each rectangle",
+  "Groups checking each row together",
+  "Testing a pair of expressions with a number",
+  "The think-aloud for Rectangle A"
+ ],
+ "inClass": {
+  "launch": "“For each rectangle, write the two area expressions: the width times the whole length, and the smaller areas added.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m6",
+   "m8",
+   "m9"
+  ],
+  "sequence": [
+   "Row A from the think-aloud: \\(3(a + 5)\\) and \\(3a + 15\\)",
+   "IM’s question: why is \\(6x + 8\\) a sum and \\(2(3x + 4)\\) a product?",
+   "Rectangle F: each pair tests \\(5(3x + 8)\\) and \\(15x + 40\\) with a number"
+  ]
+ },
+ "beforeClass": [
+  "For 10.2: display the two rectangles, then the joined one, for Three Reads.",
+  "For the think-aloud in 10.3: display the six rectangles and the table, with room to write row A.",
+  "Know the answers. A: \\(3(a + 5)\\), \\(3a + 15\\). B: \\(\\frac{1}{3}(6 + x)\\), \\(2 + \\frac{1}{3}x\\). C: \\(3r\\), \\(r + r + r\\). D: \\(24p\\), \\(6p + 6p + 6p + 6p\\). E: \\(14m\\), \\(6m + 8m\\). F: \\(5(3x + 8)\\), \\(15x + 40\\)."
+ ]
+}

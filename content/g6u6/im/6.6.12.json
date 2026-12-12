@@ -1,0 +1,309 @@
+{
+ "code": "6.6.12",
+ "title": "Meaning of Exponents",
+ "section": "Expressions with Exponents",
+ "goals": [
+  {
+   "text": "Describe (orally and in writing) a pattern that could be expressed using repeated multiplication.",
+   "modes": [
+    "orally",
+    "in writing"
+   ]
+  },
+  {
+   "text": "Generate and evaluate numerical expressions involving whole-number exponents.",
+   "modes": []
+  },
+  {
+   "text": "Interpret expressions with exponents larger than 3, and comprehend the phrase “to the power” or “to the” (in spoken language).",
+   "modes": []
+  }
+ ],
+ "targets": [
+  "I can evaluate expressions with exponents and write expressions with exponents that are equal to a given number.",
+  "I understand the meaning of an expression with an exponent like $3^5$."
+ ],
+ "narrative": [
+  "In their prior work with area and volume, students encountered expressions in which a number was squared or cubed. This lesson extends that work by considering exponent notation for any positive whole number exponent. In the warm-up, students first consider a dot pattern where the number of dots is repeatedly multiplied by 3 in each successive level. They next consider a situation involving money that repeatedly doubles, and engage in MP8 by connecting the repeated calculations to expressions involving exponents. Students then make use of the new shorthand notation to write expressions with exponents that evaluate to a given number."
+ ],
+ "materials": [],
+ "preparation": [],
+ "standards": {
+  "buildingOn": [],
+  "addressing": [
+   "6.EE.A.1"
+  ],
+  "buildingTowards": [
+   "6.EE.A.1"
+  ]
+ },
+ "activities": [
+  {
+   "id": "12.1",
+   "slot": "warm-up",
+   "title": "Notice and Wonder: Dots and Lines",
+   "minutes": 5,
+   "purpose": null,
+   "purposeEvidence": null,
+   "routines": [
+    "Notice and Wonder"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [],
+    "buildingTowards": [
+     "6.EE.A.1"
+    ]
+   },
+   "narrative": [
+    "The purpose of this warm-up is to give students an opportunity to look for multiplication patterns in an image. While there are many things students may notice and wonder, the focus of the whole-group discussion should be the fact that each dot branches out to three more dots of a different color. These connections mean we have repeatedly growing groups of 3, so we can multiply by 3 to find the number of dots and lines at various stages. In the image, there are many other patterns students may see with the dots, lines and dot colors. Record or otherwise validate their observations, but don’t dwell too long here."
+   ],
+   "launch": [
+    "Arrange students in groups of 2. Tell students that they will look at a picture, and their job is to think of at least one thing they notice and at least one thing they wonder about the picture. Display the problem for all to see and give 1 minute of quiet think time. Ask students to give a signal when they have noticed or wondered about something. Tell them to share the things they noticed and wondered with a partner."
+   ],
+   "task": [
+    "What do you notice? What do you wonder?",
+    "[image: A figure of a series of dot branches.] [image: Expand image]",
+    "Description: <p>A figure of a series of dot branches. In the center is a black dot. Three branches extend from the black dot with one red dot at the end of each branch. There are three branches that extend from each red dot with one green dot at the end of each branch. There are three branches that extend from each green dot with one yellow dot at the end of each branch. There are three branches that extend from each yellow dot with one blue dot at the end of each branch.</p>"
+   ],
+   "response": [
+    "Answers vary. Possible responses:",
+    "Things students may notice:",
+    "It looks like a hexagon.",
+    "There are different colored dots.",
+    "The black dot is the center.",
+    "Each dot has three lines off of it.",
+    "There is a vertical line of symmetry (and two other lines of symmetry).",
+    "Each dot branches outward to three more dots of a different color.",
+    "We can multiply the number of dots in one layer by 3 to find the number of dots in the next.",
+    "Things students may wonder:",
+    "How many dots are in the outer layer?",
+    "How many dots would there be in the next layer if we drew it?",
+    "What would happen if there were only two dots connected to each one?"
+   ],
+   "misconceptions": [
+    "Some students may try to count the dots in the two outer levels. To encourage students to use the patterns in the image, ask them if there is an easier way they could use their count from the level before to determine the next one."
+   ],
+   "synthesis": [
+    "After giving students a chance to share what they noticed and wondered with a partner, ask a few students to share with the whole group. Record and display their responses for all to see. After each response, ask the class if they agree or disagree."
+   ],
+   "extension": null,
+   "ell": [],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Internalize Comprehension",
+     "text": "Representation: Internalize Comprehension. Guide information processing and visualization. To support working memory, show the image for a longer period of time. Students may also benefit from being explicitly told not to count the dots, but instead to look for helpful structure within the image.",
+     "supports": [
+      "Memory",
+      "Organization"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12.2",
+   "slot": "activity",
+   "title": "The Genie’s Offer",
+   "minutes": 20,
+   "purpose": "new-representation",
+   "purposeEvidence": "This motivates creating a shorthand notation that can be used to answer the questions.",
+   "routines": [
+    "MLR1: Stronger and Clearer Each Time"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.EE.A.1"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "The purpose of this task is to show a simple context where exponent notation is naturally useful. The task lends itself to connecting repeated calculations with an expression involving exponents (MP8). This motivates creating a shorthand notation that can be used to answer the questions.",
+    "Digital"
+   ],
+   "launch": [
+    "You find a brass bottle that looks really old. When you rub some dirt off the bottle,a genie appears! The genie offers you a reward. You must choose one:",
+    "Take $50,000; or",
+    "Take a magical $1 coin. The coin will turn into two coins on the first day. The two coins will turn into four coins on the second day. The four coins will double to 8 coins on the third day. The genie explains the doubling will continue for 28 days.",
+    "Ask students to close their books or devices. Display the scenario above for all to see, or explain it verbally. Ask students, “What do you notice? What do you wonder?” It is natural to wonder which is the better option. Poll the class and record the results. If possible, show the first few screens from the applet at ggbm.at/hvJbDbjg to help students see how the coins double each day, keeping the “Count” hidden. Use the Play and Pause buttons in the lower left corner of the screen. If it cannot be projected for all to see, ask students to describe what the first four days of the second offer would look like. Draw their descriptions for all to see.",
+    "Distribute scientific calculators to students or be ready to display desmos.com/scientific. Follow with 5 minutes of quiet work time for students to complete the first two questions and then pause for discussion. Draw students' attention to the third question. Ask them, “How would you use the calculator to figure this out?” After a minute of quiet think time, solicit responses. Tell students how to calculate with exponents on the calculator and make the point that exponent notation is much more convenient for calculation and communication than writing out all the repeated factors. Give students 5 minutes to complete the last two questions, followed by whole-class discussion."
+   ],
+   "task": [
+    "You find a brass bottle that looks really old. When you rub some dirt off of the bottle, a genie appears! The genie offers you a reward. You must choose one:",
+    "$50,000 or a magical $1 coin.",
+    "The coin will turn into two coins on the first day. The two coins will turn into four coins on the second day. The four coins will double to 8 coins on the third day. The genie explains the doubling will continue for 28 days.",
+    "The number of coins on the third day will be \\(2 \\boldcdot 2 \\boldcdot 2\\). Write an equivalent expression using exponents.",
+    "What do \\(2^5\\) and \\(2^6\\) represent in this situation? Evaluate \\(2^5\\) and \\(2^6\\) without a calculator. Pause for discussion.",
+    "How many days would it take for the number of magical coins to exceed $50,000?",
+    "Will the value of the magical coins exceed a million dollars within the 28 days? Explain or show your reasoning."
+   ],
+   "response": [
+    "1. \\(2^3\\)",
+    "2. The number of coins on the 5th day, the number of coins on the 6th day. \\(2^5 = 32\\), \\(2^6 = 64\\)",
+    "3. 16 days",
+    "4. Answers vary. Sample response: On the 16th day, there are 65,536 coins. The next day there will be over 130,000, the next over 260,000, the next over half a million, so the next over a million. It will only take 4 more days to get to a million."
+   ],
+   "misconceptions": [
+    "Students might evaluate \\(2^5\\) as \\(2\\boldcdot 5\\). If this happens, have them make a table showing the number of coins accumulated each day. It will soon be apparent that many more than 10 coins will be accumulated after 5 days."
+   ],
+   "synthesis": [
+    "The goal of the discussion is for students to connect the idea of multiplying \\(n\\) factors of 2 to get the expression \\(2^n\\). This notation is convenient for communicating and computing when repeated multiplication is involved. Here are some questions for discussion:",
+    "“How did you know what \\(2^5\\) represents? How did you evaluate it?”",
+    "“How many times greater is \\(2^8\\) than \\(2^7\\)? Could you answer this without evaluating both expressions?”",
+    "“Why does writing expressions with exponents make them easier to work with and understand?”",
+    "“How did you organize your work to answer questions 3 and 4?”",
+    "“Use your calculator to find how much money you would get at the end of 28 days. Does it surprise you?”"
+   ],
+   "extension": {
+    "task": [
+     "A scientist is growing a colony of bacteria in a petri dish. She knows that the bacteria are growing and that the number of bacteria doubles every hour.",
+     "When she leaves the lab at 5 p.m., there are 100 bacteria in the dish. When she comes back the next morning at 9 a.m., the dish is completely full of bacteria. At what time was the dish half full?"
+    ],
+    "response": [
+     "8 a.m., because a half-full dish will take one hour to become a full dish."
+    ]
+   },
+   "ell": [
+    {
+     "routine": "MLR1: Stronger and Clearer Each Time",
+     "phase": "synthesis",
+     "domains": [
+      "speaking",
+      "listening"
+     ],
+     "principles": [
+      "optimize-output"
+     ],
+     "text": "Speaking and Listening: MLR1 Stronger and Clearer Each Time. Use this routine to provide students with a structured opportunity to refine their explanations about whether or not the value of the magical coins will exceed a million dollars within the 28 days. Give students time to meet with 2–3 partners, to share and get feedback on the first draft of their response. Provide students with prompts they can use to give each other feedback (e.g., “Can you explain how . . .”, “You should expand on . . .” etc.). This will give students an opportunity to strengthen their ideas and clarify their language.",
+     "principleLine": "Design Principle(s): Optimize output (for explanation)"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Internalize Comprehension",
+     "text": "Representation: Internalize Comprehension. Provide appropriate reading accommodations and supports to ensure students access to written directions, word problems and other text-based content. Display an image or video of a genie to activate prior knowledge of the context of the doubling problem.",
+     "supports": [
+      "Language",
+      "Conceptual processing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12.3",
+   "slot": "activity",
+   "title": "Make 81",
+   "minutes": 10,
+   "purpose": "mastery",
+   "purposeEvidence": "In this activity, students apply the meaning of exponents to practice writing and evaluating exponential expressions.",
+   "routines": [
+    "MLR8: Discussion Supports"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.EE.A.1"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this activity, students apply the meaning of exponents to practice writing and evaluating exponential expressions. Students gain experience experimenting with equivalent numerical expressions and engage in looking for structure (MP7) when they replace a portion of an expression with something equivalent to it."
+   ],
+   "launch": [
+    "An exponent is used to indicate multiplying a number by itself. For example, \\(2^4\\) means \\(2 \\boldcdot 2 \\boldcdot 2 \\boldcdot 2\\), so \\(2^4\\) equals 16.",
+    "There are different ways to say \\(2^4\\). You can say “two raised to the power of four” or “two to the fourth power” or just “two to the fourth.”",
+    "Give students 5 minutes of quiet work time, followed by whole-class discussion."
+   ],
+   "task": [
+    "Here are some expressions. All but one of them equals 16. Find the one that is not equal to 16 and explain how you know.",
+    "\\(2^3\\boldcdot 2\\)",
+    "\\(4^2\\)",
+    "\\(\\frac{2^5}{2}\\)",
+    "\\(8^2\\)",
+    "Write three expressions containing exponents so that each expression equals 81."
+   ],
+   "response": [
+    "1. \\(8^2\\) is not equal to 16. Explanations vary. Sample responses: \\(2^3 \\boldcdot 2\\) equals 16 because 2 is a factor 4 times. \\(4^2\\) is 16 because it is \\(4 \\boldcdot 4\\). \\(\\frac{2^5}{2}\\) is 16 because it is \\(32 \\div 2\\). \\(8^2\\) is not 16 because it is \\(8 \\boldcdot 8\\), not \\(8 \\boldcdot 2\\).",
+    "2. Answers vary. Sample responses: \\(9^2\\), \\(\\frac{9^3}{9}\\), \\(3^4\\), \\(\\frac{3^5}{3}\\), \\(3^3 \\div \\frac{1}{3}\\), \\(3 \\boldcdot 3^3\\), \\(3^2 \\boldcdot 3^2\\), \\(81^1\\), \\(\\frac{81^2}{81}\\)"
+   ],
+   "misconceptions": [
+    "In expressions with multiplication and exponents, students might parse the expression incorrectly, or apply the order of operations incorrectly. For example, they might interpret \\(2^3\\boldcdot 2\\) as \\(4^3\\) instead of 2 multiplied by itself 4 times. Students might also multiply the base and exponent, \\(9^2=18\\) instead of \\(9^2 =81\\).",
+    "To help students overcome these misconceptions, ask students to rewrite the expressions without exponents. For example, \\(2^3\\boldcdot2=2\\boldcdot2\\boldcdot2\\boldcdot2=16\\). Once students have demonstrated conceptual understanding of exponents and why exponents come before multiplication in the order of operations, students will be able to evaluate without rewriting expressions."
+   ],
+   "synthesis": [
+    "The purpose of the discussion is to help students consider that, just as they did with addition, subtraction, multiplication, and division, they can express numbers in multiple ways using exponents. After reviewing the first question and addressing any misconceptions, ask students to share some of their expressions for the second question. Look for expressions that go beyond the more obvious choices and that involve other operations. If no students found more creative expressions, challenge them to come up with one more expression that involves an exponent and another operation. Ask students to share with the class what they came up with and have other students confirm that they evaluate to 81.",
+    "You might also ask students to write expressions that do not equal 81, but look like the error in question 1."
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR8: Discussion Supports",
+     "phase": "launch",
+     "domains": [
+      "speaking",
+      "listening"
+     ],
+     "principles": [
+      "optimize-output",
+      "maximize-meta-awareness"
+     ],
+     "text": "Speaking, Listening: MLR8 Discussion Supports. Before students work on the task, use choral repetition to help students develop the language used to state expressions with exponents. For example, display the expression \\(2^3 \\boldcdot 2\\) and the phrase “two to the third power times two” for all to see. Read the statement once, and invite students to repeat as you point to each part of the expression. This routine will develop students’ meta-awareness of the language of exponents.",
+     "principleLine": "Design Principle(s): Optimize output (for justification); Maximize meta-awareness"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Internalize Comprehension",
+     "text": "Representation: Internalize Comprehension. Activate or supply background knowledge about computing expressions with exponents. Allow students to use calculators to ensure inclusive participation in the activity.",
+     "supports": [
+      "Memory",
+      "Conceptual processing"
+     ]
+    }
+   ]
+  }
+ ],
+ "lessonSynthesis": [
+  "Ask students to think back to the dot pattern they saw at the beginning of the lesson and address some of the things they may have wondered:",
+  "“Can we write an expression for the number of dots in the outer layer?” (3 with an exponent that is the number of the layer)",
+  "“Based on that expression, how many dots were in the layer before? In the next layer? In the one after that? What part of the expression would change as we move from layer to layer? In what way would it change?” (The exponent changes, it increases by one for each higher layer and decreases by one for each lower layer)",
+  "“What would happen if there were only 2 dots connected to each one? 4 dots? What part of the expression would change?” (The number that is being repeatedly multiplied would change.)",
+  "“How can we use what we know about one layer to find out how many dots there are in another layer?” (Multiply or divide by 3 the same number of times as the layers moved. Notice incidentally that \\(a^n=a\\boldcdot a^{n-1}\\) but without using exponential notation.)"
+ ],
+ "coolDown": {
+  "id": "12.4",
+  "title": "More 3's",
+  "minutes": 5,
+  "task": [
+   "\\(3^5\\) equals 243. Explain how to use that fact to quickly evaluate \\(3^6\\)."
+  ],
+  "response": [
+   "\\(3^6 = 3^5 \\boldcdot 3 = 729\\)"
+  ]
+ },
+ "summary": [
+  "When we write an expression like \\(2^n\\), we call \\(n\\) the exponent.",
+  "If \\(n\\) is a positive whole number, it tells how many factors of 2 we should multiply to find the value of the expression. For example, \\(2^1=2\\), and \\(2^5=2 \\boldcdot 2 \\boldcdot 2 \\boldcdot 2 \\boldcdot 2\\).",
+  "There are different ways to say \\(2^5\\). We can say “two raised to the power of five” or “two to the fifth power” or just “two to the fifth.”"
+ ],
+ "vocabulary": {
+  "receptive": [
+   "to the power"
+  ],
+  "productive": []
+ },
+ "languageUses": [
+  "describe"
+ ],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/1/6/12/index.html",
+  "https://im.kendallhunt.com/MS/teachers/1/6/12/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 6 Unit 6 (CC BY), transcribed from page images"
+ ]
+}

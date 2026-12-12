@@ -1,0 +1,171 @@
+{
+ "code": "6.6.10",
+ "status": "draft",
+ "reviewNotes": [
+  "Matched by Claude on 2026-12-12 for review. Each of Prep's 4B misconceptions (v13 pairs, by index) is linked to the Premo moment and pattern that describe the same student thinking, and Prep's 4A strategies to the patterns that describe them.",
+  "10.1 pair 1 (writing 4 + m, adding instead of multiplying) has no moment or pattern. m2 (a student writes nothing; IM's sketch-a-rectangle note) is related but not the same thinking, so it stays under More. Strategy 1 (putting in each length) has no pattern.",
+  "10.2 'more': m4 is the Three Reads breakdown (numbers called out on the first read); no Prep pair fits it. Strategy 1 (joining the rectangles) has no pattern of its own; pattern 3 matches strategy 0.",
+  "10.3 strategy 0 (width times the whole length) = pattern 7, row A written both ways; it covers strategy 1 too, and a pattern is listed once, so strategy 1 has none. Strategy 2 (combining first in C and D) has no pattern.",
+  "10.3 'more': m6 (run the Rectangle A think-aloud), m7 (its breakdown), m9 (the language moment) and m12 (a pair calls the equal values luck); pattern 11 (m6 + m8, coefficient last) and pattern 13, the language pattern."
+ ],
+ "activities": {
+  "10.1": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m1",
+     "pattern": 1,
+     "text": {
+      "pair": "Saying 11 can’t be the area because 11 i",
+      "moment": "On the last question a student writes: “",
+      "pattern": "“No. 11 isn’t a multiple of 4.”"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": null,
+     "pattern": null,
+     "text": {
+      "pair": "Writing \\(4 + m\\) for the area, adding t"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 0,
+     "text": {
+      "strategy": "Multiply width by length: \\(4m\\), or \\(m",
+      "pattern": "“\\(4m\\), or \\(m \\boldcdot 4\\). Same thin"
+     }
+    },
+    {
+     "strategy": 2,
+     "pattern": 2,
+     "text": {
+      "strategy": "Work backwards from 11: \\(11 \\div 4 = \\f",
+      "pattern": "“Yes. \\(m\\) would be \\(\\frac{11}{4}\\).”"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m2"
+    ],
+    "patterns": []
+   }
+  },
+  "10.2": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m3",
+     "pattern": 4,
+     "text": {
+      "pair": "Writing \\(5 \\boldcdot x + 8\\) for the la",
+      "moment": "For the large rectangle’s area, a group ",
+      "pattern": "\\(5 \\boldcdot x + 8\\) for the large rect"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m5",
+     "pattern": 5,
+     "text": {
+      "pair": "Thinking \\(5x + 40\\) and \\(5(x + 8)\\) ca",
+      "moment": "A student says: “\\(5x + 40\\) and \\(5(x +",
+      "pattern": "“They can’t be the same. One has a 40, o"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 3,
+     "text": {
+      "strategy": "Find each area, then add: \\(5x + 5 \\bold",
+      "pattern": "\\(5x + 40\\) for the two rectangles."
+     }
+    },
+    {
+     "strategy": 2,
+     "pattern": 6,
+     "text": {
+      "strategy": "Notice the 5 appears twice in one expres",
+      "pattern": "“The 5 is in one of them twice, and in t"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m4"
+    ],
+    "patterns": []
+   }
+  },
+  "10.3": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m8",
+     "pattern": 8,
+     "text": {
+      "pair": "Writing \\(15x + 8\\) for Rectangle F: the",
+      "moment": "Row F reads \\(5(3x + 8)\\) and \\(15x + 8\\",
+      "pattern": "\\(15x + 8\\) for Rectangle F."
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m10",
+     "pattern": 9,
+     "text": {
+      "pair": "Writing \\(2 + x\\) for Rectangle B: \\(\\fr",
+      "moment": "Row B reads \\(\\frac{1}{3}(6 + x)\\) and \\",
+      "pattern": "\\(2 + x\\) for Rectangle B."
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m11",
+     "pattern": 10,
+     "text": {
+      "pair": "Writing \\(3 + a + 5\\) for Rectangle A: a",
+      "moment": "For Rectangle A’s area, a student writes",
+      "pattern": "\\(3 + a + 5\\) for Rectangle A."
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 7,
+     "text": {
+      "strategy": "Read the width and the whole length, the",
+      "pattern": "\\(3(a + 5)\\) and \\(3a + 15\\) in row A."
+     }
+    },
+    {
+     "strategy": 3,
+     "pattern": 12,
+     "text": {
+      "strategy": "Test a row with a number: with \\(x = 2\\)",
+      "pattern": "“Put 2 in for \\(x\\). Both give 70.”"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m6",
+     "m7",
+     "m9",
+     "m12"
+    ],
+    "patterns": [
+     11,
+     13
+    ]
+   }
+  }
+ }
+}

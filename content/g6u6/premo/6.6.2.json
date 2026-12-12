@@ -1,0 +1,428 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 2.3, not 2.2. IM gives three goals; the cool-down (2.4) tests goal 2 (justify whether values are “solutions”) and learning target 2, and 2.3 is where solutions are first found. 2.2 is “building towards” 6.EE.B.6 and sets up equations for stories; 2.1 is the warm-up.",
+  "Testable object: the solution check, the value put back in place of the variable with both sides worked out. IM’s 2.3 task says “Be prepared to explain why your solution is correct,” its English-learner support has partners answer “Why are your solutions correct?”, and the cool-down asks for the same check with 88.",
+  "IM’s own moments used: the unstated assumption that equations are true (2.1 synthesis, m1); “total” and “divided” key words (2.2 misconceptions, m2 and m3); “20x = 5 is impossible” (2.2 synthesis, m4); 16.7 from following the plus sign (2.3 misconception, m5); IM’s Collect and Display support (m7, m8); the Think Pair Share listening-in line (m6).",
+  "Premo’s moments, with no basis in IM’s text: m9 (“It works.”, the language moment and its by-level moves), m10 (reading \\(8c\\) as 8 plus \\(c\\), so \\(c = 0\\)), m11 (the teacher’s urge to confirm 0.1). Premo’s patterns: the \\(x \\boldcdot y = z\\) zero stretch, 1400 for \\(1000 - a = 400\\), \\(c = 0\\), the dividing-fractions stretch, the “600, because… that’s true” build, and “It works.”",
+  "1400 and 16.7 are both on IM’s list of values, so the follow-the-symbol error has a matching wrong answer for both the subtraction and the addition equation. Checked: \\(1000 - 1400\\) is not 400; \\(16.7 + 4.1 = 20.8\\), not 12.6.",
+  "Math checked by hand: 2.1 \\(3 + 4 = 7 \\ne 5\\), \\(1 + 2 = 3\\), \\(4 + 5 = 9 \\ne 10\\), \\(3 \\boldcdot 4 = 12\\), \\(3 \\boldcdot 5 = 15\\), \\(1 \\boldcdot 2 = 2 \\ne 3\\), \\(0 \\boldcdot 7 = 0\\); 2.2 \\(15 + 5 = 20\\), \\(5 \\boldcdot 4 = 20\\), \\(20 \\boldcdot \\frac{1}{4} = 5\\); 2.3 \\(1000 - 600 = 400\\), \\(8.5 + 4.1 = 12.6\\), \\(8 \\boldcdot 1 = 8\\), \\(\\frac{2}{3} \\boldcdot \\frac{5}{3} = \\frac{10}{9}\\), \\(\\frac{10}{9} \\div \\frac{2}{3} = \\frac{30}{18} = \\frac{5}{3}\\), \\(10 \\boldcdot 0.1 = 1\\), \\(0.5 \\boldcdot 20 = 10\\), \\(1 - 0.01 = 0.99\\), \\(\\frac{4}{7} + \\frac{3}{7} = 1\\); cool-down \\(\\frac{1}{8} \\boldcdot 88 = 11\\).",
+  "The crux language routine is IM’s own English-learner support for 2.3, Collect and Display (MLR 2), in the synthesis. IM also lists Think Pair Share for 2.3; its breakdown (m6) is kept as a moment but not rehearsed.",
+  "IM’s 2.3 misconception says “diagrams that describe those statement” (singular). Left as written; not repeated in Premo’s words.",
+  "Student responses, the extension response and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "2.3",
+ "cruxWhy": "2.3 is where students first find solutions: values of a variable that make an equation true. IM’s second goal and second learning target are about it, and the cool-down tests it. IM’s language support for 2.3, Collect and Display (MLR 2), sits in its closing class discussion.",
+ "object": {
+  "name": "the solution check",
+  "what": "For each equation in 2.3, the value put back in place of the variable, with both sides worked out to show the equation is true. Partners test it with “Why are your solutions correct?” The cool-down asks for it again."
+ },
+ "goal": "Students find the value of a variable that makes an equation true, and justify why that value is a solution.",
+ "rigorCheck": "Does every student still find solutions from the list, write the solution check for each, and say to a partner why each solution is correct?",
+ "watchFor": {
+  "2.1": "A student changes the 5 so \\(3 + 4 = 5\\) is “right,” instead of calling it false.",
+  "2.2": "“Total” read as add: \\(x = 20 + 5\\) for Elena.",
+  "2.3": "16.7 for \\(12.6 = b + 4.1\\): adding because of the plus sign."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "2.1",
+   "kind": "student-thinking",
+   "see": "Asked if \\(a + b = c\\) is true when \\(c\\) is 5, a student changes the 5 to a 7: “Now it’s right.”",
+   "means": "They read the equal sign as “the answer is.” IM notes that, until now, students assumed every equation was true.",
+   "say": "Keep \\(c\\) as 5. Do both sides have the same value?",
+   "dont": "Call it a mistake, or fix the equation for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "the assumption that equations were true was likely unstated.",
+   "rehearse": true,
+   "criteria": [
+    "Kept the values IM gave instead of changing them",
+    "Sent them to compare the value of each side",
+    "Didn’t fix the equation or call it a mistake"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "2.2",
+   "kind": "im-misconception",
+   "see": "For Elena’s story, a student circles \\(x = 20 + 5\\): “It says total, so I add.”",
+   "means": "They matched a key word to an operation. The 20 miles is already the total; the 5 and the \\(x\\) are its parts.",
+   "say": "Draw Elena’s week. Which number is the whole? Which are parts?",
+   "dont": "Tell them “total” doesn’t always mean add.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "For the first situation, students might see the word “total” and decide they need to add 5 and 20.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for a diagram of the story, not a rule about key words",
+    "Had them find the total and the parts",
+    "Didn’t point to the right equation"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "2.2",
+   "kind": "im-misconception",
+   "see": "For Jada’s story, a student says: “It says divided, but there’s no divide equation. None of these work.”",
+   "means": "They are looking for the word’s operation. IM suggests asking what operation is related to dividing.",
+   "say": "What operation is related to dividing? Can it show Jada’s story?",
+   "dont": "Point to \\(20x = 5\\) for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The third story poses some additional challenges: students see the word “divided” but there is no equation with division."
+  },
+  {
+   "id": "m4",
+   "activityId": "2.2",
+   "kind": "student-thinking",
+   "see": "In the discussion, a student says: “\\(20x = 5\\) is impossible. 20 times anything is bigger than 5.”",
+   "means": "They are thinking in whole numbers. Each of the 20 cats gets less than one cup, so \\(x\\) is a fraction.",
+   "say": "Could each cat get less than one cup?",
+   "dont": "Give the fraction and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "They might also incorrectly claim that \\(20x=5\\) is impossible if they are focused only on whole numbers."
+  },
+  {
+   "id": "m5",
+   "activityId": "2.3",
+   "kind": "im-misconception",
+   "see": "For \\(12.6 = b + 4.1\\), a student circles 16.7: “I added them.”",
+   "means": "They followed the plus sign. The equation says \\(b\\) and 4.1 make 12.6, so 12.6 is the total.",
+   "say": "Put 16.7 in for \\(b\\). Is the equation true?",
+   "dont": "Tell them to subtract.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Instead of solving, students might follow the operation symbol and combine the numbers in that way (for example, adding 12.6 and 4.1 to get 16.7 for the equation \\(12.6 = b + 4.1\\)).",
+   "rehearse": true,
+   "criteria": [
+    "Had them put their value in place of the variable",
+    "Let them find the equation false themselves",
+    "Didn’t tell them to subtract"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "2.3",
+   "kind": "student-thinking",
+   "see": "For \\(8c = 8\\), a student writes \\(c = 0\\): “8 and 0 is 8.”",
+   "means": "They read \\(8c\\) as 8 plus \\(c\\). “Next to” notation is new today: \\(8c\\) means 8 times \\(c\\).",
+   "say": "What does a number next to a letter mean?",
+   "dont": "Change their 0 to 1 for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m6",
+   "activityId": "2.3",
+   "kind": "routine-breakdown",
+   "routine": "Think Pair Share",
+   "see": "Partners are talking. You plan to take the first hands for the discussion, without having listened in.",
+   "means": "Listening in is how you choose who shares: a pair who put the value back in, or one who drew a tape diagram.",
+   "say": "Tell me why your 600 is correct.",
+   "dont": "Take volunteers for the discussion.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "the teacher has an opportunity to eavesdrop on the partner conversations so that they can purposefully select students to share with the class."
+  },
+  {
+   "id": "m9",
+   "activityId": "2.3",
+   "kind": "language",
+   "routine": "MLR2: Collect and Display",
+   "see": "Asked why 600 is correct for \\(1000 - a = 400\\), a student points to it: “It works.”",
+   "means": "They checked it, maybe in their head. The words for why aren’t there yet: put it in place of \\(a\\), and the equation is true.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me. Where does 600 go? Is it true?",
+     "move": "They write 600 in place of \\(a\\), work out the left side, and point to the 400. They can work it out first in any language they share with a partner.",
+     "nonverbal": "Write the equation with a box where \\(a\\) was. They write 600 in the box, then show equal or not equal with their hands."
+    },
+    "developing": {
+     "say": "Why does 600 work? Finish the frame.",
+     "move": "With “___ is a solution to ___ because if ___ is ___, then ___, which is true,” they tell a partner, then write it. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "Why is 600 a solution? Say it, then make it clearer.",
+     "move": "They explain in their own words, hear a classmate’s version, and make theirs more precise once, using “solution” and “true.” They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: why it is a solution",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "2.3",
+   "kind": "teacher-move",
+   "see": "A student holds up their paper: “Is 0.1 right for \\(10e = 1\\)?”",
+   "means": "The pull is to say yes. Checking is the skill today: a solution makes the equation true.",
+   "say": "How could you check it yourself?",
+   "dont": "Say “Yes, that’s right.”",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m7",
+   "activityId": "2.3",
+   "kind": "run-routine",
+   "routine": "MLR2: Collect and Display",
+   "see": "Quiet work is done. Partners are about to answer “Why are your solutions correct?” and you have a marker.",
+   "means": "Collect and Display (MLR 2) writes students’ own words where everyone can see them. IM says to collect words like variable, true, false and solution, and students’ diagrams.",
+   "say": "As you explain to your partner, I’m writing your words up.",
+   "runSheet": [
+    {
+     "step": "Partners take turns answering “Why are your solutions correct?”"
+    },
+    {
+     "step": "Listen in and write their words as they say them, beside the equation they explain. Add any tape diagram they draw."
+    },
+    {
+     "step": "Write the math word beside their words where it fits: variable, coefficient, solution, true, false."
+    },
+    {
+     "step": "In the discussion and the cool-down, point students back to the display to borrow its words."
+    }
+   ],
+   "dont": "Write your own tidy definitions instead of their words.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Prepare students for the discussion by asking them to first share their responses to “Why are your solutions correct?” with a partner.",
+   "rehearse": true,
+   "criteria": [
+    "Started writing while partners were talking",
+    "Recorded students’ own words and diagrams, not a tidied version",
+    "Pointed students back to the display later in the lesson"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "2.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "The display shows only answers: 600, 8.5, 1, \\(\\frac{5}{3}\\). No student words, no diagrams.",
+   "means": "Collect and Display has slipped. A list of answers can’t help anyone say why a value is a solution.",
+   "say": "Say that again? I want your words on the display.",
+   "dont": "Write the definition of “solution” yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Listen for, collect, and display vocabulary (e.g., coefficient, variable, true, false, solution) and include any diagrams that students use to represent each equation.",
+   "rehearse": true,
+   "criteria": [
+    "Got a student’s words up while they were still talking",
+    "Recorded why a value works, not only the answer",
+    "Didn’t write the definition yourself"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "2.1",
+   "type": "error",
+   "says": "“\\(3 + 4 = 5\\) isn’t an equation. It’s just wrong.”",
+   "why": "Until now, an equal sign meant “here comes the answer.”",
+   "shows": "They can add 3 and 4 and see the sides don’t match.",
+   "from": "im",
+   "evidence": "the equals sign may have been used previously to signal that a calculation should be done rather than communicate that two expressions were equal to each other."
+  },
+  {
+   "activityId": "2.1",
+   "type": "build",
+   "says": "“False, because \\(3 + 4\\) is 7, not 5.”",
+   "why": "They worked out one side and compared it with the other.",
+   "shows": "The move the whole lesson uses: find each side’s value and compare.",
+   "from": "im",
+   "evidence": "Evaluate both sides and check whether the values on each side of the equation are equal."
+  },
+  {
+   "activityId": "2.1",
+   "type": "stretch",
+   "says": "“\\(x\\) is 0, \\(y\\) is 7, \\(z\\) is 0. Zero times anything is zero.”",
+   "why": "They look for values that make the equation true every time.",
+   "shows": "They think about which values make an equation true, not just one example.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.2",
+   "type": "error",
+   "says": "\\(x = 20 + 5\\) for Elena: “total means add.”",
+   "why": "A key word picked the operation.",
+   "shows": "They read the story closely enough to find the word that matters.",
+   "from": "im",
+   "evidence": "students might see the word “total” and decide they need to add 5 and 20."
+  },
+  {
+   "activityId": "2.2",
+   "type": "error",
+   "says": "\\(5 \\boldcdot 20 = x\\) for Andre: “five times as many.”",
+   "why": "“Times” in the story became times in the equation.",
+   "shows": "They know “times as many” means multiplying. Which amount is five times the other is the step.",
+   "from": "im",
+   "evidence": "the words “five times as many” might prompt them to multiply 5 by 20."
+  },
+  {
+   "activityId": "2.2",
+   "type": "almost",
+   "says": "“\\(20x = 5\\) can’t be right. 20 times something is more than 5.”",
+   "why": "They are thinking only of whole numbers.",
+   "shows": "They see \\(20x\\) as 20 times a number, and they test whether it can work.",
+   "from": "im",
+   "evidence": "They might also incorrectly claim that \\(20x=5\\) is impossible if they are focused only on whole numbers."
+  },
+  {
+   "activityId": "2.2",
+   "type": "build",
+   "says": "A tape of 20 miles: one part 5, one part \\(x\\).",
+   "why": "The diagram shows the total and its parts.",
+   "shows": "They see the relationship, not the key word.",
+   "from": "im",
+   "evidence": "Use tape diagrams to represent quantities and think about where a situation describes a total and where it describes parts of the total."
+  },
+  {
+   "activityId": "2.3",
+   "type": "error",
+   "says": "16.7 for \\(12.6 = b + 4.1\\): “I added them.”",
+   "why": "They followed the plus sign instead of what the equation says.",
+   "shows": "They can add decimals. Checking the value in the equation is the step.",
+   "from": "im",
+   "evidence": "adding 12.6 and 4.1 to get 16.7 for the equation \\(12.6 = b + 4.1\\)"
+  },
+  {
+   "activityId": "2.3",
+   "type": "error",
+   "says": "1400 for \\(1000 - a = 400\\).",
+   "why": "The same move: they combined the two numbers, this time by adding.",
+   "shows": "They found a value on the list. Putting it back in would show the equation is false.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.3",
+   "type": "almost",
+   "says": "\\(c = 0\\) for \\(8c = 8\\): “8 and 0 is 8.”",
+   "why": "They read \\(8c\\) as 8 plus \\(c\\).",
+   "shows": "They checked their value against the equation. What a coefficient means is the gap.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.3",
+   "type": "build",
+   "says": "“600, because \\(1000 - 600\\) is 400. That’s true.”",
+   "why": "They put the value back in and checked the equation.",
+   "shows": "The solution check, in their own words.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.3",
+   "type": "build",
+   "says": "A tape of 12.6 with parts 4.1 and \\(b\\).",
+   "why": "The diagram shows 12.6 as the total.",
+   "shows": "They read the equation as a relationship, so they subtract to find \\(b\\).",
+   "from": "im",
+   "evidence": "The tape diagram then shows the parts 4.1 and an unknown quantity \\(b\\), and a total of 12.6."
+  },
+  {
+   "activityId": "2.3",
+   "type": "stretch",
+   "says": "“For \\(\\frac23 \\boldcdot d = \\frac{10}{9}\\), I divided \\(\\frac{10}{9}\\) by \\(\\frac23\\) and got \\(\\frac53\\).”",
+   "why": "They used division of fractions from an earlier unit to undo the multiplying.",
+   "shows": "They solve by structure, not by trying every value.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.3",
+   "type": "language",
+   "says": "“600 works.”",
+   "why": "The check happened, but the words for it aren’t there yet.",
+   "shows": "They found the solution and checked it. “Solution” and “true” are the words to add.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "In 2.3, students get eight equations, each with its own letter, and a list of 18 values. They find the value that makes each equation true, and are told to be ready to explain why it’s correct.",
+  "question": "When partners ask “Why are your solutions correct?”, what will most say?",
+  "countQuestion": "How many students will explain by putting their value back into the equation?",
+  "countUnit": "students will put the value back in.",
+  "tell": "If few do, students found answers by working the numbers, not by checking that the equation is true. That is the 16.7 student: the third moment you’ll rehearse.",
+  "activityIds": [
+   "2.2",
+   "2.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR2: Collect and Display",
+  "phase": "synthesis",
+  "produceToday": [
+   "solution",
+   "variable",
+   "value",
+   "true",
+   "false"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "When partners share why their solutions are correct, they point to the value and the equation and say true or false. You write their words on the display. They can work it out first in any language they share with a partner.",
+    "frame": "If ___ is ___, then ___, which is true.",
+    "does": "They can put a number in place of a letter and work out one side.",
+    "reaching": "Saying the equation is true, and that this makes the value a solution.",
+    "stretch": "___ is a solution to ___ because if ___ is ___, the equation is true."
+   },
+   "developing": {
+    "entry": "They tell a partner why one solution is correct, using a word from the display. You add any new words they use. They can work it out first in any language they share with a partner.",
+    "frame": "___ is a solution to ___ because if ___ is ___, then ___, which is true.",
+    "does": "They can say which value from the list works, with one number as the reason.",
+    "reaching": "Saying the whole check: the value in place of the variable, then “which is true.”",
+    "stretch": "___ is a solution, but ___ is not, because when I put it in place of the variable, ___."
+   },
+   "expanding": {
+    "entry": "In the closing discussion they explain why a value is a solution, then say how a classmate’s reason on the display differs from theirs. They can work it out first in any language they share with a partner.",
+    "frame": "I know ___ is a solution because when the variable is ___, both sides have the same value, ___.",
+    "does": "They can explain how they found a solution, such as by subtracting.",
+    "reaching": "Saying why a value is a solution, not only how they found it, using “true.”",
+    "stretch": "In general, a value is a solution only if ___, which means ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "2.1",
+   "note": "Keep it short: one true and one false set of values for each equation, then name the variable."
+  },
+  {
+   "activityId": "2.2",
+   "note": "Don’t cut it: it brings in “next to” notation and the coefficient, which 2.3 uses. If time is tight, discuss Jada’s story only."
+  },
+  {
+   "activityId": "2.3",
+   "note": "IM gives 10 minutes for quiet work and partner talk, then the discussion. If time is tight, do six equations, but keep the partner question and the display."
+  }
+ ],
+ "neverCut": [
+  "Calling \\(3 + 4 = 5\\) false, not wrong, in 2.1",
+  "The solution check for each equation in 2.3",
+  "Partners asking “Why are your solutions correct?”",
+  "The display of students’ own words in 2.3"
+ ],
+ "inClass": {
+  "launch": "“A value that can be used in place of the variable that makes the equation true is called a solution to the equation.”",
+  "launchFrom": "im",
+  "momentIds": [
+   "m5",
+   "m9",
+   "m7"
+  ]
+ },
+ "beforeClass": [
+  "For Collect and Display in 2.3: write the eight equations down one side of the board, with room beside each.",
+  "For the class discussion: know the answers: 600, 8.5, 1, \\(\\frac{5}{3}\\), 0.1, 20, 0.01, \\(\\frac{4}{7}\\).",
+  "For 2.2: know the matches: \\(x + 5 = 20\\), \\(5x = 20\\), \\(20x = 5\\)."
+ ]
+}

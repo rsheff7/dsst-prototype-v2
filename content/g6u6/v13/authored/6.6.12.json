@@ -1,0 +1,95 @@
+{
+  "code": "6.6.12",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two: “The exponent ___ tells me there are ___ factors of ___, so the value is ___.” and “Each time I multiply by ___ again, the exponent goes up by one, so ___ is ___ times ___.”",
+    "Math checked by hand: cool-down 243 × 3 = 729. 12.1: 1, 3, 9, 27, 81, each layer 3 times the one before; \\(3^4 = 81\\). 12.2: \\(2^3 = 8\\); \\(2^5 = 32\\), \\(2^6 = 64\\); \\(2^{15} = 32,768\\), \\(2^{16} = 65,536\\); 65,536 × 16 = 1,048,576 = \\(2^{20}\\); 20 < 28; \\(2^8 = 2 \\boldcdot 2^7\\). 12.3: \\(2^3 \\boldcdot 2 = 16\\), \\(4^2 = 16\\), \\(\\frac{2^5}{2} = 16\\), \\(8^2 = 64\\); \\(9^2 = 81\\), \\(3^4 = 81\\), \\(3 \\boldcdot 3^3 = 81\\).",
+    "12.1 has no strong sentence: a notice-and-wonder list doesn’t fit the frame, so the card shows IM’s response (fallback), as Unit 3’s content review asked for warm-ups."
+  ],
+  "clo": {
+    "content": "Students will write repeated multiplication with exponents, such as \\(2^5\\) for five factors of 2, and evaluate it.",
+    "language": "Students will describe, out loud and in writing, how a quantity grows by repeated multiplication, using “exponent,” “factor,” “to the power” and “repeated multiplication.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "The exponent 6 tells me there are 6 factors of 3, so the value is 729. Each time I multiply by 3 again, the exponent goes up by one, so \\(3^6\\) is 243 times 3.",
+    "mathChecked": true
+  },
+  "activities": {
+    "12.1": {
+      "stamp": "Each dot branches to three more, so each layer has 3 times as many dots as the one before: 1, 3, 9, 27, 81.",
+      "monitor": {
+        "directionsCfs": "Find one thing you notice and one thing you wonder. Don’t count every dot: look for a pattern you can use.",
+        "grouping": "Pairs: 1 minute of quiet think time, then partners share what they noticed and wondered (IM).",
+        "strategies": "Who says each dot branches to three more (IM’s focus). Who multiplies the layer before by 3. Who counts the outer dots one by one. Record every noticing, but don’t dwell on shapes (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "What did you notice? Does the class agree or disagree?",
+          "How many dots does each dot branch to?",
+          "How could you use one layer to find the next?"
+        ],
+        "stamps": [
+          "Each dot branches to three more, so we multiply by 3 to get the next layer."
+        ]
+      },
+      "responses": [
+        "Ask: “Can you use the layer before to find this one?” If they stall: “How many dots does each yellow dot branch to?” Let the student multiply instead of count.",
+        "Ask: “How many dots does each dot branch to?” Let the student check whether a layer adds 3 or has 3 times as many."
+      ]
+    },
+    "12.2": {
+      "stamp": "An exponent counts the factors: day 5 has \\(2^5\\) coins, five 2s multiplied, 32. Each day is one more factor of 2.",
+      "strongSentence": "The exponent 16 tells me there are 16 factors of 2, so the value is 65,536. Each time I multiply by 2 again, the exponent goes up by one, so \\(2^{20}\\) is 65,536 times 16, over a million. Day 20 comes before day 28, so yes.",
+      "mathChecked": true,
+      "monitor": {
+        "directionsCfs": "In your explanation for question 4, name the day, the exponent and the value: “The exponent ___ tells me there are ___ factors of ___, so the value is ___.”",
+        "grouping": "Alone, then the class: 5 minutes of quiet work on questions 1–2, a class pause, then 5 minutes on questions 3–4 (IM).",
+        "strategies": "At the pause, listen for what \\(2^5\\) means. Note who makes a day-by-day table, who uses the exponent key, and who names the day the coins pass a million (IM’s question 4)."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you know what \\(2^5\\) represents? How did you evaluate it?",
+          "How many times greater is \\(2^8\\) than \\(2^7\\)? Could you answer without evaluating both?",
+          "Why does writing expressions with exponents make them easier to work with?",
+          "Will the coins pass a million dollars within 28 days? How do you know?"
+        ],
+        "stamps": [
+          "\\(2^n\\) means \\(n\\) factors of 2 multiplied together. Day \\(n\\) has \\(2^n\\) coins.",
+          "One more factor of 2 doubles the value: \\(2^8\\) is 2 times \\(2^7\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “Make a table. How many coins on days 1 to 5?” If they stall: “On day 3 there were 8 coins. Is that 2 times 3?” Let the student see what the 5 counts.",
+        "Ask: “Read it again. How many coins on the first day?” If they stall: “Question 1 says day 3 has three 2s. How many does your day 3 have?” Let the student fix the table.",
+        "Ask: “What did day 5 have in your table? Is that 5 times 2?” Let the student see that the coins double, not the days."
+      ]
+    },
+    "12.3": {
+      "stamp": "One number can be written many ways with exponents: 81 is \\(9^2\\), \\(3^4\\) or \\(3 \\boldcdot 3^3\\). Writing out the factors checks each one.",
+      "strongSentence": "The exponent 2 tells me there are 2 factors of 8, so the value is 64, not 16. For 81, the exponent 4 tells me there are 4 factors of 3, so the value is 81.",
+      "mathChecked": true,
+      "monitor": {
+        "directionsCfs": "Write each expression without exponents to check it. Then write three expressions with exponents that equal 81.",
+        "grouping": "Alone: 5 minutes of quiet work time, then the whole class (IM).",
+        "strategies": "Who rewrites each expression as factors. Who reads \\(2^3 \\boldcdot 2\\) as \\(4^3\\) or \\(9^2\\) as 18 (IM). For 81, who goes beyond the obvious and uses another operation, like \\(\\frac{3^5}{3}\\) (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which expression is not equal to 16? How do you know?",
+          "Share an expression for 81. Does everyone agree it equals 81?",
+          "Can you write one for 81 that uses an exponent and another operation?",
+          "Can you write one that looks like it equals 81 but doesn’t?"
+        ],
+        "stamps": [
+          "We can write a number many ways using exponents, as with other operations.",
+          "Writing out the factors shows the value: \\(8^2\\) is \\(8 \\boldcdot 8\\), not \\(8 \\boldcdot 2\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “Write \\(9^2\\) without the exponent. What do you get?” If they stall: “You wrote \\(3^4\\) out as factors. How would you write \\(9^2\\) out?” Let the student find 81.",
+        "Ask: “Write \\(2^3 \\boldcdot 2\\) without the exponent. How many 2s?” If they stall: “What does \\(2^3\\) mean, written out?” Let the student count four factors of 2."
+      ]
+    }
+  }
+}

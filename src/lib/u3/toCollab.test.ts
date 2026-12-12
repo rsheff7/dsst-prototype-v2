@@ -1,7 +1,7 @@
 // What Collab shows of IM's math and text: plainMath, proseLines, supportBody, groupingShort.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { groupingShort, plainMath, proseLines, supportBody } from './toCollab.ts';
+import { groupingShort, plainMath, proseLines, superscripts, supportBody } from './toCollab.ts';
 
 test('plainMath: mixed numbers, inside or just outside the math', () => {
   assert.equal(plainMath('for \\(\\frac12\\), 1, and 1\\(\\frac12\\).'), 'for 1/2, 1, and 1 1/2.');
@@ -21,6 +21,10 @@ test('plainMath: dollars, percent, operators, display style', () => {
 test('plainMath: a compound part of a fraction keeps its grouping', () => {
   assert.equal(plainMath('\\(\\frac{s \\boldcdot a}{s \\boldcdot b}\\)'), '(s · a)/(s · b)');
   assert.equal(plainMath('\\((0.3) \\boldsymbol \\boldcdot (0.0001)\\)'), '(0.3) · (0.0001)');
+  assert.equal(plainMath('\\(\\dfrac{x \\cdot x}{x}\\)'), '(x · x)/x');
+  assert.equal(plainMath('Interpreting $\\frac{a}{b}$'), 'Interpreting a/b');
+  assert.equal(plainMath('the form $x+p=q$ or $px=q$'), 'the form x+p=q or px=q');
+  assert.equal(plainMath('costs $5 and $6'), 'costs $5 and $6');
   assert.equal(plainMath('\\(\\frac{2c}{2b}\\)'), '2c/2b');
 });
 
@@ -49,4 +53,15 @@ test('groupingShort names each grouping in order', () => {
   assert.equal(groupingShort('Think Pair Share: quiet think time, then explain to a partner, then whole class.'), 'Pairs, then whole class');
   assert.equal(groupingShort('Groups of 3–4: 1 minute of quiet think time'), 'Groups');
   assert.equal(groupingShort('Not set: IM’s launch names no grouping'), '');
+});
+
+test('plainMath: fill-in boxes and script l', () => {
+  assert.equal(plainMath('\\(\\boxed{\\phantom{3}}^2+\\boxed{\\phantom{3}}^2=\\boxed{\\phantom{3}}^2\\)'), '□²+□²=□²');
+  assert.equal(plainMath('\\(w=\\frac{36}{\\ell}\\)'), 'w=36/ℓ');
+});
+
+test('superscripts: exponents as characters, a caret where none exists', () => {
+  assert.equal(superscripts('3^2+2^{20}=x^n'), '3²+2²⁰=xⁿ');
+  assert.equal(plainMath('\\(\\frac{3^5}{2}\\)'), '3⁵/2');
+  assert.equal(superscripts('2^{p/q}'), '2^(p/q)');
 });

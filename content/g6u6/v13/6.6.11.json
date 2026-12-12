@@ -1,0 +1,260 @@
+{
+  "code": "6.6.11",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Draw a diagram to justify that two expressions that are related by the distributive property are equivalent.",
+    "Explain (orally) how to use the distributive property to identify or generate equivalent algebraic expressions.",
+    "Use the distributive property to write equivalent algebraic expressions, including where the common factor is a variable."
+  ],
+  "clo": {
+    "content": "Students will use the distributive property to write sums and differences as products, and products as sums, including where the common factor is a variable.",
+    "language": "Students will explain out loud how they chose the factor in front of the parentheses and what stays inside, using “factor,” “product,” “sum,” “difference” and “equivalent.”"
+  },
+  "frames": [
+    "___ is a factor of both ___ and ___, so ___ is equivalent to ___.",
+    "To check, I multiply ___ by each term inside: ___ and ___."
+  ],
+  "lessonSynthesis": [
+    "You might want to have students work on a creative visual display for the classroom that shows their understanding of the distributive property in both directions."
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. Answers vary. Sample response: \\(4(3 + x)\\)",
+        "2. Answers vary. Sample response:",
+        "[diagram: a rectangle split by a vertical line into two smaller rectangles. The left side is labeled 4. The top side lengths are labeled 3 (the smaller, left part) and \\(x\\) (the larger, right part).]"
+      ],
+      "strongSentence": "4 is a factor of both 12 and \\(4x\\), so \\(12 + 4x\\) is equivalent to \\(4(3 + x)\\). My diagram is a rectangle with 4 on one side and 3 and \\(x\\) on the other; its two parts have areas 12 and \\(4x\\).",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 44,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "11.1": {
+      "stamp": "The shaded area can be written two ways: the whole minus the white part, \\(6w - 24\\), or side times side, \\(6(w - 4)\\). Both name the same area, so they are equivalent.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Sample responses:",
+          "\\(6w - 24\\): The area, in cm², of the entire rectangle is \\(6w\\). The area of the unshaded rectangle is \\(6 \\boldcdot 4\\) or 24 cm². Subtracting the two, \\(6w - 24\\), gives the area of the shaded rectangle.",
+          "\\(6(w - 4)\\): The length of the shaded rectangle is \\(w - 4\\). Its width is 6 cm, so its area, in cm², is \\(6(w - 4)\\)."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "___ is a factor of both ___ and ___, so ___ is equivalent to ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Whole minus part: the whole rectangle is \\(6w\\), the white part is \\(6 \\boldcdot 4\\) or 24, so the shaded part is \\(6w - 24\\) (IM).",
+        "Side times side: the shaded part is 6 by \\(w - 4\\), so its area is \\(6(w - 4)\\) (IM).",
+        "Try a number for \\(w\\), like 10: both expressions give 36."
+      ],
+      "pairs": [
+        {
+          "error": "Not seeing the shaded part’s long side as \\(w - 4\\) (IM: more trouble with \\(6(w - 4)\\)).",
+          "bpq": "How long is the shaded part? Show me on the picture."
+        },
+        {
+          "error": "Reading the shaded part as \\(w\\) long, so its area is \\(6w\\).",
+          "bpq": "What is the area of the whole rectangle? Of the white part?"
+        }
+      ],
+      "reads": {
+        "r1": "A rectangle is split into two smaller rectangles, and one part is shaded. We explain two expressions for the shaded area.",
+        "r2": "The rectangle is 6 cm by \\(w\\) cm, and the white part is 4 cm wide. The expressions are \\(6w - 24\\) and \\(6(w - 4)\\).",
+        "r3": "Find the whole area and take away the white part. Or find the shaded part’s two sides and multiply."
+      },
+      "monitor": {
+        "directionsCfs": "For each expression, say what each part of it means on the picture.",
+        "grouping": "Alone: 2 minutes of quiet work time, then a whole-class discussion (IM).",
+        "strategies": "Who explains \\(6w - 24\\) as the whole minus \\(6 \\boldcdot 4\\). Who finds the shaded side, \\(w - 4\\), for \\(6(w - 4)\\). Share \\(6w - 24\\) first, then \\(6(w - 4)\\) (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Why does \\(6w - 24\\) give the shaded area?",
+          "How long is the shaded part? Where is \\(w - 4\\) on the picture?",
+          "Try \\(w\\) is 10. Do both expressions give the same area?"
+        ],
+        "stamps": [
+          "The whole rectangle is \\(6w\\) and the white part is 24, so the shaded part is \\(6w - 24\\).",
+          "The shaded part is 6 by \\(w - 4\\), so its area is also \\(6(w - 4)\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “How long is the shaded part? Show me on the picture.” If they stall: “What is the whole width, and how much of it is white?” Let the student say the side is \\(w - 4\\).",
+        "Ask: “What is the area of the whole rectangle? Of the white part?” Then: “So is the shaded part as wide as the whole rectangle?” Let the student find the shaded side, \\(w - 4\\)."
+      ]
+    },
+    "11.2": {
+      "stamp": "The number in front multiplies every term inside the parentheses. So \\(\\frac{2}{3}(15a - 18)\\) is equivalent to \\(10a - 12\\), and \\(12a + 3b\\) is equivalent to \\(3(4a + b)\\).",
+      "exemplar": {
+        "imResponse": [
+          "1. \\(a(1 + 2 + 3)\\) and \\(a + 2a + 3a\\)",
+          "2. \\(2(12 - 4)\\) and \\(12 \\boldcdot 2 - 4 \\boldcdot 2\\)",
+          "3. \\(12a + 3b\\) and \\(3(4a + b)\\)",
+          "4. \\(\\frac{2}{3}(15a - 18)\\) and \\(10a - 12\\)",
+          "5. \\(6a + 10b\\) and \\(2(3a + 5b)\\)",
+          "6. \\(0.4(5 - 2.5a)\\) and \\(2 - a\\)",
+          "7. \\(2a + 3a\\) and \\((2 + 3)a\\)"
+        ],
+        "strongSentence": "3 is a factor of both \\(12a\\) and \\(3b\\), so \\(12a + 3b\\) is equivalent to \\(3(4a + b)\\). To check, I multiply 3 by each term inside: \\(4a\\) and \\(b\\).",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 31,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Distribute each product in column 1, then look for the result in column 2.",
+        "Draw a rectangle diagram for a product, as IM’s support suggests.",
+        "Work backwards from column 2: find a factor of every term, like 3 in \\(12a + 3b\\).",
+        "Match the easy ones first, then use what’s left."
+      ],
+      "pairs": [
+        {
+          "error": "Multiplying only the first term: \\(\\frac{2}{3}(15a - 18)\\) as \\(10a - 18\\).",
+          "bpq": "Draw the rectangle. What is \\(\\frac{2}{3}\\) times each part?"
+        },
+        {
+          "error": "Matching on looks: \\(2a + 3a\\) with \\(a + 2a + 3a\\).",
+          "bpq": "Try \\(a\\) is 1. Do both expressions give the same number?"
+        },
+        {
+          "error": "Losing the minus sign: \\(0.4(5 - 2.5a)\\) as \\(2 + a\\).",
+          "bpq": "Is it plus or minus inside the parentheses?"
+        }
+      ],
+      "reads": {
+        "r1": "Two columns of expressions. We match each expression in column 1 to an equivalent one in column 2.",
+        "r2": "Seven expressions in each column. Some are products, like \\(2(12-4)\\); some are sums or differences, like \\(6a+10b\\).",
+        "r3": "Distribute a product and look for the result. Or draw a diagram, as the task says. Or try a number for \\(a\\)."
+      },
+      "monitor": {
+        "directionsCfs": "When a match is hard, say how you checked it: “To check, I multiply ___ by each term inside: ___ and ___.”",
+        "grouping": "Alone: 10 minutes of quiet work time, then a whole-class discussion (IM).",
+        "strategies": "Who distributes each product in column 1 and looks for it in column 2. Who draws a rectangle (IM’s support). Who works backwards from column 2. Note which matches were hard, to share (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Were any of the matches difficult to find? How did you work through it?",
+          "What is the same and what is different between the expressions in each column?",
+          "Which column has products? Which has sums or differences?"
+        ],
+        "stamps": [
+          "The number in front multiplies every term inside the parentheses.",
+          "A product and the sum it distributes to are equivalent expressions."
+        ]
+      },
+      "responses": [
+        "Say: “Draw the rectangle. What is \\(\\frac{2}{3}\\) times each part?” If they stall: “What does the \\(\\frac{2}{3}\\) in front multiply?” Let the student find \\(10a - 12\\).",
+        "Ask: “Try \\(a\\) is 1. Do both expressions give the same number?” Then: “How many \\(a\\)s are in each?” Let the student find \\((2 + 3)a\\) as the match.",
+        "Ask: “Is it plus or minus inside the parentheses?” Then: “So is it \\(2 + a\\) or \\(2 - a\\)?” Let the student fix the sign."
+      ]
+    },
+    "11.3": {
+      "stamp": "The distributive property works both ways. To write a sum or difference as a product, put a factor of every term in front, and write what is left inside.",
+      "exemplar": {
+        "imResponse": [
+          "| product | sum or difference",
+          "| \\(3(3 + x)\\) | \\(9 + 3x\\)",
+          "| \\(4(x - 5)\\) | \\(4x - 20\\)",
+          "| \\((9 - 5)x\\) | \\(9x - 5x\\)",
+          "| \\((4 + 7)x\\) | \\(4x + 7x\\)",
+          "| \\(3(2x + 1)\\) | \\(6x + 3\\)",
+          "| \\(5(2x - 1)\\) | \\(10x - 5\\)",
+          "| \\(x(1 + 2 + 3)\\) | \\(x + 2x + 3x\\)",
+          "| \\(\\frac{1}{2}(x - 6)\\) | \\(\\frac{1}{2}x - 3\\)",
+          "| \\(y(3x + 4z)\\) | \\(3xy + 4zy\\)",
+          "| \\(z(2xy - 3y + 4x)\\) | \\(2xyz - 3yz + 4xz\\)",
+          "Note that in cases where factoring happens, expressions equivalent to these are also acceptable. For example, for \\(4x - 20\\), equivalent expressions are \\(2(2x - 10)\\) and \\(20(\\frac{1}{5}x - 1)\\) in addition to \\(4(x - 5)\\)."
+        ],
+        "strongSentence": "5 is a factor of both \\(10x\\) and 5, so \\(10x - 5\\) is equivalent to \\(5(2x - 1)\\). To check, I multiply 5 by each term inside: \\(2x\\) and 1.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 31,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Product to sum: multiply the front by each term inside, so \\(3(3 + x)\\) is \\(9 + 3x\\).",
+        "Sum to product: find a factor of every term, put it in front, and write what is left inside: \\(4x - 20\\) is \\(4(x - 5)\\) (IM).",
+        "Draw a rectangle diagram, as the task suggests.",
+        "Check a product by multiplying it back.",
+        "Take out a different factor: \\(2(2x - 10)\\) also works for \\(4x - 20\\) (IM).",
+        "Take out a letter that is in every term: \\(z(2xy - 3y + 4x)\\)."
+      ],
+      "pairs": [
+        {
+          "error": "Taking the factor out of the first term only: \\(4(x - 20)\\) for \\(4x - 20\\).",
+          "bpq": "Multiply it back. Do you get \\(4x - 20\\)?"
+        },
+        {
+          "error": "Multiplying the first term only: \\(9 + x\\) for \\(3(3 + x)\\).",
+          "bpq": "Draw the rectangle. What is the area of each part?"
+        },
+        {
+          "error": "Leaving nothing inside when the factor is a whole term: \\(5(2x)\\) for \\(10x - 5\\).",
+          "bpq": "Multiply it back. Where did the 5 go?"
+        },
+        {
+          "error": "Taking out a letter that isn’t in every term: \\(yz(2x - 3 + 4x)\\).",
+          "bpq": "Is \\(y\\) in every term? Check \\(4xz\\)."
+        },
+        {
+          "error": "Language: “I just took the 5 out,” with no reason.",
+          "bpq": "Why can the 5 come out of both terms?"
+        }
+      ],
+      "reads": {
+        "r1": "Fill in each row with an equivalent expression, using the distributive property.",
+        "r2": "A product is something times something, like \\(3(3 + x)\\). A sum or difference adds or subtracts terms, like \\(4x - 20\\).",
+        "r3": "Draw a diagram, as the task says. Look at what the terms have in common. Multiply back to check."
+      },
+      "monitor": {
+        "directionsCfs": "Name the factor in front, and say why it fits every term: “___ is a factor of both ___ and ___, so ___ is equivalent to ___.”",
+        "grouping": "Alone: 10 minutes of quiet work time, then a whole-class discussion (IM). One partner turn before the discussion: explain one backwards row.",
+        "strategies": "Watch the backwards rows. Who writes \\(4(x - 20)\\). Who checks by multiplying back. Who draws a rectangle. Who takes \\(z\\) out of the last row, to share last."
+      },
+      "synthesis": {
+        "prompts": [
+          "What number is a factor of both \\(4x\\) and 20? (Think aloud, as IM does.)",
+          "How did you know what to put in front of the parentheses, and what stayed inside?",
+          "Multiply your product back. Which row does it match?",
+          "Which letter is a factor of every term in \\(2xyz - 3yz + 4xz\\)?"
+        ],
+        "stamps": [
+          "To write a sum or difference as a product, find a factor of every term. It goes in front; what is left stays inside.",
+          "The factor can be a letter: \\(z\\) is in every term of \\(2xyz - 3yz + 4xz\\), so it is \\(z(2xy - 3y + 4x)\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “Multiply it back. Do you get \\(4x - 20\\)?” If they stall: “What does the 4 in front multiply?” Let the student find what stays inside.",
+        "Say: “Draw the rectangle. What is the area of each part?” Then: “What is 3 times \\(x\\)?” Let the student fix the second term.",
+        "Ask: “Multiply it back. Where did the 5 go?” Then: “What times 5 makes 5?” Let the student write the 1 inside.",
+        "Ask: “Is \\(y\\) in every term? Check \\(4xz\\).” Then: “Which letter is in all three?” Let the student choose \\(z\\) and write what stays inside.",
+        "Ask: “Why can the 5 come out of both terms?” If they stall, point to the supports for their level. Have the student say: “5 is a factor of both \\(10x\\) and 5.”"
+      ]
+    }
+  }
+}

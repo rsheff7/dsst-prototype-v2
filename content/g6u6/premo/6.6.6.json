@@ -1,0 +1,407 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 6.2, not 6.3. IM’s 6.2 narrative says “This lesson shifts the focus to writing the expressions that describe situations with an unknown quantity”: 6.2 is where students first replace a number in a repeated calculation with a letter. 6.3 practises the same move with less scaffolding, then adds an equation for every problem. Goal 2 and learning target 2 are about writing the expression; the cool-down (pick \\(8 - x\\) and explain, then give \\(x - 8\\) a story) tests goal 2, so the language work is built on goal 2.",
+  "Testable object: the letter box, the expression each student writes in the last box of each table (\\(0.5c\\) and \\(59 + d\\)). Part b of each problem tests it: IM’s synthesis asks how \\(0.5c = 127.50\\) and \\(59 + d = 64\\frac34\\) use the expressions in the tables.",
+  "Crux routine: IM’s English-learner support for 6.2 is Collect and Display (MLR 2). The extractor places it at launch (it sits under IM’s Launch); its text says “during small-group discussion,” but IM’s launch is 10 minutes of quiet work, then a class discussion. The run sheet collects words while circulating and in the discussion. A reviewer should confirm.",
+  "Rehearsed: one upstream moment (m1, the warm-up’s \\(x^2\\), since IM says the warm-up feeds evaluating expressions later in the lesson) and five at the crux (m2 the blank letter box, m3 run Collect and Display, m4 Collect and Display slipping, m6 language, m5 share order). The standard asks for two upstream; this lesson has only the warm-up before the crux.",
+  "IM’s moments used: 6.3’s two misconceptions (m7, m8), 6.2’s share order (trial and error, then an equation; m5), 6.2’s access support on what stays the same (m2’s evidence), IM’s Collect and Display support (m3) and the routine’s definition (m4). Premo’s: \\(x^2\\) read as 12 (m1), 127.50 × 0.5 (m9), the language moment and its by-level moves.",
+  "Math checked: 6 + 4 = 10, 7 − 6 = 1, 6 · 6 = 36, \\(\\frac{1}{3}\\) of 6 = 2, 6 × 2 = 12 (m1’s slip); 0.5 × 12 = 6, 0.5 × 183 = 91.50, 127.50 ÷ 0.5 = 255, 0.5 × 250 = 125, 127.50 × 0.5 = 63.75 (m9’s slip) and 0.5 × 63.75 = 31.875; 59 + 4 = 63, \\(59 + 6\\frac{1}{2} = 65\\frac{1}{2}\\), \\(64\\frac{3}{4} - 59 = 5\\frac{3}{4}\\); 3 × 27 = 81 (m7’s slip), 27 ÷ 3 = 9; 12 − 5 = 7; \\(\\frac{2}{5}\\) × 20 = 8, \\(6 \\div \\frac{2}{5} = 15\\); 500 ÷ 31.25 = 16; extension \\(\\frac{1}{2} \\cdot 4 \\cdot \\frac{2}{3} = \\frac{4}{3}\\), 42 → 28, 112, 56.",
+  "IM text that looks wrong (kept as IM wrote it, not repeated here): 6.2’s response says “twice the the number of dollars” (a doubled “the”); 6.2’s response table heads its middle row “how much taller they are than Elena (inches),” the task “how much taller than Elena (inches)”; the warm-up’s title is extracted as “Algebra Talk: When $x$ is 6” (IM’s web title carries TeX dollar signs).",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "6.2",
+ "cruxWhy": "6.2 is where the lesson’s new idea is first used. Do the same calculation with a letter in place of a number, and you get an expression. IM’s narrative says this lesson shifts the focus to writing expressions, and goal 2 and the second learning target are about it. IM’s language support for 6.2 is Collect and Display (MLR 2).",
+ "object": {
+  "name": "the letter box",
+  "what": "The expression each student writes in the last box of each table: the money for \\(c\\) cups, and Noah’s height. Part b of each problem tests it: use the expression to find the cups and how much taller Noah is."
+ },
+ "goal": "Students write an expression with a letter for a number they don’t know, like \\(0.5c\\) dollars for \\(c\\) cups. They use it to write an equation for a known amount and solve it.",
+ "rigorCheck": "Does every student still fill both letter boxes, and hear how \\(0.5c = 127.50\\) uses the expression from their table?",
+ "watchFor": {
+  "6.1": "\\(x^2\\) read as 6 × 2, so 12.",
+  "6.2": "The \\(c\\) box left blank: “We don’t know \\(c\\).”",
+  "6.3": "Diego’s 27 books treated as Han’s: 3 × 27."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "6.1",
+   "kind": "student-thinking",
+   "see": "For \\(x^2\\) a student signals with 12.",
+   "means": "They put 6 in for \\(x\\), which is the move. They read the small 2 as times 2; \\(x^2\\) means \\(x \\boldcdot x\\).",
+   "say": "What does the small 2 tell you to do with 6?",
+   "dont": "Tell them it’s 36.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Give students a minute to see if they recall that \\(x^2\\) means \\(x \\boldcdot x\\)",
+   "rehearse": true,
+   "criteria": [
+    "Kept the student’s substitution of 6 for \\(x\\)",
+    "Asked what the exponent means instead of correcting it",
+    "Didn’t give the answer"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "6.2",
+   "kind": "student-thinking",
+   "see": "A student writes $6 and $91.50, then leaves the \\(c\\) box blank: “We don’t know \\(c\\).”",
+   "means": "They did the same calculation twice. Next is doing it once more, with the letter where the number was.",
+   "say": "What did you do to 12 and 183? Do that to \\(c\\).",
+   "dont": "Write \\(0.5c\\) in the box for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Draw students’ attention to what changes and what stays the same each time they calculate the money collected.",
+   "rehearse": true,
+   "criteria": [
+    "Pointed to the calculation they already did twice",
+    "Asked them to do the same step with the letter",
+    "Didn’t write the expression for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "6.2",
+   "kind": "run-routine",
+   "routine": "MLR2: Collect and Display",
+   "see": "Students start the lemonade table. The chart paper is up, and you have a marker.",
+   "means": "Collect and Display (MLR 2) turns what students say into a chart they use again. IM says to collect how students find the table’s values and how the expression shows the situation.",
+   "say": "As you work, I’ll write your words on our chart.",
+   "runSheet": [
+    {
+     "step": "As you circulate in quiet work time, ask a student how they got a box, and listen."
+    },
+    {
+     "step": "Write two or three of their phrases for the money row and the \\(c\\) box, such as “half the cups.”"
+    },
+    {
+     "step": "Write “expression” and “variable” beside their words, not in place of them."
+    },
+    {
+     "step": "In the class discussion, point to a phrase when a student uses that idea, and remind students to borrow words from the chart."
+    }
+   ],
+   "dont": "Write your own textbook phrase instead of their words.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "listen for and collect the vocabulary and phrases students use to describe how to find the values of the table and how the expression represents the situation",
+   "rehearse": true,
+   "criteria": [
+    "Started writing while students were still working",
+    "Recorded students’ own words for the letter box",
+    "Wrote “expression” beside their words, not instead"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "6.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "Quiet work time is ending. The chart has two words on it, both yours: “expression” and “variable.”",
+   "means": "Collect and Display (MLR 2) has slipped. None of the students’ words are up, so the discussion has nothing of theirs to point back to.",
+   "say": "Say that again? I want your words on our chart.",
+   "dont": "Fill the chart later with your own phrases.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The teacher listens for, and scribes, the student output",
+   "rehearse": true,
+   "criteria": [
+    "Wrote down a student’s words while they were still talking",
+    "Got two or three phrases up before the discussion",
+    "Didn’t fill the chart later with your own phrases"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "6.2",
+   "kind": "student-thinking",
+   "see": "For $127.50 a student writes 127.50 × 0.5 = 63.75 cups.",
+   "means": "They reused the table’s move, times 0.5. Here the money is known and the cups are not, so the move runs the other way.",
+   "say": "Check it: what would 63.75 cups make?",
+   "dont": "Tell them to divide.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m6",
+   "activityId": "6.2",
+   "kind": "language",
+   "routine": "MLR2: Collect and Display",
+   "see": "A student points at \\(0.5c\\): “It’s the money one. You just do half.”",
+   "means": "The idea is there. The words for it aren’t yet: the letter stands for any number of cups, and the expression for the money.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me. What does \\(c\\) stand for? And \\(0.5c\\)?",
+     "move": "They point to the cups row and the money row, and say or write what each stands for. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They circle the same step in each filled box, then point to where that step sits in \\(0.5c\\)."
+    },
+    "developing": {
+     "say": "What does \\(c\\) stand for? And \\(0.5c\\)? Why half?",
+     "move": "They tell you with the supports for their level, then you write their words on the chart. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "What do \\(c\\) and \\(0.5c\\) stand for, and why half?",
+     "move": "They explain why one expression works for every number of cups, then say it for Noah’s height. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: what each stands for, and why",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "6.2",
+   "kind": "which-work-first",
+   "see": "On desks for $127.50: guesses like 200 and 250 cups, one tape diagram, and \\(0.5c = 127.50\\).",
+   "means": "IM asks for a trial-and-error student and an equation student. Starting with guesses lets the class see the equation do the same work in one step.",
+   "say": "Start us off. How did you find the number of cups?",
+   "dont": "Let the equation go first.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "For each, select at least one student who uses a less-efficient method like trial-and-error and one student who writes and solves an equation.",
+   "rehearse": true,
+   "criteria": [
+    "Called a trial-and-error student first",
+    "Ended on the equation that uses the letter box",
+    "Didn’t let the fastest student go first"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "6.3",
+   "kind": "im-misconception",
+   "see": "For Diego’s 27 comic books a student writes 3 × 27 = 81.",
+   "means": "They lost track of who has what. \\(n\\) is Han’s books, so Diego’s 27 is \\(3n\\).",
+   "say": "Whose books does \\(n\\) stand for? Whose are the 27?",
+   "dont": "Write \\(3n = 27\\) for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "There are multiple quantities in each problem. Students may lose track of what the variable represents.",
+   "rehearse": false
+  },
+  {
+   "id": "m8",
+   "activityId": "6.3",
+   "kind": "im-misconception",
+   "see": "For Clare’s cousin a student writes “7” and nothing else: “I just knew it.”",
+   "means": "Mental math works here. The calculator question won’t solve in their head, so the equation habit starts now.",
+   "say": "Right. Now write the equation that shows it.",
+   "dont": "Accept the answer and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Later problems are less likely to be solved mentally, so encourage students to write and solve an equation each time.",
+   "rehearse": false
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "6.1",
+   "type": "error",
+   "says": "“\\(x^2\\) is 12.”",
+   "why": "The small 2 is read as times 2.",
+   "shows": "They put 6 in for \\(x\\). The exponent is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.1",
+   "type": "build",
+   "says": "“\\(\\frac{1}{3}x\\) is a third of 6, so 2.”",
+   "why": "They read a number next to a letter as multiplying.",
+   "shows": "What \\(0.5c\\) means in 6.2: 0.5 times the cups.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.2",
+   "type": "error",
+   "says": "The \\(c\\) box left blank: “We don’t know \\(c\\).”",
+   "why": "To them a box needs a number.",
+   "shows": "They can do the calculation with numbers. Writing it with the letter is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.2",
+   "type": "almost",
+   "says": "Noah’s height: “\\(59d\\).”",
+   "why": "A number next to a letter looks like the way to join them; here it means 59 times \\(d\\).",
+   "shows": "They know Noah’s height uses 59 and \\(d\\). Which operation is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.2",
+   "type": "build",
+   "says": "“\\(0.5c\\). It’s half the cups, every time.”",
+   "why": "They see the same step in every box and write it with the letter.",
+   "shows": "The lesson’s new idea: an expression for any number of cups.",
+   "from": "im",
+   "evidence": "They replace a part of the calculation with a letter to represent any possible value and create an expression that represents the situation (MP8)."
+  },
+  {
+   "activityId": "6.2",
+   "type": "almost",
+   "says": "“200 cups is $100, 250 is $125, so 255 is $127.50.”",
+   "why": "They test numbers of cups with the table’s rule.",
+   "shows": "They use the expression correctly. The equation does the same in one step.",
+   "from": "im",
+   "evidence": "a less-efficient method like trial-and-error"
+  },
+  {
+   "activityId": "6.2",
+   "type": "error",
+   "says": "“127.50 × 0.5 = 63.75 cups.”",
+   "why": "They reuse the table’s times 0.5, though now the money is known.",
+   "shows": "They remember the rate. Checking the answer in the story is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.2",
+   "type": "build",
+   "says": "“\\(0.5c = 127.50\\), so \\(c\\) is 127.50 ÷ 0.5, which is 255.”",
+   "why": "They set the letter box equal to the money she collected.",
+   "shows": "The link IM’s discussion makes: the equation uses the expression.",
+   "from": "im",
+   "evidence": "demonstrate that \\(0.5c=127.50\\) can represent the situation and remind students they can find \\(c\\) with \\(\\frac{127.5}{0.5}\\)"
+  },
+  {
+   "activityId": "6.2",
+   "type": "stretch",
+   "says": "A tape diagram for Noah: 59 and \\(d\\) make \\(64\\frac{3}{4}\\).",
+   "why": "They draw the unknown as a piece of the whole.",
+   "shows": "Why \\(59 + d = 64\\frac{3}{4}\\) works, in a picture.",
+   "from": "im",
+   "evidence": "Note if any student represents a situation with a tape diagram—this can be presented to support reasoning about an unknown quantity using a variable."
+  },
+  {
+   "activityId": "6.2",
+   "type": "language",
+   "says": "“It’s the money one. You just do half.”",
+   "why": "The idea is ahead of the words expression and variable.",
+   "shows": "They see the same step in every box.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.3",
+   "type": "error",
+   "says": "“Diego has 27, so Han has 3 × 27 = 81.”",
+   "why": "They lost track of whose books \\(n\\) stands for.",
+   "shows": "They know the relationship is times 3. Who has more is the step.",
+   "from": "im",
+   "evidence": "Students may lose track of what the variable represents."
+  },
+  {
+   "activityId": "6.3",
+   "type": "almost",
+   "says": "“7.” No equation: “I just knew it.”",
+   "why": "Clare’s cousin is easy to do in their head.",
+   "shows": "They understand the story. Writing \\(x + 5 = 12\\) is the habit to build.",
+   "from": "im",
+   "evidence": "Students may not see the value in setting up an equation if they can solve it mentally."
+  },
+  {
+   "activityId": "6.3",
+   "type": "build",
+   "says": "“\\(\\frac{2}{5}x = 6\\), because the tomatoes are 6 and also \\(\\frac{2}{5}\\) of \\(x\\).”",
+   "why": "They see two names for one quantity.",
+   "shows": "Why the two sides of an equation are equal.",
+   "from": "im",
+   "evidence": "the number of tomatoes in Priya’s garden is both 6 and \\(\\frac25\\) of the number of vegetables, \\(x\\), in her garden."
+  },
+  {
+   "activityId": "6.3",
+   "type": "stretch",
+   "says": "Tyler’s chips: \\(\\frac{4}{3}J\\).",
+   "why": "They chain three relationships into one expression in \\(J\\).",
+   "shows": "Expressions built from expressions, the extension’s goal.",
+   "from": "im",
+   "evidence": "Write an expression for the number of chips Tyler won. You should only use one variable: \\(J\\), which stands for the number of chips Jada won."
+  }
+ ],
+ "predict": {
+  "context": "Students fill a lemonade table at $0.50 a cup for 12 cups, 183 cups and \\(c\\) cups, then find the cups for $127.50. Then a height table: Elena is 59 inches, and Noah is \\(d\\) inches taller.",
+  "question": "What will most students write in the \\(c\\) box?",
+  "countQuestion": "How many students will write an expression with \\(c\\) in the box, without help?",
+  "countUnit": "students will write an expression with \\(c\\).",
+  "tell": "If few do, the letter read as a number to find, not any number. That is the second moment you’ll rehearse: ask what they did to 12 and 183.",
+  "activityIds": [
+   "6.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR2: Collect and Display",
+  "phase": "launch",
+  "produceToday": [
+   "expression",
+   "variable",
+   "equation"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "While you circulate, they point to the same step in each box and say or write it; you write their words on the chart. They can work it out first in any language they share with a partner.",
+    "frame": "Each time, I ___ by ___, so the expression is ___.",
+    "does": "They can say or write one box’s calculation with numbers, like twelve times one half.",
+    "reaching": "Naming the step that stays the same, and writing it with the letter.",
+    "stretch": "I use a variable because ___ can be any number."
+   },
+   "developing": {
+    "entry": "They tell you how they filled the letter box, with one phrase from the chart. They can work it out first in any language they share with a partner.",
+    "frame": "I ___ every time, so for any number ___, the expression is ___.",
+    "does": "They can say in short phrases how they got a box, such as “half of the cups.”",
+    "reaching": "Saying what the variable and the expression stand for, and why the step repeats.",
+    "stretch": "To check, I put ___ in for ___ and get ___, which matches ___."
+   },
+   "expanding": {
+    "entry": "In the class discussion they explain how the equation uses the expression from their table. They can work it out first in any language they share with a partner.",
+    "frame": "Since the calculation is always ___, the expression ___ works for any value of ___.",
+    "does": "They can explain how they filled the table in their own words.",
+    "reaching": "Saying why the equation can set the expression equal to the known amount.",
+    "stretch": "The expression and the known amount name the same quantity, which means ___ = ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "6.1",
+   "note": "Keep it short: one strategy for each problem, then move on."
+  },
+  {
+   "activityId": "6.3",
+   "note": "IM marks nothing optional. If time is tight, take Priya’s garden as a class; keep Clare, Diego and the calculators."
+  },
+  {
+   "activityId": "6.2",
+   "note": "Never cut the letter boxes or the share for $127.50. If time is tight, take Noah’s height as a class."
+  }
+ ],
+ "neverCut": [
+  "Every student fills both letter boxes",
+  "Sharing ways to find the cups, guesses first",
+  "Linking \\(0.5c = 127.50\\) to the table",
+  "An equation for each problem in 6.3"
+ ],
+ "inClass": {
+  "launch": "“Fill every box in the table, even the one with a letter.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m3",
+   "m2",
+   "m5"
+  ],
+  "sequence": [
+   "A student who tried numbers of cups until the money was $127.50",
+   "A student who drew a tape diagram, if anyone did",
+   "A student who wrote and solved \\(0.5c = 127.50\\)"
+  ]
+ },
+ "beforeClass": [
+  "Draw both tables on the board, letter boxes included.",
+  "For Collect and Display: put up chart paper and have a marker ready.",
+  "Know the answers: $6, $91.50, \\(0.5c\\), 255 cups; 63, \\(65\\frac{1}{2}\\), \\(59 + d\\) and \\(5\\frac{3}{4}\\) inches."
+ ]
+}

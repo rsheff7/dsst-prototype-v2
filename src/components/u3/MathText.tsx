@@ -6,6 +6,7 @@ import { createPortal } from 'react-dom';
 import s from './u3.module.css';
 import corrections from '../../../content/u3/corrections.json';
 import { markCell } from '@/lib/u3/marks';
+import { superscripts } from '@/lib/u3/toCollab';
 export { markCell, type CellMark } from '@/lib/u3/marks';
 
 // IM's own slips, noted under the line rather than changed in it.
@@ -23,15 +24,19 @@ const LONG = 60;
 
 /**
  * IM's text carries mathematics as \( … \), the way IM's web pages write it.
- * Unit 3 uses four commands: \frac, \boldcdot, \div and \approx. This renders
- * exactly those; anything else shows as written, so nothing is silently lost.
+ * Unit 3 uses four commands: \frac, \boldcdot, \div and \approx; Unit 6 adds exponents
+ * (3^2, shown as 3²), \ell and IM's fill-in boxes. This renders exactly those; anything else shows as written, so nothing is silently lost.
  */
 function renderMath(tex: string, key: string): ReactNode {
   const out: ReactNode[] = [];
   let i = 0;
   let k = 0;
   const text = (t: string) =>
-    t
+    superscripts(
+      t
+        .replace(/\\boxed\s*\{\s*\\phantom\s*\{[^{}]*\}\s*\}/g, '□')
+        .replace(/\\ell\b/g, 'ℓ'),
+    )
       .replace(/\\boldcdot|\\cdot/g, '·')
       .replace(/\\div/g, '÷')
       .replace(/\\approx/g, '≈')
@@ -74,9 +79,10 @@ function renderMath(tex: string, key: string): ReactNode {
 
 export function MathText({ children }: { children: string | null | undefined }) {
   if (!children) return null;
-  // Some IM lines use $…$ around a command (\$\frac14\$), and \% outside math: read both.
+  // Some IM lines use $…$ around maths ($\frac14$, and in titles and goals $x+p=q$), and \% outside
+  // math: read both. Only $…$ that opens on a command or a letter is maths, so "$5 and $6" stays money.
   const parts = children
-    .replace(/\$(\\[^$]*?)\$/g, '\\($1\\)')
+    .replace(/(?<![\\\w])\$(?=[a-zA-Z\\])([^$\n]*?\S)\$/g, '\\($1\\)')
     .replace(/\\\$/g, '$')
     .split(/\\\(|\\\)/)
     .map((p, i) => (i % 2 ? p : p.replace(/\\%/g, '%')));

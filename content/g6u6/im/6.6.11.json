@@ -1,0 +1,296 @@
+{
+ "code": "6.6.11",
+ "title": "The Distributive Property, Part 3",
+ "section": "Equal and Equivalent",
+ "goals": [
+  {
+   "text": "Draw a diagram to justify that two expressions that are related by the distributive property are equivalent.",
+   "modes": []
+  },
+  {
+   "text": "Explain (orally) how to use the distributive property to identify or generate equivalent algebraic expressions.",
+   "modes": [
+    "orally"
+   ]
+  },
+  {
+   "text": "Use the distributive property to write equivalent algebraic expressions, including where the common factor is a variable.",
+   "modes": []
+  }
+ ],
+ "targets": [
+  "I can use the distributive property to write equivalent expressions with variables."
+ ],
+ "narrative": [
+  "This is an optional lesson to practice identifying and writing equivalent expressions using the distributive property. If your students don’t need additional practice at this point, this lesson can be skipped (or saved for a review days later) without missing any new material."
+ ],
+ "materials": [],
+ "preparation": [],
+ "standards": {
+  "buildingOn": [],
+  "addressing": [
+   "6.EE.A.2",
+   "6.EE.A.3",
+   "6.EE.A.4"
+  ],
+  "buildingTowards": []
+ },
+ "activities": [
+  {
+   "id": "11.1",
+   "slot": "warm-up",
+   "title": "The Shaded Region",
+   "minutes": 5,
+   "purpose": null,
+   "purposeEvidence": null,
+   "routines": [],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.EE.A.2",
+     "6.EE.A.3"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "Students reflect on equivalent expressions that represent the area of a shaded rectangle which is part of a larger rectangle of unknown width."
+   ],
+   "launch": [
+    "Allow students 2 minutes of quiet work time, followed by a whole-class discussion."
+   ],
+   "task": [
+    "A rectangle with dimensions 6 cm and \\(w\\) cm is partitioned into two smaller rectangles.",
+    "Explain why each of these expressions represents the area, in cm2, of the shaded region.",
+    "\\(6w-24\\)",
+    "\\(6(w-4)\\)",
+    "Description: <p>A rectangle with height labeled 6 and total width labeled w. Rectangle is partition into two smaller rectangles. First rectangle shares height of 6 and width of 4. Second smaller rectangle has an area shaded blue. </p>"
+   ],
+   "response": [
+    "Answers vary. Sample responses:",
+    "\\(6w - 24\\): The area, in cm², of the entire rectangle is \\(6w\\). The area of the unshaded rectangle is \\(6 \\boldcdot 4\\) or 24 cm². Subtracting the two, \\(6w - 24\\), gives the area of the shaded rectangle.",
+    "\\(6(w - 4)\\): The length of the shaded rectangle is \\(w - 4\\). Its width is 6 cm, so its area, in cm², is \\(6(w - 4)\\)."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Ask students to share their reasoning. \\(6w-24\\) should be straighforward: the area of the entire rectangle is \\(6w\\), and the area of the unshaded portion is \\(6 \\boldcdot 4\\) or 24, so the area of the shaded portion is \\(6w-24\\).",
+    "Students may have more trouble with \\(6(w-4)\\). The key is to understand that the longer side of the shaded portion can be represented by \\(w-4\\).",
+    "[image: A rectangle with height of 6 and total width of w is partitioned into two smaller rectangles. Area of one rectangle is shaded blue.] [image: Expand image]"
+   ],
+   "extension": null,
+   "ell": [],
+   "access": []
+  },
+  {
+   "id": "11.2",
+   "slot": "optional",
+   "title": "Matching to Practice Distributive Property",
+   "minutes": 15,
+   "purpose": "mastery",
+   "purposeEvidence": "Students practice finding expressions that are equivalent because of the distributive property.",
+   "routines": [
+    "MLR7: Compare and Connect"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.EE.A.4"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "Students practice finding expressions that are equivalent because of the distributive property."
+   ],
+   "launch": [
+    "Allow students 10 minutes of quiet work time, followed by a whole-class discussion."
+   ],
+   "task": [
+    "Match each expression in column 1 to an equivalent expression in column 2. If you get stuck, consider drawing a diagram.",
+    "Column 1",
+    "\\(a(1+2+3)\\)",
+    "\\(2(12-4)\\)",
+    "\\(12a+3b\\)",
+    "\\(\\frac23(15a-18)\\)",
+    "\\(6a+10b\\)",
+    "\\(0.4(5-2.5a)\\)",
+    "\\(2a+3a\\)",
+    "Column 2",
+    "\\(3(4a+b)\\)",
+    "\\(12 \\boldcdot 2 - 4 \\boldcdot 2\\)",
+    "\\(2(3a+5b)\\)",
+    "\\((2+3)a\\)",
+    "\\(a+2a+3a\\)",
+    "\\(10a-12\\)",
+    "\\(2-a\\)"
+   ],
+   "response": [
+    "1. \\(a(1 + 2 + 3)\\) and \\(a + 2a + 3a\\)",
+    "2. \\(2(12 - 4)\\) and \\(12 \\boldcdot 2 - 4 \\boldcdot 2\\)",
+    "3. \\(12a + 3b\\) and \\(3(4a + b)\\)",
+    "4. \\(\\frac{2}{3}(15a - 18)\\) and \\(10a - 12\\)",
+    "5. \\(6a + 10b\\) and \\(2(3a + 5b)\\)",
+    "6. \\(0.4(5 - 2.5a)\\) and \\(2 - a\\)",
+    "7. \\(2a + 3a\\) and \\((2 + 3)a\\)"
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Invite students to share whether any of the matches were difficult to find and how they worked through the challenge."
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR7: Compare and Connect",
+     "phase": "synthesis",
+     "domains": [
+      "speaking"
+     ],
+     "principles": [
+      "maximize-meta-awareness"
+     ],
+     "text": "Speaking: MLR7 Compare and Connect. Ask students to consider what is the same and what is different between the representations of expressions in each column. Highlight and demonstrate mathematical language used (e.g., distributive property, distribute, product, sum, difference, coefficient) to make connections among the matched expressions. These exchanges strengthen students' mathematical language use and reasoning about equivalent expressions in general and the distributive property specifically.",
+     "principleLine": "Design Principle(s): Maximize meta-awareness"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Internalize Comprehension",
+     "text": "Representation: Internalize Comprehension. Activate or supply background knowledge. Remind students that they can use rectangle diagrams to help them match expressions.",
+     "supports": [
+      "Social-emotional skills",
+      "Conceptual processing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "11.3",
+   "slot": "optional",
+   "title": "Writing Equivalent Expressions Using the Distributive Property",
+   "minutes": 15,
+   "purpose": "mastery",
+   "purposeEvidence": "Students practice working back and forth writing equivalent expressions with the distributive property.",
+   "routines": [
+    "MLR8: Discussion Supports"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.EE.A.3"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "Students practice working back and forth writing equivalent expressions with the distributive property."
+   ],
+   "launch": [
+    "Allow students 10 minutes of quiet work time, followed by a whole-class discussion."
+   ],
+   "task": [
+    "The distributive property can be used to write equivalent expressions. In each row, use the distributive property to write an equivalent expression. If you get stuck, consider drawing a diagram.",
+    "| product | sum or difference",
+    "| \\(3(3+x)\\) |",
+    "| | \\(4x-20\\)",
+    "| \\((9-5)x\\) |",
+    "| | \\(4x+7x\\)",
+    "| \\(3(2x+1)\\) |",
+    "| | \\(10x-5\\)",
+    "| | \\(x+2x+3x\\)",
+    "| \\(\\frac12 (x-6)\\) |",
+    "| \\(y(3x+4z)\\) |",
+    "| | \\(2xyz-3yz+4xz\\)"
+   ],
+   "response": [
+    "| product | sum or difference",
+    "| \\(3(3 + x)\\) | \\(9 + 3x\\)",
+    "| \\(4(x - 5)\\) | \\(4x - 20\\)",
+    "| \\((9 - 5)x\\) | \\(9x - 5x\\)",
+    "| \\((4 + 7)x\\) | \\(4x + 7x\\)",
+    "| \\(3(2x + 1)\\) | \\(6x + 3\\)",
+    "| \\(5(2x - 1)\\) | \\(10x - 5\\)",
+    "| \\(x(1 + 2 + 3)\\) | \\(x + 2x + 3x\\)",
+    "| \\(\\frac{1}{2}(x - 6)\\) | \\(\\frac{1}{2}x - 3\\)",
+    "| \\(y(3x + 4z)\\) | \\(3xy + 4zy\\)",
+    "| \\(z(2xy - 3y + 4x)\\) | \\(2xyz - 3yz + 4xz\\)",
+    "Note that in cases where factoring happens, expressions equivalent to these are also acceptable. For example, for \\(4x - 20\\), equivalent expressions are \\(2(2x - 10)\\) and \\(20(\\frac{1}{5}x - 1)\\) in addition to \\(4(x - 5)\\)."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Invite students to explain how they knew, when working backwards, what to put in front of the parentheses and what remained inside."
+   ],
+   "extension": {
+    "task": [
+     "This rectangle has been cut up into squares of varying sizes. Both small squares have side length 1 unit. The square in the middle has side length \\(x\\) units.",
+     "[image: A rectangle tiled with squares of various sizes.] [image: Expand image]",
+     "Suppose that \\(x\\) is 3. Find the area of each square in the diagram. Then find the area of the large rectangle.",
+     "Find the side lengths of the large rectangle assuming that \\(x\\) is 3. Find the area of the large rectangle by multiplying the length times the width. Check that this is the same area you found before.",
+     "Now suppose that we do not know the value of \\(x\\). Write an expression for the side lengths of the large rectangle that involves \\(x\\)."
+    ],
+    "response": [
+     "1. Answers are given in a sequence in which they can be derived:",
+     "Small squares: 1 square unit each",
+     "Center square: 9 square units",
+     "Top center: 16 square units",
+     "Top right: 25 square units",
+     "Bottom right: 36 square units",
+     "Bottom center: 16 square units",
+     "Bottom left: 25 square units",
+     "Top left: 36 square units",
+     "The area of the large rectangle is the sum of the these numbers: 165 square units.",
+     "2. 11 units by 15 units. \\(11 \\boldcdot 15 = 165\\).",
+     "3. Answers vary, depending on how much they rewrite their expressions or on whether they combine like terms. Sample response: the length is \\(2x + (2x - 1)\\), or \\(4x - 1\\) units, and the width is \\(2x + (1 + x) + (2 + x)\\), or \\(4x + 3\\) units."
+    ]
+   },
+   "ell": [
+    {
+     "routine": "MLR8: Discussion Supports",
+     "phase": "synthesis",
+     "domains": [
+      "listening",
+      "representing"
+     ],
+     "principles": [
+      "maximize-meta-awareness"
+     ],
+     "text": "Listening, Representing: MLR8 Discussion Supports. To develop students’ meta-awareness, think-aloud as you write an equivalent expression using the distributive property. As you talk, demonstrate mathematical language about the relationship between expression on the same row of the table. For the second row, ask, “What number do I need that is a factor of both \\(4x\\) and 20 (e.g., it’s 4)?. Because \\(4x\\) equals 4 times \\(x\\) and since 20 equals 4 times 5, we can write \\(4x - 20\\) as a product \\(4(x - 5)\\).”",
+     "principleLine": "Design Principle(s): Maximize meta-awareness"
+    }
+   ],
+   "access": []
+  }
+ ],
+ "lessonSynthesis": [
+  "You might want to have students work on a creative visual display for the classroom that shows their understanding of the distributive property in both directions."
+ ],
+ "coolDown": {
+  "id": "11.4",
+  "title": "Writing Equivalent Expressions",
+  "minutes": 5,
+  "task": [
+   "1. Use the distributive property to write an expression that is equivalent to \\(12 + 4x\\).",
+   "2. Draw a diagram that shows the two expressions are equivalent."
+  ],
+  "response": [
+   "1. Answers vary. Sample response: \\(4(3 + x)\\)",
+   "2. Answers vary. Sample response:",
+   "[diagram: a rectangle split by a vertical line into two smaller rectangles. The left side is labeled 4. The top side lengths are labeled 3 (the smaller, left part) and \\(x\\) (the larger, right part).]"
+  ]
+ },
+ "summary": [
+  "The distributive property can be used to write a sum as a product, or write a product as a sum. You can always draw a partitioned rectangle to help reason about it, but with enough practice, you should be able to apply the distributive property without making a drawing.",
+  "Here are some examples of expressions that are equivalent due to the distributive property.",
+  "\\(\\displaystyle \\begin {align} 9+18&=9(1+2)\\\\ 2(3x+4)&=6x+8\\\\ 2n+3n+n&=n(2+3+1)\\\\ 11b-99a&=11(b-9a)\\\\ k(c+d-e)&=kc+kd-ke\\\\ \\end {align}\\)"
+ ],
+ "vocabulary": {
+  "receptive": [],
+  "productive": []
+ },
+ "languageUses": [],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/1/6/11/index.html",
+  "https://im.kendallhunt.com/MS/teachers/1/6/11/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 6 Unit 6 (CC BY), transcribed from page images"
+ ]
+}

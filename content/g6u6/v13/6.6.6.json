@@ -1,0 +1,243 @@
+{
+  "code": "6.6.6",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Explain (orally) how to create and solve an equation that represents a situation with an unknown amount.",
+    "Write an expression with a variable to generalize the relationship between quantities in a situation."
+  ],
+  "clo": {
+    "content": "Students will write an expression with a variable for a calculation where one number is unknown, like \\(0.5c\\) dollars for \\(c\\) cups, and use it to write and solve an equation.",
+    "language": "Students will explain, out loud and in writing, what a variable and an expression stand for, using “expression,” “variable” and “equation.”"
+  },
+  "frames": [
+    "I ___ every time, so for any number ___, the expression is ___.",
+    "The variable ___ stands for ___, so ___ stands for ___."
+  ],
+  "lessonSynthesis": [
+    "Keep students in the same groups. One partner makes up a story, similar to the situations they saw in the lesson, where they describe a relationship between two quantities. The second student assigns a value to one quantity and the other is unknown. As an example, tell students that you have half as many books as your friend, and you have 130 books. Your friend's number of books is the unknown quantity, let’s call it \\(b\\). You can then write the expression \\(\\frac12 b\\) to represent your number of books, and the equation \\(\\frac12 b=130\\) to describe the situation. \\(b\\) can then be found with \\(\\frac{130}{\\frac12}\\). Writing their own stories helps students reason about the meaning and structure of expressions and equations and the situations they represent."
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. \\(8 - x\\). Sample explanation: Since the plant grew taller this week, 8 is greater than \\(x\\). The difference of 8 and \\(x\\) is the amount that the plant grew.",
+        "2. Answers vary. Sample response: Elena has more roses than Lin. Lin has 8 roses and Elena has \\(x\\) roses. \\(x - 8\\) represents how many more roses Elena has than Lin."
+      ],
+      "strongSentence": "The variable \\(x\\) stands for last week’s height, so \\(8 - x\\) stands for how much the plant grew: 8 inches this week minus \\(x\\) inches last week. \\(x - 8\\) could stand for how many more roses Elena has than Lin, if Elena has \\(x\\) and Lin has 8.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 50,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "6.1": {
+      "stamp": "To evaluate an expression, put the number in for the letter. If \\(x\\) is 6, \\(x + 4\\) is 10, \\(7 - x\\) is 1, \\(x^2\\) is 36 and \\(\\frac{1}{3}x\\) is 2.",
+      "exemplar": {
+        "imResponse": [
+          "10",
+          "1",
+          "36",
+          "2"
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "I ___ every time, so for any number ___, the expression is ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Put 6 in for \\(x\\): 6 + 4 = 10 and 7 − 6 = 1.",
+        "\\(x^2\\) is \\(x \\boldcdot x\\): 6 · 6 = 36.",
+        "\\(\\frac{1}{3}x\\) is a third of 6: 6 ÷ 3 = 2."
+      ],
+      "pairs": [
+        {
+          "error": "Reading \\(x^2\\) as 6 × 2 and getting 12.",
+          "bpq": "What does the small 2 tell you to do with 6?"
+        },
+        {
+          "error": "Reading \\(\\frac{1}{3}x\\) as \\(\\frac{1}{3}\\) plus 6.",
+          "bpq": "When a number sits next to a letter, what operation is that?"
+        }
+      ],
+      "reads": {
+        "r1": "We find the value of four expressions when the letter is a given number.",
+        "r2": "\\(x\\) is 6. The expressions are \\(x + 4\\), \\(7 - x\\), \\(x^2\\) and \\(\\frac{1}{3}x\\). We find each value and have a strategy.",
+        "r3": "Put 6 in for \\(x\\) in each one. Remember what the small 2 in \\(x^2\\) means, and what a number next to a letter means."
+      },
+      "monitor": {
+        "directionsCfs": "Say your strategy with IM’s frame: “First, I ___ because ___.”",
+        "grouping": "Whole class: one problem at a time, 30 seconds of quiet think time each, a signal when they have an answer and a strategy, then share strategies (IM).",
+        "strategies": "Who puts 6 in for \\(x\\) every time. Who remembers \\(x^2\\) is \\(x \\boldcdot x\\), and who reads it as 6 × 2. Who reads \\(\\frac{1}{3}x\\) as a third of 6."
+      },
+      "synthesis": {
+        "prompts": [
+          "Who can restate ___’s reasoning in a different way?",
+          "Did anyone solve the problem in a different way?",
+          "What does \\(x^2\\) mean when \\(x\\) is 6?",
+          "What does a number next to a letter, like \\(\\frac{1}{3}x\\), tell you to do?"
+        ],
+        "stamps": [
+          "To evaluate an expression, put the number in for the letter: if \\(x\\) is 6, \\(x + 4\\) is 10.",
+          "\\(x^2\\) means \\(x \\boldcdot x\\), so it is 36. \\(\\frac{1}{3}x\\) means \\(\\frac{1}{3}\\) times \\(x\\), so it is 2."
+        ]
+      },
+      "responses": [
+        "Ask: “What does the small 2 tell you to do with 6?” If they stall: “How would you write \\(x^2\\) without the small 2?” Let the student find the value themselves.",
+        "Ask: “When a number sits next to a letter, what operation is that?” Let the student find a third of 6."
+      ]
+    },
+    "6.2": {
+      "stamp": "A letter can stand for a number we don’t know. Doing the same calculation with the letter gives an expression: \\(0.5c\\) dollars for \\(c\\) cups, and \\(59 + d\\) inches for Noah. Set it equal to a known amount to find the letter: \\(0.5c = 127.50\\), so \\(c\\) is 255.",
+      "exemplar": {
+        "imResponse": [
+          "1. a.",
+          "| lemonade sold (number of cups) | 12 | 183 | \\(c\\)",
+          "| money collected (dollars) | 6 | 91.50 | \\(0.5c\\)",
+          "b. 255 cups. (The number of cups is twice the the number of dollars.)",
+          "2. a.",
+          "| person | Andre | Lin | Noah",
+          "| how much taller they are than Elena (inches) | 4 | \\(6\\frac{1}{2}\\) | \\(d\\)",
+          "| person's height (inches) | 63 | \\(65\\frac{1}{2}\\) | \\(59 + d\\)",
+          "b. \\(5\\frac{3}{4}\\) inches. (\\(64\\frac{3}{4}\\) is \\(5\\frac{3}{4}\\) more than 59.)"
+        ],
+        "strongSentence": "I multiply the cups by 0.50 every time, so for any number \\(c\\), the expression is \\(0.5c\\). The variable \\(c\\) stands for cups sold, so \\(0.5c\\) stands for dollars collected: \\(0.5c = 127.50\\) when she sold 255 cups. For Noah, \\(59 + d = 64\\frac{3}{4}\\), so he is \\(5\\frac{3}{4}\\) inches taller.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 51,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Multiply the cups by 0.50: 12 cups make $6, 183 cups make $91.50, and \\(c\\) cups make \\(0.5c\\) dollars.",
+        "Trial and error for $127.50: 200 cups make $100 and 250 make $125, so try 255.",
+        "Write and solve \\(0.5c = 127.50\\): 127.50 ÷ 0.5 = 255 cups.",
+        "Add to Elena’s 59: 63, \\(65\\frac{1}{2}\\) and \\(59 + d\\). Then \\(59 + d = 64\\frac{3}{4}\\), so Noah is \\(5\\frac{3}{4}\\) inches taller.",
+        "Draw a tape diagram: 59 and \\(d\\) make \\(64\\frac{3}{4}\\)."
+      ],
+      "pairs": [
+        {
+          "error": "Leaving the \\(c\\) box blank, or putting a number in it, because \\(c\\) is unknown.",
+          "bpq": "What did you do to 12 and 183? Do that to \\(c\\)."
+        },
+        {
+          "error": "Multiplying 127.50 by 0.5 and getting 63.75 cups.",
+          "bpq": "Check it: what would 63.75 cups make?"
+        },
+        {
+          "error": "Writing \\(59d\\) for Noah’s height instead of \\(59 + d\\).",
+          "bpq": "How did you get Andre’s height? Do that with \\(d\\)."
+        }
+      ],
+      "reads": {
+        "r1": "Lin sells lemonade, and we find the money she collects. Then some people are taller than Elena, and we find their heights.",
+        "r2": "Cups sold and dollars, at $0.50 per cup. Inches taller than Elena, and each height in inches. \\(c\\) and \\(d\\) stand for numbers we don’t know.",
+        "r3": "Do the same calculation in each box, even the letter box. Try numbers of cups until the money matches. Or write an equation."
+      },
+      "monitor": {
+        "directionsCfs": "Write the letter box as an expression, and say what it stands for: “I ___ every time, so for any number ___, the expression is ___.”",
+        "grouping": "On their own: 10 minutes of quiet work time, then a class discussion (IM).",
+        "strategies": "Who multiplies by 0.50 in every box, and who stops at the letter box. For each part b, who uses trial and error, who draws a tape diagram, and who writes and solves an equation (IM). Share in that order."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you find the number of cups for $127.50?",
+          "How does the equation \\(0.5c = 127.50\\) use the expression in your table?",
+          "Why can you write the equation that way?",
+          "How does \\(59 + d = 64\\frac{3}{4}\\) use Noah’s letter box?"
+        ],
+        "stamps": [
+          "You can write an expression for a calculation even when you don’t know one of its numbers: \\(0.5c\\) dollars for \\(c\\) cups.",
+          "Set the expression equal to a known amount to find the letter: \\(0.5c = 127.50\\), and 127.50 ÷ 0.5 = 255 cups."
+        ]
+      },
+      "responses": [
+        "Ask: “What did you do to 12 and 183? Do that to \\(c\\).” If they stall: “If she sold 10 cups, how would you find the money?” Let the student write the expression.",
+        "Ask: “Check it: what would 63.75 cups make?” Let the student see it is far less than $127.50. Then ask: “To go from money back to cups, do you multiply or divide by 0.5?”",
+        "Ask: “How did you get Andre’s height? Do that with \\(d\\).” Then ask what \\(59d\\) means. Let the student choose the operation."
+      ]
+    },
+    "6.3": {
+      "stamp": "When we know how two quantities are related, we can write one as an expression of the other. If we also know its value, we write an equation and solve it: \\(3n = 27\\), so Han has 9 comic books.",
+      "exemplar": {
+        "imResponse": [
+          "1. a. 15 years old, 7 years old, \\(x + 5\\) years old",
+          "b. 7 years old, since \\(x + 5 = 12\\) is true when \\(x\\) is 7.",
+          "2. a. 18 books, \\(3n\\) books",
+          "b. 9 books, since \\(3n = 27\\) is true when \\(n\\) is 9.",
+          "3. a. 8 tomatoes, \\(\\frac{2}{5}x\\) tomatoes",
+          "b. 15 vegetables, since \\(\\frac{2}{5}x = 6\\) is true when \\(x\\) is 15.",
+          "4. a. \\(31.25x\\)",
+          "b. 16 calculators, since \\(31.25x = 500\\) is true when \\(x\\) is 16."
+        ],
+        "strongSentence": "I add 5 every time, so for any number \\(x\\), the expression is \\(x + 5\\). The variable \\(n\\) stands for Han’s books, so \\(3n\\) stands for Diego’s: \\(3n = 27\\) is true when \\(n\\) is 9. In the same way, \\(\\frac{2}{5}x = 6\\) gives 15 vegetables and \\(31.25x = 500\\) gives 16 calculators.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 54,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Calculate first, then use the letter: 10 + 5 = 15 and 2 + 5 = 7, so \\(x + 5\\).",
+        "Write the expression, set it equal to the known amount, and solve: \\(3n = 27\\), so \\(n\\) is 9.",
+        "Reason backward without an equation: 12 − 5 = 7.",
+        "Draw a tape diagram for Priya’s garden: 2 of 5 equal parts are 6 tomatoes, so each part is 3 and the garden has 15."
+      ],
+      "pairs": [
+        {
+          "error": "Losing track of what the variable stands for: 3 × 27 = 81 for Han’s books (IM).",
+          "bpq": "Whose books does \\(n\\) stand for? Whose are the 27?"
+        },
+        {
+          "error": "Skipping the equation because the answer is easy to find in their head (IM).",
+          "bpq": "Right. Now write the equation that shows it."
+        }
+      ],
+      "reads": {
+        "r1": "Four short stories, each about two related quantities: ages, comic books, vegetables and calculators.",
+        "r2": "Clare is 5 years older than her cousin. Diego has 3 times Han’s comic books. Two fifths of Priya’s vegetables are tomatoes. Calculators cost $31.25 each. We find amounts for numbers, then a letter, then work back from a known amount.",
+        "r3": "Calculate with numbers first, then do the same with the letter. For part b, write an equation that uses the expression, reason backward, or draw a tape diagram."
+      },
+      "monitor": {
+        "directionsCfs": "Write the expression, then an equation that uses it, and say what the letter stands for: “The variable ___ stands for ___, so ___ stands for ___.”",
+        "grouping": "Pairs: 5–10 minutes of quiet work time, time to share with a partner, then a class discussion (IM).",
+        "strategies": "Who calculates with numbers, then writes the expression. Who writes an equation for each part b, and who solves in their head (IM: encourage an equation each time). Who draws a tape diagram. Who loses track of what the letter stands for (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "What facts describing each situation helped you to write the expression?",
+          "How did you use the expression to write an equation? Why were you able to set the quantities on each side of the equation equal to each other?",
+          "What strategies did you use to solve each equation?",
+          "How did you check that your solution was correct?"
+        ],
+        "stamps": [
+          "We can write one quantity as an expression of another when we know how they are related: Diego has \\(3n\\) comic books if Han has \\(n\\).",
+          "Check a solution in the story, not only in the equation: Han has 9, and 3 × 9 = 27 for Diego."
+        ]
+      },
+      "responses": [
+        "Ask: “Whose books does \\(n\\) stand for? Whose are the 27?” If they stall: “Who has more books, Diego or Han?” Let the student fix the equation.",
+        "Say: “Right. Now write the equation that shows it.” Let the student write the equation for Clare’s cousin, then ask for one on the calculator question too."
+      ]
+    }
+  }
+}

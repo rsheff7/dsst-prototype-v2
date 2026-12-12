@@ -1,0 +1,260 @@
+{
+  "code": "6.6.15",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Describe (orally) the values that result from evaluating expressions in which a fraction is raised to a power.",
+    "Determine whether a given value is a solution to an equation that includes an exponent.",
+    "Evaluate expressions that have a variable, an exponent, and one other operation for a given value of the variable, carrying out the operations in the conventional order."
+  ],
+  "clo": {
+    "content": "Students will determine whether a given value is a solution to an equation with an exponent, after evaluating expressions with a variable and an exponent in the conventional order.",
+    "language": "Students will justify, out loud and in writing, why a number is or isn’t a solution, showing both sides have the same value and using “solution,” “exponent” and “same value.”"
+  },
+  "frames": [
+    "___ is a solution to ___ because when \\(x\\) is ___, both sides have the same value, ___.",
+    "The exponent tells me to multiply ___ by itself ___ times, so ___."
+  ],
+  "lessonSynthesis": [
+    "Ask students to reflect on their thinking in the activities they completed. Some questions to consider:",
+    "“How did you make use of the meaning of operations and exponents in each activity?”",
+    "“How did thinking about the meaning of operations and exponents help to find the value of \\(x\\) in the activity with the equations?”",
+    "“Was there anything you learned in the first activity that helped you with the second activity?”",
+    "“What have you noticed about a number less than 1 raised to a power? How does this compare to a number greater than 1 raised to a power?”"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. 6",
+        "2. \\(\\frac{8}{125}\\)",
+        "3. 5",
+        "4. \\(\\frac{4}{5}\\)"
+      ],
+      "strongSentence": "6 is a solution to \\(2^x = 64\\) because when \\(x\\) is 6, both sides have the same value, 64. The exponent tells me to multiply 2 by itself 6 times, so \\(2^6\\) is 64. In the same way, \\(\\frac{8}{125}\\), 5 and \\(\\frac45\\) solve the other three.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 47,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "15.1": {
+      "stamp": "Each row down multiplies by the base once more: the 3 column grows (3, 9, 27, 81) and the \\(\\frac13\\) column shrinks (\\(\\frac13\\) to \\(\\frac{1}{81}\\)). The two columns are reciprocals.",
+      "exemplar": {
+        "imResponse": [
+          "| \\(x\\) | \\(3^x\\) | \\(\\left(\\frac13\\right)^x\\)",
+          "| 1 | 3 | \\(\\frac{1}{3}\\)",
+          "| 2 | 9 | \\(\\frac{1}{9}\\)",
+          "| 3 | 27 | \\(\\frac{1}{27}\\)",
+          "| 4 | 81 | \\(\\frac{1}{81}\\)",
+          "Many observations are possible. Possible responses:",
+          "The products in the 3 column increase in value as the exponent increases.",
+          "The products in the 3 column are multiplied by 3 each time you go down a row.",
+          "The products in the \\(\\frac13\\) column decrease in value as the exponent increases.",
+          "The products in the \\(\\frac13\\) column are multiplied by \\(\\frac13\\) each time you go down a row.",
+          "The products in the \\(\\frac13\\) column are reciprocals of the products in the corresponding 3 column."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "___ is a solution to ___ because when \\(x\\) is ___, both sides have the same value, ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Multiply by 3 each row down: 3, 9, 27, 81.",
+        "Multiply by \\(\\frac13\\) each row down: \\(\\frac13\\), \\(\\frac19\\), \\(\\frac{1}{27}\\), \\(\\frac{1}{81}\\).",
+        "Use reciprocals: once the 3 column is done, each \\(\\frac13\\) entry is 1 over it."
+      ],
+      "pairs": [
+        {
+          "error": "Multiplying \\(\\frac13\\) by the exponent: \\(\\frac13\\), \\(\\frac23\\), 1, \\(\\frac43\\).",
+          "bpq": "What does the exponent tell you to do with \\(\\frac13\\)?"
+        },
+        {
+          "error": "Getting stuck on a fraction of a fraction, such as \\(\\frac13\\) of \\(\\frac19\\).",
+          "bpq": "Sketch \\(\\frac19\\). What is one third of it?"
+        }
+      ],
+      "reads": {
+        "r1": "We find powers of two numbers, 3 and \\(\\frac13\\), and look for patterns.",
+        "r2": "\\(x\\) is the exponent, from 1 to 4. One column is \\(3^x\\), the other \\(\\left(\\frac13\\right)^x\\).",
+        "r3": "Multiply by the base once more each row down. Or, after the 3 column, use reciprocals for the \\(\\frac13\\) column."
+      },
+      "monitor": {
+        "directionsCfs": "Fill both columns, then name one pattern: “As the exponent increases, the ___ column ___.”",
+        "grouping": "Alone: 2 minutes of quiet work time, then a whole-group discussion (IM).",
+        "strategies": "Who multiplies by 3 or by \\(\\frac13\\) each row down. Who uses reciprocals for the \\(\\frac13\\) column (ask if their answer makes sense, as IM says). Select students who name IM’s patterns: increase, decrease, reciprocals."
+      },
+      "synthesis": {
+        "prompts": [
+          "What happens to the 3 column as the exponent increases? Why?",
+          "What happens to the \\(\\frac13\\) column? Should the next value be bigger or smaller? Why?",
+          "How are the two columns related, row by row?"
+        ],
+        "stamps": [
+          "Each row down multiplies by 3, or by \\(\\frac13\\), once more.",
+          "Powers of \\(\\frac13\\) get smaller: they are the reciprocals of the powers of 3."
+        ]
+      },
+      "responses": [
+        "Ask: “What does the exponent tell you to do with \\(\\frac13\\)?” If they stall: “How did you get 9 in the 3 column?” Let the student say: “\\(\\left(\\frac13\\right)^2\\) is \\(\\frac13 \\boldcdot \\frac13\\), or \\(\\frac19\\).”",
+        "Say: “Sketch \\(\\frac19\\). What is one third of it?” Let the student split each ninth into three parts and say: “One third of \\(\\frac19\\) is \\(\\frac{1}{27}\\).”"
+      ]
+    },
+    "15.2": {
+      "stamp": "To evaluate an expression with a variable, put the value in for \\(x\\), then evaluate the exponent first. \\(3x^2\\) when \\(x\\) is 10 is 3 times 100, or 300. The 3 is the coefficient.",
+      "exemplar": {
+        "imResponse": [
+          "1. 300",
+          "2. \\(\\frac{1}{27}\\)",
+          "3. 16",
+          "4. \\(\\frac{1}{32}\\)",
+          "5. 10",
+          "6. \\(9\\frac{1}{128}\\)"
+        ],
+        "strongSentence": "For \\(3x^2\\) when \\(x\\) is 10, the exponent tells me to multiply 10 by itself 2 times, so \\(x^2\\) is 100 and \\(3x^2\\) is 300. When \\(x\\) is \\(\\frac19\\), \\(x^2\\) is \\(\\frac{1}{81}\\), so \\(3x^2\\) is \\(\\frac{1}{27}\\).",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 36,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Exponent first, then the other operation: \\(10^2\\) is 100, then 3 times 100 is 300.",
+        "Write the repeated factors: \\(\\left(\\frac12\\right)^3\\) is \\(\\frac12 \\boldcdot \\frac12 \\boldcdot \\frac12\\), or \\(\\frac18\\); then \\(\\frac18\\) divided by 4 is \\(\\frac{1}{32}\\).",
+        "Notice that 1 times itself any number of times is 1, so \\(9 + 1^7\\) is 10."
+      ],
+      "pairs": [
+        {
+          "error": "Multiplying by 3 first in \\(3x^2\\), then squaring: 900 instead of 300.",
+          "bpq": "What does the 2 square here: the 3, or just \\(x\\)?"
+        },
+        {
+          "error": "Reading the exponent as a factor: \\(\\left(\\frac19\\right)^2\\) as \\(\\frac29\\).",
+          "bpq": "What does the exponent 2 tell you to do with \\(\\frac19\\)?"
+        },
+        {
+          "error": "Reading \\(3x\\) as 3 next to the digits of \\(x\\), not 3 times \\(x\\).",
+          "bpq": "What operation sits between the 3 and \\(x\\)?"
+        }
+      ],
+      "reads": {
+        "r1": "We find the value of expressions when \\(x\\) is a given number.",
+        "r2": "Three expressions, \\(3x^2\\), \\(\\frac{x^3}{4}\\) and \\(9+x^7\\), each for a whole number and a fraction.",
+        "r3": "Put the number in for \\(x\\), evaluate the exponent first, then multiply, divide or add."
+      },
+      "monitor": {
+        "directionsCfs": "Put the number in for \\(x\\), and evaluate the exponent first. Name the coefficient in each expression.",
+        "grouping": "Alone: 5 minutes of quiet work time, then whole-class discussion (IM). Check in after the first 2–3 expressions (IM’s chunking support).",
+        "strategies": "Who squares first in \\(3x^2\\), and who multiplies by 3 first (900). Who writes fractions as repeated factors, like \\(\\frac19 \\boldcdot \\frac19\\). Who notices 1 to any power is 1."
+      },
+      "synthesis": {
+        "prompts": [
+          "In each expression, what is the coefficient?",
+          "Choose one expression. Describe the steps you carried out to evaluate it.",
+          "How is evaluating when \\(x\\) is a fraction similar to when \\(x\\) is a whole number? How is it different?"
+        ],
+        "stamps": [
+          "Evaluate the exponent first: \\(3x^2\\) means 3 times \\(x^2\\).",
+          "A coefficient next to a variable means multiply: \\(3x\\) is 3 times \\(x\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “What does the 2 square here: the 3, or just \\(x\\)?” If they stall: “In the last lesson, which did you do first?” Let the student say: “\\(10^2\\) is 100, then 3 times 100 is 300.”",
+        "Ask: “What does the exponent 2 tell you to do with \\(\\frac19\\)?” If they stall: “What did \\(10^2\\) mean?” Have the student write \\(\\frac19 \\boldcdot \\frac19\\), then multiply by 3.",
+        "Ask: “What operation sits between the 3 and \\(x\\)?” Have the student rewrite \\(3x^2\\) as \\(3 \\boldcdot x^2\\), then evaluate."
+      ]
+    },
+    "15.3": {
+      "stamp": "A solution is a value of \\(x\\) that makes both sides of the equation the same value. \\((\\frac25)^3\\) means \\(\\frac25 \\boldcdot \\frac25 \\boldcdot \\frac25\\), so the solution is \\(\\frac{8}{125}\\), not \\(\\frac{6}{15}\\).",
+      "exemplar": {
+        "imResponse": [
+          "1. 8",
+          "2. 4",
+          "3. 5",
+          "4. \\(\\frac{8}{125}\\)",
+          "5. \\(\\frac{4}{3}\\)",
+          "6. 6",
+          "7. 8",
+          "8. 2"
+        ],
+        "strongSentence": "2 is a solution to \\(4^3 = 8^x\\) because when \\(x\\) is 2, both sides have the same value, 64. The exponent tells me to multiply 8 by itself 2 times, so \\(8^2\\) is 64, and \\(4^3\\) is 64 too.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 40,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Guess and check: put a number from the list in for \\(x\\) and find the value of both sides.",
+        "Evaluate the side without \\(x\\) first: \\(4^3\\) is 64, then ask which power of 8 is 64.",
+        "Undo the square or cube: which number times itself makes 64? 8 times 8, so 8.",
+        "Use structure: \\(2 \\boldcdot 2^5\\) is one more factor of 2, so it is \\(2^6\\) and \\(x\\) is 6."
+      ],
+      "pairs": [
+        {
+          "error": "Reading the exponent as a factor: \\(\\frac{6}{15}\\) for \\(x = (\\frac25)^3\\).",
+          "bpq": "What does \\((\\frac25)^3\\) mean? Write it out."
+        },
+        {
+          "error": "Reading \\(2x\\) as \\(2^x\\): 4 for \\(2x = 2^4\\).",
+          "bpq": "Put 4 in for \\(x\\). Is \\(2x\\) the same as \\(2^4\\)?"
+        },
+        {
+          "error": "Halving instead of finding a number times itself: \\(\\frac89\\) for \\(\\frac{16}{9} = x^2\\).",
+          "bpq": "Try it: what is \\(\\frac89\\) times \\(\\frac89\\)?"
+        },
+        {
+          "error": "Language: “2 works,” with no reason about both sides.",
+          "bpq": "Works how? What is each side when \\(x\\) is 2?"
+        }
+      ],
+      "reads": {
+        "r1": "Find a number from the list that makes each equation true. Some numbers fit more than one equation, and some fit none.",
+        "r2": "Sometimes \\(x\\) is the base, like \\(x^2\\). Sometimes it is the exponent, like \\(2^x\\). In \\(2x\\), it has a coefficient: 2 times \\(x\\).",
+        "r3": "Put the number in for \\(x\\) and find the value of each side. If both sides have the same value, it is a solution."
+      },
+      "monitor": {
+        "directionsCfs": "Put your number in for \\(x\\). Show both sides have the same value: “___ is a solution to ___ because when x is ___, both sides have the same value, ___.”",
+        "grouping": "Alone: books closed for IM’s \\(x^2 = 100\\) launch, then quiet work time, then whole-class discussion (IM). Calculators are allowed (IM).",
+        "strategies": "Who tries list numbers until both sides match. Who evaluates the side without \\(x\\) first (\\(4^3\\) is 64). Who uses structure on \\(2 \\boldcdot 2^5 = 2^x\\). Note who picks \\(\\frac{6}{15}\\), 4 for \\(2x = 2^4\\), or \\(\\frac89\\)."
+      },
+      "synthesis": {
+        "prompts": [
+          "What is wrong with this statement: the solution to \\(x = (\\frac25)^3\\) is \\(\\frac{6}{15}\\)?",
+          "Explain what the equal sign in these equations tells us about the expressions on either side.",
+          "What was your strategy when \\(x\\) was the exponent?",
+          "Compare your strategy for \\(64 = x^2\\) with your strategy for \\(4^3 = 8^x\\)."
+        ],
+        "stamps": [
+          "A solution makes both sides the same value: \\(4^3\\) and \\(8^2\\) are both 64, so 2 is a solution.",
+          "\\((\\frac25)^3\\) is \\(\\frac25 \\boldcdot \\frac25 \\boldcdot \\frac25\\), or \\(\\frac{8}{125}\\), not \\(\\frac25 \\boldcdot 3\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “What does \\((\\frac25)^3\\) mean? Write it out.” Let the student write \\(\\frac25 \\boldcdot \\frac25 \\boldcdot \\frac25\\), find \\(\\frac{8}{125}\\), and say: “\\(\\frac{8}{125}\\) is the solution, not \\(\\frac{6}{15}\\).”",
+        "Ask: “Put 4 in for \\(x\\). Is \\(2x\\) the same as \\(2^4\\)?” If they stall: “What did the 3 in \\(3x^2\\) tell you to do?” Let the student find that \\(2x\\) must make 16.",
+        "Ask: “Try it: what is \\(\\frac89\\) times \\(\\frac89\\)?” If they stall: “Which number times itself makes 16?” Let the student test \\(\\frac43\\).",
+        "Ask: “Works how? What is each side when \\(x\\) is 2?” Have the student say: “2 is a solution because when \\(x\\) is 2, both sides have the same value, 64.”"
+      ]
+    }
+  }
+}

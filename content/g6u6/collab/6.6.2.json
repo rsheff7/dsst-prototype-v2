@@ -1,0 +1,181 @@
+{
+ "code": "6.6.2",
+ "status": "draft",
+ "reviewNotes": [
+  "Matched by Claude on 2026-12-12 for review. Each of Prep's 4B misconceptions (v13 pairs, by index) is linked to the Premo moment and pattern that describe the same student thinking; Prep's 4A strategies (v13 strategies, by index) are linked to the Premo patterns that describe the same approach.",
+  "2.1 pair 0 (changing a value so 3 + 4 = 5 is right) = m1, no pattern. Pair 1 (a false equation isn't an equation) = pattern 0, no moment. Strategy 0 (work out each side and compare) = pattern 1; strategy 2 (x · y = z) = pattern 2, the zero stretch.",
+  "2.2 pair 2 covers two IM ideas: no equation for Jada because none has division (m3) and 20x = 5 is impossible (m4, pattern 5). m3 is matched, since the pair's question is IM's “what operation is related to dividing”; pattern 5 is matched with it; m4 is under More. A reviewer may prefer m4 here. Pair 1 (5 · 20 = x for Andre) = pattern 4, no moment. Strategy 3 (tape diagram) = pattern 6.",
+  "2.3 pair 0 (following the operation symbol) = m5 and pattern 7 (16.7), with pattern 8 (1400) as also. Pair 1 (8c as 8 plus c) = m10 and pattern 9. Pair 2 (“works” with no check) = m9 and pattern 13. Strategy 0 (what the equation means) = pattern 10 (600, checked); strategy 1 (tape diagram) = pattern 11; strategy 4 (dividing fractions) = pattern 12.",
+  "2.3 More: m6 (Think Pair Share, listening in), m11 (the urge to confirm 0.1), m7 and m8 (running Collect and Display and its slipping). None is a student error Prep lists."
+ ],
+ "activities": {
+  "2.1": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m1",
+     "pattern": null,
+     "text": {
+      "pair": "Changing a value so \\(3 + 4 = 5\\) is “ri",
+      "moment": "Asked if \\(a + b = c\\) is true when \\(c\\"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": null,
+     "pattern": 0,
+     "text": {
+      "pair": "Thinking a false equation isn’t an equat",
+      "pattern": "“\\(3 + 4 = 5\\) isn’t an equation. It’s j"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 1,
+     "text": {
+      "strategy": "Work out the left side and compare: \\(3 ",
+      "pattern": "“False, because \\(3 + 4\\) is 7, not 5.”"
+     }
+    },
+    {
+     "strategy": 2,
+     "pattern": 2,
+     "text": {
+      "strategy": "The same for \\(x \\boldcdot y = z\\): \\(3 ",
+      "pattern": "“\\(x\\) is 0, \\(y\\) is 7, \\(z\\) is 0. Zer"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  },
+  "2.2": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m2",
+     "pattern": 3,
+     "text": {
+      "pair": "Choosing \\(x = 20 + 5\\) for Elena becaus",
+      "moment": "For Elena’s story, a student circles \\(x",
+      "pattern": "\\(x = 20 + 5\\) for Elena: “total means a"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": null,
+     "pattern": 4,
+     "text": {
+      "pair": "Choosing \\(5 \\boldcdot 20 = x\\) for Andr",
+      "pattern": "\\(5 \\boldcdot 20 = x\\) for Andre: “five "
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m3",
+     "pattern": 5,
+     "text": {
+      "pair": "Saying no equation fits Jada’s story, si",
+      "moment": "For Jada’s story, a student says: “It sa",
+      "pattern": "“\\(20x = 5\\) can’t be right. 20 times so"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 3,
+     "pattern": 6,
+     "text": {
+      "strategy": "Tape diagram: one tape for the total, sp",
+      "pattern": "A tape of 20 miles: one part 5, one part"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m4"
+    ],
+    "patterns": []
+   }
+  },
+  "2.3": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m5",
+     "pattern": 7,
+     "also": [
+      8
+     ],
+     "text": {
+      "pair": "Following the operation symbol: 16.7 for",
+      "moment": "For \\(12.6 = b + 4.1\\), a student circle",
+      "pattern": "16.7 for \\(12.6 = b + 4.1\\): “I added th",
+      "also": [
+       "1400 for \\(1000 - a = 400\\)."
+      ]
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m10",
+     "pattern": 9,
+     "text": {
+      "pair": "Reading \\(8c\\) as 8 plus \\(c\\), so \\(c\\)",
+      "moment": "For \\(8c = 8\\), a student writes \\(c = 0",
+      "pattern": "\\(c = 0\\) for \\(8c = 8\\): “8 and 0 is 8."
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m9",
+     "pattern": 13,
+     "text": {
+      "pair": "Saying a value “works” without showing t",
+      "moment": "Asked why 600 is correct for \\(1000 - a ",
+      "pattern": "“600 works.”"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 10,
+     "text": {
+      "strategy": "Think what the equation means: 1000 take",
+      "pattern": "“600, because \\(1000 - 600\\) is 400. Tha"
+     }
+    },
+    {
+     "strategy": 1,
+     "pattern": 11,
+     "text": {
+      "strategy": "Tape diagram: a total of 12.6 with parts",
+      "pattern": "A tape of 12.6 with parts 4.1 and \\(b\\)."
+     }
+    },
+    {
+     "strategy": 4,
+     "pattern": 12,
+     "text": {
+      "strategy": "Undo the multiplying: \\(\\frac{10}{9} \\di",
+      "pattern": "“For \\(\\frac23 \\boldcdot d = \\frac{10}{9"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m6",
+     "m11",
+     "m7",
+     "m8"
+    ],
+    "patterns": []
+   }
+  }
+ }
+}

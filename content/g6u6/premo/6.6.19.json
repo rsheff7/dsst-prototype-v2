@@ -1,0 +1,412 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Lesson 19 is the unit’s Let’s Put it to Work lesson. Unlike 6.3.17 and 6.5.15 it is one day, not optional, and IM prints minutes: 19.1 10, 19.2 15, 19.3 15, 40 minutes in all. It has no warm-up, no lesson synthesis, no cool-down and no student summary.",
+  "Crux is 19.3. 19.2 is where each student makes the mathematics (words, table, graph), and it is a fair alternative. But 19.3 carries goal 3, the goal about interpreting and critiquing representations out loud, and IM’s only English-learner support in the lesson (MLR7: Compare and Connect, at the launch) sits there. Neither 19.1 nor 19.2 has an English-learner support or an MLR, so the checker would not accept either as the crux.",
+  "Testable object: the variable labels. In 19.2 IM asks students to label what each column represents and to label their axes. In 19.3 the gallery walk asks readers “What is the independent variable in their relationship?” A display whose labels say only S and T, or nothing, can’t be read. So 19.1’s IM misconception (relating variables to columns) and 19.2’s labels are the upstream failures.",
+  "The CLO is built on goal 3 (interpret and critique, orally). IM gives no cool-down to decide between goals. Goal 2 (justify a match, orally) is 19.1’s; goal 1 (create a verbal description and a graph) is 19.2’s and has no mode.",
+  "MLR 7 is IM’s support for 19.3, at the launch. The run-routine (m6) follows it: display the list, ask IM’s question, record ideas, and after the gallery walk ask which details helped. The breakdown (m7) is the gallery walk turning into looking, not comparing: sticky notes that only praise.",
+  "IM’s moments: m1 (19.1 variables and columns), m2 (Take Turns slipping, from the routine’s definition), m3 (19.2, IM’s worked inches example), m5 (19.2 scaling the axes), m6 and m7 (MLR 7), m8 (19.3, IM’s 19.1 misconception met again at a display). Premo’s: m4 (the 300 row), m9 (the language moment), m10 (critique about looks).",
+  "unit.json’s language progression and terminology list nothing for Lesson 19. The precise terms come from Lesson 16’s (independent variable, dependent variable receptive; relationship productive).",
+  "Math checked for all nine equations, the 60 row and the 300 row: S − 2 = T 58 and 302; G = J + 13 73 and 287; P = I − 47.50 12.50 and 347.50; C + 273.15 = K 333.15 and 26.85; e = 6s 360 and 50; m = 8.96V 537.6 and about 33.48 (300 ÷ 8.96 = 33.482…); y = x/12 5 and 3,600; t = d/2.5 24 and 750; g = 28.35z 1,701 and about 10.58 (300 ÷ 28.35 = 10.582…). Every 19.1 table fits its equation (see the TG notes).",
+  "Possible issues in IM’s text, kept as written: 19.3’s task says “your assigned relationships,” plural, though each student has one. G = J + 13 holds only for dates from 1900 to 2099; IM doesn’t say so. m = 8.96V gives no units (grams and cubic centimeters fit copper’s density). IM’s worked example gives 118.11 inches for 300 cm, with “≈”."
+ ],
+ "crux": "19.3",
+ "cruxWhy": "19.3 is where students read each other’s displays and say, out loud, what another relationship’s variables are and what would make it clearer. IM’s only English-learner support, MLR 7, sits there.",
+ "object": {
+  "name": "the variable labels",
+  "what": "In 19.2 each student labels both columns of their table, and both axes of their graph, with what the variable counts. In 19.3 readers must name the independent and dependent variables from them."
+ },
+ "goal": "Students show one relationship as an equation, in words, as a table and as a graph. They read classmates’ displays and say out loud what the variables are and what would make it clearer.",
+ "rigorCheck": "Does every student still label both variables with what they count, and does every student name another display’s independent and dependent variables out loud?",
+ "watchFor": {
+  "19.1": "“3 − 2 = 1, not 5, so Table 7 doesn’t match.” The right column’s number went in for S.",
+  "19.2": "A table headed “independent variable: S” and “dependent variable: T,” with nothing about sides or triangles.",
+  "19.3": "Sticky notes that say “Cool graph!” and name no variable."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "19.1",
+   "kind": "im-misconception",
+   "see": "A pair tests S − 2 = T on Table 7. One partner puts the 3 in for S: “3 − 2 = 1, not 5. No match.”",
+   "means": "Testing a row in the equation is a strong move. They put the dependent variable’s value in for S, so the right match looks wrong.",
+   "say": "Which letter do you start with? Which one do you get?",
+   "dont": "Tell them the left column is S.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may struggle to relate the variables in the equation to the columns of the table.",
+   "rehearse": true,
+   "criteria": [
+    "Credited testing a row in the equation",
+    "Asked which letter is found from the other",
+    "Didn’t match the columns for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "19.1",
+   "kind": "routine-breakdown",
+   "routine": "Take Turns",
+   "see": "One partner calls out match after match. The other copies the table numbers and says nothing.",
+   "means": "Take Turns has slipped: one student is doing the matching and explaining, so the partner never checks or disagrees.",
+   "say": "Whose turn is it? Tell your partner why that one matches.",
+   "dont": "Let it go because the matches are right.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "limits the phenomenon where one student takes over and the other does not participate."
+  },
+  {
+   "id": "m3",
+   "activityId": "19.2",
+   "kind": "im-misconception",
+   "see": "A student with S − 2 = T has copied 5 | 3, 20 | 18, 36 | 34, then stops at “independent variable: ____.”",
+   "means": "Their rows are right. The header asks what the column counts, a word they haven’t met in a table before.",
+   "say": "Look at the inches example. What did it write here?",
+   "dont": "Write “number of sides” in the header for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "and point out which part of the example corresponds to the question they are on.",
+   "rehearse": true,
+   "criteria": [
+    "Kept their copied rows as right",
+    "Pointed to the matching part of IM’s example",
+    "Didn’t write the label for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "19.2",
+   "kind": "student-thinking",
+   "see": "A student fills the last row of the S − 2 = T table: 298 next to the 300.",
+   "means": "They used the equation, which is the right idea. But 300 is in the triangles column, so it is a T, not an S.",
+   "say": "Is 300 sides or triangles? Which letter is it?",
+   "dont": "Tell them to add 2.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m5",
+   "activityId": "19.2",
+   "kind": "im-misconception",
+   "see": "A student numbers both axes 1, 2, 3 by ones and runs out of graph paper at 30.",
+   "means": "They know how to number an axis. Their points go past 300, so counting by ones can’t fit.",
+   "say": "What’s the biggest number you need? What could you count by?",
+   "dont": "Number the axes for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Prompt them to think about the maximum value they want to represent on each axis and what number they could count by to get to that maximum value in the amount of space they have."
+  },
+  {
+   "id": "m6",
+   "activityId": "19.3",
+   "kind": "run-routine",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Students have their 19.2 work. The list of display items is up. Nobody has started a display.",
+   "say": "What details could help a reader understand your relationship?",
+   "runSheet": [
+    {
+     "step": "Display the list of items each display includes: the equation with each variable explained, the relationship in words, the table, the graph."
+    },
+    {
+     "step": "Ask IM’s question: “what kinds of details could you include on your display to help a reader understand what you have learned about your assigned relationship?”"
+    },
+    {
+     "step": "Record ideas for all to see, such as arrows from a row to its point, notes on each variable, color, an order."
+    },
+    {
+     "step": "After the gallery walk, ask which details on other displays helped them understand."
+    }
+   ],
+   "means": "Compare and Connect (MLR 7) has students think about a reader before they make the display. Then they look for which details helped them understand others’.",
+   "dont": "Hand out markers and skip the question about details.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Use this routine to help students consider audience when preparing to display their work.",
+   "rehearse": true,
+   "criteria": [
+    "Showed the list of display items first",
+    "Recorded students’ ideas for details where all can see",
+    "Planned to ask which details helped, after the walk"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "19.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "In the gallery walk, sticky notes pile up: “Cool graph!” “Nice job!” Nobody compares a display with their own.",
+   "means": "Compare and Connect (MLR 7) has slipped into looking: students praise displays but don’t compare representations or name variables.",
+   "say": "Pick one display. What’s the same as yours? What’s different?",
+   "dont": "Let the walk run because everyone is moving.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "as they identify, compare, and contrast different mathematical approaches, representations, and language.",
+   "rehearse": true,
+   "criteria": [
+    "Stopped the walk when notes only praised",
+    "Asked for a comparison with their own relationship",
+    "Didn’t write a better note for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "19.3",
+   "kind": "student-thinking",
+   "see": "At the C + 273.15 = K display, a reader says: “C is the dependent variable. It comes first.”",
+   "means": "They know a relationship has one of each. They chose by position, not by which temperature is found from the other.",
+   "say": "Read their table’s labels. Which temperature do they start with?",
+   "dont": "Tell them K is the dependent variable.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Remind them that when we have one variable expressed in terms of the other variable, we call the former the dependent variable and the latter the independent variable.",
+   "rehearse": true,
+   "criteria": [
+    "Kept “one of each” as right",
+    "Sent them to the display’s labels and table",
+    "Didn’t name the dependent variable for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "19.3",
+   "kind": "language",
+   "routine": "MLR7: Compare and Connect",
+   "see": "At the G = J + 13 display, a reader whose relationship is C + 273.15 = K says: “Same as ours. It’s plus.”",
+   "means": "They see the shared structure: each relationship adds a number. They haven’t named the variables or what a row means.",
+   "byBand": {
+    "emerging": {
+     "say": "Same how? Point to their independent variable. What is it?",
+     "move": "They point to the column label, then say the variables with their level’s supports. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point to the column labels on the display, then to one row and its point on the graph."
+    },
+    "developing": {
+     "say": "Same how? Name their independent and dependent variables.",
+     "move": "They name both variables with the frame, then say what one row means. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "Same how, and what’s different? Use both variables.",
+     "move": "They name both variables, say why the dependent one is found from the other, and compare. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say “Right, both add a number” and move on.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question, same how",
+    "Gave their level’s way in: point, frame, or compare",
+    "Didn’t name the variables for them"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "19.3",
+   "kind": "student-thinking",
+   "see": "A sticky note on the e = 6s display: “Make it neater.”",
+   "means": "They know a display should be clear for a reader. The note is about looks, not about the relationship.",
+   "say": "What would help a reader find the dependent variable?",
+   "dont": "Tell them the note is fine.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "19.1",
+   "type": "build",
+   "says": "“5 − 2 = 3, 20 − 2 = 18, 36 − 2 = 34. Table 7 is S − 2 = T.”",
+   "why": "They test every row in the equation.",
+   "shows": "They can substitute a value and check a match.",
+   "from": "premo"
+  },
+  {
+   "activityId": "19.1",
+   "type": "build",
+   "says": "“Dividing by 2.5 makes the numbers smaller, so t = d/2.5 is Table 1 or Table 4.”",
+   "why": "They use the operation to narrow down the tables.",
+   "shows": "They see structure before they calculate.",
+   "from": "im",
+   "evidence": "such as recognizing whether the values for the dependent variable should be greater or less than the corresponding values for the independent variable, based on the operation in the equation."
+  },
+  {
+   "activityId": "19.1",
+   "type": "error",
+   "says": "“3 − 2 = 1, not 5, so Table 7 doesn’t match S − 2 = T.”",
+   "why": "The right column’s number went in for S.",
+   "shows": "They test a match by substituting.",
+   "from": "im",
+   "evidence": "Some students may struggle to relate the variables in the equation to the columns of the table."
+  },
+  {
+   "activityId": "19.2",
+   "type": "almost",
+   "says": "“The triangles are the sides minus 2.”",
+   "why": "They say the relationship in everyday words, not with “difference.”",
+   "shows": "They read the equation in its situation.",
+   "from": "premo"
+  },
+  {
+   "activityId": "19.2",
+   "type": "almost",
+   "says": "A table headed “independent variable: S” and “dependent variable: T.”",
+   "why": "They name the letters, not what the letters count.",
+   "shows": "They put each variable in the right column.",
+   "from": "premo"
+  },
+  {
+   "activityId": "19.2",
+   "type": "error",
+   "says": "“300 − 2 = 298,” written next to the 300.",
+   "why": "They evaluate when the 300 is a T, so they must solve.",
+   "shows": "They use the equation to fill a row.",
+   "from": "premo"
+  },
+  {
+   "activityId": "19.2",
+   "type": "error",
+   "says": "Axes numbered 1, 2, 3 by ones, running out at 30.",
+   "why": "They have always had axes already numbered.",
+   "shows": "They can number an axis evenly.",
+   "from": "im",
+   "evidence": "Some students may struggle with setting up their graph from scratch on graph paper."
+  },
+  {
+   "activityId": "19.2",
+   "type": "build",
+   "says": "“60 − 2 = 58, and 300 + 2 = 302.”",
+   "why": "They evaluate for the 60 and solve for the 300.",
+   "shows": "They know which variable each number is.",
+   "from": "im",
+   "evidence": "The last two rows of the table above, because"
+  },
+  {
+   "activityId": "19.3",
+   "type": "error",
+   "says": "“C is the dependent variable. It comes first.”",
+   "why": "They choose by where the letter sits, not by which is found from the other.",
+   "shows": "They know a relationship has one of each.",
+   "from": "im",
+   "evidence": "Remind them that when we have one variable expressed in terms of the other variable, we call the former the dependent variable and the latter the independent variable."
+  },
+  {
+   "activityId": "19.3",
+   "type": "language",
+   "says": "“Same as ours. It’s plus.”",
+   "why": "They see the shared structure but don’t name the variables.",
+   "shows": "They compare two equations’ operations.",
+   "from": "premo"
+  },
+  {
+   "activityId": "19.3",
+   "type": "build",
+   "says": "“Their independent variable is the number of eggs. 36 eggs make 3 dozen.”",
+   "why": "They read the labels and say what a row means.",
+   "shows": "They interpret another student’s table in its situation.",
+   "from": "im",
+   "evidence": "What is the independent variable in their relationship? What is the dependent variable?"
+  },
+  {
+   "activityId": "19.3",
+   "type": "stretch",
+   "says": "“Ours multiplies and theirs adds. Both graphs go up, but theirs starts at 13.”",
+   "why": "They compare the equations and the graphs together.",
+   "shows": "They connect one representation to another across relationships.",
+   "from": "im",
+   "evidence": "What is the same about their relationship and your relationship? What is different?"
+  },
+  {
+   "activityId": "19.3",
+   "type": "language",
+   "says": "“Make it neater.”",
+   "why": "A critique about looks, with no words for the relationship.",
+   "shows": "They know a display should be clear for a reader.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Each student has one equation, such as S − 2 = T for sides and triangles. They copy the three rows they matched, then fill the two headers: “independent variable: ____” and “dependent variable: ____.”",
+  "question": "What will most students write in the two headers?",
+  "countQuestion": "How many students will label both columns with what they count, not just a letter?",
+  "countUnit": "students will label both columns with what they count.",
+  "tell": "If few do, readers in the gallery walk can’t name the variables. Rehearse the header moment: the second you’ll rehearse.",
+  "activityIds": [
+   "19.2",
+   "19.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR7: Compare and Connect",
+  "phase": "launch",
+  "produceToday": [
+   "independent variable",
+   "dependent variable",
+   "relationship"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "At a display, they point to the column labels, then to one row and its point. They say the variables with the frame. They can work it out first in any language they share with a partner.",
+    "frame": "The independent variable is ___. The dependent variable is ___.",
+    "does": "They can point to a display’s two columns and their labels.",
+    "reaching": "Naming which variable is found from the other.",
+    "stretch": "This row means ___ gives ___ in their situation."
+   },
+   "developing": {
+    "entry": "At a display, they name both variables with the frame, then say what one row means. They can work it out first in any language they share with a partner.",
+    "frame": "In their relationship, the independent variable is ___, and the dependent variable is ___.",
+    "does": "They can name both variables from a display’s labels.",
+    "reaching": "Saying what one row means in the situation.",
+    "stretch": "Their relationship is like ours because ___, but different because ___."
+   },
+   "expanding": {
+    "entry": "At a display, they name both variables, say why, compare with their own relationship, and suggest one clearer detail. They can work it out first in any language they share with a partner.",
+    "frame": "In their relationship, the independent variable is ___ and the dependent variable is ___, because ___ is found from ___.",
+    "does": "They can name both variables and say what a row means.",
+    "reaching": "Critiquing a display: what a reader still can’t tell.",
+    "stretch": "They could add ___ so that a reader sees ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "19.1",
+   "note": "If short of time, pairs match only the equation they will study in 19.2, plus two more. Keep the turn-taking."
+  },
+  {
+   "activityId": "19.2",
+   "note": "If short of time, skip the 60 row and keep the 300 row. Never cut the labels on the table and the axes: 19.3 depends on them."
+  },
+  {
+   "activityId": "19.3",
+   "note": "If short of time, skip the research IM suggests. Never cut the gallery walk or the question about the independent variable."
+  }
+ ],
+ "neverCut": [
+  "Both columns labeled with what they count",
+  "Labeled axes on every graph",
+  "Gallery walk: name their independent variable",
+  "One sticky note that asks or suggests"
+ ],
+ "inClass": {
+  "launch": "“Make your display for a reader who doesn’t know your relationship. Then read others: name their variables, and what a row means.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m7",
+   "m8",
+   "m9"
+  ],
+  "sequence": [
+   "A reader who named a display’s variables by position",
+   "A reader who named them from the labels and a row",
+   "A student whose display’s details helped others"
+  ]
+ },
+ "beforeClass": [
+  "One day, three activities: 19.1 10 minutes, 19.2 15, 19.3 15 (IM). IM gives no warm-up, lesson synthesis or cool-down.",
+  "Decide who gets which of the nine equations. Every equation needs at least one student (IM).",
+  "Graph paper, sticky notes, and tools for a visual display: chart paper and markers, or a shared drawing tool (IM). Calculators for 19.1 (IM).",
+  "Prepare IM’s worked example for 2.54i = c, to show students unsure what a step asks.",
+  "Post the list of items each display includes, and clear wall space for the gallery walk."
+ ]
+}

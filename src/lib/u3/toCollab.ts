@@ -25,6 +25,21 @@ import type { V13Lesson } from './v13Types';
 import type { CollabMatch } from './collabMatch';
 import type { DecisionScenario, ScenarioType, TeacherMove } from '@/lib/types';
 
+const SUP: Record<string, string> = {
+  '0': '⁰', '1': '¹', '2': '²', '3': '³', '4': '⁴', '5': '⁵', '6': '⁶', '7': '⁷', '8': '⁸', '9': '⁹',
+  '+': '⁺', '-': '⁻', '=': '⁼', '(': '⁽', ')': '⁾', n: 'ⁿ', x: 'ˣ', a: 'ᵃ', b: 'ᵇ', d: 'ᵈ', m: 'ᵐ', i: 'ⁱ', k: 'ᵏ', t: 'ᵗ', y: 'ʸ',
+};
+/** Exponents in TeX as superscript characters: 3^2 → 3², 2^{20} → 2²⁰, 3^x → 3ˣ. An exponent
+ * with a symbol that has no superscript character keeps the caret: 2^{p/q} → 2^(p/q). */
+export function superscripts(tex: string): string {
+  return tex.replace(/\^\s*(?:\{([^{}]*)\}|([0-9a-zA-Z]))/g, (_m, braced: string | undefined, one: string | undefined) => {
+    const e = (braced ?? one ?? '').replace(/\s+/g, '');
+    const chars = [...e];
+    if (chars.length && chars.every((c) => SUP[c])) return chars.map((c) => SUP[c]).join('');
+    return braced != null ? `^(${e})` : `^${e}`;
+  });
+}
+
 /** IM's \( … \) math as plain text, since the tools render strings (MathText's rules). */
 export function plainMath(text: string): string {
   // A whole number before a fraction is a mixed number, written inside the math (1\frac{1}{2})
@@ -34,11 +49,18 @@ export function plainMath(text: string): string {
     return `${g(a)}/${g(b)}`;
   };
   return text
+    // IM's titles and goals write some maths as $x+p=q$ (see MathText): read it as \( … \).
+    .replace(/(?<![\\\w])\$(?=[a-zA-Z\\])([^$\n]*?\S)\$/g, '\\($1\\)')
     .replace(/(\d)\\\((\s*\\frac)/g, '$1 \\($2')
     .replace(/\\\$/g, '$')
     .replace(/\\\(([\s\S]*?)\\\)/g, (_, tex: string) =>
     tex
       .replace(/\\displaystyle\s*/g, '')
+      .replace(/\\dfrac/g, '\\frac')
+      // IM's fill-in boxes (6.6.14) and its script l for length (6.6.18).
+      .replace(/\\boxed\s*\{\s*\\phantom\s*\{[^{}]*\}\s*\}/g, '□')
+      .replace(/\\ell\b/g, 'ℓ')
+      .replace(/[\s\S]*/, superscripts)
       .replace(/(\d)\s*\\frac/g, '$1 \\frac')
       .replace(/\\frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}/g, (_m, a: string, b: string) => frac(a, b))
       .replace(/\\frac\s*(\S)\s*(\S)/g, '$1/$2')
@@ -131,9 +153,10 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
     const mlr = a.routines.map(mlrOf).find(Boolean);
     return {
       id: a.id,
-      title: a.title,
+      title: plainMath(a.title),
       function: (SLOT_FUNCTION[a.slot] ?? 'Activity') as ActivityFunction,
-      duration: `${a.minutes} min`,
+      // Empty where IM prints no time (6.5.15): the tools show nothing then.
+      duration: a.minutes == null ? '' : `${a.minutes} min`,
       grouping: groupingShort(actPlan(a.id)?.grouping),
       language_demand: undefined as unknown as Activity['language_demand'],
       function_summary: t(premo.watchFor[a.id]),
@@ -381,7 +404,7 @@ export function u3ToCollab(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson | 
   const synthesis = v13?.lessonSynthesis.length ? v13.lessonSynthesis : im.lessonSynthesis;
 
   return {
-    meta: { grade, unit, lesson_number: num, lesson_title: im.title, total_time: `${totalMinutes} min${optionalMinutes ? ` (+${optionalMinutes} optional)` : ''}` },
+    meta: { grade, unit, lesson_number: num, lesson_title: plainMath(im.title), total_time: totalMinutes || optionalMinutes ? `${totalMinutes} min${optionalMinutes ? ` (+${optionalMinutes} optional)` : ''}` : '' },
     arc_statement: t(plan.story),
     // The tools print "By the end of the lesson, students can …", so drop the goal's own subject.
     destination: t(premo.goal).replace(/^Students (will )?/, ''),

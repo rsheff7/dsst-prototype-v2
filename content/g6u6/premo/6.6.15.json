@@ -1,0 +1,420 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 15.3, not 15.2. 15.3 carries IM’s second goal (determine whether a given value is a solution to an equation that includes an exponent) and first learning target, it is the longest activity, and the cool-down (True Statements: match four equations to solutions) tests it. 15.2 carries goal 3, evaluating expressions; it feeds the crux, because testing a number in an equation means evaluating both sides.",
+  "Testable object: the eight matches, each student’s number from the list for each of 15.3’s equations. IM’s Clarify, Critique, Correct support tests it directly: before pairs share, the class fixes a flawed statement that picks \\(\\frac{6}{15}\\) for \\(x = (\\frac25)^3\\).",
+  "IM gives 15.3 no anticipated misconceptions. Its own error is the one in the MLR 3 support (the exponent read as a factor). Premo’s 15.3 moments: \\(2x = 2^4\\) answered 4 (\\(2x\\) read as \\(2^x\\), the 15.2 coefficient misconception carried over) and \\(\\frac{16}{9} = x^2\\) answered \\(\\frac89\\) (halving). Both distractors are on IM’s list; IM doesn’t say why they are there.",
+  "IM’s own moments used: the order-of-operations misconception (m1) and the \\(3x\\)-as-digits misconception (m8) in 15.2, the fraction-of-a-fraction sketch (m10) in 15.1, and the Clarify, Critique, Correct run (m4) and breakdown (m5, from the routine catalog).",
+  "Premo’s moments: the 15.1 column multiplied by the exponent (m7), \\(\\left(\\frac19\\right)^2\\) read as \\(\\frac29\\) in 15.2 (m2, rehearsed as the upstream failure behind the \\(\\frac{6}{15}\\) error), m3, m9, and the language moment m6.",
+  "Rehearsed, in class order: m1 and m2 upstream in 15.2; m3, m4, m5 and m6 at the crux.",
+  "m8’s see (“\\(310^2\\)” for \\(3x^2\\) when \\(x\\) is 10) applies IM’s \\(3x\\)-means-35 example to this task’s numbers; IM gives only the \\(x = 5\\) example.",
+  "15.3’s narrative notes some equations also have negative solutions; students consider positive values only. Nothing here mentions negatives.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person. The 15.3 extension response says “the kite in the picture”; IM’s wording, kept."
+ ],
+ "crux": "15.3",
+ "cruxWhy": "15.3 is where students decide which number from a list is a solution to an equation with an exponent. That is IM’s second goal and first learning target. The cool-down, True Statements, asks the same thing with four new equations. IM’s language support, Clarify, Critique, Correct (MLR 3), sits in 15.3’s closing discussion.",
+ "object": {
+  "name": "the eight matches",
+  "what": "Each student’s number from the list for each of 15.3’s eight equations. Before pairs share them, the class fixes a flawed statement that picks \\(\\frac{6}{15}\\) for \\(x = (\\frac25)^3\\)."
+ },
+ "goal": "Students decide whether a number is a solution to an equation with an exponent by finding the value of both sides. They evaluate expressions with a variable and an exponent in the right order.",
+ "rigorCheck": "Does every student still make all eight matches from the list, and fix the flawed \\(\\frac{6}{15}\\) statement before pairs share?",
+ "watchFor": {
+  "15.1": "The \\(\\frac13\\) column grows: \\(\\frac13\\), \\(\\frac23\\), 1, \\(\\frac43\\).",
+  "15.2": "900 for \\(3x^2\\) when \\(x\\) is 10: the 3 multiplied before squaring.",
+  "15.3": "\\(\\frac{6}{15}\\) for \\(x = (\\frac25)^3\\), or 4 for \\(2x = 2^4\\)."
+ },
+ "moments": [
+  {
+   "id": "m7",
+   "activityId": "15.1",
+   "kind": "student-thinking",
+   "see": "In the \\(\\left(\\frac13\\right)^x\\) column, a student writes \\(\\frac13\\), \\(\\frac23\\), 1, \\(\\frac43\\).",
+   "means": "They multiplied \\(\\frac13\\) by the exponent, not by itself. Each row down multiplies by another factor of \\(\\frac13\\).",
+   "say": "What does the exponent tell you to do with \\(\\frac13\\)?",
+   "dont": "Fill in \\(\\frac19\\) for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m10",
+   "activityId": "15.1",
+   "kind": "im-misconception",
+   "see": "A student has \\(\\frac19\\) in the second row and stops at the third.",
+   "means": "They know the next factor is \\(\\frac13\\). Finding a fraction of a fraction is the hard part, and IM suggests a sketch.",
+   "say": "Sketch \\(\\frac19\\). What is one third of it?",
+   "dont": "Tell them to multiply the denominators.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may need to sketch a diagram to help them find a fraction of another fraction."
+  },
+  {
+   "id": "m1",
+   "activityId": "15.2",
+   "kind": "im-misconception",
+   "see": "For \\(3x^2\\) when \\(x\\) is 10, a student writes 900.",
+   "means": "They multiplied 3 by 10 first, then squared 30. The exponent applies only to \\(x\\); the 3 multiplies the result.",
+   "say": "What does the 2 square here: the 3, or just \\(x\\)?",
+   "dont": "Write \\(3 \\boldcdot 100\\) for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may use the wrong order when evaluating expressions, such as in multiplying by 3 first in \\(3x^2\\) and then squaring.",
+   "rehearse": true,
+   "criteria": [
+    "Asked what the exponent applies to",
+    "Pointed them back to evaluating the exponent first, as in the last lesson",
+    "Didn’t do the multiplication for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "15.2",
+   "kind": "im-misconception",
+   "see": "For \\(3x^2\\) when \\(x\\) is 10, a student writes \\(310^2\\).",
+   "means": "They read \\(3x\\) as 3 written next to the digits of \\(x\\). With no symbol between them, the coefficient tells us to multiply.",
+   "say": "What operation sits between the 3 and \\(x\\)?",
+   "dont": "Write the multiplication dot in for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may interpret an expression like \\(3x\\) as meaning 3 next to the digit \\(x\\) instead of as multiplication."
+  },
+  {
+   "id": "m2",
+   "activityId": "15.2",
+   "kind": "student-thinking",
+   "see": "For \\(3x^2\\) when \\(x\\) is \\(\\frac19\\), a student writes \\(3 \\boldcdot \\frac29\\).",
+   "means": "They read the exponent 2 as times 2. \\(\\left(\\frac19\\right)^2\\) means \\(\\frac19 \\boldcdot \\frac19\\), which is \\(\\frac{1}{81}\\). It is the same slip as \\(\\frac{6}{15}\\) in 15.3.",
+   "say": "What does the exponent 2 tell you to do with \\(\\frac19\\)?",
+   "dont": "Write \\(\\frac19 \\boldcdot \\frac19\\) for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what the exponent means",
+    "Had them write the repeated factors themselves",
+    "Didn’t write the multiplication for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "15.3",
+   "kind": "student-thinking",
+   "see": "For \\(2x = 2^4\\), a student picks 4 from the list.",
+   "means": "They read \\(2x\\) as \\(2^x\\). Here 2 is a coefficient: \\(2x\\) means 2 times \\(x\\), so \\(2x\\) must make 16.",
+   "say": "Put 4 in for \\(x\\). Is \\(2x\\) the same as \\(2^4\\)?",
+   "dont": "Tell them the solution is 8.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what the 2 next to \\(x\\) means",
+    "Had them test their number on both sides",
+    "Didn’t give them the solution"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "15.3",
+   "kind": "student-thinking",
+   "see": "For \\(\\frac{16}{9} = x^2\\), a student picks \\(\\frac89\\).",
+   "means": "They halved \\(\\frac{16}{9}\\), reading \\(x^2\\) as 2 times \\(x\\). A solution times itself must make \\(\\frac{16}{9}\\).",
+   "say": "Try it: what is \\(\\frac89\\) times \\(\\frac89\\)?",
+   "dont": "Cross it out and write \\(\\frac43\\).",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m4",
+   "activityId": "15.3",
+   "kind": "run-routine",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "Students have their eight matches. Before anyone shares, you show IM’s flawed statement about \\(x = (\\frac25)^3\\).",
+   "means": "Clarify, Critique, Correct (MLR 3) gives students someone else’s flawed reasoning to fix. This one reads the exponent 3 as times 3. IM says to listen for pairs who clarify the meaning of exponents and the equal sign.",
+   "say": "Here’s someone’s solution. What’s wrong with it?",
+   "runSheet": [
+    {
+     "step": "Before pairs share, show the flawed statement: the solution to \\(x = (\\frac{2}{5})^3\\) is \\(\\frac{6}{15}\\)."
+    },
+    {
+     "step": "Pairs identify the error and critique the reasoning."
+    },
+    {
+     "step": "Listen for pairs who clarify what the exponent means: \\(\\frac25 \\boldcdot \\frac25 \\boldcdot \\frac25\\), not \\(\\frac25 \\boldcdot 3\\)."
+    },
+    {
+     "step": "Pairs revise the statement so it is true."
+    },
+    {
+     "step": "A few pairs read theirs aloud, then the class shares strategies."
+    }
+   ],
+   "dont": "Skip the flawed statement and go straight to students’ matches.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask students to identify the error, critique the reasoning, and revise the original statement.",
+   "rehearse": true,
+   "criteria": [
+    "Showed the flawed statement before students shared their own matches",
+    "Had pairs find the error and revise the statement",
+    "Listened for pairs who clarified what the exponent means"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "15.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "Pairs read the flawed statement, then look up at you. You start writing \\(\\frac25 \\boldcdot \\frac25 \\boldcdot \\frac25\\) on the board.",
+   "means": "The flawed statement is there for students to improve. If you fix it, they only copy.",
+   "say": "What would you change? Fix it with your partner first.",
+   "dont": "Correct the statement for the class.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "for students to improve upon the written work by correcting errors and clarifying meaning.",
+   "rehearse": true,
+   "criteria": [
+    "Handed the flawed statement back to the pairs",
+    "Gave partners time to fix it together first",
+    "Didn’t write the corrected work on the board"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "15.3",
+   "kind": "language",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "Fixing the flawed statement, a student says: “It’s wrong. It’s not times 3.”",
+   "means": "They see the error. Saying what the exponent means instead, and whether \\(\\frac{6}{15}\\) makes both sides the same value, is the next step.",
+   "byBand": {
+    "emerging": {
+     "say": "Not times 3. Then what? Show me with \\(\\frac25\\).",
+     "move": "They write \\(\\frac25\\) as many times as the exponent says, point to each factor, and say or write whether \\(\\frac{6}{15}\\) is a solution. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write \\(\\frac25\\) three times with dots between, then circle the number in the list that matches."
+    },
+    "developing": {
+     "say": "Not times 3. Then what does the exponent mean? Use your supports.",
+     "move": "With their supports, they tell a partner what the exponent means and whether \\(\\frac{6}{15}\\) makes both sides the same value. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "Not times 3. Then what? Revise the whole statement.",
+     "move": "They rewrite the statement so it is true, with its reason, read it to another pair, and make it clearer once. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the corrected statement for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: what the exponent means here",
+    "Matched the way in to the student’s level",
+    "Didn’t say the corrected statement for them"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "15.1",
+   "type": "build",
+   "says": "“The 3 column gets bigger and the \\(\\frac13\\) column gets smaller.”",
+   "why": "They compared the columns as the exponent increases.",
+   "shows": "A number less than 1 shrinks when raised to a higher power, which the lesson synthesis returns to.",
+   "from": "im",
+   "evidence": "The products in the \\(\\frac13\\) column decrease in value as the exponent increases."
+  },
+  {
+   "activityId": "15.1",
+   "type": "error",
+   "says": "\\(\\frac13\\), \\(\\frac23\\), 1, \\(\\frac43\\) in the \\(\\left(\\frac13\\right)^x\\) column.",
+   "why": "They multiplied \\(\\frac13\\) by the exponent.",
+   "shows": "They know the value changes with the exponent. Repeated factors are next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "15.1",
+   "type": "stretch",
+   "says": "“The \\(\\frac13\\) column is just 1 over the 3 column.”",
+   "why": "They spotted the shortcut IM mentions, so they stopped multiplying.",
+   "shows": "Reciprocals. IM says to check their answers still make sense.",
+   "from": "im",
+   "evidence": "The products in the \\(\\frac13\\) column are reciprocals of the products in the corresponding 3 column."
+  },
+  {
+   "activityId": "15.2",
+   "type": "error",
+   "says": "900 for \\(3x^2\\) when \\(x\\) is 10.",
+   "why": "They worked left to right: 3 times 10, then squared.",
+   "shows": "They put 10 in for \\(x\\) correctly. The order is the next step.",
+   "from": "im",
+   "evidence": "multiplying by 3 first in \\(3x^2\\) and then squaring"
+  },
+  {
+   "activityId": "15.2",
+   "type": "almost",
+   "says": "\\(3 \\boldcdot \\frac29\\) for \\(3x^2\\) when \\(x\\) is \\(\\frac19\\).",
+   "why": "They read the exponent 2 as times 2.",
+   "shows": "They know the 3 multiplies and the exponent comes first. What the exponent means is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "15.2",
+   "type": "build",
+   "says": "“I needed to first evaluate the exponent.”",
+   "why": "They used the order from the last lesson.",
+   "shows": "The conventional order, in their own words.",
+   "from": "im",
+   "evidence": "I needed to first evaluate the exponent."
+  },
+  {
+   "activityId": "15.2",
+   "type": "language",
+   "says": "“The 3 is the number in front.”",
+   "why": "“Coefficient” isn’t their word yet.",
+   "shows": "They know which part of \\(3x^2\\) is the coefficient.",
+   "from": "premo"
+  },
+  {
+   "activityId": "15.3",
+   "type": "error",
+   "says": "\\(\\frac{6}{15}\\) for \\(x = (\\frac25)^3\\).",
+   "why": "They multiplied \\(\\frac25\\) by the exponent.",
+   "shows": "They know the exponent changes \\(\\frac25\\). Repeated factors are next.",
+   "from": "im",
+   "evidence": "is \\(\\frac{6}{15}\\) because \\((\\frac{2}{5})^3\\) is equivalent to \\(\\frac{2}{5} \\boldcdot 3\\), which is \\(\\frac{6}{15}\\)."
+  },
+  {
+   "activityId": "15.3",
+   "type": "error",
+   "says": "4 for \\(2x = 2^4\\).",
+   "why": "They read \\(2x\\) as \\(2^x\\).",
+   "shows": "They matched the structure of the two sides. Reading the coefficient is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "15.3",
+   "type": "almost",
+   "says": "\\(\\frac89\\) for \\(\\frac{16}{9} = x^2\\).",
+   "why": "They halved \\(\\frac{16}{9}\\) instead of finding a number times itself.",
+   "shows": "They know \\(x^2\\) involves 2. Testing the number is the next step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "15.3",
+   "type": "build",
+   "says": "“I tried numbers from the list until both sides matched.”",
+   "why": "They put each number in for \\(x\\) and evaluated.",
+   "shows": "What a solution is: a value that makes both sides the same.",
+   "from": "im",
+   "evidence": "look to replace a variable with a number that makes two expressions equivalent"
+  },
+  {
+   "activityId": "15.3",
+   "type": "build",
+   "says": "“\\(4^3\\) is 64, and \\(8^2\\) is 64, so it’s 2.”",
+   "why": "They evaluated the side without \\(x\\) first.",
+   "shows": "The equal sign as same value on both sides.",
+   "from": "premo"
+  },
+  {
+   "activityId": "15.3",
+   "type": "stretch",
+   "says": "“\\(2 \\boldcdot 2^5\\) is one more 2, so it’s \\(2^6\\).”",
+   "why": "They used the structure instead of computing.",
+   "shows": "IM’s MP7: reading an equation’s structure.",
+   "from": "im",
+   "evidence": "They engage in MP7 by considering the structure of the equations"
+  },
+  {
+   "activityId": "15.3",
+   "type": "language",
+   "says": "“2 works.”",
+   "why": "“Works” is how they say “is a solution.”",
+   "shows": "They tested the number. The reason about both sides is next.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "After evaluating expressions with exponents, students get eight equations and a list of twelve numbers. In some equations \\(x\\) is a base, in some an exponent, in one it has a coefficient. They pick a number from the list for each.",
+  "question": "What will most students’ eight matches look like?",
+  "countQuestion": "How many students will get all eight matches right?",
+  "countUnit": "students will get all eight matches right.",
+  "tell": "If few do, some are reading an exponent as a factor, as the flawed \\(\\frac{6}{15}\\) statement does. That statement is where they fix it: the fourth moment you’ll rehearse.",
+  "activityIds": [
+   "15.2",
+   "15.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR3: Clarify, Critique, Correct",
+  "phase": "synthesis",
+  "produceToday": [
+   "solution",
+   "exponent",
+   "same value",
+   "both sides",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "On the third read, they point to where \\(x\\) is in each equation: the base, the exponent, or next to a number. They can work it out first in any language they share with a partner.",
+    "frame": "___ is a solution because when \\(x\\) is ___, both sides are ___.",
+    "does": "They can find the value of a power by writing its repeated factors.",
+    "reaching": "Saying a number is a solution because both sides have the same value.",
+    "stretch": "___ is not a solution because when \\(x\\) is ___, one side is ___ and the other is ___."
+   },
+   "developing": {
+    "entry": "On the third read, they say one way to test a number. They tell their partner what is wrong with \\(\\frac{6}{15}\\), then revise the statement together with their supports. They can work it out first in any language they share with a partner.",
+    "frame": "___ is a solution to ___ because when \\(x\\) is ___, both sides have the same value, ___.",
+    "does": "They can test a number from the list and say whether it works.",
+    "reaching": "Giving the reason with both sides’ values, and what the exponent means.",
+    "stretch": "If I multiplied ___ by the exponent instead, I would get ___, which is not the same value as ___."
+   },
+   "expanding": {
+    "entry": "On the third read, they name two ways to start and say which they would use. They revise the flawed statement so it is true, read it to another pair, and make it clearer once. They can work it out first in any language they share with a partner.",
+    "frame": "___ is (or is not) a solution because ___; the exponent means ___, so both sides ___.",
+    "does": "They can explain why their number makes the equation true.",
+    "reaching": "Saying what the flawed statement got wrong about the exponent, and revising it.",
+    "stretch": "In general, a solution makes both sides of the equation the same value, which means ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "15.1",
+   "note": "Keep it short: fill the table together and share two of IM’s patterns."
+  },
+  {
+   "activityId": "15.2",
+   "note": "If short of time, do the first four expressions, then ask IM’s coefficient question. Keep one fraction expression."
+  },
+  {
+   "activityId": "15.3",
+   "note": "IM gives 15 minutes, with 10 of quiet work. Three Reads and the flawed statement won’t fit too. Cut quiet work to about 7 minutes and keep one partner round."
+  }
+ ],
+ "neverCut": [
+  "Quiet work time in 15.3, before anyone shares",
+  "Every student’s eight matches, each from the list",
+  "Fixing the flawed \\(\\frac{6}{15}\\) statement before pairs share",
+  "Testing a number by finding the value of both sides"
+ ],
+ "inClass": {
+  "launch": "“Is 10 a solution to \\(x^2 = 100\\)? Is 50? How do you know?”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m4",
+   "m3",
+   "m6"
+  ],
+  "sequence": [
+   "A student who tried numbers from the list in each equation",
+   "A student who found the value of the side without \\(x\\) first",
+   "A student who used structure: \\(2 \\boldcdot 2^5\\) is \\(2^6\\)"
+  ]
+ },
+ "beforeClass": [
+  "For the 15.3 launch: have \\(x^2 = 100\\) ready to display while books are closed.",
+  "Write IM’s flawed \\(\\frac{6}{15}\\) statement on chart paper and keep it covered until students have their matches.",
+  "Know the answers: 15.2 is 300, \\(\\frac{1}{27}\\), 16, \\(\\frac{1}{32}\\), 10, \\(9\\frac{1}{128}\\); 15.3 is 8, 4, 5, \\(\\frac{8}{125}\\), \\(\\frac43\\), 6, 8, 2."
+ ]
+}

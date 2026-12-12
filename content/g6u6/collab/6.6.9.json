@@ -1,0 +1,164 @@
+{
+ "code": "6.6.9",
+ "status": "draft",
+ "reviewNotes": [
+  "Matched by Claude on 2026-12-12 for review. Each of Prep's 4B misconceptions (v13 pairs, by index) is linked to the Premo moment and pattern that describe the same student thinking.",
+  "9.1 pair 1 (multiplying only the 90: 458) has no moment or pattern in the Premo layer, so Collab shows only Prep's question and response for it. m1 and m2 are about running the Number Talk and writing the two products, not a student's error.",
+  "9.2 pair 1 (every number, one operation) has pattern 3 but no moment. Pattern 4 (only the whole-rectangle picks) is an almost-there with no Prep misconception, and pattern 8 is the language pattern that m8 rehearses; both stay under More. m6, m7 and m9 are the routine and the convention, not errors.",
+  "9.3 pair 2 (only one factor works) is matched to m11; pattern 11 (both factors) is the correct strategy, so it is matched to Prep's strategy 3, not the error. Pattern 12 (the extension, a fraction factor) stays under More.",
+  "Strategies: 9.1 strategy 1 = pattern 0; 9.2 strategy 1 = pattern 5, strategy 2 = pattern 7; 9.3 strategy 3 = pattern 11."
+ ],
+ "activities": {
+  "9.1": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m3",
+     "pattern": 1,
+     "text": {
+      "pair": "Taking away 1 instead of 5 for \\(5 \\bold",
+      "moment": "For \\(5 \\boldcdot 999\\), a student says:",
+      "pattern": "“5,000 take away 1. 4,999.”"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": null,
+     "pattern": null,
+     "text": {
+      "pair": "Splitting 98 as 90 + 8 but multiplying o"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 1,
+     "pattern": 0,
+     "text": {
+      "strategy": "Think of 98 as 100 − 2: 500 − 10 = 490. ",
+      "pattern": "“5 times 100 is 500. Take away 5 times 2"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m1",
+     "m2"
+    ],
+    "patterns": []
+   }
+  },
+  "9.2": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m4",
+     "pattern": 2,
+     "text": {
+      "pair": "Picking \\(6 \\boldcdot 3 + 2\\) for figure",
+      "moment": "For figure A, a student selects \\(6 \\bol",
+      "pattern": "\\(6 \\boldcdot 3 + 2\\) picked: “It has al"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": null,
+     "pattern": 3,
+     "text": {
+      "pair": "Picking \\(6 + 3 + 2\\) or \\(6 \\boldcdot 3",
+      "pattern": "\\(6 + 3 + 2\\) or \\(6 \\boldcdot 3 \\boldcd"
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m5",
+     "pattern": 6,
+     "text": {
+      "pair": "Reading figure B’s pieces as 7 and 2: pi",
+      "moment": "For figure B, a student selects \\(4(7+2)",
+      "pattern": "Figure B: \\(4(7+2)\\) and \\(4 \\boldcdot 7"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 1,
+     "pattern": 5,
+     "text": {
+      "strategy": "Match each expression to a part: \\(6 \\bo",
+      "pattern": "“\\(6 \\boldcdot 3 + 6 \\boldcdot 2\\) is th"
+     }
+    },
+    {
+     "strategy": 2,
+     "pattern": 7,
+     "text": {
+      "strategy": "Figure B: the shaded piece is 7 − 2, or ",
+      "pattern": "“\\(4 \\boldcdot 7 - 4 \\boldcdot 2\\) is th"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m6",
+     "m8",
+     "m7",
+     "m9"
+    ],
+    "patterns": [
+     4,
+     8
+    ]
+   }
+  },
+  "9.3": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m10",
+     "pattern": 10,
+     "text": {
+      "pair": "Expanding rows with parentheses but stuc",
+      "moment": "A student has filled the \\(33 \\boldcdot ",
+      "pattern": "Every row with parentheses filled; the \\"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m12",
+     "pattern": 9,
+     "text": {
+      "pair": "Multiplying only the first part: \\(33 \\b",
+      "moment": "In the \\(33 \\boldcdot 12\\) row, a studen",
+      "pattern": "\\(33 \\boldcdot 10 + 2\\) for \\(33(10 + 2)"
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m11",
+     "pattern": null,
+     "text": {
+      "pair": "Thinking only one factor works for \\(24 ",
+      "moment": "For \\(24 - 16\\), one partner writes \\(8("
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 3,
+     "pattern": 11,
+     "text": {
+      "strategy": "For \\(24 - 16\\), more than one factor wo",
+      "pattern": "Both \\(8(3 - 2)\\) and \\(2(12 - 8)\\) for "
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": [
+     12
+    ]
+   }
+  }
+ }
+}

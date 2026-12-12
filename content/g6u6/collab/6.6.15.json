@@ -1,0 +1,177 @@
+{
+ "code": "6.6.15",
+ "status": "draft",
+ "reviewNotes": [
+  "Matched by Claude on 2026-12-12 for review. Each of Prep's 4B misconceptions (v13 pairs, by index) is linked to the Premo moment and pattern that describe the same student thinking.",
+  "15.1 pair 1 (stuck on a fraction of a fraction): m10 matches; there is no pattern for it. Pattern 0 (the columns grow and shrink) is a build pattern for the whole table, not one Prep strategy, so it is under More.",
+  "15.2 pair 2 (\\(3x\\) read as digits): m8 matches; there is no pattern. Pattern 6 (“the number in front”) is a language pattern with no Prep pair in 15.2, so it is under More.",
+  "15.3 pair 0 (\\(\\frac{6}{15}\\)): pattern 7 matches. m4 (run-routine) and m5 (routine breakdown) run the Clarify, Critique, Correct statement on the same error, and m6 is the language moment while fixing it; all three stay under More. Pair 3 (“2 works”) matches pattern 13; no moment rehearses it.",
+  "Strategies: 15.1 strategy 2 = pattern 2 (reciprocals); 15.2 strategy 0 = pattern 5 (exponent first); 15.3 strategy 0 = pattern 10, strategy 1 = pattern 11, strategy 3 = pattern 12."
+ ],
+ "activities": {
+  "15.1": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m7",
+     "pattern": 1,
+     "text": {
+      "pair": "Multiplying \\(\\frac13\\) by the exponent:",
+      "moment": "In the \\(\\left(\\frac13\\right)^x\\) column",
+      "pattern": "\\(\\frac13\\), \\(\\frac23\\), 1, \\(\\frac43\\)"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m10",
+     "pattern": null,
+     "text": {
+      "pair": "Getting stuck on a fraction of a fractio",
+      "moment": "A student has \\(\\frac19\\) in the second "
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 2,
+     "pattern": 2,
+     "text": {
+      "strategy": "Use reciprocals: once the 3 column is do",
+      "pattern": "“The \\(\\frac13\\) column is just 1 over t"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": [
+     0
+    ]
+   }
+  },
+  "15.2": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m1",
+     "pattern": 3,
+     "text": {
+      "pair": "Multiplying by 3 first in \\(3x^2\\), then",
+      "moment": "For \\(3x^2\\) when \\(x\\) is 10, a student",
+      "pattern": "900 for \\(3x^2\\) when \\(x\\) is 10."
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m2",
+     "pattern": 4,
+     "text": {
+      "pair": "Reading the exponent as a factor: \\(\\lef",
+      "moment": "For \\(3x^2\\) when \\(x\\) is \\(\\frac19\\), ",
+      "pattern": "\\(3 \\boldcdot \\frac29\\) for \\(3x^2\\) whe"
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m8",
+     "pattern": null,
+     "text": {
+      "pair": "Reading \\(3x\\) as 3 next to the digits o",
+      "moment": "For \\(3x^2\\) when \\(x\\) is 10, a student"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 5,
+     "text": {
+      "strategy": "Exponent first, then the other operation",
+      "pattern": "“I needed to first evaluate the exponent"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": [
+     6
+    ]
+   }
+  },
+  "15.3": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": null,
+     "pattern": 7,
+     "text": {
+      "pair": "Reading the exponent as a factor: \\(\\fra",
+      "pattern": "\\(\\frac{6}{15}\\) for \\(x = (\\frac25)^3\\)"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m3",
+     "pattern": 8,
+     "text": {
+      "pair": "Reading \\(2x\\) as \\(2^x\\): 4 for \\(2x = ",
+      "moment": "For \\(2x = 2^4\\), a student picks 4 from",
+      "pattern": "4 for \\(2x = 2^4\\)."
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m9",
+     "pattern": 9,
+     "text": {
+      "pair": "Halving instead of finding a number time",
+      "moment": "For \\(\\frac{16}{9} = x^2\\), a student pi",
+      "pattern": "\\(\\frac89\\) for \\(\\frac{16}{9} = x^2\\)."
+     }
+    },
+    {
+     "pair": 3,
+     "moment": null,
+     "pattern": 13,
+     "text": {
+      "pair": "Language: “2 works,” with no reason abou",
+      "pattern": "“2 works.”"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 10,
+     "text": {
+      "strategy": "Guess and check: put a number from the l",
+      "pattern": "“I tried numbers from the list until bot"
+     }
+    },
+    {
+     "strategy": 1,
+     "pattern": 11,
+     "text": {
+      "strategy": "Evaluate the side without \\(x\\) first: \\",
+      "pattern": "“\\(4^3\\) is 64, and \\(8^2\\) is 64, so it"
+     }
+    },
+    {
+     "strategy": 3,
+     "pattern": 12,
+     "text": {
+      "strategy": "Use structure: \\(2 \\boldcdot 2^5\\) is on",
+      "pattern": "“\\(2 \\boldcdot 2^5\\) is one more 2, so i"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m4",
+     "m5",
+     "m6"
+    ],
+    "patterns": []
+   }
+  }
+ }
+}

@@ -1,0 +1,431 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 9.2 (Ways to Represent Area of a Rectangle). It is where the lesson’s idea is first shown: IM’s synthesis uses figure A to say \\(6 (3+2)=6 \\boldcdot 3 + 6 \\boldcdot 2\\) because of the distributive property, and introduces the convention that \\(6 \\boldcdot 3 + 2\\) is 20. 9.3 is the other candidate: it carries learning target 2 (computing in your head) and the cool-down’s kind of problem. Its purpose is mastery (IM: “This is for practice going back and forth”), so the checker would refuse it as the crux while 9.2 has new mathematics.",
+  "Task purposes are Premo’s reading. 9.2 is “new-concept”, read from IM’s second narrative sentence (the convention); its first sentence (“remind students of rectangle diagrams”) could also be read as new-representation, though the diagrams are not new. 9.3 is “mastery”.",
+  "Testable object: the figure A picks, each student’s selected expressions for figure A with a reason. The work time and IM’s synthesis test them: \\(6 \\boldcdot 3 + 2\\) makes 20, not 30, and \\(6 \\boldcdot 3 + 6 \\boldcdot 2\\) is the two pieces added.",
+  "Upstream: the two rehearsed warm-up moments make sure the split is written as two products (IM’s synthesis: “writing out the two products from distributing”), which is what figure A draws.",
+  "Crux language routine: Discussion Supports (MLR 8), IM’s English-learner support for 9.2, at the synthesis. The run sheet follows IM’s support: frames displayed, partner rehearsal, then the class discussion.",
+  "IM’s moments used: \\(6 \\boldcdot 3 + 2\\) (m4, from IM’s synthesis), the convention (m9), the sum rows in 9.3 (m10, IM’s anticipated misconception), more than one factor for \\(24 - 16\\) (m11), the Number Talk breakdown (m1, from IM’s routine definition) and writing the two products (m2). Premo’s, with no basis in IM: m3 (4,999), m5 (figure B read as 7 and 2), m8 (language), m12 (\\(33 \\boldcdot 10 + 2\\)).",
+  "Math checked by hand: 9.1 510, 490, 4,995; 5,000 − 1 = 4,999 is the slip in m3. 9.2 figure A is 6 by 5, 30; \\(6 \\boldcdot 3 + 6 \\boldcdot 2 = 18 + 12 = 30\\); \\(6 \\boldcdot 3 + 2 = 20\\); \\(6 + 3 + 2 = 11\\); \\(6 \\boldcdot 3 \\boldcdot 2 = 36\\). Figure B shaded piece is 4 by 5, 20; \\(4 \\boldcdot 7 - 4 \\boldcdot 2 = 28 - 8 = 20\\); \\(4(7+2) = 4 \\boldcdot 7 + 4 \\boldcdot 2 = 36\\). 9.3 396, 18, 10, 6, 21, 8; \\(33 \\boldcdot 10 + 2 = 332\\) is the slip in m12; \\(2(12 - 8) = 8(3 - 2) = 8\\).",
+  "IM’s goal 1 says “explain (orally or using other representations)”. The CLO mode is “out loud”; a diagram is offered as a way in without words at every level.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "9.2",
+ "cruxWhy": "In 9.2 a rectangle split in two shows its area as a product and as a sum. IM’s synthesis calls \\(6(3+2)\\) and \\(6 \\boldcdot 3 + 6 \\boldcdot 2\\) equivalent because of the distributive property. It also settles a convention: \\(6 \\boldcdot 3 + 2\\) is 20, not 30. IM’s language support, Discussion Supports (MLR 8), sits in 9.2’s closing discussion.",
+ "object": {
+  "name": "the figure A picks",
+  "what": "The expressions each student selects for the area of figure A, a 6-tall rectangle split into pieces 3 and 2 long, each with a reason. The discussion tests them: does \\(6 \\boldcdot 3 + 2\\) really make 30?"
+ },
+ "goal": "Students write equivalent numerical expressions with the distributive property, like \\(5 \\boldcdot 98\\) and \\(5(100 - 2)\\). They use a split rectangle to explain out loud why a product and a sum are equal.",
+ "rigorCheck": "Does every student still make the figure A picks, work out \\(6 \\boldcdot 3 + 2\\), and explain why the product and the sum are equivalent?",
+ "watchFor": {
+  "9.1": "A student says 4,999 for \\(5 \\boldcdot 999\\): one 1 taken away, not five.",
+  "9.2": "A student picks \\(6 \\boldcdot 3 + 2\\) for figure A because it has all three numbers.",
+  "9.3": "Rows with parentheses get done; the \\(9 + 12\\) and \\(24 - 16\\) rows stay blank."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "9.1",
+   "kind": "routine-breakdown",
+   "routine": "Number Talk",
+   "see": "After \\(5 \\boldcdot 98\\), a student says 490. You pick up the marker to show \\(5(100 - 2)\\) yourself.",
+   "means": "In a Number Talk, students share strategies and you record them. If you show the split first, it is your strategy, and no one else tries one.",
+   "say": "“Who thought about it a different way?”",
+   "dont": "Explain the split before a student does.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "The teacher selects students to share different strategies for each problem",
+   "rehearse": true,
+   "criteria": [
+    "Asked for another strategy before showing any",
+    "Recorded a student’s strategy, not your own",
+    "Didn’t explain the split yourself"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "9.1",
+   "kind": "teacher-move",
+   "see": "A student explains \\(5 \\boldcdot 98\\): “5 times 90 is 450, and 5 times 8 is 40. So 490.” You write 490.",
+   "means": "IM asks you to write out the two products: \\(5(90 + 8) = 5 \\boldcdot 90 + 5 \\boldcdot 8\\). That line is what the rectangles in the next activity draw.",
+   "say": "Help me write it. 5 times what, plus 5 times what?",
+   "dont": "Write only the answer, 490.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "focus on explanations using the distributive property like \\(5 \\boldcdot 98 = 5 \\boldcdot (90 + 8)\\) or \\(5 \\boldcdot (100 - 2)\\), then writing out the two products from distributing.",
+   "rehearse": true,
+   "criteria": [
+    "Wrote the two products, not just 490",
+    "Had the student name each part",
+    "Didn’t write the whole line without them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "9.1",
+   "kind": "student-thinking",
+   "see": "For \\(5 \\boldcdot 999\\), a student says: “5,000 take away 1. 4,999.”",
+   "means": "They saw 999 as 1,000 − 1, the key move. They took away one 1, but there are five of them: 5,000 − 5.",
+   "say": "You used five 1,000s. How many 1s come off?",
+   "dont": "Tell them it’s 5 less.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m4",
+   "activityId": "9.2",
+   "kind": "im-misconception",
+   "see": "For figure A, a student selects \\(6 \\boldcdot 3 + 2\\): “It has the 6, the 3 and the 2.”",
+   "means": "Every number is there, so it looks right. We multiply first, so it makes 18 + 2, or 20, and the rectangle is 30 square units. A student who adds first gets 30; the discussion settles that.",
+   "say": "What is the whole rectangle’s area? Work yours out. Same?",
+   "dont": "Put the parentheses in for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may conclude that \\(6 \\boldcdot 3 + 2\\) represents the area of the rectangle.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for the whole rectangle’s area first",
+    "Had the student work out their own pick",
+    "Didn’t put the parentheses in for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "9.2",
+   "kind": "student-thinking",
+   "see": "For figure B, a student selects \\(4(7+2)\\) and \\(4 \\boldcdot 7 + 4 \\boldcdot 2\\).",
+   "means": "They read 7 and 2 as the two pieces. The 7 is the whole length, so the shaded piece is 7 − 2, or 5, long.",
+   "say": "Point to the 7. Which part is 7 long?",
+   "dont": "Write 5 on the shaded piece for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m6",
+   "activityId": "9.2",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Quiet work time is over. Every student has picks for figures A and B.",
+   "means": "Discussion Supports (MLR 8) gives students frames to explain each pick, and a partner to rehearse with first. IM says rehearsing helps them clarify their thinking.",
+   "say": "Tell your partner one pick that matches, one that doesn’t.",
+   "runSheet": [
+    {
+     "step": "Post IM’s two frames: “Expression ___ matches figure A because ___.” and “Figure ___ cannot be represented by expression ___ because ___.”"
+    },
+    {
+     "step": "Partners take turns: one pick that matches and one that doesn’t, each with a frame."
+    },
+    {
+     "step": "Partners rehearse what they will say to the class."
+    },
+    {
+     "step": "In the class discussion, ask for a frame with every pick."
+    }
+   ],
+   "dont": "Skip the partner rehearsal to save time.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Invite students to share their responses with a partner, and prompt them to rehearse what they will say when they share with the whole class.",
+   "rehearse": true,
+   "criteria": [
+    "Posted the frames before partners talked",
+    "Gave partners time to rehearse before the class shared",
+    "Asked for a reason with every pick"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "9.2",
+   "kind": "language",
+   "routine": "MLR8: Discussion Supports",
+   "see": "A student tells a partner: “\\(6 \\boldcdot 5\\) and \\(6 \\boldcdot 3 + 6 \\boldcdot 2\\) both work, because they’re the same.”",
+   "means": "They see both make 30. The words for why are missing: one is the whole rectangle as a product, the other the two pieces as a sum.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me. Which part is \\(6 \\boldcdot 3\\)? Which is \\(6 \\boldcdot 5\\)?",
+     "move": "They point to each piece, then the whole, and say or write which expression goes with each, with their level’s supports. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They shade the two pieces in two colors, write an expression on each, then one across the whole."
+    },
+    "developing": {
+     "say": "Which one is the whole? Which one adds the pieces?",
+     "move": "With their level’s supports, they tell a partner which expression is the area as a product and which is the area as a sum. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "Why are they equal? Use product, sum and distributive property.",
+     "move": "They explain why the two are equivalent in their own words, hear a partner’s version, and sharpen theirs once. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: which is the whole, which the pieces",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "9.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "In the discussion a student says: “\\(6 \\boldcdot 5\\) and \\(6(3+2)\\).” The next student lists theirs. No one says because.",
+   "means": "Discussion Supports has slipped. A list with no reason gives the class nothing to test, so a pick like \\(6 \\boldcdot 3 + 2\\) goes by.",
+   "say": "Pick one. Say it with the frame: it matches because…",
+   "dont": "Give the reason yourself and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Display sentence frames to support whole-class discussion.",
+   "rehearse": true,
+   "criteria": [
+    "Stopped the list before the next student",
+    "Asked for one pick with a reason",
+    "Didn’t give the reason yourself"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "9.2",
+   "kind": "student-thinking",
+   "see": "In the discussion a student asks: “Why isn’t \\(6 \\boldcdot 3 + 2\\) 30? You could add first.”",
+   "means": "They’re right that the order matters. It is a convention: we agree to multiply first, so it is 20. To add first, we write parentheses: \\(6(3+2)\\).",
+   "say": "Good question. We agree to multiply first. How would you show adding first?",
+   "dont": "Say “that’s just the rule” and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "When we have multiplication and addition in the same expression, it is the convention that the multiplication is done first."
+  },
+  {
+   "id": "m10",
+   "activityId": "9.3",
+   "kind": "im-misconception",
+   "see": "A student has filled the \\(33 \\boldcdot 12\\) row but left the \\(9 + 12\\) row blank.",
+   "means": "Going from a product to a sum is familiar now. Going back from a sum means finding the factor both parts share.",
+   "say": "Draw areas 9 and 12 sharing a side. How long?",
+   "dont": "Write \\(3(3 + 4)\\) in for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students might understand how to expand an expression with parentheses but struggle with how to approach a sum. Encourage students to think about the rectangle diagrams they have seen and draw a diagram of a partitioned rectangle."
+  },
+  {
+   "id": "m11",
+   "activityId": "9.3",
+   "kind": "student-thinking",
+   "see": "For \\(24 - 16\\), one partner writes \\(8(3 - 2)\\) and the other \\(2(12 - 8)\\). They argue over who is right.",
+   "means": "Both are right. IM says any common factor works here, and the expressions are equivalent. The greatest common factor comes in a later unit.",
+   "say": "Work out both. What do you notice?",
+   "dont": "Say the one with 8 is the right one.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students should recognize that there is more than one factor that would work, and that the resulting expressions are equivalent."
+  },
+  {
+   "id": "m12",
+   "activityId": "9.3",
+   "kind": "student-thinking",
+   "see": "In the \\(33 \\boldcdot 12\\) row, a student writes \\(33 \\boldcdot 10 + 2\\), then 332.",
+   "means": "They split 12 into 10 + 2, which is right. They multiplied only the 10, the same slip as \\(6 \\boldcdot 3 + 2\\) in figure A.",
+   "say": "Draw it 33 by 12, split at 10. Second piece?",
+   "dont": "Write \\(33 \\boldcdot 2\\) in for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "9.1",
+   "type": "build",
+   "says": "“5 times 100 is 500. Take away 5 times 2. 490.”",
+   "why": "They change 98 into a friendly number and fix the difference.",
+   "shows": "The distributive property with subtraction, in their head.",
+   "from": "im",
+   "evidence": "490, because \\(5 \\boldcdot 98 = 5(100 - 2) = 500 - 10\\)"
+  },
+  {
+   "activityId": "9.1",
+   "type": "error",
+   "says": "“5,000 take away 1. 4,999.”",
+   "why": "They take away one 1, not one for each of the five 999s.",
+   "shows": "They see 999 as 1,000 − 1. Multiplying both parts is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.2",
+   "type": "error",
+   "says": "\\(6 \\boldcdot 3 + 2\\) picked: “It has all the numbers.”",
+   "why": "They match the numbers in the picture, not the order of operations.",
+   "shows": "They know the area uses the 6, the 3 and the 2. Multiplying first is the new convention.",
+   "from": "im",
+   "evidence": "Students may conclude that \\(6 \\boldcdot 3 + 2\\) represents the area of the rectangle."
+  },
+  {
+   "activityId": "9.2",
+   "type": "error",
+   "says": "\\(6 + 3 + 2\\) or \\(6 \\boldcdot 3 \\boldcdot 2\\) picked.",
+   "why": "They use every number in the picture with one operation.",
+   "shows": "They know the area depends on all three lengths. How the lengths combine is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.2",
+   "type": "almost",
+   "says": "Only \\(6 \\boldcdot 5\\) and \\(6(3+2)\\) picked for figure A.",
+   "why": "They look for the whole rectangle: width times length.",
+   "shows": "The area as a product. Adding the two pieces is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.2",
+   "type": "build",
+   "says": "“\\(6 \\boldcdot 3 + 6 \\boldcdot 2\\) is the two pieces added.”",
+   "why": "They find each piece’s area, then add.",
+   "shows": "The area as a sum, the other half of the distributive property.",
+   "from": "im",
+   "evidence": "\\(6 \\boldcdot 3 + 6 \\boldcdot 2\\) is the sum of the areas of the two pieces, and the other two expressions are just the area of the whole rectangle."
+  },
+  {
+   "activityId": "9.2",
+   "type": "error",
+   "says": "Figure B: \\(4(7+2)\\) and \\(4 \\boldcdot 7 + 4 \\boldcdot 2\\) picked.",
+   "why": "They read 7 and 2 as the two pieces, not the whole and the white piece.",
+   "shows": "They can split a rectangle into a sum. Taking away is new here.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.2",
+   "type": "build",
+   "says": "“\\(4 \\boldcdot 7 - 4 \\boldcdot 2\\) is the whole minus the white part.”",
+   "why": "They take the unshaded piece away from the whole rectangle.",
+   "shows": "The distributive property with subtraction, on a diagram.",
+   "from": "im",
+   "evidence": "\\(4 \\boldcdot 7 - 4 \\boldcdot 2\\) is the area of the whole rectangle minus the unshaded part"
+  },
+  {
+   "activityId": "9.2",
+   "type": "language",
+   "says": "“They both work, because they’re the same.”",
+   "why": "The idea is ahead of the words for it.",
+   "shows": "They see that two expressions name one area.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.3",
+   "type": "error",
+   "says": "\\(33 \\boldcdot 10 + 2\\) for \\(33(10 + 2)\\): 332.",
+   "why": "They split 12 but multiplied only the first part.",
+   "shows": "They know to split a factor. Multiplying each part is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.3",
+   "type": "almost",
+   "says": "Every row with parentheses filled; the \\(9 + 12\\) row blank.",
+   "why": "Going from a sum back to a product is the new direction.",
+   "shows": "They can expand. Finding a shared factor is next.",
+   "from": "im",
+   "evidence": "Students might understand how to expand an expression with parentheses but struggle with how to approach a sum."
+  },
+  {
+   "activityId": "9.3",
+   "type": "build",
+   "says": "Both \\(8(3 - 2)\\) and \\(2(12 - 8)\\) for \\(24 - 16\\).",
+   "why": "They find different factors the two parts share.",
+   "shows": "More than one factor works, and the results are equivalent.",
+   "from": "im",
+   "evidence": "Note that there is more than one correct response for the last row."
+  },
+  {
+   "activityId": "9.3",
+   "type": "stretch",
+   "says": "“\\(\\frac{1}{2}(700 + 20)\\) is 360 too.”",
+   "why": "They let the shared factor be a fraction.",
+   "shows": "The distributive property works for any numbers, not only whole ones.",
+   "from": "im",
+   "evidence": "2. Yes. For example, \\(\\frac{1}{2}(700 + 20)\\)."
+  }
+ ],
+ "predict": {
+  "context": "Students see figure A: a rectangle 6 tall, split into pieces 3 and 2 long. From a list of six expressions, they select every one that gives its area, and explain.",
+  "question": "Which expressions will most students pick for figure A?",
+  "countQuestion": "How many students will pick \\(6 \\boldcdot 3 + 2\\)?",
+  "countUnit": "students will pick \\(6 \\boldcdot 3 + 2\\).",
+  "tell": "If many do, they matched the numbers, not the order. That is the third moment you’ll rehearse, and why the discussion settles the convention.",
+  "activityIds": [
+   "9.1",
+   "9.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "distributive property",
+   "equivalent",
+   "product",
+   "sum",
+   "area"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "When partners share, they point to an expression and the part of the rectangle it shows, then say it with their level’s supports. They can work it out first in any language they share with a partner.",
+    "frame": "___ is the area of the whole rectangle: ___ times ___.",
+    "does": "They can point to a piece of the rectangle and say its two side lengths.",
+    "reaching": "Saying which expression is the whole rectangle and which adds the two pieces.",
+    "stretch": "___ and ___ are equivalent because both are the area of the same rectangle."
+   },
+   "developing": {
+    "entry": "They tell a partner one pick that matches and one that doesn’t, naming the part of the rectangle each shows. They can work it out first in any language they share with a partner.",
+    "frame": "Expression ___ matches the rectangle because ___.",
+    "does": "They can tell a partner, in short phrases, which expressions they picked.",
+    "reaching": "Saying which pick is the area as a product and which is the area as a sum.",
+    "stretch": "By the distributive property, ___ is equivalent to ___, because ___."
+   },
+   "expanding": {
+    "entry": "They explain to the class why a product and a sum are equivalent, and say why one pick doesn’t match. They can work it out first in any language they share with a partner.",
+    "frame": "___ and ___ are equivalent by the distributive property, since one is the product ___ and the other is the sum ___.",
+    "does": "They can explain each of their picks in their own words.",
+    "reaching": "Explaining why the product and the sum are equal, using “distributive property.”",
+    "stretch": "In general, a product like ___ equals a sum like ___, which means ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "9.3",
+   "note": "Mastery work. If short of time, do the \\(33 \\boldcdot 12\\), \\(3 \\boldcdot 10 - 3 \\boldcdot 4\\) and \\(9 + 12\\) rows, and skip the extension."
+  },
+  {
+   "activityId": "9.1",
+   "note": "Keep it short: two or three strategies per problem. Keep \\(5 \\boldcdot 98\\); the two products it gives are what 9.2 draws."
+  },
+  {
+   "activityId": "9.2",
+   "note": "Don’t cut it. IM gives 15 minutes: 10 quiet, then the discussion. With partner rehearsal, take a few minutes from 9.3."
+  }
+ ],
+ "neverCut": [
+  "The figure A picks, each with a reason",
+  "Working out \\(6 \\boldcdot 3 + 2\\) and hearing the convention",
+  "Partner rehearsal before the class discussion",
+  "One 9.3 row that starts from a sum"
+ ],
+ "inClass": {
+  "launch": "“Select every expression that gives the area. Be ready to say why.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m4",
+   "m8",
+   "m7"
+  ]
+ },
+ "beforeClass": [
+  "For the warm-up: sticky notes or mini whiteboards (IM’s support for working memory).",
+  "For Discussion Supports (MLR 8) in 9.2: post IM’s two sentence frames.",
+  "Know the answers. Figure A, 30 square units: \\(6 \\boldcdot 3 + 6 \\boldcdot 2\\), \\(6 \\boldcdot 5\\), \\(6(3+2)\\). Figure B, 20: \\(4 \\boldcdot 5\\), \\(4 \\boldcdot 7 - 4 \\boldcdot 2\\), \\(4(7-2)\\).",
+  "For 9.3, know the values: 490, 396, 18, 10, 6, 21, 8."
+ ]
+}

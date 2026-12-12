@@ -1,0 +1,122 @@
+{
+  "code": "6.6.14",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4): frame 1 “I agree with ___ because ___ is evaluated first.” and frame 2 “There are no parentheses, so the convention is to ___ before ___.” The 14.2, 14.3 and cool-down strong sentences use both.",
+    "No strong sentence for 14.1 (warm-up): it asks for measurements, not a judgment, so the day’s frames don’t fit without forcing them. It takes the fallback path and shows IM’s own answers.",
+    "Math checked by hand: cool-down \\(10^3 = 1,\\!000\\), 20 + 1,000 = 1,020, Jada’s \\(30^3 = 27,\\!000\\); 14.1 \\(3^2 = 9\\), \\(3^3 = 27\\), 6 × 9 = 54, \\(18^2 = 324\\); 14.2 \\(10^2 = 100\\), 6 × 100 = 600, \\(60^2 = 3,\\!600\\), 6 × 20 = 120, \\((3 \\boldcdot 4)^2 = 144\\), \\(3 \\boldcdot 4^2 = 48\\); 14.3 25 + 4 = 29, 4 + 25 = 29, 16 × 5 = 80, 8 × 10 = 80, 3 × 16 = 48, 12 × 4 = 48, 20 + 8 = 28, 1 + 27 = 28, 9 × 2 = 18, 3 × 6 = 18, \\(\\frac19 \\boldcdot \\frac18 = \\frac{1}{72}\\), \\(\\frac18 \\boldcdot \\frac19 = \\frac{1}{72}\\), \\(4^3 = 64\\), \\(\\frac19 \\boldcdot \\frac16 = \\frac{1}{54}\\).",
+    "Pairs: the plan’s misconception and back-pocket lists line up one to one for every activity, so they are written out here in the same order.",
+    "14.2 is the crux: its reads come from the plan’s Three Reads, so none are authored for it."
+  ],
+  "clo": {
+    "content": "Students will evaluate expressions that have an exponent and one other operation, evaluating the exponent first unless parentheses say otherwise.",
+    "language": "Students will explain out loud and in writing which part is evaluated first and why, using “exponent,” “evaluate,” “convention” and “parentheses.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "I agree with Noah because \\(10^3\\) is evaluated first: the cube’s volume is 1,000 cubic units, and 20 + 1,000 = 1,020. There are no parentheses, so the convention is to evaluate the exponent before adding.",
+    "mathChecked": true
+  },
+  "activities": {
+    "14.1": {
+      "stamp": "An exponent records repeated multiplication. The square’s area is \\(3^2\\), the cube’s volume is \\(3^3\\), and its surface area is \\(6(3^2)\\): 6 faces, each \\(3^2\\).",
+      "pairs": [
+        { "error": "Reading \\(3^2\\) as 3 × 2: an area of 6.", "bpq": "What does the 2 in \\(3^2\\) tell you to do?" },
+        { "error": "Reading \\(6(3^2)\\) as \\(18^2\\): multiplying before squaring.", "bpq": "Where did the \\(3^2\\) come from?" }
+      ],
+      "reads": {
+        "r1": "A square and a cube, each with side length 3 units. We find what else we can measure.",
+        "r2": "The side length is 3 units. We can find the area of the square, and the volume and surface area of the cube.",
+        "r3": "Multiply side lengths, then write each answer with an exponent. Surface area is 6 faces."
+      },
+      "monitor": {
+        "directionsCfs": "Write each measurement as a number and with an exponent. Say where the exponent comes from.",
+        "grouping": "Pairs: 1 minute of quiet work on the table, then complete it and discuss as a group (IM).",
+        "strategies": "Who gives verbal answers and who gives numbers (IM). Who writes \\(3^2\\) and \\(3^3\\). Who can say why the surface area is \\(6(3^2)\\)."
+      },
+      "synthesis": {
+        "prompts": [
+          "What calculation did you do to arrive at that answer? Where are those measurements in the image?",
+          "How did you decide on the exponent for your answer?",
+          "Where did the \\(3^2\\) come from? Why are we multiplying by 6?"
+        ],
+        "stamps": [
+          "Area \\(3^2 = 9\\), volume \\(3^3 = 27\\), surface area \\(6(3^2) = 54\\).",
+          "\\(3^2\\) is one face of the cube; there are 6 faces, so we multiply \\(3^2\\) by 6."
+        ]
+      },
+      "responses": [
+        "Ask: “What does the 2 in \\(3^2\\) tell you to do?” If they stall: “Write \\(3^2\\) as a multiplication.” Let the student fix the area to 9.",
+        "Ask: “Where did the \\(3^2\\) come from?” If they stall: “What is the area of one face of this cube?” Let the student see 54 and 324 can’t both be the surface area."
+      ]
+    },
+    "14.2": {
+      "stamp": "With no parentheses, the convention is to evaluate the exponent before multiplying. The cube shows why: each face is \\(10^2\\), so \\(6 \\boldcdot 10^2\\) is 600 square inches.",
+      "strongSentence": "I agree with Jada because \\(10^2\\) is evaluated first: each face is 100 square inches, so 6 · 100 = 600. There are no parentheses, so the convention is to evaluate the exponent before multiplying.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Agreeing with Noah: multiplying 6 by 10 before squaring.", "bpq": "How big is one face of this cube?" },
+        { "error": "Reading \\(10^2\\) as 20, so 6 × 20 = 120.", "bpq": "What does \\(10^2\\) mean? Write it without the exponent." },
+        { "error": "Choosing Jada with no reason from the cube.", "bpq": "Why does Jada find \\(10^2\\) first? Use the cube." },
+        { "error": "Taking PEMDAS to mean multiplication always comes before division (IM).", "bpq": "Times and divide go left to right. What does the cube tell you?" }
+      ],
+      "monitor": {
+        "directionsCfs": "Say who you agree with, which part is evaluated first, and why: “I agree with ___ because ___ is evaluated first.”",
+        "grouping": "On their own: quiet work time after Three Reads, then a class discussion (IM).",
+        "strategies": "Who reasons from the faces: 6 faces, each \\(10^2\\) (IM). Who agrees with Noah. Who cites a rule with no reason. Share one for Jada and one for Noah."
+      },
+      "synthesis": {
+        "prompts": [
+          "Who do you agree with, and which part is evaluated first? Why?",
+          "How big is one face of this cube? Where is it in each method?",
+          "What is \\((3 \\boldcdot 4)^2\\)? What is \\(3 \\boldcdot 4^2\\)? Why are they different?"
+        ],
+        "stamps": [
+          "In finding the surface area, there is a clear reason to find \\(10^2\\) and then multiply by 6 (IM).",
+          "With no parentheses, evaluate the exponent first: \\(3 \\boldcdot 4^2 = 48\\). Parentheses say what to do first: \\((3 \\boldcdot 4)^2 = 144\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “How big is one face of this cube?” If they stall: “Which line of each method shows one face?” Let the student compare one face with Noah’s first step.",
+        "Ask: “What does \\(10^2\\) mean? Write it without the exponent.” Let the student write 10 × 10 and redo the multiplication.",
+        "Ask: “Why does Jada find \\(10^2\\) first? Use the cube.” If they stall: “What does \\(10^2\\) stand for on this cube?” Let the student add the faces to their reason.",
+        "Say: “Times and divide go left to right.” Ask what the cube tells them to find first. Let the student use the cube, not the mnemonic."
+      ]
+    },
+    "14.3": {
+      "stamp": "Evaluate the exponent first, then the other operation. Both columns of a row have the same value, so a mismatch means an error to find together.",
+      "strongSentence": "I agree with my partner because \\(3^3\\) is evaluated first: 1 + 27 = 28, the same as 20 + 8. There are no parentheses, so the convention is to evaluate the exponent before adding.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Adding before the exponent: \\(1 + 3^3 = 64\\) (IM).", "bpq": "Which number is the exponent on? What is \\(3^3\\)?" },
+        { "error": "Reading the exponent as times: \\(2^4\\) as 8 and \\(2^3\\) as 6.", "bpq": "Write \\(2^4\\) as a multiplication. What is it?" },
+        { "error": "Cubing a fraction wrongly: \\(\\left(\\frac12\\right)^3 = \\frac16\\).", "bpq": "Write \\(\\left(\\frac12\\right)^3\\) as a multiplication. What do you get?" }
+      ],
+      "reads": {
+        "r1": "Partners each evaluate one column. Each row’s answers should match.",
+        "r2": "Six rows of expressions, each with an exponent and one other operation, some with fractions.",
+        "r3": "Evaluate the exponent first, then add or multiply. Check with your partner after every row."
+      },
+      "monitor": {
+        "directionsCfs": "When a row doesn’t match, say which part you evaluated first: “I agree with ___ because ___ is evaluated first.”",
+        "grouping": "Pairs: each partner does one column, row by row, checking after each row; then a class discussion (IM).",
+        "strategies": "Who evaluates the exponent first in every row. Who writes the exponent out as a multiplication. Which rows partners disagree on, and how they settle it (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Were there any expressions that were difficult to evaluate? Why were they difficult?",
+          "Did you disagree with your partner about any rows? How did you settle the disagreement?",
+          "“\\(1 + 3^3\\) is 64 because \\(1 + 3\\) is 4.” What is the error? How would you fix it?"
+        ],
+        "stamps": [
+          "Exponents are evaluated before addition, unless parentheses say otherwise: \\(1 + 3^3 = 1 + 27 = 28\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “Which number is the exponent on? What is \\(3^3\\)?” If they stall: “How would you write \\(3^3\\) without the exponent?” Let the partners settle the row together.",
+        "Ask: “Write \\(2^4\\) as a multiplication. What is it?” Let the student find 16 and check the row again.",
+        "Ask: “Write \\(\\left(\\frac12\\right)^3\\) as a multiplication. What do you get?” Let the student find \\(\\frac18\\) and finish the row."
+      ]
+    }
+  }
+}

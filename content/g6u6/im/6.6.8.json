@@ -1,0 +1,356 @@
+{
+ "code": "6.6.8",
+ "title": "Equal and Equivalent",
+ "section": "Equal and Equivalent",
+ "goals": [
+  {
+   "text": "Draw a diagram to represent the value of an expression for a given value of its variable.",
+   "modes": []
+  },
+  {
+   "text": "Explain (in writing) that some pairs of expressions are equal for one value of their variable but not for other values.",
+   "modes": [
+    "in writing"
+   ]
+  },
+  {
+   "text": "Justify (orally, in writing, and through other representations) whether two expressions are “equivalent”, i.e., equal to each other for every value of their variable.",
+   "modes": [
+    "orally",
+    "in writing",
+    "other representations"
+   ]
+  }
+ ],
+ "targets": [
+  "I can explain what it means for two expressions to be equivalent.",
+  "I can use a tape diagram to figure out when two expressions are equal.",
+  "I can use what I know about operations to decide whether two expressions are equivalent."
+ ],
+ "narrative": [
+  "In this lesson students are introduced to the idea of equivalent expressions. Two expressions are equivalent if they have the same value no matter what the value of the variable in them. Students use diagrams where the variable is represented by a generic length to decide if expressions are equivalent, and they show that expressions are not equivalent by giving values of the variable that make them unequal. They identify simple equivalent expressions using familiar facts about operations."
+ ],
+ "materials": [
+  "Graph paper"
+ ],
+ "preparation": [
+  "Graph paper in addition to grids printed with the tasks may or may not be necessary. It is recommended to have some on hand just in case."
+ ],
+ "standards": {
+  "buildingOn": [],
+  "addressing": [
+   "6.EE.A.4",
+   "6.EE.B.5"
+  ],
+  "buildingTowards": []
+ },
+ "activities": [
+  {
+   "id": "8.1",
+   "slot": "warm-up",
+   "title": "Algebra Talk: Solving Equations by Seeing Structure",
+   "minutes": 5,
+   "purpose": null,
+   "purposeEvidence": null,
+   "routines": [
+    "Algebra Talk",
+    "MLR8: Discussion Supports"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.EE.B.5"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this algebra talk, students recall how to solve equations by considering what number can be substituted for the variable to make the equation true. (Note: \\(x^2=49\\) of course has another solution if we allow solutions to be negative, but students haven't studied negative numbers yet, and don't study operations with negative numbers until grade 7, so it is unlikely to come up.)"
+   ],
+   "launch": [
+    "Display one problem at a time. Give students 30 seconds of quiet think time for each problem and ask them to give a signal when they have an answer and a strategy. Keep all problems displayed throughout the talk. Follow with a whole-class discussion."
+   ],
+   "task": [
+    "Find a solution to each equation mentally.",
+    "\\(3 + x = 8\\)",
+    "\\(10 = 12 - x\\)",
+    "\\(x^2 = 49\\)",
+    "\\(\\frac13 x = 6\\)"
+   ],
+   "response": [
+    "5",
+    "2",
+    "7",
+    "18"
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Ask students to share their strategies for each problem. Record and display their responses for all to see. To involve more students in the conversation, consider asking:",
+    "“Who can restate ___’s reasoning in a different way?”",
+    "“Did anyone have the same strategy but would explain it differently?”",
+    "“Did anyone solve the problem in a different way?”",
+    "“Does anyone want to add on to _____’s strategy?”",
+    "“Do you agree or disagree? Why?”"
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR8: Discussion Supports",
+     "phase": "synthesis",
+     "domains": [
+      "speaking"
+     ],
+     "principles": [
+      "optimize-output"
+     ],
+     "text": "Speaking: MLR8 Discussion Supports.: Display sentence frames to support students when they explain their strategy. For example, \"First, I _____ because . . .\" or \"I noticed _____ so I . . . .\" Some students may benefit from the opportunity to rehearse what they will say with a partner before they share with the whole class.",
+     "principleLine": "Design Principle(s): Optimize output (for explanation)"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Internalize Comprehension",
+     "text": "Representation: Internalize Comprehension. To support working memory, provide students with sticky notes or mini whiteboards.",
+     "supports": [
+      "Memory",
+      "Organization"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.2",
+   "slot": "activity",
+   "title": "Using Diagrams to Show That Expressions are Equivalent",
+   "minutes": 20,
+   "purpose": "new-concept",
+   "purposeEvidence": "Students use diagrams to show that expressions can be equivalent or expressions can be equal for only one value of their variable.",
+   "routines": [
+    "MLR8: Discussion Supports"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.EE.A.4"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "Students use diagrams to show that expressions can be equivalent or expressions can be equal for only one value of their variable. Working through these tape diagrams with small whole numbers, where students can count grids and use lengths to check their results, allows students to begin to generalize about equal and equivalent expressions."
+   ],
+   "launch": [
+    "Provide access to graph paper. Ask students to draw diagrams that show:",
+    "\\(2+3=3+2\\)",
+    "\\(2+3\\) does not equal \\(2 \\boldcdot 3\\)",
+    "[image: Tape diagrams on grid. Colored orange and blue. Matching numerical expressions.] [image: Expand image]",
+    "Description: <p>3 tape diagrams on grid. First diagram, 5 square units, 2 square units, blue, 3 square units, orange. Second diagram, 5 square units, 3 square units, orange, 2 square units, blue. Third diagram, 6 square units, 3 square units, orange, 3 square units, orange.</p>",
+    "We can tell that \\(2+3\\) and \\(3+2\\) are equal because the length of the diagrams represent the value of each expression, and the diagrams are the same length. We can tell that \\( 2\\boldcdot 3\\) is not equal to these because this value is represented by the length of its diagram, and it's not the same length as the others. \\(2+3\\) and \\(3+2\\) are examples of expressions that are not identical, but are equal. Another example students have seen of this phenomenon are fractions like \\(\\frac12\\) and \\(\\frac36\\), which are not identical but equal.",
+    "When we start talking about expressions that have letters in them, the language gets more complicated, because expressions can be equal or not equal depending on the value the letter represents.",
+    "Arrange students in groups of 2. Ask students to work independently on each question and then check in with their partner, discussing and resolving any disagreements. Allow 15 minutes to work and share responses with a partner, followed by a whole-class discussion."
+   ],
+   "task": [
+    "Here is a diagram of \\(x+2\\) and \\(3x\\) when \\(x\\) is 4. Notice that the two diagrams are lined up on their left sides.",
+    "[image: Two tape diagrams. Top diagram 2 parts, x, 2. Bottom diagram 3 parts x,x,x] [image: Expand image]",
+    "Description: <p>Two tape diagrams on a grid. Top diagram 2 parts, x, 2. The part labeled x is composed of four unit squares. The part labeled 2 is composed of two unit squares. Bottom diagram 3 parts x,x,x, each part is composed of four unit squares.</p>",
+    "In each of your drawings below, line up the diagrams on one side.",
+    "Draw a diagram of \\(x+2\\), and a separate diagram of \\(3x\\), when \\(x\\) is 3.",
+    "[image: A blank grid with a height of 5 units and a length of 24 units.] [image: Expand image]",
+    "Draw a diagram of \\(x+2\\), and a separate diagram of \\(3x\\), when \\(x\\) is 2.",
+    "[image#2: A blank grid with a height of 5 units and a length of 24 units.] [image: Expand image]",
+    "Draw a diagram of \\(x+2\\), and a separate diagram of \\(3x\\), when \\(x\\) is 1.",
+    "[image#3: A blank grid with a height of 5 units and a length of 24 units.] [image: Expand image]",
+    "Draw a diagram of \\(x+2\\), and a separate diagram of \\(3x\\), when \\(x\\) is 0.",
+    "[image#4: A blank grid with a height of 5 units and a length of 24 units.] [image: Expand image]",
+    "When are \\(x+2\\) and \\(3x\\) equal? When are they not equal? Use your diagrams to explain.",
+    "Draw a diagram of \\(x+3\\), and a separate diagram of \\(3+x\\).",
+    "When are \\(x+3\\) and \\(3+x\\) equal? When are they not equal? Use your diagrams to explain."
+   ],
+   "response": [
+    "1. Diagram shows a length of 5 for \\(x+2\\) and 9 for \\(3x\\).",
+    "2. Diagram shows a length of 4 for \\(x+2\\) and 6 for \\(3x\\).",
+    "3. Diagram shows a length of 3 for \\(x+2\\) and 3 for \\(3x\\).",
+    "4. Diagram shows a length of 2 for \\(x+2\\) and 0 for \\(3x\\).",
+    "5. They are equal when \\(x=1\\), not equal for other values. Explanations vary. Sample response: we can check the number of boxes or the lengths to see that the expressions have equal value when \\(x=1\\).",
+    "6. Answers vary. Diagrams should be the same length regardless of choice of \\(x\\).",
+    "7. They are always equal. Answers vary. Sample response: The lengths will always be the same, even though one shows the 3 first and one shows \\(x\\) first."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "For the first sets of diagrams, if we consider \\(x+2=3x\\), we can see that this is true when \\(x\\) is 1, but not for the other values of \\(x\\) that we tried. For the second set of diagrams, if we consider \\(x+3 = 3+x\\) we can see that this equation is always going to be true no matter what the value of \\(x\\) is. We call \\(x+3\\) and \\(3+x\\) equivalent expressions, because their values are equal no matter what the value of \\(x\\) is."
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR8: Discussion Supports",
+     "phase": "synthesis",
+     "domains": [
+      "listening",
+      "conversing",
+      "representing"
+     ],
+     "principles": [
+      "maximize-meta-awareness"
+     ],
+     "text": "Representing, Conversing, Listening: MLR8 Discussion Supports. As students share their explanations for “When are \\(x + 2\\) and \\(3x\\) equal? When are they not equal?,” offer a sentence frame such as, “I know these expressions are equal (or not equal) when ______ because …” Highlight diagrams that show the connection to the expressions. This will help students use mathematical language as they connect the representations of equal and not equal values of expressions.",
+     "principleLine": "Design Principle(s): Maximize meta-awareness"
+    }
+   ],
+   "access": [
+    {
+     "area": "Action and Expression",
+     "title": "Internalize Executive Functions",
+     "text": "Action and Expression: Internalize Executive Functions. Begin with a small-group or whole-class demonstration and think aloud of the first question to remind students how to draw tape diagrams on grids. Keep the worked-out calculations on display for students to reference as they work.",
+     "supports": [
+      "Memory",
+      "Conceptual processing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.3",
+   "slot": "activity",
+   "title": "Identifying Equivalent Expressions",
+   "minutes": 10,
+   "purpose": "formalize-definition",
+   "purposeEvidence": "In this activity, students apply what they know about the meaning of operations and their properties to understand what is meant by “equivalent expressions.”",
+   "routines": [
+    "MLR3: Clarify, Critique, Correct"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.EE.A.4"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this activity, students apply what they know about the meaning of operations and their properties to understand what is meant by “equivalent expressions.” The focus is more on building that understanding than it is about doing all the types they eventually need to be able to do.",
+    "It is expected that students will reason using what they know about operations on numbers and potentially use diagrams. For example they learned earlier this year that something \\(\\div \\frac13\\) is equivalent to that same thing \\(\\boldcdot 3\\). They can also reason that they know for example that \\(4+4+4=3\\boldcdot 4\\), so \\(a+a+a=3a\\)."
+   ],
+   "launch": [
+    "Allow students 5 minutes of quiet work time, followed by a whole-class discussion."
+   ],
+   "task": [
+    "Here is a list of expressions. Find any pairs of expressions that are equivalent. If you get stuck, try reasoning with diagrams.",
+    "\\(a+3\\)",
+    "\\(a+a+a\\)",
+    "\\(a \\div \\frac13\\)",
+    "\\(a \\boldcdot 3\\)",
+    "\\(\\frac13 a\\)",
+    "\\(3a\\)",
+    "\\(\\frac{a}{3}\\)",
+    "\\(1a\\)",
+    "\\(a\\)",
+    "\\(3+a\\)"
+   ],
+   "response": [
+    "\\(a+3\\) and \\(3+a\\)",
+    "\\(a \\div \\frac{1}{3}\\) and \\(a \\boldcdot 3\\)",
+    "\\(a+a+a\\) and \\(3a\\) (these are also equivalent to \\(a \\div \\frac{1}{3}\\) and \\(a \\boldcdot 3\\))",
+    "\\(\\frac{1}{3}a\\) and \\(\\frac{a}{3}\\)",
+    "\\(1a\\) and \\(a\\)"
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Invite students to share their pairs and reasoning. Include students who used diagrams."
+   ],
+   "extension": {
+    "task": [
+     "Below are four questions about equivalent expressions. For each one:",
+     "Decide whether you think the expressions are equivalent.",
+     "Test your guess by choosing numbers for \\(x\\) (and \\(y\\), if needed).",
+     "Are \\(\\dfrac{x \\boldcdot x \\boldcdot x \\boldcdot x}{x}\\) and \\(x \\boldcdot x \\boldcdot x\\) equivalent expressions?",
+     "Are \\(\\dfrac{x + x + x + x}{x}\\) and \\(x + x + x\\) equivalent expressions?",
+     "Are \\(2(x+y)\\) and \\(2x + 2y\\) equivalent expressions?",
+     "Are \\(2xy\\) and \\(2x \\boldcdot 2y\\) equivalent expressions?"
+    ],
+    "response": [
+     "1. Yes",
+     "2. No",
+     "3. Yes",
+     "4. No"
+    ]
+   },
+   "ell": [
+    {
+     "routine": "MLR3: Clarify, Critique, Correct",
+     "phase": "synthesis",
+     "domains": [
+      "conversing"
+     ],
+     "principles": [
+      "optimize-output",
+      "cultivate-conversation"
+     ],
+     "text": "Conversing: MLR3 Clarify, Critique, Correct. Use this routine to give students an opportunity to clarify a possible misunderstanding from the class. Display incorrect statement, “\\(2xy\\) and \\(2x⋅2y\\) are equivalent expressions because there are two \\(x\\)'s and two \\(y\\)'s.” Ask students to clarify and critique this statement with a partner. Ask, \"What error did this student make? Come up with a counterexample to show that these expressions are not equivalent.” This will help students make sense of and define equivalent expressions.",
+     "principleLine": "Design Principle(s): Optimize output (for generalization); Cultivate conversation"
+    }
+   ],
+   "access": [
+    {
+     "area": "Engagement",
+     "title": "Develop Effort and Persistence",
+     "text": "Engagement: Develop Effort and Persistence. Break the class into small discussion groups and then invite a representative from each group to report back to the whole class. This will provide students with additional opportunities to compare strategies and hear from others.",
+     "supports": [
+      "Language",
+      "Social-emotional skills",
+      "Attention"
+     ]
+    }
+   ]
+  }
+ ],
+ "lessonSynthesis": [
+  "The purpose of the discussion is to ensure students understand what is meant by equivalent expressions and how they are different from expressions that are just equal for a given value of their variable. Consider giving them some equivalent expressions, and ask if they can explain why they are equivalent without drawing diagrams. Examples:",
+  "\\(x\\) and \\(x\\boldcdot 1\\)",
+  "\\(x+1\\) and \\(1+x\\)",
+  "\\(x \\boldcdot 3\\) and \\(x\\)",
+  "\\(x\\) and \\(x+0\\)",
+  "\\(x+x+x\\) and \\(3x\\)",
+  "\\(x \\div 4\\) and \\(\\frac14 x\\)"
+ ],
+ "coolDown": {
+  "id": "8.4",
+  "title": "Decisions About Equivalence",
+  "minutes": 5,
+  "task": [
+   "Decide if the expressions in each pair are equivalent. Explain how you know.",
+   "1. \\(x+x+x+x\\) and \\(4x\\)",
+   "2. \\(5x\\) and \\(x+5\\)"
+  ],
+  "response": [
+   "1. Equivalent, because the diagrams representing these expressions would have the same length for any value of \\(x\\).",
+   "2. Not equivalent. For example, if \\(x=1\\), \\(5x=5\\) and \\(x+5=6\\), so they do not have the same value."
+  ]
+ },
+ "summary": [
+  "We can use diagrams showing lengths of rectangles to see when expressions are equal. For example, the expressions \\(x+9\\) and \\(4x\\) are equal when \\(x\\) is 3, but are not equal for other values of \\(x\\).",
+  "[image: 8 tape diagrams of various sizes and various labels on a grid. Each diagram is matched with an expression.] [image: Expand image]",
+  "Description: <p>8 tape diagrams on a grid with matching expressions. First diagram composed of 1 square unit labeled x and 9 square units combined which are blank, matched with x+9 when x=1. Second diagram composed of 4 square units each labeled x matched with 4x when x=1. Third diagram composed 2 combined square units labeled x and 9 combined square units blank, matched with x+9 when x=2. Fourth diagram composed of 2 combined square units labeled x created 4 total times, matched with 4x when x=2. Fifth diagram composed 3 combined square units labeled x and 9 combined square units blank, matched with x+9 when x=3. Sixth diagram composed 3 combined square units labeled x created 4 total times, matched with 4x when x=3. Seventh diagram composed of 4 combined square units labeled x and 9 combined square units blank, matched with x+9 when x=4. Eighth diagram composed of 4 combined square units labeled x created 4 total times, matched with 4x when x=4.</p>",
+  "Sometimes two expressions are equal for only one particular value of their variable. Other times, they seem to be equal no matter what the value of the variable.",
+  "Expressions that are always equal for the same value of their variable are called equivalent expressions. However, it would be impossible to test every possible value of the variable. How can we know for sure that expressions are equivalent? We use the meaning of operations and properties of operations to know that expressions are equivalent. Here are some examples:",
+  "\\(x+3\\) is equivalent to \\(3+x\\) because of the commutative property of addition.",
+  "\\(4\\boldcdot {y}\\) is equivalent to \\(y\\boldcdot 4\\) because of the commutative property of multiplication.",
+  "\\(a+a+a+a+a\\) is equivalent to \\(5\\boldcdot {a}\\) because adding 5 copies of something is the same as multiplying it by 5.",
+  "\\(b\\div3\\) is equivalent to \\(b \\boldcdot {\\frac13}\\) because dividing by a number is the same as multiplying by its reciprocal.",
+  "In the coming lessons, we will see how another property, the distributive property, can show that expressions are equivalent."
+ ],
+ "vocabulary": {
+  "receptive": [
+   "equivalent expressions"
+  ],
+  "productive": []
+ },
+ "languageUses": [
+  "explain"
+ ],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/1/6/8/index.html",
+  "https://im.kendallhunt.com/MS/teachers/1/6/8/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 6 Unit 6 (CC BY), transcribed from page images"
+ ]
+}

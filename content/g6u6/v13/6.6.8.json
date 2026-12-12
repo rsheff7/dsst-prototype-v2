@@ -1,0 +1,250 @@
+{
+  "code": "6.6.8",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Draw a diagram to represent the value of an expression for a given value of its variable.",
+    "Explain (in writing) that some pairs of expressions are equal for one value of their variable but not for other values.",
+    "Justify (orally, in writing, and through other representations) whether two expressions are “equivalent”, i.e., equal to each other for every value of their variable."
+  ],
+  "clo": {
+    "content": "Students will use tape diagrams to find when two expressions are equal for one value of the variable, and when they are equivalent: equal for every value.",
+    "language": "Students will justify in writing whether two expressions are equivalent, giving the value of \\(x\\) and a reason, using “equal,” “equivalent” and “value.”"
+  },
+  "frames": [
+    "I know these expressions are equal when ___ because ___.",
+    "They are equivalent because ___ for every value of ___."
+  ],
+  "lessonSynthesis": [
+    "The purpose of the discussion is to ensure students understand what is meant by equivalent expressions and how they are different from expressions that are just equal for a given value of their variable. Consider giving them some equivalent expressions, and ask if they can explain why they are equivalent without drawing diagrams. Examples:",
+    "\\(x\\) and \\(x\\boldcdot 1\\)",
+    "\\(x+1\\) and \\(1+x\\)",
+    "\\(x \\boldcdot 3\\) and \\(x\\)",
+    "\\(x\\) and \\(x+0\\)",
+    "\\(x+x+x\\) and \\(3x\\)",
+    "\\(x \\div 4\\) and \\(\\frac14 x\\)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. Equivalent, because the diagrams representing these expressions would have the same length for any value of \\(x\\).",
+        "2. Not equivalent. For example, if \\(x=1\\), \\(5x=5\\) and \\(x+5=6\\), so they do not have the same value."
+      ],
+      "strongSentence": "\\(x+x+x+x\\) and \\(4x\\): they are equivalent because 4 copies of \\(x\\) is 4 times \\(x\\), for every value of \\(x\\). \\(5x\\) and \\(x+5\\) are not: when \\(x\\) is 1, one is 5 and the other is 6.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": true,
+        "words": 37,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "8.1": {
+      "stamp": "A solution makes the equation true: 5, 2, 7 and 18. \\(x^2\\) means \\(x\\) times \\(x\\), so \\(x\\) is 7.",
+      "exemplar": {
+        "imResponse": [
+          "5",
+          "2",
+          "7",
+          "18"
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "I know these expressions are equal when ___ because ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Ask what number makes it true: 3 + 5 is 8, so \\(x\\) is 5.",
+        "Undo the operation: 12 − 10 is 2.",
+        "\\(x^2\\) is \\(x \\boldcdot x\\): 7 × 7 is 49, so \\(x\\) is 7.",
+        "A third of what is 6? 3 × 6 is 18."
+      ],
+      "pairs": [
+        {
+          "error": "Reading \\(x^2\\) as 2 times \\(x\\) and answering 24.5.",
+          "bpq": "What does the small 2 in \\(x^2\\) tell you to do?"
+        },
+        {
+          "error": "For \\(10 = 12 - x\\), adding 10 and 12 and answering 22.",
+          "bpq": "Check it: is 12 minus your number equal to 10?"
+        }
+      ],
+      "reads": {
+        "r1": "There are four equations, each with a missing number \\(x\\). We find it in our heads.",
+        "r2": "\\(3 + x = 8\\), \\(10 = 12 - x\\), \\(x^2 = 49\\) and \\(\\frac{1}{3}x = 6\\). We are asked for a value of \\(x\\) that makes each one true.",
+        "r3": "Ask what number makes it true. Or undo the operation: subtract, multiply by 3, or find a number times itself."
+      },
+      "monitor": {
+        "directionsCfs": "Have an answer and a strategy before you signal. Say how you know: “First, I ___ because …” (IM).",
+        "grouping": "Whole class: one equation at a time, 30 seconds of quiet think time each, a signal when ready, then discussion (IM).",
+        "strategies": "Who asks what number makes it true. Who undoes the operation. Who reads \\(x^2\\) as \\(x\\) times \\(x\\). Who checks by putting the number back in. Record each strategy (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Who can restate that reasoning in a different way?",
+          "Did anyone solve it in a different way?",
+          "How can you check that your number makes the equation true?"
+        ],
+        "stamps": [
+          "A solution is a value of \\(x\\) that makes the equation true.",
+          "\\(x^2\\) means \\(x\\) times \\(x\\), not 2 times \\(x\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “What does the small 2 in \\(x^2\\) tell you to do?” If they stall: “Put 24.5 back in. Is 24.5 times 24.5 about 49?” Let the student find 7.",
+        "Ask: “Check it: is 12 minus your number equal to 10?” Let the student see 12 − 22 doesn’t work and find 2."
+      ]
+    },
+    "8.2": {
+      "stamp": "\\(x+2\\) and \\(3x\\) are equal only when \\(x\\) is 1. \\(x+3\\) and \\(3+x\\) are equal for every value of \\(x\\), so they are equivalent expressions.",
+      "exemplar": {
+        "imResponse": [
+          "1. Diagram shows a length of 5 for \\(x+2\\) and 9 for \\(3x\\).",
+          "2. Diagram shows a length of 4 for \\(x+2\\) and 6 for \\(3x\\).",
+          "3. Diagram shows a length of 3 for \\(x+2\\) and 3 for \\(3x\\).",
+          "4. Diagram shows a length of 2 for \\(x+2\\) and 0 for \\(3x\\).",
+          "5. They are equal when \\(x=1\\), not equal for other values. Explanations vary. Sample response: we can check the number of boxes or the lengths to see that the expressions have equal value when \\(x=1\\).",
+          "6. Answers vary. Diagrams should be the same length regardless of choice of \\(x\\).",
+          "7. They are always equal. Answers vary. Sample response: The lengths will always be the same, even though one shows the 3 first and one shows \\(x\\) first."
+        ],
+        "strongSentence": "I know these expressions are equal when \\(x\\) is 1 because both diagrams are 3 long; for 3, 2 and 0 the lengths differ. \\(x+3\\) and \\(3+x\\): they are equivalent because the parts just swap, so the lengths match for every value of \\(x\\).",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 44,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Count squares: \\(x+2\\) is \\(x\\) squares and 2 more; \\(3x\\) is three parts of \\(x\\) squares. When \\(x\\) is 3: 5 and 9.",
+        "Line up on the left and compare the right ends: only when \\(x\\) is 1 do they match, 3 and 3.",
+        "Work out each value first, then draw: 3 + 2 is 5 and 3 × 3 is 9.",
+        "For \\(x+3\\) and \\(3+x\\): the same two parts in a different order, so the same length for any \\(x\\)."
+      ],
+      "pairs": [
+        {
+          "error": "Drawing \\(3x\\) as an \\(x\\) part and 3 squares, as if it were \\(x+3\\).",
+          "bpq": "Look at the example. How many \\(x\\) parts make \\(3x\\)?"
+        },
+        {
+          "error": "Saying \\(x+2\\) and \\(3x\\) are equal because they match when \\(x\\) is 1.",
+          "bpq": "Look at your diagrams for \\(x\\) is 3. Are they equal?"
+        },
+        {
+          "error": "When \\(x\\) is 0, drawing three boxes for \\(3x\\) instead of a length of 0.",
+          "bpq": "How long is each \\(x\\) when \\(x\\) is 0?"
+        }
+      ],
+      "reads": {
+        "r1": "Tape diagrams of two expressions with \\(x\\), lined up on the left, to compare their lengths.",
+        "r2": "The value of \\(x\\): 4 in the example, then 3, 2, 1 and 0. Each square is 1.",
+        "r3": "Count the squares in each diagram. Line them up on the left and compare the right ends. Or work out each value first."
+      },
+      "monitor": {
+        "directionsCfs": "Say the value of \\(x\\), and say because: the lengths match or they don’t. “I know these expressions are equal when ___ because ___.”",
+        "grouping": "Pairs: each student works each question alone, then checks in with their partner to resolve disagreements; 15 minutes, then the whole class (IM).",
+        "strategies": "Who draws \\(3x\\) as three equal parts. Who lines up on the left and compares right ends. Who works out each value first. Who says “only when \\(x\\) is 1.” Note diagrams to highlight later (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "When are \\(x+2\\) and \\(3x\\) equal? When are they not equal? Show us on the diagrams.",
+          "Why does one matching pair not make them equal every time?",
+          "Why are \\(x+3\\) and \\(3+x\\) the same length for every value of \\(x\\)?",
+          "What can we call two expressions that are equal for every value of \\(x\\)?"
+        ],
+        "stamps": [
+          "\\(x+2\\) and \\(3x\\) are equal when \\(x\\) is 1, but not for the other values we tried.",
+          "\\(x+3\\) and \\(3+x\\) are equal for every value of \\(x\\). They are equivalent expressions."
+        ]
+      },
+      "responses": [
+        "Ask: “Look at the example. How many \\(x\\) parts make \\(3x\\)?” If they stall: “In the example, how many squares long is each \\(x\\) part?” Let the student redraw \\(3x\\) as three parts.",
+        "Ask: “Look at your diagrams for \\(x\\) is 3. Are they equal?” Then: “Which of your four pairs line up?” Let the student say when they are equal and when they aren’t.",
+        "Ask: “How long is each \\(x\\) when \\(x\\) is 0?” Let the student see three parts of length 0 make a length of 0."
+      ]
+    },
+    "8.3": {
+      "stamp": "Equivalent expressions are equal for every value of the variable. What operations mean tells us: \\(a+a+a\\) is \\(3a\\), and dividing by \\(\\frac{1}{3}\\) is multiplying by 3.",
+      "exemplar": {
+        "imResponse": [
+          "\\(a+3\\) and \\(3+a\\)",
+          "\\(a \\div \\frac{1}{3}\\) and \\(a \\boldcdot 3\\)",
+          "\\(a+a+a\\) and \\(3a\\) (these are also equivalent to \\(a \\div \\frac{1}{3}\\) and \\(a \\boldcdot 3\\))",
+          "\\(\\frac{1}{3}a\\) and \\(\\frac{a}{3}\\)",
+          "\\(1a\\) and \\(a\\)"
+        ],
+        "strongSentence": "\\(a+3\\) and \\(3+a\\): they are equivalent because adding in either order gives the same sum, for every value of \\(a\\). So are \\(a+a+a\\), \\(3a\\), \\(a \\boldcdot 3\\) and \\(a \\div \\frac{1}{3}\\); \\(\\frac{1}{3}a\\) and \\(\\frac{a}{3}\\); and \\(1a\\) and \\(a\\).",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 38,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Use what operations mean: \\(a+a+a\\) is 3 copies of \\(a\\), so \\(3a\\), like \\(4+4+4\\) and \\(3 \\boldcdot 4\\).",
+        "Order doesn’t change a sum or a product: \\(a+3\\) and \\(3+a\\); \\(a \\boldcdot 3\\) and \\(3a\\).",
+        "Dividing by \\(\\frac{1}{3}\\) is multiplying by 3, so \\(a \\div \\frac{1}{3}\\) is \\(a \\boldcdot 3\\).",
+        "\\(\\frac{1}{3}a\\) and \\(\\frac{a}{3}\\) are both a third of \\(a\\); \\(1a\\) is \\(a\\).",
+        "Test a value for \\(a\\), or draw diagrams, to check a pair."
+      ],
+      "pairs": [
+        {
+          "error": "Pairing \\(a+3\\) with \\(3a\\), since both have an \\(a\\) and a 3.",
+          "bpq": "Try a value for \\(a\\). Do both give the same number?"
+        },
+        {
+          "error": "Pairing \\(a \\div \\frac{1}{3}\\) with \\(\\frac{1}{3}a\\), since both show \\(\\frac{1}{3}\\).",
+          "bpq": "How many thirds are in 1? In \\(a\\)?"
+        },
+        {
+          "error": "Agreeing that \\(2xy\\) and \\(2x \\boldcdot 2y\\) are equivalent, “because there are two \\(x\\)'s and two \\(y\\)'s.”",
+          "bpq": "Pick numbers for \\(x\\) and \\(y\\). Do both match?"
+        }
+      ],
+      "reads": {
+        "r1": "There is a list of expressions, all with the letter \\(a\\). We look for ones that mean the same thing.",
+        "r2": "Ten expressions, from \\(a+3\\) to \\(3+a\\). We are asked to find any pairs that are equivalent, and we can use diagrams.",
+        "r3": "Use what each operation means. Test a value for \\(a\\). Or draw diagrams, as in 8.2."
+      },
+      "monitor": {
+        "directionsCfs": "For each pair, say why it is equivalent: “They are equivalent because ___ for every value of ___.”",
+        "grouping": "Alone: 5 minutes of quiet work time, then a whole-class discussion (IM).",
+        "strategies": "Who uses what operations mean (\\(a+a+a\\) is \\(3a\\)). Who uses order (\\(a+3\\), \\(3+a\\)). Who knows dividing by \\(\\frac{1}{3}\\) is multiplying by 3. Who tests values. Include students who used diagrams (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which pairs did you find? How do you know they are equivalent?",
+          "Who used a diagram? What did it show?",
+          "Is \\(a+3\\) equivalent to \\(3a\\)? Which value shows it?",
+          "What error did this student make? Come up with a counterexample to show that these expressions are not equivalent."
+        ],
+        "stamps": [
+          "\\(a+a+a\\), \\(3a\\), \\(a \\boldcdot 3\\) and \\(a \\div \\frac{1}{3}\\) are all equivalent.",
+          "One value that makes two expressions unequal shows they are not equivalent."
+        ]
+      },
+      "responses": [
+        "Ask: “Try a value for \\(a\\). Do both give the same number?” If they stall: “In 8.2, how did you draw \\(3x\\)?” Let the student decide the pair doesn’t match.",
+        "Ask: “How many thirds are in 1? In \\(a\\)?” Let the student find that dividing by \\(\\frac{1}{3}\\) makes \\(3a\\), and pair it with \\(a \\boldcdot 3\\).",
+        "Ask: “Pick numbers for \\(x\\) and \\(y\\). Do both match?” Let partners find their own counterexample, then say why one is enough."
+      ]
+    }
+  }
+}

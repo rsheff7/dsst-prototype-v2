@@ -1,0 +1,591 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 14.2, as in Premo’s layer: where the convention first appears, and the shape the cool-down repeats.",
+  "CLO: imGoal is IM goal 2, “Explain (orally and in writing) that the convention is to evaluate the exponent before the other operations in an expression with no grouping symbols.”, copied verbatim. IM gives three goals. Goal 2 was chosen because the cool-down tests it: students say whether Jada or Noah is right about \\(20 + 10^3\\) and explain. Goal 1 (evaluate, justify orally) is 14.3; goal 3 (interpret surface area and volume) is 14.1 and the reason in 14.2.",
+  "Functions: Explain (IM’s verb) and Justify/support (the cool-down asks “Do you agree… Explain your reasoning”). unit.json’s language progression names no use for Lesson 14; its languageAlso line says “justify reasoning when evaluating and comparing numerical expressions with exponents.”",
+  "Precise terms: “exponent” (unit.json, productive from Lesson 13), “evaluate” and “convention” (IM’s goal), “parentheses” (IM’s summary; IM’s 14.2 synthesis says “brackets or parentheses”). unit.json lists “solution to an equation” for Lesson 14, which the lesson doesn’t use; left out.",
+  "Three Reads: IM’s launch is 10 minutes of quiet work. The reads come first and take 2–3 of those minutes; IM says to reveal the question on the third read.",
+  "Synthesis routine: MLR2 Collect and Display. IM’s 14.2 synthesis is the teacher stating the convention with two examples; Collect and Display keeps students’ own reasons for Jada and Noah on the board beside it, for 14.3 and the cool-down.",
+  "Misconceptions: IM gives none for this lesson. 14.2’s PEMDAS one is from IM’s synthesis note; 14.3’s \\(1 + 3^3 = 64\\) is IM’s English-learner example. The rest are Premo’s and need a reviewer’s eye.",
+  "Posted sentence uses IM’s own summary example, \\(45 + 5^2\\) and \\((45 + 5)^2\\): 45 + 25 = 70, \\(50^2 = 2,\\!500\\).",
+  "Lesson synthesis check: \\(2 \\boldcdot 5^2\\) is 50 (not 100), checked; no cool-down numbers.",
+  "Rehearsal cards: student work in the m2, m5, m6 and m10 cards is NEW, written from Premo’s moments and checked: \\(18^2 = 324\\); 6 × 10 = 60, \\(60^2 = 3,\\!600\\); \\(4^3 = 64\\), 20 + 8 = 28."
+ ],
+ "story": "Lesson 14 is the third lesson on exponents. Students meet the convention for order: evaluate the exponent before the other operation, unless parentheses say otherwise.",
+ "previous": "In Lesson 13 students used the meaning of exponents to decide if two expressions are equal. Today they decide which part of an expression to evaluate first.",
+ "clo": {
+  "imGoal": "Explain (orally and in writing) that the convention is to evaluate the exponent before the other operations in an expression with no grouping symbols.",
+  "function": "explain",
+  "functions": [
+   "Explain",
+   "Justify/support"
+  ],
+  "demand": "Explain which part of an expression is evaluated first and why: the exponent, unless parentheses say otherwise. Judge someone else’s steps with that reason.",
+  "mortar": [
+   "because",
+   "so",
+   "first",
+   "then",
+   "before",
+   "unless",
+   "whereas",
+   "which means"
+  ],
+  "noticing": "Compare “You do the square one first” with “I agree with Jada because \\(10^2\\) is evaluated first.” What do “agree with,” “evaluated” and “because” add?",
+  "board": {
+   "content": "We will evaluate expressions that have an exponent and one other operation.",
+   "language": "We will explain out loud and in writing why we “evaluate” the “exponent” first."
+  },
+  "mode": "out loud and in writing",
+  "precise": [
+   "exponent",
+   "evaluate",
+   "convention",
+   "parentheses"
+  ],
+  "informal": [
+   "the square one",
+   "the little number",
+   "do it first"
+  ],
+  "exemplar": "I agree with Jada because \\(10^2\\) is evaluated first: each face is 100 square inches, so 6 · 100 = 600. There are no parentheses, so the convention is to evaluate the exponent before multiplying.",
+  "lookFor": "The explanation agrees with Noah. It evaluates \\(10^3\\) first, 1,000, then adds 20: 1,020. It says the exponent comes before adding, or that the cube’s volume is \\(10^3\\).",
+  "posted": {
+   "sentence": "In \\(45 + 5^2\\), I evaluate the exponent first because there are no parentheses: 45 + 25 = 70. With parentheses, \\((45 + 5)^2\\) is \\(50^2\\), or 2,500."
+  }
+ },
+ "activities": [
+  {
+   "id": "14.1",
+   "strategies": [
+    "Area of the square: 3 × 3 = 9, written \\(3^2\\) (IM).",
+    "Volume of the cube: 3 × 3 × 3 = 27, written \\(3^3\\) (IM).",
+    "Surface area: 6 faces of 9, so 54, written \\(6(3^2)\\) (IM).",
+    "Perimeter of the square: 12 units (IM)."
+   ],
+   "barriers": [
+    "Area, volume and surface area are three ideas at once, each with its own units."
+   ],
+   "misconceptions": [
+    "Reading \\(3^2\\) as 3 × 2: an area of 6.",
+    "Reading \\(6(3^2)\\) as \\(18^2\\): multiplying before squaring."
+   ],
+   "backPocket": [
+    "What does the 2 in \\(3^2\\) tell you to do?",
+    "Where did the \\(3^2\\) come from?"
+   ],
+   "momentIds": [
+    "m2"
+   ],
+   "grouping": "Pairs (IM): 1 minute of quiet work on the table, then complete it and discuss as a group.",
+   "monitor": "Listen for verbal and number answers, like “We can find the area” and “The area is 9 square units” (IM). Note who can say why \\(6(3^2)\\) is the surface area."
+  },
+  {
+   "id": "14.2",
+   "strategies": [
+    "Use the cube: one face is \\(10^2\\), 100 square inches; 6 faces make 600, so Jada is right (IM).",
+    "Spot Noah’s step: he multiplied 6 by 10 before squaring, so his 3,600 is \\(60^2\\).",
+    "Use the order: the exponent is evaluated before multiplying (IM’s synthesis)."
+   ],
+   "barriers": [
+    "Two methods, each three lines, to read and compare.",
+    "Words: surface area, face, evaluate, exponent.",
+    "Saying the reason in everyday words: “You do the square one first.” The words for it come next."
+   ],
+   "misconceptions": [
+    "Agreeing with Noah: multiplying 6 by 10 before squaring.",
+    "Reading \\(10^2\\) as 20, so 6 × 20 = 120.",
+    "Choosing Jada with no reason from the cube.",
+    "Taking PEMDAS to mean multiplication always comes before division (IM)."
+   ],
+   "backPocket": [
+    "How big is one face of this cube?",
+    "What does \\(10^2\\) mean? Write it without the exponent.",
+    "Why does Jada find \\(10^2\\) first? Use the cube.",
+    "Times and divide go left to right. What does the cube tell you?"
+   ],
+   "momentIds": [
+    "m5",
+    "m6",
+    "m7"
+   ],
+   "grouping": "On their own (IM): quiet work time, then a class discussion.",
+   "monitor": "Find one explanation that uses the faces and one that agrees with Noah, to share. Note who reasons from the cube and who from a rule."
+  },
+  {
+   "id": "14.3",
+   "strategies": [
+    "Evaluate the exponent first, then add or multiply: \\(5^2 + 4\\) is 25 + 4 (IM).",
+    "Check with the partner’s column: both should match, 29, 80, 48, 28, 18, \\(\\frac{1}{72}\\) (IM).",
+    "Write the exponent out as a multiplication: \\(\\left(\\frac12\\right)^3 = \\frac12 \\boldcdot \\frac12 \\boldcdot \\frac12\\)."
+   ],
+   "barriers": [
+    "Fractions raised to a power in the last row."
+   ],
+   "misconceptions": [
+    "Adding before the exponent: \\(1 + 3^3 = 64\\) (IM).",
+    "Reading the exponent as times: \\(2^4\\) as 8 and \\(2^3\\) as 6.",
+    "Cubing a fraction wrongly: \\(\\left(\\frac12\\right)^3 = \\frac16\\)."
+   ],
+   "backPocket": [
+    "Which number is the exponent on? What is \\(3^3\\)?",
+    "Write \\(2^4\\) as a multiplication. What is it?",
+    "Write \\(\\left(\\frac12\\right)^3\\) as a multiplication. What do you get?"
+   ],
+   "momentIds": [
+    "m10"
+   ],
+   "momentCriteria": {
+    "m10": [
+     "Asked which number the exponent is on",
+     "Let the partners settle the row together",
+     "Didn’t say which partner was right"
+    ]
+   },
+   "grouping": "Pairs (IM): each partner does one column, row by row, and they check after each row. Then a class discussion.",
+   "monitor": "Watch for rows where partners disagree, and listen to how they settle it (IM). Note which rows were hard, and why (IM)."
+  }
+ ],
+ "crux": {
+  "threeReads": [
+   {
+    "focus": "The situation",
+    "say": "Listen as I read. No numbers yet: what is happening?",
+    "listenFor": "Jada and Noah have different answers for the surface area of the same cube."
+   },
+   {
+    "focus": "Quantities and units",
+    "say": "Read it again. What can be counted or measured?",
+    "listenFor": "The side length, 10 inches. The 6 faces of a cube. The area of each face."
+   },
+   {
+    "focus": "Ways to solve it",
+    "say": "Here is the question. How might we decide who is right?",
+    "listenFor": "Find the area of one face. Multiply it by 6 for the surface area. Compare with each method."
+   }
+  ],
+  "release": {
+   "successCriteria": "Say who you agree with, which part is evaluated first, and why.",
+   "say": "Say who you agree with, which part is evaluated first, and why.",
+   "talkMoments": [
+    "After writing, students tell a partner who they agree with and why, using the supports for their level, before the class discussion."
+   ],
+   "byBand": {
+    "emerging": {
+     "supports": [
+      "First I evaluate the ___, then I ___.",
+      "I agree with ___ because ___."
+     ],
+     "frame": "First I evaluate the ___, then I ___.",
+     "stretch": "I evaluate the exponent first because there are no ___.",
+     "nonverbal": "They number the steps 1 and 2 under each method and circle the one that matches the cube."
+    },
+    "developing": {
+     "supports": [
+      "I agree with ___ because ___ is evaluated first.",
+      "There are no parentheses, so the convention is to ___ before ___."
+     ],
+     "frame": "I agree with ___ because ___ is evaluated first.",
+     "stretch": "If there were parentheses around ___, then ___ would come first.",
+     "nonverbal": "They point to one face of the cube, then to the step in each method that finds it."
+    },
+    "expanding": {
+     "supports": [
+      "___ is correct because ___, whereas ___ did the other operation before the exponent."
+     ],
+     "bank": [
+      "evaluate",
+      "exponent",
+      "convention",
+      "parentheses",
+      "unless",
+      "which means"
+     ],
+     "frame": "___ is correct because ___, whereas ___ did the other operation before the exponent.",
+     "stretch": "In general, unless parentheses say otherwise, ___, which means ___.",
+     "nonverbal": "They draw an arrow from one face of the cube to the exponent in each method."
+    }
+   }
+  },
+  "synthesis": {
+   "routine": "MLR2: Collect and Display",
+   "steps": [
+    "Call one student who agreed with Jada and one who agreed with Noah. Scribe each one’s words beside the task.",
+    "Ask how big one face is. Scribe the answer beside Jada’s first line.",
+    "State IM’s convention: with no brackets, evaluate the exponent before multiplying. Write “evaluate,” “exponent” and “convention” beside students’ words.",
+    "Show IM’s two examples, \\((3 \\boldcdot 4)^2\\) and \\(3 \\boldcdot 4^2\\). Write “parentheses” beside the first.",
+    "Leave the board up for 14.3 and the cool-down."
+   ],
+   "prompt": "Who do you agree with, and which part is evaluated first? Why?",
+   "sounds": "I agree with Jada because \\(10^2\\) is evaluated first: each face is 100 square inches, so 6 · 100 = 600. There are no parentheses, so the convention is to evaluate the exponent before multiplying."
+  }
+ },
+ "lessonSynthesis": {
+  "ideas": [
+   "With no parentheses, the convention is to evaluate the exponent first, then multiply, divide, add or subtract.",
+   "Parentheses change the order: \\((3 \\boldcdot 4)^2\\) is 144, but \\(3 \\boldcdot 4^2\\) is 48."
+  ],
+  "pointTo": "Point to the 14.2 board: Jada’s and Noah’s steps, and the words beside them. Then run IM’s synthesis: each student writes and evaluates an expression with an exponent and one other operation, and a partner evaluates it.",
+  "check": {
+   "question": "Is \\(2 \\boldcdot 5^2\\) equal to 50 or 100? Say which part you evaluate first.",
+   "sounds": "It is 50. I evaluate the exponent first because there are no parentheses: \\(5^2\\) is 25, and 2 · 25 = 50."
+  }
+ },
+ "rehearsal": [
+  {
+   "id": "math:14.1",
+   "activityId": "14.1",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the warm-up yourself",
+   "where": "Before class. Try the warm-up students start with.",
+   "show": [
+    "Based on the given information, what other measurements of the square and cube could we find?",
+    "A square with side length 3 units, and a cube with side length 3 units.",
+    "| | side length of the square | area of the square | volume of the cube | surface area of the cube",
+    "| as a number | 3 | | |",
+    "| as an expression using an exponent | 3 | | |"
+   ],
+   "ask": "Fill in the table. Why is the surface area \\(6(3^2)\\)?",
+   "aim": "Know each measurement as a number and with an exponent.",
+   "notes": [
+    "How students might solve it:",
+    "Area 9, or \\(3^2\\); volume 27, or \\(3^3\\) (IM).",
+    "Surface area 54, or \\(6(3^2)\\): 6 faces, each \\(3^2\\) (IM).",
+    "Some also give the perimeter, 12 units (IM)."
+   ],
+   "checks": [
+    "Got 9, 27 and 54",
+    "Wrote \\(3^2\\), \\(3^3\\) and \\(6(3^2)\\)",
+    "Said where the \\(3^2\\) and the 6 come from"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "14.1",
+   "kind": "moment",
+   "momentId": "m2",
+   "type": "student",
+   "name": "A student squares 18",
+   "where": "About 7 minutes into Activity 14.1. The table is filled in on the board. The class is talking about the surface area.",
+   "show": [
+    "The board: surface area of the cube, 54 and \\(6(3^2)\\).",
+    "A student: “That’s 18 squared, 324.”"
+   ],
+   "student": "A student says \\(6(3^2)\\) is 18 squared, 324.",
+   "ask": "What do you say to this student?",
+   "aim": "The student links \\(3^2\\) to one face, and the 6 to six faces.",
+   "say": [
+    "Where did the \\(3^2\\) come from?"
+   ],
+   "avoid": "Telling them to do the exponent first.",
+   "ifNot": "What is the area of one face of this cube?",
+   "checks": [
+    "Sent them back to one face of the cube",
+    "Let them see 54 and 324 can’t both be the surface area",
+    "Didn’t state the rule for them"
+   ]
+  },
+  {
+   "id": "math:14.2",
+   "activityId": "14.2",
+   "kind": "math",
+   "type": "task",
+   "name": "Decide who is right yourself",
+   "where": "Before class. Solve the task students do today: Jada and Noah’s cube.",
+   "show": [
+    "A cube has side length 10 inches. Jada says the surface area of the cube is 600 in2, and Noah says the surface area of the cube is 3,600 in2. Here is how each of them reasoned:",
+    "Jada’s Method:",
+    "\\(6 \\boldcdot 10^2\\)",
+    "\\(6 \\boldcdot 100\\)",
+    "\\(600\\)",
+    "Noah’s Method:",
+    "\\(6 \\boldcdot 10^2\\)",
+    "\\(60^2\\)",
+    "\\(3,\\!600\\)",
+    "Do you agree with either of them? Explain your reasoning."
+   ],
+   "ask": "Who is right? Write your explanation the way you want students to.",
+   "aim": "A reason from the cube, and where Noah’s steps go wrong.",
+   "notes": [
+    "How students might solve it:",
+    "The cube has 6 faces, each \\(10^2\\) or 100 square inches: Jada is right (IM).",
+    "Noah multiplied 6 by 10 first, then squared 60.",
+    "The exponent is evaluated before multiplying (IM’s synthesis)."
+   ],
+   "checks": [
+    "Agreed with Jada: 600 square inches",
+    "Found Noah multiplied 6 by 10 before squaring",
+    "Gave a reason from the cube’s 6 faces"
+   ]
+  },
+  {
+   "id": "launch:14.2",
+   "activityId": "14.2",
+   "kind": "rounds",
+   "type": "routine",
+   "routine": "MLR6: Three Reads",
+   "language": true,
+   "name": "Read the problem three times",
+   "where": "Start of Activity 14.2. The task is displayed with the question covered.",
+   "show": [
+    "A cube has side length 10 inches. Jada says the surface area of the cube is 600 in2, and Noah says the surface area of the cube is 3,600 in2. Here is how each of them reasoned:",
+    "Jada’s Method: \\(6 \\boldcdot 10^2\\), \\(6 \\boldcdot 100\\), \\(600\\)",
+    "Noah’s Method: \\(6 \\boldcdot 10^2\\), \\(60^2\\), \\(3,\\!600\\)"
+   ],
+   "ask": "Read the problem aloud. After each read, ask one question. Nobody solves yet.",
+   "aim": "Students know the cube, its faces and both methods before judging.",
+   "rounds": [
+    {
+     "ask": "You’ve read it once. What do you ask?",
+     "aim": "Students say what’s happening, with no numbers."
+    },
+    {
+     "ask": "You’ve read it twice. What do you ask?",
+     "aim": "Students name the side length, the faces and a face’s area."
+    },
+    {
+     "ask": "You’ve read it three times. What do you ask?",
+     "aim": "With the question shown, students suggest how to decide, without solving."
+    }
+   ],
+   "checks": [
+    "Read 1: asked what’s happening, with no numbers",
+    "Read 2: asked what can be counted or measured",
+    "Read 3: revealed the question and took ideas without solving"
+   ],
+   "why": "Three Reads helps students make sense of the situation before rushing to a solution (IM). Here, the second read puts the faces on the table, and they are the reason Jada is right.",
+   "runIt": [
+    "Read 1: read it aloud. Ask what’s happening, with no numbers.",
+    "Read 2: read it again. Ask what can be counted or measured.",
+    "Read 3: reveal the question. Ask how we might decide who is right; take ideas without solving.",
+    "Then quiet work: each student writes who they agree with, and why."
+   ]
+  },
+  {
+   "id": "release:14.2",
+   "activityId": "14.2",
+   "kind": "release",
+   "type": "send",
+   "routine": "MLR8: Discussion Supports",
+   "language": true,
+   "name": "Send students to write",
+   "where": "About 2 minutes into Activity 14.2. Three Reads just ended. The question is uncovered.",
+   "ask": "What do you tell students their explanation must include?",
+   "aim": "Students know to name who is right, what comes first, and why.",
+   "say": [
+    "Do you agree with either of them? Say why, using the cube.",
+    "Say who you agree with, which part is evaluated first, and why."
+   ],
+   "notes": [
+    "Success criteria: Say who you agree with, which part is evaluated first, and why.",
+    "When partners talk: after writing, they tell each other who they agree with and why.",
+    "They use the supports for their level, posted by level."
+   ],
+   "checks": [
+    "Told students to write a reason, not just a name",
+    "Named what every explanation needs: who, what first, and why",
+    "Pointed to the supports for each level on the board"
+   ],
+   "sounds": "I agree with Jada because \\(10^2\\) is evaluated first: each face is 100 square inches, so 6 · 100 = 600. There are no parentheses, so the convention is to evaluate the exponent before multiplying.",
+   "why": "IM’s context gives a reason to evaluate the exponent first. Asking for the reason now means students write it, not just pick a name."
+  },
+  {
+   "id": "m5",
+   "activityId": "14.2",
+   "kind": "moment",
+   "momentId": "m5",
+   "type": "student",
+   "name": "A student agrees with Noah",
+   "where": "About 4 minutes into Activity 14.2. Students are writing their explanations.",
+   "show": [
+    "Noah’s Method: \\(6 \\boldcdot 10^2\\), \\(60^2\\), \\(3,\\!600\\).",
+    "Their page: “I agree with Noah. 6 times 10 is 60, then square it.”"
+   ],
+   "student": "A student agrees with Noah: 6 times 10 first, then square it.",
+   "ask": "What do you say to this student?",
+   "aim": "The student finds one face of the cube and rechecks Noah’s first step.",
+   "say": [
+    "How big is one face of this cube?"
+   ],
+   "avoid": "Telling them Noah is wrong.",
+   "ifNot": "Which line of each method shows one face?",
+   "checks": [
+    "Pointed them to one face of the cube",
+    "Let them compare one face with Noah’s first step",
+    "Didn’t say who was right"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "14.2",
+   "kind": "moment",
+   "momentId": "m6",
+   "type": "student",
+   "name": "A student picks Jada with no reason",
+   "where": "About 6 minutes into Activity 14.2. Most students have written an answer.",
+   "show": [
+    "Jada’s Method: \\(6 \\boldcdot 10^2\\), \\(6 \\boldcdot 100\\), \\(600\\).",
+    "Their page: “I agree with Jada because her answer looks right.”"
+   ],
+   "student": "A student wrote, “I agree with Jada because her answer looks right.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student gives a reason from the cube’s faces.",
+   "say": [
+    "Why does Jada find \\(10^2\\) first? Use the cube."
+   ],
+   "avoid": "Accepting it because the answer is right.",
+   "ifNot": "What does \\(10^2\\) stand for on this cube?",
+   "checks": [
+    "Asked for a reason, not just a choice",
+    "Sent them to the cube’s faces for it",
+    "Didn’t accept a right answer with no reason"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "14.2",
+   "kind": "levels",
+   "type": "language",
+   "momentId": "m7",
+   "language": true,
+   "name": "Help a student say why",
+   "where": "About 7 minutes into Activity 14.2. Students are telling a partner who they agree with.",
+   "show": [
+    "Jada’s Method: \\(6 \\boldcdot 10^2\\), \\(6 \\boldcdot 100\\), \\(600\\).",
+    "The supports for each level are on the board."
+   ],
+   "student": "A student taps the cube’s face: “You do the square one first.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student says who is right and which part is evaluated first.",
+   "goingOn": "The idea is right: the exponent comes first, because each face is \\(10^2\\). The words for it, evaluate and exponent, aren’t there yet.",
+   "ifNot": "What is the square one called in \\(6 \\boldcdot 10^2\\)?",
+   "sounds": "I agree with Jada because \\(10^2\\) is evaluated first: each face is 100 square inches, so 6 · 100 = 600. There are no parentheses, so the convention is to evaluate the exponent before multiplying.",
+   "checks": [
+    "Asked every level the same question: which step first, and why",
+    "Gave their level’s supports or a way in without words",
+    "Didn’t say the sentence for them"
+   ],
+   "say": [
+    "Who do you agree with? Which part is evaluated first?"
+   ]
+  },
+  {
+   "id": "synth:14.2",
+   "activityId": "14.2",
+   "kind": "synthesis",
+   "type": "routine",
+   "routine": "MLR2: Collect and Display",
+   "language": true,
+   "name": "Finish on the board",
+   "where": "About 8 minutes into Activity 14.2. Two students have shared, one for Jada and one for Noah, and their words are on the board.",
+   "show": [
+    "On the board:",
+    "Beside Jada’s method: “Each side is 10, so one face is 10 squared.”",
+    "Beside Noah’s method: “He did 6 times 10 first.”"
+   ],
+   "ask": "What math words do you add? Then what do you show?",
+   "aim": "Students hear the convention and see how parentheses change the order.",
+   "notes": [
+    "Write “evaluate,” “exponent” and “convention” beside the students’ words, not in place of them.",
+    "Then show IM’s two examples, \\((3 \\boldcdot 4)^2\\) and \\(3 \\boldcdot 4^2\\), and write “parentheses” beside the first."
+   ],
+   "say": [
+    "Who do you agree with, and which part is evaluated first? Why?"
+   ],
+   "checks": [
+    "Wrote students’ own words for both methods",
+    "Added the math words beside theirs and stated the convention",
+    "Showed how parentheses change the order"
+   ],
+   "sounds": "I agree with Jada because \\(10^2\\) is evaluated first: each face is 100 square inches, so 6 · 100 = 600. There are no parentheses, so the convention is to evaluate the exponent before multiplying.",
+   "why": "IM says the surface area gives a clear reason for the order, then names the convention. Collect and Display keeps that reason up for 14.3 and the cool-down.",
+   "runIt": [
+    "Call one student for Jada and one for Noah. Scribe their words.",
+    "Ask how big one face is. Scribe the answer by Jada’s first line.",
+    "State the convention. Add “evaluate,” “exponent” and “convention.”",
+    "Show IM’s two examples, with and without parentheses.",
+    "Leave the board up for 14.3 and the cool-down."
+   ]
+  },
+  {
+   "id": "math:14.3",
+   "activityId": "14.3",
+   "kind": "math",
+   "type": "task",
+   "name": "Play both columns yourself",
+   "where": "Before class. Evaluate both columns of the row game.",
+   "show": [
+    "Evaluate the expressions in one of the columns. Your partner will work on the other column. Check with your partner after you finish each row. Your answers in each row should be the same. If your answers aren’t the same, work together to find the error.",
+    "| column A | column B",
+    "| \\(5^2+4\\) | \\(2^2+25\\)",
+    "| \\(2^4 \\boldcdot 5\\) | \\(2^3 \\boldcdot 10\\)",
+    "| \\(3 \\boldcdot 4^2\\) | \\(12 \\boldcdot 2^2\\)",
+    "| \\(20+2^3\\) | \\(1+3^3\\)",
+    "| \\(9 \\boldcdot 2^1\\) | \\(3 \\boldcdot 6^1\\)",
+    "| \\(\\frac19 \\boldcdot \\left( \\frac12 \\right)^3\\) | \\(\\frac18 \\boldcdot \\left( \\frac13 \\right)^2\\)"
+   ],
+   "ask": "Evaluate both columns. Which rows tempt students to go left to right?",
+   "aim": "Know every row’s value, and where the order trips students up.",
+   "notes": [
+    "How students might solve it:",
+    "Exponent first in every row, then the other operation (IM).",
+    "Each row has one value: 29, 80, 48, 28, 18 and \\(\\frac{1}{72}\\) (IM)."
+   ],
+   "checks": [
+    "Got 29, 80, 48, 28, 18 and \\(\\frac{1}{72}\\)",
+    "Evaluated each exponent before the other operation",
+    "Found the rows where working left to right gives a different value"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "14.3",
+   "kind": "moment",
+   "momentId": "m10",
+   "type": "student",
+   "name": "Partners disagree on a row",
+   "where": "About 6 minutes into Activity 14.3. Partners are checking row 4.",
+   "show": [
+    "Row 4: \\(20+2^3\\) and \\(1+3^3\\).",
+    "Column A’s page: 28. Column B’s page: 64, from 1 + 3 first."
+   ],
+   "student": "Partners disagree on row 4: one has 28, the other 64.",
+   "ask": "What do you say to the pair?",
+   "aim": "The pair finds which number the exponent is on, and settles the row.",
+   "say": [
+    "Which number is the exponent on? What is \\(3^3\\)?"
+   ],
+   "avoid": "Telling them which partner is right.",
+   "ifNot": "How would you write \\(3^3\\) without the exponent?",
+   "checks": [
+    "Asked which number the exponent is on",
+    "Let the partners settle the row together",
+    "Didn’t say which partner was right"
+   ]
+  }
+ ],
+ "beforeClass": [
+  "Draw a cube with one face shaded to point to in 14.1 and 14.2.",
+  "For Three Reads in 14.2: display the task with the question covered.",
+  "For the release: have the supports for your students’ levels ready to post or hand out.",
+  "For Collect and Display: clear board space beside the task for students’ words.",
+  "Know the answers: 9, 27 and 54 in 14.1; 600 square inches in 14.2; 29, 80, 48, 28, 18 and \\(\\frac{1}{72}\\) in 14.3."
+ ],
+ "cuts": [
+  {
+   "activityId": "14.3",
+   "note": "Practice, no new math. If short, do rows 1–4, then the class discussion."
+  },
+  {
+   "activityId": "14.1",
+   "note": "Keep it short, but keep why \\(6(3^2)\\) is the surface area: 14.2 needs it."
+  },
+  {
+   "activityId": "14.2",
+   "note": "Never cut the written explanation or the convention. IM gives 10 minutes; Three Reads takes 2–3 of them, so keep each read to one question."
+  }
+ ]
+}

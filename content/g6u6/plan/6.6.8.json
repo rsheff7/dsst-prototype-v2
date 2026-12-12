@@ -1,0 +1,602 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Story and previous: from IM’s lesson narrative, Lesson 7’s goals (equations of the form \\(px=q\\) for percentages) and Lesson 9’s title. The section “Equal and Equivalent” is Lessons 6–11.",
+  "CLO: imGoal is IM goal 3, copied verbatim, because the cool-down tests it (decide if each pair is equivalent and explain how you know). Function “justify,” from the goal; IM’s unit language progression lists “explain how to determine whether two expressions are equivalent, including with reference to diagrams” for Lesson 8, so a reviewer may prefer “explain.” Mode is “in writing”: the checker reads IM’s “(orally, in writing, and through other representations)” that way, as in Unit 5.",
+  "Precise terms: “equal,” “equivalent” and “value.” unit.json lists “equivalent expressions” as receptive for Lesson 8 and “value (of a variable)” as productive in Lesson 2. “Same length,” “flipped” and “match” are informal words students will use.",
+  "The Levels 3–4 first support is IM’s own frame from 8.2’s English-learner support, without “(or not equal)”: the v1.3 frame check needs a frame a sentence can follow word for word. The third support carries the “not equal” case. IM’s full frame is what gets posted.",
+  "Exemplar and posted sentence checked: \\(x\\) = 1 gives 3 and 3; \\(x\\) = 3 gives 5 and 9. The posted sentence uses IM’s own example from the student lesson summary: \\(x+9\\) and \\(4x\\) are both 12 when \\(x\\) is 3, and 10 and 4 when \\(x\\) is 1.",
+  "Crux is 8.2, as in Premo’s layer. Per D1, the crux uses Three Reads to launch, a frame at release, and MLR 2 Collect and Display in the synthesis. IM’s own crux routine, Discussion Supports (MLR 8), is built into it (D1 option 3): IM’s frame is posted for the share, and the display sits beside the diagrams each answer points to, as IM says to highlight them. m5 and m6 (MLR 8 run and breakdown) are therefore not among 8.2’s momentIds.",
+  "Three Reads: IM’s launch first has students draw \\(2+3 = 3+2\\) and \\(2+3\\) not equal to \\(2 \\boldcdot 3\\). The three reads come after that drawing, on the task itself.",
+  "Misconceptions: IM gives none in this lesson. All are Premo’s: 8.1’s 24.5 and 22; 8.2’s \\(3x\\) as \\(x+3\\), “equal at 1, so equal,” three boxes at \\(x\\) = 0; 8.3’s \\(a+3\\) with \\(3a\\), \\(a \\div \\frac{1}{3}\\) with \\(\\frac{1}{3}a\\) (from IM’s narrative), and IM’s Clarify, Critique, Correct statement about \\(2xy\\). A reviewer should check them.",
+  "Lesson synthesis: IM’s list of examples includes “\\(x \\boldcdot 3\\) and \\(x\\),” which are not equivalent. The check question uses IM’s last example, \\(x \\div 4\\) and \\(\\frac{1}{4}x\\), instead. The cool-down’s numbers (4, 5) appear once, as 4, which the checker allows.",
+  "8.2 timing: IM gives 20 minutes, 15 of them to work and share with a partner. Cards place the release at 3, the student moments at 5, 11 and 14, and the synthesis at 16. A reviewer should confirm the synthesis fits the last 4 minutes.",
+  "NEW: the drawings in the m2 and m4 cards and the board words on the synthesis card are Premo’s, for review. Lengths checked against IM’s response."
+ ],
+ "story": "Lesson 8 turns the section from solving equations to comparing expressions. It names equivalent expressions. Lessons 9–11 use the distributive property to show more of them.",
+ "previous": "In Lesson 7 students wrote and solved equations like \\(px=q\\) for percentage problems. Today they ask when two expressions with \\(x\\) are equal, and when they always are.",
+ "clo": {
+  "imGoal": "Justify (orally, in writing, and through other representations) whether two expressions are “equivalent”, i.e., equal to each other for every value of their variable.",
+  "function": "justify",
+  "functions": [
+   "Justify/support",
+   "Compare/contrast"
+  ],
+  "demand": "Justify whether two expressions are equal for one value or for every value, with diagrams or one value that makes them unequal.",
+  "mortar": [
+   "when",
+   "because",
+   "only when",
+   "for every",
+   "no matter what",
+   "for example",
+   "so",
+   "whereas"
+  ],
+  "noticing": "Compare “They’re the same, it’s just flipped” with “They are equal for every value of \\(x\\), so they are equivalent.” What do “every value” and “so” make visible?",
+  "board": {
+   "content": "We will use tape diagrams to find when two expressions are equal, and when they always are.",
+   "language": "We will justify in writing whether two expressions are “equal” for one value or “equivalent” for every value."
+  },
+  "mode": "in writing",
+  "precise": [
+   "equal",
+   "equivalent",
+   "value"
+  ],
+  "informal": [
+   "same length",
+   "flipped",
+   "match"
+  ],
+  "exemplar": "I know \\(x+2\\) and \\(3x\\) are equal when \\(x\\) is 1 because both diagrams are 3 long. When \\(x\\) is 3 they are not equal: 5 and 9. \\(x+3\\) and \\(3+x\\) are equivalent because they are the same length for every value of \\(x\\).",
+  "lookFor": "The explanation calls \\(x+x+x+x\\) and \\(4x\\) “equivalent,” with a reason for every value of \\(x\\). It shows \\(5x\\) and \\(x+5\\) aren’t, with one value: 5 and 6.",
+  "posted": {
+   "sentence": "I know \\(x+9\\) and \\(4x\\) are equal when \\(x\\) is 3 because both are 12. They are not equivalent: when \\(x\\) is 1, one is 10 and the other is 4."
+  },
+  "progressionNote": "IM’s unit overview lists “explain” for this lesson. The objective follows the goal the cool-down tests: “justify.”"
+ },
+ "activities": [
+  {
+   "id": "8.1",
+   "strategies": [
+    "Ask what number makes it true: 3 + 5 is 8, so \\(x\\) is 5.",
+    "Undo the operation: 12 − 10 is 2.",
+    "\\(x^2\\) is \\(x \\boldcdot x\\): 7 × 7 is 49, so \\(x\\) is 7.",
+    "A third of what is 6? 3 × 6 is 18."
+   ],
+   "barriers": [
+    "\\(x^2\\) notation: the small 2 means \\(x\\) times itself.",
+    "In \\(10 = 12 - x\\), the variable is on the right side."
+   ],
+   "misconceptions": [
+    "Reading \\(x^2\\) as 2 times \\(x\\) and answering 24.5.",
+    "For \\(10 = 12 - x\\), adding 10 and 12 and answering 22."
+   ],
+   "backPocket": [
+    "What does the small 2 in \\(x^2\\) tell you to do?",
+    "Check it: is 12 minus your number equal to 10?"
+   ],
+   "momentIds": [
+    "m1"
+   ],
+   "grouping": "Whole class: 30 seconds of quiet think time per equation, a signal when they have an answer and a strategy, then discussion (IM).",
+   "monitor": "Record each strategy as students share. Note who checks a solution by putting it back into the equation."
+  },
+  {
+   "id": "8.2",
+   "strategies": [
+    "Count squares: \\(x+2\\) is \\(x\\) squares and 2 more; \\(3x\\) is three parts of \\(x\\) squares. When \\(x\\) is 3: 5 and 9.",
+    "Line up on the left and compare the right ends: only when \\(x\\) is 1 do they match, 3 and 3.",
+    "Work out each value first, then draw: 3 + 2 is 5 and 3 × 3 is 9.",
+    "For \\(x+3\\) and \\(3+x\\): the same two parts in a different order, so the same length for any \\(x\\)."
+   ],
+   "barriers": [
+    "Drawing an unknown \\(x\\) as a length on a grid, with a value chosen for it.",
+    "“Equal” for one value and “equal” for every value sound alike.",
+    "\\(3x\\) means 3 copies of \\(x\\), not \\(x\\) and 3."
+   ],
+   "misconceptions": [
+    "Drawing \\(3x\\) as an \\(x\\) part and 3 squares, as if it were \\(x+3\\).",
+    "Saying \\(x+2\\) and \\(3x\\) are equal because they match when \\(x\\) is 1.",
+    "When \\(x\\) is 0, drawing three boxes for \\(3x\\) instead of a length of 0."
+   ],
+   "backPocket": [
+    "Look at the example. How many \\(x\\) parts make \\(3x\\)?",
+    "Look at your diagrams for \\(x\\) is 3. Are they equal?",
+    "How long is each \\(x\\) when \\(x\\) is 0?"
+   ],
+   "momentIds": [
+    "m2",
+    "m4",
+    "m7"
+   ],
+   "grouping": "Pairs: each student works each question alone, then checks in with their partner to resolve disagreements; 15 minutes, then the whole class (IM).",
+   "monitor": "Track who draws \\(3x\\) as three equal parts, who lines up on the left, and who says “only when \\(x\\) is 1.” Note diagrams that connect clearly to the expressions, to highlight later (IM)."
+  },
+  {
+   "id": "8.3",
+   "strategies": [
+    "Use what operations mean: \\(a+a+a\\) is 3 copies of \\(a\\), so \\(3a\\), like \\(4+4+4\\) and \\(3 \\boldcdot 4\\).",
+    "Order doesn’t change a sum or a product: \\(a+3\\) and \\(3+a\\); \\(a \\boldcdot 3\\) and \\(3a\\).",
+    "Dividing by \\(\\frac{1}{3}\\) is multiplying by 3, so \\(a \\div \\frac{1}{3}\\) is \\(a \\boldcdot 3\\).",
+    "\\(\\frac{1}{3}a\\) and \\(\\frac{a}{3}\\) are both a third of \\(a\\); \\(1a\\) is \\(a\\).",
+    "Test a value for \\(a\\), or draw diagrams, to check a pair."
+   ],
+   "barriers": [
+    "Several ways to write one operation: \\(a \\boldcdot 3\\), \\(3a\\), \\(\\frac{a}{3}\\), \\(\\frac{1}{3}a\\).",
+    "Dividing by a fraction, from earlier this year."
+   ],
+   "misconceptions": [
+    "Pairing \\(a+3\\) with \\(3a\\), since both have an \\(a\\) and a 3.",
+    "Pairing \\(a \\div \\frac{1}{3}\\) with \\(\\frac{1}{3}a\\), since both show \\(\\frac{1}{3}\\).",
+    "Agreeing that \\(2xy\\) and \\(2x \\boldcdot 2y\\) are equivalent, “because there are two \\(x\\)'s and two \\(y\\)'s.”"
+   ],
+   "backPocket": [
+    "Try a value for \\(a\\). Do both give the same number?",
+    "How many thirds are in 1? In \\(a\\)?",
+    "Pick numbers for \\(x\\) and \\(y\\). Do both match?"
+   ],
+   "momentIds": [
+    "m8",
+    "m9"
+   ],
+   "grouping": "Alone: 5 minutes of quiet work time, then a whole-class discussion (IM).",
+   "monitor": "Track who finds all four of \\(a+a+a\\), \\(3a\\), \\(a \\boldcdot 3\\) and \\(a \\div \\frac{1}{3}\\). Note who used diagrams: IM says to include them in the share.",
+   "momentCriteria": {
+    "m8": [
+     "Asked them to test a value instead of saying it’s wrong",
+     "Let them find for themselves that the two differ",
+     "Didn’t cross out the pair for them"
+    ],
+    "m9": [
+     "Asked for numbers to test, not a vote",
+     "Let students find the counterexample",
+     "Didn’t explain the error yourself"
+    ]
+   }
+  }
+ ],
+ "crux": {
+  "threeReads": [
+   {
+    "focus": "The situation",
+    "say": "Listen as I read. No numbers yet: what are we drawing?",
+    "listenFor": "Tape diagrams of two expressions with \\(x\\), lined up on the left, to compare their lengths."
+   },
+   {
+    "focus": "Quantities and units",
+    "say": "Read it again. What changes from one drawing to the next?",
+    "listenFor": "The value of \\(x\\): 4 in the example, then 3, 2, 1 and 0. Each square is 1."
+   },
+   {
+    "focus": "Ways to solve it",
+    "say": "Read it once more. How might we tell when they’re equal?",
+    "listenFor": "Count the squares in each diagram. Line them up on the left and compare the right ends. Or work out each value first."
+   }
+  ],
+  "release": {
+   "successCriteria": "When you say when two expressions are equal, say the value of \\(x\\), and say because: the lengths match or they don’t.",
+   "say": "Say the value of \\(x\\), and why: point to the lengths.",
+   "talkMoments": [
+    "After each question, partners check in: each says when the two are equal, using the supports for their level.",
+    "Before question 7, partners tell each other whether \\(x+3\\) and \\(3+x\\) can ever be different lengths, and why."
+   ],
+   "byBand": {
+    "emerging": {
+     "supports": [
+      "When ___ is ___, the two expressions are equal, because ___.",
+      "When ___ is ___, they are not equal: ___ and ___.",
+      "The diagrams are the same length when ___ is ___."
+     ],
+     "frame": "When ___ is ___, the two expressions are equal, because ___.",
+     "stretch": "They are equal only when ___ is ___, so they are not equivalent.",
+     "nonverbal": "They put a finger on the right end of each diagram, then show same or different with a thumb up or down."
+    },
+    "developing": {
+     "supports": [
+      "I know these expressions are equal when ___ because ___.",
+      "They are equivalent because ___ for every value of ___.",
+      "They are not equivalent: when ___ is ___, one is ___ and the other is ___."
+     ],
+     "frame": "I know these expressions are equal when ___ because ___.",
+     "stretch": "They are equal when ___, but not when ___, so they are not equivalent.",
+     "nonverbal": "They point to the diagram pair where the lengths match, then to one where they don’t."
+    },
+    "expanding": {
+     "supports": [
+      "These expressions are ___ because ___; for example, when ___ is ___, ___."
+     ],
+     "bank": [
+      "only when",
+      "no matter what",
+      "for example",
+      "whereas",
+      "so"
+     ],
+     "frame": "These expressions are ___ because ___; for example, when ___ is ___, ___.",
+     "stretch": "One value that makes them unequal is enough to show they are not equivalent: ___.",
+     "nonverbal": "They line up two diagrams and slide a finger along both to show where the lengths match."
+    }
+   }
+  },
+  "synthesis": {
+   "routine": "MLR2: Collect and Display",
+   "steps": [
+    "Post IM’s frame: “I know these expressions are equal (or not equal) when ___ because …” Pairs share question 5 with it.",
+    "Scribe each pair’s words as said, beside the diagram pair they point to. Write the math word beside them: equal, not equal, value.",
+    "Ask: “Why are \\(x+3\\) and \\(3+x\\) the same length for every value of \\(x\\)?” Partners talk, then two share; scribe their words.",
+    "Write “equivalent” beside their words, for equal at every value of \\(x\\). Leave the display up for 8.3 and the cool-down."
+   ],
+   "prompt": "Why are \\(x+3\\) and \\(3+x\\) the same length for every value of \\(x\\)?",
+   "sounds": "\\(x+3\\) and \\(3+x\\) have the same two parts in a different order, so they are equal for every value of \\(x\\). They are equivalent."
+  }
+ },
+ "rehearsal": [
+  {
+   "id": "math:8.1",
+   "activityId": "8.1",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the warm-up yourself",
+   "where": "Before class. Solve the four equations students start with.",
+   "ask": "Find a solution to each equation mentally. How would you check each one?",
+   "aim": "Know all four solutions and two ways students might find them.",
+   "notes": [
+    "How students might solve it:",
+    "Ask what number makes it true: 3 + 5 is 8, so \\(x\\) is 5.",
+    "Undo the operation: 12 − 10 is 2.",
+    "\\(x^2\\) is \\(x \\boldcdot x\\): 7 × 7 is 49, so \\(x\\) is 7.",
+    "A third of what is 6? 3 × 6 is 18."
+   ],
+   "checks": [
+    "Got 5, 2, 7 and 18",
+    "Checked one solution by putting it back into its equation",
+    "Read \\(x^2\\) as \\(x\\) times \\(x\\), not 2 times \\(x\\)"
+   ]
+  },
+  {
+   "id": "m1",
+   "activityId": "8.1",
+   "kind": "moment",
+   "momentId": "m1",
+   "type": "student",
+   "name": "A student says 24.5",
+   "where": "About 3 minutes into Activity 8.1. The third equation is up, \\(x^2 = 49\\), and hands are signaling.",
+   "show": [
+    "\\(3 + x = 8\\)",
+    "\\(10 = 12 - x\\)",
+    "\\(x^2 = 49\\)"
+   ],
+   "student": "A student signals and says: “24.5.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student reads \\(x^2\\) as \\(x\\) times itself and solves again.",
+   "say": [
+    "What does the small 2 in \\(x^2\\) tell you to do?"
+   ],
+   "ifNot": "Put 24.5 back in. Is 24.5 times 24.5 about 49?",
+   "checks": [
+    "Asked what the small 2 means",
+    "Let them check their number in the equation",
+    "Didn’t say what \\(x^2\\) means for them"
+   ],
+   "goingOn": "They solved 2 times \\(x\\) is 49 correctly. Next is reading \\(x^2\\) as \\(x\\) times \\(x\\)."
+  },
+  {
+   "id": "math:8.2",
+   "activityId": "8.2",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the diagram task yourself",
+   "where": "Before class. Solve the task students do today, on grid paper.",
+   "ask": "Draw the four pairs for \\(x+2\\) and \\(3x\\), then \\(x+3\\) and \\(3+x\\). When are they equal?",
+   "aim": "Know every length, and why one matching pair isn’t enough.",
+   "notes": [
+    "How students might solve it:",
+    "Count squares: \\(x+2\\) is \\(x\\) squares and 2 more; \\(3x\\) is three parts of \\(x\\) squares. When \\(x\\) is 3: 5 and 9.",
+    "Line up on the left and compare the right ends: only when \\(x\\) is 1 do they match, 3 and 3.",
+    "Work out each value first, then draw: 3 + 2 is 5 and 3 × 3 is 9.",
+    "For \\(x+3\\) and \\(3+x\\): the same two parts in a different order, so the same length for any \\(x\\)."
+   ],
+   "checks": [
+    "Got lengths 5 and 9, 4 and 6, 3 and 3, 2 and 0",
+    "Said \\(x+2\\) and \\(3x\\) are equal only when \\(x\\) is 1",
+    "Showed \\(x+3\\) and \\(3+x\\) are the same length for any \\(x\\)"
+   ]
+  },
+  {
+   "id": "launch:8.2",
+   "activityId": "8.2",
+   "kind": "rounds",
+   "type": "routine",
+   "routine": "MLR6: Three Reads",
+   "language": true,
+   "name": "Read the problem three times",
+   "where": "Start of Activity 8.2. The class just drew \\(2+3\\), \\(3+2\\) and \\(2 \\boldcdot 3\\) on a grid. The task is up, questions covered.",
+   "ask": "Read the problem aloud. After each read, ask one question. Nobody draws yet.",
+   "aim": "Students understand the task before anyone starts drawing.",
+   "rounds": [
+    {
+     "ask": "You’ve read it once. What do you ask?",
+     "aim": "Students say what they are drawing, with no numbers."
+    },
+    {
+     "ask": "You’ve read it twice. What do you ask?",
+     "aim": "Students say what changes from drawing to drawing."
+    },
+    {
+     "ask": "You’ve read it three times. What do you ask?",
+     "aim": "Students suggest ways to compare, without drawing yet."
+    }
+   ],
+   "checks": [
+    "Read 1: asked what we are drawing, with no numbers",
+    "Read 2: asked what changes from one drawing to the next",
+    "Read 3: asked how we might tell when they’re equal"
+   ],
+   "why": "IM: Three Reads makes sure students know what they’re being asked to do. Here, it makes clear that \\(x\\) changes while the expressions stay.",
+   "runIt": [
+    "Read 1: read it aloud. Ask what we are drawing, with no numbers.",
+    "Read 2: read it again. Ask what changes from one drawing to the next.",
+    "Read 3: show the questions and read it again. Ask how we might tell when they’re equal. Then start quiet work."
+   ]
+  },
+  {
+   "id": "release:8.2",
+   "activityId": "8.2",
+   "kind": "release",
+   "type": "send",
+   "routine": "MLR8: Discussion Supports",
+   "language": true,
+   "name": "Send students to work",
+   "where": "About 3 minutes into Activity 8.2. Three Reads just ended. Next, students work each question alone, then check in with a partner.",
+   "ask": "What do you tell the class every answer must include?",
+   "aim": "Students know to name the value of \\(x\\) and give a reason from the lengths.",
+   "say": [
+    "Say the value of \\(x\\), and why: point to the lengths."
+   ],
+   "notes": [
+    "Success criteria: When you say when two expressions are equal, say the value of \\(x\\), and say because: the lengths match or they don’t.",
+    "When partners talk: after each question, each partner says when the two are equal.",
+    "They use the supports for their level, posted by level on the board."
+   ],
+   "checks": [
+    "Named what every answer needs: the value of \\(x\\) and a because",
+    "Pointed to the supports for each level on the board",
+    "Told them when they’ll check in with a partner"
+   ],
+   "sounds": "I know \\(x+2\\) and \\(3x\\) are equal when \\(x\\) is 1 because both diagrams are 3 long. When \\(x\\) is 3 they are not equal: 5 and 9. \\(x+3\\) and \\(3+x\\) are equivalent because they are the same length for every value of \\(x\\).",
+   "why": "Naming the language before work starts means students practice it while they draw, not only at the end."
+  },
+  {
+   "id": "m2",
+   "activityId": "8.2",
+   "kind": "moment",
+   "momentId": "m2",
+   "type": "student",
+   "name": "A student draws \\(3x\\) like \\(x+3\\)",
+   "where": "About 5 minutes into Activity 8.2. Students are drawing the pair for \\(x\\) is 3.",
+   "show": [
+    "IM’s example, \\(x\\) is 4: \\(x+2\\) is a 4-square \\(x\\) part and a 2-square part. \\(3x\\) is three \\(x\\) parts of 4 squares each.",
+    "This student’s drawing for \\(x\\) is 3:",
+    "\\(x+2\\): 3 squares, then 2 squares",
+    "\\(3x\\): 3 squares labeled \\(x\\), then 3 squares"
+   ],
+   "student": "A student drew \\(3x\\) as an \\(x\\) part and 3 more squares.",
+   "ask": "What do you say to this student?",
+   "aim": "The student redraws \\(3x\\) as three \\(x\\) parts.",
+   "say": [
+    "Look at the example. How many \\(x\\) parts make \\(3x\\)?"
+   ],
+   "ifNot": "In the example, how many squares long is each \\(x\\) part?",
+   "checks": [
+    "Pointed them to IM’s example diagram, not a rule",
+    "Asked how many \\(x\\) parts \\(3x\\) has",
+    "Didn’t draw the parts for them"
+   ],
+   "goingOn": "They can draw an \\(x\\) part to length and add on, which is right for \\(x+2\\). Next is reading \\(3x\\) as 3 copies of \\(x\\)."
+  },
+  {
+   "id": "m4",
+   "activityId": "8.2",
+   "kind": "moment",
+   "momentId": "m4",
+   "type": "student",
+   "name": "A student says they’re equal",
+   "where": "About 11 minutes into Activity 8.2. Partners are checking in on question 5.",
+   "show": [
+    "Their lined-up diagrams, lengths:",
+    "| \\(x\\) | \\(x+2\\) | \\(3x\\)",
+    "| 3 | 5 | 9",
+    "| 2 | 4 | 6",
+    "| 1 | 3 | 3",
+    "| 0 | 2 | 0",
+    "Under question 5: “\\(x+2\\) and \\(3x\\) are equal because when \\(x\\) is 1 they are both 3.”"
+   ],
+   "student": "A student wrote that \\(x+2\\) and \\(3x\\) are equal, because they match when \\(x\\) is 1.",
+   "ask": "What do you say to this student?",
+   "aim": "The student says when the two are equal and when they aren’t.",
+   "say": [
+    "Look at your diagrams for \\(x\\) is 3. Are they equal?"
+   ],
+   "ifNot": "Which of your four pairs have right ends that line up?",
+   "checks": [
+    "Sent them back to a diagram pair that doesn’t match",
+    "Asked when they are equal and when they aren’t",
+    "Didn’t write “only when \\(x\\) is 1” for them"
+   ],
+   "goingOn": "They found the one pair that matches and read it correctly. Next is checking the other three, where the lengths differ."
+  },
+  {
+   "id": "m7",
+   "activityId": "8.2",
+   "kind": "levels",
+   "momentId": "m7",
+   "type": "language",
+   "language": true,
+   "name": "Help a student say it in words",
+   "where": "About 14 minutes into Activity 8.2. Partners are comparing their \\(x+3\\) and \\(3+x\\) diagrams.",
+   "show": [
+    "Their diagrams, lined up on the left:",
+    "\\(x+3\\): an \\(x\\) part, then 3 squares",
+    "\\(3+x\\): 3 squares, then an \\(x\\) part"
+   ],
+   "student": "A student points at the two diagrams and says: “They’re the same. It’s just flipped.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student says they are equal for every value of \\(x\\), and why.",
+   "checks": [
+    "Asked the same question at every level: equal for every value",
+    "Gave their level’s supports or a way in without words",
+    "Didn’t say the sentence for them"
+   ],
+   "ifNot": "Would they still match if \\(x\\) were a different number?",
+   "sounds": "\\(x+3\\) and \\(3+x\\) are equivalent because they are the same length for every value of \\(x\\)."
+  },
+  {
+   "id": "synth:8.2",
+   "activityId": "8.2",
+   "kind": "synthesis",
+   "type": "routine",
+   "routine": "MLR2: Collect and Display",
+   "language": true,
+   "name": "Finish on the board",
+   "where": "About 16 minutes into Activity 8.2. Pairs A and B have shared question 5 with IM’s frame. Pair C is sharing question 7.",
+   "show": [
+    "On the board, beside the diagram pairs they point to:",
+    "Pair A: “Equal when \\(x\\) is 1, because both are 3 long.” Beside it: equal, value.",
+    "Pair B: “When \\(x\\) is 3, 2 or 0, the lengths are different.” Beside it: not equal.",
+    "Pair C: “\\(x+3\\) and \\(3+x\\) are the same, just flipped.”"
+   ],
+   "ask": "Pair C’s words are up. What do you ask before you write a math word beside them?",
+   "aim": "Students say why \\(x+3\\) and \\(3+x\\) match for every value.",
+   "notes": [
+    "Write each math word beside the pair’s words it names, as shown.",
+    "Then ask, and let students give the reason:"
+   ],
+   "say": [
+    "Why are \\(x+3\\) and \\(3+x\\) the same length for every value of \\(x\\)?"
+   ],
+   "checks": [
+    "Wrote students’ own words beside the diagrams they pointed to",
+    "Asked why the lengths match for every value, and let them answer",
+    "Wrote “equivalent” only after students gave the reason"
+   ],
+   "sounds": "\\(x+3\\) and \\(3+x\\) have the same two parts in a different order, so they are equal for every value of \\(x\\). They are equivalent.",
+   "why": "IM: Collect and Display turns students’ spoken words into a shared reference. Here it puts “equal when” and “equivalent” side by side for 8.3 and the cool-down.",
+   "runIt": [
+    "Post IM’s frame: “I know these expressions are equal (or not equal) when ___ because …” Pairs share question 5 with it.",
+    "Scribe each pair’s words as said, beside the diagram pair they point to. Write the math word beside them: equal, not equal, value.",
+    "Ask: “Why are \\(x+3\\) and \\(3+x\\) the same length for every value of \\(x\\)?” Partners talk, then two share; scribe their words.",
+    "Write “equivalent” beside their words, for equal at every value of \\(x\\). Leave the display up for 8.3 and the cool-down."
+   ]
+  },
+  {
+   "id": "math:8.3",
+   "activityId": "8.3",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the matching task yourself",
+   "where": "Before class. Solve the second task: find the equivalent pairs.",
+   "ask": "Find every pair of equivalent expressions in the list. What tells you each pair matches?",
+   "aim": "Know all the pairs, and the reason for each.",
+   "notes": [
+    "How students might solve it:",
+    "Use what operations mean: \\(a+a+a\\) is 3 copies of \\(a\\), so \\(3a\\), like \\(4+4+4\\) and \\(3 \\boldcdot 4\\).",
+    "Order doesn’t change a sum or a product: \\(a+3\\) and \\(3+a\\); \\(a \\boldcdot 3\\) and \\(3a\\).",
+    "Dividing by \\(\\frac{1}{3}\\) is multiplying by 3, so \\(a \\div \\frac{1}{3}\\) is \\(a \\boldcdot 3\\).",
+    "\\(\\frac{1}{3}a\\) and \\(\\frac{a}{3}\\) are both a third of \\(a\\); \\(1a\\) is \\(a\\).",
+    "Test a value for \\(a\\), or draw diagrams, to check a pair."
+   ],
+   "checks": [
+    "Matched \\(a+3\\) with \\(3+a\\), and \\(1a\\) with \\(a\\)",
+    "Found \\(a+a+a\\), \\(3a\\), \\(a \\boldcdot 3\\) and \\(a \\div \\frac{1}{3}\\) all equivalent",
+    "Matched \\(\\frac{1}{3}a\\) with \\(\\frac{a}{3}\\)"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "8.3",
+   "kind": "moment",
+   "momentId": "m8",
+   "type": "student",
+   "name": "A student pairs \\(a+3\\) with \\(3a\\)",
+   "where": "About 3 minutes into Activity 8.3. Students are in quiet work time.",
+   "show": [
+    "\\(a+3\\) · \\(a+a+a\\) · \\(a \\div \\frac13\\) · \\(a \\boldcdot 3\\) · \\(\\frac13 a\\) · \\(3a\\) · \\(\\frac{a}{3}\\) · \\(1a\\) · \\(a\\) · \\(3+a\\)"
+   ],
+   "student": "A student drew a line from \\(a+3\\) to \\(3a\\).",
+   "ask": "What do you say to this student?",
+   "aim": "The student tests a value for \\(a\\) and decides for themselves.",
+   "say": [
+    "Try a value for \\(a\\). Do both give the same number?"
+   ],
+   "ifNot": "In 8.2, how did you draw \\(3x\\)?",
+   "checks": [
+    "Asked them to test a value instead of saying it’s wrong",
+    "Let them find for themselves that the two differ",
+    "Didn’t cross out the pair for them"
+   ],
+   "goingOn": "They look for expressions with the same parts, which is a start. Next is what each operation does with those parts."
+  },
+  {
+   "id": "m9",
+   "activityId": "8.3",
+   "kind": "moment",
+   "momentId": "m9",
+   "type": "decision",
+   "name": "Get a counterexample",
+   "where": "About 7 minutes into Activity 8.3. You’ve displayed the statement for partners to critique.",
+   "show": [
+    "“\\(2xy\\) and \\(2x⋅2y\\) are equivalent expressions because there are two \\(x\\)'s and two \\(y\\)'s.”"
+   ],
+   "student": "Heads nod. A student says: “That makes sense.”",
+   "ask": "What do you say to the class?",
+   "aim": "Students find values for \\(x\\) and \\(y\\) that make the two unequal.",
+   "say": [
+    "Pick numbers for \\(x\\) and \\(y\\). Do both match?"
+   ],
+   "why": "IM asks for a counterexample. One set of values that makes two expressions unequal shows they are not equivalent.",
+   "checks": [
+    "Asked for numbers to test, not a vote",
+    "Let students find the counterexample",
+    "Didn’t explain the error yourself"
+   ]
+  }
+ ],
+ "beforeClass": [
+  "Print the 8.2 grids, and have graph paper on hand (IM).",
+  "For the launch: draw \\(2+3\\), \\(3+2\\) and \\(2 \\boldcdot 3\\) as tape diagrams on a grid.",
+  "For Three Reads in 8.2: display the task with the questions covered until the third read.",
+  "For the release: have the supports for your students’ levels ready to post or hand out.",
+  "For Collect and Display: post IM’s frame and clear board space beside where the diagrams go.",
+  "Know the lengths: 5 and 9, 4 and 6, 3 and 3, 2 and 0. Equal only when \\(x\\) is 1."
+ ],
+ "cuts": [
+  {
+   "activityId": "8.1",
+   "note": "Keep it short: one or two strategies per equation, then move on."
+  },
+  {
+   "activityId": "8.3",
+   "note": "If time is short, find two or three pairs, then share. Keep a pair that isn’t equivalent, like \\(a+3\\) and \\(3a\\), in the discussion. The extension is for students who finish."
+  },
+  {
+   "activityId": "8.2",
+   "note": "Never cut it. IM gives 20 minutes: launch drawings, Three Reads, 15 minutes of work and partner check-ins, then Collect and Display. Keep each read to one sentence."
+  }
+ ],
+ "lessonSynthesis": {
+  "ideas": [
+   "Some expressions are equal for only one value: \\(x+2\\) and \\(3x\\) are equal only when \\(x\\) is 1.",
+   "Equivalent expressions are equal for every value of the variable, like \\(x+3\\) and \\(3+x\\).",
+   "One value that makes two expressions unequal shows they are not equivalent.",
+   "What operations mean tells us too: \\(a+a+a\\) is \\(3a\\), without a diagram."
+  ],
+  "pointTo": "Point to the 8.2 display: the diagram pairs, “equal when \\(x\\) is 1,” and “equivalent” beside \\(x+3\\) and \\(3+x\\). If you taught 8.3, point to its pairs too.",
+  "check": {
+   "question": "Are \\(x \\div 4\\) and \\(\\frac{1}{4}x\\) equivalent? How do you know without a diagram?",
+   "sounds": "They are equivalent because dividing by 4 is the same as multiplying by \\(\\frac{1}{4}\\), for every value of \\(x\\)."
+  }
+ }
+}

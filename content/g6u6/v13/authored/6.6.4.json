@@ -1,0 +1,166 @@
+{
+  "code": "6.6.4",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4): frame 1 “___ represents ___, so the equation ___ fits the story because ___.” and frame 2 “To solve it, I ___ each side, so the solution is ___.” The cool-down and 4.3 strong sentences use both; 4.2 uses frame 2.",
+    "No strong sentence for 4.1 (warm-up): the day’s frames don’t fit a Number Talk without forcing them, so it takes the fallback path and shows IM’s own answers (v1.3.0 content review, section D).",
+    "Math checked by hand: cool-down \\(10-2\\frac{1}{2}=7\\frac{1}{2}\\), \\(7\\frac{1}{2}+2\\frac{1}{2}=10\\); 4.1 5 − 2 = 3, 5 − 2.1 = 2.9, 2.9 − 0.07 = 2.83, 3 − 0.17 = 2.83, \\(3-\\frac{7}{8}=2\\frac{1}{8}\\); 4.2 \\(4\\boldcdot 21=84\\), \\(\\frac{1}{4}\\boldcdot 84=21\\), 21 ÷ 4 = 5.25, \\(55\\boldcdot\\frac{7}{5}=77\\), 6 × 30 = 180, \\(\\frac{1}{5}\\div 6=\\frac{1}{30}\\), \\(5\\frac56+4\\frac56=10\\frac23\\), \\(9-4\\frac56=4\\frac16\\), 14.88 + 3.83 = 18.71, 17.05 − 14.88 = 2.17; 4.3 26 − 8 = 18, 14 × 8 = 112, 409 − 223 = 186, 27 ÷ 3 = 9, 26 + 8 = 34, 3 × 27 = 81.",
+    "Pairs: the plan’s misconception and back-pocket lists line up one to one for every activity, so they are written out here in the same order.",
+    "4.3 is the crux: its reads come from the plan’s Three Reads, so none are authored for it."
+  ],
+  "clo": {
+    "content": "Students will match sentences, equations and diagrams that describe the same addition or multiplication story, and solve equations like \\(x+p=q\\) and \\(px=q\\) by doing the same to each side.",
+    "language": "Students will explain out loud and in writing what the letter and each number represent in a story and why an equation fits, using “equation,” “represents,” “each side” and “solution.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "Lin needs 10 cups of flour and has \\(2\\frac{1}{2}\\) cups. \\(x\\) represents the cups she still needs, so the equation \\(x+2\\frac{1}{2}=10\\) fits the story because both amounts make 10. To solve it, I subtract \\(2\\frac{1}{2}\\) from each side, so the solution is \\(x=7\\frac{1}{2}\\) cups.",
+    "mathChecked": true
+  },
+  "activities": {
+    "4.1": {
+      "stamp": "To take a decimal from a whole number, take away the whole number, then the rest: 5 − 2 = 3, and 3 − 0.17 = 2.83. Add back to check: 2.83 + 2.17 = 5.",
+      "pairs": [
+        {
+          "error": "Saying 5 − 2.17 is 3.17: the 2 taken away, the .17 kept.",
+          "bpq": "Is 5 take away 2.17 more or less than 3?"
+        },
+        {
+          "error": "Saying \\(5-2\\frac{7}{8}\\) is \\(3\\frac{7}{8}\\) the same way.",
+          "bpq": "How far is it from \\(2\\frac{7}{8}\\) up to 3? Then up to 5?"
+        }
+      ],
+      "reads": {
+        "r1": "Four subtractions, all starting from 5, shown one at a time.",
+        "r2": "We take away 2, then 2.1, then 2.17, then \\(2\\frac{7}{8}\\), in our heads.",
+        "r3": "Take away the whole number first, count up, or use the problem before."
+      },
+      "monitor": {
+        "directionsCfs": "Signal when you have an answer and a strategy. Be ready to say what you did first, and why.",
+        "grouping": "Whole class: one problem at a time, 30 seconds of quiet think time each, a signal, then a discussion (IM).",
+        "strategies": "Who takes away the whole number first, who counts up from the smaller number, and who uses the problem before. Record each for all to see (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Who can restate ___’s reasoning in a different way?",
+          "Did anyone solve the problem in a different way?",
+          "How did \\(5-2.1\\) help with \\(5-2.17\\)?"
+        ],
+        "stamps": [
+          "5 − 2.17 is 0.07 less than 5 − 2.1, so it is 2.9 − 0.07 = 2.83.",
+          "\\(5-2\\frac{7}{8}\\) is \\(3-\\frac{7}{8}\\), which is \\(2\\frac{1}{8}\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “Is 5 take away 2.17 more or less than 3?” Let the student take off the 2, then the 0.17: 2.83.",
+        "Ask: “How far is it from \\(2\\frac{7}{8}\\) up to 3? Then up to 5?” Let the student add \\(\\frac{1}{8}\\) and 2: \\(2\\frac{1}{8}\\)."
+      ]
+    },
+    "4.2": {
+      "stamp": "To solve an equation, do the same to each side until the letter is alone. For \\(21=\\frac{1}{4}x\\), multiply each side by 4: \\(x=84\\). Dividing each side by \\(\\frac{1}{4}\\) gives the same result.",
+      "strongSentence": "In \\(21=\\frac{1}{4}x\\), \\(x\\) represents the number whose fourth is 21. To solve it, I multiply by 4 on each side, so the solution is \\(x=84\\). Dividing each side by \\(\\frac{1}{4}\\) gives the same result.",
+      "mathChecked": true,
+      "pairs": [
+        {
+          "error": "For \\(21=\\frac{1}{4}x\\), dividing 21 by 4: \\(x=5.25\\).",
+          "bpq": "One-fourth of what number is 21?"
+        },
+        {
+          "error": "For \\(\\frac{1}{5}=6x\\), dividing 6 by \\(\\frac{1}{5}\\): \\(x=30\\).",
+          "bpq": "Put 30 back in. Is 6 times 30 equal to \\(\\frac{1}{5}\\)?"
+        },
+        {
+          "error": "For \\(x+4\\frac{5}{6}=9\\), taking away 4 and keeping the \\(\\frac{5}{6}\\): \\(x=5\\frac{5}{6}\\).",
+          "bpq": "Put it back in. Does \\(5\\frac{5}{6}+4\\frac{5}{6}\\) make 9?"
+        },
+        {
+          "error": "For \\(14.88+x=17.05\\), subtracting the smaller digit from the larger in each place: \\(x=3.83\\).",
+          "bpq": "Put 3.83 back in. Does 14.88 + 3.83 make 17.05?"
+        },
+        {
+          "error": "Copying a partner’s answer when a row doesn’t match, instead of finding the error.",
+          "bpq": "Put each answer back in. Which one makes it true?"
+        }
+      ],
+      "monitor": {
+        "directionsCfs": "Say what you did to each side and why: “To solve it, I ___ each side, so the solution is ___.”",
+        "grouping": "Pairs: one column each for 10 minutes, checking in after every row, then a whole-class discussion (IM).",
+        "strategies": "Who does the same to each side, who asks “2 times what is 18?”, and who tries values until one works (IM). Who divides by a fraction and who multiplies by its reciprocal, for the discussion of \\(21=\\frac{1}{4}x\\)."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you think about solving \\(21=\\frac{1}{4}x\\)?",
+          "Who divided each side by \\(\\frac{1}{4}\\)? Who multiplied each side by 4? Why do both work?",
+          "What are two ways to think about solving \\(\\frac{5}{7}x=55\\)?"
+        ],
+        "stamps": [
+          "Multiplying each side by 4 has the same result as dividing each side by \\(\\frac{1}{4}\\): \\(x=84\\).",
+          "For \\(\\frac{5}{7}x=55\\), dividing each side by \\(\\frac{5}{7}\\) gets the same result as multiplying each side by \\(\\frac{7}{5}\\): \\(x=77\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “One-fourth of what number is 21?” If they stall: “Is one-fourth of 5.25 the same as 21?” Let the student find 84.",
+        "Ask: “Put 30 back in. Is 6 times 30 equal to \\(\\frac{1}{5}\\)?” Let the student see 180 is far too big, then divide \\(\\frac{1}{5}\\) by 6: \\(\\frac{1}{30}\\).",
+        "Ask: “Does \\(5\\frac{5}{6}+4\\frac{5}{6}\\) make 9?” Let the student see it makes \\(10\\frac{2}{3}\\), then count up from \\(4\\frac{5}{6}\\) to 9: \\(4\\frac{1}{6}\\).",
+        "Ask: “Does 14.88 + 3.83 make 17.05?” Let the student see it makes 18.71, then redo the subtraction with regrouping: 2.17.",
+        "Say: “Don’t erase yet. Put each answer back in. Which one works?” Let the partners find the error together, as the row game asks."
+      ]
+    },
+    "4.3": {
+      "stamp": "Different equations can describe the same story. Clare has 8 fewer books than Mai’s 26, so \\(x+8=26\\), \\(26-x=8\\) and \\(26-8=x\\) all fit, and \\(x=18\\).",
+      "strongSentence": "\\(z\\) represents Tyler’s points, so the equation \\(409=223+z\\) fits the story because Kiran scored 223 more than Tyler. To solve it, I subtract 223 from each side, so the solution is \\(z=186\\).",
+      "mathChecked": true,
+      "pairs": [
+        {
+          "error": "Following the key word “more” in Kiran’s story: circling \\(409+223=z\\).",
+          "bpq": "Who scored more? Draw a bar for each player."
+        },
+        {
+          "error": "Following “three times”: circling \\(w=3\\boldcdot 27\\), so Jada ran 81 miles, farther than Mai.",
+          "bpq": "Who ran farther, Mai or Jada? Does 81 fit?"
+        },
+        {
+          "error": "Following “teams of 8”: circling \\(y=14\\div8\\).",
+          "bpq": "Is the whole league bigger or smaller than one team?"
+        },
+        {
+          "error": "For Clare, circling \\(x=26+8\\): Clare would have 34 books, more than Mai.",
+          "bpq": "Who has fewer books? Is 34 fewer than 26?"
+        },
+        {
+          "error": "Circling one equation for each story and moving on.",
+          "bpq": "Circle all that fit. Could another one work too?"
+        },
+        {
+          "error": "Language: saying “this one matches” without saying what the letter represents.",
+          "bpq": "What does the letter represent? Where is it in the story?"
+        }
+      ],
+      "monitor": {
+        "directionsCfs": "Say what the letter represents and why each equation fits: “___ represents ___, so the equation ___ fits the story because ___.”",
+        "grouping": "Alone: 10 minutes of quiet work time after the Three Reads demonstration on the first story, then a whole-class discussion (IM).",
+        "strategies": "Who draws diagrams (tape, hanger or their own) and who solves by doing the same to each side (IM). Who circles \\(409+223=z\\) or \\(w=3\\boldcdot 27\\). Share diagrams first."
+      },
+      "synthesis": {
+        "prompts": [
+          "Where do you see information from the story in your diagram and the equations?",
+          "Do any of the stories have a similar structure?",
+          "Which of your circled equations did you solve, and why that one?",
+          "Clare’s story says “fewer” and Kiran’s says “more.” How are they alike?"
+        ],
+        "stamps": [
+          "Clare and Kiran: the larger amount and the difference are known, so the smaller amount is the difference taken away: 26 − 8 = 18 and 409 − 223 = 186.",
+          "Soccer and Mai and Jada: equal groups. 14 teams of 8 is \\(14\\boldcdot 8=112\\) players; three times Jada’s distance is 27, so \\(3w=27\\) and \\(w=9\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “Who scored more? Draw a bar for each player.” Let the student see Tyler’s bar plus 223 makes Kiran’s 409, then circle the equations that say so.",
+        "Ask: “Who ran farther, Mai or Jada? Does 81 fit?” Let the student see Jada ran less than 27, then find \\(w=9\\).",
+        "Ask: “Is the whole league bigger or smaller than one team?” Let the student see the league is 14 teams of 8, then find 112.",
+        "Ask: “Who has fewer books? Is 34 fewer than 26?” Let the student draw Mai’s 26 as Clare’s books and 8 more.",
+        "Say: “Circle all that fit. Could another one work too?” Let the student test each equation against the story.",
+        "Ask: “What does the letter represent? Where is it in the story?” Have the student say it with “___ represents ___, so the equation ___ fits the story because ___.”"
+      ]
+    }
+  }
+}

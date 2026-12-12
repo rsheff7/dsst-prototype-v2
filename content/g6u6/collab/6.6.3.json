@@ -1,0 +1,156 @@
+{
+ "code": "6.6.3",
+ "status": "draft",
+ "reviewNotes": [
+  "Matched by Claude on 2026-12-12 for review. Each of Prep's 4B misconceptions (v13 pairs, by index) is linked to the Premo moment and pattern that describe the same student thinking.",
+  "3.1 pair 1 (lower side read as lighter), 3.2 pair 1 (three circles read as x + 3) and 3.3 pair 2 (taking off only the 3 of 3 4/5) have no moment or pattern in the Premo layer, so Collab shows only Prep's question and response for them.",
+  "3.2 pair 2 (stopping at trying numbers) is matched to m1 and pattern 2, which is an almost: the answer is right, the hanger move is missing.",
+  "Strategies: 3.1 strategy 1 = pattern 1 (one triangle weighs the same as three squares); 3.2 strategy 1 = pattern 3 (grouping), strategy 2 = pattern 4 (crossing off); 3.3 strategy 2 = pattern 6 (crossing off 3, then x + 3 − 3 = 8 − 3).",
+  "More to watch for: m6 (language), m4 (running Compare and Connect) and m5 (displays shown, not connected) are about the routine and the words, not a student's error. Pattern 9 (recognizing the two kinds of equation) spans every 3.3 strategy, and pattern 10 is the language pattern behind m6."
+ ],
+ "activities": {
+  "3.1": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m7",
+     "pattern": 0,
+     "text": {
+      "pair": "Thinking the side with more pieces is he",
+      "moment": "For diagram B, a student writes: “The sq",
+      "pattern": "“B: the squares are heavier. There are m"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": null,
+     "pattern": null,
+     "text": {
+      "pair": "Thinking the side that hangs lower in di"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 1,
+     "pattern": 1,
+     "text": {
+      "strategy": "Diagram B: level means equal weight, so ",
+      "pattern": "“One triangle weighs the same as three s"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  },
+  "3.2": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m2",
+     "pattern": 5,
+     "text": {
+      "pair": "Thinking \\(6 = 3 \\boldcdot z\\) is backwa",
+      "moment": "A student says \\(6 = 3 \\boldcdot z\\) is ",
+      "pattern": "“\\(6 = 3 \\boldcdot z\\) is backwards.”"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": null,
+     "pattern": null,
+     "text": {
+      "pair": "Reading three circles as \\(x + 3\\) inste"
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m1",
+     "pattern": 2,
+     "text": {
+      "pair": "Stopping at trying numbers (3 times 2 is",
+      "moment": "A student finds \\(x\\) by trying numbers:",
+      "pattern": "“\\(x\\) is 2. I tried numbers until 3 tim"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 1,
+     "pattern": 3,
+     "text": {
+      "strategy": "Group: split hanger A into 3 equal group",
+      "pattern": "Circles each \\(x\\) with 2 squares: “Each"
+     }
+    },
+    {
+     "strategy": 2,
+     "pattern": 4,
+     "text": {
+      "strategy": "Remove: cross off 3 squares on each side",
+      "pattern": "Crosses off 3 squares on each side of ha"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  },
+  "3.3": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m3",
+     "pattern": 7,
+     "text": {
+      "pair": "Reading \\(12 = 2y\\) as \\(y\\) plus 2 and ",
+      "moment": "For hanger B, a student writes \\(12 - 2 ",
+      "pattern": "“\\(12 - 2 = 10\\), so \\(y = 10\\).”"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m8",
+     "pattern": 8,
+     "text": {
+      "pair": "Leaving \\(z = 2\\) r 3 for 11 split into ",
+      "moment": "For hanger C, a student writes \\(z = 2\\)",
+      "pattern": "“\\(z = 2\\) r 3.”"
+     }
+    },
+    {
+     "pair": 2,
+     "moment": null,
+     "pattern": null,
+     "text": {
+      "pair": "Taking off only the 3 of \\(3\\frac{4}{5}\\"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 2,
+     "pattern": 6,
+     "text": {
+      "strategy": "With the equation: subtract 3 from each ",
+      "pattern": "Crosses off 3 on each side of hanger A, "
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m6",
+     "m4",
+     "m5"
+    ],
+    "patterns": [
+     9,
+     10
+    ]
+   }
+  }
+ }
+}

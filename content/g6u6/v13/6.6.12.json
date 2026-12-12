@@ -1,0 +1,235 @@
+{
+  "code": "6.6.12",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Describe (orally and in writing) a pattern that could be expressed using repeated multiplication.",
+    "Generate and evaluate numerical expressions involving whole-number exponents.",
+    "Interpret expressions with exponents larger than 3, and comprehend the phrase “to the power” or “to the” (in spoken language)."
+  ],
+  "clo": {
+    "content": "Students will write repeated multiplication with exponents, such as \\(2^5\\) for five factors of 2, and evaluate it.",
+    "language": "Students will describe, out loud and in writing, how a quantity grows by repeated multiplication, using “exponent,” “factor,” “to the power” and “repeated multiplication.”"
+  },
+  "frames": [
+    "The exponent ___ tells me there are ___ factors of ___, so the value is ___.",
+    "Each time I multiply by ___ again, the exponent goes up by one, so ___ is ___ times ___."
+  ],
+  "lessonSynthesis": [
+    "Ask students to think back to the dot pattern they saw at the beginning of the lesson and address some of the things they may have wondered:",
+    "“Can we write an expression for the number of dots in the outer layer?” (3 with an exponent that is the number of the layer)",
+    "“Based on that expression, how many dots were in the layer before? In the next layer? In the one after that? What part of the expression would change as we move from layer to layer? In what way would it change?” (The exponent changes, it increases by one for each higher layer and decreases by one for each lower layer)",
+    "“What would happen if there were only 2 dots connected to each one? 4 dots? What part of the expression would change?” (The number that is being repeatedly multiplied would change.)",
+    "“How can we use what we know about one layer to find out how many dots there are in another layer?” (Multiply or divide by 3 the same number of times as the layers moved. Notice incidentally that \\(a^n=a\\boldcdot a^{n-1}\\) but without using exponential notation.)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "\\(3^6 = 3^5 \\boldcdot 3 = 729\\)"
+      ],
+      "strongSentence": "The exponent 6 tells me there are 6 factors of 3, so the value is 729. Each time I multiply by 3 again, the exponent goes up by one, so \\(3^6\\) is 243 times 3.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 35,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "12.1": {
+      "stamp": "Each dot branches to three more, so each layer has 3 times as many dots as the one before: 1, 3, 9, 27, 81.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Possible responses:",
+          "Things students may notice:",
+          "It looks like a hexagon.",
+          "There are different colored dots.",
+          "The black dot is the center.",
+          "Each dot has three lines off of it.",
+          "There is a vertical line of symmetry (and two other lines of symmetry).",
+          "Each dot branches outward to three more dots of a different color.",
+          "We can multiply the number of dots in one layer by 3 to find the number of dots in the next.",
+          "Things students may wonder:",
+          "How many dots are in the outer layer?",
+          "How many dots would there be in the next layer if we drew it?",
+          "What would happen if there were only two dots connected to each one?"
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "The exponent ___ tells me there are ___ factors of ___, so the value is ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Multiply the layer before by 3: each dot branches to three more.",
+        "Count each layer: 1, 3, 9, 27, 81 dots.",
+        "Notice shapes and colors: a hexagon, lines of symmetry, a new color in each layer."
+      ],
+      "pairs": [
+        {
+          "error": "Counting the dots in the two outer layers one by one instead of using the layer before (IM).",
+          "bpq": "Can you use the layer before to find this one?"
+        },
+        {
+          "error": "Thinking each layer adds 3 dots, not 3 times as many.",
+          "bpq": "How many dots does each dot branch to?"
+        }
+      ],
+      "reads": null,
+      "monitor": {
+        "directionsCfs": "Find one thing you notice and one thing you wonder. Don’t count every dot: look for a pattern you can use.",
+        "grouping": "Pairs: 1 minute of quiet think time, then partners share what they noticed and wondered (IM).",
+        "strategies": "Who says each dot branches to three more (IM’s focus). Who multiplies the layer before by 3. Who counts the outer dots one by one. Record every noticing, but don’t dwell on shapes (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "What did you notice? Does the class agree or disagree?",
+          "How many dots does each dot branch to?",
+          "How could you use one layer to find the next?"
+        ],
+        "stamps": [
+          "Each dot branches to three more, so we multiply by 3 to get the next layer."
+        ]
+      },
+      "responses": [
+        "Ask: “Can you use the layer before to find this one?” If they stall: “How many dots does each yellow dot branch to?” Let the student multiply instead of count.",
+        "Ask: “How many dots does each dot branch to?” Let the student check whether a layer adds 3 or has 3 times as many."
+      ]
+    },
+    "12.2": {
+      "stamp": "An exponent counts the factors: day 5 has \\(2^5\\) coins, five 2s multiplied, 32. Each day is one more factor of 2.",
+      "exemplar": {
+        "imResponse": [
+          "1. \\(2^3\\)",
+          "2. The number of coins on the 5th day, the number of coins on the 6th day. \\(2^5 = 32\\), \\(2^6 = 64\\)",
+          "3. 16 days",
+          "4. Answers vary. Sample response: On the 16th day, there are 65,536 coins. The next day there will be over 130,000, the next over 260,000, the next over half a million, so the next over a million. It will only take 4 more days to get to a million."
+        ],
+        "strongSentence": "The exponent 16 tells me there are 16 factors of 2, so the value is 65,536. Each time I multiply by 2 again, the exponent goes up by one, so \\(2^{20}\\) is 65,536 times 16, over a million. Day 20 comes before day 28, so yes.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 46,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Write day 3’s coins with an exponent: \\(2 \\boldcdot 2 \\boldcdot 2\\) is \\(2^3\\).",
+        "Make a day-by-day table, doubling each time: 2, 4, 8, 16, 32, 64.",
+        "Read the exponent as the day: \\(2^5\\) is day 5’s coins, 32; \\(2^6\\) is day 6’s, 64.",
+        "Use the exponent key: \\(2^{15}\\) is 32,768, under 50,000, and \\(2^{16}\\) is 65,536, so 16 days.",
+        "Double from day 16: over 130,000, over 260,000, over half a million, then over a million on day 20."
+      ],
+      "pairs": [
+        {
+          "error": "Evaluating \\(2^5\\) as \\(2 \\boldcdot 5\\), 10 coins (IM).",
+          "bpq": "Make a table. How many coins on days 1 to 5?"
+        },
+        {
+          "error": "Counting the first coin as day 1, so 17 days for question 3.",
+          "bpq": "Read it again. How many coins on the first day?"
+        },
+        {
+          "error": "Doubling the days, not the coins: 28 × 2 = 56.",
+          "bpq": "What did day 5 have in your table? Is that 5 times 2?"
+        }
+      ],
+      "reads": {
+        "r1": "A choice: a lot of money now, or one magic coin that keeps doubling.",
+        "r2": "$50,000. One $1 coin. Two coins on the first day, four on the second, 8 on the third. The doubling lasts 28 days.",
+        "r3": "Keep doubling in a table, day by day. Count the 2s we multiply. Use a calculator."
+      },
+      "monitor": {
+        "directionsCfs": "In your explanation for question 4, name the day, the exponent and the value: “The exponent ___ tells me there are ___ factors of ___, so the value is ___.”",
+        "grouping": "Alone, then the class: 5 minutes of quiet work on questions 1–2, a class pause, then 5 minutes on questions 3–4 (IM).",
+        "strategies": "At the pause, listen for what \\(2^5\\) means. Note who makes a day-by-day table, who uses the exponent key, and who names the day the coins pass a million (IM’s question 4)."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you know what \\(2^5\\) represents? How did you evaluate it?",
+          "How many times greater is \\(2^8\\) than \\(2^7\\)? Could you answer without evaluating both?",
+          "Why does writing expressions with exponents make them easier to work with?",
+          "Will the coins pass a million dollars within 28 days? How do you know?"
+        ],
+        "stamps": [
+          "\\(2^n\\) means \\(n\\) factors of 2 multiplied together. Day \\(n\\) has \\(2^n\\) coins.",
+          "One more factor of 2 doubles the value: \\(2^8\\) is 2 times \\(2^7\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “Make a table. How many coins on days 1 to 5?” If they stall: “On day 3 there were 8 coins. Is that 2 times 3?” Let the student see what the 5 counts.",
+        "Ask: “Read it again. How many coins on the first day?” If they stall: “Question 1 says day 3 has three 2s. How many does your day 3 have?” Let the student fix the table.",
+        "Ask: “What did day 5 have in your table? Is that 5 times 2?” Let the student see that the coins double, not the days."
+      ]
+    },
+    "12.3": {
+      "stamp": "One number can be written many ways with exponents: 81 is \\(9^2\\), \\(3^4\\) or \\(3 \\boldcdot 3^3\\). Writing out the factors checks each one.",
+      "exemplar": {
+        "imResponse": [
+          "1. \\(8^2\\) is not equal to 16. Explanations vary. Sample responses: \\(2^3 \\boldcdot 2\\) equals 16 because 2 is a factor 4 times. \\(4^2\\) is 16 because it is \\(4 \\boldcdot 4\\). \\(\\frac{2^5}{2}\\) is 16 because it is \\(32 \\div 2\\). \\(8^2\\) is not 16 because it is \\(8 \\boldcdot 8\\), not \\(8 \\boldcdot 2\\).",
+          "2. Answers vary. Sample responses: \\(9^2\\), \\(\\frac{9^3}{9}\\), \\(3^4\\), \\(\\frac{3^5}{3}\\), \\(3^3 \\div \\frac{1}{3}\\), \\(3 \\boldcdot 3^3\\), \\(3^2 \\boldcdot 3^2\\), \\(81^1\\), \\(\\frac{81^2}{81}\\)"
+        ],
+        "strongSentence": "The exponent 2 tells me there are 2 factors of 8, so the value is 64, not 16. For 81, the exponent 4 tells me there are 4 factors of 3, so the value is 81.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 36,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Rewrite without exponents: \\(8^2\\) is \\(8 \\boldcdot 8\\), not \\(8 \\boldcdot 2\\), so it isn’t 16.",
+        "Count factors of 2: \\(2^3 \\boldcdot 2\\) is four 2s, and \\(\\frac{2^5}{2}\\) is \\(32 \\div 2\\).",
+        "For 81: \\(9^2\\), \\(3^4\\) or \\(3 \\boldcdot 3^3\\).",
+        "Mix in another operation: \\(\\frac{3^5}{3}\\) or \\(3^3 \\div \\frac{1}{3}\\)."
+      ],
+      "pairs": [
+        {
+          "error": "Multiplying 9 by the exponent: \\(9^2\\) read as 18 (IM).",
+          "bpq": "Write \\(9^2\\) without the exponent. What do you get?"
+        },
+        {
+          "error": "Reading \\(2^3 \\boldcdot 2\\) as \\(4^3\\) (IM).",
+          "bpq": "Write \\(2^3 \\boldcdot 2\\) without the exponent. How many 2s?"
+        }
+      ],
+      "reads": null,
+      "monitor": {
+        "directionsCfs": "Write each expression without exponents to check it. Then write three expressions with exponents that equal 81.",
+        "grouping": "Alone: 5 minutes of quiet work time, then the whole class (IM).",
+        "strategies": "Who rewrites each expression as factors. Who reads \\(2^3 \\boldcdot 2\\) as \\(4^3\\) or \\(9^2\\) as 18 (IM). For 81, who goes beyond the obvious and uses another operation, like \\(\\frac{3^5}{3}\\) (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which expression is not equal to 16? How do you know?",
+          "Share an expression for 81. Does everyone agree it equals 81?",
+          "Can you write one for 81 that uses an exponent and another operation?",
+          "Can you write one that looks like it equals 81 but doesn’t?"
+        ],
+        "stamps": [
+          "We can write a number many ways using exponents, as with other operations.",
+          "Writing out the factors shows the value: \\(8^2\\) is \\(8 \\boldcdot 8\\), not \\(8 \\boldcdot 2\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “Write \\(9^2\\) without the exponent. What do you get?” If they stall: “You wrote \\(3^4\\) out as factors. How would you write \\(9^2\\) out?” Let the student find 81.",
+        "Ask: “Write \\(2^3 \\boldcdot 2\\) without the exponent. How many 2s?” If they stall: “What does \\(2^3\\) mean, written out?” Let the student count four factors of 2."
+      ]
+    }
+  }
+}

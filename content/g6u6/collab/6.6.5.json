@@ -1,0 +1,178 @@
+{
+ "code": "6.6.5",
+ "status": "draft",
+ "reviewNotes": [
+  "Matched by Claude on 2026-12-12 for review. Each of Prep's 4B misconceptions (v13 pairs, by index) is linked to the Premo moment and pattern that describe the same student thinking. Prep's wording stays on screen; the moment adds what it means, what to say and what to avoid.",
+  "5.2 pair 2 (x = 11/35) has a pattern but no moment. 5.3 pair 2 (x = 12.7) has no moment or pattern, so Collab shows only Prep's question and response for it.",
+  "5.2 'more': m5 and m6 run and catch Collect and Display, not a student's error; pat9 is the extension (x = 9), with no Prep strategy. 5.3 'more': m11 is Stronger and Clearer slipping.",
+  "Strategies: 5.1 strategy 0 = pat1 (divide each side by 10); 5.2 strategy 2 = pat7 (2.1/0.3, then 7), strategy 3 = pat8 (the reciprocal); 5.3 strategy 1 = pat13 (the bottle story)."
+ ],
+ "activities": {
+  "5.1": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m1",
+     "pattern": 0,
+     "text": {
+      "pair": "Multiplying 0.07 by 10 instead of dividi",
+      "moment": "For \\(0.07 = 10m\\), a student writes \\(m",
+      "pattern": "“\\(m = 0.7\\).”"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m2",
+     "pattern": 2,
+     "text": {
+      "pair": "Subtracting digit by digit, smaller from",
+      "moment": "For \\(10.1 = t + 7.2\\), a student writes",
+      "pattern": "“\\(t = 3.1\\).”"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 1,
+     "text": {
+      "strategy": "Divide each side by 10: \\(0.07 \\div 10 =",
+      "pattern": "“Divide each side by 10: 0.007.”"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  },
+  "5.2": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m3",
+     "pattern": 3,
+     "text": {
+      "pair": "Turning \\(\\frac{35}{11}\\) into a long de",
+      "moment": "For \\(35 = 11x\\), a student is still div",
+      "pattern": "“3.1818… It doesn’t come out.”"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m4",
+     "pattern": 4,
+     "text": {
+      "pair": "Multiplying by the number beside \\(x\\) i",
+      "moment": "For \\(\\frac{2}{5} = \\frac{1}{2}x\\), a st",
+      "pattern": "“\\(x = \\frac{1}{5}\\).”"
+     }
+    },
+    {
+     "pair": 2,
+     "moment": null,
+     "pattern": 5,
+     "text": {
+      "pair": "Dividing the wrong way: \\(x = \\frac{11}{",
+      "pattern": "“\\(x = \\frac{11}{35}\\).”"
+     }
+    },
+    {
+     "pair": 3,
+     "moment": "m8",
+     "pattern": 6,
+     "text": {
+      "pair": "Misplacing the decimal point: \\(x = 0.7\\",
+      "moment": "For \\(0.3x = 2.1\\), a student writes \\(x",
+      "pattern": "“\\(x = 0.7\\)” for \\(0.3x = 2.1\\)."
+     }
+    },
+    {
+     "pair": 4,
+     "moment": "m7",
+     "pattern": 10,
+     "text": {
+      "pair": "Language: “35 on top and 11 on the botto",
+      "moment": "A student points to \\(\\frac{35}{11}\\): “",
+      "pattern": "“You put the 35 on top and the 11 on the"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 2,
+     "pattern": 7,
+     "text": {
+      "strategy": "Divide by a decimal: \\(x = \\frac{2.1}{0.",
+      "pattern": "“Divide each side by 0.3: \\(x = \\frac{2."
+     }
+    },
+    {
+     "strategy": 3,
+     "pattern": 8,
+     "text": {
+      "strategy": "Divide by a fraction with its reciprocal",
+      "pattern": "“Divide by \\(\\frac{1}{2}\\): times 2. So "
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m5",
+     "m6"
+    ],
+    "patterns": [
+     9
+    ]
+   }
+  },
+  "5.3": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m9",
+     "pattern": 12,
+     "text": {
+      "pair": "Telling a counting story, where 0.7 or \\",
+      "moment": "A pair is stuck on \\(0.7 + x = 12\\): “Yo",
+      "pattern": "“A bag has 0.7 apples…”"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m10",
+     "pattern": 11,
+     "text": {
+      "pair": "A story for \\(\\frac{1}{4}\\) of \\(\\frac{3",
+      "moment": "For \\(\\frac{1}{4}x = \\frac{3}{2}\\), a pa",
+      "pattern": "“I had \\(\\frac{3}{2}\\) of a pizza and at"
+     }
+    },
+    {
+     "pair": 2,
+     "moment": null,
+     "pattern": null,
+     "text": {
+      "pair": "Adding instead of subtracting: \\(x = 12."
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 1,
+     "pattern": 13,
+     "text": {
+      "strategy": "A measuring story for \\(\\frac{1}{4}x = \\",
+      "pattern": "“\\(\\frac{1}{4}\\) of a bottle holds \\(\\fr"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m11"
+    ],
+    "patterns": []
+   }
+  }
+ }
+}

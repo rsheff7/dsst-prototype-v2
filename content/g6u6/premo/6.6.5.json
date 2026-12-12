@@ -1,0 +1,423 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 5.2, not 5.3. IM’s goal 3 (express division as a fraction when solving \\(px=q\\)) and goal 1 (\\(\\frac{a}{b}\\) means division for any numbers) are 5.2’s work, and IM’s 5.2 synthesis gives the lesson its title: \\(\\frac{a}{b}\\) is the quotient of \\(a\\) and \\(b\\). The cool-down (select the solutions to \\(5 = \\frac{2}{3}x\\)) tests the same thing. 5.3 (stories for equations, goal 2) applies it; the unit’s language progression names it (“describe”).",
+  "Testable object: the fraction answers, each student’s solutions written as one number over another, \\(\\frac{35}{11}\\) above all. IM’s misconception for 5.2 is about this exact answer, and IM’s closing definition tests it.",
+  "Rehearsed: one upstream moment in the warm-up (m1, multiplying by 10 instead of dividing) and five in 5.2. The guide asks for two upstream and three or four at the crux; here the crux is the second of three parts, so m3 (\\(\\frac{35}{11}\\) turned into a decimal, early in quiet work) does the upstream job inside the crux: if it goes unanswered, the synthesis has no fraction answer to define.",
+  "IM’s own moments used: the \\(\\frac{35}{11}\\) misconception (m3), Collect and Display in 5.2 (m5, run sheet from IM’s support), its breakdown from the routine catalog (m6), IM’s 5.3 misconception about counting stories (m9), and Stronger and Clearer’s feedback prompt in 5.3 (m11, IM’s own question as the say line).",
+  "Premo’s moments: \\(m = 0.7\\) and \\(t = 3.1\\) in the warm-up (m1, m2), \\(x = \\frac{1}{5}\\) for \\(\\frac{2}{5} = \\frac{1}{2}x\\) (m4; the same slip as the cool-down’s wrong choice \\(5 \\boldcdot \\frac{2}{3}\\)), \\(x = 0.7\\) for \\(0.3x = 2.1\\) (m8), the language moment (m7), and the pizza story for \\(\\frac{1}{4}x = \\frac{3}{2}\\) (m10).",
+  "IM’s 5.2 English-learner support reads “As share their responses with a partner”; a word (students) looks missing. Not repeated here.",
+  "The lesson synthesis in IM is a partner game (each partner writes a fraction or decimal; they make \\(px=q\\) and solve). Premo’s layer does not change it.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person.",
+  "Math checked by hand: \\(0.07 \\div 10 = 0.007\\), \\(10 \\times 0.7 = 7\\); \\(10.1 - 7.2 = 2.9\\), \\(3.1 + 7.2 = 10.3\\); \\(35 \\div 7 = 5\\); \\(\\frac{35}{11} = 3.1818…\\); \\(7.7 \\div 7 = 1.1\\); \\(2.1 \\div 0.3 = 21 \\div 3 = 7\\), \\(0.3 \\times 0.7 = 0.21\\); \\(\\frac{2}{5} \\div \\frac{1}{2} = \\frac{4}{5}\\), \\(\\frac{2}{5} \\times \\frac{1}{2} = \\frac{1}{5}\\), \\(\\frac{1}{2} \\times \\frac{1}{5} = \\frac{1}{10}\\); \\(11 \\times \\frac{11}{35} \\ne 35\\); extension \\(x = 9\\); \\(12 - 0.7 = 11.3\\), \\(0.7 + 12.7 = 13.4\\); \\(\\frac{3}{2} \\div \\frac{1}{4} = 6\\), \\(\\frac{1}{4} \\times \\frac{3}{2} = \\frac{3}{8}\\); cool-down \\(5 \\div \\frac{2}{3} = \\frac{15}{2}\\), \\(5 \\times \\frac{2}{3} = \\frac{10}{3}\\)."
+ ],
+ "crux": "5.2",
+ "cruxWhy": "5.2 is where students write division as a fraction while solving \\(px = q\\), IM’s third goal. IM’s closing discussion then defines \\(\\frac{a}{b}\\) as \\(a\\) divided by \\(b\\) for any numbers, the lesson’s title. The cool-down asks the same thing with \\(5 = \\frac{2}{3}x\\). IM’s language support, Collect and Display (MLR 2), runs while partners share.",
+ "object": {
+  "name": "the fraction answers",
+  "what": "Each student’s solutions to the five equations, written as one number over another: \\(x = \\frac{35}{11}\\), or \\(\\frac{2.1}{0.3}\\) before it becomes 7. IM’s closing definition tests them: \\(\\frac{a}{b}\\) means \\(a\\) divided by \\(b\\)."
+ },
+ "goal": "Students solve \\(px = q\\) by dividing each side by \\(p\\), and write the solution as a fraction, \\(\\frac{q}{p}\\). They read any fraction, even \\(\\frac{2.1}{0.3}\\), as a quotient: 2.1 divided by 0.3.",
+ "rigorCheck": "Does every student still write the fraction answers, with \\(\\frac{35}{11}\\) left as a number, and hear IM’s definition: \\(\\frac{a}{b}\\) means \\(a\\) divided by \\(b\\)?",
+ "watchFor": {
+  "5.1": "Multiplying by 10 instead of dividing: \\(m = 0.7\\).",
+  "5.2": "A student turns \\(\\frac{35}{11}\\) into a long decimal and won’t stop.",
+  "5.3": "Stories that count whole things, where 0.7 or \\(\\frac{1}{4}\\) can’t fit."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "5.1",
+   "kind": "student-thinking",
+   "see": "For \\(0.07 = 10m\\), a student writes \\(m = 0.7\\).",
+   "means": "They multiplied 0.07 by 10 instead of dividing. 10 times 0.7 is 7, not 0.07; each side has to be divided by 10.",
+   "say": "What is 10 times 0.7? Is that 0.07?",
+   "dont": "Tell them to move the decimal point.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked them to check 0.7 in the equation",
+    "Let them find that dividing each side by 10 works",
+    "Didn’t give a decimal-point rule"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "5.1",
+   "kind": "student-thinking",
+   "see": "For \\(10.1 = t + 7.2\\), a student writes \\(t = 3.1\\).",
+   "means": "They subtracted digit by digit, smaller from larger: 10 − 7 and 2 − 1. Checking shows it: 3.1 + 7.2 is 10.3.",
+   "say": "Check it: what is 3.1 plus 7.2?",
+   "dont": "Do the regrouping for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m3",
+   "activityId": "5.2",
+   "kind": "im-misconception",
+   "see": "For \\(35 = 11x\\), a student is still dividing: “3.1818… It doesn’t come out.”",
+   "means": "They divided 35 by 11, the right move. \\(\\frac{35}{11}\\) is already the answer: a number, 35 divided by 11.",
+   "say": "35 divided by 11. How could you write that as a fraction?",
+   "dont": "Have them round it to 3.2.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Monitor for students who want to turn \\(\\frac{35}{11}\\) into a decimal, and reassure them that \\(\\frac{35}{11}\\) is a number.",
+   "rehearse": true,
+   "criteria": [
+    "Named what they had done: divided 35 by 11",
+    "Let them write the fraction themselves",
+    "Didn’t have them round it"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "5.2",
+   "kind": "student-thinking",
+   "see": "For \\(0.3x = 2.1\\), a student writes \\(x = 0.7\\).",
+   "means": "21 ÷ 3 = 7 is right; the decimal point slipped. 0.3 times 0.7 is 0.21, not 2.1.",
+   "say": "Check it: what is 0.3 times 0.7?",
+   "dont": "Count decimal places for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m4",
+   "activityId": "5.2",
+   "kind": "student-thinking",
+   "see": "For \\(\\frac{2}{5} = \\frac{1}{2}x\\), a student writes \\(x = \\frac{1}{5}\\).",
+   "means": "They multiplied \\(\\frac{2}{5}\\) by \\(\\frac{1}{2}\\) instead of dividing by it. Half of \\(\\frac{1}{5}\\) is \\(\\frac{1}{10}\\), not \\(\\frac{2}{5}\\).",
+   "say": "Check it: what is \\(\\frac{1}{2}\\) of \\(\\frac{1}{5}\\)?",
+   "dont": "Tell them to flip and multiply.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Had them check their answer in the equation",
+    "Asked what undoes times one half",
+    "Didn’t give them a flip-and-multiply rule"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "5.2",
+   "kind": "run-routine",
+   "routine": "MLR2: Collect and Display",
+   "see": "Quiet work time is over. Partners start comparing answers. You have chart paper and a marker.",
+   "means": "Collect and Display (MLR 2) puts students’ own words for solving on a chart they reuse. IM names the kind of words to collect: reciprocal, dividing, multiplying.",
+   "say": "As you talk, I’m writing your words on our chart.",
+   "runSheet": [
+    {
+     "step": "While partners compare answers, listen for how they say they solved each equation."
+    },
+    {
+     "step": "Write their words and sketches on the chart, such as “divide both sides by 11” or “times the reciprocal.”"
+    },
+    {
+     "step": "Keep adding to the chart as they work, and again in 5.3."
+    },
+    {
+     "step": "When a student needs a word, point to the chart and ask them to borrow a phrase."
+    }
+   ],
+   "dont": "Write your own list of steps instead of their words.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Collect and display any vocabulary or representations students use (e.g., reciprocal, dividing, multiplying) to describe how to solve each equation.",
+   "rehearse": true,
+   "criteria": [
+    "Started writing while partners were still talking",
+    "Recorded students’ own words for how they solved",
+    "Sent students back to the chart to borrow words"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "5.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "Partners say “I flipped it” and “11 doesn’t go into 35,” and the chart is still blank.",
+   "means": "Unwritten, their words are gone by the class discussion, where \\(\\frac{a}{b}\\) gets its new meaning from them.",
+   "say": "Say that again. I’m writing it down.",
+   "dont": "Sum it up at the end in your own words.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The teacher listens for, and scribes, the student output",
+   "rehearse": true,
+   "criteria": [
+    "Wrote a student’s words while they were still talking",
+    "Got their words up before the class discussion",
+    "Didn’t replace their words with a summary"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "5.2",
+   "kind": "language",
+   "routine": "MLR2: Collect and Display",
+   "see": "A student points to \\(\\frac{35}{11}\\): “You put the 35 on top and the 11 on the bottom.”",
+   "means": "They know where each number goes. The words for what the fraction means, 35 divided by 11, aren’t there yet.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me. Which number divides which?",
+     "move": "They point to the 11 beside \\(x\\), then to the 35, and say or write it with their supports. They can work it out first in any language they share with a partner.",
+     "nonverbal": "Draw a fraction bar. They write the number they divide by under it and the other number on top."
+    },
+    "developing": {
+     "say": "What does the fraction mean? Use your supports.",
+     "move": "With their supports, they tell a partner what \\(\\frac{35}{11}\\) means, then you write their words on the chart. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "What does the fraction mean, and why is it the solution?",
+     "move": "They explain why dividing each side by 11 gives \\(\\frac{35}{11}\\), then make it clearer once with a partner. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say “35 divided by 11” for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: what the fraction means",
+    "Matched the way in to the student’s level",
+    "Didn’t say the division for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "5.3",
+   "kind": "im-misconception",
+   "see": "A pair is stuck on \\(0.7 + x = 12\\): “You can’t have 0.7 of a person.”",
+   "means": "Their story counts whole things. Decimals and fractions need something measured, like dollars, miles or cups.",
+   "say": "Try it with whole numbers first. Then change the numbers.",
+   "dont": "Give them a story to copy.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "You might suggest that students imagine stories with similar structures that involve whole numbers, and then tweak the stories toward using the numbers given in the problems."
+  },
+  {
+   "id": "m10",
+   "activityId": "5.3",
+   "kind": "student-thinking",
+   "see": "For \\(\\frac{1}{4}x = \\frac{3}{2}\\), a pair’s story: “I had \\(\\frac{3}{2}\\) of a pizza and ate \\(\\frac{1}{4}\\) of it.”",
+   "means": "That story is \\(\\frac{1}{4}\\) of \\(\\frac{3}{2}\\): the unknown is the part eaten. In the equation, \\(\\frac{3}{2}\\) is the part, and \\(x\\) is the whole.",
+   "say": "In your story, which number is \\(x\\)?",
+   "dont": "Rewrite the story for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m11",
+   "activityId": "5.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "Partners read each other’s story and say “That’s good.” Nobody changes a word.",
+   "means": "Stronger and Clearer works when listeners press for details. IM gives the press: how the equation shows up in the story.",
+   "say": "How are the parts of the equation represented in your story?",
+   "dont": "Let them skip the final draft.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "Provide students with prompts for feedback that will help teams strengthen their ideas and clarify their language"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "5.1",
+   "type": "error",
+   "says": "“\\(m = 0.7\\).”",
+   "why": "They multiplied 0.07 by 10.",
+   "shows": "They know 10 is the number to use. Dividing each side by it is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.1",
+   "type": "build",
+   "says": "“Divide each side by 10: 0.007.”",
+   "why": "They undo times 10 with divide by 10.",
+   "shows": "The move 5.2 runs on: divide each side by \\(p\\).",
+   "from": "im",
+   "evidence": "we can write \\(0.07 \\div 10 = 10m \\div 10\\) and then \\(0.007=m\\)."
+  },
+  {
+   "activityId": "5.1",
+   "type": "error",
+   "says": "“\\(t = 3.1\\).”",
+   "why": "They subtracted digit by digit, smaller from larger.",
+   "shows": "They know to subtract 7.2. Regrouping a one into tenths is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.2",
+   "type": "almost",
+   "says": "“3.1818… It doesn’t come out.”",
+   "why": "A fraction doesn’t look like a finished answer to them.",
+   "shows": "They divided 35 by 11, the right move. \\(\\frac{35}{11}\\) is already the number.",
+   "from": "im",
+   "evidence": "Monitor for students who want to turn \\(\\frac{35}{11}\\) into a decimal"
+  },
+  {
+   "activityId": "5.2",
+   "type": "error",
+   "says": "“\\(x = \\frac{1}{5}\\).”",
+   "why": "They multiplied by \\(\\frac{1}{2}\\) instead of dividing by it.",
+   "shows": "They know the \\(\\frac{1}{2}\\) matters. Undoing times \\(\\frac{1}{2}\\) is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.2",
+   "type": "error",
+   "says": "“\\(x = \\frac{11}{35}\\).”",
+   "why": "They put the number beside \\(x\\) on top.",
+   "shows": "They know it’s a division. Which number divides which is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.2",
+   "type": "almost",
+   "says": "“\\(x = 0.7\\)” for \\(0.3x = 2.1\\).",
+   "why": "21 ÷ 3 = 7, then a decimal point out of habit.",
+   "shows": "The digits are right. Checking 0.3 times 0.7 shows the size.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.2",
+   "type": "build",
+   "says": "“Divide each side by 0.3: \\(x = \\frac{2.1}{0.3}\\), and that’s 7.”",
+   "why": "They write the division as a fraction first.",
+   "shows": "IM’s third goal: division written as a fraction.",
+   "from": "im",
+   "evidence": "The expression \\(\\frac{2.1}{0.3}\\) means ‘the quotient of 2.1 and 0.3,’"
+  },
+  {
+   "activityId": "5.2",
+   "type": "build",
+   "says": "“Divide by \\(\\frac{1}{2}\\): times 2. So \\(x = \\frac{4}{5}\\).”",
+   "why": "They divide by a fraction with its reciprocal.",
+   "shows": "Fraction division from Unit 4, used to solve.",
+   "from": "im",
+   "evidence": "Collect and display any vocabulary or representations students use (e.g., reciprocal, dividing, multiplying)"
+  },
+  {
+   "activityId": "5.2",
+   "type": "stretch",
+   "says": "“Lots of numbers cancel. \\(x = 9\\).”",
+   "why": "They factor the extension’s denominators and see common factors.",
+   "shows": "Structure before arithmetic.",
+   "from": "im",
+   "evidence": "One way is to factor each denominator and notice that there are many numbers that occur in both numerator and denominator."
+  },
+  {
+   "activityId": "5.2",
+   "type": "language",
+   "says": "“You put the 35 on top and the 11 on the bottom.”",
+   "why": "The idea is ahead of the words.",
+   "shows": "They know where each number goes in the fraction.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.3",
+   "type": "error",
+   "says": "“I had \\(\\frac{3}{2}\\) of a pizza and ate \\(\\frac{1}{4}\\) of it.”",
+   "why": "“\\(\\frac{1}{4}\\) of” stories come to mind first.",
+   "shows": "They link \\(\\frac{1}{4}\\) times to “\\(\\frac{1}{4}\\) of.” Which quantity is \\(x\\) is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "5.3",
+   "type": "almost",
+   "says": "“A bag has 0.7 apples…”",
+   "why": "Counting stories are the ones they know.",
+   "shows": "They have the story’s structure. A measured quantity is next.",
+   "from": "im",
+   "evidence": "those that involve counting discrete objects won't."
+  },
+  {
+   "activityId": "5.3",
+   "type": "build",
+   "says": "“\\(\\frac{1}{4}\\) of a bottle holds \\(\\frac{3}{2}\\) cups, so the whole bottle holds 6 cups.”",
+   "why": "They chose a measured quantity and said what \\(x\\) is.",
+   "shows": "IM’s second goal: a story the equation represents.",
+   "from": "im",
+   "evidence": "One bottle of water contains 6 cups."
+  }
+ ],
+ "predict": {
+  "context": "After the warm-up, students solve five equations of the form \\(px = q\\). The numbers move from whole numbers to decimals and fractions, and one answer doesn’t come out whole.",
+  "question": "What will most students’ fraction answers look like?",
+  "countQuestion": "How many students will leave \\(35 = 11x\\) as \\(x = \\frac{35}{11}\\)?",
+  "countUnit": "students will leave it as \\(\\frac{35}{11}\\).",
+  "tell": "If few do, a fraction doesn’t read as a number, or as division, yet. That is why \\(\\frac{35}{11}\\) is the second moment you’ll rehearse.",
+  "activityIds": [
+   "5.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR2: Collect and Display",
+  "phase": "launch",
+  "produceToday": [
+   "solution",
+   "fraction",
+   "divided by",
+   "quotient"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "While partners compare answers, they point to each fraction answer and say or write which number is divided by which, with their supports. They can work it out first in any language they share with a partner.",
+    "frame": "I divide each side by ___. The solution is ___ divided by ___.",
+    "does": "They can solve \\(35 = 7x\\) and say the answer, 5.",
+    "reaching": "Naming the division a fraction shows: \\(\\frac{35}{11}\\) is 35 divided by 11.",
+    "stretch": "I divide each side by ___, so the solution is the fraction ___."
+   },
+   "developing": {
+    "entry": "They tell their partner how they solved two of the equations, and you write their words on the chart. They can work it out first in any language they share with a partner.",
+    "frame": "To solve, I divide each side by ___, so the solution is the fraction ___.",
+    "does": "They can say how they solved one equation in short phrases, like “divide by 7.”",
+    "reaching": "Saying what a fraction answer means with the frame, for decimals and fractions too.",
+    "stretch": "I can leave the solution as ___ because a fraction is a number: the quotient of ___ and ___."
+   },
+   "expanding": {
+    "entry": "They explain to a partner why \\(\\frac{2.1}{0.3}\\) solves \\(0.3x = 2.1\\), borrowing words from the chart. They can work it out first in any language they share with a partner.",
+    "frame": "Writing the solution as a fraction, ___, shows ___ divided by ___, which means ___.",
+    "does": "They can solve all five equations and explain one in their own words.",
+    "reaching": "Saying why a fraction with decimals or fractions inside is still a division.",
+    "stretch": "In general, the solution to ___ is ___, because dividing each side by ___ leaves ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "5.3",
+   "note": "If short, tell and solve one story, for \\(\\frac{1}{4}x = \\frac{3}{2}\\), and keep one feedback round of Stronger and Clearer."
+  },
+  {
+   "activityId": "5.1",
+   "note": "Keep it short: one explanation per equation, centered on dividing each side by 10."
+  },
+  {
+   "activityId": "5.2",
+   "note": "IM gives 15 minutes. Skip the extension. Never cut the class discussion: it gives \\(\\frac{a}{b}\\) its new meaning."
+  }
+ ],
+ "neverCut": [
+  "Quiet work time in 5.2, before partners share",
+  "Every student’s fraction answers, \\(\\frac{35}{11}\\) left as a number",
+  "Students’ words on the chart while partners share",
+  "IM’s definition: \\(\\frac{a}{b}\\) means \\(a\\) divided by \\(b\\)"
+ ],
+ "inClass": {
+  "launch": "“Solve each one. Where it doesn’t come out whole, leave it as a fraction.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m5",
+   "m3",
+   "m7"
+  ]
+ },
+ "beforeClass": [
+  "Put up chart paper for Collect and Display in 5.2; keep it up through 5.3.",
+  "Have calculators ready, as IM suggests for 5.2.",
+  "Write \\(\\frac{35}{11}\\), \\(\\frac{2.1}{0.3}\\) and \\(\\frac{\\frac{2}{5}}{\\frac{1}{2}}\\) on a strip to add to the chart in the class discussion.",
+  "Know the answers: 0.007 and 2.9; 5, \\(\\frac{35}{11}\\), 1.1, 7, \\(\\frac{4}{5}\\); 11.3 and 6."
+ ]
+}

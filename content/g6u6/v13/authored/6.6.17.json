@@ -1,0 +1,91 @@
+{
+  "code": "6.6.17",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4): frame 1 “In the equation ___, the number ___ means ___ per ___.” and frame 2 “___ is the independent variable and ___ is the dependent variable, because ___.” The 17.2 and cool-down strong sentences use both.",
+    "17.1 has no strong sentence on purpose: it is a warm-up about arrival times, and neither frame fits it (content review, item D). The card shows IM’s answer with the blank frame.",
+    "Math checked by hand: cool-down \\(\\frac{1}{3}\\) × 12 = 4, \\(\\frac{1}{3}\\) × 7.5 = 2.5; 17.1 13 ÷ 5 = 2.6, 25 ÷ 10 = 2.5, 3.25 ÷ 2.6 = 1.25, 3.25 ÷ 2.5 = 1.3, 0.25 × 60 = 15, 0.3 × 60 = 18, 2 × 13 = 26; 17.2 12 ÷ 3 = 4, 11 ÷ 4 = 2.75, 17.5 ÷ 5 = 3.5, 2 × 2.75 = 5.5, 5 × 2.75 = 13.75, 2 × 3.5 = 7, 4 × 3.5 = 14, 5 × 3 = 15, 8 × 3 = 24, 8 × 2.75 = 22, 8 × 3.5 = 28, 5 × 17.5 = 87.5.",
+    "Pairs: the plan’s misconception and back-pocket lists line up one to one for both activities, so they are written out here in the same order.",
+    "17.2 is the crux: its reads come from the plan’s Three Reads, so none are authored for it."
+  ],
+  "clo": {
+    "content": "Students will show distance and time at a constant speed with a table, a graph and an equation, and find each walker’s miles per hour.",
+    "language": "Students will interpret out loud and in writing what the number in an equation means, using “miles per hour,” “independent variable” and “dependent variable.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "In the equation \\(\\frac{1}{3}d = t\\), the number \\(\\frac{1}{3}\\) means \\(\\frac{1}{3}\\) hour per mile. Distance is the independent variable and time is the dependent variable, because the time depends on the distance. The point \\((12, 4)\\) means Noah walks 12 miles in 4 hours. For \\(7\\frac{1}{2}\\) miles, the point is \\((7\\frac{1}{2}, 2\\frac{1}{2})\\).",
+    "mathChecked": true
+  },
+  "activities": {
+    "17.1": {
+      "stamp": "To compare two speeds, compare miles in the same time. Lin walks 26 miles in 10 hours and Jada 25, so Lin arrives first: 4:15, Jada 4:18.",
+      "pairs": [
+        { "error": "Calling Jada faster because 25 miles is more than 13, without the times.", "bpq": "How long does Jada take for 25 miles? Lin for 13?" },
+        { "error": "Reading 1.3 hours as 1 hour 30 minutes, so Jada arrives at 4:30.", "bpq": "How many minutes is 0.3 of an hour?" }
+      ],
+      "reads": {
+        "r1": "Lin and Jada walk from school to the library at steady speeds. We find when each one arrives.",
+        "r2": "Lin walks 13 miles in 5 hours, Jada 25 miles in 10 hours. Both leave at 3:00 and walk \\(3\\frac{1}{4}\\) miles.",
+        "r3": "Make a table of equivalent ratios or find miles per hour, then find the time for \\(3\\frac{1}{4}\\) miles and add it to 3:00."
+      },
+      "monitor": {
+        "directionsCfs": "Say when each one arrives and how you know: “In ___ hours, ___ walks ___ miles.”",
+        "grouping": "Books closed for Notice and Wonder: 1 minute to think, then share. Then books open, any method, then a whole-class discussion (IM).",
+        "strategies": "Who uses a table of equivalent ratios, and who finds miles per hour or hours per mile (IM). Who turns 1.3 hours into minutes correctly. Choose students with different representations to share."
+      },
+      "synthesis": {
+        "prompts": [
+          "How can you use the table to find the distance in 1 hour?",
+          "How can you use the table to find the time for 1 mile?",
+          "Who walks faster? How can you tell without finding the times?",
+          "Did anyone solve the problem in a different way?"
+        ],
+        "stamps": [
+          "A table of equivalent ratios gives the distance in 1 hour and the time for 1 mile.",
+          "Compare in the same time: Lin walks 26 miles in 10 hours, Jada 25, so Lin is faster."
+        ]
+      },
+      "responses": [
+        "Ask: “How long does Jada take for 25 miles? Lin for 13?” If they stall: “How far could Lin walk in 10 hours?” Let the student compare the two in the same time.",
+        "Ask: “How many minutes is 0.3 of an hour?” If they stall: “How many minutes is half an hour? Is 0.3 more or less than half?” Let the student find the minutes and the time."
+      ]
+    },
+    "17.2": {
+      "stamp": "One constant speed shows up as the 1-hour row in the table, the number in the equation, and how steeply the points climb. Elena: 2.75 miles per hour, \\(d = 2.75t\\).",
+      "strongSentence": "In the equation \\(d = 2.75t\\), the number 2.75 means 2.75 miles per hour, so Elena walks 2.75 miles every hour. Time is the independent variable and distance is the dependent variable, because the distance depends on the time.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Filling the blank time with 3, from the counting pattern 1, 2, 3, 5, so Elena’s rate comes out wrong.", "bpq": "How long did Diego take for 6 miles? For 12?" },
+        { "error": "Giving Diego’s time for one mile as 3 hours: miles per hour read as hours per mile.", "bpq": "3 miles in 1 hour, or 1 mile in 3?" },
+        { "error": "Writing Andre’s equation as \\(d = 17.5t\\), from the 5-hour row instead of the 1-hour row.", "bpq": "Put 5 hours into your equation. Do you get 17.5 miles?" },
+        { "error": "Counting gridlines as whole hours, so Diego’s 2-hour point lands at the line labeled 1.", "bpq": "Where is 2 hours on the time axis?" },
+        { "error": "Calling \\(d\\) the independent variable because it comes first in the equation.", "bpq": "Which do you choose first? Which one follows from it?" }
+      ],
+      "monitor": {
+        "directionsCfs": "Say what each equation’s number means, and which variable is independent: “In the equation ___, the number ___ means ___ per ___.”",
+        "grouping": "On their own, with colored pencils: 5–8 minutes of quiet work time, then a whole-class discussion (IM). After the table, check in on strategies and questions before students go on (IM).",
+        "strategies": "Who finds the blank time from Diego’s rate, and who counts 1, 2, 3. Who writes the 1-hour row and uses it in the equations. Who plots on the half-hour gridlines correctly."
+      },
+      "synthesis": {
+        "prompts": [
+          "How can you determine from the table who walked the fastest and slowest?",
+          "How can you determine from the graph who walked the fastest and slowest?",
+          "How can you determine from the equations who walked the fastest and slowest?",
+          "If distance was the independent variable, how would the equations and graphs be different?"
+        ],
+        "stamps": [
+          "The fastest walker has the biggest 1-hour row, the biggest number in the equation, and the steepest points: Andre, 3.5 miles per hour.",
+          "In \\(d = 3t\\), time is the independent variable. With distance as the independent variable, Diego’s equation is \\(t = \\frac{1}{3}d\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “How long did Diego take for 6 miles? For 12?” If they stall: “How many miles does Diego walk in 1 hour?” Let the student find the time from Diego’s rate.",
+        "Ask: “3 miles in 1 hour, or 1 mile in 3?” Then: “So how much of an hour for 1 mile?” Let the student turn the rate around.",
+        "Ask: “Put 5 hours into your equation. Do you get 17.5 miles?” If they stall: “How far does Andre walk in 1 hour?” Let the student fix the equation.",
+        "Ask: “Where is 2 hours on the time axis?” Let the student read the axis labels and move the point.",
+        "Ask: “Which do you choose first? Which one follows from it?” Let the student say what depends on what in \\(d = 3t\\)."
+      ]
+    }
+  }
+}

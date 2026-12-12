@@ -1,0 +1,432 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Drafted 2026-12-12.",
+  "Crux is 12.2, The Genie’s Offer. It is the lesson’s only activity with new mathematics (purpose: new representation, the shorthand notation); 12.3 is practice (mastery) and 12.1 a warm-up. IM’s English-learner support for 12.2, MLR1 Stronger and Clearer Each Time, sits in its synthesis, so cruxLanguage uses it at that phase.",
+  "Testable object: the million-dollar explanation, what each student writes for question 4. IM’s MLR1 support names exactly this draft (“whether or not the value of the magical coins will exceed a million dollars within the 28 days”). The partner rounds test it; the cool-down (use \\(3^5 = 243\\) to evaluate \\(3^6\\)) asks for the same one-more-factor step.",
+  "Upstream failures: m1 (counting the dots instead of multiplying by 3, IM’s 12.1 misconception) and m2 (\\(2^5\\) as \\(2 \\boldcdot 5\\), IM’s 12.2 misconception). If a student reads \\(2^5\\) as 10, their table for questions 3 and 4 is wrong and the explanation has nothing to stand on.",
+  "Premo’s moments, with no IM basis beyond the task: m3 (counting the first coin as day 1, so 17 days), m7 (28 × 2 = 56), the language moment m6. m8 rests on IM’s launch point that exponent notation is more convenient than writing out the factors. A reviewer should check them.",
+  "IM lists only MLR1 for 12.2, so the rehearsed routine breakdown (m5) is of MLR1, from the catalog’s breakdown (“looks good”).",
+  "Three Reads (in the plan) overlaps IM’s own 12.2 launch, a notice-and-wonder on the genie’s offer with books closed. The plan says to poll the class after read 3, as IM does.",
+  "IM’s 12.2 launch text has “off the bottle,a genie” (no space after the comma). The extracted IM layer also carries a stray line “Digital” at the end of 12.2’s narrative (a page label). Neither is repeated here.",
+  "Math checked: \\(2^3 = 8\\); \\(2^5 = 32\\), \\(2^6 = 64\\); 2 × 5 = 10, 2 × 6 = 12; \\(2^{15} = 32,768\\) < 50,000 < \\(2^{16} = 65,536\\); \\(2^{17} = 131,072\\), \\(2^{18} = 262,144\\), \\(2^{19} = 524,288\\), \\(2^{20} = 1,048,576\\) = 65,536 × 16; day 20 < 28; \\(2^{28} = 268,435,456\\); 28 × 2 = 56; starting at 1 coin on day 1, day 17 has \\(2^{16}\\). Dots: 1, 3, 9, 27, 81 (\\(3^4 = 81\\)). 12.3: \\(2^3 \\boldcdot 2 = 16\\), \\(4^2 = 16\\), \\(\\frac{2^5}{2} = 16\\), \\(8^2 = 64\\), \\(4^3 = 64\\), \\(9^2 = 81\\), \\(3^4 = 81\\), \\(3 \\boldcdot 3^3 = 81\\), \\(3^3 \\div \\frac{1}{3} = 81\\), \\(\\frac{81^2}{81} = 81\\). Cool-down: 243 × 3 = 729."
+ ],
+ "crux": "12.2",
+ "cruxWhy": "12.2 is where exponents first do work: the coins double each day, so day 5 has \\(2^5\\) coins. It is the lesson’s only activity with new mathematics; 12.3 practices it. IM’s language support, Stronger and Clearer Each Time (MLR 1), sits in its closing discussion.",
+ "object": {
+  "name": "the million-dollar explanation",
+  "what": "What each student writes for question 4: will the coins pass a million dollars within 28 days, and how do they know? The partner rounds test it; the cool-down asks for the same one-more-factor step."
+ },
+ "goal": "Students describe repeated multiplication with an exponent, such as \\(2^5\\) for five factors of 2, and evaluate it.",
+ "rigorCheck": "Does every student still write a million-dollar explanation for question 4 and make it clearer with partners?",
+ "watchFor": {
+  "12.1": "A student counts the outer dots one by one.",
+  "12.2": "A student writes \\(2^5 = 10\\).",
+  "12.3": "A student skips \\(9^2\\) for 81: “That’s 18.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "12.1",
+   "kind": "im-misconception",
+   "see": "A student counts the blue dots one by one and loses track partway around.",
+   "means": "They see the layers but not the pattern. Each dot branches to 3, so each layer is 3 times the one before.",
+   "say": "Can you use the layer before to find this one?",
+   "dont": "Count the dots for them, or give them the total.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may try to count the dots in the two outer levels. To encourage students to use the patterns in the image, ask them if there is an easier way they could use their count from the level before to determine the next one.",
+   "rehearse": true,
+   "criteria": [
+    "Pointed them to the layer before",
+    "Asked how many dots each dot branches to",
+    "Didn’t count or give the total for them"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "12.1",
+   "kind": "routine-breakdown",
+   "routine": "Notice and Wonder",
+   "see": "The class shares only shapes and colors: “It looks like a hexagon.”",
+   "means": "Those are real noticings, and IM says to record them. The focus is that each dot branches to three more.",
+   "say": "Look at one dot. How many dots does it branch to?",
+   "dont": "Spend the warm-up on the shapes.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "the focus of the whole-group discussion should be the fact that each dot branches out to three more dots of a different color."
+  },
+  {
+   "id": "m2",
+   "activityId": "12.2",
+   "kind": "im-misconception",
+   "see": "For question 2, a student writes \\(2^5 = 10\\) and \\(2^6 = 12\\).",
+   "means": "They multiplied 2 by the exponent. The exponent counts factors: \\(2^5\\) is five 2s multiplied, the coins on day 5.",
+   "say": "Make a table. How many coins on days 1 to 5?",
+   "dont": "Tell them it’s 32.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students might evaluate \\(2^5\\) as \\(2\\boldcdot 5\\). If this happens, have them make a table showing the number of coins accumulated each day.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for a day-by-day table of coins",
+    "Let them see 10 is too few by day 5",
+    "Didn’t give them 32"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "12.2",
+   "kind": "student-thinking",
+   "see": "For question 3, a student’s table starts “day 1: 1 coin,” and they answer 17 days.",
+   "means": "They counted the first coin as day 1. The coin becomes 2 coins on day 1, so day 16 has \\(2^{16}\\) coins, 65,536.",
+   "say": "Read it again. How many coins on the first day?",
+   "dont": "Fix their table for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent them back to the genie’s words for day 1",
+    "Let them match each day to its exponent",
+    "Didn’t fix the table for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "12.2",
+   "kind": "student-thinking",
+   "see": "On question 3, a student presses × 2 again and again on the calculator and loses count of the days.",
+   "means": "Repeated multiplication is right, but hard to track. That is IM’s point: \\(2^{16}\\) says the day in the exponent.",
+   "say": "Which day is that? How could you write it shorter?",
+   "dont": "Take the calculator and do it for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "make the point that exponent notation is much more convenient for calculation and communication than writing out all the repeated factors."
+  },
+  {
+   "id": "m7",
+   "activityId": "12.2",
+   "kind": "student-thinking",
+   "see": "A student answers question 4: “No. 28 days times 2 is only 56 coins.”",
+   "means": "They doubled the days, not the coins. Each day multiplies the coins by 2 again, so day 28 has \\(2^{28}\\) coins.",
+   "say": "What did day 5 have in your table? Is that 5 times 2?",
+   "dont": "Tell them to use the exponent key.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m4",
+   "activityId": "12.2",
+   "kind": "run-routine",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "Every student has a first draft for question 4: will the coins pass a million dollars? The first partner round is about to start.",
+   "means": "Stronger and Clearer gives each student 2–3 partners in a row, so their explanation gets clearer each round. IM uses it for the million-dollar question.",
+   "say": "Find a partner. Ask them to explain how they know.",
+   "runSheet": [
+    {
+     "step": "Each student has their first draft for question 4."
+    },
+    {
+     "step": "Students meet 2–3 partners in a row to share and get feedback."
+    },
+    {
+     "step": "Partners use IM’s prompts: “Can you explain how…” and “You should expand on…”"
+    },
+    {
+     "step": "Students revise their first draft from the feedback.",
+     "minutes": 2
+    }
+   ],
+   "dont": "Skip the rounds and have one student read an answer to the class.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Give students time to meet with 2–3 partners, to share and get feedback on the first draft of their response.",
+   "rehearse": true,
+   "criteria": [
+    "Started from each student’s own first draft",
+    "Gave partners IM’s feedback prompts",
+    "Gave time to revise the writing at the end"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "12.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "Two partners both wrote “yes.” One says, “Looks good,” and they stop.",
+   "means": "Matching answers isn’t feedback. The round works when partners press for which day passes a million, and how they know.",
+   "say": "Same answer. Now ask which day it passes a million.",
+   "dont": "Let the round end on matching answers.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "students should be pressed for details, and encouraged to press each other for details.",
+   "rehearse": true,
+   "criteria": [
+    "Asked partners to press for details",
+    "Pointed them to the day the coins pass a million",
+    "Didn’t end the round on matching answers"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "12.2",
+   "kind": "language",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "A student’s first draft reads: “Yes. It keeps doubling so it gets big.”",
+   "means": "The idea is right: doubling grows fast. The words for how fast aren’t there yet: which day, how many factors of 2, and the value.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me. Which day passes a million?",
+     "move": "They point down their table to the day that passes a million. Then they say or write its exponent and value with their support. They can work it out first in any language they share with a partner.",
+     "nonverbal": "Point to day 16 in their table; they tap one row per doubling and write the exponent beside each."
+    },
+    "developing": {
+     "say": "How many factors of 2 on that day? What’s it worth?",
+     "move": "With their support, they tell a partner the day, the exponent and the value. Then they add it to their draft. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write × 2 between rows of their table, then circle the first day over a million."
+    },
+    "expanding": {
+     "say": "How do you know it passes a million? Say why.",
+     "move": "They explain in their own words why the coins pass a million before day 28. Then they make it clearer once after a partner’s question. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point to day 16, then show four more doublings on their fingers."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level which day and how they know",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "12.3",
+   "kind": "im-misconception",
+   "see": "A student says \\(2^3 \\boldcdot 2\\) is the one not equal to 16: “It’s \\(4^3\\), so 64.”",
+   "means": "They put the 2s together before the exponent. \\(2^3 \\boldcdot 2\\) is three 2s times one more 2: four factors of 2.",
+   "say": "Write \\(2^3 \\boldcdot 2\\) without the exponent. How many 2s?",
+   "dont": "Recite the order of operations rule.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "For example, they might interpret \\(2^3\\boldcdot 2\\) as \\(4^3\\) instead of 2 multiplied by itself 4 times."
+  },
+  {
+   "id": "m9",
+   "activityId": "12.3",
+   "kind": "im-misconception",
+   "see": "Making 81, a student crosses out \\(9^2\\): “That’s 18.”",
+   "means": "They multiplied 9 by the exponent. \\(9^2\\) is two factors of 9, \\(9 \\boldcdot 9\\).",
+   "say": "Write \\(9^2\\) without the exponent. What do you get?",
+   "dont": "Tell them it’s 81.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students might also multiply the base and exponent, \\(9^2=18\\) instead of \\(9^2 =81\\)."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "12.1",
+   "type": "build",
+   "says": "“Each dot branches to three more dots.”",
+   "why": "They see the structure, not just the shape.",
+   "shows": "The multiply-by-3 pattern IM wants the class to focus on.",
+   "from": "im",
+   "evidence": "Each dot branches outward to three more dots of a different color."
+  },
+  {
+   "activityId": "12.1",
+   "type": "almost",
+   "says": "Counting the blue dots one by one.",
+   "why": "Counting works for the inner layers, so they keep going.",
+   "shows": "They know what a layer is. Using the layer before is the next step.",
+   "from": "im",
+   "evidence": "Some students may try to count the dots in the two outer levels."
+  },
+  {
+   "activityId": "12.2",
+   "type": "error",
+   "says": "\\(2^5 = 10\\)",
+   "why": "They multiplied 2 by the exponent.",
+   "shows": "They know the 2 and the 5 both matter. What the 5 counts is the new step.",
+   "from": "im",
+   "evidence": "Students might evaluate \\(2^5\\) as \\(2\\boldcdot 5\\)."
+  },
+  {
+   "activityId": "12.2",
+   "type": "build",
+   "says": "“\\(2^5\\) is the coins on day 5: 32.”",
+   "why": "They link the exponent to the day.",
+   "shows": "The meaning of the exponent: how many factors of 2.",
+   "from": "im",
+   "evidence": "The number of coins on the 5th day, the number of coins on the 6th day."
+  },
+  {
+   "activityId": "12.2",
+   "type": "almost",
+   "says": "17 days for question 3.",
+   "why": "Their table starts with 1 coin on day 1.",
+   "shows": "They can double day by day and test against 50,000.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.2",
+   "type": "almost",
+   "says": "A long string of × 2 on the calculator, count lost.",
+   "why": "Repeated multiplication is right, but hard to track.",
+   "shows": "They know each day is one more × 2.",
+   "from": "im",
+   "evidence": "exponent notation is much more convenient for calculation and communication than writing out all the repeated factors."
+  },
+  {
+   "activityId": "12.2",
+   "type": "error",
+   "says": "“28 days times 2 is 56 coins.”",
+   "why": "They doubled the days, not the coins.",
+   "shows": "They know doubling means times 2.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.2",
+   "type": "build",
+   "says": "“Day 16 is 65,536. Four more doublings pass a million.”",
+   "why": "They build from a value they know.",
+   "shows": "IM’s reasoning for question 4.",
+   "from": "im",
+   "evidence": "On the 16th day, there are 65,536 coins."
+  },
+  {
+   "activityId": "12.2",
+   "type": "stretch",
+   "says": "“\\(2^8\\) is 2 times \\(2^7\\): one more factor of 2.”",
+   "why": "They compare without evaluating both.",
+   "shows": "The step the cool-down asks for: one more factor.",
+   "from": "im",
+   "evidence": "How many times greater is \\(2^8\\) than \\(2^7\\)? Could you answer this without evaluating both expressions?"
+  },
+  {
+   "activityId": "12.2",
+   "type": "language",
+   "says": "“It keeps doubling so it gets big.”",
+   "why": "The idea is ahead of the words.",
+   "shows": "They see that doubling grows fast.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.3",
+   "type": "error",
+   "says": "\\(2^3 \\boldcdot 2\\) read as \\(4^3\\).",
+   "why": "They put the 2s together before the exponent.",
+   "shows": "They know \\(2^3\\) and 2 are both factors.",
+   "from": "im",
+   "evidence": "they might interpret \\(2^3\\boldcdot 2\\) as \\(4^3\\) instead of 2 multiplied by itself 4 times."
+  },
+  {
+   "activityId": "12.3",
+   "type": "error",
+   "says": "\\(9^2 = 18\\)",
+   "why": "They multiplied 9 by the exponent.",
+   "shows": "They know \\(9^2\\) uses 9 and 2.",
+   "from": "im",
+   "evidence": "Students might also multiply the base and exponent, \\(9^2=18\\) instead of \\(9^2 =81\\)."
+  },
+  {
+   "activityId": "12.3",
+   "type": "build",
+   "says": "\\(9^2\\), \\(3^4\\) and \\(3 \\boldcdot 3^3\\) for 81.",
+   "why": "They find different factors that make 81.",
+   "shows": "One number can be written many ways with exponents.",
+   "from": "im",
+   "evidence": "Sample responses: \\(9^2\\), \\(\\frac{9^3}{9}\\), \\(3^4\\)"
+  },
+  {
+   "activityId": "12.3",
+   "type": "stretch",
+   "says": "\\(3^3 \\div \\frac{1}{3}\\) or \\(\\frac{81^2}{81}\\) for 81.",
+   "why": "They mix an exponent with another operation.",
+   "shows": "What IM’s discussion looks for: beyond the obvious choices.",
+   "from": "im",
+   "evidence": "Look for expressions that go beyond the more obvious choices and that involve other operations."
+  }
+ ],
+ "predict": {
+  "context": "A genie offers $50,000 or a $1 coin that doubles each day for 28 days. Students write day 3’s coins with an exponent, evaluate \\(2^5\\) and \\(2^6\\), then decide when the coins pass $50,000 and a million.",
+  "question": "What will most students write for whether the coins pass a million dollars?",
+  "countQuestion": "How many students will name the day the coins pass a million, not just say “yes”?",
+  "countUnit": "students will name the day the coins pass a million.",
+  "tell": "If few do, the link between the day and the exponent didn’t land at question 2. That’s the second moment you’ll rehearse.",
+  "activityIds": [
+   "12.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR1: Stronger and Clearer Each Time",
+  "phase": "synthesis",
+  "produceToday": [
+   "exponent",
+   "factor",
+   "to the power",
+   "repeated multiplication"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In each partner round, they point to the day in their table that passes a million. Then they say or write its exponent with their support. They can work it out first in any language they share with a partner.",
+    "frame": "___ to the power of ___ means ___ factors of ___ multiplied together.",
+    "does": "They can double a number and fill a day-by-day table.",
+    "reaching": "Saying what the exponent counts, and which day passes a million.",
+    "stretch": "After ___ more factors of ___, the value is ___, which is more than ___."
+   },
+   "developing": {
+    "entry": "In each round, they read their draft with their support and add one detail they heard, like a day or a value. They can work it out first in any language they share with a partner.",
+    "frame": "The exponent ___ tells me there are ___ factors of ___, so the value is ___.",
+    "does": "They can tell a partner, in short phrases, how many coins one day has.",
+    "reaching": "Linking each new day to one more factor of 2, and naming the value.",
+    "stretch": "Since each step is one more factor of ___, I go from ___ to ___ by multiplying by ___."
+   },
+   "expanding": {
+    "entry": "In each round, they explain why the coins pass a million before day 28. Then they make it clearer once after a partner’s question. They can work it out first in any language they share with a partner.",
+    "frame": "Because the exponent counts the factors of ___ in the repeated multiplication, ___ is ___, which means ___.",
+    "does": "They can explain their table in their own words.",
+    "reaching": "Describing the growth with exponents: each day is one more factor of 2.",
+    "stretch": "In general, ___ to the power of ___ equals ___ times ___ to the power of one less."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "12.3",
+   "note": "Practice, with no new idea. If short, do question 1 as a quick class check and ask for one expression for 81."
+  },
+  {
+   "activityId": "12.1",
+   "note": "Keep it to 5 minutes. Record the noticings, then focus on each dot branching to three. Don’t count the dots."
+  },
+  {
+   "activityId": "12.2",
+   "note": "IM gives 20 minutes. Never cut the pause after question 2, the written explanations, or the partner rounds. If short, skip the applet and do two rounds, not three."
+  }
+ ],
+ "neverCut": [
+  "The pause after question 2: what \\(2^5\\) means",
+  "Every student writing a million-dollar explanation",
+  "At least two partner rounds on that explanation",
+  "Time to revise the writing after the rounds"
+ ],
+ "inClass": {
+  "launch": "“Which would you choose? Let’s find out.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m2",
+   "m4",
+   "m6"
+  ]
+ },
+ "beforeClass": [
+  "Display the genie’s offer for all to see, with the questions covered. If you can project it, have the applet at ggbm.at/hvJbDbjg ready.",
+  "Have scientific calculators out, or desmos.com/scientific ready to display.",
+  "For Stronger and Clearer: post IM’s feedback prompts, “Can you explain how…” and “You should expand on…”",
+  "Know the answers: \\(2^3\\); 32 and 64; 16 days; yes, on day 20 the coins pass a million."
+ ]
+}

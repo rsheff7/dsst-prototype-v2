@@ -1,0 +1,402 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "One activity after the warm-up, so 17.2 (The Walk-a-thon) is the crux by default. It carries all three IM goals: table, graph and equation for one constant speed; which variable is independent; what an equation means. IM’s only English-learner support, Compare and Connect (MLR 7), is in 17.2’s closing discussion.",
+  "Task purpose for 17.2 is “new-representation” (Premo’s reading): the context is familiar, and IM says students “consider the graphs and equations that describe the distance–time relationship.”",
+  "Testable object: the 1-hour row, each walker’s miles in 1 hour (3, 2.75, 3.5). IM doesn’t name it. Questions 5 and 6 test it: each equation’s number is the 1-hour row, and 8 hours is 8 times it. Question 3 and IM’s last synthesis question turn it around: hours per mile.",
+  "IM gives no anticipated misconceptions for this lesson. Every student-thinking moment is Premo’s: Jada faster because 25 is more than 13; 1.3 hours read as 1 hour 30 minutes; the blank time cell filled with 3; Diego taking “3 hours” per mile; Andre’s equation as d = 17.5t; gridlines counted as whole hours; “d comes first, so it is independent.”",
+  "The blank time cell (beside Diego’s 12 and Elena’s 11) is easy to miss: the time column reads 1, 2, blank, 5. It must be 4, from Diego’s 6 miles in 2 hours. m3 rests on this; a reviewer should judge whether “3” is as common as Premo expects.",
+  "The graph’s horizontal axis is numbered every 0.5 hour (the web page’s description and the printed grid). m6 rests on that.",
+  "IM’s cool-down uses \\(\\frac{1}{3}d = t\\) for Noah, who walks at Diego’s speed. Nothing in the crux names this, so the cool-down still checks the turn from miles per hour to hours per mile.",
+  "Math checked: 17.1 13 ÷ 5 = 2.6 and 25 ÷ 10 = 2.5 miles per hour; \\(3\\frac{1}{4}\\) ÷ 2.6 = 1.25 hours = 1 hour 15 minutes, 4:15; \\(3\\frac{1}{4}\\) ÷ 2.5 = 1.3 hours = 1 hour 18 minutes, 4:18; 26 miles in 10 hours. 17.2 12 ÷ 3 = 4 hours; 11 ÷ 4 = 2.75; 17.5 ÷ 5 = 3.5; table 3, 6, 12, 15 / 2.75, 5.5, 11, 13.75 / 3.5, 7, 14, 17.5; per mile \\(\\frac{1}{3}\\), \\(\\frac{4}{11}\\), \\(\\frac{2}{7}\\) hour; 8 hours 24, 22, 28 miles; 17.5 × 5 = 87.5. Cool-down \\(\\frac{1}{3}\\) × 12 = 4; \\(\\frac{1}{3}\\) × 7.5 = 2.5.",
+  "IM’s 17.2 narrative in the IM layer ends with a stray line, “Digital”, from the web page’s digital/print toggle. It is not quoted here.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "17.2",
+ "cruxWhy": "17.2 is the lesson’s one main activity. It carries all three IM goals: table, graph and equation, the independent variable, and what an equation means. IM’s language support, Compare and Connect (MLR 7), sits in 17.2’s closing discussion.",
+ "object": {
+  "name": "the 1-hour row",
+  "what": "The first row of the walk-a-thon table: how many miles Diego, Elena and Andre each walk in 1 hour. The equations test it: the number in front of \\(t\\) is the 1-hour row, and 8 hours is 8 times it."
+ },
+ "goal": "Students show one constant speed as a table, a graph and an equation, and say what the equation’s number means. They name which variable is independent and which is dependent.",
+ "rigorCheck": "Does every student still find the 1-hour row for all three walkers, write an equation from it, and hear which variable is independent?",
+ "watchFor": {
+  "17.1": "“Jada is faster. She walks 25 miles.” Totals compared, not miles in the same time.",
+  "17.2": "A 3 in the blank time cell beside Diego’s 12 miles."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "17.1",
+   "kind": "student-thinking",
+   "see": "A student writes “Jada is faster. She walks 25 miles and Lin only walks 13.”",
+   "means": "They compared distances without the times. Jada’s 25 miles take 10 hours. In 10 hours Lin walks 26, so Lin is a little faster.",
+   "say": "How long does Jada take for 25 miles? Lin for 13?",
+   "dont": "Tell them Lin is faster.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked about the time for each distance",
+    "Sent them back to the numbers in the task",
+    "Didn’t say who is faster"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "17.1",
+   "kind": "student-thinking",
+   "see": "A student writes “Jada takes 1.3 hours, so she gets there at 4:30.”",
+   "means": "1.3 hours is right. But 0.3 of an hour is not 30 minutes: it is 0.3 of 60, 18 minutes. Jada arrives at 4:18.",
+   "say": "How many minutes is 0.3 of an hour?",
+   "dont": "Correct the time for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m3",
+   "activityId": "17.2",
+   "kind": "student-thinking",
+   "see": "In the blank time cell beside Diego’s 12 miles, a student writes 3. The column now reads 1, 2, 3, 5.",
+   "means": "They followed the counting pattern in the column, not Diego’s rate. Diego walks 6 miles in 2 hours, so 12 miles take 4 hours. With 3, Elena’s rate comes out wrong too.",
+   "say": "How long did Diego take for 6 miles? For 12?",
+   "dont": "Write the 4 in for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent them to Diego’s column to find the time",
+    "Asked about a row they already know",
+    "Didn’t fill in the time for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "17.2",
+   "kind": "student-thinking",
+   "see": "For how long each person takes to walk one mile, a student writes “Diego: 3 hours.”",
+   "means": "3 is Diego’s miles in 1 hour. The question turns it around: hours for 1 mile. Diego’s 3 miles take 1 hour, so 1 mile takes \\(\\frac{1}{3}\\) hour.",
+   "say": "3 miles in 1 hour, or 1 mile in 3?",
+   "dont": "Tell them to divide 1 by 3.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m5",
+   "activityId": "17.2",
+   "kind": "student-thinking",
+   "see": "For Andre’s equation, a student writes “\\(d = 17.5t\\).”",
+   "means": "They took the number IM gave, 17.5 miles in 5 hours, not the 1-hour row. With \\(t = 5\\) the equation says 87.5 miles, not 17.5.",
+   "say": "Put 5 hours into your equation. Do you get 17.5 miles?",
+   "dont": "Tell them to use 3.5.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Had them test the equation with a row from the table",
+    "Pointed them to the 1-hour row",
+    "Didn’t give them the number to use"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "17.2",
+   "kind": "student-thinking",
+   "see": "A student plots Diego’s 2 hours and 6 miles on the gridline labeled 1.",
+   "means": "They counted gridlines as whole hours. The time axis is numbered every half hour, so 2 hours is the fourth gridline.",
+   "say": "Where is 2 hours on the time axis?",
+   "dont": "Move the point for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m9",
+   "activityId": "17.2",
+   "kind": "student-thinking",
+   "see": "For the last question, a student writes “\\(d\\) is the independent variable because it comes first.”",
+   "means": "They are going by where the letter sits. In \\(d = 3t\\), you choose the time and the distance follows from it. Distance depends on time.",
+   "say": "Which do you choose first? Which one follows from it?",
+   "dont": "Tell them time is independent.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m8",
+   "activityId": "17.2",
+   "kind": "language",
+   "routine": "MLR7: Compare and Connect",
+   "see": "A student points at Andre’s column: “Andre is more. His number is big.”",
+   "means": "They see Andre walks fastest. The words for what the number in the equation means, and which variable depends on which, aren’t there yet.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to Andre’s number. Miles in how many hours?",
+     "move": "They point to 3.5 in the equation and to the 1-hour row, then say or write it with the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "Circle the number in Andre’s equation and the same number in the table’s 1-hour row, and draw a line between them."
+    },
+    "developing": {
+     "say": "What does 3.5 mean in Andre’s equation?",
+     "move": "With “In the equation ___, the number ___ means ___ per ___,” they tell a partner about Andre, then say which variable is independent. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "What does Andre’s equation say, and which variable depends on which?",
+     "move": "They explain Andre’s equation in their own words, hear a partner’s version, and make theirs clearer once. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: what the number means",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "17.2",
+   "kind": "run-routine",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Students have finished the table, the graph and the equations for Diego, Elena and Andre.",
+   "means": "Compare and Connect puts the table, graph and equations side by side so students connect them. IM says to listen for how the distance grows by the same amount each hour.",
+   "say": "Who walked fastest? How does the table show it? The graph?",
+   "runSheet": [
+    {
+     "step": "Students set out a display of their table, graph and equations, or one student’s work is shown."
+    },
+    {
+     "step": "Ask how you can tell from the table who walked fastest and slowest. Then from the graph. Then from the equations."
+    },
+    {
+     "step": "Ask what is especially clear in each one. Partners talk."
+    },
+    {
+     "step": "Ask: “If distance was the independent variable, how would the equations and graphs be different?”"
+    },
+    {
+     "step": "Throughout, repeat students’ words for how the distance grows by the same amount each hour."
+    }
+   ],
+   "dont": "Show one table, one graph and one equation, then move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Invite students to prepare a visual display of their table, graph, and equations that relate distance and time for each participant.",
+   "rehearse": true,
+   "criteria": [
+    "Asked who was fastest in the table, the graph and the equations",
+    "Asked what is clear in each one",
+    "Asked how things change if distance is independent"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "17.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Students read out their answers, table first, then the equations, and no one says how the table and the equations are connected.",
+   "means": "Showing isn’t connecting. Compare and Connect works when students say where the same rate shows up in the table, the graph and the equation.",
+   "say": "Where is Elena’s 2.75 in the table? On the graph?",
+   "dont": "Read the answers off and call the next question.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "as they identify, compare, and contrast different mathematical approaches, representations, and language.",
+   "rehearse": true,
+   "criteria": [
+    "Asked students to find one rate in two places",
+    "Pointed them to the table and the graph together",
+    "Didn’t move on without a connection"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "17.1",
+   "type": "error",
+   "says": "“Jada is faster. She walks 25 miles and Lin only walks 13.”",
+   "why": "They compared the distances and left out the times.",
+   "shows": "They know faster means more miles. Comparing miles in the same time is the next step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.1",
+   "type": "almost",
+   "says": "“Jada takes 1.3 hours, so she gets there at 4:30.”",
+   "why": "They read the 3 tenths of an hour as 30 minutes.",
+   "shows": "The right time in hours. 0.3 of 60 minutes is 18 minutes, so 4:18.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.1",
+   "type": "build",
+   "says": "A table for Lin: 13 miles in 5 hours, 1 mile in \\(\\frac{5}{13}\\) hour, \\(\\frac{13}{4}\\) miles in \\(\\frac{5}{4}\\) hours.",
+   "why": "They wrote \\(3\\frac{1}{4}\\) as \\(\\frac{13}{4}\\) and scaled the ratio.",
+   "shows": "A table of equivalent ratios, the tool the next activity builds on.",
+   "from": "im",
+   "evidence": "Here is a table of equivalent ratios for Lin."
+  },
+  {
+   "activityId": "17.1",
+   "type": "stretch",
+   "says": "“Lin walks 26 miles in 10 hours, so she’s a bit faster than Jada.”",
+   "why": "They doubled Lin’s ratio to compare in the same 10 hours.",
+   "shows": "Comparing rates without finding either one, as IM’s synthesis does.",
+   "from": "im",
+   "evidence": "One way to reason is to notice that Lin can walk 26 miles in 10 hours, so she walks slightly faster than Jada"
+  },
+  {
+   "activityId": "17.2",
+   "type": "error",
+   "says": "The blank time cell filled with 3: “1, 2, 3, 5.”",
+   "why": "They followed the counting in the time column, not Diego’s rate.",
+   "shows": "They see the table has a pattern. Using the rate to check it is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.2",
+   "type": "error",
+   "says": "“Andre: \\(d = 17.5t\\).”",
+   "why": "They used the number in the table, 17.5 miles in 5 hours, not the 1-hour row.",
+   "shows": "They know the equation multiplies time by a number. Which number is the next step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.2",
+   "type": "almost",
+   "says": "“Diego takes 3 hours to walk one mile.”",
+   "why": "They used miles per hour where the question asks hours per mile.",
+   "shows": "They found Diego’s rate. Turning it around to \\(\\frac{1}{3}\\) hour is the last step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.2",
+   "type": "build",
+   "says": "“Elena walks 11 miles in 4 hours, so 11 ÷ 4 = 2.75 miles in 1 hour.”",
+   "why": "They found the time from Diego’s column, then divided to get Elena’s 1-hour row.",
+   "shows": "The 1-hour row as a unit rate, the number in Elena’s equation.",
+   "from": "im",
+   "evidence": "Elena: 2.75 miles per hour"
+  },
+  {
+   "activityId": "17.2",
+   "type": "build",
+   "says": "“\\(d = 3t\\), because Diego walks 3 miles every hour, so you multiply the hours by 3.”",
+   "why": "They read the equation as the table’s rule.",
+   "shows": "Interpreting an equation in the situation, IM’s sample answer.",
+   "from": "im",
+   "evidence": "Diego walked 3 miles in 1 hour. So you can multiply the number of hours by 3 to find the distance."
+  },
+  {
+   "activityId": "17.2",
+   "type": "stretch",
+   "says": "“Andre’s points go up the fastest, so he walked fastest.”",
+   "why": "They read speed from how steeply the points climb.",
+   "shows": "Connecting the graph to the rate, one of IM’s closing questions.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.2",
+   "type": "stretch",
+   "says": "“If distance is the independent variable, Diego’s equation is \\(t = \\frac{1}{3}d\\).”",
+   "why": "They used hours per mile from question 3 to write time from distance.",
+   "shows": "Switching the variables, IM’s last closing question.",
+   "from": "im",
+   "evidence": "If the equations look instead like \\(t = \\frac{1}{3}d\\), the distance is the independent variable and time is the dependent variable."
+  },
+  {
+   "activityId": "17.2",
+   "type": "error",
+   "says": "“\\(d\\) is the independent variable because it comes first.”",
+   "why": "They went by where the letter sits in the equation.",
+   "shows": "They know the names independent and dependent. What depends on what is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "17.2",
+   "type": "language",
+   "says": "“Andre is more. His number is big.”",
+   "why": "The idea is ahead of the words.",
+   "shows": "They know Andre walks fastest and that his equation shows it.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Students complete a table of miles walked by Diego, Elena and Andre. The time column reads 1, 2, blank and 5 hours; Diego’s 6 and 12, Elena’s 11 and Andre’s 17.5 are given. Then they find speeds, graph, and write equations.",
+  "question": "What will most students write in Elena’s 1-hour cell?",
+  "countQuestion": "How many students will write 2.75 in Elena’s 1-hour cell?",
+  "countUnit": "students will write 2.75 in Elena’s 1-hour cell.",
+  "tell": "If few do, the blank time was read as 3, not 4, and Elena’s rate is wrong from there. That is the first crux moment you’ll rehearse.",
+  "activityIds": [
+   "17.1",
+   "17.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR7: Compare and Connect",
+  "phase": "synthesis",
+  "produceToday": [
+   "miles per hour",
+   "independent variable",
+   "dependent variable",
+   "depends on"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "When the class compares tables, graphs and equations, they point to one equation’s number and the same number in the table. They say or write what it means with the frame. They can work it out first in any language they share with a partner.",
+    "frame": "The number ___ means ___ miles per ___.",
+    "does": "They can point to a number in the table or equation and say it, like 3.5 and Andre.",
+    "reaching": "Saying what the number in one equation means, with its units.",
+    "stretch": "The number ___ means ___ miles per ___, so ___ depends on ___."
+   },
+   "developing": {
+    "entry": "They tell a classmate what one equation’s number means and where it shows in the table, then say which variable is independent. They can work it out first in any language they share with a partner.",
+    "frame": "In the equation ___, the number ___ means ___ per ___.",
+    "does": "They can tell a partner, in short phrases, how they filled one column.",
+    "reaching": "Saying what an equation’s number means, and naming the independent and dependent variables.",
+    "stretch": "In the equation ___, the number ___ means ___ per ___, so when ___ changes, ___ changes too."
+   },
+   "expanding": {
+    "entry": "They compare two walkers aloud: what each equation says, where each rate shows in the table and graph, and which variable depends on which. They can work it out first in any language they share with a partner.",
+    "frame": "The equation ___ shows that ___, which means ___ is the dependent variable.",
+    "does": "They can explain their table and equations in their own words.",
+    "reaching": "Connecting one rate across table, graph and equation, using “independent variable” and “dependent variable.”",
+    "stretch": "Whereas the table shows ___ per ___, the equation shows it as ___, and the graph shows it as ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "17.1",
+   "note": "Keep it short: one way for each walker, then move on. Make sure someone says Lin walks 26 miles in 10 hours."
+  },
+  {
+   "activityId": "17.2",
+   "note": "If short, do question 6 for one walker and skip the extension. Never cut the equations, the independent variable question, or the closing questions."
+  }
+ ],
+ "neverCut": [
+  "The 1-hour row for all three walkers",
+  "Writing Elena’s and Andre’s equations",
+  "Which variable is independent, and why",
+  "If distance were independent, what changes"
+ ],
+ "inClass": {
+  "launch": "“Find each person’s miles in 1 hour first. Then write the equations.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m3",
+   "m5",
+   "m7"
+  ],
+  "sequence": [
+   "A student who shows the rates in the table’s 1-hour row",
+   "A student whose graph shows Andre’s points climbing fastest",
+   "A student who wrote an equation with distance as the independent variable"
+  ]
+ },
+ "beforeClass": [
+  "Colored pencils for every student (IM).",
+  "For Compare and Connect: board space for a table, a graph and three equations side by side.",
+  "Know the answers: warm-up 4:15 and 4:18; 1-hour row 3, 2.75, 3.5; 8 hours 24, 22, 28 miles."
+ ]
+}

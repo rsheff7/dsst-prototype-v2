@@ -38,6 +38,20 @@ import m6_5_13 from '../../../content/g6u5/collab/6.5.13.json';
 import m6_5_15 from '../../../content/g6u5/collab/6.5.15.json';
 import m6_6_7 from '../../../content/g6u6/collab/6.6.7.json';
 import m6_6_1 from '../../../content/g6u6/collab/6.6.1.json';
+import m6_6_2 from '../../../content/g6u6/collab/6.6.2.json';
+import m6_6_3 from '../../../content/g6u6/collab/6.6.3.json';
+import m6_6_4 from '../../../content/g6u6/collab/6.6.4.json';
+import m6_6_5 from '../../../content/g6u6/collab/6.6.5.json';
+import m6_6_6 from '../../../content/g6u6/collab/6.6.6.json';
+import m6_6_8 from '../../../content/g6u6/collab/6.6.8.json';
+import m6_6_9 from '../../../content/g6u6/collab/6.6.9.json';
+import m6_6_10 from '../../../content/g6u6/collab/6.6.10.json';
+import m6_6_12 from '../../../content/g6u6/collab/6.6.12.json';
+import m6_6_17 from '../../../content/g6u6/collab/6.6.17.json';
+import m6_6_11 from '../../../content/g6u6/collab/6.6.11.json';
+import m6_6_14 from '../../../content/g6u6/collab/6.6.14.json';
+import m6_6_19 from '../../../content/g6u6/collab/6.6.19.json';
+import m6_6_15 from '../../../content/g6u6/collab/6.6.15.json';
 
 export interface CollabMatchActivity {
   /** Prep's 4B misconception (v13 pair index) → Premo moment id and pattern index (into premo.patterns). */
@@ -94,6 +108,20 @@ const MATCHES: Record<string, CollabMatch> = {
   '6.5.15': m6_5_15 as unknown as CollabMatch,
   '6.6.7': m6_6_7 as unknown as CollabMatch,
   '6.6.1': m6_6_1 as unknown as CollabMatch,
+  '6.6.2': m6_6_2 as unknown as CollabMatch,
+  '6.6.3': m6_6_3 as unknown as CollabMatch,
+  '6.6.4': m6_6_4 as unknown as CollabMatch,
+  '6.6.5': m6_6_5 as unknown as CollabMatch,
+  '6.6.6': m6_6_6 as unknown as CollabMatch,
+  '6.6.8': m6_6_8 as unknown as CollabMatch,
+  '6.6.9': m6_6_9 as unknown as CollabMatch,
+  '6.6.10': m6_6_10 as unknown as CollabMatch,
+  '6.6.12': m6_6_12 as unknown as CollabMatch,
+  '6.6.17': m6_6_17 as unknown as CollabMatch,
+  '6.6.11': m6_6_11 as unknown as CollabMatch,
+  '6.6.14': m6_6_14 as unknown as CollabMatch,
+  '6.6.19': m6_6_19 as unknown as CollabMatch,
+  '6.6.15': m6_6_15 as unknown as CollabMatch,
 };
 
 export const getCollabMatch = (code: string): CollabMatch | null => MATCHES[code] ?? null;

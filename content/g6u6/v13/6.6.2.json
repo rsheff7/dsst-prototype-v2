@@ -1,0 +1,251 @@
+{
+  "code": "6.6.2",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Comprehend the word “variable” to refer to a letter standing in for a number and recognize that a coefficient next to a variable indicates multiplication (in spoken and written language).",
+    "Generate values that make an equation true or false and justify (orally and in writing) whether they are “solutions” to the equation.",
+    "Use substitution to determine whether a given number makes an equation true."
+  ],
+  "clo": {
+    "content": "Students will find the value of a variable that makes an equation true, by reasoning about what the equation means or with a tape diagram, and read a number next to a variable as multiplication.",
+    "language": "Students will justify, out loud and in writing, why a value is a solution to an equation, using “solution,” “variable,” “value” and “true.”"
+  },
+  "frames": [
+    "___ is a solution to ___ because if ___ is ___, then ___, which is true.",
+    "The value ___ makes the equation true, so it is a solution."
+  ],
+  "lessonSynthesis": [
+    "The purpose of the discussion is to review appropriate use and understanding of new vocabulary and the concepts they represent. Consider asking some of the following questions:",
+    "“What does it mean for an equation to be true? False? What does the equal sign have to do with whether the equation is true or false?” (A true equation has expressions with equal value on each side of the equal sign.)",
+    "“Is an equation with a variable always true?” (It is only true for values of the variable that make the sides equal.)",
+    "“What do we call a number written next to a variable? What does it mean?” (It is called the coefficient. Multiply the number by the value of the variable.)",
+    "“Why might it be helpful to eliminate symbols that show multiplication?” (Answers vary. Sample response: It makes equations easier to read.)",
+    "“What do we call a number that can be used in place of the variable that makes the equation true?” (It is called a solution of the equation.)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "The word “solution” means a value that makes the equation true.",
+        "88 is a solution to \\(\\frac{1}{8}x = 11\\), because if \\(x\\) is 88, the equation is \\(\\frac{1}{8} \\boldcdot 88 = 11\\), which is true."
+      ],
+      "strongSentence": null,
+      "path": "im",
+      "gate": {
+        "imUsesFrame": true,
+        "imUsesDemands": true,
+        "words": null,
+        "frameOk": null,
+        "mathChecked": null
+      }
+    }
+  },
+  "activities": {
+    "2.1": {
+      "stamp": "An equation can be true or false. \\(a + b = c\\) is false when \\(a\\) is 3, \\(b\\) is 4 and \\(c\\) is 5, because \\(3 + 4\\) is 7. A letter standing in for a number is a variable.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Sample responses:",
+          "1. a. False",
+          "b. \\(a\\) is 1, \\(b\\) is 2, \\(c\\) is 3",
+          "c. \\(a\\) is 4, \\(b\\) is 5, \\(c\\) is 10",
+          "2. a. True",
+          "b. \\(x\\) is 3, \\(y\\) is 5, \\(z\\) is 15",
+          "c. \\(x\\) is 1, \\(y\\) is 2, \\(z\\) is 3"
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "___ is a solution to ___ because if ___ is ___, then ___, which is true.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Work out the left side and compare: \\(3 + 4\\) is 7, not 5, so the equation is false.",
+        "Pick any two numbers for \\(a\\) and \\(b\\). Make \\(c\\) their sum for true, and any other number for false.",
+        "The same for \\(x \\boldcdot y = z\\): \\(3 \\boldcdot 4\\) is 12, so true. Make \\(z\\) the product for true, anything else for false."
+      ],
+      "pairs": [
+        {
+          "error": "Changing a value so \\(3 + 4 = 5\\) is “right,” instead of calling the equation false.",
+          "bpq": "Keep \\(c\\) as 5. Do both sides have the same value?"
+        },
+        {
+          "error": "Thinking a false equation isn’t an equation at all, just a mistake.",
+          "bpq": "Can an equation be false? What would make it false?"
+        }
+      ],
+      "reads": {
+        "r1": "Two equations with letters. We decide whether each is true or false for some values, then find our own.",
+        "r2": "\\(a + b = c\\) with \\(a\\) as 3, \\(b\\) as 4 and \\(c\\) as 5; \\(x \\boldcdot y = z\\) with 3, 4 and 12. We find new values that make each true, and false.",
+        "r3": "Put the numbers in for the letters, work out one side, and compare it with the other."
+      },
+      "monitor": {
+        "directionsCfs": "Say true or false, and why: “It is ___ because one side is ___ and the other is ___.”",
+        "grouping": "Alone: 2 minutes on the first question, a pause while one student explains how they decided, then 2 minutes for the rest (IM).",
+        "strategies": "Who works out each side and compares. Who changes a value to make the equation “right” instead of calling it false. Who uses 0 or 1 to make \\(x \\boldcdot y = z\\) true. Listen for “true” and “false.”"
+      },
+      "synthesis": {
+        "prompts": [
+          "What does it mean when an equation contains a letter?",
+          "What makes an equation true? What makes an equation false?",
+          "How can we determine whether an equation is true or false?",
+          "We can write \\(2 + 3 = 7\\). Is it wrong, or is it false?"
+        ],
+        "stamps": [
+          "A letter standing in for a number is called a variable.",
+          "An equation is true when both sides have the same value, and false when they don’t: \\(3 + 4 = 5\\) is false."
+        ]
+      },
+      "responses": [
+        "Ask: “Keep \\(c\\) as 5. Do both sides have the same value?” If they stall: “Is \\(3 + 4\\) the same as the value of \\(c\\)?” Let the student call it false, not fix it.",
+        "Ask: “Can an equation be false? What would make it false?” Then share IM’s example: \\(2 + 3 = 7\\) is a statement that is not true, not a mistake."
+      ]
+    },
+    "2.2": {
+      "stamp": "An equation can show a story with an unknown amount: \\(x + 5 = 20\\) for Elena, \\(5x = 20\\) for Andre’s cousin, \\(20x = 5\\) for Jada’s cats. \\(20x\\) means 20 times \\(x\\), and 20 is the coefficient.",
+      "exemplar": {
+        "imResponse": [
+          "1. \\(x + 5 = 20\\)",
+          "2. \\(5x = 20\\)",
+          "3. \\(20x = 5\\)"
+        ],
+        "strongSentence": "Andre’s 20 clubs are five times his cousin’s \\(x\\) clubs, so \\(5x = 20\\). The value 4 makes the equation true, so it is a solution. Elena’s \\(x\\) miles and 5 more make 20, so \\(x + 5 = 20\\). Jada’s 20 cats each get \\(x\\) cups of the 5 cups, so \\(20x = 5\\).",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 55,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Draw or act out the story, then find the total: Elena’s 20 miles is the total of 5 and \\(x\\), so \\(x + 5 = 20\\).",
+        "Compare the amounts: Andre’s 20 clubs is five times the cousin’s \\(x\\), so \\(5x = 20\\).",
+        "Share it out: 20 cats each get \\(x\\) cups, 5 cups in all, so \\(20x = 5\\).",
+        "Tape diagram: one tape for the total, split into the parts the story gives."
+      ],
+      "pairs": [
+        {
+          "error": "Choosing \\(x = 20 + 5\\) for Elena because “total” means add.",
+          "bpq": "Draw Elena’s week. Which number is the whole? Which are parts?"
+        },
+        {
+          "error": "Choosing \\(5 \\boldcdot 20 = x\\) for Andre because of “five times as many.”",
+          "bpq": "Which school has more clubs? How many times more?"
+        },
+        {
+          "error": "Saying no equation fits Jada’s story, since none has division, or that \\(20x = 5\\) is impossible.",
+          "bpq": "What operation is related to dividing? Can it show Jada’s story?"
+        }
+      ],
+      "reads": {
+        "r1": "Three short stories: Elena running, Andre’s school clubs, Jada feeding cats. We match each story to an equation.",
+        "r2": "Every story uses 5, 20 and an unknown \\(x\\): miles before Friday, the cousin’s clubs, cups for each cat. Six equations; three go unused.",
+        "r3": "Act it out or draw it. A tape diagram shows the total and its parts. Ask what \\(x\\) stands for, then which equation says that."
+      },
+      "monitor": {
+        "directionsCfs": "Choose one equation per story, and say what \\(x\\) stands for: “In this story, \\(x\\) is ___, so the equation is ___.”",
+        "grouping": "Alone: 5 minutes of quiet work, then a whole-class discussion (IM).",
+        "strategies": "Who acts out or draws the story. Who draws a tape diagram with the total and its parts. Who picks by key word: “total,” “times as many,” “divided.” Find one student per story with a correct equation and a reason (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "All of the equations and situations had the same numbers. Describe how you decided which equations represented which situations.",
+          "Did any of the words in the stories confuse or mislead you? How did you move past the confusion?",
+          "Did you rule out any equations right from the start? Which ones? Why?",
+          "I see addition in the equation, where do you see addition in the situation?"
+        ],
+        "stamps": [
+          "In \\(x + 5 = 20\\), 20 is the total, and 5 and \\(x\\) are its parts.",
+          "\\(20x\\) means 20 times \\(x\\). The 20 is the coefficient."
+        ]
+      },
+      "responses": [
+        "Ask: “Draw Elena’s week. Which number is the whole? Which are parts?” If they stall: “How many miles did Elena run in the whole week?” Let the student choose again.",
+        "Ask: “Which school has more clubs? How many times more?” Let the student say the cousin’s \\(x\\) clubs, five times over, make 20.",
+        "Ask: “What operation is related to dividing? Can it show Jada’s story?” If a student says \\(20x = 5\\) is impossible, ask: “Could each cat get less than one cup?”"
+      ]
+    },
+    "2.3": {
+      "stamp": "A solution is a value of the variable that makes the equation true. 600 is the solution to \\(1000 - a = 400\\), because \\(1000 - 600 = 400\\) is true. 16.7 is not a solution to \\(12.6 = b + 4.1\\).",
+      "exemplar": {
+        "imResponse": [
+          "1. 600",
+          "2. 8.5",
+          "3. 1",
+          "4. \\(\\frac{5}{3}\\)",
+          "5. 0.1",
+          "6. 20",
+          "7. 0.01",
+          "8. \\(\\frac{4}{7}\\)"
+        ],
+        "strongSentence": "600 is a solution to \\(1000 - a = 400\\) because if \\(a\\) is 600, then \\(1000 - 600 = 400\\), which is true. 8.5 is a solution to \\(12.6 = b + 4.1\\) because if \\(b\\) is 8.5, then \\(12.6 = 8.5 + 4.1\\), which is true.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 48,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Think what the equation means: 1000 take away what number leaves 400? 600.",
+        "Tape diagram: a total of 12.6 with parts 4.1 and \\(b\\), so \\(b\\) is 8.5.",
+        "Use structure: \\(10 = 0.5f\\) means half of \\(f\\) is 10, so \\(f\\) is 20.",
+        "Try a value from the list and check: \\(10 \\boldcdot 0.1\\) is 1, so 0.1 is the solution to \\(10e = 1\\).",
+        "Undo the multiplying: \\(\\frac{10}{9} \\div \\frac{2}{3}\\) is \\(\\frac{5}{3}\\)."
+      ],
+      "pairs": [
+        {
+          "error": "Following the operation symbol: 16.7 for \\(12.6 = b + 4.1\\), or 1400 for \\(1000 - a = 400\\).",
+          "bpq": "Put 16.7 in for \\(b\\). Is the equation true?"
+        },
+        {
+          "error": "Reading \\(8c\\) as 8 plus \\(c\\), so \\(c\\) is 0.",
+          "bpq": "What does a number next to a letter mean?"
+        },
+        {
+          "error": "Saying a value “works” without showing that the equation is true.",
+          "bpq": "Why does 600 work? Put it in place of \\(a\\)."
+        }
+      ],
+      "reads": {
+        "r1": "Find the value from the list that makes each equation true, and be ready to say why it’s correct.",
+        "r2": "Each letter is a variable: it stands for one number. Each equation has its own letter, and its solution is on the list.",
+        "r3": "Think about what the equation means, or draw a tape diagram. Or try a value from the list and check if the equation is true."
+      },
+      "monitor": {
+        "directionsCfs": "Put your value in place of the variable, and say whether the equation is true: “___ is a solution to ___ because if ___ is ___, then ___, which is true.”",
+        "grouping": "Pairs: 10 minutes to work quietly and share with a partner, then a whole-class discussion (IM).",
+        "strategies": "Who reasons about what the equation means: 1000 take away what is 400. Who draws a tape diagram for \\(12.6 = b + 4.1\\) (IM). Who tries values from the list and checks. Who follows the operation symbol: 16.7 or 1400."
+      },
+      "synthesis": {
+        "prompts": [
+          "Why are your solutions correct?",
+          "How do you know a value is a solution to an equation?",
+          "Is 16.7 a solution to \\(12.6 = b + 4.1\\)? How can you tell?",
+          "What does the 8 in \\(8c\\) mean? What do we call it?"
+        ],
+        "stamps": [
+          "A solution is a value of the variable that makes the equation true.",
+          "To check a value, put it in place of the variable and see if both sides have the same value."
+        ]
+      },
+      "responses": [
+        "Ask: “Put 16.7 in for \\(b\\). Is the equation true?” If they stall, read IM’s line: “When a number is added to 4.1, the sum is 12.6.” Let the student find which number is the total.",
+        "Ask: “What does a number next to a letter mean?” Let the student say \\(8c\\) means 8 times \\(c\\), then check their 0 again.",
+        "Ask: “Why does 600 work? Put it in place of \\(a\\).” Point to the supports for their level, and let the student end with “which is true.”"
+      ]
+    }
+  }
+}

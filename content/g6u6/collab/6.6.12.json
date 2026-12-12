@@ -1,0 +1,161 @@
+{
+ "code": "6.6.12",
+ "status": "draft",
+ "reviewNotes": [
+  "Matched by Claude on 2026-12-12 for review. Each of Prep's 4B misconceptions (v13 pairs, by index) is linked to the Premo moment and pattern that describe the same student thinking. Prep's 4A strategies (v13 strategies, by index) are linked to the Premo patterns that describe the same approach.",
+  "12.1: pair 0 = m1 and pattern 1 (counting the outer dots, IM's misconception). Pair 1 (adding 3 per layer) has no moment or pattern. Strategy 0 (multiply the layer before by 3) = pattern 0. More: m11 (Notice and Wonder slipping into shapes).",
+  "12.2: pair 0 = m2 and pattern 2 (\\(2^5\\) as 10); pair 1 = m3 and pattern 4 (17 days); pair 2 = m7 and pattern 6 (28 × 2 = 56). Strategy 2 (the exponent as the day) = pattern 3; strategy 4 (double from day 16) = pattern 7. More: m8 and pattern 5 (losing count on the calculator; Prep's exponent-key strategy is the fix, not the same approach), m4 and m5 (running Stronger and Clearer and its breakdown), m6 and pattern 9 (“It keeps doubling”, language with no Prep pair), pattern 8 (\\(2^8\\) is 2 times \\(2^7\\), a stretch).",
+  "12.3: pair 0 = m9 and pattern 11 (\\(9^2\\) as 18); pair 1 = m10 and pattern 10 (\\(2^3 \\boldcdot 2\\) as \\(4^3\\)). Strategy 2 (expressions for 81) = pattern 12; strategy 3 (another operation) = pattern 13."
+ ],
+ "activities": {
+  "12.1": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m1",
+     "pattern": 1,
+     "text": {
+      "pair": "Counting the dots in the two outer layer",
+      "moment": "A student counts the blue dots one by on",
+      "pattern": "Counting the blue dots one by one."
+     }
+    },
+    {
+     "pair": 1,
+     "moment": null,
+     "pattern": null,
+     "text": {
+      "pair": "Thinking each layer adds 3 dots, not 3 t"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 0,
+     "text": {
+      "strategy": "Multiply the layer before by 3: each dot",
+      "pattern": "“Each dot branches to three more dots.”"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m11"
+    ],
+    "patterns": []
+   }
+  },
+  "12.2": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m2",
+     "pattern": 2,
+     "text": {
+      "pair": "Evaluating \\(2^5\\) as \\(2 \\boldcdot 5\\),",
+      "moment": "For question 2, a student writes \\(2^5 =",
+      "pattern": "\\(2^5 = 10\\)"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m3",
+     "pattern": 4,
+     "text": {
+      "pair": "Counting the first coin as day 1, so 17 ",
+      "moment": "For question 3, a student’s table starts",
+      "pattern": "17 days for question 3."
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m7",
+     "pattern": 6,
+     "text": {
+      "pair": "Doubling the days, not the coins: 28 × 2",
+      "moment": "A student answers question 4: “No. 28 da",
+      "pattern": "“28 days times 2 is 56 coins.”"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 2,
+     "pattern": 3,
+     "text": {
+      "strategy": "Read the exponent as the day: \\(2^5\\) is",
+      "pattern": "“\\(2^5\\) is the coins on day 5: 32.”"
+     }
+    },
+    {
+     "strategy": 4,
+     "pattern": 7,
+     "text": {
+      "strategy": "Double from day 16: over 130,000, over 2",
+      "pattern": "“Day 16 is 65,536. Four more doublings p"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m8",
+     "m4",
+     "m5",
+     "m6"
+    ],
+    "patterns": [
+     5,
+     8,
+     9
+    ]
+   }
+  },
+  "12.3": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m9",
+     "pattern": 11,
+     "text": {
+      "pair": "Multiplying 9 by the exponent: \\(9^2\\) r",
+      "moment": "Making 81, a student crosses out \\(9^2\\)",
+      "pattern": "\\(9^2 = 18\\)"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m10",
+     "pattern": 10,
+     "text": {
+      "pair": "Reading \\(2^3 \\boldcdot 2\\) as \\(4^3\\) (",
+      "moment": "A student says \\(2^3 \\boldcdot 2\\) is th",
+      "pattern": "\\(2^3 \\boldcdot 2\\) read as \\(4^3\\)."
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 2,
+     "pattern": 12,
+     "text": {
+      "strategy": "For 81: \\(9^2\\), \\(3^4\\) or \\(3 \\boldcdo",
+      "pattern": "\\(9^2\\), \\(3^4\\) and \\(3 \\boldcdot 3^3\\)"
+     }
+    },
+    {
+     "strategy": 3,
+     "pattern": 13,
+     "text": {
+      "strategy": "Mix in another operation: \\(\\frac{3^5}{3",
+      "pattern": "\\(3^3 \\div \\frac{1}{3}\\) or \\(\\frac{81^2"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  }
+ }
+}

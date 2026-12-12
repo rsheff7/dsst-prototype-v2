@@ -1,0 +1,121 @@
+{
+  "code": "6.6.11",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person. IM marks this lesson optional.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two: “___ is a factor of both ___ and ___, so ___ is equivalent to ___.” and “To check, I multiply ___ by each term inside: ___ and ___.”",
+    "Math checked by hand: cool-down \\(4 \\boldcdot 3 = 12\\), \\(4 \\boldcdot x = 4x\\), so \\(4(3 + x) = 12 + 4x\\); 11.1 \\(6 \\boldcdot 4 = 24\\), \\(6(w - 4) = 6w - 24\\); 11.2 all seven matches distributed (\\(\\frac{2}{3} \\boldcdot 15a = 10a\\), \\(\\frac{2}{3} \\boldcdot 18 = 12\\), \\(3 \\boldcdot 4a = 12a\\), \\(0.4 \\boldcdot 5 = 2\\), \\(0.4 \\boldcdot 2.5a = a\\)); 11.3 all ten rows distributed, \\(5 \\boldcdot 2x = 10x\\), \\(5 \\boldcdot 1 = 5\\), \\(z(2xy - 3y + 4x) = 2xyz - 3yz + 4xz\\).",
+    "11.1 has no strong sentence, so it shows IM’s response (fallback), as Unit 3’s warm-ups do after the Dec 10 content review.",
+    "11.1 pairs authored (plan: 2 errors, 3 questions); “Try \\(w\\) is 10” is kept as a synthesis prompt. 11.3 pairs authored to add the plan’s language barrier (“I just took the 5 out”) as a fifth error, as 6.3.2 does. 11.2 pairs come from the plan, one to one.",
+    "11.3 is the crux: its reads come from the plan’s Three Reads, so none are authored here."
+  ],
+  "clo": {
+    "content": "Students will use the distributive property to write sums and differences as products, and products as sums, including where the common factor is a variable.",
+    "language": "Students will explain out loud how they chose the factor in front of the parentheses and what stays inside, using “factor,” “product,” “sum,” “difference” and “equivalent.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "4 is a factor of both 12 and \\(4x\\), so \\(12 + 4x\\) is equivalent to \\(4(3 + x)\\). My diagram is a rectangle with 4 on one side and 3 and \\(x\\) on the other; its two parts have areas 12 and \\(4x\\).",
+    "mathChecked": true
+  },
+  "activities": {
+    "11.1": {
+      "stamp": "The shaded area can be written two ways: the whole minus the white part, \\(6w - 24\\), or side times side, \\(6(w - 4)\\). Both name the same area, so they are equivalent.",
+      "pairs": [
+        { "error": "Not seeing the shaded part’s long side as \\(w - 4\\) (IM: more trouble with \\(6(w - 4)\\)).", "bpq": "How long is the shaded part? Show me on the picture." },
+        { "error": "Reading the shaded part as \\(w\\) long, so its area is \\(6w\\).", "bpq": "What is the area of the whole rectangle? Of the white part?" }
+      ],
+      "reads": {
+        "r1": "A rectangle is split into two smaller rectangles, and one part is shaded. We explain two expressions for the shaded area.",
+        "r2": "The rectangle is 6 cm by \\(w\\) cm, and the white part is 4 cm wide. The expressions are \\(6w - 24\\) and \\(6(w - 4)\\).",
+        "r3": "Find the whole area and take away the white part. Or find the shaded part’s two sides and multiply."
+      },
+      "monitor": {
+        "directionsCfs": "For each expression, say what each part of it means on the picture.",
+        "grouping": "Alone: 2 minutes of quiet work time, then a whole-class discussion (IM).",
+        "strategies": "Who explains \\(6w - 24\\) as the whole minus \\(6 \\boldcdot 4\\). Who finds the shaded side, \\(w - 4\\), for \\(6(w - 4)\\). Share \\(6w - 24\\) first, then \\(6(w - 4)\\) (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Why does \\(6w - 24\\) give the shaded area?",
+          "How long is the shaded part? Where is \\(w - 4\\) on the picture?",
+          "Try \\(w\\) is 10. Do both expressions give the same area?"
+        ],
+        "stamps": [
+          "The whole rectangle is \\(6w\\) and the white part is 24, so the shaded part is \\(6w - 24\\).",
+          "The shaded part is 6 by \\(w - 4\\), so its area is also \\(6(w - 4)\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “How long is the shaded part? Show me on the picture.” If they stall: “What is the whole width, and how much of it is white?” Let the student say the side is \\(w - 4\\).",
+        "Ask: “What is the area of the whole rectangle? Of the white part?” Then: “So is the shaded part as wide as the whole rectangle?” Let the student find the shaded side, \\(w - 4\\)."
+      ]
+    },
+    "11.2": {
+      "stamp": "The number in front multiplies every term inside the parentheses. So \\(\\frac{2}{3}(15a - 18)\\) is equivalent to \\(10a - 12\\), and \\(12a + 3b\\) is equivalent to \\(3(4a + b)\\).",
+      "strongSentence": "3 is a factor of both \\(12a\\) and \\(3b\\), so \\(12a + 3b\\) is equivalent to \\(3(4a + b)\\). To check, I multiply 3 by each term inside: \\(4a\\) and \\(b\\).",
+      "mathChecked": true,
+      "reads": {
+        "r1": "Two columns of expressions. We match each expression in column 1 to an equivalent one in column 2.",
+        "r2": "Seven expressions in each column. Some are products, like \\(2(12-4)\\); some are sums or differences, like \\(6a+10b\\).",
+        "r3": "Distribute a product and look for the result. Or draw a diagram, as the task says. Or try a number for \\(a\\)."
+      },
+      "monitor": {
+        "directionsCfs": "When a match is hard, say how you checked it: “To check, I multiply ___ by each term inside: ___ and ___.”",
+        "grouping": "Alone: 10 minutes of quiet work time, then a whole-class discussion (IM).",
+        "strategies": "Who distributes each product in column 1 and looks for it in column 2. Who draws a rectangle (IM’s support). Who works backwards from column 2. Note which matches were hard, to share (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Were any of the matches difficult to find? How did you work through it?",
+          "What is the same and what is different between the expressions in each column?",
+          "Which column has products? Which has sums or differences?"
+        ],
+        "stamps": [
+          "The number in front multiplies every term inside the parentheses.",
+          "A product and the sum it distributes to are equivalent expressions."
+        ]
+      },
+      "responses": [
+        "Say: “Draw the rectangle. What is \\(\\frac{2}{3}\\) times each part?” If they stall: “What does the \\(\\frac{2}{3}\\) in front multiply?” Let the student find \\(10a - 12\\).",
+        "Ask: “Try \\(a\\) is 1. Do both expressions give the same number?” Then: “How many \\(a\\)s are in each?” Let the student find \\((2 + 3)a\\) as the match.",
+        "Ask: “Is it plus or minus inside the parentheses?” Then: “So is it \\(2 + a\\) or \\(2 - a\\)?” Let the student fix the sign."
+      ]
+    },
+    "11.3": {
+      "stamp": "The distributive property works both ways. To write a sum or difference as a product, put a factor of every term in front, and write what is left inside.",
+      "strongSentence": "5 is a factor of both \\(10x\\) and 5, so \\(10x - 5\\) is equivalent to \\(5(2x - 1)\\). To check, I multiply 5 by each term inside: \\(2x\\) and 1.",
+      "mathChecked": true,
+      "pairs": [
+        { "error": "Taking the factor out of the first term only: \\(4(x - 20)\\) for \\(4x - 20\\).", "bpq": "Multiply it back. Do you get \\(4x - 20\\)?" },
+        { "error": "Multiplying the first term only: \\(9 + x\\) for \\(3(3 + x)\\).", "bpq": "Draw the rectangle. What is the area of each part?" },
+        { "error": "Leaving nothing inside when the factor is a whole term: \\(5(2x)\\) for \\(10x - 5\\).", "bpq": "Multiply it back. Where did the 5 go?" },
+        { "error": "Taking out a letter that isn’t in every term: \\(yz(2x - 3 + 4x)\\).", "bpq": "Is \\(y\\) in every term? Check \\(4xz\\)." },
+        { "error": "Language: “I just took the 5 out,” with no reason.", "bpq": "Why can the 5 come out of both terms?" }
+      ],
+      "monitor": {
+        "directionsCfs": "Name the factor in front, and say why it fits every term: “___ is a factor of both ___ and ___, so ___ is equivalent to ___.”",
+        "grouping": "Alone: 10 minutes of quiet work time, then a whole-class discussion (IM). One partner turn before the discussion: explain one backwards row.",
+        "strategies": "Watch the backwards rows. Who writes \\(4(x - 20)\\). Who checks by multiplying back. Who draws a rectangle. Who takes \\(z\\) out of the last row, to share last."
+      },
+      "synthesis": {
+        "prompts": [
+          "What number is a factor of both \\(4x\\) and 20? (Think aloud, as IM does.)",
+          "How did you know what to put in front of the parentheses, and what stayed inside?",
+          "Multiply your product back. Which row does it match?",
+          "Which letter is a factor of every term in \\(2xyz - 3yz + 4xz\\)?"
+        ],
+        "stamps": [
+          "To write a sum or difference as a product, find a factor of every term. It goes in front; what is left stays inside.",
+          "The factor can be a letter: \\(z\\) is in every term of \\(2xyz - 3yz + 4xz\\), so it is \\(z(2xy - 3y + 4x)\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “Multiply it back. Do you get \\(4x - 20\\)?” If they stall: “What does the 4 in front multiply?” Let the student find what stays inside.",
+        "Say: “Draw the rectangle. What is the area of each part?” Then: “What is 3 times \\(x\\)?” Let the student fix the second term.",
+        "Ask: “Multiply it back. Where did the 5 go?” Then: “What times 5 makes 5?” Let the student write the 1 inside.",
+        "Ask: “Is \\(y\\) in every term? Check \\(4xz\\).” Then: “Which letter is in all three?” Let the student choose \\(z\\) and write what stays inside.",
+        "Ask: “Why can the 5 come out of both terms?” If they stall, point to the supports for their level. Have the student say: “5 is a factor of both \\(10x\\) and 5.”"
+      ]
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "code": "6.6.19",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Create a verbal description and a graph to represent the relationship shown in an equation and table.",
+    "Identify tables and equations that represent the same relationship and justify (orally) the match.",
+    "Interpret and critique (orally) different representations of the same relationship, i.e. table, equation, graph, and verbal description"
+  ],
+  "clo": {
+    "content": "Students will show one relationship as an equation, in words, as a table and as a graph, and match equations with tables.",
+    "language": "Students will interpret and critique classmates’ displays out loud: name each relationship’s independent and dependent variables, say what a row means, and suggest what would make it clearer."
+  },
+  "frames": [
+    "In their relationship, the independent variable is ___, and the dependent variable is ___.",
+    "The row ___ and ___ means ___."
+  ],
+  "lessonSynthesis": [],
+  "coolDown": {
+    "minutes": null,
+    "type": null,
+    "exemplar": null
+  },
+  "activities": {
+    "19.1": {
+      "stamp": "An equation and a table show the same relationship when every row makes the equation true. Put the independent variable’s value in, and the dependent variable’s value comes out.",
+      "exemplar": {
+        "imResponse": [
+          "Table 1: \\(t = \\frac{d}{2.5}\\)",
+          "Table 2: \\(G = J + 13\\)",
+          "Table 3: \\(m = 8.96V\\)",
+          "Table 4: \\(y = \\frac{1}{12}x\\)",
+          "Table 5: \\(P = I - 47.50\\)",
+          "Table 6: \\(C + 273.15 = K\\)",
+          "Table 7: \\(S - 2 = T\\)",
+          "Table 8: \\(g = 28.35z\\)",
+          "Table 9: \\(e = 6s\\)"
+        ],
+        "strongSentence": "In their relationship, the independent variable is S, and the dependent variable is T. Table 7 matches S − 2 = T, because every row works: 5 − 2 = 3, 20 − 2 = 18 and 36 − 2 = 34.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 42,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Test a row: put the left number in for the independent variable. Table 7: 5 − 2 = 3, so S − 2 = T.",
+        "Use the operation: + 13 makes each right number 13 more, so G = J + 13 is Table 2.",
+        "Bigger or smaller: dividing by 2.5 or by 12 gives smaller numbers, so Tables 1 and 4 go with t = d/2.5 and y = x/12.",
+        "IM’s matches, Tables 1–4: t = d/2.5, G = J + 13, m = 8.96V, y = x/12.",
+        "IM’s matches, Tables 5–9: P = I − 47.50, C + 273.15 = K, S − 2 = T, g = 28.35z, e = 6s."
+      ],
+      "pairs": [
+        {
+          "error": "Putting the right column’s number in for S: 3 − 2 = 1, not 5, so “no match.”",
+          "bpq": "Which letter do you start with? Which one do you get?"
+        },
+        {
+          "error": "One partner makes every match while the other copies.",
+          "bpq": "Whose turn is it? Tell your partner why that one matches."
+        },
+        {
+          "error": "Calling a match after one row, without checking the others.",
+          "bpq": "Does the next row work too?"
+        }
+      ],
+      "reads": null,
+      "monitor": {
+        "directionsCfs": "Take turns. Name a match and say why: “This table matches because every row ___.” Your partner checks a row.",
+        "grouping": "Pairs, taking turns: one partner names a match and explains; the other listens and agrees, or they discuss until they agree. Swap each match. Calculators allowed (IM).",
+        "strategies": "Who tests a row, and which column they put in for which letter. Who narrows down by bigger or smaller numbers, or by the operation. A pair who disagreed, for the share."
+      },
+      "synthesis": {
+        "prompts": [
+          "What characteristics of the equation or table helped you narrow down the potential matches?",
+          "Were there any matches you and your partner disagreed about? How did you work to reach an agreement?"
+        ],
+        "stamps": [
+          "Dividing by 2.5 or by 12 gives smaller numbers, so those equations go with Tables 1 and 4.",
+          "To check a match, put the independent variable’s value in and see if the dependent variable’s value comes out."
+        ]
+      },
+      "responses": [
+        "Credit testing a row. Ask: “Which letter do you start with? Which one do you get?” Let the pair put 5 in for S and check that 3 comes out.",
+        "Ask: “Whose turn is it? Tell your partner why that one matches.” Let the quiet partner name the next match and explain it.",
+        "Ask: “Does the next row work too?” Let the pair check every row before they write the match."
+      ]
+    },
+    "19.2": {
+      "stamp": "Each column is labeled with what it counts. The 60 is an independent value, so we evaluate; the 300 is a dependent value, so we solve. The graph’s axes are labeled and scaled to fit every point.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Sample response: For the equation \\(S - 2 = T\\)",
+          "1. The number of triangles in a polygon is the difference of the number of sides of the polygon and 2.",
+          "2. The first three rows of this table:",
+          "| independent variable: number of sides of the polygon | dependent variable: number of triangles inside",
+          "| 5 | 3",
+          "| 20 | 18",
+          "| 36 | 34",
+          "| 60 | 58",
+          "| 302 | 300",
+          "3. In a polygon with 5 sides, you can draw 3 triangles from one vertex that do not overlap.",
+          "4. The last two rows of the table above, because \\(60 - 2 = 58\\) and \\(300 + 2 = 302\\).",
+          "5. A graph with “number of sides of the polygon” on the horizontal axis, “number of triangles inside” on the vertical axis, and points at \\((5, 3), (20, 18), (36, 34), (60, 58)\\), and \\((302, 300)\\)."
+        ],
+        "strongSentence": "In their relationship, the independent variable is the number of sides of the polygon, and the dependent variable is the number of triangles inside. The row 60 and 58 means a polygon with 60 sides has 58 triangles, because 60 − 2 = 58.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 44,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Say the equation in words, as IM’s sample does: “The number of triangles in a polygon is the difference of the number of sides of the polygon and 2.”",
+        "Label each column with what it counts: number of sides of the polygon, number of triangles inside (IM).",
+        "Evaluate for the 60 and solve for the 300: 60 − 2 = 58, and 300 + 2 = 302 (IM). For t = d/2.5: 24 seconds and 750 meters.",
+        "Graph: choose the largest value on each axis and a number to count by. For S − 2 = T, past 300, counting by 20 or 50."
+      ],
+      "pairs": [
+        {
+          "error": "Leaving the column headers blank, or writing only S and T.",
+          "bpq": "What does 20 count? What does 18 count?"
+        },
+        {
+          "error": "Putting 300 in for S: 300 − 2 = 298, not 302.",
+          "bpq": "Is 300 sides or triangles? Which letter is it?"
+        },
+        {
+          "error": "Numbering the axes by ones and running out of room.",
+          "bpq": "What’s the biggest number you need? What could you count by?"
+        },
+        {
+          "error": "Not sure what a step asks for.",
+          "bpq": "Look at the inches example. Which part matches your step?"
+        }
+      ],
+      "reads": null,
+      "monitor": {
+        "directionsCfs": "Label each column with what it counts. Explain one row: “The row ___ and ___ means ___.”",
+        "grouping": "One equation per student, every equation covered. 5–10 minutes of quiet work, then students with the same equation compare (IM).",
+        "strategies": "Check in within 2–3 minutes (IM): both headers labeled with quantities, not letters. Then the 300 row: evaluated or solved. Then axes: labeled, and scaled to fit (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "What does each column of your table count?",
+          "Is the 300 an independent or a dependent value? How did you find its partner?"
+        ],
+        "stamps": [
+          "Our labels say what each variable counts, so a reader can tell what a row means.",
+          "The 300 is a number of triangles, so we solve: a polygon with 302 sides has 300 triangles."
+        ]
+      },
+      "responses": [
+        "Ask: “What does 20 count? What does 18 count?” If not, show IM’s inches example. Let the student write “number of sides of the polygon” themselves.",
+        "Ask: “Is 300 sides or triangles? Which letter is it?” Let the student say 300 is a T and find 302 sides.",
+        "Ask: “What’s the biggest number you need? What could you count by?” Let the student choose a count, such as 20 or 50.",
+        "Show IM’s worked example for 2.54i = c. Ask: “Which part matches your step?” Let the student do their own step."
+      ]
+    },
+    "19.3": {
+      "stamp": "A clear display labels each variable with what it counts and links the representations. Readers name the independent and dependent variables and say what a row means.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary."
+        ],
+        "strongSentence": "In their relationship, the independent variable is the number of sides of the polygon, and the dependent variable is the number of triangles inside. The row 20 and 18 means a polygon with 20 sides has 18 triangles.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 38,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "A display with IM’s four parts: the equation with each variable explained, the relationship in words, the table, the graph.",
+        "Details that help a reader (IM): an order that makes sense, notes beside each representation, arrows or color linking a row to its point.",
+        "Reading another display: name the independent and dependent variables, say what one row means, compare with your own relationship."
+      ],
+      "pairs": [
+        {
+          "error": "Calling the variable written first the dependent variable: “C is the dependent variable. It comes first.”",
+          "bpq": "Read their table’s labels. Which temperature do they start with?"
+        },
+        {
+          "error": "Critique about looks only: “Make it neater.”",
+          "bpq": "What would help a reader find the dependent variable?"
+        },
+        {
+          "error": "Language: “Same as ours, it’s plus,” without naming the variables.",
+          "bpq": "Same how? Name their independent and dependent variables."
+        }
+      ],
+      "reads": {
+        "r1": "A display about our own relationship, so classmates who don’t know it can understand it.",
+        "r2": "Our equation with each variable explained, the relationship in words, our table, and our graph.",
+        "r3": "Arrows from a row to its point, a note beside each variable, color, an order that makes sense."
+      },
+      "monitor": {
+        "directionsCfs": "At each display, name both variables: “In their relationship, the independent variable is ___, and the dependent variable is ___.” Leave one question or one detail on a sticky note.",
+        "grouping": "Each student makes their own display, 5–10 minutes (IM). Then a gallery walk with sticky notes.",
+        "strategies": "Displays: four parts, labeled variables, links between a row and its point. Sticky notes: does each name a variable, ask a question, or suggest a detail?"
+      },
+      "synthesis": {
+        "prompts": [
+          "What is the independent variable in their relationship? What is the dependent variable?",
+          "What is the same about their relationship and your relationship? What is different?",
+          "What could they add to the display to make their explanation of the relationship even clearer?"
+        ],
+        "stamps": [
+          "The dependent variable is found from the independent variable; a display’s labels tell a reader which is which.",
+          "Details such as arrows from a row to its point help a reader connect the table and the graph."
+        ]
+      },
+      "responses": [
+        "Ask: “Read their table’s labels. Which temperature do they start with?” If not: “In the row with 20, which number did they work out?” Let the student name K as the dependent variable.",
+        "Ask: “What would help a reader find the dependent variable?” Let the student rewrite the note as a detail, such as labels or an arrow.",
+        "Ask: “Same how? Name their independent and dependent variables.” Let the student use the frame, then say what is the same."
+      ]
+    }
+  }
+}
