@@ -1,0 +1,253 @@
+{
+  "code": "7.7.2",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Comprehend the terms “complementary” and “supplementary” (in spoken and written language) as they describe pairs of angles.",
+    "Explain (orally and in writing) how to find an unknown angle measure, given adjacent complementary or supplementary angles.",
+    "Generalize (orally) that when a straight angle or a right angle is decomposed, the measures of the resulting angles add up to $180^\\circ$ or $90^\\circ$, respectively."
+  ],
+  "clo": {
+    "content": "Students will find unknown angles from adjacent angles that make a right angle or a straight angle.",
+    "language": "Students will explain, out loud and in writing, which two angles add to 90 or 180 degrees, using complementary and supplementary."
+  },
+  "frames": [
+    "Angles ___ and ___ make a ___ angle, so their measures add to ___ degrees. Angle ___ is ___ degrees, because ___.",
+    "Angles ___ and ___ are ___ angles because ___."
+  ],
+  "lessonSynthesis": [
+    "What does it mean for two angles to be supplementary? (Their measures sum to \\(180^\\circ\\).)",
+    "What does it mean for two angles to be complementary? (Their measures sum to \\(90^\\circ\\).)",
+    "If you know two angles are supplementary and you know the measure of one angle, how can you find the other? (Subtract the known one from \\(180^\\circ\\).)",
+    "Display diagrams and definitions of new vocabulary somewhere in the classroom so that students can refer back to them during subsequent lessons. As the unit progresses, new terms can be added."
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. Angle \\(CFE\\) is 28 degrees because \\(180-152=28\\).",
+        "2. Angle \\(RPQ\\) is 53 degrees because \\(90-37=53\\)."
+      ],
+      "strongSentence": "Angles CFE and EFD make a straight angle, so their measures add to 180 degrees. Angle CFE is 28 degrees, because 180 − 152 = 28. Angles SPR and RPQ are complementary, so their measures add to 90 degrees. Angle RPQ is 53 degrees, because 90 − 37 = 53.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 50,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "2.1": {
+      "stamp": "We can estimate an angle by comparing it with angles we know: a right angle is 90 degrees, a straight angle 180, a full turn 360.",
+      "exemplar": {
+        "imResponse": [
+          "Angle \\(CAB\\) measures about 90 degrees.",
+          "Angle \\(FDE\\) measures about 80 degrees, since it’s a little less than a right angle.",
+          "Angle \\(GHI\\) measures about 95 degrees, since it’s a little more than a right angle.",
+          "Angle \\(JKL\\) measures about 180 degrees.",
+          "Angle \\(MNO\\) measures about 175 degrees, since it’s a little less than a straight angle.",
+          "Angle \\(PQR\\) measures about 185 degrees, since it’s a little more than a straight angle.",
+          "Angle \\(STU\\) measures about 270 degrees. Angle \\(VWZ\\) measures about 355 degrees since it’s almost a full rotation."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "Angles ___ and ___ make a ___ angle, so their measures add to ___ degrees. Angle ___ is ___ degrees, because ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Compare with a right angle: angle FDE is a little less, about 80 degrees; angle GHI a little more, about 95 (IM).",
+        "Compare with a straight angle: angle MNO is a little less, about 175 degrees; angle PQR a little more, about 185 (IM).",
+        "Use a full turn: angle STU is about 270 degrees, and angle VWZ is almost a full rotation, about 355 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Wanting exact measures instead of estimating from benchmark angles (IM).",
+          "bpq": "Is it more or less than a right angle? By how much?"
+        },
+        {
+          "error": "Reading angle STU as the right angle between its sides, not the side the arc marks.",
+          "bpq": "Where is the arc? Which way around does the angle go?"
+        }
+      ],
+      "reads": {
+        "r1": "We estimate how many degrees each of eight angles measures, without a protractor.",
+        "r2": "Each angle is marked with an arc. Some are near a right angle, some near a straight angle, and two go past a straight angle.",
+        "r3": "Compare each angle with a right angle, a straight angle or a full turn, and say a little more or a little less."
+      },
+      "monitor": {
+        "directionsCfs": "Say your estimate with a benchmark: “a little more than 90 degrees,” “almost a straight line” (IM).",
+        "grouping": "Pairs: IM’s definitely-wrong estimate for angle GHI, 2 minutes of quiet work, then partners and the whole class (IM).",
+        "strategies": "Who uses phrases like “a little more than 90 degrees,” “almost a straight line” and “a little less than 360 degrees” (IM). Who reads angle STU as 90."
+      },
+      "synthesis": {
+        "prompts": [
+          "What is your estimate for this angle? Do you agree or disagree?",
+          "Which angle did you compare it with?",
+          "What tools could you use to check your answers?",
+          "How could a protractor find angle STU, when it only goes to 180?"
+        ],
+        "stamps": [
+          "Angles near a right angle are about 90 degrees, and angles near a straight angle are about 180 (IM).",
+          "For an angle over 180 degrees, measure the angle less than 180 and subtract it from 360 (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Is it more or less than a right angle? By how much?” If they stall: “Which angle in the first row is a right angle?” Let the student estimate.",
+        "Ask: “Where is the arc? Which way around does the angle go?” If they stall, trace the arc with them. Let the student say it is more than a straight angle."
+      ]
+    },
+    "2.2": {
+      "stamp": "When a straight angle is cut into two angles, their measures add to 180 degrees. When a right angle is cut, they add to 90 degrees.",
+      "exemplar": {
+        "imResponse": [
+          "1-3. Answers vary.",
+          "4. The two angle measures should sum to \\(180^\\circ\\).",
+          "5. Clare’s other angle should measure \\(110^\\circ\\), because \\(70+110=180\\).",
+          "6-7. Answers vary.",
+          "8. The two angle measures should sum to \\(90^\\circ\\).",
+          "9. Priya’s other angle should measure \\(37^\\circ\\), because \\(53+37=90\\)."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "Angles ___ and ___ make a ___ angle, so their measures add to ___ degrees. Angle ___ is ___ degrees, because ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Measure each piece with the protractor’s center on the vertex and 0 on one side (IM).",
+        "Notice the two half-circle pieces add to about 180 degrees: they started as a straight angle (IM).",
+        "Predict Clare’s other piece from the sum: 70 + 110 = 180, so 110 degrees (IM).",
+        "Predict Priya’s other piece from the sum: 53 + 37 = 90, so 37 degrees (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Reading one piece on the wrong scale, so both pieces read 140 degrees (IM).",
+          "bpq": "Put one piece on the other. Are they the same size?"
+        },
+        {
+          "error": "Thinking a sum like 183 is wrong because it is not exactly 180 (IM).",
+          "bpq": "Close to what? What did the two pieces start as?"
+        },
+        {
+          "error": "Cutting square to the side, so both pieces are right angles and the pattern is hard to see (IM).",
+          "bpq": "Your cut doesn’t need to be square. Can you try a slant?"
+        }
+      ],
+      "reads": {
+        "r1": "We cut two papers, one along a half-circle and one at a corner, then measure the angles on the pieces.",
+        "r2": "Each cut makes two pieces with an angle marked. Clare measured 70 degrees on one piece; Priya measured 53.",
+        "r3": "Measure each piece, add the pair, and use what the pair adds to for Clare’s and Priya’s other pieces."
+      },
+      "monitor": {
+        "directionsCfs": "Draw your cut with a straightedge first. Put the protractor’s center on the vertex and 0 on one side (IM).",
+        "grouping": "Alone: 3–5 minutes of quiet work with paper, straightedge, scissors and protractor, then the whole class (IM).",
+        "strategies": "Who has sums of exactly 180 (and 90) degrees, and who has sums close to them (IM). Who reads both pieces as 140."
+      },
+      "synthesis": {
+        "prompts": [
+          "What do you notice about the pairs of angle measures?",
+          "Why do you think this is?",
+          "Why do you think some people got measurements that do not sum to exactly 180 degrees?",
+          "How did you solve for Priya’s angle compared to Clare’s? What was the same, and what was different?"
+        ],
+        "stamps": [
+          "The pairs sum to about 180 degrees because they started out as a straight angle and were cut apart (IM).",
+          "Both times we used one known angle and what the pair should add up to; the sums were 180 for Clare and 90 for Priya (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Put one piece on the other. Are they the same size?” If they stall: “Is the narrow piece bigger or smaller than a right angle?” Let the student reread it.",
+        "Ask: “Close to what? What did the two pieces start as?” If they stall, put the pieces back together. Let the student say the sum is about 180.",
+        "Ask: “Your cut doesn’t need to be square. Can you try a slant?” Let the student cut at a slant and compare the two pieces."
+      ]
+    },
+    "2.3": {
+      "stamp": "Complementary angles have measures that add to 90 degrees; supplementary angles, to 180. Subtract the known angle from 90 or 180 to find the other.",
+      "exemplar": {
+        "imResponse": [
+          "1. Angle \\(BCA\\) has a measure of 30 degrees. Angle \\(BCD\\) has a measure of 90 degrees.",
+          "2. Angle \\(ACD\\) has a measure of 60 degrees since it is the angle left when angle \\(BCA\\) is removed from angle \\(BCD\\) and \\(90-30=60\\).",
+          "3. Angle \\(LOK\\) has a measure of 37 degrees. Angle \\(LOM\\) has a measure of 180 degrees.",
+          "4. Angle \\(KOM\\) is 143 degrees since that is what is left when removing angle \\(LOK\\) from angle \\(LOM\\) and \\(180-37=143\\).",
+          "5. \\(26^\\circ\\) since \\(90-64=26\\).",
+          "6. \\(104^\\circ\\) since \\(180-76=104\\)."
+        ],
+        "strongSentence": "Angles LOK and KOM make a straight angle, so their measures add to 180 degrees. Angle KOM is 143 degrees, because 180 − 37 = 143. Angles CAD and DAB make a right angle, so their measures add to 90 degrees. Angle CAD is 26 degrees, because 90 − 64 = 26.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 52,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Read the protractor: angle BCA is 30 degrees and angle BCD is 90 (IM).",
+        "Subtract from the right angle: angle ACD is 90 − 30 = 60 degrees (IM).",
+        "Subtract from the straight angle: angle KOM is 180 − 37 = 143 degrees (IM).",
+        "Write an equation with an unknown: 37 + x = 180 (IM).",
+        "Use the given angle and the whole: angle CAD is 90 − 64 = 26 degrees, and angle SOP is 180 − 76 = 104 (IM).",
+        "Find more pairs: angles OKN and OKL are complementary, because the rectangle’s corner at K is a right angle (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Getting stuck on angle ACD because it can’t be read off the protractor (IM).",
+          "bpq": "What do angles BCA and ACD have to add up to?"
+        },
+        {
+          "error": "Subtracting from the wrong whole: angle CAD as 180 − 64.",
+          "bpq": "What does angle BAC measure? How do you know?"
+        },
+        {
+          "error": "Giving the number without which angles or why: “143. I did 180 minus.”",
+          "bpq": "Which two angles? What do they make, and what do they add to?"
+        }
+      ],
+      "reads": {
+        "r1": "Angle measures: some from the protractor pictures, some without moving the protractor, and two with no protractor.",
+        "r2": "Angles BCA, BCD, LOK and LOM from the protractors. Angle BAC is a right angle; 64 degrees; point O on line RS; 76 degrees.",
+        "r3": "Two angles that make a right angle add to 90 degrees; two that make a straight angle add to 180."
+      },
+      "monitor": {
+        "directionsCfs": "For each angle, explain: “Angles ___ and ___ make a ___ angle, so their measures add to ___ degrees.”",
+        "grouping": "Pairs: IM’s reminder about straight and right angles, Three Reads, 3–4 minutes of quiet work, then partners and the whole class (IM).",
+        "strategies": "Who writes an equation like 37 + x = 180 and who subtracts, 180 − 37 (IM). Who subtracts from the wrong whole, like 180 − 64. Who says only the number."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which other problem was like finding angle CAD? How?",
+          "Which other problem was like finding angle SOP? How?",
+          "Which angles in this activity were supplementary angles?",
+          "Which angles in this activity were complementary angles?"
+        ],
+        "stamps": [
+          "Complementary describes a pair of angles whose measures sum to 90 degrees; supplementary, a pair whose measures sum to 180 degrees (IM).",
+          "Angles SOP and POR are supplementary, and so are LOK and KOM. Angles CAD and DAB are complementary, and so are ACD and BCA (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “What do angles BCA and ACD have to add up to?” If they stall: “What does angle BCD measure?” Let the student find angle ACD.",
+        "Ask: “What does angle BAC measure? How do you know?” If they stall: “Is angle BAC a straight angle or a right angle?” Let the student redo angle CAD.",
+        "Ask: “Which two angles? What do they make, and what do they add to?” If they stall, trace the line with them. Let the student say it with the frame."
+      ]
+    }
+  }
+}

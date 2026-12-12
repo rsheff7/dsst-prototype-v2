@@ -1,0 +1,478 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 7.7.1.",
+  "Crux is 3.3 (Vertical Angles), the longest activity (15 minutes) and the one with the lesson’s new term. Students draw two intersecting lines, measure the four angles, and make a conjecture. 3.2 (nonadjacent complementary and supplementary angles) comes first; 3.4 is optional practice.",
+  "IM’s English-learner support for 3.3 is MLR2 Collect and Display, and IM lists the routine for 3.3. IM places it in the launch (“As students work…”) and returns to the display in the lesson synthesis. The run-routine (m7) follows IM’s support; the breakdown (m8) is the catalog’s “words go unrecorded.” Three Reads is in the plan as for every crux.",
+  "Testable object: the group conjecture, each group’s statement about the angle measures at an intersection, backed by everyone’s measured drawings. IM’s synthesis tests it on its own figure (four pairs of vertical angles, including angles FJI and HJG).",
+  "Goal: IM gives three learning goals. The cool-down tests goal 3 in its first two questions (name complementary and supplementary pairs that are not adjacent) and goal 2 in the third (draw a vertical angle and label it with its measure, which needs vertical angles to be equal). The CLO rests on goal 2, the crux’s goal; goal 3 is carried by 3.2 and the lesson synthesis’s first question. Goal 1 (the term) is in the precise terms.",
+  "unit.json’s language progression names Lesson 3 for “interpret: situations involving intersecting lines in order to form a conjecture,” which is 3.3. IM’s goal 2 names the function: generalize (orally and in writing). Terminology for Lesson 3: vertical angles, intersect and vertex (of an angle), all receptive; no productive terms.",
+  "IM’s own moments: a and b both 90 in the warm-up (m1); short rays on the protractor (m2); the “make a straight line” definition from 3.2’s launch (m3); measures at the ends of the rays (m4); intersecting read as perpendicular (m5); the Collect and Display support (m7, m8); only adjacent supplementary angles noticed (m9); angles FJI and HJG (m10); not seeing relationships in 3.4 (m11). Premo’s: the language moment (m6) and c read as 138 in 3.4 (m12).",
+  "Math checked by hand. Warm-up: a = 180 − b always true; a − 180 = b only when a = 180 and b = 0; 360 = 2a + 2b is 2(a + b) = 2 × 180; a = 90 and b = 90 fails for a = 100, b = 80. 3.2: no measures are printed. In IM’s figure the parallelogram’s angles measure about 56 and 124 degrees and the triangle’s acute angles about 20 and 70; Premo’s text gives no measures for it. 3.4: 180 − 134 = 46, 90 − 44 = 46; 90 − 51 = 39 twice; 180 − 129 = 51, 180 − 95 − 34 = 51; c = 90 − 42 = 48, CBW = 180 − 67 − 65 = 48; 90 − 37 = 53, 180 − 127 = 53. 180 − 42 = 138 is the misread c. Cool-down: 40 + 50 = 90, 62 + 28 = 90; 90 + 90 = 180, 125 + 55 = 180, 140 + 40 = 180.",
+  "Premo text writes “degrees” in words and angle names in plain letters, so nothing typed by hand reaches Collab.",
+  "IM’s 3.2 narrative says “and and”, and its alt text spells “futher”; both kept as IM writes them in the IM layer."
+ ],
+ "crux": "3.3",
+ "cruxWhy": "3.3 is where students draw intersecting lines, measure all four angles, and generalize: vertical angles have equal measures. The cool-down’s third question needs it. IM’s language support for 3.3 is Collect and Display.",
+ "object": {
+  "name": "the group conjecture",
+  "what": "Each group’s statement about the angle measures at an intersection, backed by everyone’s measured drawings. The synthesis tests it on IM’s figure, and the lesson keeps it on display."
+ },
+ "goal": "Students measure the angles where two lines intersect and generalize: vertical angles have equal measures. They say it out loud and in writing.",
+ "rigorCheck": "Does every student still measure their own drawing, and does every group still say which angles match and why?",
+ "watchFor": {
+  "3.1": "“a and b are both 90, so all of them are true.”",
+  "3.2": "“None of these angles touch, so none are supplementary.”",
+  "3.3": "“The 140 goes here,” written at the end of a ray with no arc.",
+  "3.4": "“c is 138, because 180 minus 42.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "3.1",
+   "kind": "im-misconception",
+   "see": "A student writes “true” beside every statement: “a and b are 90, so they all work.”",
+   "means": "Testing values is a good move. But a + b = 180 has many solutions, and a statement must hold for all of them.",
+   "say": "Could a be 100? What would b be then?",
+   "dont": "Tell them which statements are false.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may assume \\(a\\) and \\(b\\) both have a value of 90. Explain that this may be true, but that it is also possible that \\(a\\) and \\(b\\) are not equal to each other.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for another pair of values that adds to 180",
+    "Let the student test each statement with the new pair",
+    "Didn’t mark the statements for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "3.2",
+   "kind": "im-misconception",
+   "see": "A student’s protractor covers the whole angle at B. The sides stop before the scale: “I can’t read it.”",
+   "means": "They place the protractor well. The sides are too short to reach the numbers.",
+   "say": "How could you make the sides long enough to read?",
+   "dont": "Read the measure for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may struggle to use a protractor to measure angles when the rays are not drawn long enough to reach the edge of the protractor. Prompt them to extend the sides of the angle using a straightedge."
+  },
+  {
+   "id": "m3",
+   "activityId": "3.2",
+   "kind": "im-misconception",
+   "see": "A student looks at the quadrilateral: “None of these angles make a straight line together, so none are supplementary.”",
+   "means": "They use the picture from the last lesson: two angles side by side. The definition only asks that the measures add to 180 degrees.",
+   "say": "Does the definition say the angles have to touch?",
+   "dont": "Point to the pairs that are supplementary.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If students include in their definitions the idea that the angles need to be adjacent (for example, that they “make a straight line” or “make a right angle”), point out that while that was true for all the examples they have seen so far, that was not a part of the definition.",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the definition",
+    "Asked how to test two angles that don’t touch",
+    "Didn’t name any pair for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "3.3",
+   "kind": "im-misconception",
+   "see": "A student writes 140 and 40 near the ends of two rays, where they read the protractor. There are no arcs.",
+   "means": "Their measures may be right. But each ray is a side of two angles, so no one can tell which angle each number belongs to.",
+   "say": "Which angle did you measure? Show me with an arc.",
+   "dont": "Draw the arcs for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may label the angle measures toward the end of the rays, where they read the number from the protractor. This is not precise enough, because two different angles share each ray.",
+   "rehearse": true,
+   "criteria": [
+    "Asked which angle each number belongs to",
+    "Had the student mark each angle with an arc",
+    "Didn’t mark the arcs for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "3.3",
+   "kind": "im-misconception",
+   "see": "Every drawing in a group is a plus sign: “All four angles are 90. They’re all the same.”",
+   "means": "Their measures are right for their drawings. They read “intersecting” as “perpendicular,” so they never see two sizes.",
+   "say": "Can two lines cross without making a right angle?",
+   "dont": "Draw a slanted pair of lines for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may think that “intersecting” means “perpendicular.” In this activity, it is important for students to examine some examples of vertical angles made by intersecting lines that are not perpendicular."
+  },
+  {
+   "id": "m6",
+   "activityId": "3.3",
+   "kind": "language",
+   "see": "In group talk, a student points across the X twice: “These two are the same. And these.”",
+   "means": "They have the conjecture. They need to say which angles, where they are, and that it happens when two lines intersect.",
+   "byBand": {
+    "emerging": {
+     "say": "Which two? Show me, then say it with the frame.",
+     "move": "They point to two angles across the intersection, then say “vertical angles, both measure ___ degrees.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark each pair of vertical angles with matching arcs, then trace across the intersection with a finger."
+    },
+    "developing": {
+     "say": "Where are the matching angles? Say it with the frame.",
+     "move": "With the supports for their level, they tell the group which angles match and where. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They color each pair of vertical angles and write the measures inside the arcs."
+    },
+    "expanding": {
+     "say": "Say your conjecture. Will it work for any two lines?",
+     "move": "They state the conjecture for any intersecting lines, then check it against a groupmate’s drawing. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They hold their drawing beside a groupmate’s and point to the matching pairs in both."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level which angles match and where",
+    "Matched the way in to the student’s level",
+    "Didn’t say the conjecture for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "3.3",
+   "kind": "run-routine",
+   "routine": "MLR2: Collect and Display",
+   "see": "Groups are comparing drawings. A blank chart is up, titled “What we notice at an intersection.”",
+   "means": "Collect and Display writes students’ own words where everyone can see them. IM collects the words they use for angle relationships, then reuses them once “vertical angles” is defined.",
+   "say": "What do you notice about the angles? Say it your way.",
+   "runSheet": [
+    {
+     "step": "As groups compare, listen for words, gestures and phrases about the angles (IM)."
+    },
+    {
+     "step": "Write their words on the chart as they say them, with a sketch: “across from,” “the same,” “add to 180.”"
+    },
+    {
+     "step": "Group the words: angles next to each other, angles across from each other."
+    },
+    {
+     "step": "After you define vertical angles, ask which words on the chart describe them (IM)."
+    },
+    {
+     "step": "Keep the chart up for the rest of the lesson, and point to it when students explain (IM)."
+    }
+   ],
+   "dont": "Write the textbook definition instead of their words.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "As students work, listen for and collect vocabulary, gestures, and phrases that students use to describe the relationships they notice between angles",
+   "rehearse": true,
+   "criteria": [
+    "Wrote students’ own words, with a sketch",
+    "Grouped the words by which angles they describe",
+    "Asked which words describe vertical angles"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "3.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "A student says: “They’re like a bow tie. The ones across match.” The teacher nods and keeps walking. The chart is still blank.",
+   "means": "That is the conjecture, in the student’s words, and it is gone. The synthesis needs those words to connect to “vertical angles.”",
+   "say": "Say that again. I want “bow tie” on our chart.",
+   "dont": "Wait to write it until someone says “vertical angles.”",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The teacher listens for, and scribes, the student output",
+   "rehearse": true,
+   "criteria": [
+    "Wrote the student’s words on the chart as said",
+    "Added a sketch showing which angles they meant",
+    "Didn’t wait for the formal term"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "3.3",
+   "kind": "im-misconception",
+   "see": "A group writes their conjecture: “The angles next to each other add to 180.”",
+   "means": "That is true and they found it from their measures. It is the last lesson’s idea; the new pattern is across the intersection.",
+   "say": "Is there another pattern? Look across the intersection.",
+   "dont": "Tell them the opposite angles are equal.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Because of the focus of the previous activity, students will likely notice that there are adjacent supplementary angles in their drawings. Encourage them to look for any other patterns they can find."
+  },
+  {
+   "id": "m10",
+   "activityId": "3.3",
+   "kind": "im-misconception",
+   "see": "In the synthesis, a student looks at the second figure: “FJI and HJG can’t be vertical. There’s a ray in the way.”",
+   "means": "They look for a clean X. Angle HJG has ray JK inside it, but its sides are still opposite the sides of angle FJI.",
+   "say": "Trace the sides of angle FJI. Where do the lines keep going?",
+   "dont": "Erase or cover ray JK for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "In particular, students may have trouble seeing that angles \\(FJI\\) and \\(HJG\\) are vertical angles."
+  },
+  {
+   "id": "m11",
+   "activityId": "3.4",
+   "kind": "im-misconception",
+   "see": "A student stares at the figure for angle CBW: “There are too many lines. I don’t know where to start.”",
+   "means": "They see the angles but not how they relate. Naming a relationship gives them a way in.",
+   "say": "Which angles here make a straight angle together?",
+   "dont": "Write the equation for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If students struggle to see relationships of angles in figures, prompt students to look for complementary, supplementary, or vertical angles."
+  },
+  {
+   "id": "m12",
+   "activityId": "3.4",
+   "kind": "student-thinking",
+   "see": "A student writes “c = 138” in column A, row 4. Their partner has 48.",
+   "means": "They subtracted from 180, which works on a line. Here c and the 42-degree angle fill a right angle, marked with a small square.",
+   "say": "What does the small square tell you?",
+   "dont": "Tell them to use 90.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "3.1",
+   "type": "error",
+   "says": "“a and b are both 90, so they all work.”",
+   "why": "They test one pair of values and stop.",
+   "shows": "They test statements with values. Trying a second pair is next.",
+   "from": "im",
+   "evidence": "Some students may assume \\(a\\) and \\(b\\) both have a value of 90."
+  },
+  {
+   "activityId": "3.1",
+   "type": "almost",
+   "says": "“a − 180 = b could be true, so it must be true.”",
+   "why": "They find one case that works, which is a real check.",
+   "shows": "They test a statement. Must be true means it works for every pair.",
+   "from": "im",
+   "evidence": "All of the given statements could be true so students may be quick to say each of them must be true."
+  },
+  {
+   "activityId": "3.1",
+   "type": "build",
+   "says": "“360 is 2 times 180, and 2a + 2b is 2 times a + b.”",
+   "why": "They see the structure: both sides of a + b = 180 doubled.",
+   "shows": "They use structure to see equivalent equations.",
+   "from": "im",
+   "evidence": "The equation can be rewritten \\(2 \\boldcdot 180 = 2(a+b)\\) using the distributive property."
+  },
+  {
+   "activityId": "3.2",
+   "type": "error",
+   "says": "“None of these angles touch, so none are supplementary.”",
+   "why": "Every supplementary pair they have seen so far was adjacent.",
+   "shows": "They know supplementary angles make 180 degrees. Testing angles that don’t touch is next.",
+   "from": "im",
+   "evidence": "point out that while that was true for all the examples they have seen so far, that was not a part of the definition."
+  },
+  {
+   "activityId": "3.2",
+   "type": "almost",
+   "says": "“Angle A is 60 and angle B is 130. Not quite 180.”",
+   "why": "Their readings are a little off, often from sides too short to reach the scale.",
+   "shows": "They add a pair to test it. Measuring more carefully is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.2",
+   "type": "build",
+   "says": "“I measured angles F and G. They add to 90, so they’re complementary.”",
+   "why": "They measure each angle and add the pair.",
+   "shows": "They test angles that are not adjacent by their measures.",
+   "from": "im",
+   "evidence": "In the triangle, there is one pair of complementary angles"
+  },
+  {
+   "activityId": "3.2",
+   "type": "build",
+   "says": "“I traced angle A and set it next to angle B. They make a straight line.”",
+   "why": "They move one angle beside the other with tracing paper.",
+   "shows": "They make nonadjacent angles adjacent to test them.",
+   "from": "im",
+   "evidence": "trace the legs of an angle with tracing paper and align its vertex and one leg with another angle to see if the two angles, when adjacent, form a straight angle or a right angle."
+  },
+  {
+   "activityId": "3.3",
+   "type": "error",
+   "says": "“140” and “40” written at the ends of two rays, with no arcs.",
+   "why": "They write each number where they read it on the protractor.",
+   "shows": "They can measure. Marking which angle with an arc is next.",
+   "from": "im",
+   "evidence": "Some students may label the angle measures toward the end of the rays, where they read the number from the protractor."
+  },
+  {
+   "activityId": "3.3",
+   "type": "almost",
+   "says": "“All four angles are 90. They’re all the same.”",
+   "why": "They drew perpendicular lines, reading “intersecting” as “perpendicular.”",
+   "shows": "Their measures are right. A slanted pair of lines shows two sizes.",
+   "from": "im",
+   "evidence": "Some students may think that “intersecting” means “perpendicular.”"
+  },
+  {
+   "activityId": "3.3",
+   "type": "almost",
+   "says": "“The angles next to each other add to 180.”",
+   "why": "They found the last lesson’s pattern in their measures.",
+   "shows": "They find supplementary angles. Looking across the intersection is next.",
+   "from": "im",
+   "evidence": "students will likely notice that there are adjacent supplementary angles in their drawings."
+  },
+  {
+   "activityId": "3.3",
+   "type": "language",
+   "says": "“These two are the same. And these.”",
+   "why": "The conjecture is ahead of the words for it.",
+   "shows": "They see which angles match. Naming them, and where they are, is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.3",
+   "type": "build",
+   "says": "“The angles across from each other will always be equal.”",
+   "why": "They compare many drawings and generalize.",
+   "shows": "They make a conjecture from repeated measurements.",
+   "from": "im",
+   "evidence": "Possible conjecture: “The angles across from each other will always be equal.”"
+  },
+  {
+   "activityId": "3.3",
+   "type": "stretch",
+   "says": "“Both of them are supplementary to the same angle, so they have to be equal.”",
+   "why": "They explain the conjecture with supplementary angles.",
+   "shows": "They reason about why, not only that, vertical angles match.",
+   "from": "im",
+   "evidence": "If there are students who can use supplementary angles to explain why vertical angles have equal measures, put them last in the sequence."
+  },
+  {
+   "activityId": "3.3",
+   "type": "error",
+   "says": "“FJI and HJG aren’t vertical angles. There’s a ray in the way.”",
+   "why": "They look for a clean X, and ray JK sits inside angle HJG.",
+   "shows": "They know vertical angles are across from each other. Following the lines is next.",
+   "from": "im",
+   "evidence": "students may have trouble seeing that angles \\(FJI\\) and \\(HJG\\) are vertical angles."
+  },
+  {
+   "activityId": "3.4",
+   "type": "error",
+   "says": "“c is 138, because 180 minus 42.”",
+   "why": "They subtract from 180 without checking the right-angle mark.",
+   "shows": "They use a relationship to find an angle. Choosing the right one is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.4",
+   "type": "build",
+   "says": "“Angles C and E are supplementary, so E is 180 minus 129, or 51 degrees.”",
+   "why": "They name the relationship, then subtract.",
+   "shows": "They use supplementary angles that are not adjacent to find a measure.",
+   "from": "im",
+   "evidence": "Listen for students who refer to the relationships between angles and those who identify complementary, supplementary, or vertical angles."
+  }
+ ],
+ "predict": {
+  "context": "Each student draws two intersecting lines and measures the four angles. Groups compare drawings and write a conjecture.",
+  "question": "What will groups’ conjectures say, and which angles will they name?",
+  "countQuestion": "How many groups will say the angles across from each other are equal?",
+  "countUnit": "groups will say the angles across from each other are equal.",
+  "tell": "If few do, groups will stop at “next to each other add to 180.” Ask them to look across the intersection.",
+  "activityIds": [
+   "3.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR2: Collect and Display",
+  "phase": "launch",
+  "produceToday": [
+   "vertical angles",
+   "intersect",
+   "conjecture",
+   "across from",
+   "equal",
+   "supplementary",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In group talk, they point to two angles across the intersection and say their measures. Their words and gestures go on the chart. They can work it out first in any language they share with a partner.",
+    "frame": "The vertical angles ___ and ___ both measure ___ degrees.",
+    "does": "They can show which angles at an intersection match.",
+    "reaching": "Naming a pair of vertical angles and saying their measures are the same.",
+    "stretch": "When two lines intersect, the vertical angles are always ___."
+   },
+   "developing": {
+    "entry": "In group talk, they tell the group which angles match in their drawing, with their supports. Their words go on the chart. They can work it out first in any language they share with a partner.",
+    "frame": "When two lines intersect, the vertical angles have ___ measures. In my drawing, ___ and ___ both measure ___ degrees.",
+    "does": "They can say which angles have equal measures in their own drawing.",
+    "reaching": "Stating the conjecture for any two intersecting lines, with their drawing as evidence.",
+    "stretch": "My conjecture also works when the intersecting lines are not perpendicular, because ___."
+   },
+   "expanding": {
+    "entry": "In the synthesis, they state the group conjecture, then explain why it holds using supplementary angles. They can work it out first in any language they share with a partner.",
+    "frame": "My conjecture is that ___, because each angle in a pair of vertical angles is ___ to the same angle.",
+    "does": "They can state a conjecture in their own words.",
+    "reaching": "Explaining why vertical angles are equal, not only that they are.",
+    "stretch": "Our drawings all fit the conjecture, but it is true for every pair of intersecting lines, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "3.4",
+   "note": "Optional in IM. Skip it if 3.3 runs long; the cool-down names pairs and draws an angle, with no row game."
+  },
+  {
+   "activityId": "3.1",
+   "note": "If short, poll all four statements, then discuss only the second and fourth. Keep it to 5 minutes."
+  },
+  {
+   "activityId": "3.2",
+   "note": "If short, share one pair from each figure. Keep the protractor demonstration: 3.3 needs it."
+  },
+  {
+   "activityId": "3.3",
+   "note": "Three Reads adds about 2 minutes; fold it into IM’s read-twice launch. Never cut the conjecture share or IM’s figure."
+  }
+ ],
+ "neverCut": [
+  "Every student draws and measures their own lines",
+  "Lines that are not perpendicular",
+  "Each group states a conjecture",
+  "Students’ words on the chart, linked to “vertical angles”"
+ ],
+ "inClass": {
+  "launch": "Draw two lines that cross. Measure all four angles. What do you notice?",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m4",
+   "m6",
+   "m8"
+  ],
+  "sequence": [
+   "A group whose conjecture is about adjacent angles adding to 180 degrees",
+   "A group whose conjecture is that the angles across from each other are equal",
+   "A group who explains it with supplementary angles (IM: last)"
+  ]
+ },
+ "beforeClass": [
+  "Geometry toolkits for every student: protractor, straightedge and tracing paper (IM).",
+  "For 3.2: printed, enlarged copies of the quadrilateral and triangle for students who need them (IM).",
+  "For 3.3’s launch: two meter sticks, to show lines that intersect and lines that don’t (IM).",
+  "For 3.3: a chart titled “What we notice at an intersection,” to write students’ words as they work.",
+  "For 3.3’s synthesis: IM’s two figures of intersecting lines, for all to see (IM)."
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "code": "7.7.3",
+ "title": "Nonadjacent Angles",
+ "section": "Angle Relationships",
+ "goals": [
+  {
+   "text": "Comprehend the term “vertical angles” (in spoken and written language) refers to a pair of angles created by two intersecting lines.",
+   "modes": []
+  },
+  {
+   "text": "Generalize (orally and in writing) that the opposite angles created by two intersecting lines have equal angle measures.",
+   "modes": [
+    "orally",
+    "in writing"
+   ]
+  },
+  {
+   "text": "Use reasoning about angle measures to identify complementary or supplementary angles that are not adjacent.",
+   "modes": []
+  }
+ ],
+ "targets": [
+  "I can determine if angles that are not adjacent are complementary or supplementary.",
+  "I can explain what vertical angles are in my own words."
+ ],
+ "narrative": [
+  "In this lesson, students see that angles do not need to be adjacent to be complementary or supplementary. Students are also introduced to and begin to use the term vertical angles for describing the opposite angles formed when two lines cross (MP6). They examine multiple examples and see that the vertical angles have equal measures. Students can relate this understanding to the fact that both angles in a pair of vertical angles are supplementary to the same angle in between, but in grade 7 students do not need to be able to give a formal geometric proof that vertical angles must have equal measures. As students see different ways of making pairs of supplementary angles in two lines crossing, they engage in MP7."
+ ],
+ "materials": [
+  "Geometry toolkits"
+ ],
+ "preparation": [],
+ "standards": {
+  "buildingOn": [],
+  "addressing": [
+   "7.EE.A",
+   "7.G.B.5"
+  ],
+  "buildingTowards": []
+ },
+ "activities": [
+  {
+   "id": "3.1",
+   "slot": "warm-up",
+   "title": "Finding Related Statements",
+   "minutes": 5,
+   "purpose": null,
+   "purposeEvidence": null,
+   "routines": [],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.EE.A"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In the previous unit, students worked extensively with writing equations in equivalent forms, for example, rewriting \\(2x+50=7\\) as \\(2x=7-50\\). A new wrinkle here is that each equation has two variables. Equations with more than one variable will be studied extensively in grade 8, but here we are using the concrete context of geometry to help make sense of it.",
+    "The purpose of this warm-up is for students to use structure to reason about equivalent equations. In this unit, students will write equations to represent how angles are related to each other, and this warm-up helps prepare for that work.",
+    "All of the given statements could be true so students may be quick to say each of them must be true. Ask these students if there is a case when that particular statement would not be true for possible values for \\(a\\) and \\(b\\). As students discuss their responses with a partner, monitor for students who correctly answered each question to share during the whole-class discussion."
+   ],
+   "launch": [
+    "Arrange students in groups of 2.",
+    "Ask students, “If we know for sure that \\(a+b=180\\), what are some possible values of \\(a\\) and \\(b\\)?” Give students 30 seconds of quiet think time, and then ask several students to share their responses. Some examples are \\(a=90\\) and \\(b=90\\), \\(a=0\\) and \\(b=180\\), and \\(a=10\\) and \\(b=170\\). Tell students that in this activity, we know for sure that \\(a+b=180\\), but we don’t know the exact values of \\(a\\) and \\(b\\).",
+    "Give students 2 minutes of quiet work time followed by 1 minute to discuss their responses with a partner. Follow with a whole-class discussion."
+   ],
+   "task": [
+    "Given \\(a\\) and \\(b\\) are numbers, and \\(a+b=180\\), which statements also must be true?",
+    "\\(a=180-b\\)",
+    "\\(a-180=b\\)",
+    "\\(360=2a+2b\\)",
+    "\\(a=90\\) and \\(b=90\\)"
+   ],
+   "response": [
+    "1. True. Students might reason inductively using several examples or draw a diagram showing the relationship between \\(a\\), \\(b\\), and 180.",
+    "2. Not always true (\\(a=90\\) and \\(b=90\\), for example), but could be true (\\(a=180\\) and \\(b=0\\)).",
+    "3. True. The equation can be rewritten \\(2 \\boldcdot 180 = 2(a+b)\\) using the distributive property. Since twice 180 and twice \\(a+b\\) are equal, it must be true that 180 and \\(a+b\\) are equal.",
+    "4. Not always true (\\(a=100\\) and \\(b=80\\) for example), but could be true."
+   ],
+   "misconceptions": [
+    "Some students may assume \\(a\\) and \\(b\\) both have a value of 90. Explain that this may be true, but that it is also possible that \\(a\\) and \\(b\\) are not equal to each other."
+   ],
+   "synthesis": [
+    "Select previously identified students to explain their reasoning for each statement. Poll the class if they agree or disagree after each student shares. If students disagree, allow students to discuss until they come to an agreement. Consider asking some of the following questions while students discuss:",
+    "“Do you have an example that might support this statement being true (or untrue)?”",
+    "“What evidence do you have to support that statement being true (or untrue)?”",
+    "“What other values of \\(a\\) and \\(b\\) might work?”",
+    "“What was done to the equation to make the statement true (or untrue)?”",
+    "If any of the answers the students decide upon are incorrect, give an example of when the statement would not be true."
+   ],
+   "extension": null,
+   "ell": [],
+   "access": []
+  },
+  {
+   "id": "3.2",
+   "slot": "activity",
+   "title": "Polygon Angles",
+   "minutes": 10,
+   "purpose": "new-concept",
+   "purposeEvidence": "In this activity, students see that angles do not need to be adjacent to each other in order to be considered complementary or supplementary.",
+   "routines": [
+    "MLR8: Discussion Supports"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.G.B.5"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this activity, students see that angles do not need to be adjacent to each other in order to be considered complementary or supplementary. Students are given two different polygons and are asked to find complementary and supplementary angles, using any tools in their geometry toolkit. The most likely approaches are:",
+    "measure each angle with a protractor and and look for any that sum to 180 or 90 degrees.",
+    "trace the legs of an angle with tracing paper and align its vertex and one leg with another angle to see if the two angles, when adjacent, form a straight angle or a right angle.",
+    "As students work, monitor for students who use either approach listed or some other strategy. Also, encourage students to use precise vocabulary and language that they learned in previous activities and lessons (MP6)."
+   ],
+   "launch": [
+    "Remind students that in the previous lesson they learned the meaning of complementary and supplementary when describing angles. Invite students to share their definitions of the words and consider displaying the meanings for all to see through the remainder of the class. If students include in their definitions the idea that the angles need to be adjacent (for example, that they “make a straight line” or “make a right angle”), point out that while that was true for all the examples they have seen so far, that was not a part of the definition. Explain that angles do not need to be adjacent to one another to be complementary or supplementary. They just have to sum to 90 or 180 degrees.",
+    "Keep students in the same groups. Provide access to geometry toolkits. Give students 3–4 minutes of quiet work time, followed by partner and whole-class discussions."
+   ],
+   "task": [
+    "Use any useful tools in the geometry toolkit to identify any pairs of angles in these figures that are complementary or supplementary.",
+    "[image: A quadrilateral and a triangle. Please ask for futher assistance.] [image: Expand image]"
+   ],
+   "response": [
+    "In the quadrilateral, there are four pairs of supplementary angles:",
+    "Angle \\(BAD\\) is supplementary with angle \\(ABC\\).",
+    "Angle \\(BAD\\) is also supplementary with angle \\(ADC\\).",
+    "Angle \\(BCD\\) is supplementary with angle \\(ABC\\).",
+    "Angle \\(BCD\\) is also supplementary with angle \\(ADC\\).",
+    "In the triangle, there is one pair of complementary angles: angle \\(EFG\\) is complementary with angle \\(EGF\\)."
+   ],
+   "misconceptions": [
+    "Some students may struggle to use a protractor to measure angles when the rays are not drawn long enough to reach the edge of the protractor. Prompt them to extend the sides of the angle using a straightedge."
+   ],
+   "synthesis": [
+    "Select previously identified students to share their answers and reasoning. If possible, have a student demonstrate each method for finding pairs of angles: measuring with a protractor or using tracing paper. Ensure that correct use of a protractor to find the measure of an angle is clearly and carefully demonstrated. This will help all students prepare for the next activity where everyone will be using a protractor."
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR8: Discussion Supports",
+     "phase": "synthesis",
+     "domains": [
+      "speaking"
+     ],
+     "principles": [
+      "support-sense-making"
+     ],
+     "text": "Speaking: MLR8 Discussion Supports. Use this routine to support whole-class discussion. After each student demonstrates a method for finding pairs of angles (measuring with a protractor or using tracing paper), invite students to turn to a partner to restate what they heard, using precise mathematical language. Select one or two students to share with the class. Ask the original speaker if their peer was accurately able to restate their method. This will provide more students with an opportunity to describe methods for finding pairs of angles using mathematical language.",
+     "principleLine": "Design Principle(s): Support sense-making"
+    }
+   ],
+   "access": [
+    {
+     "area": "Action and Expression",
+     "title": "Internalize Executive Functions",
+     "text": "Action and Expression: Internalize Executive Functions. Provide students with a printed enlarged version of the figures in the student task statement.",
+     "supports": [
+      "Language",
+      "Organization"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3.3",
+   "slot": "activity",
+   "title": "Vertical Angles",
+   "minutes": 15,
+   "purpose": "new-concept",
+   "purposeEvidence": "The purpose of this activity is for students to learn about vertical angles.",
+   "routines": [
+    "MLR2: Collect and Display"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.G.B.5"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "The purpose of this activity is for students to learn about vertical angles. Each student draws two intersecting lines and measures the four resulting angles. Then, students examine multiple examples to come up with a conjecture for any relationships they noticed (MP8). Because of the focus of the previous activity, students will likely notice that there are adjacent supplementary angles in their drawings. Encourage them to look for any other patterns they can find."
+   ],
+   "launch": [
+    "Arrange students in groups of 2–4. Provide access to geometry toolkits.",
+    "Ask students to read the task statement quietly to themselves. Then, ask them to read it again and underline any words that they are uncertain about. Invite students to share any words they underlined and record them for all to see. Before students start working, explain the meaning of any word they identified, which may include:",
+    "intersecting—Some students may think that “intersecting” means “perpendicular.” In this activity, it is important for students to examine some examples of vertical angles made by intersecting lines that are not perpendicular. Consider holding up two meter sticks to demonstrate several examples of two lines that intersect versus two lines that do not intersect. Clarify that intersecting lines do not have to be perpendicular.",
+    "conjecture—Explain that a conjecture is a statement we think is true but aren’t certain about. It is more than just a guess. A conjecture could be a guess that is based on some evidence.",
+    "Give students 2–3 minutes to draw and measure the figure. Remind them to draw arcs to label the degree measures of their angles. Follow with small-group and whole-class discussions."
+   ],
+   "task": [
+    "Use a straightedge to draw two intersecting lines. Use a protractor to measure all four angles whose vertex is located at the intersection.",
+    "Compare your drawing and measurements to the people in your group. Make a conjecture about the relationships between angle measures at an intersection."
+   ],
+   "response": [
+    "Answers vary. Possible conjecture: “The angles across from each other will always be equal.”"
+   ],
+   "misconceptions": [
+    "Some students may label the angle measures toward the end of the rays, where they read the number from the protractor. This is not precise enough, because two different angles share each ray. Remind students about drawing arcs to clarify which angle they measured."
+   ],
+   "synthesis": [
+    "The goal of this discussion is for students to see that two intersecting lines form vertical angles, and the angles across from each other are congruent. Select students to share their conjectures. If there are students who can use supplementary angles to explain why vertical angles have equal measures, put them last in the sequence.",
+    "Define vertical angles as a pair of angles, formed by two intersecting lines, that are opposite each other.",
+    "Display the image and ask students to identify four pairs of vertical angles. In particular, students may have trouble seeing that angles \\(FJI\\) and \\(HJG\\) are vertical angles.",
+    "[image: Two images, various angles.] [image: Expand image]",
+    "Although students don’t need to know a proof that vertical angles always have the same measure, it may be helpful to show one way to understand why they are. In the image. . .",
+    "Angles \\(AED\\) and \\(AEC\\) are supplementary, so the sum of their measures is 180 degrees.",
+    "Angles \\(AEC\\) and \\(CEB\\) are also supplementary, so the sum of their measures is also 180 degrees.",
+    "If we take angle \\(AEC\\) away from the straight angles, we see that angles \\(AED\\) and \\(CEB\\) must have the same measure."
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR2: Collect and Display",
+     "phase": "launch",
+     "domains": [
+      "speaking"
+     ],
+     "principles": [
+      "optimize-output",
+      "maximize-meta-awareness"
+     ],
+     "text": "Speaking: MLR2 Collect and Display. As students work, listen for and collect vocabulary, gestures, and phrases that students use to describe the relationships they notice between angles (e.g., equivalent, adjacent, right, straight, complementary and supplementary angles, etc.). Organize the responses onto a visual display. Throughout the remainder of the lesson, continue to update the display and remind students to use the display as a resource if needed. During the lesson synthesis, after the term “vertical angles” is introduced, ask students to identify any language on the display that could be used to describe vertical angles.",
+     "principleLine": "Design Principle(s): Optimize output (for explanation); Maximize meta-awareness"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Develop Language and Symbols",
+     "text": "Representation: Develop Language and Symbols. Create and maintain charts to display definitions and examples of vertical angles, intersecting lines, and conjectures.",
+     "supports": [
+      "Conceptual processing",
+      "Memory"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3.4",
+   "slot": "optional",
+   "title": "Row Game: Angles",
+   "minutes": 10,
+   "purpose": "mastery",
+   "purposeEvidence": "This activity gives students an opportunity to practice recognizing complementary, supplementary, and vertical angles and using what they know about those types of angles to find unknown angle measures.",
+   "routines": [
+    "MLR8: Discussion Supports",
+    "Think Pair Share"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.G.B.5"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "This activity gives students an opportunity to practice recognizing complementary, supplementary, and vertical angles and using what they know about those types of angles to find unknown angle measures. Some students may feel comfortable writing equations to show their reasoning, but it is not important that all students use this strategy at this point, as it will be the focus of future lessons. Encourage students to continue using the new vocabulary."
+   ],
+   "launch": [
+    "Arrange students in groups of 2. Make sure students know how to play a row game. Give students 5–6 minutes of partner work time followed by a whole-class discussion."
+   ],
+   "task": [
+    "Find the measure of the angles in one column. Your partner will work on the other column. Check in with your partner after you finish each row. Your answers in each row should be the same. If your answers aren’t the same, work together to find the error and correct it.",
+    "column A",
+    "column B",
+    "\\(P\\) is on line \\(m\\). Find the value of \\(a\\).",
+    "[image: A ray from point P, on line m, creates 2 angles, 134 degrees and a, degrees.] [image: Expand image]",
+    "Find the value of \\(b\\).",
+    "[image: A ray from the vertex of a right angle creates two angles, 44 degrees, b degrees.] [image: Expand image]",
+    "Find the value of \\(a\\).",
+    "[image: Two lines are perpendicular. A ray from the point where they meet creates 2 angles, 51 degrees, a, degrees.] [image: Expand image]",
+    "In right triangle \\(LMN\\), angles \\(L\\) and \\(M\\) are complementary. Find the measure of angle \\(L\\).",
+    "[image: A right triangle L M N. Angle N is 90 degrees, angle M is 51 degrees.] [image: Expand image]",
+    "column A",
+    "column B",
+    "Angle \\(C\\) and angle \\(E\\) are supplementary. Find the measure of angle \\(E\\).",
+    "[image: Quadrilateral C D E F. Angle C, 129 degrees.] [image: Expand image]",
+    "\\(X\\) is on line \\(WY\\). Find the value of \\(b\\).",
+    "[image: Point X is on line W Y. Rays V X and U X form 3 angles, b degrees, 95 degrees, 34 degrees.] [image: Expand image]",
+    "Find the value of \\(c\\).",
+    "[image: Three lines meet, forming 6 angles. The measures are, clockwise, c degrees, 42 degrees, 90 degress, d degrees, b degrees, 90 degrees.] [image: Expand image]",
+    "\\(B\\) is on line \\(FW\\). Find the measure of angle \\(CBW\\).",
+    "[image: Three lines meet, forming 6 angles. The measures are 67 degrees, 65 degrees, blank, blank, blank, blank.] [image: Expand image]",
+    "Two angles are complementary. One angle measures 37 degrees. Find the measure of the other angle.",
+    "Two angles are supplementary. One angle measures 127 degrees. Find the measure of the other angle."
+   ],
+   "response": [
+    "1. 46 degrees",
+    "2. 39 degrees",
+    "3. 51 degrees",
+    "4. 48 degrees",
+    "5. 53 degrees"
+   ],
+   "misconceptions": [
+    "If students struggle to see relationships of angles in figures, prompt students to look for complementary, supplementary, or vertical angles."
+   ],
+   "synthesis": [
+    "Ask students, “Were there any rows that you and your partner did not get the same answer?” Invite students to share how they came to an agreement on the final answer for the problems in those rows.",
+    "Consider asking some of the following questions:",
+    "“Did you and your partner use the same strategy for each row?”",
+    "“What was the same and different about both of your strategies?”",
+    "“Did you learn a new strategy from your partner?”",
+    "“Did you try a new strategy while working on these questions?”"
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR8: Discussion Supports",
+     "phase": "synthesis",
+     "domains": [
+      "speaking"
+     ],
+     "principles": [
+      "optimize-output"
+     ],
+     "text": "Speaking: MLR8 Discussion Supports. Use this routine to support students as they describe their strategies for calculating the unknown angle to their partner. Provide sentence frames such as, “I noticed that _____, so I . . .” or “First, I _____ because . . . .” Encourage students to consider what details are important to share and to think about how they will explain their reasoning using mathematical language. Listen for students who refer to the relationships between angles and those who identify complementary, supplementary, or vertical angles.",
+     "principleLine": "Design Principle(s): Optimize output (for explanation)"
+    }
+   ],
+   "access": []
+  }
+ ],
+ "lessonSynthesis": [
+  "Do supplementary or complementary angles need to be next to one another? (No.) Think of examples where they are not.",
+  "What are vertical angles? (A pair of angles across from one another where two lines cross.)",
+  "What is true about the measures of vertical angles? (The measures are always the same.)",
+  "Display diagrams and definitions of new vocabulary somewhere in the classroom so that students can refer back to them during subsequent lessons. “Vertical angles” is new vocabulary; you might consider also adding “intersecting lines” and “conjecture.” As the unit progresses, new terms can be added."
+ ],
+ "coolDown": {
+  "id": "3.5",
+  "title": "Finding Angle Pairs",
+  "minutes": 5,
+  "task": [
+   "1. Name two pairs of complementary angles in the diagram.",
+   "2. Name two pairs of supplementary angles in the diagram.",
+   "3. Draw another angle to make a pair of vertical angles. Label your new angle with its measure.",
+   "[diagram: six points A, B, C, D, E and F joined by segments AB, AF, BF, BC, CD, CE, DE and FE. Segment BC is horizontal in the middle and FE runs along the bottom. Triangle ABF is on the left: angle \\(BAF\\) is marked \\(40^\\circ\\), angle \\(ABF\\) is marked \\(90^\\circ\\) and angle \\(AFB\\) is marked \\(50^\\circ\\). Angle \\(BFE\\) is marked \\(55^\\circ\\), angle \\(FBC\\) is marked \\(125^\\circ\\) and angle \\(BCE\\) is marked \\(140^\\circ\\). Triangle CDE is on the right: angle \\(CDE\\) is marked \\(62^\\circ\\), angle \\(DCE\\) is marked \\(90^\\circ\\) and angle \\(DEC\\) is marked \\(28^\\circ\\). Angle \\(CEF\\) is marked \\(40^\\circ\\).]"
+  ],
+  "response": [
+   "1. Any two of: Angles \\(BAF\\) and \\(AFB\\), angles \\(CDE\\) and \\(DEC\\), or angles \\(CEF\\) and \\(AFB\\).",
+   "2. Any two of: Angles \\(ABF\\) and \\(DCE\\), angles \\(FBC\\) and \\(BFE\\), angles \\(BCE\\) and \\(CEF\\), or angles \\(BCE\\) and \\(BAF\\).",
+   "3. Answers vary. Extending any two intersecting segments will create a vertical angle that has a measure the same as the angle before extending."
+  ]
+ },
+ "summary": [
+  "When two lines cross, they form two pairs of vertical angles. Vertical angles are across the intersection point from each other.",
+  "[image: Two lines cross, with the 4 angles formed marked.] [image: Expand image]",
+  "Vertical angles always have equal measure. We can see this because they are always supplementary with the same angle. For example:",
+  "[image: Two images. Both images intersecting lines, an obtuse angle, 150 degrees. One image, the angle adjacent counter-clockwise is 30 degrees, the other image, the angle adjacent clockwise is 30 degrees.] [image: Expand image]",
+  "This is always true!",
+  "[image: Two images. Both images intersecting lines, an obtuse angle, b. One image, the angle adjacent counter-clockwise is a, degrees, the other image, the angle adjacent clockwise is c degrees.] [image: Expand image]",
+  "\\(a+b = 180\\) so \\(a = 180-b\\).",
+  "\\(c+b = 180\\) so \\(c = 180-b\\).",
+  "That means \\(a = c\\)."
+ ],
+ "vocabulary": {
+  "receptive": [
+   "vertical angles",
+   "intersect",
+   "vertex (of an angle)"
+  ],
+  "productive": []
+ },
+ "languageUses": [
+  "interpret"
+ ],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/2/7/3/index.html",
+  "https://im.kendallhunt.com/MS/teachers/2/7/3/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 7 Unit 7 (CC BY), transcribed from page images"
+ ]
+}

@@ -1,0 +1,248 @@
+{
+  "code": "7.7.4",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Coordinate (orally and in writing) diagrams and equations that represent the same relationship between angle measures.",
+    "Solve multi-step problems involving complementary, supplementary, and vertical angles, and explain (orally) the reasoning."
+  ],
+  "clo": {
+    "content": "Students will find unknown angles in several steps, from facts a partner shares.",
+    "language": "Students will explain, out loud, each step using supplementary, complementary and vertical angles."
+  },
+  "frames": [
+    "Angles ___ and ___ are ___, so ___. That means angle ___ is ___ degrees.",
+    "I can use this information to find angle ___, because ___."
+  ],
+  "lessonSynthesis": [
+    "If you know that angles \\(a\\) and \\(b\\) are vertical, what equation could you use to represent this angle relationship? (\\(a = b\\))",
+    "If you know that angles \\(c\\) and \\(d\\) are complementary, what equation could you use to represent this angle relationship? (\\(c + d = 90\\))",
+    "If you know that angles \\(e\\) and \\(f\\) are supplementary, what equation could you use to represent this angle relationship? (\\(e + f = 180\\))",
+    "As the situations become more intricate, you can use equations to keep track of what you know so that you can revisit them when you learn more information."
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. Angle \\(BOC=80^\\circ\\). Given angle \\(DOF=120^\\circ\\), angle \\(AOC=120^\\circ\\) because they are congruent vertical angles. Consequently, angles \\(AOB+BOC=120^\\circ\\) because they are adjacent.",
+        "2. Angle \\(COD=60^\\circ\\). Angle \\(COD\\) sums to \\(180^\\circ\\) with angles \\(DOF\\) because the two are supplementary angles."
+      ],
+      "strongSentence": "Angles DOF and AOC are vertical angles, so AOC = 120. That means angle BOC is 80 degrees, because 40 + 80 = 120. Angles COD and DOF are supplementary, so COD + 120 = 180. That means angle COD is 60 degrees.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": true,
+        "words": 43,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "4.1": {
+      "stamp": "A segment is made of smaller pieces, and their lengths add. A length equation is true when both sides name the same piece.",
+      "exemplar": {
+        "imResponse": [
+          "1. True",
+          "2. False",
+          "3. False",
+          "4. True"
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "Angles ___ and ___ are ___, so ___. That means angle ___ is ___ degrees.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Read each side as one piece of the segment: CD + BC is BD, so the first is true (IM).",
+        "AB + BD is AD, which is shorter than CD + AD, so the second is false (IM).",
+        "AC − AB leaves BC, which is longer than AB, so the third is false (IM).",
+        "BD − CD and AC − AB both leave BC, so the fourth is true (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Saying AC − AB = AB is true, as if B were halfway from A to C.",
+          "bpq": "Take AB away from AC. Which piece is left?"
+        },
+        {
+          "error": "Saying AB + BD = CD + AD is true, because both sides seem to cover the whole segment.",
+          "bpq": "Which side is longer than AD by itself?"
+        }
+      ],
+      "reads": {
+        "r1": "Four equations about lengths on one segment. We decide if each is true or false.",
+        "r2": "Points A, B, C and D lie on a segment in that order. AB means the length from A to B.",
+        "r3": "Say which piece of the segment each side names, then compare the pieces."
+      },
+      "monitor": {
+        "directionsCfs": "Give a signal when you decide, and be ready to explain your reasoning (IM).",
+        "grouping": "Alone: 1 minute of quiet think time for each equation, then the whole class (IM).",
+        "strategies": "Who names the piece each side stands for. Who judges by how the drawing looks, like B as the middle of AC."
+      },
+      "synthesis": {
+        "prompts": [
+          "Do you agree or disagree? Why?",
+          "Who can restate this reasoning in a different way?",
+          "Could the same reasoning work for other equations like this one?",
+          "How could we change this equation to make it true?"
+        ],
+        "stamps": [
+          "BD minus CD and AC minus AB both leave BC, so the fourth equation is true.",
+          "AC minus AB is BC, not AB. Changing the right side to BC makes it true."
+        ]
+      },
+      "responses": [
+        "Ask: “Take AB away from AC. Which piece is left?” If they stall: “Is AB the same length as BC?” Let the student say which piece is left.",
+        "Ask: “Which side is longer than AD by itself?” If they stall, have them trace AB, then BD. Let the student see the left side is only AD."
+      ]
+    },
+    "4.2": {
+      "stamp": "Angle facts chain together: each relationship gives a new angle, and the next step uses it. An equation for each step shows the reasoning.",
+      "exemplar": {
+        "imResponse": [
+          "1. \\(b=90^\\circ\\). Possible strategies:",
+          "\\(c=56\\), \\(a=90-56=34\\), \\(b=180-34-56=90\\)",
+          "\\(d=124\\), \\(e=180-124=56\\), \\(c=56\\), \\(a=90-56=34\\), \\(b=180-34-56=90\\)",
+          "\\(a+c=90\\), \\(a+b+c=180\\), \\(b=180-90=90\\)",
+          "2. \\(b=27^\\circ\\). Possible strategies:",
+          "\\(z=63\\), \\(x=63\\), \\(d=180-63=117\\), \\(c=180-117=63\\), \\(a=90\\), \\(b=180-90-63=27\\)",
+          "\\(z=63\\), \\(w=180-63=117\\), \\(x=180-117=63\\), \\(d=180-63=117\\), \\(e=180-117=63\\), \\(c=63\\), \\(a=90\\), \\(b=360-117-63-90-63=27\\)"
+        ],
+        "strongSentence": "Angles z and x are vertical angles, so x = 63. Angles d and x are supplementary, so d + 63 = 180. That means angle d is 117 degrees. Angles c and d are supplementary too, so c = 63. Angles a, b and c make a straight angle. That means angle b is 27 degrees.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 57,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Card 1 from c: a + c = 90, so a = 34; a, b and c make a straight angle, so b = 180 − 34 − 56 = 90 (IM).",
+        "Card 1 from d: e = 180 − 124 = 56, and c = e because they are vertical angles; then a and b as before (IM).",
+        "Card 1 as a group: a + c = 90 and a + b + c = 180, so b = 180 − 90 = 90 (IM).",
+        "Card 2: z = 63, x = 63 (vertical), d = 180 − 63 = 117, c = 180 − 117 = 63, b = 180 − 90 − 63 = 27 (IM).",
+        "Card 2 around the point: e, d, c, a and b make 360, so b = 360 − 117 − 63 − 90 − 63 = 27 (IM).",
+        "Write an equation for each step, and name the relationship beside it (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Not linking the lower half of the second figure to the upper half: supplementary angles don’t have to be next to each other (IM).",
+          "bpq": "Do supplementary angles have to be next to each other?"
+        },
+        {
+          "error": "The data-card partner reads the whole card out, so nobody asks for a fact or explains it.",
+          "bpq": "Cards face down. Share one fact. How would you use it?"
+        },
+        {
+          "error": "Saying b is 90 because it looks like a right angle, with no fact from the card.",
+          "bpq": "What fact would prove that? Ask your partner."
+        },
+        {
+          "error": "Giving numbers with no angles or relationship: “56, so 34. Then 90.”",
+          "bpq": "Which angles, and how are they related?"
+        }
+      ],
+      "reads": {
+        "r1": "One partner has a problem card, the other has a data card. Nobody shows their card; they talk until the problem is solved.",
+        "r2": "Facts about angles: a measure in degrees, or how two angles are related, like vertical or supplementary.",
+        "r3": "They explain how each fact finds another angle, and keep asking until they can find the one they need."
+      },
+      "monitor": {
+        "directionsCfs": "For each fact, say how you use it: “Angles ___ and ___ are ___, so ___.”",
+        "grouping": "Pairs: IM’s demonstration, Three Reads, then a problem card and a data card; trade roles for the second set (IM).",
+        "strategies": "Who starts from different facts, and who writes and solves equations to show their reasoning (IM). Who links the two crossings on the second card through d and x."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did your partner get to b? Which fact came first?",
+          "What equation shows that step?",
+          "How is starting from d different from starting from c?",
+          "On the second card, how did the bottom crossing help with the top?"
+        ],
+        "stamps": [
+          "Each step is an equation: e + d = 180, so e = 56; a + c = 90, so a = 34; then b = 90 (IM).",
+          "Supplementary angles don’t have to be next to each other. Angles d and x link the two crossings (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Do supplementary angles have to be next to each other?” If they stall: “What does the data card say about angle d?” Let the student find d from x.",
+        "Ask: “Cards face down. Share one fact. How would you use it?” Let the problem-card partner explain each fact before the next one comes.",
+        "Ask: “What fact would prove that? Ask your partner.” Let the student build the path to b from the card’s facts.",
+        "Ask: “Which angles, and how are they related?” If they stall, point to the two angles, then the frame. Let the student say each step."
+      ]
+    },
+    "4.3": {
+      "stamp": "An equation can show how angles in a figure are related: vertical angles are equal, and angles that make a straight angle add to 180 degrees.",
+      "exemplar": {
+        "imResponse": [
+          "1. B (This is because \\(g\\) and \\(h\\) are supplementary angles, \\(g+h=180\\).)",
+          "2. A (\\(g\\) and \\(h\\) are vertical angles and vertical angles are congruent so \\(g=h\\).)",
+          "3. D (The three angles in the figure form a right angle, and the angle that measures \\(g\\) degrees is vertical to one of those angles, which means \\(2h+g=90\\).)",
+          "4. E (The angles all form a straight angle, which is why \\(g+h+48=180\\).)",
+          "5. C (The three angles form a straight line and the angle in between the angle measuring \\(35^\\circ\\) and the angle measuring \\(h\\) degrees is a vertical angle with the angle measuring \\(g\\) degrees, which means \\(g+h+35=180\\).)"
+        ],
+        "strongSentence": null,
+        "path": "im",
+        "gate": {
+          "imUsesFrame": true,
+          "imUsesDemands": true,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "B: g and h make a straight angle, so they are supplementary: g + h = 180 (IM).",
+        "A: g and h are vertical angles, so g = h (IM).",
+        "D: h, h and the angle across from g fill a right angle, so 2h + g = 90 (IM).",
+        "E and C: three angles make a straight angle, so the given angle, g and h add to 180 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Saying D has no match because g is outside the right angle.",
+          "bpq": "Which angle inside the right angle is across from g?"
+        },
+        {
+          "error": "Matching C to the 35 equation but not seeing where g fits on the straight line.",
+          "bpq": "Which angle on the straight line is across from g?"
+        }
+      ],
+      "reads": {
+        "r1": "Five figures and five equations. We match each figure to the equation that shows it.",
+        "r2": "The figures show angles g and h, with 35, 48 or a right angle in some.",
+        "r3": "Name the relationship in each figure first: vertical, straight angle or right angle. Then find the equation."
+      },
+      "monitor": {
+        "directionsCfs": "For each match, explain how you know they are a match (IM).",
+        "grouping": "Same pairs: 2–3 minutes of quiet work, then partners, then the whole class (IM).",
+        "strategies": "Who uses the right words: vertical angles have equal measures, supplementary angles add to 180 degrees (IM). Who finds g’s vertical partner in C and D."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which equation goes with this figure? How do you know?",
+          "Where do you see vertical angles in this figure?",
+          "Where do you see a straight angle or a right angle?",
+          "In D, why is it g and not the angle inside the right angle?"
+        ],
+        "stamps": [
+          "Vertical angles have equal measures, so A is g = h (IM).",
+          "In D, g is across from the angle between the two h’s, so h + h + g = 90."
+        ]
+      },
+      "responses": [
+        "Ask: “Which angle inside the right angle is across from g?” If they stall: “How do vertical angles compare?” Let the student match D.",
+        "Ask: “Which angle on the straight line is across from g?” Let the student say why g can stand in for it."
+      ]
+    }
+  }
+}

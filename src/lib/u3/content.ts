@@ -118,6 +118,12 @@ import im7_8_3 from '../../../content/g7u8/im/7.8.3.json';
 import im7_6_12 from '../../../content/g7u6/im/7.6.12.json';
 import im7_6_11 from '../../../content/g7u6/im/7.6.11.json';
 import im7_8_4 from '../../../content/g7u8/im/7.8.4.json';
+import im7_8_2 from '../../../content/g7u8/im/7.8.2.json';
+import im7_7_3 from '../../../content/g7u7/im/7.7.3.json';
+import im7_6_13 from '../../../content/g7u6/im/7.6.13.json';
+import im7_6_14 from '../../../content/g7u6/im/7.6.14.json';
+import im7_7_2 from '../../../content/g7u7/im/7.7.2.json';
+import im7_7_4 from '../../../content/g7u7/im/7.7.4.json';
 import premo1 from '../../../content/u3/premo/6.3.1.json';
 import premo2 from '../../../content/u3/premo/6.3.2.json';
 import premo3 from '../../../content/u3/premo/6.3.3.json';
@@ -222,6 +228,12 @@ import premo7_8_3 from '../../../content/g7u8/premo/7.8.3.json';
 import premo7_6_12 from '../../../content/g7u6/premo/7.6.12.json';
 import premo7_6_11 from '../../../content/g7u6/premo/7.6.11.json';
 import premo7_8_4 from '../../../content/g7u8/premo/7.8.4.json';
+import premo7_8_2 from '../../../content/g7u8/premo/7.8.2.json';
+import premo7_7_3 from '../../../content/g7u7/premo/7.7.3.json';
+import premo7_6_13 from '../../../content/g7u6/premo/7.6.13.json';
+import premo7_6_14 from '../../../content/g7u6/premo/7.6.14.json';
+import premo7_7_2 from '../../../content/g7u7/premo/7.7.2.json';
+import premo7_7_4 from '../../../content/g7u7/premo/7.7.4.json';
 import img1 from '../../../content/u3/images/6.3.1.json';
 import img2 from '../../../content/u3/images/6.3.2.json';
 import img3 from '../../../content/u3/images/6.3.3.json';
@@ -326,6 +338,12 @@ import img7_8_3 from '../../../content/g7u8/images/7.8.3.json';
 import img7_6_12 from '../../../content/g7u6/images/7.6.12.json';
 import img7_6_11 from '../../../content/g7u6/images/7.6.11.json';
 import img7_8_4 from '../../../content/g7u8/images/7.8.4.json';
+import img7_8_2 from '../../../content/g7u8/images/7.8.2.json';
+import img7_7_3 from '../../../content/g7u7/images/7.7.3.json';
+import img7_6_13 from '../../../content/g7u6/images/7.6.13.json';
+import img7_6_14 from '../../../content/g7u6/images/7.6.14.json';
+import img7_7_2 from '../../../content/g7u7/images/7.7.2.json';
+import img7_7_4 from '../../../content/g7u7/images/7.7.4.json';
 
 const IMAGES: Record<string, Record<string, string>> = {
   '6.3.1': img1,
@@ -432,6 +450,12 @@ const IMAGES: Record<string, Record<string, string>> = {
   '7.6.12': img7_6_12,
   '7.6.11': img7_6_11,
   '7.8.4': img7_8_4,
+  '7.8.2': img7_8_2,
+  '7.7.3': img7_7_3,
+  '7.6.13': img7_6_13,
+  '7.6.14': img7_6_14,
+  '7.7.2': img7_7_2,
+  '7.7.4': img7_7_4,
 };
 
 export const UNIT = unitJson as unknown as Unit;
@@ -551,6 +575,12 @@ const IM: Record<string, ImLesson> = {
   '7.6.12': im7_6_12 as unknown as ImLesson,
   '7.6.11': im7_6_11 as unknown as ImLesson,
   '7.8.4': im7_8_4 as unknown as ImLesson,
+  '7.8.2': im7_8_2 as unknown as ImLesson,
+  '7.7.3': im7_7_3 as unknown as ImLesson,
+  '7.6.13': im7_6_13 as unknown as ImLesson,
+  '7.6.14': im7_6_14 as unknown as ImLesson,
+  '7.7.2': im7_7_2 as unknown as ImLesson,
+  '7.7.4': im7_7_4 as unknown as ImLesson,
 };
 
 // IM writes some titles with TeX ("A New Way to Interpret $a$ over $b$"). Titles show as
@@ -665,6 +695,12 @@ const PREMO: Record<string, PremoLesson> = {
   '7.6.12': premo7_6_12 as unknown as PremoLesson,
   '7.6.11': premo7_6_11 as unknown as PremoLesson,
   '7.8.4': premo7_8_4 as unknown as PremoLesson,
+  '7.8.2': premo7_8_2 as unknown as PremoLesson,
+  '7.7.3': premo7_7_3 as unknown as PremoLesson,
+  '7.6.13': premo7_6_13 as unknown as PremoLesson,
+  '7.6.14': premo7_6_14 as unknown as PremoLesson,
+  '7.7.2': premo7_7_2 as unknown as PremoLesson,
+  '7.7.4': premo7_7_4 as unknown as PremoLesson,
 };
 
 /** Lessons with both layers, in unit order. */

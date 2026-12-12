@@ -1,0 +1,392 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 7.7.1.",
+  "Crux is 4.2 (Info Gap: Angle Finding), the longest activity (20 minutes) and the only one with new mathematics in several steps. Pairs chain vertical, complementary and supplementary angles to find angle b on two cards, and IM’s synthesis records the reasoning as equations. The cool-down asks the same of a circle’s angles: a vertical pair, then adjacent angles, then a supplementary pair.",
+  "IM’s English-learner support for 4.2 is “Conversing: Use this modified version of MLR4 Information Gap…”, in the launch. The extractor (u3-extract.mjs) does not read this form of the line, so the IM layer lists no support for 4.2 and the line sits in 4.2’s launch. The crux routine is MLR4, which IM lists for 4.2; u3-check warns that IM gives 4.2 no support. The run-routine (m4) follows IM’s variation of the info gap; the breakdown (m3) is a data-card partner reading the card out, from IM’s directions. Three Reads is in the plan as for every crux.",
+  "Testable object: the path to b, each pair’s steps from the data card’s facts to angle b, each step an equation with the relationship that makes it true. IM’s synthesis records these as equations and shows different paths side by side; 4.3 and the cool-down use the same relationships.",
+  "Goal: IM gives two learning goals. The cool-down (find angles BOC and COD from two given angles) tests goal 2, solving multi-step problems with complementary, supplementary and vertical angles and explaining (orally) the reasoning. The CLO rests on goal 2. Goal 1 (diagrams and equations for the same relationship) is carried by 4.3 and the lesson synthesis.",
+  "unit.json’s language progression names Lesson 4 for explain (how to find unknown angle measurements) and interpret (which information is relevant to answer questions). Both fit the info gap; explain is the CLO function, from goal 2. Terminology for Lesson 4: supplementary and vertical angles productive; complementary is added as a precise term because data card 1 uses it.",
+  "IM’s own moments: the lower half and upper half of card 2 (m2), IM’s misconception; the info gap run as IM varies it (m4) and a card read out (m3), from IM’s directions. Premo’s: B as the midpoint of AC in the warm-up (m1), the language moment (m5), b judged by eye as a right angle (m6), and figure D’s g outside the right angle (m7, m8).",
+  "Math checked by hand. Warm-up (A, B, C, D in order; AB and CD short, BC long): CD + BC = BD true; AB + BD = AD, which is less than CD + AD, false; AC − AB = BC, which is longer than AB, false; BD − CD = BC = AC − AB, true. Card 1: c = 56; a + c = 90, a = 34; a + b + c = 180, b = 180 − 34 − 56 = 90; from d: e = 180 − 124 = 56 = c. Card 2: z = 63; x = z = 63 (vertical); d + x = 180, d = 117; c + d = 180, c = 63; a = 90; b = 180 − 90 − 63 = 27; around the point 117 + 63 + 63 + 90 + 27 = 360. 4.3: B g + h = 180; A g = h; D h + h + (angle across from g) = 90, so 2h + g = 90; E g + h + 48 = 180; C g + h + 35 = 180, with g across from the angle between 35 and h. Extension: 3:00 is 90; 2:20 is 120 − 70 = 50; 40 degrees apart at 5:20 (160 − 120) and 6:40 (240 − 200), and no other whole-minute time. Cool-down: AOC = DOF = 120; 40 + BOC = 120, BOC = 80; COD + 120 = 180, COD = 60; check 40 + 80 + 60 = 180 along AD.",
+  "Premo text writes “degrees” in words, not the degree sign, and angle names in plain letters. Equations use plain +, − and =.",
+  "IM’s 4.2 support writes “Display the follow sentence frames” (for “following”), and the cool-down response says “with angles DOF” (plural). Kept as IM writes them.",
+  "IM’s cards are pictures. Premo’s cards say in words what each card shows and asks; the TG file’s notes describe them in full."
+ ],
+ "crux": "4.2",
+ "cruxWhy": "4.2 is where pairs chain vertical, complementary and supplementary angles to find angle b, explaining each step to a partner. The cool-down asks the same of a circle’s angles. IM runs it as an info gap.",
+ "object": {
+  "name": "the path to b",
+  "what": "Each pair’s steps from the data card’s facts to angle b. Each step is an equation, with the angle relationship that makes it true. The synthesis shows the paths side by side."
+ },
+ "goal": "Students find an unknown angle in several steps, using vertical, complementary and supplementary angles. They explain each step out loud.",
+ "rigorCheck": "Does every pair still find b from the card’s facts, and say which relationship gives each step?",
+ "watchFor": {
+  "4.1": "“AC minus AB is AB. B is in the middle.”",
+  "4.2": "“x is way down at the bottom. It can’t help with b.”",
+  "4.3": "“Nothing matches D. g isn’t in the right angle.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "4.1",
+   "kind": "student-thinking",
+   "see": "A student signals true for the third equation: “AC minus AB is AB. B is in the middle.”",
+   "means": "They work with pieces of the segment, a good start. But B is not halfway from A to C. Taking AB away from AC leaves BC.",
+   "say": "Take AB away from AC. Which piece is left?",
+   "dont": "Tell them the equation is false.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student to the piece that is left",
+    "Asked them to compare that piece with AB",
+    "Didn’t say true or false for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "4.2",
+   "kind": "im-misconception",
+   "see": "A pair on the second cards knows z is 63 and x is 63. The problem-card partner says: “x is way down at the bottom. It can’t help with b.”",
+   "means": "They look for angles that touch b. Angles d and x sit at different crossings, but the card says they are supplementary. That links the two halves.",
+   "say": "Do supplementary angles have to be next to each other?",
+   "dont": "Trace the path from z to b for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "For the second set of cards, students may struggle to find the connection between the lower half of the figure and the upper half. Remind them that supplementary angles do not need to be next to one another, but they can be.",
+   "rehearse": true,
+   "criteria": [
+    "Pointed the pair to a fact that links the two halves",
+    "Reminded them that supplementary angles can be apart",
+    "Didn’t trace the path to b for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "4.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR4: Information Gap Cards",
+   "see": "A data-card partner turns the first card around and reads all four facts aloud. Their partner writes 90 for b.",
+   "means": "The pair has the answer, but nobody asked for a fact or said how they would use it. That talk is the point of the info gap.",
+   "say": "Cards face down. Share one fact. How would you use it?",
+   "dont": "Let them move on because b is right.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Do not show or read your card to your partner.",
+   "rehearse": true,
+   "criteria": [
+    "Had the pair start again with cards hidden",
+    "Had the problem-card partner explain each fact’s use",
+    "Didn’t let a right answer end the talk"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "4.2",
+   "kind": "run-routine",
+   "routine": "MLR4: Information Gap Cards",
+   "see": "Pairs have a problem card and a data card, face down. You and one student are about to show how the talk goes.",
+   "means": "In an info gap, one partner has the question and the other has the facts. In IM’s variation, the data-card partner picks a fact, and the problem-card partner says how they would use it.",
+   "say": "I’ll share one fact. Tell us how you’d use it.",
+   "runSheet": [
+    {
+     "step": "Show the talk once with a student: you share one fact, and they say how they would use it (IM)."
+    },
+    {
+     "step": "Post IM’s frames: “Can you tell me…?”, “Why do you need to know…?” and “I can use this information to…” (IM)."
+    },
+    {
+     "step": "Pairs talk one fact at a time. The problem-card partner explains how they use each one (IM)."
+    },
+    {
+     "step": "When they can find b, both read both cards, solve on their own, and compare (IM)."
+    },
+    {
+     "step": "Check each pair’s work, then hand out the second set with roles traded (IM)."
+    }
+   ],
+   "dont": "Skip the demonstration to save time.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Instead of the student with the problem card asking for specific pieces of information, the student with the data card chooses a piece of information to share, and the student with the problem card explains how they use that piece of information.",
+   "rehearse": true,
+   "criteria": [
+    "Showed the talk once before pairs started",
+    "Had problem-card partners explain how they use each fact",
+    "Checked each pair’s work before the second set"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "4.2",
+   "kind": "language",
+   "see": "A problem-card partner explains the first card: “56, so 34. Then 90.”",
+   "means": "The steps are right. A listener can’t tell which angles those are, or which relationship gives each step.",
+   "byBand": {
+    "emerging": {
+     "say": "Which angles? Point to them. How are they related?",
+     "move": "They point to angles a and c, then pick the word from the frame: complementary. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They trace angles a and c together, then the straight line under a, b and c."
+    },
+    "developing": {
+     "say": "Which angles, and how are they related? Use the frame.",
+     "move": "With the supports for their level, they name the two angles, the relationship and the equation for each step. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They label each angle on the figure and write the equation beside it."
+    },
+    "expanding": {
+     "say": "Explain each step: which fact, which relationship, which equation.",
+     "move": "They explain each step, then say how a partner who started from angle d would reach the same b. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They number the steps on the figure in the order they used them."
+    }
+   },
+   "dont": "Say the full explanation for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level which angles and which relationship",
+    "Matched the way in to the student’s level",
+    "Didn’t say the explanation for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "4.2",
+   "kind": "student-thinking",
+   "see": "A problem-card partner looks at the first card: “b looks like a right angle. It’s 90.”",
+   "means": "Their eye is good: b is 90 degrees. But a drawing can look right and be off, so the reason has to come from the card’s facts.",
+   "say": "What fact would prove that? Ask your partner.",
+   "dont": "Tell them they’re right and move on.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m7",
+   "activityId": "4.3",
+   "kind": "student-thinking",
+   "see": "A student points at figure D: “Nothing matches D. g isn’t in the right angle.”",
+   "means": "They see that g sits outside the right angle, which is true. The angle across from g is inside it, and vertical angles have equal measures.",
+   "say": "Which angle inside the right angle is across from g?",
+   "dont": "Tell them D goes with 2h + g = 90.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student to the angle across from g",
+    "Asked how vertical angles compare",
+    "Didn’t match D for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "4.3",
+   "kind": "student-thinking",
+   "see": "A student puts figure C with g + h + 35 = 180, then stops: “But g isn’t next to the 35.”",
+   "means": "The match is right. The angle between the 35 and h is vertical to g, so it has the same measure as g.",
+   "say": "Which angle on the straight line is across from g?",
+   "dont": "Explain the vertical angles for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "4.1",
+   "type": "error",
+   "says": "“AC minus AB is AB. B is in the middle.”",
+   "why": "They judge the lengths by how the drawing looks.",
+   "shows": "They take a piece away from a segment. Naming the piece that is left is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.1",
+   "type": "build",
+   "says": "“CD plus BC is BD. The two pieces make the longer one.”",
+   "why": "They see each side of the equation as a piece of the segment.",
+   "shows": "They write length relationships as equations, the warm-up’s goal.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.2",
+   "type": "error",
+   "says": "“x is way down at the bottom. It can’t help with b.”",
+   "why": "They expect related angles to sit next to each other.",
+   "shows": "They look for angles linked to b. Using a supplementary pair that is apart is next.",
+   "from": "im",
+   "evidence": "students may struggle to find the connection between the lower half of the figure and the upper half."
+  },
+  {
+   "activityId": "4.2",
+   "type": "almost",
+   "says": "“b looks like a right angle. It’s 90.”",
+   "why": "They read the drawing, and on the first card it looks right.",
+   "shows": "Their sense of size is good. Proving it from the card’s facts is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.2",
+   "type": "build",
+   "says": "“c is 56, and a and c are complementary. So a is 90 minus 56, which is 34.”",
+   "why": "They use one fact and one relationship to find a new angle.",
+   "shows": "They chain steps: each new angle is used in the next step.",
+   "from": "im",
+   "evidence": "\\(c=56\\), \\(a=90-56=34\\), \\(b=180-34-56=90\\)"
+  },
+  {
+   "activityId": "4.2",
+   "type": "build",
+   "says": "“a and c make 90, and a, b and c make 180. So b is what’s left: 90.”",
+   "why": "They treat a and c as one group, without finding a first.",
+   "shows": "They see a straight angle as the sum of its parts.",
+   "from": "im",
+   "evidence": "solving for \\(b\\) given that \\(a\\) and \\(c\\) are complementary"
+  },
+  {
+   "activityId": "4.2",
+   "type": "build",
+   "says": "“z is 63, so x is 63. They’re vertical angles.”",
+   "why": "They know vertical angles have equal measures.",
+   "shows": "They start the second card’s path with a vertical pair.",
+   "from": "im",
+   "evidence": "\\(z=63\\), \\(x=63\\), \\(d=180-63=117\\)"
+  },
+  {
+   "activityId": "4.2",
+   "type": "language",
+   "says": "“56, so 34. Then 90.”",
+   "why": "The reasoning is ahead of the words for it.",
+   "shows": "They found each step. Naming the angles and the relationship for each is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.2",
+   "type": "stretch",
+   "says": "“We started from d, and they started from c. We both got 90 for b.”",
+   "why": "They compare two paths that start from different facts.",
+   "shows": "They see that different facts can lead to the same angle.",
+   "from": "im",
+   "evidence": "the difference between how two students worked the problem if one was given the measure of angle \\(d\\) first but the other was given the measure of angle \\(c\\) first."
+  },
+  {
+   "activityId": "4.3",
+   "type": "error",
+   "says": "“Nothing matches D. g isn’t in the right angle.”",
+   "why": "They look only inside the right angle for g.",
+   "shows": "They know the three angles inside fill the right angle. Using the vertical angle across from g is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.3",
+   "type": "build",
+   "says": "“A is g equals h. They’re vertical angles, so they’re equal.”",
+   "why": "They name the relationship before they pick the equation.",
+   "shows": "They connect a figure and an equation through the relationship.",
+   "from": "im",
+   "evidence": "\\(g\\) and \\(h\\) are vertical angles and vertical angles are congruent so \\(g=h\\)."
+  },
+  {
+   "activityId": "4.3",
+   "type": "almost",
+   "says": "“C goes with the 35 one. But g isn’t next to the 35.”",
+   "why": "They match by the number, then can’t see where g fits.",
+   "shows": "Their match is right. Seeing g’s vertical partner on the straight line is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.3",
+   "type": "build",
+   "says": "“In E, the 48, g and h make a straight angle. So they add to 180.”",
+   "why": "They see three adjacent angles along a line.",
+   "shows": "They match a straight angle to an equation that adds to 180.",
+   "from": "im",
+   "evidence": "The angles all form a straight angle, which is why \\(g+h+48=180\\)."
+  }
+ ],
+ "predict": {
+  "context": "Pairs get a problem card and a data card. They share facts one at a time to find angle b, then trade roles for a second set of cards.",
+  "question": "What will pairs’ paths to b look like, and which relationship will they name for each step?",
+  "countQuestion": "How many pairs will reach b on the second card with a reason for every step?",
+  "countUnit": "pairs will reach b on the second card with a reason for every step.",
+  "tell": "If few do, pairs will stall where the card links the lower crossing to the upper one. Ask if supplementary angles must be next to each other: the second moment you’ll rehearse.",
+  "activityIds": [
+   "4.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR4: Information Gap Cards",
+  "phase": "launch",
+  "produceToday": [
+   "supplementary",
+   "complementary",
+   "vertical angles",
+   "straight angle",
+   "so",
+   "that means",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In pair talk, they ask for a fact with “Can you tell me…?” and point to the angles it names. In the synthesis, they name one relationship. They can work it out first in any language they share with a partner.",
+    "frame": "Angles ___ and ___ are ___, so angle ___ is ___ degrees.",
+    "does": "They can point to two angles and name how they are related.",
+    "reaching": "Naming the relationship and the angle it gives, one step at a time.",
+    "stretch": "Then angles ___ and ___ are ___, so angle ___ is ___ degrees."
+   },
+   "developing": {
+    "entry": "In pair talk, they explain how they use each fact, with their supports. In the synthesis, their steps go on the board as equations. They can work it out first in any language they share with a partner.",
+    "frame": "Angles ___ and ___ are ___, so ___. That means angle ___ is ___ degrees.",
+    "does": "They can say the relationship and the equation for one step.",
+    "reaching": "Explaining every step to b, each with its relationship and equation.",
+    "stretch": "We started from a different fact than ___, and we still got ___ degrees for b, because ___."
+   },
+   "expanding": {
+    "entry": "In the synthesis, they explain their partner’s path to b, then compare it with a path that started from another fact. They can work it out first in any language they share with a partner.",
+    "frame": "Angles ___ and ___ are ___ angles, so ___. I used that to find angle ___, because ___.",
+    "does": "They can explain a path to b in their own words.",
+    "reaching": "Explaining a partner’s path, and comparing it with another pair’s.",
+    "stretch": "Supplementary angles don’t have to be next to each other: ___ and ___ are supplementary because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "4.3",
+   "note": "If short, match B, A and D together, each with its relationship. Keep D, where g is outside the right angle."
+  },
+  {
+   "activityId": "4.1",
+   "note": "If short, do the first and third equations only. Keep it to 5 minutes."
+  },
+  {
+   "activityId": "4.2",
+   "note": "If short, keep the demonstration and Three Reads brief. Never cut the second card set, or the paths shown side by side."
+  }
+ ],
+ "neverCut": [
+  "Pairs find b from the card’s facts",
+  "Both card sets, with roles traded",
+  "Each step names its relationship",
+  "Paths to b shown side by side"
+ ],
+ "inClass": {
+  "launch": "Keep your card hidden. Share one fact, then say how you’d use it.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m3",
+   "m5",
+   "m2"
+  ],
+  "sequence": [
+   "A data-card student who explains a path to b on the first card that started from c",
+   "One whose pair started from d, shown beside it",
+   "A pair who linked the two crossings on the second card through d and x"
+  ]
+ },
+ "beforeClass": [
+  "One copy of the Info Gap: Angle Finding blackline master for every 2 students, cut up ahead of time (IM).",
+  "A problem card and a data card for your demonstration, and IM’s three frames ready to post (IM).",
+  "For the synthesis: board space for each card’s figure, with room to write the steps beside it.",
+  "For 4.3: the five figures for all to see (IM)."
+ ]
+}

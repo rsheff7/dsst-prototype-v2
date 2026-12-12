@@ -1,0 +1,401 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 7.7.1 and 7.6.7.",
+  "Crux is 2.3 (Is It a Complement or Supplement?). 2.2 is plausible: it is where students see a straight angle and a right angle cut into two. But 2.3 is where they find unknown angles without a protractor and IM introduces the two words, and the cool-down asks exactly that (angle CFE on a line, angle RPQ complementary to a 37-degree angle).",
+  "IM’s English-learner support for 2.3 is MLR8 Discussion Supports, in the synthesis, and IM lists the routine for 2.3. The run-routine (m8) follows IM’s support: its two frames and choral repetition. MLR8 has no catalog breakdowns; m9 (an empty “because”) is Premo’s reading of IM’s support. Three Reads is in the plan as for every crux.",
+  "Testable object: the cut-paper sums. In 2.2 each student labels the two pieces cut from a straight angle and from a right angle, and the class notices each pair adds to about 180 or 90 degrees. 2.3 tests whether students use those sums to find an angle without a protractor.",
+  "Goal: IM gives three goals. The cool-down (find angle CFE and angle RPQ) tests goal 2, explaining how to find an unknown angle given adjacent complementary or supplementary angles. The CLO rests on goal 2. Goal 1 (comprehend the two words) is in the synthesis and the precise terms; goal 3 (generalize the sums) is 2.2’s synthesis.",
+  "unit.json’s language progression names Lesson 2 for “explain: how to measure angles,” which is 2.2’s protractor work. The crux’s language is IM’s goal 2, also explain, so the function is explain. Terminology for Lesson 2: supplementary, complementary, angle measure and protractor receptive; measurement error and degrees productive.",
+  "IM’s own moments: the exact-measure pull in the warm-up (m1); both pieces read as 140 (m2); sums close to 180 (m3); the square cut (m4); stuck on angle ACD (m5); the Discussion Supports frames (m8, m9). Premo’s: subtracting from the wrong whole for angle CAD (m6) and the language moment (m7).",
+  "Math checked by hand. Warm-up estimates (IM): CAB about 90, FDE about 80, GHI about 95, JKL about 180, MNO about 175, PQR about 185, STU about 270, VWZ about 355. 2.2: 70 + 110 = 180; 53 + 37 = 90; 68 + 115 = 183 is Premo’s example of a close sum; 140 is the wrong-scale reading of a 40-degree piece (180 − 140 = 40). 2.3: BCA 30, BCD 90, ACD 90 − 30 = 60; LOK 37, LOM 180, KOM 180 − 37 = 143; CAD 90 − 64 = 26 (the misread 180 − 64 = 116); SOP 180 − 76 = 104. Extension: 2a + 2b = 180, so a + b = 90. Cool-down: 180 − 152 = 28; 90 − 37 = 53. Lesson-synthesis check (practice problem 1): 180 − 74 = 106.",
+  "IM’s text: 2.3’s narrative says some might write 38 + x = 180 for angle KOM, but the protractor shows 37 and IM’s answer is 180 − 37 = 143. Premo uses 37. The alt text for 2.3’s first figure says segment AC goes through “the 30 or 130 line” (the scales read 30 and 150) and that segment BA lies along the 0 line (it is BC). 2.2’s English-learner support is titled “Clarify, Correct and Critique”; the routine list says “Clarify, Critique, Correct.” The extracted 2.3 task has a line of zero-width spaces after the third figure.",
+  "Premo text writes “degrees” in words and angles as “angle KOM” in plain letters. Equations use plain −, + and =.",
+  "IM’s questions are not numbered in the web text. Premo’s cards say what each asks: angles from the protractor pictures, then angle CAD inside a right angle and angle SOP on a line."
+ ],
+ "crux": "2.3",
+ "cruxWhy": "2.3 is where students find unknown angles without a protractor, from what two adjacent angles add to: 90 or 180 degrees. The cool-down asks the same. IM’s language support for 2.3 is Discussion Supports, in the synthesis.",
+ "object": {
+  "name": "the cut-paper sums",
+  "what": "Each student’s two cut pieces from 2.2, labeled with their measures. Each pair adds to about 180 degrees from the half-circle, or about 90 from the corner. 2.3 asks students to use those sums without a protractor."
+ },
+ "goal": "Students find an unknown angle from the adjacent angle that makes a right or straight angle with it. They explain which angles add to what, out loud and in writing.",
+ "rigorCheck": "Does every student still make the cut-paper sums, and use them to find and explain each angle without a protractor?",
+ "watchFor": {
+  "2.1": "“I need a protractor. I can’t get the exact number.”",
+  "2.2": "“Both my pieces are 140.”",
+  "2.3": "“Angle CAD is 116. 180 minus 64.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "2.1",
+   "kind": "im-misconception",
+   "see": "A student stops at angle FDE: “I can’t do this without a protractor. I need the exact number.”",
+   "means": "They want to be accurate, which is good. Today’s job is to get close by comparing with angles they know.",
+   "say": "Is it more or less than a right angle? By how much?",
+   "dont": "Hand them a protractor.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students will be tempted to figure out the exact angle measures, encourage students to use estimation to see how close they can get using benchmark angles that they have encountered"
+  },
+  {
+   "id": "m2",
+   "activityId": "2.2",
+   "kind": "im-misconception",
+   "see": "A student labels both pieces from the half-circle paper “140.”",
+   "means": "They can line up a protractor and read a scale. On the narrow piece they read the scale that starts at 180, not 0.",
+   "say": "Put one piece on the other. Are they the same size?",
+   "dont": "Tell them which scale to read.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "For example, if students think that both of their angles measure 140 degrees, the papers can be positioned on top of each other to show that it is unreasonable to conclude that both angles have the same measure.",
+   "rehearse": true,
+   "criteria": [
+    "Had the student compare the two pieces directly",
+    "Sent them to the 0 on one side of the angle",
+    "Didn’t tell them the right reading"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "2.2",
+   "kind": "im-misconception",
+   "see": "A student writes “68” and “115” on the pieces and frowns: “That’s 183. I did it wrong.”",
+   "means": "They added the pieces and expected a pattern, which is the point. Measuring a cut piece is never exact, and 183 is close to 180.",
+   "say": "Close to what? What did the two pieces start as?",
+   "dont": "Tell them to measure again until it says 180.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If the sum is close to 180 (or 90) degrees, this should be allowed during the work time and discussed during the activity synthesis.",
+   "rehearse": true,
+   "criteria": [
+    "Asked what the sum is close to",
+    "Sent them back to the straight edge the pieces came from",
+    "Didn’t make them remeasure until it read exactly 180"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "2.2",
+   "kind": "im-misconception",
+   "see": "A student lines the straightedge up from the half-circle, square to the side of the paper, ready to cut.",
+   "means": "A square cut makes two right angles, so the pair looks like a special case. A slanted cut shows the pattern.",
+   "say": "Your cut doesn’t need to be square. Try a slant.",
+   "dont": "Let the student cut square to the side.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may want to make their first cut perpendicular to the side of the paper that they are cutting from."
+  },
+  {
+   "id": "m5",
+   "activityId": "2.3",
+   "kind": "im-misconception",
+   "see": "A student points at the first protractor picture: “Angle ACD isn’t on here. I can’t find it.”",
+   "means": "They can read angles off a protractor. Angle ACD sits inside the right angle BCD, next to angle BCA.",
+   "say": "What do angles BCA and ACD have to add up to?",
+   "dont": "Tell them to subtract 30 from 90.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If students get stuck on the first problem, ask them what measurement do angles \\(BCA\\) and \\(ACD\\) have to add up to."
+  },
+  {
+   "id": "m6",
+   "activityId": "2.3",
+   "kind": "student-thinking",
+   "see": "A student writes beside right angle BAC: “CAD is 116. 180 − 64.”",
+   "means": "They know to subtract the known angle from the whole. They used a straight angle, but angle BAC is a right angle.",
+   "say": "What does angle BAC measure? How do you know?",
+   "dont": "Tell them to use 90 instead.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what the whole angle BAC measures",
+    "Had the student check which whole they subtracted from",
+    "Didn’t give them the 90 or the 26"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "2.3",
+   "kind": "language",
+   "see": "In partner talk, a student points at angle KOM: “It’s 143. I did 180 minus.”",
+   "means": "The answer and the move are right. They need to say which two angles, what they make, and what they add to.",
+   "byBand": {
+    "emerging": {
+     "say": "Which two angles? Show me. What do they make?",
+     "move": "They point to angles LOK and KOM, then trace line LM. Then they say “a straight angle, 180 degrees.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "They trace the straight line with a finger, then tap each of the two angles."
+    },
+    "developing": {
+     "say": "What do the two angles make? Say it with the frame.",
+     "move": "With the supports for their level, they tell a partner which two angles make a straight angle, and why angle KOM is 143 degrees. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark the two angles on the figure and write the subtraction beside them."
+    },
+    "expanding": {
+     "say": "Explain the 143 so a listener could check it.",
+     "move": "They explain which two angles make the straight angle and what they add to, then check it with an equation. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write an equation with x beside the figure and point to each part."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level which angles and what they add to",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "2.3",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Work time is over. Partners have compared the last two questions. IM’s two frames are up.",
+   "means": "Discussion Supports give students IM’s frames for the two new words. Choral repetition lets every student say them once.",
+   "say": "Which angles were supplementary? Use the frame, with a because.",
+   "runSheet": [
+    {
+     "step": "Name the terms: complementary angles’ measures sum to 90 degrees, supplementary angles’ to 180 (IM)."
+    },
+    {
+     "step": "Point to IM’s frames: “Angles ___ and ___ are complementary angles because . . .” and the supplementary one."
+    },
+    {
+     "step": "Ask which angles were supplementary, then which were complementary (IM). Students answer with a frame."
+    },
+    {
+     "step": "Have the class say one filled-in frame together, chorally (IM)."
+    },
+    {
+     "step": "Write each pair and its reason on the chart, and keep it up for the unit (IM)."
+    }
+   ],
+   "dont": "Fill in the frames yourself and have students copy them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Provide the following sentence frames to support student use of the words complementary and supplementary",
+   "rehearse": true,
+   "criteria": [
+    "Named both terms with their sums before asking",
+    "Had students answer in a frame, with a reason",
+    "Used choral repetition for the new words"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "2.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "A student uses the frame: “Angles CAD and DAB are complementary angles because they are.”",
+   "means": "The frame and the new word are there. The “because” is empty: the reason is that their measures add to 90 degrees.",
+   "say": "Because their measures do what? Show me on the figure.",
+   "dont": "Finish the reason for them and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "This will give all students an opportunity to practice these new words in context.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for the reason in the student’s words",
+    "Sent them to the figure for the sum",
+    "Didn’t finish the sentence for them"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "2.1",
+   "type": "almost",
+   "says": "“Angle STU is about 90. It’s a right angle.”",
+   "why": "They see the right angle between the sides, but not that the arc goes the long way around.",
+   "shows": "They use a benchmark angle. Reading which side the arc marks is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.1",
+   "type": "build",
+   "says": "“Angle GHI is a little more than 90, about 95.”",
+   "why": "They compare with a right angle they know.",
+   "shows": "They estimate from a benchmark, as IM wants.",
+   "from": "im",
+   "evidence": "a little more than 90 degrees"
+  },
+  {
+   "activityId": "2.2",
+   "type": "error",
+   "says": "“Both my pieces are 140.”",
+   "why": "They read the narrow piece on the scale that starts at 180.",
+   "shows": "They can place a protractor and read it. Checking the reading against the angle’s size is next.",
+   "from": "im",
+   "evidence": "if students think that both of their angles measure 140 degrees"
+  },
+  {
+   "activityId": "2.2",
+   "type": "almost",
+   "says": "“68 and 115. That’s 183, so I did it wrong.”",
+   "why": "They expect an exact sum, but measuring cut paper is never exact.",
+   "shows": "They add the pair and look for a pattern. Seeing 183 as close to 180 is next.",
+   "from": "im",
+   "evidence": "Some students may get angle measures that do not add up to exactly 180 (or 90) degrees."
+  },
+  {
+   "activityId": "2.2",
+   "type": "build",
+   "says": "“Clare’s other piece is 110. They have to make 180.”",
+   "why": "They use the sum, not a protractor, to predict.",
+   "shows": "They find an unknown angle from what the pair adds to.",
+   "from": "im",
+   "evidence": "Clare’s other angle should measure \\(110^\\circ\\), because \\(70+110=180\\)."
+  },
+  {
+   "activityId": "2.2",
+   "type": "build",
+   "says": "“They started as a straight line, and we cut it.”",
+   "why": "They connect the sum to where the pieces came from.",
+   "shows": "They see why the pair adds to 180, IM’s goal for the synthesis.",
+   "from": "im",
+   "evidence": "They started out as a straight angle and were cut apart."
+  },
+  {
+   "activityId": "2.3",
+   "type": "build",
+   "says": "“I wrote 37 + x = 180. So x is 143.”",
+   "why": "They write what the two angles add to, with x for the unknown.",
+   "shows": "They connect the angles to an equation, ready for Lessons 4 and 5.",
+   "from": "im",
+   "evidence": "Monitor for students who use or explain different ways to calculate the unknown angle measure."
+  },
+  {
+   "activityId": "2.3",
+   "type": "build",
+   "says": "“Angle KOM is what’s left. 180 minus 37 is 143.”",
+   "why": "They take the known angle away from the straight angle.",
+   "shows": "They find an unknown angle from the whole and one part.",
+   "from": "im",
+   "evidence": "since that is what is left when removing angle \\(LOK\\) from angle \\(LOM\\)"
+  },
+  {
+   "activityId": "2.3",
+   "type": "error",
+   "says": "“Angle CAD is 116. 180 minus 64.”",
+   "why": "They subtract from a straight angle when the whole is a right angle.",
+   "shows": "They know the whole-minus-part move. Checking which whole is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.3",
+   "type": "almost",
+   "says": "“Angle ACD isn’t on the protractor, so I can’t find it.”",
+   "why": "They only trust angles they can read off the scale.",
+   "shows": "They read the protractor well. Seeing ACD inside the right angle is next.",
+   "from": "im",
+   "evidence": "If students get stuck on the first problem"
+  },
+  {
+   "activityId": "2.3",
+   "type": "language",
+   "says": "“It’s 143. I did 180 minus.”",
+   "why": "The reasoning is ahead of the words for it.",
+   "shows": "They found the angle and the move. Saying which angles make the straight angle is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.3",
+   "type": "stretch",
+   "says": "“Angles OKN and OKL are complementary too. Angle K is a right angle.”",
+   "why": "They look for pairs IM didn’t ask about, in the rectangle’s corner.",
+   "shows": "They use the new word on a figure of their own choosing.",
+   "from": "im",
+   "evidence": "or even from the second question angles \\(OKN\\) and \\(OKL\\)"
+  }
+ ],
+ "predict": {
+  "context": "Pairs find angles from two protractor pictures, then find angle CAD inside a right angle and angle SOP on a line, without a protractor.",
+  "question": "Will pairs use the cut-paper sums for angles CAD and SOP? What will their explanations say?",
+  "countQuestion": "How many pairs will find both angles and say which two angles add to 90 or 180?",
+  "countUnit": "pairs will find both angles and say which two angles add to 90 or 180.",
+  "tell": "If few do, pairs will subtract from the wrong whole, like 180 − 64 for angle CAD. Ask what angle BAC measures: the first crux moment you’ll rehearse.",
+  "activityIds": [
+   "2.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "complementary",
+   "supplementary",
+   "degrees",
+   "add to",
+   "make a straight angle",
+   "so",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In partner talk, they point to the two angles and the line or corner they make. In the synthesis, they say one frame with the class. They can work it out first in any language they share with a partner.",
+    "frame": "Angles ___ and ___ make a ___ angle, so they add to ___ degrees.",
+    "does": "They can show which two angles make a right angle or a straight angle.",
+    "reaching": "Saying which two angles make a right or straight angle, and what they add to.",
+    "stretch": "Angles ___ and ___ are ___, because they add to ___ degrees."
+   },
+   "developing": {
+    "entry": "In partner talk, they explain how they found one angle, with their supports. In the synthesis, they answer IM’s question with a frame. They can work it out first in any language they share with a partner.",
+    "frame": "Angles ___ and ___ make a ___ angle, so their measures add to ___ degrees. Angle ___ is ___ degrees, because ___.",
+    "does": "They can find the unknown angle and say the subtraction.",
+    "reaching": "Explaining which angles add to what and why, then naming them complementary or supplementary.",
+    "stretch": "I could also write an equation with x: ___ + x = ___."
+   },
+   "expanding": {
+    "entry": "In the synthesis, they explain one of the last two questions aloud, then say which earlier problem was like it. They can work it out first in any language they share with a partner.",
+    "frame": "Angle ___ is ___ degrees, because it and angle ___ make a ___ angle, so they add to ___ degrees.",
+    "does": "They can explain in their own words how they found an angle.",
+    "reaching": "Explaining each angle with the new words, and connecting problems that subtract from the same whole.",
+    "stretch": "Finding angle ___ was like finding angle ___, because both times we subtracted from ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "2.1",
+   "note": "If short, estimate the first two rows and angle STU only. Keep it to 5 minutes."
+  },
+  {
+   "activityId": "2.2",
+   "note": "If short, poll Priya’s angle instead of sharing every pair. Never cut both papers, or noticing the sums."
+  },
+  {
+   "activityId": "2.3",
+   "note": "Three Reads is tight in 10 minutes: keep each read to one question. Never cut the last two questions or the frames."
+  }
+ ],
+ "neverCut": [
+  "Every student cuts and measures both papers",
+  "Pairs add to about 180 or 90",
+  "Each unknown angle explained, not only found",
+  "Complementary and supplementary named with their sums"
+ ],
+ "inClass": {
+  "launch": "You cut a straight angle and a right angle. Now find angles without a protractor.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m6",
+   "m7",
+   "m9"
+  ],
+  "sequence": [
+   "A pair who found angle CAD by subtracting from 90 degrees",
+   "A pair who wrote an equation with x for angle SOP",
+   "A pair who matched the last two questions to the first two"
+  ]
+ },
+ "beforeClass": [
+  "Half sheets of blank paper, two per student, cut completely straight and exactly perpendicular to the sides (IM).",
+  "Scissors, straightedges and protractors to hand out for 2.2 (IM).",
+  "For 2.3’s synthesis: IM’s two frames written up, and a chart for complementary and supplementary pairs.",
+  "A place to display diagrams and definitions of the new words for the rest of the unit (IM)."
+ ]
+}

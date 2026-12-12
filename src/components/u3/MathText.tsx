@@ -25,7 +25,7 @@ const LONG = 60;
 /**
  * IM's text carries mathematics as \( … \), the way IM's web pages write it.
  * Unit 3 uses four commands: \frac, \boldcdot, \div and \approx; Unit 6 adds exponents
- * (3^2, shown as 3²), \ell and IM's fill-in boxes. This renders exactly those; anything else shows as written, so nothing is silently lost.
+ * (3^2, shown as 3²), \ell and IM’s fill-in boxes; Grade 7 Unit 6 adds \leq, \geq and \neq. This renders exactly those; anything else shows as written, so nothing is silently lost.
  */
 function renderMath(tex: string, key: string): ReactNode {
   const out: ReactNode[] = [];
@@ -40,6 +40,9 @@ function renderMath(tex: string, key: string): ReactNode {
       .replace(/\\boldcdot|\\cdot/g, '·')
       .replace(/\\div/g, '÷')
       .replace(/\\approx/g, '≈')
+      .replace(/\\(?:leq|le)\b/g, '≤')
+      .replace(/\\(?:geq|ge)\b/g, '≥')
+      .replace(/\\neq\b/g, '≠')
       .replace(/\\times/g, '×')
       .replace(/\\text\s*/g, '')
       .replace(/\\%/g, '%')

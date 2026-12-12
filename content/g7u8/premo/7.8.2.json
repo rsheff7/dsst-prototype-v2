@@ -1,0 +1,424 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 2.3 (Take a Chance). Two students play a number-cube game for the class: round 1 with 3 numbers each, round 2 with 4 numbers for the chooser and 2 for the other player. Pairs then say whether they expected the 4-number chooser to win, and why. IM’s synthesis assigns 50% or 1/2 and 67% or 4/6 or 2/3 to the rounds: the lesson’s first numbers for likelihood.",
+  "Why not 2.4 (the card sort)? The cool-down (order 75%, 5/6 and 0.7) is closest to 2.4. But the card texts are on the Card Sort blackline master, which is not in our sources: the Teacher Guide pages give only the cards’ short titles and IM’s order. Building the crux on cards nobody here can read would mean inventing their numbers. 2.3 is where likelihood first gets a number, and unit.json’s readiness note points to “the synthesis in Lesson 2, Activity 3 where percentages are used and interpreted with probability.” A reviewer with the blackline master should weigh 2.4.",
+  "Goal: IM gives three learning goals. The cool-down tests goal 2 (interpret percentages, fractions and decimals that represent likelihood) and the ordering in goal 3. The CLO is built on goal 2. Goal 1 (the five terms) is 2.2 and the lesson synthesis.",
+  "unit.json’s language progression lists Lesson 2 under explain (“predictions”), and its productive terms are likely, unlikely, impossible and certain. The CLO function is explain: 2.3 asks “did you expect them to win? Explain your reasoning.” “Impossible” has no natural place in 2.3; it is in the expanding word bank and in 2.2.",
+  "IM’s English-learner support for 2.3 is MLR2 Collect and Display, which the extractor places at the launch (it runs while pairs discuss the questions). The run-routine (m3) follows it; the breakdown (m4) is the teacher revising the phrases instead of the students.",
+  "Testable object: each pair’s 4-number prediction, its answer to whether they expected the 4-number chooser to win and why. IM’s support revises “more ways to win” to “4 out of 6 ways to win”; IM’s synthesis then puts 4/6, 2/3 and 67% on it.",
+  "IM’s own moments: the specific-shoe misconception (m1), Collect and Display and its revising (m3, m4), watching the chooser, not who won more (m5, IM’s launch), results differing from expectations at first (m7, IM’s narrative), the Rock, Paper, Scissors context (m8). Premo’s: green as one of three colors (m2), the language moment (m6), cards with no number put last (m9).",
+  "Math checked: 2.1: 20 pairs is 40 shoes, 20 of them left, so half; 1 of the 5 songs plays first. Left shoe more likely. 2.2 spinner (read from the page image): yellow and blue are quarters, green is the bottom half, no red: green equally likely as not, red impossible. Even on a cube: 2, 4, 6, so 3 of 6. 2.3: round 1 3 of 6 each; round 2 4 of 6 against 2 of 6; 4/6 = 2/3, about 67%. Extension: staying wins 1 of 3, switching 2 of 3. Cool-down: 0.7 < 75% < 5/6 (about 83%): car, business, light bulb.",
+  "2.3’s two versions give round 2 differently. The digital task: “the winner of round 1 will score on numbers 1 - 4.” The print launch: “Whoever lost the first round gets to choose 4 numbers.” IM’s example table follows the print rule. Premo follows the print version, which the Teacher Guide prints.",
+  "IM’s English-learner support for 2.2 ends “This will help students clarify their reasoning about multiplication of signed numbers.” That looks copied from another unit; 2.2 is about likelihood.",
+  "Extraction: the IM layer’s 2.3 launch is the digital launch, so it lacks the print game rules (“Select two students…”, “Round 1: …”, “Round 2: …”), while its task is the print task. Premo’s cards quote the print rules from the source text."
+ ],
+ "crux": "2.3",
+ "cruxWhy": "2.3 is where likelihood first gets a number: 3 of 6 numbers, then 4 of 6. The cool-down asks students to read likelihoods as a percent, a fraction and a decimal. IM’s language support for 2.3 is Collect and Display.",
+ "object": {
+  "name": "the 4-number prediction",
+  "what": "Each pair’s answer to whether they expected the 4-number chooser to win, and why. The reason should say how many of the six numbers win, not just “more ways.”"
+ },
+ "goal": "Students explain why a player is likely to win, using how many of the six numbers win for them. They connect “4 out of 6” to a fraction and a percent.",
+ "rigorCheck": "Does every pair explain the 4-number prediction, and does the class revise its own words on the display?",
+ "watchFor": {
+  "2.1": "“You’d have to find one exact shoe.”",
+  "2.2": "“Green is unlikely. It’s one of three colors.”",
+  "2.3": "“The person with 4 numbers has more ways to win.”",
+  "2.4": "“We don’t know those, so they go last.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "2.1",
+   "kind": "im-misconception",
+   "see": "A student picks the song: “You’d have to find one exact shoe. That’s hard in the dark.”",
+   "means": "They read “a left shoe” as one exact shoe. Any of the 20 left shoes counts.",
+   "say": "How many left shoes are in that closet?",
+   "dont": "Tell them any left shoe counts.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask students to visualize the problem and determine how many left shoes are in the closet.",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the closet of 20 pairs",
+    "Let the student count the left shoes",
+    "Didn’t say which event is more likely"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "2.2",
+   "kind": "student-thinking",
+   "see": "A student labels the spinner: “Green is unlikely. It’s one of three colors.”",
+   "means": "They count the colors, not the space each covers. Green is the whole bottom half; yellow and blue share the top.",
+   "say": "How much of the spinner is green?",
+   "dont": "Tell them green is half.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the spinner",
+    "Asked how much space green covers",
+    "Didn’t give the label for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "2.3",
+   "kind": "run-routine",
+   "routine": "MLR2: Collect and Display",
+   "see": "Pairs are talking about the two questions. You walk the room with a pen and a blank display.",
+   "means": "Collect and Display gathers students’ own words about each player’s chances. Revising them moves “more ways” toward “4 out of 6 ways.”",
+   "say": "I’ll write your words. How many ways to win?",
+   "runSheet": [
+    {
+     "step": "As pairs talk, write their words about each player’s chances on the display."
+    },
+    {
+     "step": "Collect words for both rounds: 3 numbers each, then 4 numbers and 2."
+    },
+    {
+     "step": "Show the display. Ask which phrases say how many ways to win."
+    },
+    {
+     "step": "Have students revise one phrase, as IM does: “more ways to win” to “4 out of 6 ways to win.”"
+    },
+    {
+     "step": "Leave the display up for IM’s question about fractions and percentages."
+    }
+   ],
+   "dont": "Rewrite students’ phrases in better words as you collect them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "write down the words and phrases students use to describe the likelihood of either player winning each round of the game",
+   "rehearse": true,
+   "criteria": [
+    "Wrote students’ own words on the display",
+    "Collected words about both rounds",
+    "Asked students to revise a phrase"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "2.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "The display reads “4 numbers is better” and “more ways to win.” You write “4 out of 6 ways” over them yourself.",
+   "means": "The words got better, but students didn’t revise them. IM wants students to improve the phrases.",
+   "say": "Which phrase could say how many ways, out of how many?",
+   "dont": "Write the better phrase for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "encourage students to revise and improve how ideas are communicated",
+   "rehearse": true,
+   "criteria": [
+    "Asked students to revise a phrase on the display",
+    "Pointed to the six numbers on the cube",
+    "Didn’t write the better phrase for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "2.3",
+   "kind": "student-thinking",
+   "see": "A pair answers the first question from their tally: “She won 11 rounds and he won 9.”",
+   "means": "They track who won. The questions ask how often the person choosing the numbers won, round by round.",
+   "say": "Look at the chooser-wins column. How often did the chooser win?",
+   "dont": "Count the Xs for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "They should not concentrate on who won more often, but how often the number chooser wins the round.",
+   "rehearse": true,
+   "criteria": [
+    "Pointed the pair to the chooser-wins column",
+    "Asked about one round at a time",
+    "Didn’t count the Xs for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "2.3",
+   "kind": "language",
+   "see": "In partner talk, a student points at the board: “Four. More. Win.”",
+   "means": "They see the 4-number chooser should win. They need to say how many of the six numbers win, and that winning is likely.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to the winning numbers. How many numbers in all?",
+     "move": "They point to the chooser’s numbers on a number cube and count them, then try the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They sort the six faces of a number cube into two piles: chooser wins and chooser loses."
+    },
+    "developing": {
+     "say": "How many numbers win, out of how many? Use the frame.",
+     "move": "With the supports for their level, they say how many of the six numbers win for the chooser. They say winning is likely. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write the cube’s six numbers, circle the chooser’s, and write the count over the total."
+    },
+    "expanding": {
+     "say": "Is winning certain? Say how likely, and why.",
+     "move": "They say winning is likely but not certain, with how many of the six numbers win, and compare with the other player. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark both players’ chances on a line from impossible to certain."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level how many numbers win for the chooser",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "2.3",
+   "kind": "student-thinking",
+   "see": "The 4-number chooser loses three times in a row. A student says: “4 numbers isn’t better. They keep losing.”",
+   "means": "A few rolls can differ from what we expect. Over many games, the results should come closer to it.",
+   "say": "Over many more games, who would win more often?",
+   "dont": "Tell them the results are wrong.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "the actual number of times an outcome occurs may differ from expectations based on likelihood at first, but should narrow towards the expectation in the long-run"
+  },
+  {
+   "id": "m8",
+   "activityId": "2.4",
+   "kind": "im-misconception",
+   "see": "A group stops at the Rock card: “What’s Rock, Paper, Scissors? We can’t place it.”",
+   "means": "The context is new to them. Each player picks one of the three items at random.",
+   "say": "Players pick rock, paper or scissors at random. Then what?",
+   "dont": "Place the card for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Tell these students that a player randomly chooses one of the three items to play in each round."
+  },
+  {
+   "id": "m9",
+   "activityId": "2.4",
+   "kind": "student-thinking",
+   "see": "A group orders every card that has a number, then puts the rest at the end: “We don’t know those.”",
+   "means": "They can order the numbers. The events with no number still have a likelihood to judge.",
+   "say": "Is that event likely or unlikely? Where does that put it?",
+   "dont": "Place the cards with no number for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "2.1",
+   "type": "build",
+   "says": "“A left shoe. Half the shoes are left shoes.”",
+   "why": "The shoes come in pairs, so there are as many left shoes as right ones.",
+   "shows": "They reason about likelihood with no results to use.",
+   "from": "im",
+   "evidence": "Since the shoes come in pairs, it is equally likely that you would get a left or right shoe"
+  },
+  {
+   "activityId": "2.1",
+   "type": "error",
+   "says": "“You’d have to find one exact shoe.”",
+   "why": "They read “a left shoe” as one particular shoe.",
+   "shows": "They compare the two events. Counting the left shoes is next.",
+   "from": "im",
+   "evidence": "Students may think that it is required to pull out a specific shoe rather than any left shoe."
+  },
+  {
+   "activityId": "2.2",
+   "type": "error",
+   "says": "“Green is unlikely. It’s one of three colors.”",
+   "why": "They count the colors, not how much of the spinner each one covers.",
+   "shows": "They use the spinner. Comparing the sizes of the parts is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.2",
+   "type": "almost",
+   "says": "“Equally likely as not has to be exactly half.”",
+   "why": "They give a loose category an exact number.",
+   "shows": "They attach numbers to likelihood, which IM calls a good start.",
+   "from": "im",
+   "evidence": "Are events in this category required to be at exactly 50% or would an event with 55% or 48% likelihood be placed in this category as well?"
+  },
+  {
+   "activityId": "2.3",
+   "type": "error",
+   "says": "“She won 11 rounds and he won 9.”",
+   "why": "They track who won, not whether the chooser won.",
+   "shows": "They keep results. The chooser-wins column is the one to count.",
+   "from": "im",
+   "evidence": "They should not concentrate on who won more often, but how often the number chooser wins the round."
+  },
+  {
+   "activityId": "2.3",
+   "type": "build",
+   "says": "“Round 1 is fair: 3 numbers each.”",
+   "why": "Each player has 3 of the 6 numbers.",
+   "shows": "They compare the ways each player can win.",
+   "from": "im",
+   "evidence": "For the first round of the game, there is a 50%"
+  },
+  {
+   "activityId": "2.3",
+   "type": "almost",
+   "says": "“The person with 4 numbers has more ways to win.”",
+   "why": "They see 4 numbers is more than 2.",
+   "shows": "They reason from ways to win. How many out of how many is next.",
+   "from": "im",
+   "evidence": "The person who chooses 4 numbers has more ways to win the round"
+  },
+  {
+   "activityId": "2.3",
+   "type": "build",
+   "says": "“The person with 4 numbers has 4 out of 6 ways to win.”",
+   "why": "They count the chooser’s numbers out of all six.",
+   "shows": "They put a number on likelihood.",
+   "from": "im",
+   "evidence": "The person who chooses 4 numbers has 4 out of 6 ways to win the round."
+  },
+  {
+   "activityId": "2.3",
+   "type": "error",
+   "says": "“4 numbers isn’t better. They keep losing.”",
+   "why": "A few rolls went against what they expected.",
+   "shows": "They check results against what they expected. Many more games is next.",
+   "from": "im",
+   "evidence": "the actual number of times an outcome occurs may differ from expectations based on likelihood at first"
+  },
+  {
+   "activityId": "2.3",
+   "type": "language",
+   "says": "“Four. More. Win.”",
+   "why": "The idea is ahead of the words for it.",
+   "shows": "They see the chooser should win. “Likely, because 4 out of 6 numbers win” is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.3",
+   "type": "stretch",
+   "says": "“4 out of 6 is the same as 2 out of 3. That’s about 67%.”",
+   "why": "They turn the ways to win into a fraction and a percent.",
+   "shows": "They are ready to assign numbers to likelihood, as in IM’s synthesis.",
+   "from": "im",
+   "evidence": "the person choosing the numbers should have a 67%"
+  },
+  {
+   "activityId": "2.4",
+   "type": "error",
+   "says": "“What’s Rock, Paper, Scissors? We can’t place it.”",
+   "why": "The context is new to them.",
+   "shows": "They want to understand an event before they place it.",
+   "from": "im",
+   "evidence": "Students may have trouble understanding the Rock, Paper, Scissors context."
+  },
+  {
+   "activityId": "2.4",
+   "type": "almost",
+   "says": "“We don’t know those, so they go last.”",
+   "why": "Some cards give no percentage, fraction or decimal.",
+   "shows": "They can order the numbers. Judging the other events is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "2.4",
+   "type": "build",
+   "says": "“This one is a fraction and that one is a percent, so we changed one to compare.”",
+   "why": "The cards write likelihoods in different forms.",
+   "shows": "They compare percentages, fractions and decimals.",
+   "from": "im",
+   "evidence": "Some were written as percentages, some as fractions, and some as decimal values."
+  }
+ ],
+ "predict": {
+  "context": "Two students play the number-cube game for the class. In round 1 each player has 3 numbers. In round 2 the chooser has 4 numbers and the other player 2. Pairs then answer two questions.",
+  "question": "What reason will pairs give for expecting the 4-number chooser to win?",
+  "countQuestion": "How many pairs will say how many of the six numbers win, not just “more ways”?",
+  "countUnit": "pairs will say how many of the six numbers win, not just “more ways.”",
+  "tell": "If few do, the display fills with “more ways” and “better.” Ask students to revise a phrase: the fourth moment you’ll rehearse.",
+  "activityIds": [
+   "2.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR2: Collect and Display",
+  "phase": "launch",
+  "produceToday": [
+   "likely",
+   "unlikely",
+   "certain",
+   "impossible",
+   "more likely than",
+   "out of",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In partner talk, they point to the chooser’s numbers on a number cube and count them. Their words go on the display beside others’. They can work it out first in any language they share with a partner.",
+    "frame": "The person with ___ numbers is likely to win: ___ out of ___.",
+    "does": "They can point to the numbers that win for each player.",
+    "reaching": "Saying a player is likely to win, with how many numbers win out of six.",
+    "stretch": "The person with ___ numbers is likely to win, but it is not certain."
+   },
+   "developing": {
+    "entry": "In partner talk, they explain the 4-number prediction with their supports. When the display is shown, they help revise a phrase. They can work it out first in any language they share with a partner.",
+    "frame": "The person with ___ numbers is likely to win because ___ out of ___ numbers win for them.",
+    "does": "They can say which player has more numbers that win.",
+    "reaching": "Explaining a prediction with how many numbers win out of how many.",
+    "stretch": "Winning is likely but not certain: ___ out of ___ numbers win, and ___ out of ___ lose."
+   },
+   "expanding": {
+    "entry": "In partner talk, they explain the prediction and say how likely it is. When the display is shown, they revise a phrase and give it as a fraction or percent. They can work it out first in any language they share with a partner.",
+    "frame": "I expected ___ to win because ___ out of ___ numbers win, so winning is likely but not certain.",
+    "does": "They can compare both players’ ways to win.",
+    "reaching": "Explaining why winning is likely but not certain, and naming it as a fraction or percent.",
+    "stretch": "The results ___ what I expected, because a few games can differ from ___ out of ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "2.1",
+   "note": "If short, hear one reason for each event. Keep “not certain.”"
+  },
+  {
+   "activityId": "2.2",
+   "note": "If short, invite students to choose 5–6 of the events, as IM suggests. Keep the spinner and the “certain” question."
+  },
+  {
+   "activityId": "2.3",
+   "note": "Three Reads is tight in 10 minutes: keep each read to one question. Never cut the partner talk or revising the display."
+  },
+  {
+   "activityId": "2.4",
+   "note": "If short, sort the first set only, then ask how groups compared mixed forms."
+  }
+ ],
+ "neverCut": [
+  "Pairs explain the 4-number prediction",
+  "Students revise their own phrases on the display",
+  "A fraction or percent for each round",
+  "Saying the results are not certain"
+ ],
+ "inClass": {
+  "launch": "Watch who chooses the numbers, and how often that person wins.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m5",
+   "m6",
+   "m4"
+  ],
+  "sequence": [
+   "A pair that says the 4-number chooser has more ways to win",
+   "A pair that says 4 out of 6 numbers win",
+   "A pair that gives 4 out of 6 as a fraction or percent"
+  ]
+ },
+ "beforeClass": [
+  "2 standard number cubes for the demonstration game (IM).",
+  "A table on the board for the games: person choosing number, winner, chooser wins? (IM).",
+  "A blank display for collecting students’ words in 2.3 (IM).",
+  "Card Sort: Likelihood slips, one copy for every 3 students, kept as two sets (IM)."
+ ]
+}

@@ -1,0 +1,308 @@
+{
+  "code": "7.7.3",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Comprehend the term “vertical angles” (in spoken and written language) refers to a pair of angles created by two intersecting lines.",
+    "Generalize (orally and in writing) that the opposite angles created by two intersecting lines have equal angle measures.",
+    "Use reasoning about angle measures to identify complementary or supplementary angles that are not adjacent."
+  ],
+  "clo": {
+    "content": "Students will draw two intersecting lines, measure all four angles, and look for a pattern.",
+    "language": "Students will generalize, out loud and in writing, a conjecture about vertical angles where two lines intersect."
+  },
+  "frames": [
+    "When two lines intersect, the vertical angles have ___ measures. In my drawing, ___ and ___ both measure ___ degrees.",
+    "My conjecture is ___, because each vertical angle is supplementary to the same ___ angle."
+  ],
+  "lessonSynthesis": [
+    "Do supplementary or complementary angles need to be next to one another? (No.) Think of examples where they are not.",
+    "What are vertical angles? (A pair of angles across from one another where two lines cross.)",
+    "What is true about the measures of vertical angles? (The measures are always the same.)",
+    "Display diagrams and definitions of new vocabulary somewhere in the classroom so that students can refer back to them during subsequent lessons. “Vertical angles” is new vocabulary; you might consider also adding “intersecting lines” and “conjecture.” As the unit progresses, new terms can be added."
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. Any two of: Angles \\(BAF\\) and \\(AFB\\), angles \\(CDE\\) and \\(DEC\\), or angles \\(CEF\\) and \\(AFB\\).",
+        "2. Any two of: Angles \\(ABF\\) and \\(DCE\\), angles \\(FBC\\) and \\(BFE\\), angles \\(BCE\\) and \\(CEF\\), or angles \\(BCE\\) and \\(BAF\\).",
+        "3. Answers vary. Extending any two intersecting segments will create a vertical angle that has a measure the same as the angle before extending."
+      ],
+      "strongSentence": "When two lines intersect, the vertical angles have equal measures. In my drawing, angle ABF and my new angle both measure 90 degrees. Angles BAF and AFB are complementary, and angles FBC and BFE are supplementary.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 36,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "3.1": {
+      "stamp": "A statement must be true only if it works for every pair of values that fits. One pair that breaks it is enough to show it need not be true.",
+      "exemplar": {
+        "imResponse": [
+          "1. True. Students might reason inductively using several examples or draw a diagram showing the relationship between \\(a\\), \\(b\\), and 180.",
+          "2. Not always true (\\(a=90\\) and \\(b=90\\), for example), but could be true (\\(a=180\\) and \\(b=0\\)).",
+          "3. True. The equation can be rewritten \\(2 \\boldcdot 180 = 2(a+b)\\) using the distributive property. Since twice 180 and twice \\(a+b\\) are equal, it must be true that 180 and \\(a+b\\) are equal.",
+          "4. Not always true (\\(a=100\\) and \\(b=80\\) for example), but could be true."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "When two lines intersect, the vertical angles have ___ measures. In my drawing, ___ and ___ both measure ___ degrees.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Test pairs that add to 180, like 90 and 90, 0 and 180, or 10 and 170 (IM).",
+        "Subtract b from both sides of a + b = 180 to get a = 180 − b.",
+        "Double both sides: 2(a + b) = 2 × 180, so 360 = 2a + 2b (IM).",
+        "Find one pair that breaks a statement: a = 100 and b = 80 breaks a = 90 and b = 90 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Assuming a and b are both 90 (IM).",
+          "bpq": "Could a be 100? What would b be then?"
+        },
+        {
+          "error": "Calling a statement true because it could be true for some values (IM).",
+          "bpq": "Is there a case when this statement would not be true?"
+        }
+      ],
+      "reads": {
+        "r1": "We know a + b = 180, but not a or b. We decide which statements must be true.",
+        "r2": "Four statements: a = 180 − b, a − 180 = b, 360 = 2a + 2b, and a = 90 and b = 90.",
+        "r3": "Try several pairs that add to 180. Look for one pair that breaks a statement, or rewrite the equation."
+      },
+      "monitor": {
+        "directionsCfs": "For each statement, find a pair that breaks it, or say why none can (IM).",
+        "grouping": "Pairs: 30 seconds on IM’s launch question, 2 minutes alone, 1 minute with a partner, then the whole class (IM).",
+        "strategies": "Who answered each statement correctly, to share (IM). Who tests only 90 and 90. Who rewrites an equation instead of testing values."
+      },
+      "synthesis": {
+        "prompts": [
+          "Do you have an example that might support this statement being true (or untrue)?",
+          "What evidence do you have to support that statement being true (or untrue)?",
+          "What other values of a and b might work?",
+          "What was done to the equation to make the statement true (or untrue)?"
+        ],
+        "stamps": [
+          "a = 180 − b and 360 = 2a + 2b must be true. The other two could be true, but need not be (IM).",
+          "A pair like a = 100 and b = 80 shows a and b need not both be 90 (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Could a be 100? What would b be then?” Let the student test each statement with the new pair.",
+        "Ask: “Is there a case when this statement would not be true?” If they stall, suggest a = 10. Let them find b and test it."
+      ]
+    },
+    "3.2": {
+      "stamp": "Complementary and supplementary angles don’t need to be adjacent. Their measures only have to add to 90 or 180 degrees.",
+      "exemplar": {
+        "imResponse": [
+          "In the quadrilateral, there are four pairs of supplementary angles:",
+          "Angle \\(BAD\\) is supplementary with angle \\(ABC\\).",
+          "Angle \\(BAD\\) is also supplementary with angle \\(ADC\\).",
+          "Angle \\(BCD\\) is supplementary with angle \\(ABC\\).",
+          "Angle \\(BCD\\) is also supplementary with angle \\(ADC\\).",
+          "In the triangle, there is one pair of complementary angles: angle \\(EFG\\) is complementary with angle \\(EGF\\)."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "When two lines intersect, the vertical angles have ___ measures. In my drawing, ___ and ___ both measure ___ degrees.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Measure each angle with a protractor, then look for pairs that add to 90 or 180 degrees (IM).",
+        "Trace one angle on tracing paper and set it beside another, to see if together they make a straight or right angle (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Thinking complementary or supplementary angles must be adjacent, so finding no pairs (IM).",
+          "bpq": "Does the definition say the angles have to touch?"
+        },
+        {
+          "error": "Misreading a measure when the sides don’t reach the protractor’s scale (IM).",
+          "bpq": "How could you make the sides long enough to read?"
+        }
+      ],
+      "reads": {
+        "r1": "We look at a quadrilateral and a triangle and find angles that are complementary or supplementary.",
+        "r2": "Quadrilateral ABCD and right triangle EFG. No measures are given; we measure with tools.",
+        "r3": "Measure with a protractor and add pairs, or trace one angle and set it beside another."
+      },
+      "monitor": {
+        "directionsCfs": "Name each pair with three letters for each angle, and say how you know (IM).",
+        "grouping": "Same pairs: 3–4 minutes alone with geometry toolkits, then partners, then the whole class (IM).",
+        "strategies": "Who measures with a protractor, who uses tracing paper, and who uses another strategy (IM). Who finds no pairs because none touch."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which pairs did you find? How do you know?",
+          "Show us how you measured with the protractor.",
+          "Show us how you used tracing paper.",
+          "Do these angles have to touch to be supplementary?"
+        ],
+        "stamps": [
+          "In the quadrilateral, angles BAD and BCD are each supplementary to angles ABC and ADC (IM).",
+          "In the triangle, angles EFG and EGF are complementary, though they don’t share a side (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Does the definition say the angles have to touch?” If they stall: “What would you need to know about angles A and B to decide?” Let the student measure and add.",
+        "Ask: “How could you make the sides long enough to read?” Let the student extend the sides with a straightedge and measure again (IM)."
+      ]
+    },
+    "3.3": {
+      "stamp": "When two lines intersect, the angles across from each other are vertical angles. Vertical angles always have equal measures.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Possible conjecture: “The angles across from each other will always be equal.”"
+        ],
+        "strongSentence": "When two lines intersect, the vertical angles have equal measures. In my drawing, the two wide angles both measure 150 degrees, and the two narrow angles both measure 30 degrees.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 30,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Measure all four angles, marking each with an arc so it is clear which angle (IM).",
+        "Compare drawings in the group: the angles across from each other match in every drawing (IM).",
+        "Notice that adjacent angles are supplementary, then look for other patterns (IM).",
+        "Explain why: each vertical angle is supplementary to the same angle between them (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Writing measures at the ends of the rays, so it is unclear which angle was measured (IM).",
+          "bpq": "Which angle did you measure? Show me with an arc."
+        },
+        {
+          "error": "Drawing only perpendicular lines, so all four angles are 90 degrees (IM).",
+          "bpq": "Can two lines cross without making a right angle?"
+        },
+        {
+          "error": "Stopping at “the angles next to each other add to 180” (IM).",
+          "bpq": "Is there another pattern? Look across the intersection."
+        },
+        {
+          "error": "Saying “these are the same” without naming which angles, or where.",
+          "bpq": "Which angles? Where are they? Say it with the frame."
+        }
+      ],
+      "reads": {
+        "r1": "Draw two lines that cross, measure the four angles where they cross, compare with the group, and make a conjecture.",
+        "r2": "Four angles at the intersection, each in degrees. Each student has their own drawing, so the measures will differ.",
+        "r3": "A conjecture is a statement we think is true, based on evidence. A pattern that shows up in every drawing is a good conjecture."
+      },
+      "monitor": {
+        "directionsCfs": "Say which angles match: “When two lines intersect, the vertical angles have ___ measures.”",
+        "grouping": "Groups of 2–4 with geometry toolkits: Three Reads, 2–3 minutes to draw and measure, groups compare, then the whole class (IM).",
+        "strategies": "Words, gestures and phrases students use about the angles, for the chart (IM). Who uses supplementary angles to explain why, to share last (IM). Who drew only perpendicular lines."
+      },
+      "synthesis": {
+        "prompts": [
+          "What is your group’s conjecture?",
+          "Which words on our chart describe vertical angles?",
+          "Find four pairs of vertical angles in this figure.",
+          "Why do vertical angles have the same measure?"
+        ],
+        "stamps": [
+          "Vertical angles are a pair of angles, formed by two intersecting lines, that are opposite each other (IM).",
+          "Angles AED and CEB are both supplementary to angle AEC, so they must have the same measure (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Which angle did you measure? Show me with an arc.” If they stall: “This ray is a side of two angles. Which one is 40?” Let the student draw the arcs.",
+        "Ask: “Can two lines cross without making a right angle?” If they stall, hold up two meter sticks at a slant (IM). Let them draw a new pair.",
+        "Ask: “Is there another pattern? Look across the intersection.” Let the group compare the angles across from each other.",
+        "Ask: “Which angles? Where are they? Say it with the frame.” If they stall, point across the intersection. Let the student say it."
+      ]
+    },
+    "3.4": {
+      "stamp": "Name the relationship first: complementary, supplementary or vertical. Then the unknown angle is 90 or 180 minus what you know, or equal to it.",
+      "exemplar": {
+        "imResponse": [
+          "1. 46 degrees",
+          "2. 39 degrees",
+          "3. 51 degrees",
+          "4. 48 degrees",
+          "5. 53 degrees"
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "When two lines intersect, the vertical angles have ___ measures. In my drawing, ___ and ___ both measure ___ degrees.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Name the relationship first: complementary, supplementary or vertical (IM).",
+        "Subtract the known angle from 90 or 180: 180 − 134 = 46, and 90 − 44 = 46.",
+        "Subtract two known angles from a straight angle: 180 − 95 − 34 = 51.",
+        "Write an equation to show the reasoning, like 37 + x = 90 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Not seeing which angles are related in a figure (IM).",
+          "bpq": "Which angles here make a straight angle together?"
+        },
+        {
+          "error": "Subtracting from 180 where the angles fill a right angle, like 180 − 42 for c.",
+          "bpq": "What does the small square tell you?"
+        }
+      ],
+      "reads": {
+        "r1": "Partners each solve one column. Each row should give the same answer in both columns.",
+        "r2": "Unknown angles a, b, c, angle L, angle E and angle CBW, beside given angles in degrees.",
+        "r3": "Look for right angles, straight angles and vertical angles. Check with your partner after every row."
+      },
+      "monitor": {
+        "directionsCfs": "Tell your partner how you found it: “I noticed that ___, so I …” (IM).",
+        "grouping": "Pairs: 5–6 minutes, one column each, checking after every row, then the whole class (IM).",
+        "strategies": "Who refers to the relationships between angles, and who names complementary, supplementary or vertical angles (IM). Who writes equations. Who subtracts from 180 for c."
+      },
+      "synthesis": {
+        "prompts": [
+          "Were there any rows that you and your partner did not get the same answer?",
+          "Did you and your partner use the same strategy for each row?",
+          "What was the same and different about both of your strategies?",
+          "Did you learn a new strategy from your partner?"
+        ],
+        "stamps": [
+          "Each row has one answer: 46, 39, 51, 48 and 53 degrees (IM).",
+          "Supplementary angles add to 180 degrees and complementary angles to 90, whether or not they touch."
+        ]
+      },
+      "responses": [
+        "Ask: “Which angles here make a straight angle together?” If they stall: “Are any angles here complementary, supplementary or vertical?” Let the student choose where to start.",
+        "Ask: “What does the small square tell you?” Let the student decide what c and 42 degrees add to."
+      ]
+    }
+  }
+}

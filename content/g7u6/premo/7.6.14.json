@@ -1,0 +1,436 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 14.3 (Granola Bars and Savings). It is where the direction is the opposite of what solving like an equation gives, and IM’s narrative says the emphasis is reasoning about the context. The cool-down (−4h ≤ −14, so h ≥ 3.5) has the same shape: a negative coefficient and a direction decided by the story. 14.2 is plausible: it introduces ≥ and the boundary, but every direction there matches the equation steps.",
+  "IM’s English-learner support for 14.3 is MLR8 Discussion Supports, at the synthesis: restate a classmate’s reason for the direction, then ask the speaker if it was right. The run-routine (m9) follows it. MLR8 has no catalog breakdowns; m10 (the restating keeps the answer and drops the reason) is Premo’s reading of IM’s support.",
+  "Testable object: each pair’s direction choice, ≤ or ≥, with a reason, for Kiran and for the granola bars. IM’s task asks for it (“Which one should we use?”, “Which do you think it is? Explain your reasoning.”), and the synthesis asks for the reasons.",
+  "Goal: IM gives three goals. The cool-down’s last question (what values of h make −4h ≤ −14 true?) tests goal 3: justify, orally and in writing, whether solutions are greater or less than the boundary. Questions 1 and 3 test goal 1 (interpret). Goal 2 (solve the equation for the boundary) is 14.2.",
+  "unit.json’s language progression lists Lesson 14 under explain (“different strategies for solving … inequalities”), so the function is explain. Goal 3 says “justify”; the plan adds Justify/support as the second function. Productive terms from unit.json: less than or equal to, greater than or equal to, substitute. “Boundary” is receptive in unit.json; Premo added it because IM’s goals and synthesis use it.",
+  "IM’s own moments: x ≥ 6.25 from solving like an equation (m5, IM’s narrative for 14.3), the negative rule (m6, IM’s synthesis), −10 for Kiran (m11, IM’s synthesis), 14 1/3 subscriptions (m4, IM’s synthesis question), and the MLR8 moments (m9, m10). Premo’s: 11 and 20 for −x > 10 (m1), −11 and −15 for 2x > −20 (m2), x ≥ 3.01 for Diego (m3), −12x as money left (m7), the language moment (m8).",
+  "Math checked. 14.1: −x = 10 gives x = −10; −x > 10 needs x < −10 (x = 11 gives −11, not more than 10). 2x = −20 gives x = −10; 2x > −20 needs x > −10 (−11 gives −22). 14.2: 3n + 25 = 68, 3n = 43, n = 14 1/3; n = 16 gives 73; n = 14 gives 67, short of 68. 5x + 19.95 = 35, 5x = 15.05, x = 3.01; x = 4 gives 39.95, over 35. 14.3: −12x + 100 = 25, −12x = −75, x = 6.25; x = 10 gives −20, x = 1 gives 88, so x ≤ 6.25. 9(7 − x) = 36, 7 − x = 4, x = 3; x = 4 gives 27 (under 36), x = 2 gives 45 (over), so x ≥ 3. Cool-down: −4h = −14, h = 3.5; h = 4 gives −16 ≤ −14, so h ≥ 3.5.",
+  "IM’s text: the 14.2 ELL support says “Listen for an amplify questions” (“and” for “an”). The 14.3 task’s blanks are written \\text{__ or } in IM’s web TeX; the print reads “x ≤ __ or x ≥ __”. Nothing in IM’s maths looked wrong.",
+  "IM’s web text does not number the task questions. Premo’s cards say what each asks.",
+  "Inequalities are written in plain text in this file (≤, ≥, −), so Collab shows them as they are."
+ ],
+ "crux": "14.3",
+ "cruxWhy": "14.3 is where the direction is the opposite of what solving like an equation gives. Students decide ≤ or ≥ from the story, as the cool-down asks. IM’s language support for 14.3 is Discussion Supports, at the synthesis.",
+ "object": {
+  "name": "each pair’s direction choice",
+  "what": "For Kiran and for the granola bars, each pair chooses ≤ or ≥ and gives a reason from the story or a tested value. The synthesis tests the reasons."
+ },
+ "goal": "Students solve a related equation to find the boundary of an inequality. They explain, from the story or a tested value, whether solutions are greater or less than it.",
+ "rigorCheck": "Does every pair still choose ≤ or ≥ for Kiran and the granola bars, and give a reason from the story or a tested value?",
+ "watchFor": {
+  "14.1": "Listing 11 and 20 as solutions to −x > 10.",
+  "14.2": "Writing x ≥ 3.01 for Diego’s socks, because the equation gave 3.01.",
+  "14.3": "Writing x ≥ 6.25 for Kiran: solving like an equation and keeping the sign."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "14.1",
+   "kind": "student-thinking",
+   "see": "A student writes 11 and 20 for −x > 10: “It has to be bigger than 10.”",
+   "means": "They read −x > 10 as x > 10. If x is 11, then −x is −11, which is less than 10.",
+   "say": "Put 11 in for x. Is −11 greater than 10?",
+   "dont": "Tell them the sign flips.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked the student to substitute their own value",
+    "Let them find that 11 doesn’t work",
+    "Didn’t give them a rule about flipping"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "14.1",
+   "kind": "student-thinking",
+   "see": "A student writes −11 and −15 for 2x > −20: “Same as the last one. Less than −10.”",
+   "means": "They carry the direction over from −x > 10. Both equations give −10, but here x is positive in 2x, so values above −10 work.",
+   "say": "Try −11. Is −22 greater than −20?",
+   "dont": "Tell them the two problems are different.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m3",
+   "activityId": "14.2",
+   "kind": "student-thinking",
+   "see": "A pair writes x ≥ 3.01 for Diego’s socks: “The equation gave 3.01, so it’s that or more.”",
+   "means": "They know 3.01 is the boundary but guess the direction. More expensive socks would put Diego over $35.",
+   "say": "Try $4 socks. Does Diego stay within $35?",
+   "dont": "Tell them it should be less than.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked the pair to test a price above the boundary",
+    "Sent them back to Diego’s budget for the direction",
+    "Didn’t tell them which sign to use"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "14.2",
+   "kind": "student-thinking",
+   "see": "A student writes “14 subscriptions” for Andre: “You can’t sell a third of one.”",
+   "means": "They know subscriptions are whole numbers, but round down. Selling 14 makes $67, so Andre needs at least 15.",
+   "say": "Try 14. Does Andre make $68?",
+   "dont": "Tell them to always round up.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Could Andre sell exactly \\(14\\frac13\\) subscriptions?"
+  },
+  {
+   "id": "m5",
+   "activityId": "14.3",
+   "kind": "student-thinking",
+   "see": "A pair writes x ≥ 6.25 for Kiran: “We solved it like an equation and kept the sign.”",
+   "means": "They found the boundary but not the direction. Taking out more each month leaves less than $25, so x ≤ 6.25.",
+   "say": "If Kiran takes out more each month, what happens to his $25?",
+   "dont": "Tell them to flip the sign because they divided by a negative.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "the direction of inequality is the opposite of what they might expect if they try to solve like they would with an equation",
+   "rehearse": true,
+   "criteria": [
+    "Sent the pair back to Kiran’s story for the direction",
+    "Let them test a value bigger than the boundary",
+    "Didn’t give them the flip rule"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "14.3",
+   "kind": "teacher-move",
+   "see": "A student says: “You flip it when you divide by a negative. That’s the rule.” Others start writing it down.",
+   "means": "The noticing is right, and IM says to honor it. But the goal is reasoning from the story, not a rule to memorize.",
+   "say": "Good noticing. Does the granola story agree? Why?",
+   "dont": "Write the rule on the board for everyone to memorize.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Honor this observation, but again, the goal is not to turn this observation into a rule for students to memorize and follow."
+  },
+  {
+   "id": "m7",
+   "activityId": "14.3",
+   "kind": "student-thinking",
+   "see": "A student writes: “−12x is the money he has left.”",
+   "means": "−12x is the change over 12 months of withdrawals. What is left is 100 plus that change.",
+   "say": "Where in the inequality is the money he has left?",
+   "dont": "Read the whole inequality aloud for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m8",
+   "activityId": "14.3",
+   "kind": "language",
+   "routine": "MLR8: Discussion Supports",
+   "see": "In partner talk, a student points to x ≥ 3 for the granola bars: “It’s this one. Because of the discount.”",
+   "means": "The choice is right, but the reason is missing. They need to say what a bigger discount does to what she pays.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to a bigger discount. Does she pay more or less?",
+     "move": "They point to a discount above the boundary, say “she pays less,” then use the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark discounts on each side of the boundary on a number line, with a check or a cross."
+    },
+    "developing": {
+     "say": "Use the frame. A bigger discount means what?",
+     "move": "With the supports for their level, they tell a partner what a bigger discount does, then the solution. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write a discount on each side of the boundary and what she pays for each."
+    },
+    "expanding": {
+     "say": "Explain why, then substitute a value to check it.",
+     "move": "They explain the direction from the story, then check it with a tested value. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw a number line with the boundary and shade the discounts that work."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what a bigger discount does",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "14.3",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Pairs are done. A student shares: “x ≥ 3, because a bigger discount means she pays less.”",
+   "means": "Discussion Supports (MLR 8) has students restate a classmate’s reason in math words. The first speaker says if the restating was right.",
+   "say": "Tell your partner what they said, in your own words.",
+   "runSheet": [
+    {
+     "step": "Invite a pair to share their direction and reason for Kiran or the granola bars."
+    },
+    {
+     "step": "Have partners restate the reason to each other, using math words."
+    },
+    {
+     "step": "Invite one or two students to restate it for the class."
+    },
+    {
+     "step": "Ask the first speaker: “Did they say your thinking?” Repeat for the other problem."
+    }
+   ],
+   "dont": "Restate it yourself, neatly, and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "After a student shares their reasons for the direction of the inequality in their solution, ask students to restate and/or revoice what they heard using mathematical language.",
+   "rehearse": true,
+   "criteria": [
+    "Had students restate before you said anything",
+    "Asked the first speaker if the restating was right",
+    "Didn’t restate the reason yourself"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "14.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "A student restates for the class: “They said x is greater than or equal to 3.” The first speaker nods.",
+   "means": "Discussion Supports (MLR 8) has slipped: the restating kept the answer and lost the reason. The reason from the story is the point.",
+   "say": "Did they get all of it? What was your reason?",
+   "dont": "Accept the answer and add the reason yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask the original speaker if their peer was accurately able to restate their thinking.",
+   "rehearse": true,
+   "criteria": [
+    "Asked the first speaker if the reason was there",
+    "Had a student put the reason back in",
+    "Didn’t add the reason yourself"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "14.3",
+   "kind": "student-thinking",
+   "see": "A student says: “x = −10 works in Kiran’s inequality. So he can take out −10 dollars?”",
+   "means": "−10 is a solution to the inequality, but not to Kiran’s question. Some read it as depositing $10 a month.",
+   "say": "Does −10 make sense for what Kiran takes out?",
+   "dont": "Tell them negatives never count.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The value -10 is a solution to Kiran’s inequality, even though he can’t withdraw -10 dollars."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "14.1",
+   "type": "build",
+   "says": "“−10 makes them equal, so I tried numbers near −10.”",
+   "why": "They use the equation’s solution as a place to start testing.",
+   "shows": "They can use a boundary to find solutions.",
+   "from": "im",
+   "evidence": "Notice students who use the value -10 as a boundary as they test values to find solutions to the inequalities."
+  },
+  {
+   "activityId": "14.1",
+   "type": "error",
+   "says": "“11 and 20. Bigger than 10.”",
+   "why": "They read −x > 10 as x > 10.",
+   "shows": "They know solutions are on one side of a number. Testing a value shows which side.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.2",
+   "type": "build",
+   "says": "“3n + 25 = 68 gives 14 1/3. 16 is more, so he makes it.”",
+   "why": "They solve the equation, then compare a value to its solution.",
+   "shows": "They use the equation to find the boundary.",
+   "from": "im",
+   "evidence": "we can solve an equation to find the point where"
+  },
+  {
+   "activityId": "14.2",
+   "type": "almost",
+   "says": "“14 subscriptions. You can’t sell a third.”",
+   "why": "They know the answer is a whole number, and round down.",
+   "shows": "They check the answer against the story. 14 makes $67, so the next whole number is needed.",
+   "from": "im",
+   "evidence": "Could Andre sell exactly \\(14\\frac13\\) subscriptions?"
+  },
+  {
+   "activityId": "14.2",
+   "type": "error",
+   "says": "“x ≥ 3.01 for Diego.”",
+   "why": "They take the equation’s answer and guess the direction.",
+   "shows": "They found the boundary. Testing a price shows the direction.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.2",
+   "type": "build",
+   "says": "“If Andre wants more money, he sells more, not fewer.”",
+   "why": "They reason from the story about the direction.",
+   "shows": "They can decide ≤ or ≥ from the context.",
+   "from": "im",
+   "evidence": "If Andre wants to make more money, he needs to sell more magazines, not fewer."
+  },
+  {
+   "activityId": "14.3",
+   "type": "error",
+   "says": "“−12x + 100 ≥ 25, so x ≥ 6.25.”",
+   "why": "They solve like an equation and keep the sign.",
+   "shows": "They found the boundary. The story decides the direction.",
+   "from": "im",
+   "evidence": "the direction of inequality is the opposite of what they might expect if they try to solve like they would with an equation"
+  },
+  {
+   "activityId": "14.3",
+   "type": "error",
+   "says": "“9(7 − x) ≤ 36, so x ≤ 3.”",
+   "why": "They copy the sign from the inequality onto x.",
+   "shows": "They solved 9(7 − x) = 36. What a bigger discount does comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.3",
+   "type": "build",
+   "says": "“A discount higher than $3 means she pays less, so x ≥ 3.”",
+   "why": "They reason from the story about the discount.",
+   "shows": "They can justify the direction from the context.",
+   "from": "im",
+   "evidence": "because a discount higher than $3 per box will mean that the teacher will pay a lower price for granola bars."
+  },
+  {
+   "activityId": "14.3",
+   "type": "build",
+   "says": "“I tried x as 10. He ends with −20 dollars. So it’s x ≤ 6.25.”",
+   "why": "They solve the related equation, then test a value.",
+   "shows": "They can check the direction by substitution.",
+   "from": "im",
+   "evidence": "Some students might solve the associated equation and then test values"
+  },
+  {
+   "activityId": "14.3",
+   "type": "stretch",
+   "says": "“Both problems divide by a negative, and both flip.”",
+   "why": "They notice a pattern in the algebra.",
+   "shows": "They look for structure. The story still has to agree.",
+   "from": "im",
+   "evidence": "Some students may notice that the algebra in both problems involves multiplying or dividing by a negative number."
+  },
+  {
+   "activityId": "14.3",
+   "type": "stretch",
+   "says": "“−10 works in the inequality, but Kiran can’t take out −10 dollars.”",
+   "why": "They tell solutions to the inequality from answers that make sense.",
+   "shows": "They interpret solutions in the context.",
+   "from": "im",
+   "evidence": "Students can argue that negative values for \\(x\\) simply don’t make sense in this context."
+  },
+  {
+   "activityId": "14.3",
+   "type": "language",
+   "says": "“It’s this one. Because of the discount.”",
+   "why": "The choice is ahead of the words for the reason.",
+   "shows": "They chose the direction. Saying what the discount does is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.3",
+   "type": "error",
+   "says": "“−12x is the money he has left.”",
+   "why": "They read the term as the whole amount.",
+   "shows": "They link −12x to the account. The 100 is part of what is left.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Pairs read Kiran’s inequality, −12x + 100 ≥ 25, and find some values of x that work. Then they choose between x ≤ __ and x ≥ __.",
+  "question": "What will pairs choose for Kiran, and what reason will they give?",
+  "countQuestion": "How many pairs will choose x ≤ 6.25 with a reason from the story?",
+  "countUnit": "pairs will choose x ≤ 6.25 with a reason from the story.",
+  "tell": "If few do, pairs are solving like an equation and keeping the sign. Ask what taking out more does: the third moment you’ll rehearse.",
+  "activityIds": [
+   "14.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "less than or equal to",
+   "greater than or equal to",
+   "substitute",
+   "boundary",
+   "because",
+   "so",
+   "means"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In partner talk, they test a value on each side of the boundary and say if it works. In the synthesis, they restate a reason to a partner. They can work it out first in any language they share with a partner.",
+    "frame": "The solution is ___ because ___.",
+    "does": "They can find values that work for Kiran.",
+    "reaching": "Saying whether solutions are above or below the boundary, with one reason.",
+    "stretch": "The solution is ___ because when I substitute ___, I get ___."
+   },
+   "developing": {
+    "entry": "In partner talk, they give a reason for ≤ or ≥ with their supports. In the synthesis, they restate a classmate’s reason. They can work it out first in any language they share with a partner.",
+    "frame": "When I substitute ___, I get ___, so the solution is ___.",
+    "does": "They can solve the related equation and name the boundary.",
+    "reaching": "Giving a reason for the direction: a tested value, or what the story says.",
+    "stretch": "The equation gives the boundary, ___. Values ___ than it work because ___."
+   },
+   "expanding": {
+    "entry": "In the synthesis, they explain the direction for Kiran and the granola bars, then restate a classmate’s reason. They can work it out first in any language they share with a partner.",
+    "frame": "The boundary is ___. When I substitute ___, I get ___, so the solution is ___ because in the story ___.",
+    "does": "They can choose ≤ or ≥ and check it.",
+    "reaching": "Explaining the direction two ways: with a tested value and with the story.",
+    "stretch": "___ is a solution to the inequality, but it doesn’t make sense in the story because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "14.1",
+   "note": "If short, share only −x > 10 on the number line. Keep that both equations give −10."
+  },
+  {
+   "activityId": "14.2",
+   "note": "If short, do Andre as a class and give Diego to pairs. Keep testing 16 against the boundary."
+  },
+  {
+   "activityId": "14.3",
+   "note": "Three Reads is tight in 15 minutes: read Kiran’s story only, one question per read. Never cut the reasons in the synthesis."
+  }
+ ],
+ "neverCut": [
+  "Choosing ≤ or ≥ with a reason",
+  "Restating a classmate’s reason for the direction",
+  "Testing a value on each side of the boundary",
+  "Kiran’s problem, where the direction surprises"
+ ],
+ "inClass": {
+  "launch": "Solve the equation to find the boundary. Then let the story tell you ≤ or ≥.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m5",
+   "m8",
+   "m10"
+  ],
+  "sequence": [
+   "A pair who reasoned from Kiran’s story",
+   "A pair who tested values on each side of 6.25",
+   "A pair who noticed both problems divide by a negative"
+  ]
+ },
+ "beforeClass": [
+  "Blank number lines for scratch work, in sheet protectors with dry erase markers (IM).",
+  "For the warm-up: two number lines that each include −10, for all to see (IM).",
+  "For 14.2: show Andre’s story first, with the questions hidden, for Co-Craft Questions (IM).",
+  "For 14.3: Kiran’s and the granola bars’ inequalities up, with space beside each for students’ reasons."
+ ]
+}

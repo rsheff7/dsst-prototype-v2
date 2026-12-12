@@ -1,0 +1,311 @@
+{
+  "code": "7.8.2",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Comprehend and use the terms “impossible,” “unlikely,” “equally likely as not,” “likely,” and “certain” (in spoken and written language) to describe the likelihood of an event.",
+    "Interpret percentages, fractions, and decimals that represent the likelihood of events.",
+    "Order a given set of events from least likely to most likely, and justify (orally) the reasoning."
+  ],
+  "clo": {
+    "content": "Students will put numbers on how likely an event is, and read likelihoods written as fractions, decimals and percentages.",
+    "language": "Students will explain, out loud and in writing, why an event is likely or unlikely, using how many ways out of how many."
+  },
+  "frames": [
+    "The person with ___ numbers is likely to win because ___ out of ___ numbers win for them.",
+    "___ is more likely than ___ because ___ is greater than ___."
+  ],
+  "lessonSynthesis": [
+    "​Ask students “what is a chance event?”",
+    "In the same groups of 2, have partners come up with examples of each of these types of events:",
+    "impossible",
+    "unlikely",
+    "equally likely as not",
+    "likely",
+    "certain",
+    "Ask partners to share responses with the class."
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. The car needs major repairs, the business makes money, the light bulb still works.",
+        "2. Answers vary. Sample responses:",
+        "Flipping two coins and at least one not landing as heads has a 75% chance of happening.",
+        "Rolling a standard number cube and it lands with any number other than 1 face up.",
+        "That a number greater than 3 is selected when selecting a number between 1 and 10 randomly."
+      ],
+      "strongSentence": "The light bulb still working is more likely than the business making money because 5/6 is greater than 75%. The business making money is more likely than the car needing repairs because 75% is greater than 0.7.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 37,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "2.1": {
+      "stamp": "Both events could happen, so neither is certain. But half the shoes are left shoes, and only 1 of the 5 songs is first, so the left shoe is more likely.",
+      "exemplar": {
+        "imResponse": [
+          "It is more likely that you will pull out a left shoe than the first song on the playlist will be the first song played in shuffle mode. Since the shoes come in pairs, it is equally likely that you would get a left or right shoe, so half of the time we would expect to get a right shoe. For the playlist, there are 5 different songs that could play first and only 1 of them is the first song on the list."
+        ],
+        "strongSentence": "Pulling out a left shoe is more likely than hearing the first song first because one half is greater than 1 out of 5.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 24,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Count the left shoes: the shoes come in pairs, so half are left shoes (IM).",
+        "Count the songs: only 1 of the 5 songs is the first one on the list (IM).",
+        "Say neither event is certain: both could happen (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Thinking you must pull out one exact shoe, not any left shoe (IM).",
+          "bpq": "How many left shoes are in that closet?"
+        },
+        {
+          "error": "Choosing the song because 5 songs is fewer than 20 pairs of shoes.",
+          "bpq": "How many of the shoes are left shoes? How many songs play first?"
+        }
+      ],
+      "reads": {
+        "r1": "Two events: pulling a shoe from a dark closet, and a playlist on shuffle.",
+        "r2": "20 pairs of shoes; a playlist of 5 songs.",
+        "r3": "Say which event is more likely, and why."
+      },
+      "monitor": {
+        "directionsCfs": "Say which is more likely with: “___ is more likely than ___ because ___ is greater than ___.”",
+        "grouping": "Pairs: 2 minutes of quiet work, then partner talk, then the whole class (IM).",
+        "strategies": "Who counts the left shoes and the songs. Who thinks they need one exact shoe (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which is more likely? Why?",
+          "Who chose the other event? What was your reasoning?",
+          "Is either event certain?"
+        ],
+        "stamps": [
+          "The outcomes from these actions are not certain (IM).",
+          "Half the shoes are left shoes; only 1 of the 5 songs is first on the list."
+        ]
+      },
+      "responses": [
+        "Ask: “How many left shoes are in that closet?” If they stall: “If you grabbed any shoe in the dark, what kinds could it be?” Let the student say any left shoe counts.",
+        "Ask: “How many of the shoes are left shoes? How many songs play first?” Let the student compare half the shoes with 1 of the 5 songs."
+      ]
+    },
+    "2.2": {
+      "stamp": "Certain means it must happen; impossible means it cannot. The other labels are loose, and we can start to put numbers on them.",
+      "exemplar": {
+        "imResponse": [
+          "1.",
+          "a. unlikely",
+          "b. likely",
+          "c. equally likely as not",
+          "d. impossible (unlikely is acceptable)",
+          "e. Answers vary.",
+          "f. equally likely as not",
+          "g. impossible (or possibly unlikely depending on the location of your school)",
+          "h. certain",
+          "i. equally likely as not",
+          "j. impossible",
+          "2. No answer needed.",
+          "3. Answers vary. Sample response:",
+          "Impossible: Finding a rectangle that has 5 different sides.",
+          "Unlikely: A peacock being born as an albino.",
+          "Equally likely as not: A coin is flipped and it lands with the tails side showing.",
+          "Likely: A box of crayons contains the color red.",
+          "Certain: A triangle has 3 sides."
+        ],
+        "strongSentence": "Spinning green is more likely than spinning red because one half is greater than none. Red is impossible, and green is equally likely as not.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 25,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Use IM’s strict labels: certain must happen, impossible cannot happen (IM).",
+        "Count outcomes where they can: an even roll is 3 of the 6 numbers.",
+        "Judge the spinner by space: green is the whole bottom half, so equally likely as not (IM).",
+        "Attach numbers to likelihood, such as about 50% (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Calling green unlikely because it is one of three colors.",
+          "bpq": "How much of the spinner is green?"
+        },
+        {
+          "error": "Thinking “equally likely as not” must be exactly 50% (IM’s synthesis).",
+          "bpq": "Would an event with 48% likelihood fit here too? Why?"
+        }
+      ],
+      "reads": {
+        "r1": "Ten events to label, from a raffle to a spinner.",
+        "r2": "Five labels: impossible, unlikely, equally likely as not, likely, certain.",
+        "r3": "Label each event, agree with a partner, then invent one event for each label."
+      },
+      "monitor": {
+        "directionsCfs": "Take turns: choose an event and say which label fits, and why.",
+        "grouping": "Pairs: 5–7 minutes of quiet work, then partner and whole-class discussion (IM).",
+        "strategies": "Who judges the spinner by its space, not its colors. Who asks whether “equally likely as not” must be exactly 50%."
+      },
+      "synthesis": {
+        "prompts": [
+          "Were any of the scenarios listed difficult to categorize?",
+          "Which categories are the most strict about what can go in them?",
+          "What does it mean for an event to be certain?",
+          "What does it mean for an event to be likely?"
+        ],
+        "stamps": [
+          "“Certain” should represent scenarios that must happen with 100% certainty. “Impossible” should represent scenarios that cannot happen (IM).",
+          "Likely is between about 50% and 100% chance (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “How much of the spinner is green?” If they stall: “If you folded the spinner across the middle, what would you see?” Let the student compare green’s space with the rest.",
+        "Ask: “Would an event with 48% likelihood fit here too? Why?” Let the student see the category is loose."
+      ]
+    },
+    "2.3": {
+      "stamp": "Counting ways helps us put a number on likelihood. With 4 of the 6 numbers, the chooser is likely to win, but it is not certain.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Sample response:",
+          "1. The person who chose 3 numbers won more than lost, but not by a lot.",
+          "2. I expected the person who chose 4 numbers to usually win since they had 4 ways to win and the other person only had 2."
+        ],
+        "strongSentence": "The person with 4 numbers is likely to win because 4 out of 6 numbers win for them. The other person is unlikely to win: only 2 out of 6.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 30,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Count each player’s numbers out of the six on the cube: 3 and 3, then 4 and 2 (IM).",
+        "Watch the chooser-wins column, not who won more (IM).",
+        "Say “4 out of 6 ways to win” instead of “more ways” (IM).",
+        "Turn 4 out of 6 into a fraction and a percent: 2/3, about 67% (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Counting who won more games, not how often the chooser won (IM).",
+          "bpq": "Look at the chooser-wins column. How often did the chooser win?"
+        },
+        {
+          "error": "Deciding 4 numbers isn’t better after a few losses in a row.",
+          "bpq": "Over many more games, who would win more often?"
+        },
+        {
+          "error": "Saying “more ways to win” without how many out of how many.",
+          "bpq": "Which phrase could say how many ways, out of how many?"
+        },
+        {
+          "error": "Saying “Four. More. Win.” without how many numbers win or how likely.",
+          "bpq": "How many numbers win, out of how many? Use the frame."
+        }
+      ],
+      "reads": {
+        "r1": "Two players choose numbers that count as a win, then roll a number cube to see who wins (IM).",
+        "r2": "Round 1: 3 numbers each. Round 2: 4 numbers for the chooser, 2 for the other player. 10 games (IM).",
+        "r3": "How often the person choosing the numbers wins each round, not who won more (IM). No answer yet."
+      },
+      "monitor": {
+        "directionsCfs": "Explain with: “The person with ___ numbers is likely to win because ___ out of ___ numbers win for them.”",
+        "grouping": "Two students play 10 games for the class. Then pairs answer the questions for 5 minutes, then the whole class (IM).",
+        "strategies": "Who watches the chooser-wins column (IM). Who says “more ways” and who says how many out of six. Who gives a fraction or percent."
+      },
+      "synthesis": {
+        "prompts": [
+          "Who did you expect to win each time: the person choosing the number or the other person? Explain your reasoning.",
+          "Which phrase on the display could say how many ways, out of how many?",
+          "For each part of the game, what percentage or fraction would you assign to the likelihood of the person who chose the numbers winning?"
+        ],
+        "stamps": [
+          "For the first round of the game, there is a 50% chance for each person to win. For the second round, the chooser should have a 67% or 4/6 or 2/3 chance to win (IM).",
+          "A chance experiment is the process of making an observation of something when there is uncertainty about which of two or more possible outcomes will occur (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Look at the chooser-wins column. How often did the chooser win?” If they stall: “In the round 1 rows only, how many Xs do you see?” Let the pair count the chooser’s wins.",
+        "Ask: “Over many more games, who would win more often?” Let the student see a few games can differ from what we expect.",
+        "Ask: “Which phrase could say how many ways, out of how many?” Let students revise the phrase themselves.",
+        "Ask: “How many numbers win, out of how many? Use the frame.” If they stall: “Which numbers on the cube win for the chooser?” Let the student say the sentence."
+      ]
+    },
+    "2.4": {
+      "stamp": "To compare likelihoods written as percentages, fractions and decimals, write them in one form. Events with no number can be judged likely or unlikely and placed too.",
+      "exemplar": {
+        "imResponse": [
+          "Set 1: Left handed, Rain, Cards, Flies.",
+          "Sets 1 and 2: Numbered balls, Left handed, Letter T, Rain, Rock, Toothpaste, Cards, Flies, Medical test, Pattern blocks."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "The person with ___ numbers is likely to win because ___ out of ___ numbers win for them.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Write the likelihoods in one form, such as percentages, to compare them (IM’s synthesis).",
+        "Place each new card before, after or between the cards already down (IM).",
+        "Judge the cards with no number by sense, likely or unlikely, then place them."
+      ],
+      "pairs": [
+        {
+          "error": "Not knowing how Rock, Paper, Scissors works, so the card can’t be placed (IM).",
+          "bpq": "Players pick rock, paper or scissors at random. Then what?"
+        },
+        {
+          "error": "Putting every card with no number at the end.",
+          "bpq": "Is that event likely or unlikely? Where does that put it?"
+        }
+      ],
+      "reads": null,
+      "monitor": {
+        "directionsCfs": "Take turns placing a card before, after or between the others. Say why it goes there.",
+        "grouping": "Groups of 3 take turns placing cards: 5 minutes of group work, then the whole class (IM).",
+        "strategies": "Who writes the likelihoods in one form. Who places the cards with no number by judging the event."
+      },
+      "synthesis": {
+        "prompts": [
+          "How were the numerical values of the likelihoods written?",
+          "How did you compare them when there was a mix of percentages, fractions, and decimals?",
+          "Some of the cards did not have a percentage, fraction, or decimal. How did you determine where those cards would go in the order?"
+        ],
+        "stamps": [
+          "Some likelihoods were written as percentages, some as fractions, and some as decimal values (IM).",
+          "Writing them in one form lets us order them from least likely to most likely."
+        ]
+      },
+      "responses": [
+        "Ask: “Players pick rock, paper or scissors at random. Then what?” If they still struggle, tell them each item is expected to be played equally often (IM).",
+        "Ask: “Is that event likely or unlikely? Where does that put it?” Let the group place the card."
+      ]
+    }
+  }
+}

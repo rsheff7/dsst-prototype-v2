@@ -1,0 +1,435 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 13.3 (Is the Inequality True or False?). Students test four values in four inequalities, two of them with ≤ or ≥. IM’s synthesis turns on the 25 column: 100 < 100 is false, 10 ≥ 10 is true. The cool-down asks the same contrast of −2x > 10 and −2x ≥ 10 at −5. 13.2 introduces ≤ and ≥ in its synthesis, so it feeds the crux.",
+  "IM’s English-learner support for 13.3 is MLR8 Discussion Supports, at the synthesis: four frames on a chart, each beside its symbol. The run-routine (m10) follows it. The catalog lists no breakdown for MLR8, so the breakdown (m11) rests on IM’s own line: students should refer to the chart when they explain true or false.",
+  "Testable object: each pair’s true/false table, 16 cells with a reason for each. The synthesis tests the 25 column.",
+  "Goal: IM gives three learning goals. The cool-down (values that make −2x > 10 true; how −2x ≥ 10 differs) tests goal 3: use substitution to decide whether a value makes an inequality true, and justify it orally. Goal 1 (read ≤ and ≥) is in 13.2’s synthesis and the cool-down too; goal 2 (more than one value) is the warm-up and 13.2.",
+  "unit.json’s language progression lists Lesson 13 under justify: “reasoning about inequalities.” So the function is justify. Productive terms are “less than” and “greater than”; “substitute”, “less than or equal to” and “greater than or equal to” are Premo’s precise terms, from IM’s goals and synthesis.",
+  "IM’s own moments: 700 (m1, IM’s misconception), 1 is not included (m2, IM’s synthesis), the number line for the friend (m4, IM’s misconception), 100 < 4x read as x < 25 (m6, IM’s misconception), Discussion Supports (m10) and its breakdown (m11). Premo’s: x > 60 only (m3), the open circle at 58 (m5), −300 > −75 (m7), ≥ read as > at 25 (m8), and the language moment (m9).",
+  "Math checked. Warm-up: 3, 700 and 1.05 are greater than 1; −3 and 1 are not. 13.2: Noah is at least 60, so x > 60 or x = 60, and the friend is at least 58: y ≥ 58. Noah at 60 or 61 gives a friend of 58 or 59, too short; Noah at 63 gives 61, tall enough. 13.3: x ≤ 25 is true for 0, −100 and 25, false for 100. 100 < 4x: 4x is 0, 400, −400, 100, so only 100 makes it true. −3x > −75: −3x is 0, −300, 300, −75, so 0 and −100 make it true. 10 ≥ 35 − x: 35 − x is 35, −65, 135, 10, so 100 and 25 make it true. This matches IM’s table. Cool-down: −2x > 10 holds for x < −5; at −5, −2x is 10, so −2x ≥ 10 includes −5 and −2x > 10 does not.",
+  "IM’s text: 13.3’s narrative gives the example “Is -300 less than 75? Yes, so this is true.” No cell compares −300 with 75. Substituting 100 into −3x > −75 gives −300 > −75, which is false. Premo does not use IM’s example. The lesson synthesis asks students to “write an equality to which -5 is a solution”; the lesson is about inequalities, so “inequality” may be meant. The extension reads “an example of in inequality”.",
+  "13.2’s five questions are not numbered in IM’s web text. Premo’s cards say what each asks: which of x > 60, x = 60 and x < 60 can be true; whether the friend can ride; heights for Noah; the number line; y with a symbol.",
+  "Inequalities are written in plain text in this file (no TeX), with − for negative signs, so Collab shows them as they are."
+ ],
+ "crux": "13.3",
+ "cruxWhy": "13.3 is where students use ≤ and ≥ and test values by substituting. The 25 column turns on equal sides: 100 < 100 is false, but 10 ≥ 10 is true. The cool-down asks the same of −2x > 10 and −2x ≥ 10. IM’s language support for 13.3 is Discussion Supports, at the synthesis.",
+ "object": {
+  "name": "each pair’s true/false table",
+  "what": "Each pair’s 16 cells of true or false for 0, 100, −100 and 25, with a reason for each. The synthesis tests the 25 column, where both sides come out equal."
+ },
+ "goal": "Students substitute a value into an inequality like 100 < 4x and decide whether it makes the inequality true. They justify it aloud, reading ≤ and ≥ correctly.",
+ "rigorCheck": "Does every pair still fill the whole table themselves, and say why 25 makes 10 ≥ 35 − x true but 100 < 4x false?",
+ "watchFor": {
+  "13.1": "Leaving out 700 because the number line stops at 5.",
+  "13.2": "Writing only x > 60 for Noah, and leaving out exactly 60.",
+  "13.3": "Marking 10 ≥ 35 − x false for 25: “10 isn’t bigger than 10.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "13.1",
+   "kind": "im-misconception",
+   "see": "A student selects 3 and 1.05 but not 700: “700 isn’t on the number line. It stops at 5.”",
+   "means": "They read the number line as only the numbers shown. The arrow means the dark line keeps going, past every number shown.",
+   "say": "What does the arrow at the end of the line tell you?",
+   "dont": "Tell them 700 counts and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may think 700 is not a solution",
+   "rehearse": true,
+   "criteria": [
+    "Asked what the arrow at the end of the dark line means",
+    "Let the student decide whether 700 is on the line",
+    "Didn’t just tell them 700 counts"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "13.1",
+   "kind": "student-thinking",
+   "see": "A student selects 1: “The circle is right on 1, so 1 counts.”",
+   "means": "They read the circle as a point on the line. The open circle means 1 is not included: 1 is not greater than 1.",
+   "say": "Is 1 greater than 1?",
+   "dont": "Explain open and closed circles before they answer.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Highlight the fact that “greater than 1” does not include 1."
+  },
+  {
+   "id": "m3",
+   "activityId": "13.2",
+   "kind": "student-thinking",
+   "see": "For Noah, a student writes only x > 60: “He’s tall enough, so he’s taller than 60.”",
+   "means": "They read “at least 60” as “more than 60.” A rider who is exactly 60 inches is tall enough too.",
+   "say": "Could Noah be exactly 60 inches tall? Could he ride?",
+   "dont": "Add x = 60 to their page for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked about a height of exactly 60 inches",
+    "Let the student decide whether x = 60 can be true",
+    "Didn’t add x = 60 to their page"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "13.2",
+   "kind": "im-misconception",
+   "see": "Asked whether Noah’s friend can ride, a student says: “Yes. Noah can ride, so his friend can too.”",
+   "means": "They carry Noah’s answer over to his friend. If Noah is 60 or 61 inches, his friend is 58 or 59 and is too short.",
+   "say": "Put Noah at 60 on the number line. Where is his friend?",
+   "dont": "Give them a height for Noah that settles it.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "encourage them to make use of the number line that appears in question 4."
+  },
+  {
+   "id": "m5",
+   "activityId": "13.2",
+   "kind": "student-thinking",
+   "see": "On the number line for the friend’s heights, a student draws an open circle at 58 and shades to the right.",
+   "means": "They know the friend is more than 58 when Noah is more than 60. But Noah can be exactly 60, so the friend can be exactly 58.",
+   "say": "If Noah is exactly 60 inches, how tall is his friend?",
+   "dont": "Fill in the circle for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m6",
+   "activityId": "13.3",
+   "kind": "im-misconception",
+   "see": "A pair marks 100 < 4x true for 0 and −100: “It’s just x less than 25.”",
+   "means": "They solve it like an equation and keep the sign. 100 < 4x says 4x is more than 100, so only x more than 25 works.",
+   "say": "Substitute 0 for x. Is 100 less than 0?",
+   "dont": "Show them how to solve the inequality.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Then encourage these students to test values like 24 and 26"
+  },
+  {
+   "id": "m7",
+   "activityId": "13.3",
+   "kind": "student-thinking",
+   "see": "For −3x > −75 and 100, a pair writes true: “−300 is bigger than −75. 300 is more than 75.”",
+   "means": "They compare the numbers without their signs. On a number line, −300 is far to the left of −75, so it is less.",
+   "say": "Where are −300 and −75 on a number line?",
+   "dont": "Tell them negatives work backward.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m8",
+   "activityId": "13.3",
+   "kind": "student-thinking",
+   "see": "A pair marks 10 ≥ 35 − x false for 25: “We got 10 and 10. 10 isn’t bigger than 10.”",
+   "means": "They substituted correctly but read ≥ as >. Both sides are 10, and ≥ includes equal, so the statement is true.",
+   "say": "Read that symbol aloud. What two cases does it include?",
+   "dont": "Tell them ≥ is true when the sides are equal.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked the pair to read the symbol aloud",
+    "Let them decide whether equal sides make it true",
+    "Didn’t tell them the rule for equal sides"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "13.3",
+   "kind": "language",
+   "routine": "MLR8: Discussion Supports",
+   "see": "In partner talk about the 25 column, a student points to 100 < 4x and says: “False. Same number.”",
+   "means": "The answer is right, but the reason is missing. They need to say what they got when they substituted, and why that is false.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to the symbol. Is 100 less than 100?",
+     "move": "They point to the symbol on the chart, say its frame with the two sides, then say true or false. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write the two sides under the symbol and circle true or false."
+    },
+    "developing": {
+     "say": "What did you get when you substituted 25?",
+     "move": "With the supports for their level, they say what they got when they substituted and why it is false. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write what they got under the inequality and mark it true or false."
+    },
+    "expanding": {
+     "say": "Justify it. Then compare it with 10 ≥ 35 − x.",
+     "move": "They justify the false with what they got, then explain why 25 makes 10 ≥ 35 − x true. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point from 100 < 100 to 10 ≥ 10, then to each symbol on the chart."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what they got when they substituted",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "13.3",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Pairs are finishing their tables. The whole-class discussion is next, and the chart of four frames is in your hand.",
+   "means": "Discussion Supports (MLR 8) gives every student words for each symbol. IM says to post four frames, each beside its symbol, and point students to them as they explain true or false.",
+   "say": "When you explain, read the symbol with the chart’s words.",
+   "runSheet": [
+    {
+     "step": "Post the chart: each frame beside its symbol, ≥, ≤, > and <, such as “___ is greater than or equal to ___.”"
+    },
+    {
+     "step": "Read each frame aloud with its symbol; students read it back."
+    },
+    {
+     "step": "As pairs share a true or false, ask them to say what they got, using the chart’s words."
+    },
+    {
+     "step": "When a student reads one symbol as another, point to its frame on the chart."
+    }
+   ],
+   "dont": "Read the inequalities aloud for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Create a chart with the matching symbols for each frame",
+   "rehearse": true,
+   "criteria": [
+    "Put up all four frames, each beside its symbol",
+    "Asked students to explain with the chart’s words",
+    "Didn’t read the inequalities aloud for them"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "13.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "In the discussion, a student says 25 makes 10 ≥ 35 − x true: “’Cause it works.” Nobody looks at the chart.",
+   "means": "Discussion Supports (MLR 8) has slipped: the frames are up, but no one uses them. “It works” gives the class no reason to check.",
+   "say": "Use the chart. Say what you got with its words.",
+   "dont": "Say the full sentence for them and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "encourage students to refer to this chart when they explain whether they think each inequality is",
+   "rehearse": true,
+   "criteria": [
+    "Stopped on “it works” before moving on",
+    "Pointed the student to a frame on the chart",
+    "Didn’t say the full sentence for them"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "13.1",
+   "type": "error",
+   "says": "“3 and 1.05. Not 700, the line stops at 5.”",
+   "why": "They read the number line as only the numbers shown.",
+   "shows": "They test each value against the line. What the arrow means comes next.",
+   "from": "im",
+   "evidence": "Some students may think 700 is not a solution"
+  },
+  {
+   "activityId": "13.1",
+   "type": "error",
+   "says": "“1 works. The circle is on 1.”",
+   "why": "They read the open circle as a point that counts.",
+   "shows": "They see where the line starts. What the open circle leaves out comes next.",
+   "from": "im",
+   "evidence": "What does the open circle at 1 mean? (It means 1 is not included.)"
+  },
+  {
+   "activityId": "13.2",
+   "type": "almost",
+   "says": "“x > 60. He’s tall enough.”",
+   "why": "They read “at least” as “more than.”",
+   "shows": "They know Noah is over the line. That 60 itself counts comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.2",
+   "type": "build",
+   "says": "“At least 60 means 60 or taller.”",
+   "why": "They put the sign’s words into their own.",
+   "shows": "They see that x > 60 and x = 60 can both be true.",
+   "from": "im",
+   "evidence": "“At least” means that Noah must be 60 inches or taller."
+  },
+  {
+   "activityId": "13.2",
+   "type": "error",
+   "says": "“Yes, his friend can ride. Noah can.”",
+   "why": "They carry Noah’s answer over to his friend.",
+   "shows": "They link the two heights. Trying a height for Noah comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.2",
+   "type": "build",
+   "says": "“y = 58 or y > 58.”",
+   "why": "They need both cases and have no one symbol for them yet.",
+   "shows": "They are ready for ≥.",
+   "from": "im",
+   "evidence": "They are likely to write something like"
+  },
+  {
+   "activityId": "13.3",
+   "type": "build",
+   "says": "“With 100, −3x is −300. Is −300 greater than −75? No, so it’s false.”",
+   "why": "They substitute, work out each side, and ask if the statement is true.",
+   "shows": "They use the most direct check IM names.",
+   "from": "im",
+   "evidence": "Substituting a value in for \\(x\\), evaluating the expression, thinking about whether the statement is true."
+  },
+  {
+   "activityId": "13.3",
+   "type": "build",
+   "says": "A number line for x ≤ 25: a closed circle at 25, shaded left.",
+   "why": "They draw each inequality and read values off it.",
+   "shows": "They connect the symbol to its graph.",
+   "from": "im",
+   "evidence": "Drawing a number line for each inequality and using it to reason about different values."
+  },
+  {
+   "activityId": "13.3",
+   "type": "error",
+   "says": "“100 < 4x is the same as x < 25.”",
+   "why": "They solve it like an equation and keep the sign.",
+   "shows": "They know 25 makes 4x equal 100. Testing 24 and 26 shows which side works.",
+   "from": "im",
+   "evidence": "Students who try to apply what they know about solving equations to solve the inequalities algebraically may come up with incorrect solutions."
+  },
+  {
+   "activityId": "13.3",
+   "type": "error",
+   "says": "“−3x > −75 is x > 25.”",
+   "why": "They divide by −3 and keep the sign.",
+   "shows": "They find 25 as the boundary. Testing a value shows which side works.",
+   "from": "im",
+   "evidence": "Students may incorrectly think that"
+  },
+  {
+   "activityId": "13.3",
+   "type": "error",
+   "says": "“10 ≥ 35 − x is false for 25. 10 isn’t bigger than 10.”",
+   "why": "They read ≥ as >.",
+   "shows": "They substitute correctly. Reading ≥ as two cases comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.3",
+   "type": "error",
+   "says": "“−300 > −75 is true. 300 is more than 75.”",
+   "why": "They compare the numbers without their signs.",
+   "shows": "They work out −3x correctly. Placing negatives on a number line comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.3",
+   "type": "language",
+   "says": "“False. Same number.”",
+   "why": "The answer is ahead of the words for it.",
+   "shows": "They see both sides are equal. Saying why that is false comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.3",
+   "type": "stretch",
+   "says": "“With ≥ or ≤, equal sides make it true. With < or >, equal sides make it false.”",
+   "why": "They generalize from the 25 column.",
+   "shows": "They state IM’s key distinction for themselves.",
+   "from": "im",
+   "evidence": "inequalities are considered true when both sides are equal, whereas < and > inequalities are considered false when both sides are equal."
+  }
+ ],
+ "predict": {
+  "context": "Pairs decide whether 0, 100, −100 and 25 make each of four inequalities true: x ≤ 25, 100 < 4x, −3x > −75 and 10 ≥ 35 − x.",
+  "question": "What will pairs write in the 25 column, and how will they say why?",
+  "countQuestion": "How many pairs will get all four cells in the 25 column right?",
+  "countUnit": "pairs will get the 25 column right.",
+  "tell": "If few do, pairs are reading ≥ as >, or not substituting. Ask them to read the symbol aloud: the third moment you’ll rehearse.",
+  "activityIds": [
+   "13.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "substitute",
+   "less than or equal to",
+   "greater than or equal to",
+   "true",
+   "false",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In partner talk, they point to the symbol on the chart and say its frame with the two sides. In the discussion, they say true or false with one frame. They can work it out first in any language they share with a partner.",
+    "frame": "When I substitute ___, I get ___. It is ___ because ___.",
+    "does": "They can substitute a value and work out each side.",
+    "reaching": "Saying what they got and whether it is true, with the symbol’s words.",
+    "stretch": "When I substitute ___, I get ___. It is ___ because ___ is ___ ___."
+   },
+   "developing": {
+    "entry": "In partner talk, they say what they got when they substituted and why it is true or false, with their supports. They can work it out first in any language they share with a partner.",
+    "frame": "When I substitute ___ for ___, I get ___, which is ___. So ___ makes the inequality ___.",
+    "does": "They can say whether a value makes an inequality true.",
+    "reaching": "Justifying true or false by what they got, read with the symbol’s words.",
+    "stretch": "___ makes the inequality with ___ true but the one with ___ false, because ___."
+   },
+   "expanding": {
+    "entry": "In the discussion, they justify the 25 column for 100 < 4x and 10 ≥ 35 − x, then say what changes with ≤ or <. They can work it out first in any language they share with a partner.",
+    "frame": "When I substitute ___ for ___, I get ___. That is ___, because ___ is (is not) ___ ___.",
+    "does": "They can justify one cell of the table.",
+    "reaching": "Explaining why equal sides make some inequalities true and others false.",
+    "stretch": "With ___ or ___, equal sides make it true; with ___ or ___, equal sides make it false."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "13.1",
+   "note": "If short, discuss only 700 and 1 as a class. Keep what the open circle at 1 means."
+  },
+  {
+   "activityId": "13.2",
+   "note": "If short, do the question about two heights for Noah as a class. Keep the number line and IM’s synthesis, where ≤ and ≥ are introduced."
+  },
+  {
+   "activityId": "13.3",
+   "note": "Three Reads is tight in 15 minutes: one question per read. If short, pause after the first two rows (IM), then do the 25 column. Never cut the 25 column."
+  }
+ ],
+ "neverCut": [
+  "The 25 column for 100 < 4x and 10 ≥ 35 − x",
+  "Substituting each value, not solving",
+  "13.2’s synthesis: introducing ≤ and ≥",
+  "Reasons said with the chart’s frames"
+ ],
+ "inClass": {
+  "launch": "Substitute each value for x. Is the statement you get true or false?",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m8",
+   "m9",
+   "m11"
+  ],
+  "sequence": [
+   "A pair who substituted each value and checked each statement",
+   "A pair who drew a number line for an inequality",
+   "Pairs who disagreed about the 25 column"
+  ]
+ },
+ "beforeClass": [
+  "For the warm-up: the number line for x > 1 and the five values, for all to see.",
+  "For 13.2: the roller coaster sign, and the number line from 52 to 68, for all to see.",
+  "For 13.3: the table of four inequalities and four values, for all to see.",
+  "For 13.3: a chart of four frames, each beside its symbol: ≥, ≤, > and < (IM)."
+ ]
+}

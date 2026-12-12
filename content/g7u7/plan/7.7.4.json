@@ -1,0 +1,585 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 7.7.1.",
+  "Crux is 4.2, as in Premo’s layer. IM’s English-learner support for 4.2 is a modified MLR4 Information Gap with three frames (“Can you tell me…”, “Why do you need to know…”, “I can use this information to…”), in the launch. The extractor doesn’t read that line as a support, so the routine is matched as one IM runs in 4.2. Its frames are in the emerging and developing supports. The synthesis card runs Collect and Display (MLR2): IM records each partner’s reasoning as equations and shows different paths side by side. Three Reads is added at the launch, as at every crux.",
+  "CLO: imGoal is IM goal 2, copied verbatim. The cool-down (angles BOC and COD from a 40-degree and a 120-degree angle) tests it. IM’s mode for goal 2 is orally, so the board says “out loud.” Goal 1 (diagrams and equations for the same relationship) is carried by 4.3 and the lesson synthesis.",
+  "unit.json’s language progression names Lesson 4 for explain (how to find unknown angle measurements) and interpret (which information is relevant to answer questions). The function is explain, from goal 2; Interpret is the second function, for the info gap. Precise terms: “supplementary” and “vertical angles” (IM’s productive terms for Lesson 4) and “complementary” (data card 1).",
+  "Frames say “Angles ___ and ___ are ___, so…” so they work for every step on both cards, IM’s student summary and the cool-down. The second developing support is IM’s own frame, “I can use this information to…”.",
+  "Exemplar checked: c = 56, a = 90 − 56 = 34, b = 180 − 34 − 56 = 90. Posted sentence uses IM’s student summary (x and 42 degrees are supplementary): 180 − 42 = 138. Lesson-synthesis check uses practice problem 3 (angle ACD a right angle, angle DCE 53 degrees, on segment AB): 90 + 53 + g = 180, g = 37. No cool-down numbers in the check.",
+  "Three Reads reads the student directions both partners share, not the cards: the data card is secret, and the problem card’s question is one line. Read 1 asks what each partner does, read 2 what information partners will ask for and share, read 3 how the problem-card partner uses each fact. IM’s demonstration comes first.",
+  "Timing: 4.2 is 20 minutes in IM, with two card sets, a demonstration and a synthesis that writes equations. Three Reads adds about 2 minutes; the 4.2 cut note keeps the demonstration and Three Reads brief. A reviewer should check it fits.",
+  "NEW student work, Premo’s: B as the midpoint of AC (m1), “56, so 34. Then 90” (m5), b judged by eye (m6), and figure D’s g outside the right angle (m7, m8). The card-2 misconception (m2) is IM’s; the read-out card (m3) comes from IM’s directions.",
+  "Non-crux activities carry no language supports (D7). Card figures are described in plain words, since IM’s figures and cards are images."
+ ],
+ "story": "Lessons 1–3 named right, straight, supplementary, complementary and vertical angles, one step at a time. Today students chain them. Lesson 5 writes and solves equations for unknown angles.",
+ "previous": "Students know vertical, complementary and supplementary angles from Lessons 2 and 3. Today they use them in several steps, and write each step as an equation.",
+ "clo": {
+  "imGoal": "Solve multi-step problems involving complementary, supplementary, and vertical angles, and explain (orally) the reasoning.",
+  "function": "explain",
+  "functions": [
+   "Explain",
+   "Interpret"
+  ],
+  "demand": "Explain each step to an unknown angle: which angles, how they are related, and the equation that relationship gives.",
+  "mortar": [
+   "so",
+   "that means",
+   "because",
+   "add to",
+   "then"
+  ],
+  "noticing": "Compare “56, so 34” with “Angles a and c are complementary, so a is 34 degrees.” Which one tells a listener why?",
+  "board": {
+   "content": "We will find unknown angles in several steps, from facts a partner shares.",
+   "language": "We will explain, out loud, each step using “supplementary,” “complementary” and “vertical angles.”"
+  },
+  "mode": "out loud",
+  "precise": [
+   "supplementary",
+   "complementary",
+   "vertical angles"
+  ],
+  "informal": [
+   "across from",
+   "next to",
+   "makes a straight line",
+   "makes a right angle",
+   "what’s left"
+  ],
+  "exemplar": "Angles a and c are complementary, so a + c = 90. That means angle a is 34 degrees. Angles a, b and c make a straight angle, so b = 180 − 34 − 56. That means angle b is 90 degrees.",
+  "lookFor": "Angle BOC is 80 degrees and angle COD is 60 degrees. Angles DOF and AOC are vertical angles, so AOC is 120 degrees, and 40 + BOC = 120. Angles COD and DOF are supplementary, so COD + 120 = 180.",
+  "posted": {
+   "sentence": "The two angles are supplementary, so x + 42 = 180. That means angle x is 138 degrees."
+  },
+  "progressionNote": "IM’s unit progression names Lesson 4 for explain: how to find unknown angle measurements, and for interpret: which information is relevant to answer questions. The CLO function is explain."
+ },
+ "activities": [
+  {
+   "id": "4.1",
+   "strategies": [
+    "Read each side as one piece of the segment: CD + BC is BD, so the first is true (IM).",
+    "AB + BD is AD, which is shorter than CD + AD, so the second is false (IM).",
+    "AC − AB leaves BC, which is longer than AB, so the third is false (IM).",
+    "BD − CD and AC − AB both leave BC, so the fourth is true (IM)."
+   ],
+   "barriers": [
+    "Naming a length by its endpoints: AB is the length from A to B (IM).",
+    "Words: “equation,” “segment,” “reasoning.”"
+   ],
+   "misconceptions": [
+    "Saying AC − AB = AB is true, as if B were halfway from A to C.",
+    "Saying AB + BD = CD + AD is true, because both sides seem to cover the whole segment."
+   ],
+   "backPocket": [
+    "Take AB away from AC. Which piece is left?",
+    "Which side is longer than AD by itself?"
+   ],
+   "momentIds": [
+    "m1"
+   ],
+   "grouping": "Alone: 1 minute of quiet think time for each equation, then the whole class (IM).",
+   "monitor": "Listen for who names the pieces of the segment, and who judges by how the drawing looks."
+  },
+  {
+   "id": "4.2",
+   "strategies": [
+    "Card 1 from c: a + c = 90, so a = 34; a, b and c make a straight angle, so b = 180 − 34 − 56 = 90 (IM).",
+    "Card 1 from d: e = 180 − 124 = 56, and c = e because they are vertical angles; then a and b as before (IM).",
+    "Card 1 as a group: a + c = 90 and a + b + c = 180, so b = 180 − 90 = 90 (IM).",
+    "Card 2: z = 63, x = 63 (vertical), d = 180 − 63 = 117, c = 180 − 117 = 63, b = 180 − 90 − 63 = 27 (IM).",
+    "Card 2 around the point: e, d, c, a and b make 360, so b = 360 − 117 − 63 − 90 − 63 = 27 (IM).",
+    "Write an equation for each step, and name the relationship beside it (IM)."
+   ],
+   "barriers": [
+    "Words: “vertical,” “complementary,” “supplementary,” “data card,” “problem card.”",
+    "Keeping the card hidden and sharing one fact at a time (IM).",
+    "Seeing that angles at the lower crossing tell you about the upper one (IM)."
+   ],
+   "misconceptions": [
+    "Not linking the lower half of the second figure to the upper half: supplementary angles don’t have to be next to each other (IM).",
+    "The data-card partner reads the whole card out, so nobody asks for a fact or explains it.",
+    "Saying b is 90 because it looks like a right angle, with no fact from the card.",
+    "Giving numbers with no angles or relationship: “56, so 34. Then 90.”"
+   ],
+   "backPocket": [
+    "Do supplementary angles have to be next to each other?",
+    "Cards face down. Share one fact. How would you use it?",
+    "What fact would prove that? Ask your partner.",
+    "Which angles, and how are they related?"
+   ],
+   "momentIds": [
+    "m3",
+    "m5",
+    "m2"
+   ],
+   "grouping": "Pairs: IM’s demonstration, Three Reads, then a problem card and a data card; trade roles for the second set (IM).",
+   "monitor": "Look for pairs who start from different facts, and pairs who write and solve equations to show their reasoning (IM). Note who links the two crossings on the second card."
+  },
+  {
+   "id": "4.3",
+   "strategies": [
+    "B: g and h make a straight angle, so they are supplementary: g + h = 180 (IM).",
+    "A: g and h are vertical angles, so g = h (IM).",
+    "D: h, h and the angle across from g fill a right angle, so 2h + g = 90 (IM).",
+    "E and C: three angles make a straight angle, so the given angle, g and h add to 180 (IM)."
+   ],
+   "barriers": [
+    "In C and D, g is not next to the other angles; its vertical partner is (IM).",
+    "Words: “match,” “represent,” “vertical,” “supplementary.”"
+   ],
+   "misconceptions": [
+    "Saying D has no match because g is outside the right angle.",
+    "Matching C to the 35 equation but not seeing where g fits on the straight line."
+   ],
+   "backPocket": [
+    "Which angle inside the right angle is across from g?",
+    "Which angle on the straight line is across from g?"
+   ],
+   "momentIds": [
+    "m7"
+   ],
+   "grouping": "Same pairs: 2–3 minutes of quiet work, then partners, then the whole class (IM).",
+   "monitor": "Listen for students who use the right words: vertical angles have equal measures, supplementary angles add to 180 degrees (IM)."
+  }
+ ],
+ "crux": {
+  "threeReads": [
+   {
+    "focus": "The situation",
+    "say": "Listen as I read. What does each partner do? No numbers yet.",
+    "listenFor": "One partner has a problem card, the other has a data card. Nobody shows their card; they talk until the problem is solved."
+   },
+   {
+    "focus": "What can be counted or measured",
+    "say": "Read it again. What information will partners ask for and share?",
+    "listenFor": "Facts about angles: a measure in degrees, or how two angles are related, like vertical or supplementary."
+   },
+   {
+    "focus": "Ways to solve it",
+    "say": "Read once more. How will the problem-card partner use each fact?",
+    "listenFor": "They explain how each fact finds another angle, and keep asking until they can find the one they need."
+   }
+  ],
+  "release": {
+   "successCriteria": "Find angle b on both cards. For each step, say which angles, how they are related and the equation it gives.",
+   "say": "Find b. Explain how you use every fact.",
+   "talkMoments": [
+    "Each time the data-card partner shares a fact, the problem-card partner explains how they will use it, with the supports for their level.",
+    "Before trading roles, partners rehearse how the data-card partner will explain the path to b to the class."
+   ],
+   "byBand": {
+    "emerging": {
+     "supports": [
+      "Angles ___ and ___ are ___, so angle ___ is ___ degrees.",
+      "Can you tell me ___? I can use this information to find angle ___."
+     ],
+     "frame": "Angles ___ and ___ are ___, so angle ___ is ___ degrees.",
+     "stretch": "Then angles ___ and ___ are ___, so angle ___ is ___ degrees.",
+     "nonverbal": "They point to the two angles a fact names, then trace the right angle or straight line they make."
+    },
+    "developing": {
+     "supports": [
+      "Angles ___ and ___ are ___, so ___. That means angle ___ is ___ degrees.",
+      "I can use this information to find angle ___, because ___."
+     ],
+     "frame": "Angles ___ and ___ are ___, so ___. That means angle ___ is ___ degrees.",
+     "stretch": "We started from a different fact than ___, and we still got ___ degrees for b, because ___.",
+     "nonverbal": "They label each angle on the figure as they find it and write the equation beside it."
+    },
+    "expanding": {
+     "supports": [
+      "Angles ___ and ___ are ___ angles, so ___. I used that to find angle ___, because ___."
+     ],
+     "bank": [
+      "supplementary",
+      "complementary",
+      "vertical angles",
+      "straight angle",
+      "so",
+      "that means",
+      "because"
+     ],
+     "frame": "Angles ___ and ___ are ___ angles, so ___. I used that to find angle ___, because ___.",
+     "stretch": "Supplementary angles don’t have to be next to each other: ___ and ___ are supplementary because ___.",
+     "nonverbal": "They number the steps on the figure in the order they used them."
+    }
+   }
+  },
+  "synthesis": {
+   "routine": "MLR2: Collect and Display",
+   "steps": [
+    "For each card, ask a data-card student to explain their partner’s reasoning (IM).",
+    "Write each step as they say it, as an equation, with the relationship beside it (IM).",
+    "Check that each equation matches what the student said (IM).",
+    "Show a path that started from d beside one that started from c. Ask how they differ (IM).",
+    "Keep both cards’ paths up for 4.3 and the cool-down."
+   ],
+   "prompt": "How did your partner get to b? Which fact came first?",
+   "sounds": "Angles z and x are vertical angles, so x is 63 degrees. Angles d and x are supplementary, so d + 63 = 180. That means angle d is 117 degrees."
+  }
+ },
+ "lessonSynthesis": {
+  "ideas": [
+   "Vertical angles have equal measures, so a = b (IM).",
+   "Complementary angles add to 90 degrees, and supplementary angles add to 180 degrees (IM).",
+   "In a multi-step problem, each fact gives a new angle, and the next step uses it.",
+   "Equations keep track of what we know, so we can come back to them when we learn more (IM)."
+  ],
+  "pointTo": "Point to the two paths to b on the board, with each step’s relationship. Then ask IM’s three questions.",
+  "check": {
+   "question": "Segments AB, EF and CD meet at point C. Angle ACD is a right angle, and angle DCE is 53 degrees. What is angle ECB? Explain each step.",
+   "sounds": "Angles ACD, DCE and ECB make a straight angle, so 90 + 53 + g = 180. That means angle ECB is 37 degrees."
+  }
+ },
+ "beforeClass": [
+  "One copy of the Info Gap: Angle Finding blackline master for every 2 students, cut up ahead of time (IM).",
+  "A problem card and a data card for your demonstration, and IM’s three frames ready to post (IM).",
+  "For the release: have the supports for your students’ levels ready to post or hand out.",
+  "For the synthesis: board space for each card’s figure, with room to write the steps beside it.",
+  "For 4.3: the five figures for all to see (IM)."
+ ],
+ "cuts": [
+  {
+   "activityId": "4.3",
+   "note": "If short, match B, A and D together, each with its relationship. Keep D, where g is outside the right angle."
+  },
+  {
+   "activityId": "4.1",
+   "note": "If short, do the first and third equations only. Keep it to 5 minutes."
+  },
+  {
+   "activityId": "4.2",
+   "note": "If short, keep the demonstration and Three Reads brief. Never cut the second card set, or the paths shown side by side."
+  }
+ ],
+ "rehearsal": [
+  {
+   "id": "math:4.1",
+   "activityId": "4.1",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the warm-up yourself",
+   "where": "Before class. Try the warm-up students start with.",
+   "show": [
+    "Here are some line segments.",
+    "Points A, B, C and D lie on one segment, in that order. AB and CD are short; BC is longer than either.",
+    "Decide if each of these equations is true or false. Be prepared to explain your reasoning.",
+    "\\(CD+BC=BD\\)",
+    "\\(AB+BD=CD+AD\\)",
+    "\\(AC-AB=AB\\)",
+    "\\(BD-CD=AC-AB\\)"
+   ],
+   "ask": "Decide each one. Then say which piece of the segment each side stands for.",
+   "aim": "Know which equations are true, and the piece each side names.",
+   "notes": [
+    "IM: true, false, false, true."
+   ],
+   "checks": [
+    "Said the first and fourth are true",
+    "Found that AC minus AB leaves BC, not AB",
+    "Found that AB plus BD is only AD"
+   ]
+  },
+  {
+   "id": "m1",
+   "activityId": "4.1",
+   "kind": "moment",
+   "momentId": "m1",
+   "type": "student",
+   "name": "A student says B is halfway from A to C",
+   "where": "About 3 minutes into Activity 4.1. The class is deciding the third equation.",
+   "show": [
+    "The segment: A, B, C, D in order. B is much closer to A than to C.",
+    "\\(AC-AB=AB\\)"
+   ],
+   "student": "A student says: “AC minus AB is AB. B is in the middle.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student names the piece left when AB is taken from AC.",
+   "say": [
+    "Take AB away from AC. Which piece is left?"
+   ],
+   "goingOn": "They work with pieces of the segment, a good start. But B is not halfway from A to C, so AC minus AB leaves BC.",
+   "avoid": "Telling them the equation is false.",
+   "ifNot": "Is AB the same length as BC?",
+   "checks": [
+    "Sent the student to the piece that is left",
+    "Asked them to compare that piece with AB",
+    "Didn’t say true or false for them"
+   ]
+  },
+  {
+   "id": "math:4.2",
+   "activityId": "4.2",
+   "kind": "math",
+   "type": "task",
+   "name": "Do both info gap cards yourself",
+   "where": "Before class. Solve the main task students do today.",
+   "show": [
+    "Your teacher will give you either a problem card or a data card. Do not show or read your card to your partner.",
+    "Problem card 1: find the measure of angle b. A horizontal line, a steep line and a ray meet at one point. Above the line, left to right: a, b, c. Below: e, d.",
+    "Data card 1: angles c and e are vertical angles. Angles a and c are complementary. Angle d is 124 degrees. Angle c is 56 degrees.",
+    "Problem card 2: find the measure of angle b. A steep line crosses two horizontal lines. At the top crossing, a ray points straight up: a, b, c above the line, e, d below. At the bottom crossing: w, x above, z, y below.",
+    "Data card 2: angle a is 90 degrees. Angle z is 63 degrees. Angles c and z are not vertical angles. Angles d and x are supplementary."
+   ],
+   "ask": "Find b on both cards. Write an equation for each step, and name its relationship.",
+   "aim": "Know both answers, and a path to b from each set of facts.",
+   "notes": [
+    "IM: card 1, b is 90 degrees. One path: c = 56, a = 90 − 56 = 34, b = 180 − 34 − 56 = 90.",
+    "IM: card 2, b is 27 degrees. One path: z = 63, x = 63, d = 180 − 63 = 117, c = 180 − 117 = 63, a = 90, b = 180 − 90 − 63 = 27."
+   ],
+   "checks": [
+    "Found 90 degrees for b on the first card",
+    "Found 27 degrees for b on the second card",
+    "Named the relationship for each step"
+   ]
+  },
+  {
+   "id": "launch:4.2",
+   "activityId": "4.2",
+   "kind": "rounds",
+   "type": "routine",
+   "routine": "MLR6: Three Reads",
+   "language": true,
+   "name": "Read the info gap directions three times",
+   "where": "Start of Activity 4.2. The demonstration is done, and pairs have their first cards, face down.",
+   "show": [
+    "Your teacher will give you either a problem card or a data card. Do not show or read your card to your partner.",
+    "If your teacher gives you the problem card:",
+    "Silently read your card and think about what information you need to be able to answer the question.",
+    "Ask your partner for the specific information that you need.",
+    "Explain how you are using the information to solve the problem."
+   ],
+   "ask": "Read the directions aloud three times. Ask one question after each read. Nobody turns a card yet.",
+   "aim": "Students know each partner’s job before the talk starts.",
+   "rounds": [
+    {
+     "ask": "You’ve read it once. What do you ask?",
+     "aim": "Students say what each partner does, with no numbers."
+    },
+    {
+     "ask": "You’ve read it twice. What do you ask?",
+     "aim": "Students name the information partners will share: measures and relationships."
+    },
+    {
+     "ask": "You’ve read it three times. What do you ask?",
+     "aim": "Students say how the problem-card partner uses each fact."
+    }
+   ],
+   "checks": [
+    "Read 1: asked what each partner does, without numbers",
+    "Read 2: asked what information partners will share",
+    "Read 3: asked how each fact gets used"
+   ],
+   "why": "Three Reads makes sure students know what they are asked to do. In an info gap, knowing each partner’s job is what keeps the cards hidden and the talk going.",
+   "runIt": [
+    "Read 1: read the directions aloud. Ask what each partner does, without numbers.",
+    "Read 2: read them again. Ask what information partners will share; amplify measures and relationships.",
+    "Read 3: read once more. Ask how the problem-card partner uses each fact.",
+    "Start the first card set."
+   ]
+  },
+  {
+   "id": "release:4.2",
+   "activityId": "4.2",
+   "kind": "release",
+   "type": "send",
+   "routine": "MLR8: Discussion Supports",
+   "language": true,
+   "name": "Send pairs to find angle b",
+   "where": "About 4 minutes into Activity 4.2. Three Reads just ended. Pairs are about to talk.",
+   "ask": "What must every pair find and say? What do you tell the class?",
+   "aim": "Pairs find b and explain how they use each fact.",
+   "say": [
+    "Find b. Explain how you use every fact."
+   ],
+   "notes": [
+    "Success criteria: Find angle b on both cards. For each step, say which angles, how they are related and the equation it gives.",
+    "When pairs talk: each time a fact is shared, and before trading roles.",
+    "They use the supports for their level, posted by level."
+   ],
+   "checks": [
+    "Said every step needs its relationship, not only a number",
+    "Pointed to the supports for each level on the board",
+    "Told data-card partners they will explain the path"
+   ],
+   "sounds": "Angles a and c are complementary, so a + c = 90. That means angle a is 34 degrees. Angles a, b and c make a straight angle, so b = 180 − 34 − 56. That means angle b is 90 degrees.",
+   "why": "IM asks the problem-card partner to explain how they use each fact. Saying the relationship for each step gives the synthesis steps to record."
+  },
+  {
+   "id": "m3",
+   "activityId": "4.2",
+   "kind": "moment",
+   "momentId": "m3",
+   "type": "decision",
+   "name": "Get a pair talking when the card is read out",
+   "where": "About 6 minutes into Activity 4.2. Pairs are working on the first set of cards.",
+   "show": [
+    "A data-card partner has turned the card around for their partner.",
+    "Their partner’s page: “b = 90.”"
+   ],
+   "student": "A data-card partner reads all four facts aloud at once. Their partner writes 90 for b.",
+   "ask": "What do you say to this pair?",
+   "aim": "The pair starts again, one fact at a time, explaining each.",
+   "say": [
+    "Cards face down. Share one fact. How would you use it?"
+   ],
+   "why": "IM’s directions say not to show or read your card. Asking for each fact and explaining it is the talk the synthesis collects.",
+   "avoid": "Letting them move on because b is right.",
+   "checks": [
+    "Had the pair start again with cards hidden",
+    "Had the problem-card partner explain each fact’s use",
+    "Didn’t let a right answer end the talk"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "4.2",
+   "kind": "levels",
+   "type": "language",
+   "momentId": "m5",
+   "language": true,
+   "name": "Help a student say which angles and why",
+   "where": "About 9 minutes into Activity 4.2. Problem-card partners are explaining how they used each fact.",
+   "show": [
+    "Problem card 1: a, b and c above the line; e and d below.",
+    "Their page: “56, 34, 90.”",
+    "The supports for each level are on the board."
+   ],
+   "student": "A problem-card partner says: “56, so 34. Then 90.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student names the angles and the relationship for each step.",
+   "say": [
+    "Which angles, and how are they related? Use the frame."
+   ],
+   "goingOn": "The steps are right. A listener can’t tell which angles those are, or which relationship gives each step.",
+   "ifNot": "Which fact on the card tells you about angles a and c?",
+   "sounds": "Angles a and c are complementary, so a + c = 90. That means angle a is 34 degrees.",
+   "checks": [
+    "Asked every level which angles and which relationship",
+    "Gave their level’s supports or a way in without words",
+    "Didn’t say the explanation for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "4.2",
+   "kind": "moment",
+   "momentId": "m2",
+   "type": "student",
+   "name": "A student can’t link the two crossings",
+   "where": "About 12 minutes into Activity 4.2. Pairs are on the second set of cards, roles traded.",
+   "show": [
+    "Problem card 2: one steep line crosses two horizontal lines. Angles a, b, c, e and d are at the top crossing; w, x, z and y at the bottom.",
+    "Their page: “z = 63, x = 63.”"
+   ],
+   "student": "A problem-card partner says: “x is way down at the bottom. It can’t help with b.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student links the two crossings through angles d and x.",
+   "say": [
+    "Do supplementary angles have to be next to each other?"
+   ],
+   "goingOn": "They look for angles that touch b. Angles d and x sit at different crossings, but the card says they are supplementary.",
+   "avoid": "Tracing the path from z to b for them.",
+   "ifNot": "What does the data card say about angle d?",
+   "checks": [
+    "Pointed the pair to a fact that links the two halves",
+    "Reminded them that supplementary angles can be apart",
+    "Didn’t trace the path to b for them"
+   ]
+  },
+  {
+   "id": "synth:4.2",
+   "activityId": "4.2",
+   "kind": "synthesis",
+   "type": "routine",
+   "routine": "MLR2: Collect and Display",
+   "language": true,
+   "name": "Collect each pair’s path to b",
+   "where": "About 15 minutes into Activity 4.2. Both card sets are done. Each card’s figure is up, with room beside it.",
+   "show": [
+    "Board: the first card’s figure and the second card’s figure, each with space for steps."
+   ],
+   "ask": "A data-card student explains their partner’s path. What do you write, and what do you ask?",
+   "aim": "Students see each step to b as an equation with its relationship.",
+   "notes": [
+    "IM: for each problem, a student who had the data card shares their partner’s reasoning. Record it as equations that match how they explain it.",
+    "IM’s sample equations for card 1: e + d = 180, e = 56; a + c = 90, a = 34; e = c; a + b + c = 180, b = 90.",
+    "IM: show different students’ equations side by side, such as one pair given d first and another given c first."
+   ],
+   "say": [
+    "How did your partner get to b? Which fact came first?",
+    "How is starting from d different from starting from c?"
+   ],
+   "checks": [
+    "Wrote each step as an equation, in the student’s order",
+    "Wrote the relationship beside each equation",
+    "Let students compare two paths side by side"
+   ],
+   "sounds": "Angles z and x are vertical angles, so x is 63 degrees. Angles d and x are supplementary, so d + 63 = 180. That means angle d is 117 degrees.",
+   "avoid": "Writing one tidy solution of your own, with no relationships named.",
+   "ifNot": "Which fact did your partner use first?",
+   "why": "IM records each partner’s reasoning as equations and compares paths. Students reuse the relationships in 4.3 and the cool-down.",
+   "runIt": [
+    "Ask a data-card student to explain their partner’s path to b.",
+    "Write each step as an equation, with its relationship beside it.",
+    "Check that each equation matches what they said.",
+    "Put a path from d beside a path from c, and ask how they differ."
+   ]
+  },
+  {
+   "id": "math:4.3",
+   "activityId": "4.3",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the matching task yourself",
+   "where": "Before class. Solve the last activity.",
+   "show": [
+    "Match each figure to an equation that represents what is seen in the figure. For each match, explain how you know they are a match.",
+    "A: two lines cross; g and h are across from each other. B: a ray meets a line; g and h sit side by side on it. C: three lines cross; along one straight line are 35, an unmarked angle and h, and g is across from the unmarked angle. D: inside a right angle, h, an unmarked angle and h; g is across from the unmarked angle. E: two rays meet a line; 48, g and h sit along it.",
+    "\\(g+h=180\\)",
+    "\\(g=h\\)",
+    "\\(2h+g=90\\)",
+    "\\(g+h+48=180\\)",
+    "\\(g+h+35=180\\)"
+   ],
+   "ask": "Match each figure to an equation, and say how you know.",
+   "aim": "Know all five matches, and the relationship behind each.",
+   "notes": [
+    "IM: g + h = 180 is B. g = h is A. 2h + g = 90 is D.",
+    "IM: g + h + 48 = 180 is E. g + h + 35 = 180 is C."
+   ],
+   "checks": [
+    "Matched A to g equals h and B to the sum of 180",
+    "Matched D using the angle across from g",
+    "Matched C and E using straight angles"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "4.3",
+   "kind": "moment",
+   "momentId": "m7",
+   "type": "student",
+   "name": "A student finds no match for figure D",
+   "where": "About 4 minutes into Activity 4.3. Partners are comparing their matches.",
+   "show": [
+    "Figure D: inside a right angle, two lines from the corner make three angles: h, an unmarked angle, h. The lines go on past the corner, and g is between them there."
+   ],
+   "student": "A student says: “Nothing matches D. g isn’t in the right angle.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student uses the vertical angle across from g.",
+   "say": [
+    "Which angle inside the right angle is across from g?"
+   ],
+   "goingOn": "They see that g sits outside the right angle, which is true. The angle across from g is inside it, and vertical angles have equal measures.",
+   "avoid": "Telling them D goes with 2h + g = 90.",
+   "ifNot": "How do vertical angles compare?",
+   "checks": [
+    "Sent the student to the angle across from g",
+    "Asked how vertical angles compare",
+    "Didn’t match D for them"
+   ]
+  }
+ ]
+}

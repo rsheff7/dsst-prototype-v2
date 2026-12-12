@@ -1,0 +1,328 @@
+{
+ "code": "7.6.14",
+ "title": "Finding Solutions to Inequalities in Context",
+ "section": "Inequalities",
+ "goals": [
+  {
+   "text": "Interpret inequalities that represent situations with a constraint.",
+   "modes": []
+  },
+  {
+   "text": "Solve an equation of the form $px+q=r$ to determine the boundary point for an inequality of the form $px+q \\gt r$ or $px+q \\lt r$.",
+   "modes": []
+  },
+  {
+   "text": "Use substitution or reasoning about the context to justify (orally and in writing) whether the values that make an inequality true are greater than or less than the boundary point.",
+   "modes": [
+    "orally",
+    "in writing"
+   ]
+  }
+ ],
+ "targets": [
+  "I can describe the solutions to an inequality by solving a related equation and then reasoning about values that make the inequality true.",
+  "I can write an inequality to represent a situation."
+ ],
+ "narrative": [
+  "In this lesson, students see more examples of inequalities in a context. This time, many inequalities involve negative coefficients. This illustrates the idea that solving an inequality is not as simple as solving the corresponding equation. After students find the boundary point, they must do some extra work to figure out the direction of inequality. This might involve reasoning about the context, substituting in values on either side of the boundary point, or reasoning about number lines. All of these techniques exemplify MP1: making the problem more concrete and visual and asking “Does this make sense?” In this lesson, the emphasis is on reasoning about the context.",
+  "It is important to understand that the goal is not to have students learn and practice an algorithm for solving inequalities like “whenever you multiply or divide by a negative, flip the inequality.” Rather, we want students to understand that solving a related equation tells you the lower or upper bound of an inequality. To know whether values greater than or less than the boundary number make the inequality true, it's best to either think about the context or test some values that are above and below the boundary number. This way of reasoning about inequalities will serve students well long into their future studies, whereas students are very likely to forget a procedure memorized for a special case."
+ ],
+ "materials": [],
+ "preparation": [
+  "Several activities suggest providing students with blank number lines to use for scratch work. One way to accomplish this is to print a line with unlabeled, evenly-spaced tick marks, and place these into sheet protectors. Students can write on these with dry erase markers and wipe them off."
+ ],
+ "standards": {
+  "buildingOn": [],
+  "addressing": [
+   "7.EE.B.4.b"
+  ],
+  "buildingTowards": [
+   "7.EE.B.4.b"
+  ]
+ },
+ "activities": [
+  {
+   "id": "14.1",
+   "slot": "warm-up",
+   "title": "Solutions to Equations and Solutions to Inequalities",
+   "minutes": 10,
+   "purpose": null,
+   "purposeEvidence": null,
+   "routines": [],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [],
+    "buildingTowards": [
+     "7.EE.B.4.b"
+    ]
+   },
+   "narrative": [
+    "This warm-up highlights the link between an inequality and its associated equation. This will be solidified throughout the lesson as students solve the associated equation and reason in context to determine the direction of inequality. Notice students who use the value -10 as a boundary as they test values to find solutions to the inequalities."
+   ],
+   "launch": [
+    "Give students 5 minutes of quiet work time followed by a whole-class discussion. Optionally, provide students with blank number lines for scratch work."
+   ],
+   "task": [
+    "Solve \\(\\text-x = 10\\)",
+    "Find 2 solutions to \\(\\text-x > 10\\)",
+    "Solve \\(2x = \\text-20\\)",
+    "Find 2 solutions to \\(2x > \\text-20\\)"
+   ],
+   "response": [
+    "1. -10",
+    "2. Answers vary. Possible responses: -12, -28.7, -209. (Any value that is less than -10 works.)",
+    "3. -10",
+    "4. Answers vary. Possible responses: -9, 0, \\(82\\frac{3}{4}\\). (Any value that is greater than -10 works.)"
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Display two number lines for all to see that each include -10 and some integral values to its left and right. Ask a few students to share their responses to the first two questions, recording their responses on one number line and gauging the class for agreement. Ask a few students to share their responses to the last two questions, recording their responses on the other number line and gauging the class for agreement.",
+    "Highlight the fact that \\(\\text-x = 10\\) and \\(2x = \\text-20\\) have the same solution (-10), but the inequalities \\(\\text-x > 10\\) and \\(2x > \\text-20\\) don't have the same solutions. Select students to share strategies they had for finding solutions. If not mentioned by students, discuss the fact that since -10 makes the sides equal, the neighborhood of values around -10 is a good place to start looking for solutions."
+   ],
+   "extension": null,
+   "ell": [],
+   "access": []
+  },
+  {
+   "id": "14.2",
+   "slot": "activity",
+   "title": "Earning Money for Soccer Stuff",
+   "minutes": 15,
+   "purpose": "new-representation",
+   "purposeEvidence": "Here, they are prompted in a scaffolded way to notice that they can express not just that an outcome can be equal to a value, but that an outcome can be at least as much as a value by using the new notation \\(\\geq\\).",
+   "routines": [
+    "MLR5: Co-Craft Questions",
+    "Think Pair Share"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.EE.B.4.b"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "Previously in this unit, students wrote expressions and equations that are similar to the ones in this activity. Here, they are prompted in a scaffolded way to notice that they can express not just that an outcome can be equal to a value, but that an outcome can be at least as much as a value by using the new notation \\(\\geq\\)."
+   ],
+   "launch": [
+    "Optionally, provide access to blank number lines to use for scratch work.",
+    "Arrange students in groups of 2. Allow 10 minutes of quiet work time and partner discussion followed by a whole-class discussion. Depending on the needs of your class, you may decide to ask students to pause after the first question for the whole-class discussion before tackling the second question."
+   ],
+   "task": [
+    "Andre has a summer job selling magazine subscriptions. He earns $25 per week plus $3 for every subscription he sells. Andre hopes to make at least enough money this week to buy a new pair of soccer cleats.",
+    "Let \\(n\\) represent the number of magazine subscriptions Andre sells this week. Write an expression for the amount of money he makes this week.",
+    "The least expensive pair of cleats Andre wants costs $68. Write and solve an equation to find out how many magazine subscriptions Andre needs to sell to buy the cleats.",
+    "If Andre sold 16 magazine subscriptions this week, would he reach his goal? Explain your reasoning.",
+    "What are some other numbers of magazine subscriptions Andre could have sold and still reached his goal?",
+    "Write an inequality expressing that Andre wants to make at least $68.",
+    "Write an inequality to describe the number of subscriptions Andre must sell to reach his goal.",
+    "Diego has budgeted $35 from his summer job earnings to buy shorts and socks for soccer. He needs 5 pairs of socks and a pair of shorts. The socks cost different amounts in different stores. The shorts he wants cost $19.95.",
+    "Let \\(x\\) represent the price of one pair of socks. Write an expression for the total cost of the socks and shorts.",
+    "Write and solve an equation that says that Diego spent exactly $35 on the socks and shorts.",
+    "List some other possible prices for the socks that would still allow Diego to stay within his budget.",
+    "Write an inequality to represent the amount Diego can spend on a single pair of socks."
+   ],
+   "response": [
+    "1. a. \\(3n+25\\)",
+    "b. \\(3n+25=68\\), \\(n=14\\frac{1}{3}\\)",
+    "c. Yes. \\(16>14\\frac{1}{3}\\). He made $73, which is more than enough to buy the cleats.",
+    "d. Answers vary. Sample responses: 15, 17, 100. (Any whole number greater than 14 would make sense.)",
+    "e. \\(3n+25 \\geq 68\\)",
+    "f. \\(n \\geq 14\\frac{1}{3}\\)",
+    "2. a. \\(5x+19.95\\)",
+    "b. \\(5x+19.95=35\\), \\(x=3.01\\). In this situation, Diego paid $3.01 for each pair of socks.",
+    "c. Answers will vary. Any price under $3.01 is an acceptable response.",
+    "d. \\(x \\leq 3.01\\)."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Here is what we want students to understand as a result of this activity:",
+    "In order to find the solution to an inequality like \\(3n + 25 \\geq 68\\), we can solve an equation to find the point where \\(3n + 25 = 68\\). This is the point that separates numbers that are solutions to the inequality from numbers that are not solutions. To find whether the solution to the inequality is \\(n \\geq 14\\frac13\\) or \\(n \\leq 14\\frac13\\), we can substitute some values of \\(n\\) that are greater than \\(14\\frac13\\) and some that are less than \\(14\\frac13\\) to check. Alternatively, we can think about the context: If Andre wants to make more money, he needs to sell more magazines, not fewer. If Diego wants to spend less than $35, he needs to spend less for socks, not more. Ask students:",
+    "How does solving the equation help us solve an inequality? What does the solution tell us about solutions to the inequality?",
+    "What are some ways we can determine whether the solution to an inequality should use less than or greater than?",
+    "How can we check whether a value is a solution to the inequality?",
+    "Could Andre sell exactly \\(14\\frac13\\) subscriptions?",
+    "Can Diego pay exactly $3.01 for each pair of socks?",
+    "How can we tell if there are restrictions on the solutions of the inequality, such as only positive numbers or only whole numbers?"
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR5: Co-craft Questions",
+     "phase": "launch",
+     "domains": [
+      "conversing"
+     ],
+     "principles": [
+      "support-sense-making",
+      "maximize-meta-awareness"
+     ],
+     "text": "Conversing: MLR5 Co-craft Questions. Reveal only the context for Andre’s summer job, without revealing the questions that follow. Ask students to create mathematical questions about this situation. Give students 1–2 minutes to write down mathematical questions that could be asked about the situation. Invite students to share their questions with the class, before revealing the rest of the activity. Listen for an amplify questions that contain the phrase “at least.”",
+     "principleLine": "Design Principle(s): Maximize meta-awareness; Support sense-making"
+    }
+   ],
+   "access": [
+    {
+     "area": "Action and Expression",
+     "title": "Internalize Executive Functions",
+     "text": "Action and Expression: Internalize Executive Functions. To support development of organizational skills, check in with students within the first 2–3 minutes of work time. Look for students who correctly write an expression but struggle in writing an equation with the correct inequality sign. Consider pausing for a brief whole-class discussion inviting students to share strategies for determining the correct sign.",
+     "supports": [
+      "Memory",
+      "Organization"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "14.3",
+   "slot": "activity",
+   "title": "Granola Bars and Savings",
+   "minutes": 15,
+   "purpose": "new-concept",
+   "purposeEvidence": "The purpose of this activity is for students to interact with contexts in which the direction of inequality is the opposite of what they might expect if they try to solve like they would with an equation.",
+   "routines": [
+    "MLR8: Discussion Supports",
+    "Think Pair Share"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.EE.B.4.b"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "The purpose of this activity is for students to interact with contexts in which the direction of inequality is the opposite of what they might expect if they try to solve like they would with an equation. For example, in the second problem, the original inequality is \\(9(7-x) \\leq 36\\), but the solution to the inequality is \\(x \\geq 3\\).",
+    "Some students might solve the associated equation and then test values",
+    "of \\(x\\) to determine the direction of inequality. That method will be introduced in more generality in the next lesson. This activity emphasizes thinking about the context in deciding the direction of inequality."
+   ],
+   "launch": [
+    "Keep students in the same groups. Give 5–10 minutes of quiet work time and partner discussion followed by a whole-class discussion."
+   ],
+   "task": [
+    "Kiran has $100 saved in a bank account. (The account doesn’t earn interest.) He asked Clare to help him figure out how much he could take out each month if he needs to have at least $25 in the account a year from now. Clare wrote the inequality \\(\\text-12x + 100 \\geq 25\\), where \\(x\\) represents the amount Kiran takes out each month. What does \\(\\text-12x\\) represent?",
+    "Find some values of \\(x\\) that would work for Kiran.",
+    "We could express all the values that would work using either \\(x \\leq \\text{__ or } x \\geq \\text{__}\\). Which one should we use?",
+    "Write the answer to Kiran’s question using mathematical notation.",
+    "A teacher wants to buy 9 boxes of granola bars for a school trip. Each box usually costs $7, but many grocery stores are having a sale on granola bars this week. Different stores are selling boxes of granola bars at different discounts.",
+    "If \\(x\\) represents the dollar amount of the discount, then the amount the teacher will pay can be expressed as \\(9(7-x)\\). In this expression, what does the quantity \\(7-x\\) represent?",
+    "The teacher has $36 to spend on the granola bars. The equation \\(9(7-x)=36\\) represents a situation where she spends all $36. Solve this equation.",
+    "What does the solution mean in this situation?",
+    "The teacher does not have to spend all $36. Write an inequality relating 36 and \\(9(7-x)\\) representing this situation.",
+    "The solution to this inequality must either look like \\(x \\geq 3\\ \\text{or } x \\leq 3\\). Which do you think it is? Explain your reasoning."
+   ],
+   "response": [
+    "1. a. The difference in Kiran’s account balance after one year (because there are 12 months in a year).",
+    "b. Answers vary. Sample responses: 1, 2, 6. (Any value less than or equal to 6.25 will work.)",
+    "c. \\(x \\leq \\_\\_\\). Kiran must draw less than a certain amount each month in order to end up with $25 in the account at the end of the year.",
+    "d. \\(x \\leq 6.25\\). Possible strategy: Solve the equation \\(\\text-12x+100=25\\) and then use the reasoning in the previous problem part (or test values of \\(x\\)) to decide between \\(\\geq\\) and \\(\\leq\\).",
+    "2. a. The price of 1 box after the discount.",
+    "b. \\(x=3\\). Possible strategy: divide each side by 9 resulting in \\(7-x=4\\), then notice that \\(7-3\\) is 4.",
+    "c. If the discount is $3, then the teacher will pay exactly $36 for the granola bars.",
+    "d. \\(9(7-x) \\leq 36\\) or \\(36 \\geq 9(7-x)\\)",
+    "e. \\(x \\geq 3\\), because a discount higher than $3 per box will mean that the teacher will pay a lower price for granola bars."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "The purpose of the discussion is to let students voice their reasoning about the direction of the inequality by reasoning about the context. Ask students to share their reasons for choosing the direction of inequality in their solutions. Some students may notice that the algebra in both problems involves multiplying or dividing by a negative number. Honor this observation, but again, the goal is not to turn this observation into a rule for students to memorize and follow. Interpreting the meaning of the solution in the context should remain at the forefront.",
+    "As students model real-world situations, questions about the interpretation of the mathematical solution should continue to come up in the conversation. For instance, the amount of the granola bar discount cannot be $3.5923, even though this is a solution to the inequality \\(x \\geq 3\\). The value -10 is a solution to Kiran’s inequality, even though he can’t withdraw -10 dollars. Students can argue that negative values for \\(x\\) simply don’t make sense in this context. Some may argue that we should interpret \\(x=\\text-10\\) to mean that Kiran deposits $10 every month."
+   ],
+   "extension": {
+    "task": [
+     "Jada and Diego baked a large batch of cookies.",
+     "They selected \\(\\frac14\\) of the cookies to give to their teachers.",
+     "Next, they threw away one burnt cookie.",
+     "They delivered \\(\\frac25\\) of the remaining cookies to a local nursing home.",
+     "Next, they gave 3 cookies to some neighborhood kids.",
+     "They wrapped up \\(\\frac23\\) of the remaining cookies to save for their friends.",
+     "After all this, they had 15 cookies left. How many cookies did they bake?"
+    ],
+    "response": [
+     "108 cookies. Possible strategy: Draw a diagram to represent the situation:",
+     "[diagram: three tape diagrams. The first has 4 equal parts, the first shaded. The second sits under the last three parts: a thin shaded sliver, then 5 equal parts, the first two shaded. The third sits under the last three of those: a thin shaded sliver, then 3 equal parts, the first two shaded and the last labeled 15]",
+     "Next, work backwards:",
+     "\\(15 \\boldcdot 3 = 45\\), \\(45 + 3 = 48\\)",
+     "\\(48 \\div 3 = 16\\), \\(16 \\boldcdot 5 = 80\\), \\(80 + 1 = 81\\)",
+     "\\(81 \\div 3 = 27\\), \\(27 \\boldcdot 4 = 108\\)",
+     "An equation that represents the number of cookies remaining would be \\(\\frac{1}{3}(\\frac{3}{5}(\\frac{3}{4}x-1)-3)=15\\). To solve this equation, we would multiply by 3, add 3, multiply by \\(\\frac{5}{3}\\), add 1, and then multiply by \\(\\frac{4}{3}\\). Compare these steps to the steps we took to solve with the diagram to see they are the same (note that divide by 3, then multiply by 5 is the same as multiply by \\(\\frac{5}{3}\\))."
+    ]
+   },
+   "ell": [
+    {
+     "routine": "MLR8: Discussion Supports",
+     "phase": "synthesis",
+     "domains": [
+      "writing",
+      "conversing",
+      "representing"
+     ],
+     "principles": [
+      "support-sense-making"
+     ],
+     "text": "Representing, Writing, Conversing: MLR8 Discussion Supports. Use this routine to support whole-class discussion. After a student shares their reasons for the direction of the inequality in their solution, ask students to restate and/or revoice what they heard using mathematical language. Consider providing students time to restate what they hear to a partner, before selecting one or two students to share with the class. Ask the original speaker if their peer was accurately able to restate their thinking. This will help students understand how context determines the direction of inequality.",
+     "principleLine": "Design Principle(s): Support sense-making"
+    }
+   ],
+   "access": [
+    {
+     "area": "Engagement",
+     "title": "Develop Effort and Persistence",
+     "text": "Engagement: Develop Effort and Persistence. Break the class into small discussion groups and then invite a representative from each group to report back to the whole class.",
+     "supports": [
+      "Language",
+      "Social-emotional skills",
+      "Attention"
+     ]
+    }
+   ]
+  }
+ ],
+ "lessonSynthesis": [
+  "By the time students have finished this lesson, they have reasoned about solutions to several inequalities, all of which involve some kind of final decision about the direction of inequality. Return to the ideas in the warm-up for the previous lesson. Draw the number line showing solutions to \\(x > 1\\) on the board. Ask students to name some values of \\(x\\) that satisfy the inequality. For each of those values of \\(x\\), plot the value of \\(\\text-x\\) on the number line together (perhaps in a different color). What inequality did we just graph?"
+ ],
+ "coolDown": {
+  "id": "14.4",
+  "title": "Colder and colder",
+  "minutes": 5,
+  "task": [
+   "It is currently 0 degrees outside, and the temperature is dropping 4 degrees every hour. The temperature after \\(h\\) hours is \\(\\text-4h\\).",
+   "1. Explain what the equation \\(\\text-4h = \\text-14\\) represents.",
+   "2. What value of \\(h\\) makes the equation true?",
+   "3. Explain what the inequality \\(\\text-4h \\leq \\text-14\\) represents.",
+   "4. What values of \\(h\\) make the inequality true?"
+  ],
+  "response": [
+   "1. After \\(h\\) hours, the temperature has dropped to -14 degrees.",
+   "2. \\(h=3.5\\). It takes 3.5 hours for the temperatures to drop to -14 degrees.",
+   "3. After \\(h\\) hours, the temperature is less than or equal to -14 degrees.",
+   "4. \\(h \\geq 3.5\\). After reaching a temperature of -14 degrees at 3.5 hours, the temperature will continue to decrease."
+  ]
+ },
+ "summary": [
+  "Suppose Elena has \\$5 and sells pens for \\$1.50 each. Her goal is to save \\$20. We could solve the equation \\(1.5x + 5 = 20\\) to find the number of pens, \\(x\\), that Elena needs to sell in order to save exactly \\$20. Adding -5 to both sides of the equation gives us \\(1.5x = 15\\), and then dividing both sides by \\(1.5\\) gives the solution \\(x=10\\) pens.",
+  "What if Elena wants to have some money left over? The inequality \\(1.5x + 5 > 20\\) tells us that the amount of money Elena makes needs to be greater than \\$20. The solution to the previous equation will help us understand what the solutions to the inequality will be. We know that if she sells 10 pens, she will make \\$20. Since each pen gives her more money, she needs to sell more than 10 pens to make more than \\$20. So the solution to the inequality is \\(x > 10\\)."
+ ],
+ "vocabulary": {
+  "receptive": [
+   "solution to an inequality",
+   "boundary",
+   "direction (of an inequality)"
+  ],
+  "productive": [
+   "less than or equal to",
+   "greater than or equal to",
+   "substitute"
+  ]
+ },
+ "languageUses": [
+  "explain"
+ ],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/2/6/14/index.html",
+  "https://im.kendallhunt.com/MS/teachers/2/6/14/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 7 Unit 6 (CC BY), transcribed from page images"
+ ]
+}
