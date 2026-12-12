@@ -199,11 +199,11 @@
       "pairs": [
         {
           "error": "Expanding rows with parentheses but stuck on rows that start from a sum, like \\(9 + 12\\).",
-          "bpq": "Draw areas 9 and 12 sharing a side. How long?"
+          "bpq": "Two rectangles, areas 9 and 12, share a side. How long could it be?"
         },
         {
           "error": "Multiplying only the first part: \\(33 \\boldcdot 10 + 2\\) for \\(33(10 + 2)\\).",
-          "bpq": "Draw it 33 by 12, split at 10. Second piece?"
+          "bpq": "Draw 33 by 12, split at 10. What is each piece’s area?"
         },
         {
           "error": "Thinking only one factor works for \\(24 - 16\\), so \\(2(12 - 8)\\) must be wrong.",
@@ -233,8 +233,8 @@
         ]
       },
       "responses": [
-        "Ask: “Draw areas 9 and 12 sharing a side. How long?” If they stall: “What number goes into both 9 and 12?” Let the student write the product themselves.",
-        "Ask: “Draw it 33 by 12, split at 10. Second piece?” Let the student find \\(33 \\boldcdot 2\\) and fix the row to 396.",
+        "Ask: “Two rectangles, areas 9 and 12, share a side. How long could it be?” If they stall: “What number goes into both 9 and 12?” Let the student write the product themselves.",
+        "Ask: “Draw 33 by 12, split at 10. What is each piece’s area?” Let the student find \\(33 \\boldcdot 2\\) and fix the row to 396.",
         "Ask: “Work out both. What do you notice?” Let the students see both make 8, so both are right."
       ]
     }

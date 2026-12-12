@@ -1,0 +1,638 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Story and previous: from IM’s lesson narrative (opposites have the same distance from zero; now that distance is named absolute value) and Lesson 7’s title.",
+  "CLO: imGoal is IM goal 1, copied verbatim, because the cool-down tests it (same value as |5| and |-12.9|, a number less than |4.7|, a number greater than |-2.6|). Function “compare” and mode “out loud and in writing” come from that goal. Goals 2 and 3 are carried by 6.2 and 6.3.",
+  "Precise terms: absolute value, distance from zero, opposite. Written “distance from zero” in words because band supports and the board line may not contain digits; IM’s terminology lists “distance (away) from zero.”",
+  "Crux 6.2, as in Premo’s layer. Per D1: Three Reads to launch, a frame at release, and MLR 1 Stronger and Clearer in the synthesis. MLR 1 is IM’s own support for 6.2, with IM’s prompt about absolute value and opposite, so no D1 option-3 merge is needed. IM’s definition and the |-8| and |8| contrast come first; the rounds follow.",
+  "Three Reads on a list of eleven short questions is Premo’s adaptation: the reads cover the flea, the number line and the first two questions.",
+  "Timing in 6.2: IM gives 15 minutes, 10 of them quiet work. With Three Reads and the partner rounds it runs over; the cut note takes minutes from 6.3 or runs two rounds. A reviewer should check.",
+  "NEW student work on the cards (Premo’s, for review): m1’s fifths, m2’s “-3 units from 0,” m6’s “Same, but different,” m8’s “8 feet below sea level,” m9’s colder-is-smaller. m3’s -1.8 is IM’s anticipated misconception.",
+  "6.1 and 6.3 have no plan language supports (D7).",
+  "Math checked: exemplar |-7| = 7; posted |-9| = 9; check -3 > -6 and |-6| = 6 > 3 = |-3|; look-for 5, 12.9, 4.5 < 4.7, 2.7 > 2.6.",
+  "Progression: IM’s unit language progression lists Lesson 6 under “Describe and interpret” (features of a number line). The CLO uses goal 1’s “compare”; see progressionNote."
+ ],
+ "story": "Lesson 6 ends the section on negative numbers and absolute value by naming a number’s distance from zero. Lesson 7 uses absolute value to compare numbers and their distances from zero.",
+ "previous": "In earlier lessons students plotted and ordered rational numbers, and saw that opposites are the same distance from 0. Today that distance gets its name: absolute value.",
+ "clo": {
+  "imGoal": "Compare rational numbers and their absolute values, and explain (orally and in writing) the reasoning.",
+  "function": "compare",
+  "functions": [
+   "Compare/contrast",
+   "Explain"
+  ],
+  "demand": "Compare a number and its opposite, by where each sits and by its absolute value, and explain why using distance from zero.",
+  "mortar": [
+   "because",
+   "but",
+   "both",
+   "whereas",
+   "although",
+   "on different sides of",
+   "so"
+  ],
+  "noticing": "Compare “\\(|\\text-8|\\) is 8 because you drop the minus sign” with “\\(|\\text-8|\\) is 8 because -8 is 8 units from zero.” Which still works for \\(|1.8|\\)?",
+  "board": {
+   "content": "We will find the absolute value of a number as its distance from zero on the number line.",
+   "language": "We will compare, out loud and in writing, a number and its “opposite” by their “absolute value.”"
+  },
+  "mode": "out loud and in writing",
+  "precise": [
+   "absolute value",
+   "distance from zero",
+   "opposite"
+  ],
+  "informal": [
+   "how far",
+   "which side",
+   "jumps",
+   "units away",
+   "flip the sign"
+  ],
+  "exemplar": "The absolute value of -7 is 7 because its distance from zero is 7. -7 and its opposite, 7, are on different sides of zero, but both have an absolute value of 7.",
+  "lookFor": "Students write 5 and 12.9, any number less than 4.7, such as 4.5 or -10, and any number greater than 2.6, such as 2.7. Asked why, they name the distance from zero.",
+  "posted": {
+   "sentence": "The absolute value of -9 is 9 because its distance from zero is 9. Its opposite, 9, is on the other side of zero, but also 9 from zero."
+  },
+  "progressionNote": "IM’s unit language progression lists Lesson 6 under “Describe and interpret”: features of a number line. The CLO uses goal 1’s “compare,” which the cool-down tests; every support still describes the number line."
+ },
+ "activities": [
+  {
+   "id": "6.1",
+   "strategies": [
+    "Compare to 1: \\(\\frac{9}{11}\\) is less than 1, and \\(\\frac{15}{11}\\) is more.",
+    "Compare piece sizes: ninths are smaller than fifths, so \\(\\frac{1}{9}\\) is closer.",
+    "Rewrite one form: 1.25 and \\(\\frac54\\) are the same number, so equally close.",
+    "Use place value: 0.001 is a tenth of 0.01, so it is closer."
+   ],
+   "barriers": [
+    "“Closer to 0” means distance from 0, not which number is less.",
+    "Comparing a fraction and a decimal in their heads."
+   ],
+   "misconceptions": [
+    "Choosing \\(\\frac15\\) because 5 is less than 9.",
+    "Choosing 0.01 because it has fewer digits."
+   ],
+   "backPocket": [
+    "Fifths or ninths of 0 to 1: which piece is shorter?",
+    "How many thousandths is 0.01?"
+   ],
+   "momentIds": [
+    "m1"
+   ],
+   "grouping": "Whole class: 30 seconds of quiet think time per problem, a signal when ready, then share strategies (IM’s Number Talk).",
+   "monitor": "Note who compares to 1, who compares piece sizes, and who rewrites 1.25 as a fraction. Gather two or three strategies per problem."
+  },
+  {
+   "id": "6.2",
+   "strategies": [
+    "Count jumps on the number line from 1: right 4 to 5, left 4 to -3.",
+    "Count back to 0 to find how far: 5 is 5 units away, and -3 is 3 units away.",
+    "Use both sides of 0: 3 units away from 0 is 3 or -3, and 7 units is 7 or -7.",
+    "Read absolute value as distance: left of 0 with absolute value 4 is -4.",
+    "Read the bars as distance from 0: \\(|\\text-7|\\) is 7 and \\(|1.8|\\) is 1.8."
+   ],
+   "barriers": [
+    "“How far away from 0” asks for a distance, not a place on the line.",
+    "“Absolute value” and the bars around a number are new today.",
+    "“Jumps 3 units away” doesn’t say which way."
+   ],
+   "misconceptions": [
+    "Writing “-3 units from 0”: a negative distance.",
+    "Writing that \\(|1.8|\\) is -1.8: absolute value as changing the sign (IM).",
+    "Giving one landing spot, 3, when the flea could also land at -3."
+   ],
+   "backPocket": [
+    "Count the jumps from -3 back to 0. How many?",
+    "Does finding a number’s absolute value always mean changing the sign?",
+    "Could it jump the other way? Where would it land?"
+   ],
+   "momentIds": [
+    "m2",
+    "m3",
+    "m6"
+   ],
+   "grouping": "Alone: about 10 minutes of quiet work (IM). Then the whole class defines absolute value, and students meet partners for Stronger and Clearer rounds.",
+   "monitor": "Read the “how far” answers and the meaning sentences. Note who writes a negative distance, who writes -1.8 for \\(|1.8|\\), and who names distance from 0."
+  },
+  {
+   "id": "6.3",
+   "strategies": [
+    "Read a sign as a direction: 25 feet is above sea level, and -8 feet is below.",
+    "Read the bars as a distance: \\(|\\text-8|\\) feet is how far a point 8 feet below sea level is from sea level.",
+    "Look on both sides of sea level: 10 feet from it is 10 feet or -10 feet.",
+    "Keep colder and closer apart: -6°C is colder, but 3°C is closer to 0, so it has the smaller absolute value."
+   ],
+   "barriers": [
+    "Sea level and freezing point are the 0 of each context.",
+    "“Smaller absolute value” is not the same as “less” or “colder.”"
+   ],
+   "misconceptions": [
+    "Reading \\(|\\text-8|\\) feet as 8 feet below sea level.",
+    "Saying -6°C has the smaller absolute value because it is colder.",
+    "Naming only 10 feet for the city 10 feet from sea level."
+   ],
+   "backPocket": [
+    "Does \\(|\\text-8|\\) feet say up or down?",
+    "Which is closer to freezing? How far is each from 0?",
+    "Could the city be below sea level?"
+   ],
+   "momentIds": [
+    "m8",
+    "m9"
+   ],
+   "grouping": "Alone: about 10 minutes of quiet work, then the whole class matches IM’s diagram to the four expressions.",
+   "monitor": "Listen for phrases that connect the numbers to the situation, like “8 feet below sea level” and “8 feet from sea level.”",
+   "momentCriteria": {
+    "m8": [
+     "Asked whether the bars say up or down",
+     "Pointed them to how far from sea level",
+     "Didn’t call the bars a minus-sign eraser"
+    ],
+    "m9": [
+     "Asked which is closer to freezing",
+     "Had them find each distance from 0",
+     "Didn’t tell them to ignore the sign"
+    ]
+   },
+   "dependsOn": {
+    "activityId": "6.2",
+    "note": "6.3 uses the absolute value notation that 6.2 introduces. If 6.2 isn’t taught, define absolute value first."
+   }
+  }
+ ],
+ "crux": {
+  "threeReads": [
+   {
+    "focus": "The situation",
+    "say": "Listen as I read. No numbers yet: what is happening?",
+    "listenFor": "A flea jumps along a number line. We find where it lands and how far that is from 0."
+   },
+   {
+    "focus": "Quantities and units",
+    "say": "Read it again. What numbers matter, and what does each tell us?",
+    "listenFor": "The flea starts at 1 and jumps 4 units, right or left. “How far away from 0” asks for a distance in units."
+   },
+   {
+    "focus": "Ways to solve it",
+    "say": "Read it once more. How might we find where it lands?",
+    "listenFor": "Count 4 units right or left from 1 on the number line. Then count the units back to 0."
+   }
+  ],
+  "release": {
+   "successCriteria": "For each answer, say where the flea is and how far it is from zero. Use “absolute value” for the distance.",
+   "say": "Say where it lands, then how far from zero.",
+   "talkMoments": [
+    "After quiet work, partners compare their meaning sentences for \\(|\\text-7|\\): a place or a distance?",
+    "In the Stronger and Clearer rounds, partners ask “Can you show on your diagram . . .”"
+   ],
+   "byBand": {
+    "emerging": {
+     "supports": [
+      "___ is ___ units from zero, so its absolute value is ___.",
+      "___ and ___ are opposites: the same distance from zero, on different sides."
+     ],
+     "frame": "___ is ___ units from zero, so its absolute value is ___.",
+     "stretch": "___ and ___ have the same absolute value because both are ___ units from zero.",
+     "nonverbal": "They point to the number on the number line and draw an arrow back to zero."
+    },
+    "developing": {
+     "supports": [
+      "The absolute value of ___ is ___ because its distance from zero is ___.",
+      "___ and its opposite, ___, are on different sides of zero, but both have an absolute value of ___."
+     ],
+     "frame": "The absolute value of ___ is ___ because its distance from zero is ___.",
+     "stretch": "___ and ___ are opposites, so they are ___, but their absolute values are ___ because ___.",
+     "nonverbal": "They mark a number and its opposite on a number line and draw both distances to zero."
+    },
+    "expanding": {
+     "supports": [
+      "Although ___ and ___ are on opposite sides of zero, their absolute values are equal because ___."
+     ],
+     "bank": [
+      "whereas",
+      "although",
+      "because",
+      "on different sides of",
+      "the same distance",
+      "which means"
+     ],
+     "frame": "Although ___ and ___ are on opposite sides of zero, their absolute values are equal because ___.",
+     "stretch": "An opposite is ___, whereas an absolute value is ___, so an absolute value is never ___.",
+     "nonverbal": "On a number line, they label a number, its opposite and each distance from zero."
+    }
+   }
+  },
+  "synthesis": {
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "steps": [
+    "Define absolute value as a number’s distance from 0. Students contrast \\(|\\text-8|\\) and \\(|8|\\): the same value, two different points.",
+    "Each student writes a response to “How is a number’s absolute value the same and different than its opposite?” with a diagram.",
+    "Students meet 2–3 partners in a row. Partners ask “Can you show on your diagram . . .” or “Why are the values the same for this number?”",
+    "After each round, the writer adds one idea or word they borrowed, then rewrites the response, stronger and clearer.",
+    "Close with IM’s question: “Does finding a number’s absolute value always mean changing the sign?”"
+   ],
+   "prompt": "How is a number’s absolute value the same and different than its opposite?",
+   "sounds": "-8 and its opposite, 8, are on different sides of zero, so they are different numbers. Both have a distance from zero of 8, so both have an absolute value of 8."
+  }
+ },
+ "lessonSynthesis": {
+  "ideas": [
+   "The absolute value of a number is its distance from 0: \\(|\\text-6|\\) is 6, and \\(|6|\\) is 6.",
+   "Opposites, like -8 and 8, sit on different sides of 0 but have the same absolute value.",
+   "For negative numbers the order flips: -6 is less than -1, but \\(|\\text-6|\\) is greater than \\(|\\text-1|\\)."
+  ],
+  "pointTo": "Point to the 6.2 responses, the stronger and clearer versions, and the number line with -8 and 8. If you taught 6.3, point to part d: colder versus closer to 0.",
+  "check": {
+   "question": "Which is greater, -6 or -3? Which has the greater absolute value?",
+   "sounds": "-3 is greater than -6. But the absolute value of -6 is 6 because its distance from zero is 6, so -6 has the greater absolute value."
+  }
+ },
+ "beforeClass": [
+  "For Three Reads in 6.2: draw a number line from -8 to 8, like IM’s, and show the first two questions, the rest covered.",
+  "For the release: have the supports for your students’ levels ready to post or hand out.",
+  "For Stronger and Clearer: post IM’s feedback prompts, “Can you show on your diagram . . .” and “Why are the values the same for this number?”",
+  "For 6.3’s discussion: draw IM’s diagram, a vertical line with sea level and points A to D, and post the four expressions.",
+  "Know the answers: 5 and 5 units; -3 and 3 units; 3 or -3; 7 or -7; -4, -5, 2.5; 7 and 1.8."
+ ],
+ "cuts": [
+  {
+   "activityId": "6.1",
+   "note": "Keep it short: two or three strategies per problem at most, as IM says."
+  },
+  {
+   "activityId": "6.3",
+   "note": "If time is short, do parts a and d. Part d is the cool-down’s idea: colder is not the same as closer to 0."
+  },
+  {
+   "activityId": "6.2",
+   "note": "IM gives 15 minutes, 10 of them quiet work. Never cut the meaning sentence or the partner rounds. If time is short, run two rounds and take minutes from 6.3."
+  }
+ ],
+ "rehearsal": [
+  {
+   "id": "math:6.1",
+   "activityId": "6.1",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the warm-up yourself",
+   "where": "Before class. Try the warm-up students start with.",
+   "show": [
+    "For each pair of expressions, decide mentally which one has a value that is closer to 0.",
+    "\\(\\frac{9}{11}\\) or \\(\\frac{15}{11}\\)",
+    "\\(\\frac15\\) or \\(\\frac19\\)",
+    "\\(1.25\\) or \\(\\frac54\\)",
+    "\\(0.01\\) or \\(0.001\\)"
+   ],
+   "ask": "Which of each pair is closer to 0? How do you know, without writing?",
+   "aim": "Know each answer and two ways a student might reason.",
+   "notes": [
+    "How students might reason:",
+    "Compare to 1: \\(\\frac{9}{11}\\) is less than 1, and \\(\\frac{15}{11}\\) is more.",
+    "Compare piece sizes: ninths are smaller than fifths.",
+    "Rewrite one form: 1.25 and \\(\\frac54\\) are the same number.",
+    "Use place value: 0.001 is a tenth of 0.01."
+   ],
+   "checks": [
+    "Picked \\(\\frac{9}{11}\\), \\(\\frac{1}{9}\\) and 0.001, and called the third pair equal",
+    "Compared \\(\\frac{9}{11}\\) and \\(\\frac{15}{11}\\) to 1",
+    "Said ninths are smaller than fifths"
+   ]
+  },
+  {
+   "id": "m1",
+   "activityId": "6.1",
+   "kind": "moment",
+   "momentId": "m1",
+   "type": "student",
+   "name": "A student picks fifths over ninths",
+   "where": "About 2 minutes into Activity 6.1. The second pair is up, after 30 seconds of think time.",
+   "show": [
+    "\\(\\frac15\\) or \\(\\frac19\\)",
+    "The student’s answer: “\\(\\frac15\\), because 5 is less than 9.”"
+   ],
+   "student": "A student says \\(\\frac15\\) is closer to 0, because 5 is less than 9.",
+   "ask": "What do you say to this student?",
+   "aim": "The student compares the size of the pieces, not the bottom numbers.",
+   "say": [
+    "Fifths or ninths of 0 to 1: which piece is shorter?"
+   ],
+   "ifNot": "Which is shorter: one of 5 equal pieces of 0 to 1, or one of 9?",
+   "goingOn": "They know both fractions are between 0 and 1. Next is seeing that more pieces in 1 means smaller pieces.",
+   "checks": [
+    "Sent them to the size of the pieces",
+    "Kept the distance from 0 in view",
+    "Didn’t give them the denominator rule"
+   ]
+  },
+  {
+   "id": "math:6.2",
+   "activityId": "6.2",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the flea task yourself",
+   "where": "Before class. Solve the task students do today.",
+   "show": [
+    "A flea is jumping around on a number line.",
+    "If the flea starts at 1 and jumps 4 units to the right, where does it end up? How far away from 0 is this?",
+    "If the flea starts at 1 and jumps 4 units to the left, where does it end up? How far away from 0 is this?",
+    "If the flea starts at 0 and jumps 3 units away, where might it land?",
+    "If the flea jumps 7 units and lands at 0, where could it have started?",
+    "The absolute value of a number is the distance it is from 0. The flea is currently to the left of 0 and the absolute value of its location is 4. Where on the number line is it?",
+    "If the flea is to the left of 0 and the absolute value of its location is 5, where on the number line is it?",
+    "If the flea is to the right of 0 and the absolute value of its location is 2.5, where on the number line is it?",
+    "What does \\(|\\text-7|\\) mean and what is its value?",
+    "What does \\(|1.8|\\) mean and what is its value?"
+   ],
+   "ask": "Answer every question. Which answers are places, and which are distances?",
+   "aim": "Know every answer, and which are places and which are distances.",
+   "notes": [
+    "How students might solve it:",
+    "Count jumps on the number line from 1: right 4 to 5, left 4 to -3.",
+    "Count back to 0 to find how far: 5 units and 3 units.",
+    "Use both sides of 0: 3 or -3, and 7 or -7.",
+    "Read the bars as distance from 0: \\(|\\text-7|\\) is 7 and \\(|1.8|\\) is 1.8."
+   ],
+   "checks": [
+    "Got 5, -3, 3 or -3, 7 or -7, -4, -5 and 2.5",
+    "Gave both distances as positive: 5 units and 3 units",
+    "Wrote that \\(|\\text-7|\\) is 7 and \\(|1.8|\\) is 1.8"
+   ]
+  },
+  {
+   "id": "launch:6.2",
+   "activityId": "6.2",
+   "kind": "rounds",
+   "type": "routine",
+   "routine": "MLR6: Three Reads",
+   "language": true,
+   "name": "Read the problem three times",
+   "where": "Start of Activity 6.2. The number line and the first two questions are up, the rest covered.",
+   "whereIfChosen": {
+    "activityId": "6.1",
+    "where": "Start of Activity 6.2. Students just compared pairs by distance from 0. The number line and first two questions are up."
+   },
+   "show": [
+    "A flea is jumping around on a number line.",
+    "If the flea starts at 1 and jumps 4 units to the right, where does it end up? How far away from 0 is this?",
+    "If the flea starts at 1 and jumps 4 units to the left, where does it end up? How far away from 0 is this?",
+    "The number line: tick marks every 1 unit, with 0 and 1 labeled."
+   ],
+   "ask": "Read the first two questions aloud. After each read, ask one question. Nobody solves yet.",
+   "aim": "Students understand the problem before anyone starts solving.",
+   "rounds": [
+    {
+     "ask": "You’ve read it once. What do you ask?",
+     "aim": "Students say what is happening, with no numbers."
+    },
+    {
+     "ask": "You’ve read it twice. What do you ask?",
+     "aim": "Students name the start, the jump and what “how far from 0” asks."
+    },
+    {
+     "ask": "You’ve read it three times. What do you ask?",
+     "aim": "Students suggest ways to find the landing spot, without solving."
+    }
+   ],
+   "checks": [
+    "Read 1: asked what is happening, with no numbers",
+    "Read 2: asked what each number tells us",
+    "Read 3: asked how we might find where it lands, without solving"
+   ],
+   "why": "Three Reads makes sure students know what they are asked. Here, it separates the two questions: where the flea lands, and how far that is from 0.",
+   "runIt": [
+    "Read 1: read the first two questions aloud. Ask what is happening, with no numbers.",
+    "Read 2: read them again. Ask what each number tells us.",
+    "Read 3: read them once more. Ask how we might find where it lands, and take ideas without solving.",
+    "Uncover the rest of the task. Start about 10 minutes of quiet work."
+   ]
+  },
+  {
+   "id": "release:6.2",
+   "activityId": "6.2",
+   "kind": "release",
+   "type": "send",
+   "routine": "MLR8: Discussion Supports",
+   "language": true,
+   "name": "Send students to work",
+   "where": "About 2 minutes into Activity 6.2. Three Reads just ended. Next come about 10 minutes of quiet work.",
+   "ask": "What do you tell the class to put in every answer?",
+   "aim": "Students know each answer names a place and a distance from zero.",
+   "say": [
+    "Say where it lands, then how far from zero."
+   ],
+   "notes": [
+    "Success criteria: For each answer, say where the flea is and how far it is from zero. Use “absolute value” for the distance.",
+    "When partners talk: after quiet work, partners compare their meaning sentences for \\(|\\text-7|\\): a place or a distance?",
+    "They use the supports for their level, such as: “The absolute value of ___ is ___ because its distance from zero is ___.”"
+   ],
+   "checks": [
+    "Named what every answer needs: a place and a distance",
+    "Pointed to the supports for each level on the board",
+    "Told them when they’ll compare with a partner"
+   ],
+   "sounds": "The absolute value of -7 is 7 because its distance from zero is 7. -7 and its opposite, 7, are on different sides of zero, but both have an absolute value of 7.",
+   "why": "Naming the language before work starts means students write their meaning sentences in it, not only at the end."
+  },
+  {
+   "id": "m2",
+   "activityId": "6.2",
+   "kind": "moment",
+   "momentId": "m2",
+   "type": "student",
+   "name": "A student gives a negative distance",
+   "where": "About 4 minutes into Activity 6.2. Students are in quiet work on the first questions.",
+   "show": [
+    "If the flea starts at 1 and jumps 4 units to the left, where does it end up? How far away from 0 is this?",
+    "The student’s answer: “-3. It is -3 units from 0.”"
+   ],
+   "student": "A student wrote that the flea lands at -3 and is -3 units from 0.",
+   "ask": "What do you say to this student?",
+   "aim": "The student counts the distance back to 0 and says it without a sign.",
+   "say": [
+    "Count the jumps from -3 back to 0. How many?"
+   ],
+   "ifNot": "Is -3 closer to 0 than 3 is, or the same distance?",
+   "goingOn": "They found the landing spot, -3, correctly. Next is seeing that a distance counts units, so it is never negative.",
+   "checks": [
+    "Sent them back to the number line to count",
+    "Kept the place and the distance apart",
+    "Didn’t erase the sign for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "6.2",
+   "kind": "moment",
+   "momentId": "m3",
+   "type": "student",
+   "name": "A student changes the sign of 1.8",
+   "where": "About 8 minutes into Activity 6.2. Students are on the questions about the bars.",
+   "show": [
+    "What does \\(|1.8|\\) mean and what is its value?",
+    "The student’s answer: “The opposite of 1.8. Its value is -1.8.”"
+   ],
+   "student": "A student wrote that \\(|1.8|\\) means the opposite of 1.8, so its value is -1.8.",
+   "ask": "What do you say to this student?",
+   "aim": "The student reads the bars as a distance and finds the value.",
+   "say": [
+    "Does finding a number’s absolute value always mean changing the sign?"
+   ],
+   "notes": [
+    "This is IM’s own question for clearing up absolute value and opposites, word for word."
+   ],
+   "ifNot": "How many units is 1.8 from 0 on the number line?",
+   "goingOn": "They know what an opposite is, and they got \\(|\\text-7|\\) right. Next is reading the bars as a distance, which never changes a positive number.",
+   "checks": [
+    "Asked whether absolute value always changes the sign",
+    "Sent them to the distance of 1.8 from 0",
+    "Didn’t give them the value"
+   ]
+  },
+  {
+   "id": "synth:6.2",
+   "activityId": "6.2",
+   "kind": "synthesis",
+   "type": "routine",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "language": true,
+   "name": "Make the explanation stronger",
+   "where": "About 11 minutes into Activity 6.2. The class has defined absolute value and contrasted \\(|\\text-8|\\) and \\(|8|\\). The first partner round is next.",
+   "show": [
+    "A first draft: “Opposites are the same distance from 0.”",
+    "On the board: “Can you show on your diagram . . .” and “Why are the values the same for this number?”"
+   ],
+   "ask": "What do you tell pairs before the first round? What should each round add?",
+   "aim": "Each response says what is the same and what is different.",
+   "say": [
+    "How is a number’s absolute value the same and different than its opposite?",
+    "Ask your partner one question. Then add one thing to your response."
+   ],
+   "notes": [
+    "After 2–3 rounds, students rewrite their response. Two read theirs aloud.",
+    "Then ask IM’s question: “Does finding a number’s absolute value always mean changing the sign?”"
+   ],
+   "checks": [
+    "Started every student from their own written response",
+    "Gave partners IM’s feedback prompts",
+    "Had students rewrite before the close"
+   ],
+   "sounds": "-8 and its opposite, 8, are on different sides of zero, so they are different numbers. Both have a distance from zero of 8, so both have an absolute value of 8.",
+   "why": "IM’s routine for 6.2, Stronger and Clearer, gives students rounds of feedback. Here it turns “same, but different” into absolute value and opposite.",
+   "runIt": [
+    "Define absolute value as a number’s distance from 0. Students contrast \\(|\\text-8|\\) and \\(|8|\\): the same value, two different points.",
+    "Each student writes a response to “How is a number’s absolute value the same and different than its opposite?” with a diagram.",
+    "Students meet 2–3 partners in a row. Partners ask “Can you show on your diagram . . .” or “Why are the values the same for this number?”",
+    "After each round, the writer adds one idea or word they borrowed, then rewrites the response, stronger and clearer.",
+    "Close with IM’s question: “Does finding a number’s absolute value always mean changing the sign?”"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "6.2",
+   "kind": "levels",
+   "type": "language",
+   "momentId": "m6",
+   "language": true,
+   "name": "Help a student say what is the same",
+   "where": "About 12 minutes into Activity 6.2. Students are in the first partner round.",
+   "show": [
+    "On the board: \\(|\\text-8|\\) and \\(|8|\\), with -8 and 8 marked on the number line."
+   ],
+   "student": "Asked how \\(|\\text-8|\\) and \\(|8|\\) compare, a student points at -8, then 8: “Same, but different.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student names what is the same and what is different.",
+   "checks": [
+    "Asked every level what is the same and what is different",
+    "Gave their level’s supports or a way in without words",
+    "Didn’t say the sentence for them"
+   ],
+   "ifNot": "How far is -8 from 0, compared with 8?",
+   "sounds": "-8 and its opposite, 8, are on different sides of zero, so they are different numbers. Both have a distance from zero of 8, so both have an absolute value of 8.",
+   "say": [
+    "What is the same about -8 and 8? What is different?"
+   ]
+  },
+  {
+   "id": "math:6.3",
+   "activityId": "6.3",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the elevation and temperature task yourself",
+   "where": "Before class. Solve the second task students do today.",
+   "show": [
+    "A part of the city of New Orleans is 6 feet below sea level. We can use “-6 feet” to describe its elevation, and “\\(|\\text-6|\\) feet” to describe its vertical distance from sea level. In the context of elevation, what would each of the following numbers describe?",
+    "25 feet · \\(|25|\\) feet · -8 feet · \\(|\\text-8|\\) feet",
+    "The elevation of a city is different from sea level by 10 feet. Name the two elevations that the city could have.",
+    "Which temperature is colder: -6°C or 3°C? Which is closer to freezing? Which has a smaller absolute value? Explain how you know."
+   ],
+   "ask": "Answer each part. How is colder different from closer to freezing?",
+   "aim": "Know every answer, and why colder and closer to 0 differ.",
+   "notes": [
+    "How students might solve it:",
+    "Read a sign as a direction: 25 feet is above sea level, and -8 feet is below.",
+    "Read the bars as a distance from sea level, with no up or down.",
+    "Look on both sides of sea level: 10 feet or -10 feet.",
+    "Keep colder and closer apart: -6°C is colder, but 3°C is closer to 0."
+   ],
+   "checks": [
+    "Got 10 feet or -10 feet for the city",
+    "Chose -6°C as colder and 3°C as closer to freezing",
+    "Said 3°C has the smaller absolute value, because it is closer to 0"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "6.3",
+   "kind": "moment",
+   "momentId": "m8",
+   "type": "student",
+   "name": "A student reads the bars as below sea level",
+   "where": "About 4 minutes into Activity 6.3. Students are in quiet work on part a.",
+   "show": [
+    "\\(|\\text-8|\\) feet",
+    "The student’s answer: “8 feet below sea level.”"
+   ],
+   "student": "A student wrote that \\(|\\text-8|\\) feet means 8 feet below sea level.",
+   "ask": "What do you say to this student?",
+   "aim": "The student reads the bars as how far from sea level.",
+   "say": [
+    "Does \\(|\\text-8|\\) feet say up or down?"
+   ],
+   "ifNot": "What does -8 feet say that \\(|\\text-8|\\) feet doesn’t?",
+   "goingOn": "They read -8 feet correctly as below sea level. Next is reading the bars as a distance, with no direction.",
+   "checks": [
+    "Asked whether the bars say up or down",
+    "Pointed them to how far from sea level",
+    "Didn’t call the bars a minus-sign eraser"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "6.3",
+   "kind": "moment",
+   "momentId": "m9",
+   "type": "student",
+   "name": "A student calls colder smaller",
+   "where": "About 9 minutes into Activity 6.3. Students are on part d.",
+   "show": [
+    "Which temperature has a smaller absolute value? Explain how you know.",
+    "The student’s answer: “-6°C. It’s colder, so it’s smaller.”"
+   ],
+   "student": "A student picked -6°C as the smaller absolute value because it is colder.",
+   "ask": "What do you say to this student?",
+   "aim": "The student compares distances from 0, not temperatures.",
+   "say": [
+    "Which is closer to freezing? How far is each from 0?"
+   ],
+   "ifNot": "On a thermometer, how many degrees is -6°C from 0?",
+   "goingOn": "They ordered the temperatures correctly: -6°C is colder. Next is comparing distances from 0, which is what absolute value measures.",
+   "checks": [
+    "Asked which is closer to freezing",
+    "Had them find each distance from 0",
+    "Didn’t tell them to ignore the sign"
+   ]
+  }
+ ]
+}

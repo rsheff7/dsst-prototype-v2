@@ -1,0 +1,392 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 6.2 (Jumping Flea). It is where IM names absolute value and defines it as distance from 0 (“this is where the term is formally introduced”), and it holds the lesson’s IM misconception (absolute value confused with opposites). 6.3 applies the notation to elevation and temperature; a reviewer could argue for 6.3 because its part d is closest to the cool-down, but it adds no new idea.",
+  "CLO is built on IM goal 1 (compare rational numbers and their absolute values, and explain orally and in writing), because the cool-down tests it: same value as |5| and |-12.9|, a number less than |4.7|, a number greater than |-2.6|. Goal 2 (comprehend the phrase and the symbol) is receptive; goal 3 is 6.3’s.",
+  "Testable object: the meaning sentence, each student’s written answer to “What does |-7| mean and what is its value?” A student who reads absolute value as “change the sign” gets 7 for the wrong reason; |1.8|, the next question, exposes it (-1.8), and the Stronger and Clearer rounds on absolute value versus opposite test it again.",
+  "IM’s own moments: the opposites misconception (m3, with IM’s synthesis question as the say line, word for word), the Stronger and Clearer rounds (m4, from IM’s MLR1 support in 6.2’s synthesis) and the routine’s breakdown (m5, from the routine catalog).",
+  "Premo’s moments: m1 (\\(\\frac15\\) because 5 < 9), m2 (“-3 units from 0”), m6 (language), m7 (only 3 for “jumps 3 units away”), m8 (|-8| feet read as 8 feet below), m9 (-6°C as the smaller absolute value).",
+  "Upstream: only the warm-up comes before 6.2, so one rehearsed moment is upstream (m1) and five are at the crux, as in 6.3.13. The warm-up feeds the crux: “closer to 0” is a distance, not which number is less.",
+  "Math checked: 6.1 \\(\\frac{9}{11}\\) < 1 < \\(\\frac{15}{11}\\); \\(\\frac19\\) < \\(\\frac15\\); 1.25 = \\(\\frac54\\); 0.001 < 0.01. 6.2: 1 + 4 = 5 (5 units); 1 − 4 = -3 (3 units); 3 or -3; 7 or -7; -4; -5; 2.5; |-7| = 7; |1.8| = 1.8; |-8| = |8| = 8. 6.3: 25 ft above, its distance 25; 8 ft below, its distance 8; 10 or -10 ft; 1° above, 4° below; |12| = 12, |-7| = 7; -6°C colder; 3°C closer to 0 and smaller absolute value (3 < 6). Cool-down: 5, 12.9, e.g. 4.5 < 4.7, e.g. 2.7 > 2.6.",
+  "The checker’s band supports and board line allow no digits, so the precise term is “distance from zero” in words (IM’s terminology lists “distance (away) from zero”).",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person. IM prints no answer for 6.3’s synthesis matching; the TG notes give the reading of the diagram (A 15 feet, B |15| feet, C |-4| feet, D -4 feet).",
+  "Temperatures are written “-6°C” in plain text in Premo’s fields, because Collab’s math adapter does not convert IM’s ^\\circ."
+ ],
+ "crux": "6.2",
+ "cruxWhy": "6.2 is where IM names absolute value and defines it as a number’s distance from 0. IM’s goals and the cool-down rest on that definition. IM’s language support for 6.2, Stronger and Clearer Each Time (MLR 1), revises how absolute value differs from an opposite.",
+ "object": {
+  "name": "the meaning sentence",
+  "what": "The sentence each student writes for “What does \\(|\\text-7|\\) mean and what is its value?” The next question, \\(|1.8|\\), tests it at once. The partner rounds test it against “opposite.”"
+ },
+ "goal": "Students say that a number’s absolute value is its distance from 0, and find it for any number. They compare numbers with their absolute values.",
+ "rigorCheck": "Does every student still write the meaning sentence, test it on \\(|1.8|\\), and take it through partner rounds against “opposite”?",
+ "watchFor": {
+  "6.1": "A student picks \\(\\frac15\\) over \\(\\frac19\\) “because 5 is less than 9.”",
+  "6.2": "A student writes “-3 units from 0”: a distance with a sign.",
+  "6.3": "A student says -6°C has the smaller absolute value because it is colder."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "6.1",
+   "kind": "student-thinking",
+   "see": "For \\(\\frac15\\) or \\(\\frac19\\), a student says: “\\(\\frac15\\), because 5 is less than 9.”",
+   "means": "They compared the bottom numbers like whole numbers. More pieces in 1 means smaller pieces, so \\(\\frac19\\) is closer to 0.",
+   "say": "Fifths or ninths of 0 to 1: which piece is shorter?",
+   "dont": "Tell them a bigger denominator means a smaller fraction.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent them to the size of the pieces",
+    "Kept the distance from 0 in view",
+    "Didn’t give them the denominator rule"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "6.2",
+   "kind": "student-thinking",
+   "see": "For the jump 4 units left from 1, a student writes: “-3. It is -3 units from 0.”",
+   "means": "The landing spot is right. They carried its sign into the distance, but a distance counts units and is never negative.",
+   "say": "Count the jumps from -3 back to 0. How many?",
+   "dont": "Cross out the minus sign for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent them back to the number line to count",
+    "Kept the location and the distance apart",
+    "Didn’t erase the sign for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "6.2",
+   "kind": "im-misconception",
+   "see": "For “What does \\(|1.8|\\) mean?” a student writes: “The opposite of 1.8. Its value is -1.8.”",
+   "means": "They read absolute value as “change the sign.” On \\(|\\text-7|\\) that gave the right value, 7, for the wrong reason.",
+   "say": "“Does finding a number’s absolute value always mean changing the sign?”",
+   "dont": "Tell them the value is 1.8.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "Students may confuse absolute value with opposites, thinking that absolute value changes the sign of the number.",
+   "rehearse": true,
+   "criteria": [
+    "Asked whether absolute value always changes the sign",
+    "Sent them to the distance of 1.8 from 0",
+    "Didn’t give them the value"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "6.2",
+   "kind": "run-routine",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "The class has defined absolute value and contrasted \\(|\\text-8|\\) and \\(|8|\\). Every student has a meaning sentence.",
+   "means": "Stronger and Clearer gives each student rounds with partners. Their explanation of absolute value and opposite gets sharper each round.",
+   "say": "Write how absolute value and opposite are alike and different.",
+   "runSheet": [
+    {
+     "step": "Each student writes a response to “How is a number’s absolute value the same and different than its opposite?” with a diagram."
+    },
+    {
+     "step": "Students meet 2–3 partners in a row. Partners ask “Can you show on your diagram . . .” or “Why are the values the same for this number?”"
+    },
+    {
+     "step": "After each round, the writer adds one idea or word they borrowed."
+    },
+    {
+     "step": "Students rewrite their response, stronger and clearer."
+    }
+   ],
+   "dont": "Skip the rounds and read one good answer to the class.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask each student to meet with 2–3 other partners for feedback.",
+   "rehearse": true,
+   "criteria": [
+    "Started from each student’s own written response",
+    "Gave partners IM’s feedback prompts",
+    "Had students rewrite at the end"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "6.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "A partner reads: “Opposites are the same distance from 0.” The other says: “Same as mine.” They sit back.",
+   "means": "Stronger and Clearer works when partners press for details. Agreeing gives the writer nothing to add.",
+   "say": "Ask them one question. Can they show it on their diagram?",
+   "dont": "Let the round end on “same as mine.”",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "students should be pressed for details, and encouraged to press each other for details.",
+   "rehearse": true,
+   "criteria": [
+    "Asked partners to question, not agree",
+    "Pointed them to the diagram",
+    "Didn’t end the round on agreement"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "6.2",
+   "kind": "language",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "Asked how \\(|\\text-8|\\) and \\(|8|\\) compare, a student points at -8, then 8: “Same, but different.”",
+   "means": "The idea is there: same distance, different place. The words for it, “absolute value” and “opposite,” aren’t there yet.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me -8 and 8. How far is each from 0?",
+     "move": "They point to -8 and 8, count the units to 0, and say or write it with their support. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw an arrow from each number to 0 and write its length above it."
+    },
+    "developing": {
+     "say": "What is the same? What is different? Use your support.",
+     "move": "With their support, they tell a partner what is the same and what is different, then add it to their response. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark the two distances in one color and the two sides of 0 in another."
+    },
+    "expanding": {
+     "say": "Why do -8 and 8 share an absolute value?",
+     "move": "They explain both in their own words, then make it clearer once after a partner’s question. They can work it out first in any language they share with a partner.",
+     "nonverbal": "On a number line, they mark -8 and 8 and label each distance from 0."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what is the same and what is different",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "6.2",
+   "kind": "student-thinking",
+   "see": "For “starts at 0 and jumps 3 units away,” a student writes only 3.",
+   "means": "They read “away” as “to the right.” The flea could also land at -3, the same distance from 0.",
+   "say": "Could it jump the other way? Where would it land?",
+   "dont": "Tell them the other answer.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m8",
+   "activityId": "6.3",
+   "kind": "student-thinking",
+   "see": "A student writes that \\(|\\text-8|\\) feet means “8 feet below sea level.”",
+   "means": "They read the bars as part of the elevation. IM’s answer is a distance from sea level, with no up or down.",
+   "say": "Does \\(|\\text-8|\\) feet say up or down?",
+   "dont": "Tell them the bars just remove the minus sign.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m9",
+   "activityId": "6.3",
+   "kind": "student-thinking",
+   "see": "For the smaller absolute value, a student picks -6°C: “It’s colder, so it’s smaller.”",
+   "means": "They compared the temperatures, not their distances from 0. Colder means less; closer to 0 means a smaller absolute value.",
+   "say": "Which is closer to freezing? How far is each from 0?",
+   "dont": "Tell them to ignore the minus sign.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "6.1",
+   "type": "error",
+   "says": "“\\(\\frac15\\), because 5 is less than 9.”",
+   "why": "They compare the bottom numbers like whole numbers.",
+   "shows": "They know both are between 0 and 1. The size of the pieces is the step left.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.1",
+   "type": "build",
+   "says": "“1.25 and \\(\\frac54\\) are equal, so they’re equally close.”",
+   "why": "They rewrote one form as the other.",
+   "shows": "Closer to 0 is about size, whatever the form.",
+   "from": "im",
+   "evidence": "They are equal, so equally close to zero."
+  },
+  {
+   "activityId": "6.2",
+   "type": "error",
+   "says": "“-3 units from 0.”",
+   "why": "The sign of the landing spot is carried into the distance.",
+   "shows": "They found the landing spot. Seeing that a distance is never negative is the step left.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.2",
+   "type": "error",
+   "says": "“\\(|1.8|\\) is -1.8.”",
+   "why": "Absolute value is read as “change the sign.”",
+   "shows": "They know opposites. Absolute value as a distance is the new idea.",
+   "from": "im",
+   "evidence": "thinking that absolute value changes the sign of the number."
+  },
+  {
+   "activityId": "6.2",
+   "type": "almost",
+   "says": "“It lands at 3” for “jumps 3 units away.”",
+   "why": "“Away” is read as “to the right.”",
+   "shows": "They have the distance. Both sides of 0 is the step left.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.2",
+   "type": "almost",
+   "says": "“It ends up at 4” for 4 units right from 1.",
+   "why": "They counted the starting tick as the first jump.",
+   "shows": "They move the right way on the line. Counting spaces, not ticks, is the fix.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.2",
+   "type": "build",
+   "says": "“\\(|\\text-7|\\) is the distance of -7 from 0. Its value is 7.”",
+   "why": "They read the bars as IM defines them.",
+   "shows": "The lesson’s idea, in IM’s words.",
+   "from": "im",
+   "evidence": "means the absolute value of -7 or the distance of -7 from 0. Its value is 7."
+  },
+  {
+   "activityId": "6.2",
+   "type": "stretch",
+   "says": "“An absolute value can’t be negative. It’s a distance.”",
+   "why": "They generalize from the examples to any number.",
+   "shows": "An answer to IM’s question about the sign of the absolute value of any number.",
+   "from": "im",
+   "evidence": "If \\(n\\) is any number that can be positive or negative, what is the sign of the absolute value of \\(n\\)?"
+  },
+  {
+   "activityId": "6.2",
+   "type": "language",
+   "says": "“-8 and 8 are the same, but different.”",
+   "why": "The idea is ahead of the words.",
+   "shows": "They see same distance, different place. “Absolute value” and “opposite” name the two parts.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.3",
+   "type": "error",
+   "says": "“\\(|\\text-8|\\) feet is 8 feet below sea level.”",
+   "why": "The bars are read as part of the elevation.",
+   "shows": "They read -8 feet correctly. The bars as a distance is the step left.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.3",
+   "type": "almost",
+   "says": "“10 feet” for a city 10 feet from sea level.",
+   "why": "They look above sea level only.",
+   "shows": "They have the distance. Below sea level is the other answer.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.3",
+   "type": "build",
+   "says": "“3°C, because it’s closer to 0 than -6°C.”",
+   "why": "They compare distances from freezing, not temperatures.",
+   "shows": "The cool-down’s idea: closer to 0 means a smaller absolute value.",
+   "from": "im",
+   "evidence": "because it has a closer distance to 0 than does"
+  },
+  {
+   "activityId": "6.3",
+   "type": "error",
+   "says": "“-6°C has the smaller absolute value. It’s colder.”",
+   "why": "“Smaller” is read as “less” on the number line.",
+   "shows": "They order the temperatures correctly. Comparing distances is the step left.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Students meet the words “absolute value” partway through the flea task. Then they write what \\(|\\text-7|\\) and \\(|1.8|\\) mean and find each value.",
+  "question": "What will most students write for “What does \\(|1.8|\\) mean and what is its value?”",
+  "countQuestion": "How many students will write that the value of \\(|1.8|\\) is 1.8?",
+  "countUnit": "students will write 1.8.",
+  "tell": "If few do, they read absolute value as changing the sign. That’s why you’ll rehearse IM’s question about changing the sign: the third moment.",
+  "activityIds": [
+   "6.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR1: Stronger and Clearer Each Time",
+  "phase": "synthesis",
+  "produceToday": [
+   "absolute value",
+   "distance from zero",
+   "opposite",
+   "the same",
+   "different"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In the rounds, they point to a number and its opposite, count each distance to 0, and say it with their support. They can work it out first in any language they share with a partner.",
+    "frame": "___ is ___ units from zero, so its absolute value is ___.",
+    "does": "They can point to a number on the number line and count the units to 0.",
+    "reaching": "Naming that distance as the absolute value, for a negative number too.",
+    "stretch": "___ and ___ have the same absolute value because both are ___ units from zero."
+   },
+   "developing": {
+    "entry": "In each round, they read their response with their support and add one detail: what is the same, or what is different. They can work it out first in any language they share with a partner.",
+    "frame": "The absolute value of ___ is ___ because its distance from zero is ___.",
+    "does": "They can tell a partner, in short phrases, where a number is and how far from 0.",
+    "reaching": "Saying what a number and its opposite share, and what they don’t.",
+    "stretch": "___ and ___ are opposites, so they are ___, but their absolute values are ___ because ___."
+   },
+   "expanding": {
+    "entry": "In each round, they explain how absolute value and opposite differ, then make it clearer once after a partner’s question. They can work it out first in any language they share with a partner.",
+    "frame": "Although ___ and ___ are on opposite sides of zero, their absolute values are equal because ___.",
+    "does": "They can explain in their own words why -8 and 8 are opposites.",
+    "reaching": "Contrasting absolute value and opposite, using “distance from zero.”",
+    "stretch": "An opposite is ___, whereas an absolute value is ___, so an absolute value is never ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "6.1",
+   "note": "Keep it short: two or three strategies per problem at most, as IM says."
+  },
+  {
+   "activityId": "6.3",
+   "note": "If time is short, do parts a and d. Part d is the cool-down’s idea: colder is not the same as closer to 0."
+  },
+  {
+   "activityId": "6.2",
+   "note": "IM gives 15 minutes, 10 of them quiet work. Three Reads and the rounds won’t fit too: take minutes from 6.3, or run two rounds."
+  }
+ ],
+ "neverCut": [
+  "Every student writing the meaning sentence for \\(|\\text-7|\\) and \\(|1.8|\\)",
+  "Contrasting \\(|\\text-8|\\) and \\(|8|\\) before the rounds",
+  "At least two partner rounds on absolute value and opposite",
+  "Part d of 6.3: colder versus closer to 0"
+ ],
+ "inClass": {
+  "launch": "“Find where the flea lands. Then say how far that is from 0.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m2",
+   "m4",
+   "m6"
+  ]
+ },
+ "beforeClass": [
+  "For 6.2: draw a number line from -8 to 8 on the board, like IM’s.",
+  "For Stronger and Clearer: post IM’s feedback prompts, “Can you show on your diagram . . .” and “Why are the values the same for this number?”",
+  "For 6.3’s discussion: draw IM’s diagram, a vertical line with sea level and points A to D, and post the four expressions.",
+  "Know the answers: 5 and 5 units; -3 and 3 units; 3 or -3; 7 or -7; -4, -5, 2.5; 7 and 1.8."
+ ]
+}

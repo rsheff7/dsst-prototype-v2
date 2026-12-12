@@ -1,0 +1,368 @@
+{
+ "code": "6.7.6",
+ "title": "Absolute Value of Numbers",
+ "section": "Negative Numbers and Absolute Value",
+ "goals": [
+  {
+   "text": "Compare rational numbers and their absolute values, and explain (orally and in writing) the reasoning.",
+   "modes": [
+    "orally",
+    "in writing"
+   ]
+  },
+  {
+   "text": "Comprehend the phrase “absolute value” and the symbol $||$ to refer to a number’s distance from zero on the number line.",
+   "modes": []
+  },
+  {
+   "text": "Interpret rational numbers and their absolute values in the context of elevation or temperature.",
+   "modes": []
+  }
+ ],
+ "targets": [
+  "I can explain what the absolute value of a number is.",
+  "I can find the absolute values of rational numbers.",
+  "I can recognize and use the notation for absolute value."
+ ],
+ "narrative": [
+  "In the past several lessons, students have reasoned about the structure of rational numbers by plotting them on a number line and noting their relative positions and distances from zero. They learned that opposite numbers have the same distance from zero. Students now formalize the concept of a number’s magnitude with the term absolute value. They learn that the absolute value of a number is its distance from zero, which means that opposite numbers have the same absolute value. Students reason abstractly about the familiar contexts of temperature and elevation using the concept and notation of absolute value (MP2)."
+ ],
+ "materials": [],
+ "preparation": [],
+ "standards": {
+  "buildingOn": [
+   "4.NF.A.2",
+   "5.NBT.A"
+  ],
+  "addressing": [
+   "6.NS.C.7.c",
+   "6.NS.C.7.d"
+  ],
+  "buildingTowards": [
+   "6.NS.C.7.c"
+  ]
+ },
+ "activities": [
+  {
+   "id": "6.1",
+   "slot": "warm-up",
+   "title": "Number Talk: Closer to Zero",
+   "minutes": 5,
+   "purpose": null,
+   "purposeEvidence": null,
+   "routines": [
+    "MLR8: Discussion Supports",
+    "Number Talk"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [
+     "4.NF.A.2",
+     "5.NBT.A"
+    ],
+    "addressing": [],
+    "buildingTowards": [
+     "6.NS.C.7.c"
+    ]
+   },
+   "narrative": [
+    "The purpose of this Number Talk is to elicit strategies and understandings students have about the distance from 0 on the number line. These understandings help students develop fluency and will be helpful later in this lesson when students will need to be able to think about distance from 0 for various rational numbers. While four problems are given, it may not be possible to share every strategy. Consider gathering only two or three different strategies per problem."
+   ],
+   "launch": [
+    "Reveal one problem at a time. Give students 30 seconds of quiet think time for each problem and ask them to give a signal when they have an answer and a strategy. Keep all previous problems displayed throughout the talk. Follow with a whole-class discussion."
+   ],
+   "task": [
+    "For each pair of expressions, decide mentally which one has a value that is closer to 0.",
+    "\\(\\frac{9}{11}\\) or \\(\\frac{15}{11}\\)",
+    "\\(\\frac15\\) or \\(\\frac19\\)",
+    "\\(1.25\\) or \\(\\frac54\\)",
+    "\\(0.01\\) or \\(0.001\\)"
+   ],
+   "response": [
+    "\\(\\frac{9}{11}\\). Sample explanation: \\(\\frac{9}{11}\\) is positive and less than 1, whereas \\(\\frac{15}{11}\\) is greater than 1, so \\(\\frac{9}{11}\\) is closer to 0.",
+    "\\(\\frac{1}{9}\\). Sample explanation: Ninths are smaller than fifths, so \\(\\frac{1}{9}\\) is closer to zero.",
+    "They are equal, so equally close to zero.",
+    "0.001 is 10 times closer to zero than 0.01."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Ask students to share their reasoning for each problem. Record and display their explanations for all to see. To involve more students in the conversation, consider asking:",
+    "“Who can restate ___’s reasoning in a different way?”",
+    "“Did anyone have the same answer but would explain it differently?”",
+    "“Did anyone reason about the problem in a different way?”",
+    "“Does anyone want to add on to _____’s reasoning?”",
+    "“Do you agree or disagree? Why?"
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR8: Discussion Supports",
+     "phase": "synthesis",
+     "domains": [
+      "speaking"
+     ],
+     "principles": [
+      "optimize-output"
+     ],
+     "text": "Speaking: MLR8 Discussion Supports.: Display sentence frames to support students when they explain their strategy. For example, \"First, I _____ because . . .\" or \"I noticed _____ so I . . . .\" Some students may benefit from the opportunity to rehearse what they will say with a partner before they share with the whole class.",
+     "principleLine": "Design Principle(s): Optimize output (for explanation)"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Internalize Comprehension",
+     "text": "Representation: Internalize Comprehension. To support working memory, provide students with sticky notes or mini whiteboards.",
+     "supports": [
+      "Memory",
+      "Organization"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6.2",
+   "slot": "activity",
+   "title": "Jumping Flea",
+   "minutes": 15,
+   "purpose": "formalize-definition",
+   "purposeEvidence": "Students have used the concept of absolute value informally in previous lessons, but this is where the term is formally introduced and used precisely (MP6).",
+   "routines": [
+    "MLR1: Stronger and Clearer Each Time"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.NS.C.7.c"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "The purpose of this task is to help students understand the absolute value of a number as its distance from 0 on the number line. The context is not realistic, but helps students visualize relationships on the number line in a more concrete way. Students have used the concept of absolute value informally in previous lessons, but this is where the term is formally introduced and used precisely (MP6)."
+   ],
+   "launch": [
+    "Allow students 10 minutes quiet work time followed by whole-class discussion.",
+    "Students using the digital materials, will use an applet to visualize the bug jumping. Students can pick a starting point for the bug, choose the direction it jumps, and then check where it lands."
+   ],
+   "task": [
+    "A flea is jumping around on a number line.",
+    "If the flea starts at 1 and jumps 4 units to the right, where does it end up? How far away from 0 is this?",
+    "If the flea starts at 1 and jumps 4 units to the left, where does it end up? How far away from 0 is this?",
+    "If the flea starts at 0 and jumps 3 units away, where might it land?",
+    "If the flea jumps 7 units and lands at 0, where could it have started?",
+    "The absolute value of a number is the distance it is from 0. The flea is currently to the left of 0 and the absolute value of its location is 4. Where on the number line is it?",
+    "If the flea is to the left of 0 and the absolute value of its location is 5, where on the number line is it?",
+    "If the flea is to the right of 0 and the absolute value of its location is 2.5, where on the number line is it?",
+    "We use the notation \\(|{\\text-2}|\\) to say \"the absolute value of -2,\" which means \"the distance of -2 from 0 on the number line.\"",
+    "What does \\(|\\text-7|\\) mean and what is its value?",
+    "What does \\(|{1.8}|\\) mean and what is its value?"
+   ],
+   "response": [
+    "a. i. Counting 4 spaces to the right gets to 5; this is 5 units from 0.",
+    "ii. Counting 4 spaces to the left gets to -3; this is 3 units from 0.",
+    "iii. Counting 3 spaces to the right gets to 3, or counting 3 spaces to the left gets to -3.",
+    "iv. Counting 7 spaces to the right of zero gets to 7, or counting 7 spaces to the left of 0 gets to -7.",
+    "v. 4 units to the left of 0 is -4.",
+    "vi. 5 units to the left of 0 is -5.",
+    "vii. 2.5 units to the right of 0 is 2.5.",
+    "b. i. \\(|\\text-7|\\) means the absolute value of -7 or the distance of -7 from 0. Its value is 7.",
+    "ii. \\(|1.8|\\) means the absolute value of 1.8 or the distance of 1.8 from 0. Its value is 1.8."
+   ],
+   "misconceptions": [
+    "Students may confuse absolute value with opposites, thinking that absolute value changes the sign of the number. Remind students that absolute value represents the distance of the number from 0 without worrying about the sign or direction. Use some concrete examples: in a board game, 3 moves forward and 3 moves backward both involve 3 jumps but you land in different places; traveling 5 miles east or 5 miles west would put the same number of miles on your car’s odometer, but you end up in different places depending on the direction; earning $10 and spending $10 both involve the amount $10 but in one case you gain it and in the other you lose it. Absolute value is just the amount involved, not including the sign."
+   ],
+   "synthesis": [
+    "Define the absolute value of a number as its distance from 0. Ask students to contrast \\(|\\text-8|\\) and \\(|8|\\) to come to the conclusion that they have the same value but represent the distance between two distinct points and zero. Also ask for situations where they think the absolute value might be useful (example: your car’s odometer tracks the miles you drove, but if you make a round trip—the same distance in two opposite directions—the difference between where you started and where you ended is zero).",
+    "To help clear up misconceptions related to opposites and absolute values, ask:",
+    "“What is the difference between a number’s opposite and a number’s absolute value?” (Opposite is another number on the number line whose distance from zero is the same; absolute value is a number that describes that distance.)",
+    "“Does finding a number’s absolute value always mean changing the sign?” (No, absolute value represents the distance from zero. If the number is positive, the number and its absolute value are the same. If the number is negative, the distance is represented by the number without its negative sign.)",
+    "“If \\(n\\) is any number that can be positive or negative, what is the sign of the absolute value of \\(n\\)?”"
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR1: Stronger and Clearer Each Time",
+     "phase": "synthesis",
+     "domains": [
+      "speaking",
+      "listening",
+      "writing"
+     ],
+     "principles": [
+      "support-sense-making",
+      "cultivate-conversation"
+     ],
+     "text": "Writing, Speaking, Listening: MLR1 Stronger and Clearer Each Time. To support students to recognize the similarities and differences between of “absolute value” and “opposite,” ask students to respond to the prompt “How is a number’s absolute value the same and different than its opposite?” Encourage students to include diagrams with their explanations. Ask each student to meet with 2–3 other partners for feedback. Provide student with prompts for feedback “Can you show on your diagram . . .” or “Why are the values the same for this number?” Students can borrow ideas and language from each partner to strengthen their final response. This will help student to refine their understanding of absolute value and improve their ability to discuss rational numbers.",
+     "principleLine": "Design Principle(s): Support sense-making, Cultivate conversation"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Internalize Comprehension",
+     "text": "Representation: Internalize Comprehension. Use color and annotations to illustrate student thinking. As students share and explain their reasoning, scribe their thinking on a display of each problem so it is visible for all students. Use color and annotations to illustrate the difference between absolute value and opposites.",
+     "supports": [
+      "Visual-spatial processing",
+      "Conceptual processing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6.3",
+   "slot": "activity",
+   "title": "Absolute Elevation and Temperature",
+   "minutes": 15,
+   "purpose": "new-context",
+   "purposeEvidence": "The purpose of this task is for students to develop their understanding of the \\(|x|\\) notation in familiar contexts.",
+   "routines": [
+    "MLR7: Compare and Connect"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.NS.C.7.c",
+     "6.NS.C.7.d"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "The purpose of this task is for students to develop their understanding of the \\(|x|\\) notation in familiar contexts. They should build their understanding that \\(|x|\\) represents the distance from zero to \\(x\\) and that \\(|\\text-x|\\) and \\(|x|\\) are equal."
+   ],
+   "launch": [
+    "Allow students 10 minutes quiet work time followed by whole-class discussion."
+   ],
+   "task": [
+    "A part of the city of New Orleans is 6 feet below sea level. We can use “-6 feet” to describe its elevation, and “\\(|\\text-6|\\) feet” to describe its vertical distance from sea level. In the context of elevation, what would each of the following numbers describe?",
+    "25 feet",
+    "\\(|25|\\) feet",
+    "-8 feet",
+    "\\(|\\text-8|\\) feet",
+    "The elevation of a city is different from sea level by 10 feet. Name the two elevations that the city could have.",
+    "We write “\\(\\text-5^\\circ \\text{C}\\)” to describe a temperature that is 5 degrees Celsius below freezing point and “\\(5^\\circ \\text{C}\\)” for a temperature that is 5 degrees above freezing. In this context, what do each of the following numbers describe?",
+    "\\(1^\\circ \\text{C}\\)",
+    "\\(\\text-4^\\circ \\text{C}\\)",
+    "\\(|12|^\\circ \\text{C}\\)",
+    "\\(|\\text-7|^\\circ \\text{C}\\)",
+    "Which temperature is colder: \\(\\text-6^\\circ \\text{C}\\) or \\(3^\\circ \\text{C}\\)?",
+    "Which temperature is closer to freezing temperature: \\(\\text-6^\\circ \\text{C}\\) or \\(3^\\circ \\text{C}\\)?",
+    "Which temperature has a smaller absolute value? Explain how you know."
+   ],
+   "response": [
+    "a. i. 25 feet above sea level.",
+    "ii. The distance in feet between a point 25 feet above sea level and sea level.",
+    "iii. 8 feet below sea level.",
+    "iv. The distance in feet between a point 8 feet below sea level and sea level.",
+    "b. -10 feet or 10 feet.",
+    "c. i. 1 degree Celsius above freezing point.",
+    "ii. 4 degrees Celsius below freezing point.",
+    "iii. The distance in degrees between freezing point and 12 degrees Celsius.",
+    "iv. The distance in degrees between freezing point and -7 degrees Celsius.",
+    "d. i. \\(\\text-6^\\circ \\text{C}\\)",
+    "ii. \\(3^\\circ \\text{C}\\)",
+    "iii. \\(3^\\circ \\text{C}\\), because it has a closer distance to 0 than does \\(\\text-6^\\circ \\text{C}\\)."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "To summarize students’ work, consider displaying the following diagram and these four expressions. Give students a minute to study the diagram and match each letter on the diagram to an appropriate expression.",
+    "-4 feet",
+    "\\(|{15}|\\) feet",
+    "\\(|{\\text -4}|\\) feet",
+    "15 feet",
+    "[image: Vertical number line.] [image: Expand image]"
+   ],
+   "extension": {
+    "task": [
+     "At a certain time, the difference between the temperature in New York City and in Boston was 7 degrees Celsius. The difference between the temperature in Boston and in Chicago was also 7 degrees Celsius. Was the temperature in New York City the same as the temperature in Chicago? Explain your answer."
+    ],
+    "response": [
+     "Answers vary. Sample response: It is not possible to say for sure. There are the two temperatures that differ from the temperature in Boston by 7 degrees. The temperature in New York City could be either 7 degrees above or below the temperature in Boston. The temperature in Chicago could also be either 7 degrees above or below the temperature in Boston. So the temperatures in New York City and Chicago could be equal, or they could differ by 14 degrees."
+    ]
+   },
+   "ell": [
+    {
+     "routine": "MLR7: Compare and Connect",
+     "phase": "synthesis",
+     "domains": [
+      "speaking",
+      "representing"
+     ],
+     "principles": [
+      "maximize-meta-awareness"
+     ],
+     "text": "Representing, Speaking: MLR7 Compare and Connect. To help students connect the numerical values with the diagram in the activity synthesis, provide students phrases that also connect to the situation (e.g., “4 feet below sea level,” “15 feet from sea level,” “4 feet from sea level,” and “15 feet above sea level”). Emphasize the language needed to say what the numerical values mean and how those values connect to the diagram and the phrases.",
+     "principleLine": "Design Principle(s): Maximize meta-awareness"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Develop Language and Symbols",
+     "text": "Representation: Develop Language and Symbols. Create a display of important terms and vocabulary. Invite students to suggest language or diagrams to include that will support their understanding of: absolute value of a number, elevation, sea level, less than, greater than.",
+     "supports": [
+      "Conceptual processing",
+      "Language",
+      "Memory"
+     ]
+    }
+   ]
+  }
+ ],
+ "lessonSynthesis": [
+  "In this lesson, students learned the definition of absolute value and its relationship to rational numbers. Ask students to do the following:",
+  "Order the numbers 1, 3, and 6 from least to greatest. (1, 3, 6.)",
+  "Order \\(|1|\\), \\(|3|\\), and \\(|6|\\) from least to greatest. (\\(|1|, |3|, |6|\\).)",
+  "Order the numbers -1, -3, and -6 from least to greatest. (-6, -3, -1.)",
+  "Order \\(|\\text-1|\\), \\(|\\text-3|\\), and \\(|\\text-6|\\) from least to greatest. (\\(|\\text-1|, |\\text-3|, |\\text-6|\\).)",
+  "What do you notice about the order of numbers after taking absolute value? Explain why this happens.",
+  "Consider asking students to sketch a number line if they get stuck. Students should see that the order remained the same for the positive numbers but reversed for the negative numbers. They should be able to explain that as numbers move to the left on the number line, their absolute value gets larger because they are further from 0. This realization should help solidify the thinking that has been building for the past several lessons about the ordering and magnitude of rational numbers."
+ ],
+ "coolDown": {
+  "id": "6.4",
+  "title": "Greater, Less, the Same",
+  "minutes": 5,
+  "task": [
+   "a. Write a number that has the same value as each expression:",
+   "i. \\(|5|\\)",
+   "ii. \\(|\\text-12.9|\\)",
+   "b. Write a number that has a value less than \\(|4.7|\\)",
+   "c. Write a number that has a value greater than \\(|\\text-2.6|\\)"
+  ],
+  "response": [
+   "a. i. 5 or \\(|\\text-5|\\)",
+   "ii. 12.9 or \\(|12.9|\\)",
+   "b. Answers vary. Sample responses: 4.5, \\(|\\text-4.5|\\), or -10",
+   "c. Answers vary. Sample responses: 2.7 or \\(|\\text-2.7|\\)"
+  ]
+ },
+ "summary": [
+  "We compare numbers by comparing their positions on the number line: the one farther to the right is greater; the one farther to the left is less.",
+  "Sometimes we wish to compare which one is closer to or farther from 0. For example, we may want to know how far away the temperature is from the freezing point of \\(0 ^\\circ \\text{C}\\), regardless of whether it is above or below freezing.",
+  "The absolute value of a number tells us its distance from 0.",
+  "The absolute value of -4 is 4, because -4 is 4 units to the left of 0. The absolute value of 4 is also 4, because 4 is 4 units to the right of 0. Opposites always have the same absolute value because they both have the same distance from 0.",
+  "[image: Number line, negative 5 to 5 by ones, points at negative 4 and 4. Arrow from negative 4 to zero indicates 4 units, arrow from zero to 4 indicates 4 units.] [image: Expand image]",
+  "The distance from 0 to itself is 0, so the absolute value of 0 is 0. Zero is the only number whose distance to 0 is 0. For all other absolute values, there are always two numbers—one positive and one negative—that have that distance from 0.",
+  "To say “the absolute value of 4,” we write: \\(\\displaystyle |4|\\)",
+  "To say that “the absolute value of -8 is 8,” we write: \\(\\displaystyle |\\text- 8| = 8\\)"
+ ],
+ "vocabulary": {
+  "receptive": [
+   "absolute value"
+  ],
+  "productive": [
+   "positive number",
+   "negative number",
+   "distance (away) from zero"
+  ]
+ },
+ "languageUses": [
+  "describe"
+ ],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/1/7/6/index.html",
+  "https://im.kendallhunt.com/MS/teachers/1/7/6/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 6 Unit 7 (CC BY), transcribed from page images"
+ ]
+}
