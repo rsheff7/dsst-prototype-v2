@@ -33,8 +33,10 @@ export function htmlToText(html) {
   s = decode(s);
   s = s.replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n').replace(/\n## \n/g, '\n');
   s = s.replace(/\n \[image: Expand image\] /g, '');
-  // A header cell that opens with a <p> leaves "|" alone on its line; join it to the row.
+  // A header cell that opens with a <p>, or an empty top-left header cell, leaves "|" alone
+  // on its line; join it to the row (an empty cell stays a cell: " | | header …").
   s = s.replace(/^[ \t]*\|[ \t]*\n(?![ \t]*\|)/gm, ' |');
+  s = s.replace(/^[ \t]*\|[ \t]*\n(?=[ \t]*\|)/gm, ' |');
   return s.trim() + '\n';
 }
 
