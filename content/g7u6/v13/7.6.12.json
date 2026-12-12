@@ -1,0 +1,255 @@
+{
+  "code": "7.6.12",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Solve word problems leading to equations of the form $px+q=r$ or $p(x+q)=r$"
+  ],
+  "clo": {
+    "content": "Students will solve percent increase and decrease problems with tape diagrams and equations.",
+    "language": "Students will explain out loud and in writing which step comes first, using parentheses, original and percent."
+  },
+  "frames": [
+    "First ___, so ___ goes inside the parentheses: ___.",
+    "Then ___, so ___ stays outside the parentheses: ___."
+  ],
+  "lessonSynthesis": [
+    "Ask students to reflect on the work done in this unit so far. What strategies have they learned? What kinds of problems can they solve that they weren’t able to, previously? Ask them to write down or share with a partner one new thing they have learned and one thing they still have questions or confusion about."
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "6.5 minutes. Explanations vary. Sample responses:",
+        "With equation: \\(.9(x-2.1)=3.96, x-2.1=4.4, x=6.5\\).",
+        "Reasoning with or without a diagram: 9 out of 10 parts represent 3.96 minutes, so the \\(\\frac{1}{10}\\) reduction was \\(3.96 \\div 9\\) or 0.44 minutes. That makes the time before the 2.1 minute reduction \\(3.96+0.44\\) or 4.4 minutes. The original time was \\(4.4+2.1\\) or 6.5 minutes."
+      ],
+      "strongSentence": "First they cut 2.1 minutes, so x − 2.1 goes inside the parentheses: 0.9(x − 2.1) = 3.96. The tenth is of the reduced time, so x − 2.1 is 4.4 and the beginning time was 6.5 minutes.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 38,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "12.1": {
+      "stamp": "The price after a 20% discount is the price minus 20% of it. x − 20/100 x, (1 − 0.20)x, (100 − 20)/100 x and 0.80x are equivalent.",
+      "exemplar": {
+        "imResponse": [
+          "Expressions 2, 3, 4, and 5 represent the price of the item after the discount."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "First ___, so ___ goes inside the parentheses: ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Find the discount, then subtract it: x − 20/100 x (IM).",
+        "Pay what is left after 20% off: (1 − 0.20)x, (100 − 20)/100 x or 0.80x (IM).",
+        "Test a price such as $10: 20% of $10 is the discount, not the new price (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Choosing 20/100 x, which is the discount itself, not the price after it (IM).",
+          "bpq": "Which part of the story does that expression find?"
+        },
+        {
+          "error": "Choosing (100 − 20)x: 80 times the price, with the hundredths dropped.",
+          "bpq": "If x is 10, what is 80x? Is that a sale price?"
+        }
+      ],
+      "reads": {
+        "r1": "An item costs x dollars, and a 20% discount is applied.",
+        "r2": "Six expressions. Some find the discount; some find the price after it.",
+        "r3": "Select all the expressions for the price after the discount."
+      },
+      "monitor": {
+        "directionsCfs": "Select all the expressions that could represent the price after the discount, then agree with your partner (IM).",
+        "grouping": "Pairs: 1 minute of quiet work, 2 minutes with a partner, then the whole class (IM).",
+        "strategies": "Which expressions partners have in common and which they don’t (IM). Who chooses 20/100 x. Who tests a price."
+      },
+      "synthesis": {
+        "prompts": [
+          "Does this expression represent the price after the discount?",
+          "Why do you think so?",
+          "What does 20/100 x find?",
+          "What connections do you see between the four expressions?"
+        ],
+        "stamps": [
+          "20/100 x is the discount itself, not the price after it (IM).",
+          "Four expressions represent the price after the discount, and they are equivalent (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Which part of the story does that expression find?” If they stall: “If the item costs $10, does 20% of $10 make sense as the new price?” Let the student find the discount.",
+        "Ask: “If x is 10, what is 80x? Is that a sale price?” Let the student find the missing hundredths."
+      ]
+    },
+    "12.2": {
+      "stamp": "A 20% increase is of the amount before it. Day 3 is 120% of day 2, so 1.20(d + 5) = 42, and dividing by 1.2 undoes it.",
+      "exemplar": {
+        "imResponse": [
+          "1. Answers vary. Sample response: The last day is day 2 plus \\(\\frac{1}{5}\\) (20%) of day 2. Day 2 is 5 more than Day 1.",
+          "2. Answers vary. Sample responses: Yes, she walked 42 minutes on Day 3, which is the same as (equal to) 20% more than (1.20 times) 5 more than Day 1 (\\(d+5\\)). No, I wrote the equation \\(\\frac{6}{5}(d+5)=42\\) because the diagram shows that 42 is \\(\\frac{1}{5}\\) more than \\(d+5\\).",
+          "3. 30 minutes. Answers vary. Sample responses:",
+          "From the diagram, \\(42 \\div 6 = 7, 7 \\boldcdot 5 = 35, 35 - 5 = 30\\)",
+          "From the equation, \\(1.2(d+5)=42, d+5=42 \\div 1.2, d+5=35, d=30\\)",
+          "From another version of the equation: \\(\\frac{6}{5}(d+5)=42, d+5=\\frac{5}{6} \\boldcdot 42, d+5=35, d=30\\)",
+          "4. Answers vary. Sample response: Since the temperature doubled and then increased by 15, the diagram would show two equal parts and another part of 15, all with a total of 9. The equation would be \\(2t+15=9\\) (or equivalent). The temperature at midnight can be found with the equation or the diagram by subtracting 15 from 9 to get -6 and dividing by 2 to get -3. The temperature, \\(t\\), at midnight was -3 degrees Fahrenheit."
+        ],
+        "strongSentence": "First Mai walked 5 more minutes than day 1, so d + 5 goes inside the parentheses: 1.20(d + 5) = 42. The percent is of day 2, so d + 5 is 35 and d is 30.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 38,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Read the diagram: day 3 is day 2 plus a fifth of day 2, and day 2 is 5 more than day 1 (IM).",
+        "From the diagram: 42 ÷ 6 = 7, five parts are 35, and 35 − 5 = 30 (IM).",
+        "From Noah’s equation: d + 5 = 42 ÷ 1.2, so d + 5 is 35 and d is 30 (IM).",
+        "Write 6/5(d + 5) = 42: the 20% increase as a fraction (IM).",
+        "Day 4: two equal parts and a part of 15, total 9, so 2t + 15 = 9 and t is −3 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Calling each equal part 20% of 42, not 20% of day 2 (IM).",
+          "bpq": "Twenty percent of what? Which day is the whole?"
+        },
+        {
+          "error": "Taking 20% off 42 to undo the increase, then subtracting 5.",
+          "bpq": "Check it: add 20% to 33.6. Do you get 42?"
+        },
+        {
+          "error": "Choosing 2(t + 15) = 9 for Day 4, adding the 15 before doubling.",
+          "bpq": "What happened first to the midnight temperature?"
+        }
+      ],
+      "reads": {
+        "r1": "Mai walks more each day. A diagram shows days 1, 2 and 3.",
+        "r2": "Day 2 is 5 minutes more than day 1. Day 3 is 20% more than day 2, and is 42 minutes.",
+        "r3": "Explain the diagram, decide about Noah’s equation, and find day 1."
+      },
+      "monitor": {
+        "directionsCfs": "Explain the diagram, decide whether Noah is right, then find day 1 and say which strategy you used (IM).",
+        "grouping": "Same pairs: 5 minutes of quiet work on the first three questions, share with a partner, then the whole class (IM).",
+        "strategies": "Different approaches to the first three questions: the diagram, Noah’s equation, or another version of it (IM). Who calls each part 20% of 42."
+      },
+      "synthesis": {
+        "prompts": [
+          "How does the diagram show the 20% increase?",
+          "Do you agree with Noah? Why?",
+          "How did you find day 1: the diagram, the equation, or another way?",
+          "What whole is the 20% of?"
+        ],
+        "stamps": [
+          "Day 3 is day 2 plus a fifth (20%) of day 2 (IM).",
+          "Mai walked 30 minutes on day 1, found from the diagram or the equation (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Twenty percent of what? Which day is the whole?” If they stall: “Which five parts make up day 2?” Let the student name day 2.",
+        "Ask: “Check it: add 20% to 33.6. Do you get 42?” Let the student find that it falls short, and try dividing.",
+        "Ask: “What happened first to the midnight temperature?” Let the student decide where the 15 goes."
+      ]
+    },
+    "12.3": {
+      "stamp": "The order of the steps in a story decides the equation. The coupon comes off first, so x − 3 goes inside the parentheses: 0.8(x − 3) = 18.40.",
+      "exemplar": {
+        "imResponse": [
+          "1. $26. Explanations vary. Sample response: I wrote the equation \\(0.8(x-3)=18.40\\) to show that Diego paid 80% (0.8) of the original price \\(x\\) less the $3 coupon (\\(x-3\\)), which came to a discounted price of $18.40.",
+          "2. 35 pairs of flip flops. \\(\\frac{3}{5}(100-x)=39\\), \\(x=35\\).",
+          "3. 180 pairs of boots. \\(\\frac{7}{9}x+34=174\\), \\(x=180\\).",
+          "4. 850 pairs of shoes. \\(0.36(x-50)=288\\), \\(x=850\\)."
+        ],
+        "strongSentence": "First the $3 coupon comes off, so x − 3 goes inside the parentheses: 0.8(x − 3) = 18.40. The percent is of the reduced price, so x − 3 is 23 and the original price is $26.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 38,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Write the steps in the store’s order: 0.8(x − 3) = 18.40, so x is 26 (IM).",
+        "Draw a tape: x with 3 cut off; the rest is 5 equal parts, and 4 of them are 18.40 (IM).",
+        "Write what is left as a fraction of the start: 3/5(100 − x) = 39 and 7/9 x + 34 = 174 (IM).",
+        "Donation: 64% sold leaves 36%, so 0.36(x − 50) = 288 and x is 850 (IM).",
+        "Use an equivalent expression: 0.8(x − 3) is 0.8x − 2.4 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Taking 20% off before the coupon: 0.8x − 3 = 18.40.",
+          "bpq": "Try $26.75 in the story, in the store’s order. What does Diego pay?"
+        },
+        {
+          "error": "Adding 20% to $18.40 to undo the sale.",
+          "bpq": "Take 20% off $22.08. Do you get $18.40?"
+        },
+        {
+          "error": "Giving 65, the flip flops left, as the number sold.",
+          "bpq": "Is 65 the flip flops left, or the ones they sold?"
+        },
+        {
+          "error": "Using 64% for what is left in the donation problem.",
+          "bpq": "Is 288 the pairs they sold, or the pairs left?"
+        },
+        {
+          "error": "Using 2/9 for the boots left, not 7/9.",
+          "bpq": "After selling 2/9, what fraction of the boots is left?"
+        },
+        {
+          "error": "Getting the answer and saying only “I went backwards.”",
+          "bpq": "What does each step undo? Why in that order?"
+        }
+      ],
+      "reads": {
+        "r1": "A store is having a sale. Diego is buying shoes with a coupon (IM).",
+        "r2": "Discount of 20%, coupon for $3 off the regular price, Diego pays $18.40 (IM). The coupon comes off first.",
+        "r3": "Strategies to find the original price before the sale and without the coupon (IM): a diagram, an equation, or undoing the steps."
+      },
+      "monitor": {
+        "directionsCfs": "Write each equation with the steps in the story’s order: “First ___, so ___ goes inside the parentheses: ___.” Check each answer in its story.",
+        "grouping": "Same groups: Three Reads, 5–6 minutes of quiet work and partner talk, then a gallery walk or whole-class discussion (IM).",
+        "strategies": "Who draws a diagram and who writes an equation (IM). Who writes the steps in the store’s order. Who checks a price in the story."
+      },
+      "synthesis": {
+        "prompts": [
+          "What did the store do first, and where is that in your equation?",
+          "Do you agree with this diagram? What would you revise?",
+          "What was hard about writing the equations?",
+          "Which expressions show the same price?"
+        ],
+        "stamps": [
+          "A step that comes first in the story goes inside the parentheses: the 20% is of x − 3.",
+          "Equivalent expressions can represent the same quantity, and there are different strategies for solving equations (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Try $26.75 in the story, in the store’s order. What does Diego pay?” If they stall: “What does the store do to the price first?” Let the student rewrite the equation.",
+        "Ask: “Take 20% off $22.08. Do you get $18.40?” Let the student find that 20% back is too little.",
+        "Ask: “Is 65 the flip flops left, or the ones they sold?” Let the student reread the question.",
+        "Ask: “Is 288 the pairs they sold, or the pairs left?” Let the student find the percent left.",
+        "Ask: “After selling 2/9, what fraction of the boots is left?” Let the student fix the equation.",
+        "Ask: “What does each step undo? Why in that order?” If they stall: “What did the store do first: the coupon or the 20%?” Let the student say it with the frame."
+      ]
+    }
+  }
+}

@@ -1,0 +1,411 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 4.2 (In the Long Run): groups roll a number cube 20 times, keep the running fraction of wins for Mai, and graph it. The synthesis says the fraction levels out near the probability, 1/3. 4.3 (Due For a Win) applies the idea to coin flips; it is 10 minutes and has no graph of the group’s own.",
+  "IM’s English-learner support for 4.2 is MLR8 Discussion Supports, in the synthesis (restate or revoice each observation, partner first, then check with the first speaker). The run-routine (m5) follows it; the breakdown (m6) is a restatement that drops where the points level out.",
+  "Testable object: each group’s fraction-of-wins graph, 20 rolls. IM’s synthesis asks what is happening with the points; IM’s misconception is not seeing a pattern. The cool-down asks for the same move: use the fraction of times something happened to estimate a probability.",
+  "Goal: IM gives three learning goals. The cool-down (estimate the probability of a fiction book from 10 patrons; estimate DVDs per 100 patrons) tests goal 2: the fraction of times an event happens estimates its probability. Goal 1 (describe the pattern) is question 5 of 4.2; goal 3 (surprising results, justify orally) is 4.3.",
+  "unit.json’s language progression lists Lesson 4 under describe (“patterns observed in repeated experiments”) and justify (“whether situations are surprising and possible”). It has no terminology entry for Lesson 4, so there are no productive terms. The CLO function is generalize, from goal 2; “probability” and “in the long run” are taken from IM’s synthesis and student summary.",
+  "IM’s own moments: no pattern in the graph (m3, IM’s misconception), Discussion Supports (m5, m6, IM’s support), “impossible” for 100 heads (m9, IM’s MLR2 example), each flip still 1/2 (m8, IM’s synthesis). Premo’s: 0.25 placed after 0.5 (m1), “0.33: roll a 3” (m2), “It go down. Then flat.” (m4), “our cube is broken” (m7).",
+  "Math checked: Mai wins with 1 or 2, 2 of 6 outcomes, so 1/3, about 0.33. Heads, 1/2, is the better option. IM’s sample rolls: 2, 3, 6, 4, 5, 3, 5, 4, 5, 2 give 2 wins in 10 (0.2, 2/15 below 1/3); rolls 11–20 (6, 1, 6, 5, 1, 6, 1, 2, 5, 4) bring it to 6 wins in 20 (0.3, about 0.03 below). Every decimal in IM’s two tables checked. Warm-up order: 0.25, 0.33, 0.5, 0.67, 0.75. Cool-down: fiction for patrons 1, 3, 4, 9 (4 of 10); DVD for 7 and 10 (2 of 10, 1/5, so 20 per 100).",
+  "IM’s 4.2 launch table gives 2/3 ≈ 0.67 for roll 3, then asks what “the point at (3, 0.66)” represents. Premo doesn’t use the point.",
+  "No numbers from IM’s student responses are presented as what every group gets: IM’s tables are one possible run, and they are possible."
+ ],
+ "crux": "4.2",
+ "cruxWhy": "4.2 is where students make the results that show the fraction of wins settling near the probability. The cool-down uses the same idea to estimate from 10 patrons. IM’s language support for 4.2 is Discussion Supports, in the synthesis.",
+ "object": {
+  "name": "the fraction-of-wins graph",
+  "what": "Each group’s table and graph of the fraction of rolls that were wins for Mai, after each of 20 rolls. The group also says what its points are doing."
+ },
+ "goal": "Students see that the fraction of times an event happens settles near its probability as an experiment is repeated. They use that fraction to estimate a probability and say why.",
+ "rigorCheck": "Does every group roll, record and graph its own 20 rolls, and say what its points are doing, before the class answer is shared?",
+ "watchFor": {
+  "4.1": "“0.25 goes after 0.5. 25 is bigger than 5.”",
+  "4.2": "“It’s just random. There’s no pattern.”",
+  "4.3": "“It came up tails twice, so heads is due.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "4.1",
+   "kind": "student-thinking",
+   "see": "A student marks 0.25 to the right of 0.5: “25 is bigger than 5.”",
+   "means": "They compare the digits as whole numbers. 0.5 is 50 hundredths, so it is more than 0.25.",
+   "say": "How many hundredths is 0.5? How many is 0.25?",
+   "dont": "Move the point for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked the student to compare both numbers in hundredths",
+    "Let the student move the point",
+    "Didn’t move the point for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "4.1",
+   "kind": "student-thinking",
+   "see": "For the game, a student writes: “0.33: roll a 3 on a number cube.”",
+   "means": "They match the digit to an outcome. Rolling a 3 is 1 out of 6, not 1 out of 3.",
+   "say": "How many outcomes are there? How many of them win?",
+   "dont": "Give them a game that works.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m3",
+   "activityId": "4.2",
+   "kind": "im-misconception",
+   "see": "After 10 rolls, a group looks at its graph: “It’s just random. There’s no pattern.”",
+   "means": "The points do jump around. But the jumps get smaller as the rolls add up, and the decimals in the table show it.",
+   "say": "Look at the decimals in your table. What do you notice?",
+   "dont": "Tell them the points are leveling out.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may not notice a pattern in the graph. Ask if they can see a pattern with the decimal values for the fraction of wins in their table.",
+   "rehearse": true,
+   "criteria": [
+    "Sent the group to the decimals in its table",
+    "Asked what changes as the rolls add up",
+    "Didn’t name the pattern for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "4.2",
+   "kind": "language",
+   "see": "After 20 rolls, a student points at the graph: “It go down. Then flat. Like 0.3.”",
+   "means": "They see the points settle near 0.3. They need to say what the fraction of wins does in the long run, and what it gets close to.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to where it gets flat. What number is that?",
+     "move": "They point to where the points settle and name the decimal, then try the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw a line across the graph where the points settle and label it with the decimal."
+    },
+    "developing": {
+     "say": "What happens to the fraction of wins? Say it with the frame.",
+     "move": "With the supports for their level, they say the fraction of wins gets close to the probability. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They circle the last few points and the line at the probability, then point to the gap."
+    },
+    "expanding": {
+     "say": "Compare 10 rolls with 20 rolls. Which is closer to the probability?",
+     "move": "They compare the fraction after 10 and after 20 rolls with the probability, and say what more rolls would do. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark the fraction after 10 rolls and after 20 rolls, then draw arrows to the line at the probability."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what the fraction of wins gets close to",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "4.2",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Groups have rolled 20 times. You bring the class together to hear what is happening with the points on their graphs.",
+   "means": "Discussion Supports have students restate each observation in precise words. Restating to a partner first gives more students a chance to say it.",
+   "say": "Tell your partner what they said, in your own words.",
+   "runSheet": [
+    {
+     "step": "Ask a student what is happening with the points on their graph."
+    },
+    {
+     "step": "Have partners restate the idea to each other, with “fraction of wins” and “probability.”"
+    },
+    {
+     "step": "Call one or two students to restate it for the class."
+    },
+    {
+     "step": "Ask the first speaker: did they say what you meant?"
+    },
+    {
+     "step": "Point to the words that made it clearer, like “in the long run” or “close to.”"
+    }
+   ],
+   "dont": "Restate every idea yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Consider providing students time to restate what they hear to a partner, before selecting one or two students to share with the class.",
+   "rehearse": true,
+   "criteria": [
+    "Gave partners time to restate before anyone shared",
+    "Checked each restatement with the first speaker",
+    "Didn’t restate every idea yourself"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "4.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "A student restates: “They said the dots go down.” The first speaker had said the points level out near 0.33. You start to move on.",
+   "means": "The restatement lost the key idea: where the points settle. Checking with the first speaker catches it.",
+   "say": "Is that what you meant? What did they leave out?",
+   "dont": "Accept the restatement and call the next student.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask the original speaker if their peer was accurately able to restate their thinking.",
+   "rehearse": true,
+   "criteria": [
+    "Checked the restatement with the first speaker",
+    "Let the first speaker add the missing idea",
+    "Didn’t fix the restatement yourself"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "4.2",
+   "kind": "student-thinking",
+   "see": "A group finishes 20 rolls with 6 wins: “That’s not 1/3. Our cube is broken.”",
+   "means": "They expect the results to match the probability exactly. 6 out of 20 is 0.3, close to 0.33, and 20 rolls is not many.",
+   "say": "How far is 0.3 from 0.33? What might more rolls do?",
+   "dont": "Give them a new number cube.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m8",
+   "activityId": "4.3",
+   "kind": "student-thinking",
+   "see": "On the last question, a student writes: “Yes. It came up tails twice, so heads is due.”",
+   "means": "They expect the coin to even things out. Each flip is still 1/2 heads, whatever came before.",
+   "say": "Does the coin know what happened on the last three flips?",
+   "dont": "Tell them the coin has no memory and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Regardless of what has come before, each coin flip should still be equally likely to lands heads up as tails up.",
+   "rehearse": true,
+   "criteria": [
+    "Asked about the next flip on its own",
+    "Let the student say whether the chance changes",
+    "Didn’t explain it for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "4.3",
+   "kind": "student-thinking",
+   "see": "A student says: “100 heads in 100 flips is impossible.”",
+   "means": "They see it is very rare, which is right. But it can happen: very unlikely is not impossible.",
+   "say": "Could it happen? Or is it just very unlikely?",
+   "dont": "Agree that it can’t happen.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If you flip a coin 100 times, it is impossible for the coin to land heads up all 100 times"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "4.1",
+   "type": "error",
+   "says": "“0.25 goes after 0.5. 25 is bigger than 5.”",
+   "why": "They compare the digits as whole numbers.",
+   "shows": "They know where to look. Reading both as hundredths is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.1",
+   "type": "build",
+   "says": "“Pick red, yellow or blue. You win with blue: 0.33.”",
+   "why": "One winning outcome out of three is about 0.33.",
+   "shows": "They connect a decimal to a chance event, ready for Mai’s game.",
+   "from": "im",
+   "evidence": "Get blue when randomly selecting a color from the primary colors: red, yellow, and blue."
+  },
+  {
+   "activityId": "4.2",
+   "type": "build",
+   "says": "“Mai wins with 1 or 2. That’s 2 out of 6.”",
+   "why": "They list the sample space and count the winning outcomes.",
+   "shows": "They can find the probability the graph should settle near.",
+   "from": "im",
+   "evidence": "since 2 out of the 6 numbers win."
+  },
+  {
+   "activityId": "4.2",
+   "type": "almost",
+   "says": "“The cube is better. 3 is bigger than 2.”",
+   "why": "They compare 1/3 and 1/2 by the bottom numbers.",
+   "shows": "They compare the two chances. What each fraction means is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.2",
+   "type": "error",
+   "says": "“It’s just random. There’s no pattern.”",
+   "why": "The first few points jump a lot.",
+   "shows": "They read the graph. The decimals in the table show the jumps shrinking.",
+   "from": "im",
+   "evidence": "Students may not notice a pattern in the graph."
+  },
+  {
+   "activityId": "4.2",
+   "type": "build",
+   "says": "“3 wins in 12 rolls: 3/12 is 0.25.”",
+   "why": "They divide the wins so far by the rolls so far.",
+   "shows": "They keep the running fraction the graph needs.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.2",
+   "type": "language",
+   "says": "“It go down. Then flat. Like 0.3.”",
+   "why": "The idea is ahead of the words for it.",
+   "shows": "They see the points settle. “In the long run, the fraction of wins…” is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.2",
+   "type": "error",
+   "says": "“6 out of 20 isn’t 1/3. Our cube is broken.”",
+   "why": "They expect the results to match the probability exactly.",
+   "shows": "They compare results with the probability. “Close, not exact” is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.2",
+   "type": "stretch",
+   "says": "“The points are leveling out at 0.33, the probability.”",
+   "why": "They draw a line at 0.33 and see the points settle near it.",
+   "shows": "They are ready to estimate probabilities from results in Lesson 5.",
+   "from": "im",
+   "evidence": "They are leveling out at 0.33."
+  },
+  {
+   "activityId": "4.2",
+   "type": "stretch",
+   "says": "“With the whole class’s rolls, it’s even closer to 1/3.”",
+   "why": "More rolls in all give a fraction closer to the probability.",
+   "shows": "They see why more repetitions make the estimate better.",
+   "from": "im",
+   "evidence": "Collect the number of 1s and 2s for each group and compute the fraction for the whole class with all the data. The value should be very close to"
+  },
+  {
+   "activityId": "4.3",
+   "type": "error",
+   "says": "“Heads. It came up tails twice, so it’s due.”",
+   "why": "They expect the coin to even out its results.",
+   "shows": "They think about the long run. Each single flip is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "4.3",
+   "type": "almost",
+   "says": "“100 heads in 100 flips is impossible.”",
+   "why": "It is so rare that it feels impossible.",
+   "shows": "They judge it very unlikely. “Possible, but very unlikely” is next.",
+   "from": "im",
+   "evidence": "If you flip a coin 100 times, it is impossible for the coin to land heads up all 100 times"
+  },
+  {
+   "activityId": "4.3",
+   "type": "build",
+   "says": "“About 50 heads, because the probability is 1/2.”",
+   "why": "They use the probability to expect a number of heads.",
+   "shows": "They link a probability to what happens over many flips.",
+   "from": "im",
+   "evidence": "It should be heads up about 50 times out of the 100."
+  },
+  {
+   "activityId": "4.3",
+   "type": "stretch",
+   "says": "“Anything from about 40 to 60 heads wouldn’t surprise me.”",
+   "why": "They allow a range around 50, not one number.",
+   "shows": "They see results vary but stay close to the probability.",
+   "from": "im",
+   "evidence": "Possible answers should range from approximately 40 to 60."
+  }
+ ],
+ "predict": {
+  "context": "Groups of 3 roll a number cube 20 times. Mai wins on a 1 or a 2. After each roll they record the fraction of rolls that were wins and plot it.",
+  "question": "What will groups say is happening with the points on their graph?",
+  "countQuestion": "How many groups will say the points settle near the probability?",
+  "countUnit": "groups will say the points settle near the probability.",
+  "tell": "If few do, groups will see only random jumps. Send them to the decimals in their table: the second moment you’ll rehearse.",
+  "activityIds": [
+   "4.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "probability",
+   "in the long run",
+   "fraction of wins",
+   "close to",
+   "about",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "During the rolls, they point to where the points settle and name the decimal. In the synthesis, they restate a partner’s idea with the frame. They can work it out first in any language they share with a partner.",
+    "frame": "In the long run, the fraction of ___ gets close to ___.",
+    "does": "They can point to where the points on the graph settle.",
+    "reaching": "Saying what the fraction of wins gets close to.",
+    "stretch": "After ___ rolls, the fraction of wins is ___, close to ___."
+   },
+   "developing": {
+    "entry": "During the rolls, they tell the group what the points are doing, with their supports. In the synthesis, they restate an idea with “fraction of wins” and “probability.” They can work it out first in any language they share with a partner.",
+    "frame": "In the long run, the fraction of ___ gets close to the probability, ___.",
+    "does": "They can say the points jump less as the rolls add up.",
+    "reaching": "Generalizing that the fraction of wins gets close to the probability.",
+    "stretch": "We got ___ out of ___, close to the probability, but not exactly."
+   },
+   "expanding": {
+    "entry": "During the rolls, they compare the fraction after 10 and 20 rolls with the probability. In the synthesis, they restate an idea and add to it. They can work it out first in any language they share with a partner.",
+    "frame": "The more times we ___, the closer the fraction of ___ gets to the probability, so ___.",
+    "does": "They can compare their fraction with the probability.",
+    "reaching": "Generalizing what more rolls do to the fraction, and why it is not exact.",
+    "stretch": "We can’t expect exactly ___, but in the long run the fraction of ___ should be close to ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "4.1",
+   "note": "If short, place the five numbers together and hear one game. Keep 0.25 and 0.5 in the right order."
+  },
+  {
+   "activityId": "4.2",
+   "note": "If short, read the directions twice, not three times, and hear two or three graphs. Never cut the 20 rolls."
+  },
+  {
+   "activityId": "4.3",
+   "note": "If short, discuss 100 heads in 100 flips and the last question. Keep “possible, but very unlikely.”"
+  }
+ ],
+ "neverCut": [
+  "Each group rolls, records and graphs 20 rolls",
+  "Saying what the points on the graph do",
+  "Comparing the fraction of wins with 1/3",
+  "Close to the probability, not exact"
+ ],
+ "inClass": {
+  "launch": "Watch the fraction of wins, not just each roll. Something happens as the rolls add up.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m3",
+   "m4",
+   "m6"
+  ],
+  "sequence": [
+   "A group that saw only random jumps",
+   "A group that saw the jumps get smaller",
+   "A group that compared its points with 1/3"
+  ]
+ },
+ "beforeClass": [
+  "One standard number cube for every 3 students; graph paper may be useful (IM).",
+  "IM’s demonstration table and graph (rolls 1 to 4) ready to display (IM).",
+  "For the synthesis: a place to total the class’s rolls and its 1s and 2s (IM)."
+ ]
+}

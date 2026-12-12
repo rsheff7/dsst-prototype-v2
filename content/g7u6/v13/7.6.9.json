@@ -1,0 +1,255 @@
+{
+  "code": "7.6.9",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Generalize (orally) that doing the same thing to each side of an equation generates an equivalent equation.",
+    "Solve equations of the form $px+q=r$ or $p(x+q)=r$ that involve negative numbers, and explain (orally and in writing) the solution method."
+  ],
+  "clo": {
+    "content": "Students will solve equations with negative numbers by doing the same thing to each side.",
+    "language": "Students will explain their solution steps out loud and in writing, using solve, each side and operation."
+  },
+  "frames": [
+    "I did the same thing to each side: first ___, then ___. So the solution is ___.",
+    "I know ___ is the solution because ___."
+  ],
+  "lessonSynthesis": [
+    "Ask students to think of one or two important things they learned in this lesson, and share them with a partner. Points to highlight include:",
+    "Doing the same thing to each side of an equation still keeps the equation balanced, even when there are negative numbers.",
+    "Doing the same thing to each side of an equation still keeps the equation balanced, even when the moves don’t get you closer to a solution."
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. \\(x=\\text-7\\)",
+        "2. \\(y=\\text-1\\)"
+      ],
+      "strongSentence": "For −3x − 5 = 16, I did the same thing to each side: first add 5, then divide by −3. So the solution is −7. For −4(y − 2) = 12, first divide by −4, then add 2, so y is −1.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 43,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "9.1": {
+      "stamp": "A negative times a negative is positive: −3 · −4 is 12, not −12. Each equation doesn’t belong for a different reason.",
+      "exemplar": {
+        "imResponse": [
+          "1. \\(15 = \\text-5 \\boldcdot \\text-3\\) doesn’t belong because it’s the only one with a number on the left and an operation on the right.",
+          "2. \\(2 + \\text-5 = \\text-3\\) doesn’t belong because it’s the only one with addition.",
+          "3. \\(4 - \\text-2 = 6\\) doesn’t belong because it’s the only one with subtraction.",
+          "4. \\(\\text-3 \\boldcdot \\text-4 = \\text-12\\) doesn’t belong because it’s the only one that is not true."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "I did the same thing to each side: first ___, then ___. So the solution is ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Find a reason each equation doesn’t belong, like the only one with addition (IM).",
+        "Check each equation: −3 · −4 is 12, so −3 · −4 = −12 is the only one not true (IM).",
+        "Look at the form: 15 = −5 · −3 has a number on the left and an operation on the right (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Agreeing that −3 · −4 = −12 is true: “a negative times a negative is negative.”",
+          "bpq": "Check each one. Are all four true?"
+        },
+        {
+          "error": "Arguing for one right answer instead of a reason for each equation.",
+          "bpq": "Can you find a reason for each one?"
+        },
+        {
+          "error": "Reading 4 − −2 as 4 − 2, and calling 4 − −2 = 6 false.",
+          "bpq": "What do your notes say about subtracting a negative number?"
+        }
+      ],
+      "reads": {
+        "r1": "We look at four equations and find a reason one doesn’t belong.",
+        "r2": "Every equation has negative numbers. Two multiply, one adds and one subtracts.",
+        "r3": "Find a reason for each one, and check which ones are true."
+      },
+      "monitor": {
+        "directionsCfs": "Find at least one reason each equation doesn’t belong (IM).",
+        "grouping": "Groups of 2–4: 1 minute of quiet think time, share in the group, then the whole class (IM).",
+        "strategies": "Who gives reasons from mathematical properties, not only the obvious ones (IM). Who checks each equation is true. Who accepts −3 · −4 = −12."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which one doesn’t belong, and why?",
+          "Do you agree or disagree?",
+          "Is each equation true? How do you know?",
+          "How do you multiply two negative numbers?"
+        ],
+        "stamps": [
+          "−3 · −4 = −12 doesn’t belong because it’s the only one that is not true (IM).",
+          "A negative times a negative is positive, and subtracting −2 is the same as adding 2."
+        ]
+      },
+      "responses": [
+        "Ask: “Check each one. Are all four true?” If they stall: “What do your notes say about multiplying two negative numbers?” Let the group find the false one.",
+        "Ask: “Can you find a reason for each one?” Let the group give each equation its own reason.",
+        "Ask: “What do your notes say about subtracting a negative number?” Let the student decide whether 4 − −2 = 6 is true."
+      ]
+    },
+    "9.2": {
+      "stamp": "Doing the same thing to each side still works with negative numbers. Put the solution back in the equation to check it.",
+      "exemplar": {
+        "imResponse": [
+          "1. \\(x=\\text-2\\)",
+          "2. \\(x=\\text-10\\)",
+          "3. \\(x=\\text-99\\)",
+          "4. \\(x=\\text-10\\)"
+        ],
+        "strongSentence": "For 2x + −3 = −23, I did the same thing to each side: first add 3, then divide by 2. So the solution is −10. I know −10 is the solution because 2 times −10 is −20, and −20 + −3 is −23.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 44,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Think what value makes the equation true: what plus 6 is 4 (IM)?",
+        "Do the same thing to each side: subtract 6 from each side of x + 6 = 4 (IM).",
+        "Rewrite subtracting −4 as adding 4, then subtract 4 from each side.",
+        "For 2(x − 1) = −200, divide each side by 2, then add 1 to each side.",
+        "Check a solution by putting it back in the equation (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Reading x − −4 = −6 as x − 4 = −6, and getting −2 (IM: signed-number operations).",
+          "bpq": "Put −2 back in. What is −2 minus −4?"
+        },
+        {
+          "error": "For 2(x − 1) = −200, subtracting 1 after dividing by 2, and getting −101.",
+          "bpq": "Put −101 back in. Do you get −200?"
+        },
+        {
+          "error": "Saying you can’t do the same thing to each side with negatives, because a hanger can’t show them.",
+          "bpq": "Add 3 to each side anyway. Is −10 still a solution?"
+        },
+        {
+          "error": "Giving the solution with no steps, or “I moved the 3 over.”",
+          "bpq": "What operation did you do to each side first?"
+        }
+      ],
+      "reads": {
+        "r1": "Solve each one, and be ready to explain how (IM).",
+        "r2": "Some numbers are negative. One subtracts a negative; one has parentheses.",
+        "r3": "Think what value makes it true, or do the same thing to each side (IM)."
+      },
+      "monitor": {
+        "directionsCfs": "Solve each equation and say how: “I did the same thing to each side: first ___, then ___. So the solution is ___.”",
+        "grouping": "Three Reads, then 5–10 minutes of quiet work, then a whole-class discussion (IM).",
+        "strategies": "Who reasons about what value makes the equation true, and who does the same thing to each side (IM). Who slips on a sign."
+      },
+      "synthesis": {
+        "prompts": [
+          "How do you know your solution is correct?",
+          "Who found the value that makes it true? Who did the same to each side?",
+          "What is the same and what is different?",
+          "Does doing the same to each side work with negative numbers?"
+        ],
+        "stamps": [
+          "“Do the same thing to each side” also works when subtraction or negative numbers are involved (IM).",
+          "Both ways end on the same value: the solution makes the equation true."
+        ]
+      },
+      "responses": [
+        "Ask: “Put −2 back in. What is −2 minus −4?” If they stall: “What do your notes from last unit say about subtracting a negative?” Let the student solve it again.",
+        "Ask: “Put −101 back in. Do you get −200?” Let the student find which step to undo differently.",
+        "Ask: “Add 3 to each side anyway. Is −10 still a solution?” Let the student test the move.",
+        "Ask: “What operation did you do to each side first?” If they stall: “What did you do to the −3 on the left side?” Let the student say each step."
+      ]
+    },
+    "9.3": {
+      "stamp": "Doing the same thing to each side keeps an equation true, even when the move doesn’t get you closer to a solution.",
+      "exemplar": {
+        "imResponse": [
+          "1. Answers vary. Sample responses:",
+          "subtract 3 from each side",
+          "swap the two sides of the equation",
+          "multiply each side by -100",
+          "swap the factors -100 and \\(x-3\\) (the commutative property of multiplication)",
+          "apply the distributive property",
+          "2. Answers vary.",
+          "3. Answers vary."
+        ],
+        "strongSentence": "Each equation has the same solution as the one before. For 900 = −100(x − 3), I did the same thing to each side: first subtract 3, then multiply by −100. So the solution is still −6.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 37,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Name the move between each pair: subtract 3, swap the sides, multiply by −100 (IM).",
+        "Name the properties: swap the factors, then distribute (IM).",
+        "Test a new equation by putting the solution, −5, in for x.",
+        "Guess a partner’s moves by undoing them in reverse order, back to −5 = x."
+      ],
+      "pairs": [
+        {
+          "error": "Multiplying only part of a side: from −3 = x + 2 to 2 · −3 = 2x + 2.",
+          "bpq": "Put −5 in for x. Are both sides still equal?"
+        },
+        {
+          "error": "Saying a move is wrong because it doesn’t get closer to x = −6.",
+          "bpq": "Is −6 still a solution of the new equation?"
+        },
+        {
+          "error": "Saying 900 = −100(x − 3) is wrong because −100 · −9 is −900.",
+          "bpq": "What is a negative times a negative?"
+        }
+      ],
+      "reads": {
+        "r1": "We say how each equation comes from the one before, then make our own.",
+        "r2": "Six equations, all with the solution −6. Each one changes the one before.",
+        "r3": "Explain each step; then start from −5 = x, do three moves and trade."
+      },
+      "monitor": {
+        "directionsCfs": "Say the move between each pair of equations. Then do the same thing to each side at least three times, starting from −5 = x (IM).",
+        "grouping": "Pairs: 2 minutes of quiet work on the first question, a class pause, then partner work (IM).",
+        "strategies": "Who uses the moves on the class list in new combinations (IM). Who tests a new equation with −5. Who multiplies only part of a side."
+      },
+      "synthesis": {
+        "prompts": [
+          "Did you have any disagreements, and how did you resolve them?",
+          "Did anything surprise you? Explain.",
+          "What are some important things to keep in mind when working with negative numbers?",
+          "How do you know your new equation still has the solution −5?"
+        ],
+        "stamps": [
+          "Doing the same thing to each side of an equation still keeps the equation balanced, even when the moves don’t get you closer to a solution (IM).",
+          "Multiply or divide the whole side, every term, not just the x."
+        ]
+      },
+      "responses": [
+        "Ask: “Put −5 in for x. Are both sides still equal?” If they stall: “What does multiplying each side by 2 do to the plus 2?” Let the student fix the step.",
+        "Ask: “Is −6 still a solution of the new equation?” Let the student test it.",
+        "Ask: “What is a negative times a negative?” Let the student check −100 · −9 again."
+      ]
+    }
+  }
+}

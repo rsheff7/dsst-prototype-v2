@@ -1,0 +1,432 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 10.3 (Solution Pathways), not 10.2. 10.3 is where students solve each equation both ways and judge which way is easier for its numbers. That is the lesson narrative’s purpose, unit.json’s “solution pathways (especially Lesson 10)”, and the cool-down: 8.88 = 4.44(x − 7) divides neatly, 5(y + 2/5) = −13 distributes neatly. 10.2 (critiquing Noah’s, Elena’s and Andre’s methods) feeds it: a student who repeats Noah’s error can’t compare the two ways fairly. A reviewer could argue for 10.2.",
+  "Task purpose: purposes.json reads 10.3 as new-concept, not mastery. IM’s sentence starts “to practice solving”, but the new idea, judging which approach is more sensible for the numbers, is in 10.3; 10.2 only “reinforces” distributing first. The checker refuses a mastery crux when another activity is not mastery, so a reviewer should confirm this reading.",
+  "IM’s English-learner support for 10.3 is MLR8 Discussion Supports, in the synthesis: groups take 3–4 minutes to decide which method was easiest, then share how their method cut computations or got rid of fractions and decimals, with IM’s frames. The run-routine (m6) follows it. MLR8 has no catalog breakdown; the breakdown (m9) is Premo’s: a group uses the frame with an empty reason.",
+  "Testable object: each pair’s stop reasons, written in 10.3 when they drop the harder method. The synthesis labels each equation “divide first” or “distribute first” from them.",
+  "Goal: IM gives three learning goals. The cool-down (solve two equations, show or explain your method) tests goal 2, evaluating which approach is more useful, since each equation’s numbers favor one way. Goal 1 (critique a method) is 10.2; goal 3 (two common approaches) is 10.3’s launch and the lesson synthesis.",
+  "unit.json’s language progression lists Lesson 10 under compare: “solution pathways (especially Lesson 10).” So the function is compare. There are no productive terms (receptive: distribute, substitute). “divide each side”, “distribute” and “whole number” are Premo’s choices from IM’s text (the task, the lesson synthesis and the student summary).",
+  "IM’s own moments: Noah’s method (m3, IM’s narrative: a common pitfall), not knowing how to begin (m4, IM’s misconception), Elena’s method (m5, IM’s response), and the MLR8 run (m6). Premo’s: 13 for the last warm-up equation (m1), 0.3 ÷ 0.03 as 0.1 (m2), the sign error in −10(x − 1.7) = −3 (m7), the language moment (m8), the empty reason (m9), Noah’s error in 2(x + 1.25) = 3.5 (m10) and dividing by 1/4 as multiplying (m11).",
+  "Math checked: warm-up, x − 3 = 10 in the first three, so x = 13; 0.72(x + 2) = 7.2 gives x + 2 = 10, x = 8. 10.2: Andre is right, x = 14; Noah’s 19/2 gives x − 9 = 0.5 and 2 × 0.5 = 1, not 10; Elena’s 2x − 18 − 18 is 2x − 36. 10.3: 6,000 ÷ 2,000 = 3, x = 3.03 (distributing: 2,000x − 60 = 6,000, 2,000x = 6,060); 2(x + 1.25) = 3.5 gives x + 1.25 = 1.75 or 2x + 2.5 = 3.5, x = 0.5; 1/4(4 + x) = 4/3 gives 1 + x/4 = 4/3, x/4 = 1/3, x = 4/3 (dividing: 4 + x = 16/3); −10(x − 1.7) = −3 gives x − 1.7 = 0.3 or −10x + 17 = −3, −10x = −20, x = 2; 5.4 = 0.3(x + 8) gives x + 8 = 18 or 5.4 = 0.3x + 2.4, 0.3x = 3, x = 10. The sign error −10x − 17 = −3 gives −10x = 14, x = −1.4, and −10(−1.4 − 1.7) = 31. Noah’s error in 2(x + 1.25) = 3.5 gives 2x = 2.25. Cool-down: 8.88 ÷ 4.44 = 2, x = 9; 5y + 2 = −13, 5y = −15, y = −3.",
+  "IM’s text: nothing looks wrong. The warm-up’s narrative says each equation is true if x − 3 is 10; the fourth equation has x + 2, which is 10 there too. IM’s 10.3 synthesis says there is no right or wrong answer for which method is easier; the moments and patterns respect that.",
+  "Equations are written in plain text in this file (no TeX), so Collab shows them as they are. IM’s web text does not number the five equations, so Premo names each by the equation itself."
+ ],
+ "crux": "10.3",
+ "cruxWhy": "10.3 is where students solve each equation both ways and judge which way is easier for its numbers. The cool-down asks the same of two equations. IM’s language support for 10.3 is Discussion Supports, at the synthesis.",
+ "object": {
+  "name": "the stop reasons",
+  "what": "For each of the five equations, the way a pair found easier and the reason they wrote when they stopped the harder way. The synthesis labels each equation from these reasons."
+ },
+ "goal": "Students solve equations like 2(x − 9) = 10 two ways: divide each side first, or distribute first. They compare the two ways and say which is easier for the numbers.",
+ "rigorCheck": "Does every pair still start both ways on each equation, and write why they stopped the harder one?",
+ "watchFor": {
+  "10.1": "Answering 13 for 0.72(x + 2) = 7.2, the equation that breaks the pattern.",
+  "10.2": "Agreeing with Noah: “He added 9 to each side. That’s allowed.”",
+  "10.3": "Stopping with “it’s easier” and no reason about the numbers."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "10.1",
+   "kind": "student-thinking",
+   "see": "On the last equation, 0.72(x + 2) = 7.2, a student signals fast: “13 again. They’re all 13.”",
+   "means": "They found the chunk in the first three and kept the answer. Here the chunk is x + 2, so x + 2 is 10 and x is 8.",
+   "say": "What is the chunk in this one?",
+   "dont": "Tell them the last one is different.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m2",
+   "activityId": "10.1",
+   "kind": "student-thinking",
+   "see": "A student shares 0.03(x − 3) = 0.3: “0.3 divided by 0.03 is 0.1, so x is 3.1.”",
+   "means": "They see the chunk but divide the decimals wrongly. 0.03 times 10 is 0.3, so the chunk is 10, as in the first two.",
+   "say": "0.03 times what is 0.3?",
+   "dont": "Teach the rule for moving the decimal point.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m3",
+   "activityId": "10.2",
+   "kind": "student-thinking",
+   "see": "A student tells their partner: “I agree with Noah. He added 9 to each side. That’s allowed.”",
+   "means": "They know doing the same to each side keeps an equation true. But 2(x − 9) + 9 is not 2x: the 9 is added once, outside the 2 groups.",
+   "say": "Try Noah’s answer in the first equation. Is it true?",
+   "dont": "Tell them Noah forgot to distribute.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Pay particular attention to Noah’s method, since this represents a common error.",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student to test Noah’s answer in the original equation",
+    "Let them find that the answer doesn’t work",
+    "Didn’t name Noah’s error for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "10.2",
+   "kind": "im-misconception",
+   "see": "A student looks at the three methods: “They all look right. I don’t know how to check.”",
+   "means": "They are checking each step’s look, not the answer. A solution makes the original equation true, so each answer can be tested.",
+   "say": "What does it mean for a number to be a solution?",
+   "dont": "Check the first method for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If students aren’t sure how to begin analyzing Noah’s method, ask them to explain what it means for a number to be a solution of an equation."
+  },
+  {
+   "id": "m5",
+   "activityId": "10.2",
+   "kind": "student-thinking",
+   "see": "A pair agrees with Elena: “She distributed first, then subtracted 18 from both sides. That’s right.”",
+   "means": "Each of her moves keeps the equation true. But 2x − 18 − 18 is 2x − 36, not 2x, so her next line is wrong.",
+   "say": "What is 2x − 18 − 18? Write it out.",
+   "dont": "Cross out the 18s for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Instead of subtracting 18, it would be better to add 18.",
+   "rehearse": true,
+   "criteria": [
+    "Asked the pair to write out the left side after her step",
+    "Let them find that it isn’t 2x",
+    "Didn’t cross out or combine the 18s for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "10.3",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Solutions are revealed and partners have checked theirs. You give groups a few minutes to decide which way was easier for each equation.",
+   "means": "Discussion Supports (MLR 8) give groups IM’s frames to say why one way was easier. Groups then share how their way cut computations or got rid of fractions and decimals.",
+   "say": "Say which way was easier, and what it did to the numbers.",
+   "runSheet": [
+    {
+     "step": "Post IM’s frames: “Dividing first was easier because ___” and “Distributing first was easier because ___.”"
+    },
+    {
+     "step": "Give groups 3–4 minutes to decide which way was easiest for each equation."
+    },
+    {
+     "step": "Select groups to share: one whose way needed fewer computations, one who got rid of decimals or fractions."
+    },
+    {
+     "step": "Call on a student to restate a peer’s reason in math words: “divide each side,” “distribute,” “whole number.”"
+    }
+   ],
+   "dont": "Say which way is easier for each equation yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Give groups of students 3–4 minutes to discuss which method would be easiest for each problem.",
+   "rehearse": true,
+   "criteria": [
+    "Posted both frames before groups talked",
+    "Chose groups to share by their reasons, not by hands",
+    "Had a student restate a peer’s reason"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "10.3",
+   "kind": "student-thinking",
+   "see": "A student distributes on −10(x − 1.7) = −3 and writes −10x − 17 = −3, then x = −1.4.",
+   "means": "They know to multiply both terms by −10. The sign slipped: −10 times −1.7 is positive 17, so x − 1.7 = 0.3 and x is 2.",
+   "say": "Put your answer back into the first equation. Does it work?",
+   "dont": "Tell them a negative times a negative is positive.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student to check the answer in the original equation",
+    "Let them find the step where the sign went wrong",
+    "Didn’t state the sign rule for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "10.3",
+   "kind": "language",
+   "routine": "MLR8: Discussion Supports",
+   "see": "In group talk, a student points at 2,000(x − 0.03) = 6,000 and says: “Divide. It’s easier.”",
+   "means": "The choice is sound, but nobody can check the reason. They need to say what dividing does to the numbers, and what distributing would do.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to the numbers. What does dividing give you?",
+     "move": "They point to 6,000 and 2,000, then say “Dividing first was easier because ___.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write the first step of each way side by side and circle the easier one."
+    },
+    "developing": {
+     "say": "Why easier? What happens to the numbers?",
+     "move": "With the supports for their level, they tell their group what dividing first gives and what distributing first gives. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write both first steps and underline the whole number."
+    },
+    "expanding": {
+     "say": "Compare both ways. What does each first step give?",
+     "move": "They say why dividing first was easier and what distributing first would give instead. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write both ways in two columns and mark where they stopped."
+    }
+   },
+   "dont": "Say the reason for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what happens to the numbers",
+    "Matched the way in to the student’s level",
+    "Didn’t say the reason for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "10.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "A group shares: “Distributing first was easier because it was easier.” You nod and call the next group.",
+   "means": "Discussion Supports (MLR 8) has slipped: the frame is used, but the reason is empty. IM wants how the way cut computations or got rid of fractions and decimals.",
+   "say": "Easier how? What did distributing do to the numbers?",
+   "dont": "Fill in the reason yourself and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "select groups to share how their solution methods minimize the number of computations needed, or address eliminating fractions and decimals.",
+   "rehearse": true,
+   "criteria": [
+    "Stopped the share when the reason was empty",
+    "Asked what the way did to the numbers",
+    "Didn’t fill in the reason yourself"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "10.3",
+   "kind": "student-thinking",
+   "see": "A student starts 2(x + 1.25) = 3.5 by taking 1.25 off each side: “2x = 2.25.”",
+   "means": "This is Noah’s error from 10.2. The 1.25 is in each of the 2 groups, so there are 2.5 to take off, not 1.25.",
+   "say": "Is the 1.25 added once, or in each of 2 groups?",
+   "dont": "Write the distributed equation for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m11",
+   "activityId": "10.3",
+   "kind": "student-thinking",
+   "see": "A student divides 1/4(4 + x) = 4/3 by 1/4 and writes 4 + x = 1/3.",
+   "means": "They multiplied by 1/4 instead of dividing. Dividing by 1/4 is multiplying by 4, so 4 + x = 16/3.",
+   "say": "Dividing by a fourth: does the number get bigger or smaller?",
+   "dont": "Tell them to flip the fraction.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "10.1",
+   "type": "build",
+   "says": "“100 times something is 1,000, so the something is 10.”",
+   "why": "They see x − 3 as one chunk.",
+   "shows": "They use the structure of the equation instead of distributing.",
+   "from": "im",
+   "evidence": "The goal is for students to see"
+  },
+  {
+   "activityId": "10.1",
+   "type": "error",
+   "says": "“13, 13, 13, 13.”",
+   "why": "They carry the pattern into the last equation.",
+   "shows": "They spotted the chunk. Checking what is inside it is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.1",
+   "type": "error",
+   "says": "“0.3 divided by 0.03 is 0.1, so x is 3.1.”",
+   "why": "They divide the decimals the wrong way round.",
+   "shows": "They see the chunk. Dividing decimals is the slip.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.2",
+   "type": "error",
+   "says": "“I agree with Noah. He added 9 to each side.”",
+   "why": "They check that each move is allowed, not what it gives.",
+   "shows": "They know a move done to each side keeps an equation true.",
+   "from": "im",
+   "evidence": "this represents a common error."
+  },
+  {
+   "activityId": "10.2",
+   "type": "build",
+   "says": "“19/2 doesn’t work. 9.5 minus 9 is 0.5, and 2 times 0.5 is 1, not 10.”",
+   "why": "They test the answer in the original equation.",
+   "shows": "They know what a solution is and can use it to check.",
+   "from": "im",
+   "evidence": "doesn’t make the original equation true."
+  },
+  {
+   "activityId": "10.2",
+   "type": "build",
+   "says": "“Distribute first and it’s 2x − 18. Adding 9 gives 2x − 9, not 2x.”",
+   "why": "They rewrite 2(x − 9) before judging Noah’s step.",
+   "shows": "They use the distributive property to see what a step does.",
+   "from": "im",
+   "evidence": "by the distributive property, which doesn’t result in"
+  },
+  {
+   "activityId": "10.2",
+   "type": "error",
+   "says": "“Elena’s right. She subtracted 18 from both sides.”",
+   "why": "They check that the move is allowed, not what it gives.",
+   "shows": "They know subtracting from each side is allowed. Simplifying is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.2",
+   "type": "stretch",
+   "says": "“Elena should add 18, not subtract it. Then 2x is 28, like Andre.”",
+   "why": "They find the step that went wrong and fix it.",
+   "shows": "They pick the move that leaves 2x alone.",
+   "from": "im",
+   "evidence": "Instead of subtracting 18, it would be better to add 18."
+  },
+  {
+   "activityId": "10.3",
+   "type": "error",
+   "says": "−10x − 17 = −3, so x = −1.4.",
+   "why": "They distribute the −10 but lose the sign on 17.",
+   "shows": "They multiply both terms. The sign of the product is the slip.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "language",
+   "says": "“Divide. It’s easier.”",
+   "why": "The choice is ahead of the words for the reason.",
+   "shows": "They can judge the easier way. Saying what it does to the numbers is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "error",
+   "says": "“Take off the 1.25 first: 2x = 2.25.”",
+   "why": "They repeat Noah’s step from 10.2.",
+   "shows": "They undo the addition. That it is inside 2 groups comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "build",
+   "says": "“Divide first. 6,000 ÷ 2,000 is 3, so x − 0.03 = 3.”",
+   "why": "They look at whether the right side divides evenly.",
+   "shows": "They choose a way by its numbers.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "build",
+   "says": "“Distribute first. 1/4 of 4 is 1, so it’s 1 + 1/4x = 4/3.”",
+   "why": "They see that distributing gives a whole number.",
+   "shows": "They choose a way by its numbers.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "stretch",
+   "says": "“I distribute when it gives whole numbers, and divide when the right side divides evenly.”",
+   "why": "They turn their choices into a rule for any equation.",
+   "shows": "They are ready to choose a way before they start.",
+   "from": "im",
+   "evidence": "Some people might prefer moves that eliminate fractions and decimals as early as possible."
+  }
+ ],
+ "predict": {
+  "context": "Pairs solve five equations like 2(x + 1.25) = 3.5, starting both ways: divide each side first, or distribute first. When one way gets hard, they stop and write why.",
+  "question": "What stop reasons will pairs write?",
+  "countQuestion": "How many pairs will write stop reasons about the numbers, not just “it’s easier”?",
+  "countUnit": "pairs will write stop reasons about the numbers.",
+  "tell": "If few do, pairs can choose but not say why, like “Divide. It’s easier.” Ask what happens to the numbers: the fifth moment you’ll rehearse.",
+  "activityIds": [
+   "10.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "divide each side",
+   "distribute",
+   "whole number",
+   "easier",
+   "because",
+   "instead"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "During partner work, they point to the numbers that made one way easier. In group talk, they use the frame. They can work it out first in any language they share with a partner.",
+    "frame": "___ first was easier because ___.",
+    "does": "They can solve an equation one way and point to the harder step.",
+    "reaching": "Saying which way was easier, and the number that made it easier.",
+    "stretch": "___ first was easier because ___ gives a whole number."
+   },
+   "developing": {
+    "entry": "In group talk, they use IM’s frames to say which way was easier and why. They can work it out first in any language they share with a partner.",
+    "frame": "Dividing first was easier because ___.",
+    "does": "They can say which way was easier for an equation.",
+    "reaching": "Saying what each first step does to the numbers.",
+    "stretch": "I stopped ___ because ___, so I ___ instead."
+   },
+   "expanding": {
+    "entry": "In group talk, they compare both first steps and restate a peer’s reason in math words. They can work it out first in any language they share with a partner.",
+    "frame": "For ___, I would ___ first because ___. The other way gives ___.",
+    "does": "They can explain why one way was easier.",
+    "reaching": "Comparing both ways and saying when each one is the better choice.",
+    "stretch": "I ___ first when ___, but I ___ first when ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "10.1",
+   "note": "If short, take the first and the last equation only. Keep the last: it breaks the pattern."
+  },
+  {
+   "activityId": "10.2",
+   "note": "If short, discuss Noah’s method only, as IM’s synthesis stresses. Keep testing his answer."
+  },
+  {
+   "activityId": "10.3",
+   "note": "Three Reads is tight in 15 minutes: one question per read. If short, do 2,000(x − 0.03) = 6,000, 1/4(4 + x) = 4/3 and −10(x − 1.7) = −3. Never cut the labeling."
+  }
+ ],
+ "neverCut": [
+  "Testing Noah’s answer in the original equation",
+  "Starting both ways on each equation",
+  "A stop reason about the numbers",
+  "Labeling each equation divide first or distribute first"
+ ],
+ "inClass": {
+  "launch": "Start both ways. When one way gets hard, stop and write why.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m7",
+   "m8",
+   "m9"
+  ],
+  "sequence": [
+   "A group who divided first for 2,000(x − 0.03) = 6,000",
+   "A group who distributed first for 1/4(4 + x) = 4/3",
+   "Groups who chose differently for 2(x + 1.25) = 3.5"
+  ]
+ },
+ "beforeClass": [
+  "For the warm-up: the four equations, shown one at a time and kept up (IM).",
+  "For the warm-up: sticky notes or mini whiteboards for students who want them (IM).",
+  "For 10.3’s launch: 3(x + 2) = 21 and a hanger diagram to match, to solve both ways side by side (IM).",
+  "For 10.3: the five equations for all to see, with space beside each for a label and a reason.",
+  "For 10.3: calculators for students who want them (IM)."
+ ]
+}

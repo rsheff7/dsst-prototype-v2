@@ -1,0 +1,106 @@
+{
+  "section": "Probabilities of Single Step Events",
+  "activities": {
+    "4.1": {
+      "response": [
+        "1. [number line from 0 to 1 with a tick every 0.1, labeled 0, 0.2, 0.4, 0.6, 0.8, 1. Points: E at 0.25, C at 0.33, A at 0.5, D at 0.67, B at 0.75.]",
+        "2. Answers vary. Sample response: Get blue when randomly selecting a color from the primary colors: red, yellow, and blue. This has a probability of 0.33."
+      ],
+      "extensionResponse": null
+    },
+    "4.2": {
+      "response": [
+        "1. Sample space: 1, 2, 3, 4, 5, 6.",
+        "2. Mai should win with probability \\(\\frac{2}{6} = \\frac{1}{3}\\), since 2 out of the 6 numbers win.",
+        "3. Flipping the coin gives Mai a better chance of winning, since the probability of getting heads is \\(\\frac{1}{2}\\). That is greater than \\(\\frac{1}{3}\\) for the number cube.",
+        "4. Answers vary. Sample response:",
+        "| roll | outcome | total number of wins for Mai | fraction of games played that are wins",
+        "| 1 | 2 | 1 | \\(\\frac{1}{1} = 1\\)",
+        "| 2 | 3 | 1 | \\(\\frac{1}{2} = 0.5\\)",
+        "| 3 | 6 | 1 | \\(\\frac{1}{3} \\approx 0.33\\)",
+        "| 4 | 4 | 1 | \\(\\frac{1}{4} = 0.25\\)",
+        "| 5 | 5 | 1 | \\(\\frac{1}{5} = 0.2\\)",
+        "| 6 | 3 | 1 | \\(\\frac{1}{6} \\approx 0.17\\)",
+        "| 7 | 5 | 1 | \\(\\frac{1}{7} \\approx 0.14\\)",
+        "| 8 | 4 | 1 | \\(\\frac{1}{8} \\approx 0.13\\)",
+        "| 9 | 5 | 1 | \\(\\frac{1}{9} \\approx 0.11\\)",
+        "| 10 | 2 | 2 | \\(\\frac{2}{10} = 0.2\\)",
+        "[graph: fraction of games played that are wins (0 to 1) against number of rolls (1 to 20). The 10 points from the table are plotted and joined: 1, 0.5, 0.33, 0.25, 0.2, 0.17, 0.14, 0.13, 0.11, 0.2.]",
+        "5. The points seem to be jumping less wildly up and down.",
+        "6. Answers vary. Sample response:",
+        "a. \\(\\frac{2}{10}\\)",
+        "b. \\(\\frac{2}{15} \\approx 0.13\\) below the expected probability since \\(\\frac{1}{3} - \\frac{2}{10} = \\frac{2}{15}\\)",
+        "7. Answers vary. Sample response:",
+        "| roll | outcome | total number of wins for Mai | fraction of games played that are wins",
+        "| 11 | 6 | 2 | \\(\\frac{2}{11} \\approx 0.18\\)",
+        "| 12 | 1 | 3 | \\(\\frac{3}{12} = 0.25\\)",
+        "| 13 | 6 | 3 | \\(\\frac{3}{13} \\approx 0.23\\)",
+        "| 14 | 5 | 3 | \\(\\frac{3}{14} \\approx 0.21\\)",
+        "| 15 | 1 | 4 | \\(\\frac{4}{15} \\approx 0.27\\)",
+        "| 16 | 6 | 4 | \\(\\frac{4}{16} = 0.25\\)",
+        "| 17 | 1 | 5 | \\(\\frac{5}{17} \\approx 0.29\\)",
+        "| 18 | 2 | 6 | \\(\\frac{6}{18} \\approx 0.33\\)",
+        "| 19 | 5 | 6 | \\(\\frac{6}{19} \\approx 0.32\\)",
+        "| 20 | 4 | 6 | \\(\\frac{6}{20} = 0.3\\)",
+        "[graph: the same axes with all 20 points plotted and joined. After falling to 0.11 at roll 9, the points rise and level out near 0.3: 0.2, 0.18, 0.25, 0.23, 0.21, 0.27, 0.25, 0.29, 0.33, 0.32, 0.3.]",
+        "8. Answers vary. Sample response:",
+        "a. \\(\\frac{6}{20}\\).",
+        "b. My current fraction of rolls that are wins is \\(\\frac{6}{20}\\), but I expect the probability to be \\(\\frac{2}{6}\\), so they are about 0.03 apart."
+      ],
+      "extensionResponse": null
+    },
+    "4.3": {
+      "response": [
+        "1. a. It is not surprising and is possible.",
+        "b. It is a little more rare than the first one, but not very surprising. It is possible.",
+        "c. It is very surprising and we may suspect the coin is not fair. It is possible, though.",
+        "2. It should be heads up about 50 times out of the 100. Since the probability is \\(\\frac{1}{2}\\), there should be about the same number of heads and tails.",
+        "3. Answers vary. Possible answers should range from approximately 40 to 60.",
+        "4. Not necessarily. There’s still a 50% chance it will come up tails."
+      ],
+      "extensionResponse": null
+    }
+  },
+  "coolDown": {
+    "task": [
+      "A librarian is curious about the habits of the library's patrons. He records the type of item that the first 10 patrons check out from the library.",
+      "| patron | item type",
+      "| 1 | fiction book",
+      "| 2 | non-fiction book",
+      "| 3 | fiction book",
+      "| 4 | fiction book",
+      "| 5 | audiobook",
+      "| 6 | non-fiction book",
+      "| 7 | DVD",
+      "| 8 | non-fiction book",
+      "| 9 | fiction book",
+      "| 10 | DVD",
+      "Based on the information from these patrons . . .",
+      "1. Estimate the probability that the next patron will check out a fiction book. Explain your reasoning.",
+      "2. Estimate the number of DVDs that will be checked out for every 100 patrons. Explain your reasoning."
+    ],
+    "response": [
+      "1. \\(\\frac{4}{10}\\) or equivalent since 4 of the 10 patrons in the list checked out fiction books.",
+      "2. 20 DVDs. Since 2 of the 10 patrons in the list checked out DVDs and this is \\(\\frac{1}{5}\\) of the patrons, we can expect \\(\\frac{1}{5}\\) of every 100 patrons to check out DVDs. \\(\\frac{1}{5}\\) of 100 is 20."
+    ]
+  },
+  "pages": [
+    88,
+    92,
+    93,
+    94,
+    95,
+    97,
+    99,
+    100
+  ],
+  "notes": [
+    "Printed page = image file page − 2: p-090.png is printed 88 (4.1 response), p-094.png to p-097.png are 92–95 (4.2 responses), p-099.png is 97 (4.3 response), p-101.png is 99 (cool-down task), p-102.png is 100 (cool-down response). The lesson runs image pages p-088.png to p-105.png (printed 86–103); the other pages hold IM text already on the web pages, the student lesson summary and the practice problems.",
+    "4.1 response 1 is a drawn number line; it is given as one bracketed line. The wording is the transcriber’s; the labels and positions are read from the image.",
+    "4.2 responses 4 and 7: each sample table is followed by a graph of the points, joined by line segments. Each graph is given as one bracketed line; the wording is the transcriber’s, the values are the table’s.",
+    "4.2 launch (IM web text and print): the demonstration table gives \\(\\frac{2}{3} \\approx\\) 0.67 for roll 3, and the graph plots it near 0.67, but the question after it asks what “the point at \\((3, 0.66)\\)” represents.",
+    "4.3 response 1: parts a–c are printed on three lines under “1.”, as here.",
+    "Cool-down task: the table is printed to the left of the two questions; “Based on the information from these patrons . . .” is printed above the questions as here.",
+    "The lesson has no extension (“Are You Ready for More?”) and no optional activity."
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "code": "7.8.4",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Describe (orally and in writing) patterns observed on a table or graph that shows the relative frequency for a repeated experiment.",
+    "Generalize (orally) that the cumulative relative frequency approaches the probability of the event as an experiment is repeated many times.",
+    "Generate possible results that would or would not be surprising for a repeated experiment, and justify (orally) the reasoning."
+  ],
+  "clo": {
+    "content": "Students will roll a number cube many times and compare the fraction of wins with the probability.",
+    "language": "Students will generalize, out loud, what the fraction of wins does in the long run."
+  },
+  "frames": [
+    "In the long run, the fraction of ___ gets close to the probability, ___.",
+    "The probability of ___ is about ___ because ___ out of ___ were ___."
+  ],
+  "lessonSynthesis": [
+    "Consider asking these questions:",
+    "\"You conduct a chance experiment many times and record the outcomes. How are these outcomes related to the probability of a certain event occurring?\" (The fraction of times the event occurs after many repetitions should be fairly close to the expected probability of the event.)",
+    "\"What is the probability of rolling a 2, 3, or 4 on a standard number cube? If you roll 3 times and none of them result in a 2, 3, or 4, does the probability of getting one of those values change with the next roll?\" (The probability is 0.5 since 3 outcomes out of 6 possible are in the event. The probability should not change after 3 times. If a 2, 3, or 4 does not appear after a lot of rolls—say, 100—then we might suspect the number cube of being non-standard.)",
+    "\"The probability of getting the flu during flu season is \\(\\frac{1}{8}\\). If a family has 8 people living in the same house, is it guaranteed that one of them will get the flu? If a country has 8 million people, about how many do you expect will get the flu? Does this number have to be exact?\" (No, it is very possible that none of the people in the family will get the flu and also possible that more than 1 person will get the flu. We might expect about 1 million people in the country to get the flu, but this is probably not exact.)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. \\(\\frac{4}{10}\\) or equivalent since 4 of the 10 patrons in the list checked out fiction books.",
+        "2. 20 DVDs. Since 2 of the 10 patrons in the list checked out DVDs and this is \\(\\frac{1}{5}\\) of the patrons, we can expect \\(\\frac{1}{5}\\) of every 100 patrons to check out DVDs. \\(\\frac{1}{5}\\) of 100 is 20."
+      ],
+      "strongSentence": "The probability of a fiction book is about 4/10 because 4 out of 10 items were fiction books. DVDs were 2 out of 10, so about 20 of every 100 patrons should check out DVDs.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 35,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "4.1": {
+      "stamp": "A probability is a number from 0 to 1. A game where 1 out of 3 outcomes wins has a probability of about 0.33.",
+      "exemplar": {
+        "imResponse": [
+          "1. [number line from 0 to 1 with a tick every 0.1, labeled 0, 0.2, 0.4, 0.6, 0.8, 1. Points: E at 0.25, C at 0.33, A at 0.5, D at 0.67, B at 0.75.]",
+          "2. Answers vary. Sample response: Get blue when randomly selecting a color from the primary colors: red, yellow, and blue. This has a probability of 0.33."
+        ],
+        "strongSentence": "The probability of getting blue from red, yellow and blue is about 0.33 because 1 out of 3 colors is blue.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 21,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Mark the tenths, then place each decimal between them (IM’s number line).",
+        "Describe a game with 1 winning outcome out of 3, like IM’s red, yellow and blue (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Placing 0.25 to the right of 0.5 because 25 is more than 5.",
+          "bpq": "How many hundredths is 0.5? How many is 0.25?"
+        },
+        {
+          "error": "Matching 0.33 to “roll a 3” on a number cube.",
+          "bpq": "How many outcomes are there? How many of them win?"
+        }
+      ],
+      "reads": {
+        "r1": "Put five decimals on a number line from 0 to 1. Then make up a game.",
+        "r2": "0.5, 0.75, 0.33, 0.67 and 0.25.",
+        "r3": "Place each number, then describe a game where one number is your chance of winning."
+      },
+      "monitor": {
+        "directionsCfs": "Place each number between 0 and 1. Then describe a game where one of them is your chance of winning.",
+        "grouping": "Pairs: 2 minutes of quiet work, then share with a partner, then the whole class (IM).",
+        "strategies": "Who marks the tenths first. Who puts 0.25 after 0.5. Who describes a game with 1 winning outcome out of 3."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you decide where to put each number?",
+          "Which game did you describe? What number is your chance of winning?"
+        ],
+        "stamps": [
+          "From left to right: 0.25, 0.33, 0.5, 0.67, 0.75 (IM).",
+          "Picking blue from red, yellow and blue has a probability of 0.33 (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “How many hundredths is 0.5? How many is 0.25?” If they stall: “Which is more money: half a dollar or a quarter?” Let the student move the point.",
+        "Ask: “How many outcomes are there? How many of them win?” Let the student see rolling a 3 is 1 out of 6, and change the game."
+      ]
+    },
+    "4.2": {
+      "stamp": "The fraction of rolls that are wins can estimate the probability. The more rolls, the closer it tends to get to 1/3, but not exactly.",
+      "exemplar": {
+        "imResponse": [
+          "1. Sample space: 1, 2, 3, 4, 5, 6.",
+          "2. Mai should win with probability \\(\\frac{2}{6} = \\frac{1}{3}\\), since 2 out of the 6 numbers win.",
+          "3. Flipping the coin gives Mai a better chance of winning, since the probability of getting heads is \\(\\frac{1}{2}\\). That is greater than \\(\\frac{1}{3}\\) for the number cube.",
+          "4. Answers vary. Sample response:",
+          "| roll | outcome | total number of wins for Mai | fraction of games played that are wins",
+          "| 1 | 2 | 1 | \\(\\frac{1}{1} = 1\\)",
+          "| 2 | 3 | 1 | \\(\\frac{1}{2} = 0.5\\)",
+          "| 3 | 6 | 1 | \\(\\frac{1}{3} \\approx 0.33\\)",
+          "| 4 | 4 | 1 | \\(\\frac{1}{4} = 0.25\\)",
+          "| 5 | 5 | 1 | \\(\\frac{1}{5} = 0.2\\)",
+          "| 6 | 3 | 1 | \\(\\frac{1}{6} \\approx 0.17\\)",
+          "| 7 | 5 | 1 | \\(\\frac{1}{7} \\approx 0.14\\)",
+          "| 8 | 4 | 1 | \\(\\frac{1}{8} \\approx 0.13\\)",
+          "| 9 | 5 | 1 | \\(\\frac{1}{9} \\approx 0.11\\)",
+          "| 10 | 2 | 2 | \\(\\frac{2}{10} = 0.2\\)",
+          "[graph: fraction of games played that are wins (0 to 1) against number of rolls (1 to 20). The 10 points from the table are plotted and joined: 1, 0.5, 0.33, 0.25, 0.2, 0.17, 0.14, 0.13, 0.11, 0.2.]",
+          "5. The points seem to be jumping less wildly up and down.",
+          "6. Answers vary. Sample response:",
+          "a. \\(\\frac{2}{10}\\)",
+          "b. \\(\\frac{2}{15} \\approx 0.13\\) below the expected probability since \\(\\frac{1}{3} - \\frac{2}{10} = \\frac{2}{15}\\)",
+          "7. Answers vary. Sample response:",
+          "| roll | outcome | total number of wins for Mai | fraction of games played that are wins",
+          "| 11 | 6 | 2 | \\(\\frac{2}{11} \\approx 0.18\\)",
+          "| 12 | 1 | 3 | \\(\\frac{3}{12} = 0.25\\)",
+          "| 13 | 6 | 3 | \\(\\frac{3}{13} \\approx 0.23\\)",
+          "| 14 | 5 | 3 | \\(\\frac{3}{14} \\approx 0.21\\)",
+          "| 15 | 1 | 4 | \\(\\frac{4}{15} \\approx 0.27\\)",
+          "| 16 | 6 | 4 | \\(\\frac{4}{16} = 0.25\\)",
+          "| 17 | 1 | 5 | \\(\\frac{5}{17} \\approx 0.29\\)",
+          "| 18 | 2 | 6 | \\(\\frac{6}{18} \\approx 0.33\\)",
+          "| 19 | 5 | 6 | \\(\\frac{6}{19} \\approx 0.32\\)",
+          "| 20 | 4 | 6 | \\(\\frac{6}{20} = 0.3\\)",
+          "[graph: the same axes with all 20 points plotted and joined. After falling to 0.11 at roll 9, the points rise and level out near 0.3: 0.2, 0.18, 0.25, 0.23, 0.21, 0.27, 0.25, 0.29, 0.33, 0.32, 0.3.]",
+          "8. Answers vary. Sample response:",
+          "a. \\(\\frac{6}{20}\\).",
+          "b. My current fraction of rolls that are wins is \\(\\frac{6}{20}\\), but I expect the probability to be \\(\\frac{2}{6}\\), so they are about 0.03 apart."
+        ],
+        "strongSentence": "In the long run, the fraction of wins gets close to the probability, 1/3. After 20 rolls we had 6 out of 20, about 0.3.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 25,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "List the sample space and count the winning outcomes: 2 out of the 6 numbers win (IM).",
+        "Compare 1/2 with 1/3: the coin gives Mai a better chance (IM).",
+        "Keep a running count of wins and divide by the rolls so far, to the hundredths.",
+        "Draw a line at the probability and compare the points with it (IM).",
+        "Combine the whole class’s rolls to get even closer to 1/3 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Not seeing a pattern in the graph: “It’s just random.” (IM)",
+          "bpq": "Look at the decimals in your table. What do you notice?"
+        },
+        {
+          "error": "Restating a partner’s idea without the key part: where the points settle.",
+          "bpq": "Is that what you meant? What did they leave out?"
+        },
+        {
+          "error": "Expecting the results to match exactly: “6 out of 20 isn’t 1/3. Our cube is broken.”",
+          "bpq": "How far is 0.3 from 0.33? What might more rolls do?"
+        },
+        {
+          "error": "Saying “It goes flat” without the fraction of wins or the probability.",
+          "bpq": "What happens to the fraction of wins? Say it with the frame."
+        },
+        {
+          "error": "Comparing 1/2 and 1/3 by the bottom numbers: “3 is bigger, so the cube is better.”",
+          "bpq": "Would you rather win half the time or a third of the time?"
+        }
+      ],
+      "reads": {
+        "r1": "Mai rolls a number cube. She wins on some numbers and not others (IM).",
+        "r2": "Rolls, wins so far, and the fraction of rolls that are wins, as a decimal to the hundredths (IM).",
+        "r3": "The outcome, total wins, the fraction and decimal, and a point for each roll (IM). What the fraction does, not an answer yet."
+      },
+      "monitor": {
+        "directionsCfs": "After each roll, record the fraction of wins and plot it. Say what the points do with: “In the long run, the fraction of ___ gets close to the probability, ___.”",
+        "grouping": "Groups of 3, one number cube each: a demonstration, 10 minutes of rolling, then the whole class (IM).",
+        "strategies": "Who keeps wins so far out of rolls so far. Who sees only random jumps. Who compares the points with 1/3."
+      },
+      "synthesis": {
+        "prompts": [
+          "What is the probability Mai will win the game? Explain your reasoning.",
+          "What appears to be happening with the points on the graph?",
+          "Tell your partner what they said, in your own words.",
+          "Based on the probability predicted in the second question, how many times do we expect the class to have simulated a win for Mai?"
+        ],
+        "stamps": [
+          "A probability tells you how likely an event is to occur (IM).",
+          "If the chance experiment is repeated many times, we expect the fraction of times that an event occurs to be fairly close to the calculated probability (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Look at the decimals in your table. What do you notice?” If they stall: “How much did the fraction change from roll 1 to 2, and from roll 9 to 10?” Let the group see the jumps shrink.",
+        "Ask the first speaker: “Is that what you meant? What did they leave out?” Let the first speaker add where the points settle.",
+        "Ask: “How far is 0.3 from 0.33? What might more rolls do?” Let the group see close is not exact.",
+        "Ask: “What happens to the fraction of wins? Say it with the frame.” If they stall: “Where is the probability Mai wins on your graph?” Let the student say the sentence.",
+        "Ask: “Would you rather win half the time or a third of the time?” Let the student compare what 1/2 and 1/3 mean."
+      ]
+    },
+    "4.3": {
+      "stamp": "Results should be close to the probability in the long run, but not exact. Each flip is still 1/2 heads, whatever came before.",
+      "exemplar": {
+        "imResponse": [
+          "1. a. It is not surprising and is possible.",
+          "b. It is a little more rare than the first one, but not very surprising. It is possible.",
+          "c. It is very surprising and we may suspect the coin is not fair. It is possible, though.",
+          "2. It should be heads up about 50 times out of the 100. Since the probability is \\(\\frac{1}{2}\\), there should be about the same number of heads and tails.",
+          "3. Answers vary. Possible answers should range from approximately 40 to 60.",
+          "4. Not necessarily. There’s still a 50% chance it will come up tails."
+        ],
+        "strongSentence": "In the long run, the fraction of heads gets close to the probability, 1/2. So about 50 out of 100 flips should be heads, and 55 would not be surprising.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 30,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Use the probability 1/2 to expect about 50 heads in 100 flips (IM).",
+        "Give a range of results that would not be surprising, about 40 to 60 (IM).",
+        "Say the next flip is still 1/2 heads, whatever came before (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Expecting heads on the next flip because it is “due.”",
+          "bpq": "Does the coin know what happened on the last three flips?"
+        },
+        {
+          "error": "Calling 100 heads in 100 flips impossible, not very unlikely (IM).",
+          "bpq": "Could it happen? Or is it just very unlikely?"
+        }
+      ],
+      "reads": {
+        "r1": "A coin is flipped. We decide if some results are surprising, and if they are possible.",
+        "r2": "The probability of heads is 1/2. Flips: once, twice, 100 times.",
+        "r3": "Say surprising or not, possible or not, and why."
+      },
+      "monitor": {
+        "directionsCfs": "For each result, say if it is surprising and if it is possible. Explain why.",
+        "grouping": "5 minutes of quiet work, then the whole class (IM).",
+        "strategies": "Who uses 1/2 to expect about 50 heads. Who calls 100 heads impossible. Who says heads is due."
+      },
+      "synthesis": {
+        "prompts": [
+          "Is each result surprising? Is it possible?",
+          "If you flip the coin 100 times, what are some other results that would not be surprising?",
+          "If you flip the coin one more time, will it land heads up to make the cumulative fraction 2/4?"
+        ],
+        "stamps": [
+          "Flipping a fair coin 100 times and getting 55 heads should not be surprising, but getting either 5 or 95 heads probably is (IM).",
+          "Each coin flip is still equally likely to land heads up as tails up, whatever came before."
+        ]
+      },
+      "responses": [
+        "Ask: “Does the coin know what happened on the last three flips?” If they stall: “What is the chance of heads on one flip of a fair coin?” Let the student say the chance doesn’t change.",
+        "Ask: “Could it happen? Or is it just very unlikely?” Let the student say very unlikely, but possible."
+      ]
+    }
+  }
+}

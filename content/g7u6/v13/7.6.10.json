@@ -1,0 +1,249 @@
+{
+  "code": "7.6.10",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Critique (orally and in writing) a given solution method for an equation of the form $p(x+q)=r$.",
+    "Evaluate (orally) the usefulness of different approaches for solving a given equation of the form $p(x+q)=r$.",
+    "Recognize that there are two common approaches for solving an equation of the form $p(x+q)=r$, i.e., expanding using the distributive property or dividing each side by p."
+  ],
+  "clo": {
+    "content": "Students will solve equations with parentheses two ways, and choose the easier way for the numbers.",
+    "language": "Students will compare two ways to solve out loud, using divide each side, distribute and whole number."
+  },
+  "frames": [
+    "Dividing first was easier because ___.",
+    "Distributing first was easier because ___."
+  ],
+  "lessonSynthesis": [
+    "Possible questions for discussion:",
+    "“What are the two main ways we can approach solving equations like the ones we saw today?” (divide first or distribute first)",
+    "“What kinds of things do we look for to decide which approach is better?” (powers of ten, operations that result in whole numbers, moves that will eliminate fractions or decimals)",
+    "“How can we check if our answer is a solution to the original equation?” (Substitute our answer for the variable and see if it makes the equation true.)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. \\(x=9\\)",
+        "2. \\(y=\\text-3\\)"
+      ],
+      "strongSentence": "For 8.88 = 4.44(x − 7), dividing first was easier because 8.88 ÷ 4.44 is 2, a whole number, so x − 7 = 2 and x = 9. For 5(y + 2/5) = −13, distributing first was easier because 5 times 2/5 is 2. Then 5y + 2 = −13, 5y = −15 and y = −3.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 58,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "10.1": {
+      "stamp": "In an equation like 100(x − 3) = 1,000, x − 3 can be seen as one chunk. 100 times the chunk is 1,000, so the chunk is 10.",
+      "exemplar": {
+        "imResponse": [
+          "13",
+          "13",
+          "13",
+          "8"
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "Dividing first was easier because ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "See x − 3 as one chunk: 100 times something is 1,000, so the something is 10 (IM).",
+        "Distribute first: 100x − 300 = 1,000, then solve.",
+        "Notice that the first three equations are each true when x − 3 is 10 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Answering 13 for 0.72(x + 2) = 7.2 by following the pattern.",
+          "bpq": "What is the chunk in this one?"
+        },
+        {
+          "error": "Getting 0.1 for 0.3 ÷ 0.03, so x is 3.1.",
+          "bpq": "0.03 times what is 0.3?"
+        }
+      ],
+      "reads": {
+        "r1": "We solve four equations, one at a time, in our heads.",
+        "r2": "Each has a number times something in parentheses. Look at what is inside the parentheses.",
+        "r3": "Signal when you have an answer and a strategy."
+      },
+      "monitor": {
+        "directionsCfs": "Solve each equation mentally, then signal when you have an answer and a strategy (IM).",
+        "grouping": "Whole class: one equation at a time, 30 seconds of quiet think time each, then share (IM).",
+        "strategies": "Who sees x − 3 as one chunk (IM). Who distributes first. Who answers 13 for the last one."
+      },
+      "synthesis": {
+        "prompts": [
+          "Who can restate this reasoning in a different way?",
+          "Did anyone solve it in a different way?",
+          "100 times something is 1,000. What is the something?",
+          "What is different about the last equation?"
+        ],
+        "stamps": [
+          "Each of the first three equations is true when x − 3 is 10 (IM).",
+          "In 0.72(x + 2) = 7.2, the chunk is x + 2. It is 10, so x is 8."
+        ]
+      },
+      "responses": [
+        "Ask: “What is the chunk in this one?” Let the student find that x + 2 is 10 and solve again.",
+        "Ask: “0.03 times what is 0.3?” Let the student test 0.1 and 10 and decide."
+      ]
+    },
+    "10.2": {
+      "stamp": "Distribute before adding or subtracting a number on each side. 2(x − 9) + 9 is not 2x, and 2x − 18 − 18 is not 2x. Check by substituting the answer.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Sample responses:",
+          "1. I disagree with Noah’s method, because \\(2(x-9)+9\\) is not \\(2x\\). Noah should distribute the 2 before adding a number to each side.",
+          "2. I disagree with Elena’s method, because \\(2x-18-18\\) is \\(2x-36\\), not \\(2x\\). Instead of subtracting 18, it would be better to add 18.",
+          "3. I agree with Andre’s method, because all of his moves are valid, and 14 makes the original equation true when substituted for \\(x\\)."
+        ],
+        "strongSentence": "I agree with Andre. Distributing first was easier because 2(x − 9) is 2x − 18, and adding 18 to each side leaves 2x = 28, so x = 14. Noah added 9 before distributing, and 19/2 doesn’t make the original equation true.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 43,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Test the answer: 19/2 doesn’t make the original equation true (IM).",
+        "Draw a tape diagram: adding 9 to each side doesn’t give a diagram for 2x = 19 (IM).",
+        "Distribute first: adding 9 to 2x − 18 doesn’t give 2x (IM).",
+        "Check each line: 2x − 18 − 18 is 2x − 36, not 2x (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Agreeing with Noah because he added 9 to each side.",
+          "bpq": "Try Noah’s answer in the first equation. Is it true?"
+        },
+        {
+          "error": "Not knowing how to begin analyzing Noah’s method (IM).",
+          "bpq": "What does it mean for a number to be a solution?"
+        },
+        {
+          "error": "Agreeing with Elena because she subtracted 18 from each side.",
+          "bpq": "What is 2x − 18 − 18? Write it out."
+        }
+      ],
+      "reads": {
+        "r1": "We check three students’ methods for solving one equation.",
+        "r2": "One equation, 2(x − 9) = 10, solved three ways with three different answers.",
+        "r3": "Decide whether you agree with each method, and say why."
+      },
+      "monitor": {
+        "directionsCfs": "Say whether you agree or disagree with each method, and why: “I agree/disagree with ___ because ___.” (IM)",
+        "grouping": "Pairs: 5–10 minutes of quiet work and partner talk, then the whole class (IM).",
+        "strategies": "Different, valid reasons to disagree with Noah: his answer doesn’t make the equation true, a tape diagram, the distributive property (IM). Who agrees with Elena."
+      },
+      "synthesis": {
+        "prompts": [
+          "Do you agree with Noah’s method? Why or why not?",
+          "Does Noah’s answer make the original equation true?",
+          "What is 2x − 18 − 18?",
+          "How do you know Andre’s answer is right?"
+        ],
+        "stamps": [
+          "Noah’s method is a common error: 2(x − 9) + 9 is not 2x. Distribute the 2 before adding a number to each side (IM).",
+          "Andre’s moves are all valid, and 14 makes the original equation true (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Try Noah’s answer in the first equation. Is it true?” If they stall: “How many groups of x − 9 are there?” Let the student find the step that went wrong.",
+        "Ask: “What does it mean for a number to be a solution?” Then let the student test each method’s answer.",
+        "Ask: “What is 2x − 18 − 18? Write it out.” If they stall: “What would you do to the left side to leave just 2x?” Let the pair decide."
+      ]
+    },
+    "10.3": {
+      "stamp": "An equation like p(x + q) = r can be solved by dividing each side by p first, or by distributing first. Look at the numbers to choose the easier way.",
+      "exemplar": {
+        "imResponse": [
+          "1. 3.03",
+          "2. 0.5",
+          "3. \\(\\frac{4}{3}\\) or equivalent",
+          "4. 2",
+          "5. 10"
+        ],
+        "strongSentence": "For 2,000(x − 0.03) = 6,000, dividing first was easier because 6,000 ÷ 2,000 is 3, a whole number, so x is 3.03. For 1/4(4 + x) = 4/3, distributing first was easier because 1/4 times 4 is 1, so x is 4/3.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 43,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Divide each side first when the right side divides evenly: 6,000 ÷ 2,000 is 3.",
+        "Distribute first when it gives whole numbers: 1/4 times 4 is 1.",
+        "Choose the moves that get rid of fractions and decimals soonest (IM).",
+        "Choose the way with the fewest computations (IM).",
+        "Check by substituting the answer into the original equation (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Losing the sign in −10(x − 1.7) = −3: writing −10x − 17 = −3.",
+          "bpq": "Put your answer back into the first equation. Does it work?"
+        },
+        {
+          "error": "Saying “it’s easier” with no reason about the numbers.",
+          "bpq": "Why easier? What happens to the numbers?"
+        },
+        {
+          "error": "Taking 1.25 off each side of 2(x + 1.25) = 3.5 first, as Noah did.",
+          "bpq": "Is the 1.25 added once, or in each of 2 groups?"
+        },
+        {
+          "error": "Dividing 1/4(4 + x) = 4/3 by 1/4 as if multiplying: 4 + x = 1/3.",
+          "bpq": "Dividing by a fourth: does the number get bigger or smaller?"
+        }
+      ],
+      "reads": {
+        "r1": "Try to solve it both ways: dividing each side first, or applying the distributive property first (IM).",
+        "r2": "Divide both sides by the number outside the parentheses, or multiply it by each term inside, as in the launch.",
+        "r3": "When one way is harder, stop doing it and write down the reason you stopped (IM)."
+      },
+      "monitor": {
+        "directionsCfs": "Start each equation both ways. When you stop the harder way, write why: “Dividing first was easier because ___.” or “Distributing first was easier because ___.”",
+        "grouping": "Same pairs: Three Reads, 5–10 minutes of quiet or partner work, 3–4 minutes of group talk, then the whole class (IM).",
+        "strategies": "Who stops because of the numbers: a whole number, a power of ten, fewer computations (IM). Who writes only “easier.” Who loses a sign in −10(x − 1.7) = −3."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which way was easier for this equation, and what did it do to the numbers?",
+          "Did anyone choose the other way? Why?",
+          "Which ways got rid of fractions or decimals soonest?",
+          "Which ways needed the fewest computations?"
+        ],
+        "stamps": [
+          "2,000(x − 0.03) = 6,000 is easier to divide first: 6,000 ÷ 2,000 is 3. 1/4(4 + x) = 4/3 is easier to distribute first: 1/4 times 4 is 1.",
+          "There is no right or wrong answer here. Some prefer moves that eliminate fractions and decimals early; some, fewer computations (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Put your answer back into the first equation. Does it work?” If they stall: “What is −10 times −1.7?” Let the student find the slipped sign.",
+        "Ask: “Why easier? What happens to the numbers?” If they stall: “What do you get when you divide 6,000 by 2,000?” Let the student say the reason.",
+        "Ask: “Is the 1.25 added once, or in each of 2 groups?” Let the student start again from the parentheses.",
+        "Ask: “Dividing by a fourth: does the number get bigger or smaller?” Let the student redo the first step."
+      ]
+    }
+  }
+}

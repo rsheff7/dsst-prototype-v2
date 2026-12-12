@@ -1,0 +1,438 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 9.2 (Old and New Ways to Solve). Students solve four equations with negative numbers, and the synthesis makes IM’s claim that doing the same thing to each side still works. The cool-down asks the same of two equations. 9.1 is the warm-up; 9.3 is the other activity, and it carries IM goal 1.",
+  "IM’s English-learner support for 9.2 is MLR7 Compare and Connect, in the synthesis. The run-routine (m3) follows IM’s support; the breakdown (m6) is answers shared one after another with nothing compared.",
+  "Testable object: each student’s four solutions, with how they found each one. IM’s synthesis tests them: how do you know your solution is correct? Then Compare and Connect sets the two ways side by side.",
+  "Goal: IM gives two learning goals. The cool-down (solve −3x − 5 = 16 and −4(y − 2) = 12, show your work or explain) tests goal 2, so the CLO is built on it. Goal 1 (generalize orally) is 9.3 and the lesson synthesis.",
+  "unit.json’s language progression lists Lesson 9 under explain: “different strategies for solving equations.” So the function is explain. Productive terms are “operation” and “solve”; “each side” is Premo’s choice from IM’s text.",
+  "IM’s own moments: x − −4 = −6 (m4, IM’s signed-number misconception), the hanger doubt (m8, IM’s synthesis), moves that don’t get closer (m10, IM’s purpose), Which One Doesn’t Belong (m2), Compare and Connect (m3) and its breakdown (m6). Premo’s: −3 · −4 = −12 taken as true (m1), x = −101 (m5), the language moment (m7), multiplying part of a side (m9) and −100 · −9 as −900 (m11).",
+  "Math checked: warm-up, 15 = −5 · −3, 2 + −5 = −3 and 4 − −2 = 6 are true; −3 · −4 is 12, so −3 · −4 = −12 is false. 9.2: x + 6 = 4 gives −2; x − −4 = −6 is x + 4 = −6, so −10; 2(x − 1) = −200 gives x − 1 = −100, so −99; 2x + −3 = −23 gives 2x = −20, so −10. Wrong answers: −2 in x − −4 gives 2, not −6; −101 in 2(x − 1) gives −204.",
+  "9.3: from x = −6, subtract 3 (x − 3 = −9), swap sides, multiply by −100 (−100 · −9 = 900), commute, distribute (−100x + 300; at −6 that is 600 + 300). m9: −5 = x, add 2 (−3 = x + 2), multiply by 2 gives −6 = 2x + 4; 2x + 2 is −8 at −5, so the slip breaks the solution. Cool-down: −3x − 5 = 16 gives −3x = 21, x = −7; −4(y − 2) = 12 gives y − 2 = −3, y = −1.",
+  "IM’s text: nothing looked wrong. The 9.2 and 9.3 anticipated misconceptions are the same sentence, about signed-number operations.",
+  "Equations are written in plain text in this file (no TeX), with “−” for negatives and subtraction, so Collab shows them as they are."
+ ],
+ "crux": "9.2",
+ "cruxWhy": "9.2 is where students solve equations with negative numbers. The class takes it as a fact that doing the same thing to each side still works. The cool-down asks the same of two equations. IM’s language support for 9.2 is Compare and Connect, in the synthesis.",
+ "object": {
+  "name": "each student’s four solutions",
+  "what": "Each student’s solution to the four equations, with how they found it: a value that makes it true, or the same move on each side. The synthesis asks how they know each one is correct."
+ },
+ "goal": "Students solve equations like 2(x − 1) = −200 by doing the same thing to each side, and explain each step. The moves work with negative numbers too.",
+ "rigorCheck": "Does every student still solve all four equations and say how they know each solution is correct?",
+ "watchFor": {
+  "9.1": "Agreeing that −3 · −4 = −12 is true.",
+  "9.2": "Reading x − −4 = −6 as x − 4 = −6, and writing −2.",
+  "9.3": "Multiplying only the x when multiplying each side."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "9.1",
+   "kind": "student-thinking",
+   "see": "A group agrees all four equations are true: “A negative times a negative is negative, so −3 · −4 is −12.”",
+   "means": "They misremember the sign rule. −3 · −4 is 12, so this is the only equation that is not true.",
+   "say": "Check each one. Are all four true?",
+   "dont": "Tell them which one is false.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the group back to check each equation",
+    "Let them find the one that isn’t true",
+    "Didn’t name the false equation for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "9.1",
+   "kind": "routine-breakdown",
+   "routine": "Which One Doesn’t Belong?",
+   "see": "Two students argue: “It’s the addition one.” “No, it’s the one that’s not true.”",
+   "means": "Which One Doesn’t Belong has no single answer. Each equation doesn’t belong for a different reason.",
+   "say": "Can you find a reason for each one?",
+   "dont": "Name the one you had in mind.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Since there is no single correct answer to the question of which one does not belong"
+  },
+  {
+   "id": "m3",
+   "activityId": "9.2",
+   "kind": "run-routine",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Quiet work is ending. Some students tried values until an equation was true. Others did the same thing to each side.",
+   "means": "Compare and Connect (MLR 7) sets the two ways side by side. IM says to ask what is the same and what is different, and connect the two.",
+   "say": "Let’s hear two ways to solve 2x + −3 = −23.",
+   "runSheet": [
+    {
+     "step": "For each equation, ask one student how they know their solution is correct (IM)."
+    },
+    {
+     "step": "Call a student who found the value that makes it true, then one who did the same to each side."
+    },
+    {
+     "step": "If no one did the same to each side, demonstrate it on that equation (IM)."
+    },
+    {
+     "step": "Ask: “What is the same and what is different?” about the two ways (IM)."
+    },
+    {
+     "step": "Point out that both ways end on the same value, the solution."
+    }
+   ],
+   "dont": "Collect four answers and move on to 9.3.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Use this routine when students explain how they solved their equations.",
+   "rehearse": true,
+   "criteria": [
+    "Chose a student for each way before the discussion",
+    "Asked students to compare the two ways",
+    "Connected the ways instead of ranking them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "9.2",
+   "kind": "im-misconception",
+   "see": "A student writes x = −2 for x − −4 = −6: “x minus 4 is −6, so x is −2.”",
+   "means": "They read subtracting −4 as subtracting 4. Subtracting −4 is the same as adding 4, so the equation is x + 4 = −6.",
+   "say": "Put −2 back in. What is −2 minus −4?",
+   "dont": "Tell them two minuses make a plus.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may need some additional support remembering and applying strategies for performing operations on signed numbers.",
+   "rehearse": true,
+   "criteria": [
+    "Asked the student to put the solution back in",
+    "Let them find that −2 doesn’t make it true",
+    "Didn’t give them a sign rule to memorize"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "9.2",
+   "kind": "student-thinking",
+   "see": "A student writes x = −101 for 2(x − 1) = −200: “Divide by 2, that’s −100. Then take away 1.”",
+   "means": "They undo the subtraction by subtracting again. To undo subtracting 1, add 1 to each side, so x is −99.",
+   "say": "Put −101 back in. Do you get −200?",
+   "dont": "Tell them to add 1 instead.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m6",
+   "activityId": "9.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "One student per equation reads out a number: “−2.” “−10.” “−99.” “−10.” Nobody says how they know.",
+   "means": "Compare and Connect (MLR 7) has slipped: answers are shared, but no two ways are compared, so nothing connects them.",
+   "say": "What is the same and what is different?",
+   "dont": "Thank each student and call the next.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "Draw students’ attention to the connection between the approaches of ‘finding the value that makes the equation true’ and ‘doing the same to each side.’",
+   "rehearse": true,
+   "criteria": [
+    "Asked students to compare two ways of solving",
+    "Pointed them to where the two ways connect",
+    "Didn’t move on after the answers alone"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "9.2",
+   "kind": "language",
+   "routine": "MLR7: Compare and Connect",
+   "see": "In the discussion, a student explains 2x + −3 = −23: “−10. I moved the 3 over, then it’s −20.”",
+   "means": "The answer is right, but “moved the 3 over” hides the operation. The class can’t see that 3 was added to each side.",
+   "byBand": {
+    "emerging": {
+     "say": "What did you do to each side? Show me.",
+     "move": "They point to each step they wrote and say it with “First I ___. Then I ___.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write the operation beside both sides of each step, in the same color."
+    },
+    "developing": {
+     "say": "What operation did you do to each side first?",
+     "move": "With the supports for their level, they say each step: the operation on each side, then the new equation. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw an arrow down each side of their work and label it with the operation."
+    },
+    "expanding": {
+     "say": "Say each step with its operation. Then say how you checked.",
+     "move": "They say each step with the operation and the new equation, then how they know −10 is correct. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write the operation beside each step, then show the check with −10 in place of x."
+    }
+   },
+   "dont": "Say “you added 3 to each side” for them and move on.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what was done to each side",
+    "Matched the way in to the student’s level",
+    "Didn’t say the step for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "9.2",
+   "kind": "student-thinking",
+   "see": "A student says: “You can’t do the same thing to each side here. You can’t hang negative weights.”",
+   "means": "They tie the method to the hanger picture. IM says to take it as a fact that the moves work with negative numbers too.",
+   "say": "Add 3 to each side anyway. Is −10 still a solution?",
+   "dont": "Wave the question away.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "even though it doesn’t make sense to represent negative numbers using the hanger metaphor"
+  },
+  {
+   "id": "m9",
+   "activityId": "9.3",
+   "kind": "student-thinking",
+   "see": "A student’s secret moves read: −5 = x, then −3 = x + 2, then 2 · −3 = 2x + 2. The partner can’t find the steps.",
+   "means": "They multiplied only the x by 2, not the whole side. Then −5 no longer makes it true: 2x + 2 is −8, not −6.",
+   "say": "Put −5 in for x. Are both sides still equal?",
+   "dont": "Fix the 2 to a 4 for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked the student to test −5 in the new equation",
+    "Let them find the part of the side they didn’t multiply",
+    "Didn’t correct the equation for them"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "9.3",
+   "kind": "student-thinking",
+   "see": "A student says: “Multiplying by −100 is wrong. It doesn’t get you any closer to x.”",
+   "means": "They think every move must help solve. A move done to each side keeps the solution, even when it doesn’t get closer.",
+   "say": "Is −6 still a solution of the new equation?",
+   "dont": "Agree that only helpful moves count.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "doing the same thing to each side of an equation keeps it in balance, even if those moves don’t get us closer to solving the equation."
+  },
+  {
+   "id": "m11",
+   "activityId": "9.3",
+   "kind": "student-thinking",
+   "see": "A student writes beside 900 = −100(x − 3): “Wrong. −100 times −9 is −900.”",
+   "means": "A sign slip: a negative times a negative is positive. −100 · −9 is 900, so the equation keeps the solution.",
+   "say": "What is a negative times a negative?",
+   "dont": "Correct the sign for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "9.1",
+   "type": "error",
+   "says": "“They’re all true. A negative times a negative is negative.”",
+   "why": "They misremember the sign rule for multiplying.",
+   "shows": "They check whether each equation is true. The sign rule is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.1",
+   "type": "build",
+   "says": "“−3 · −4 = −12 is the only one that isn’t true.”",
+   "why": "They work out each side of every equation.",
+   "shows": "They can multiply two negative numbers.",
+   "from": "im",
+   "evidence": "doesn’t belong because it’s the only one that is not true."
+  },
+  {
+   "activityId": "9.1",
+   "type": "error",
+   "says": "“4 − −2 is 2, so 4 − −2 = 6 is false.”",
+   "why": "They read subtracting −2 as subtracting 2.",
+   "shows": "They test each equation. Subtracting a negative is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.2",
+   "type": "build",
+   "says": "“What plus 6 is 4? It has to be −2.”",
+   "why": "They think what value makes the equation true.",
+   "shows": "They know what a solution is.",
+   "from": "im",
+   "evidence": "Monitor for students who reason about what value would make the equation true"
+  },
+  {
+   "activityId": "9.2",
+   "type": "build",
+   "says": "“I subtracted 6 from each side, so x = −2.”",
+   "why": "They do the same thing to each side, as with hangers.",
+   "shows": "They carry the hanger moves over to negative numbers.",
+   "from": "im",
+   "evidence": "those who reason by doing the same thing to each side."
+  },
+  {
+   "activityId": "9.2",
+   "type": "error",
+   "says": "x − −4 = −6, so x − 4 = −6, so x = −2.",
+   "why": "They read subtracting −4 as subtracting 4.",
+   "shows": "They solve one-step equations. Subtracting a negative is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.2",
+   "type": "error",
+   "says": "2(x − 1) = −200, so x − 1 = −100, so x = −101.",
+   "why": "They undo subtracting 1 by subtracting 1 again.",
+   "shows": "They divide each side first. Which operation undoes which is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.2",
+   "type": "almost",
+   "says": "“You can’t do the same thing to each side. Negatives don’t go on a hanger.”",
+   "why": "They tie the moves to the hanger picture.",
+   "shows": "They know why the moves worked on hangers. That they work for any number is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.2",
+   "type": "language",
+   "says": "“−10. I moved the 3 over, then it’s −20.”",
+   "why": "The solving is ahead of the words for each step.",
+   "shows": "They solved it. Naming the operation on each side is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.2",
+   "type": "build",
+   "says": "“I checked: 2 times −10 is −20, and −20 + −3 is −23.”",
+   "why": "They put the solution back in the equation.",
+   "shows": "They know how to show a solution is correct.",
+   "from": "im",
+   "evidence": "ask one student to explain how they know their solution is correct."
+  },
+  {
+   "activityId": "9.3",
+   "type": "build",
+   "says": "“Subtract 3 from each side. Then swap the two sides.”",
+   "why": "They name the move between each pair of equations.",
+   "shows": "They see each equation come from the one before.",
+   "from": "im",
+   "evidence": "subtract 3 from each side"
+  },
+  {
+   "activityId": "9.3",
+   "type": "stretch",
+   "says": "“Swap the factors, then use the distributive property.”",
+   "why": "They name properties, not only operations.",
+   "shows": "They see that rewriting a side also keeps the solution.",
+   "from": "im",
+   "evidence": "apply the distributive property"
+  },
+  {
+   "activityId": "9.3",
+   "type": "error",
+   "says": "−5 = x, then −3 = x + 2, then 2 · −3 = 2x + 2.",
+   "why": "They multiply only the x, not the whole side.",
+   "shows": "They do the same move on each side. The whole side is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.3",
+   "type": "error",
+   "says": "“−100 times −9 is −900, so that one is wrong.”",
+   "why": "A sign slip when multiplying two negatives.",
+   "shows": "They check each equation against the one before.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Students solve four equations with negative numbers on their own, like x − −4 = −6 and 2(x − 1) = −200. Then the class discusses how each student knows a solution is correct.",
+  "question": "What will students write for x − −4 = −6 and 2(x − 1) = −200?",
+  "countQuestion": "How many students will solve all four equations correctly?",
+  "countUnit": "students will solve all four equations correctly.",
+  "tell": "If few do, the slips are likely signs, like reading x − −4 as x − 4. Ask them to put the solution back in: the third moment you’ll rehearse.",
+  "activityIds": [
+   "9.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR7: Compare and Connect",
+  "phase": "synthesis",
+  "produceToday": [
+   "solve",
+   "each side",
+   "operation",
+   "first",
+   "then",
+   "so",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In the discussion, they point to the step on the board that matches theirs and say what they did to each side. They can work it out first in any language they share with a partner.",
+    "frame": "First I ___. Then I ___. The solution is ___.",
+    "does": "They can find a solution and point to the steps they wrote.",
+    "reaching": "Saying the operation they did to each side, one step at a time.",
+    "stretch": "I did the same thing to each side: first ___, then ___. The solution is ___."
+   },
+   "developing": {
+    "entry": "In the discussion, they say each step with their supports, then how they know the solution is correct. They can work it out first in any language they share with a partner.",
+    "frame": "I did the same thing to each side: first ___, then ___. So the solution is ___.",
+    "does": "They can say a solution and one step they took.",
+    "reaching": "Saying every step in order, and how they checked the solution.",
+    "stretch": "After I ___, the equation is ___. After I ___, it is ___. I checked by ___."
+   },
+   "expanding": {
+    "entry": "In the discussion, they explain their method and compare it with a classmate’s way. They can work it out first in any language they share with a partner.",
+    "frame": "To solve ___, I did the same operation to each side: first ___, then ___. I know ___ is correct because ___.",
+    "does": "They can explain how they solved an equation.",
+    "reaching": "Comparing finding the value that makes it true with doing the same to each side.",
+    "stretch": "Doing the same thing to each side keeps the equation true, even with negative numbers, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "9.1",
+   "note": "If short, share one reason for each equation, starting with the one that isn’t true. Keep the sign check."
+  },
+  {
+   "activityId": "9.3",
+   "note": "If short, discuss the first question, then play one round of secret moves."
+  },
+  {
+   "activityId": "9.2",
+   "note": "Three Reads is tight in 15 minutes: one question per read. If short, keep 5 minutes of quiet work. Never cut how students know a solution is correct."
+  }
+ ],
+ "neverCut": [
+  "Saying how you know each solution is correct",
+  "Comparing the two ways of solving",
+  "Checking whether −3 · −4 = −12 is true",
+  "Testing a new equation with its solution"
+ ],
+ "inClass": {
+  "launch": "Solve all four, then put each solution back in its equation. Be ready to say how you know.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m4",
+   "m7",
+   "m6"
+  ],
+  "sequence": [
+   "A student who found the value that makes the equation true",
+   "A student who did the same thing to each side",
+   "A student who checked a solution by putting it back in"
+  ]
+ },
+ "beforeClass": [
+  "For the warm-up: the four equations, for all to see (IM).",
+  "For 9.2: any anchor charts or notes on signed-number operations from the previous unit, where students can see them (IM).",
+  "For 9.2: space on the board beside each equation to write students’ words.",
+  "For 9.3: slips of paper for the secret equations (IM).",
+  "For 9.3: space on the board to list the kinds of moves students suggest for x = −6 (IM)."
+ ]
+}

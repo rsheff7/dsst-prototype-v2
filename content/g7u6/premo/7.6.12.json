@@ -1,0 +1,501 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 12.3 (A Sale on Shoes). Problem 1 takes a $3 coupon off first, then 20% off the reduced price: 0.8(x − 3) = 18.40. The cool-down has the same shape: a 2.1-minute cut first, then a tenth off what is left, 0.9(x − 2.1) = 3.96. IM’s English-learner support for 12.3 is MLR6 Three Reads, at the launch, on problem 1.",
+  "12.2 (Walking More Each Day) was the other choice, with IM’s MLR8 support. It recalls tape diagrams for a percent increase, and IM lets question 4 be skipped. 12.3 is where students write and solve these equations with little scaffolding, which the cool-down tests.",
+  "Testable object: the problem 1 equation. Each student writes one equation for Diego’s shoes and finds the original price; putting $26 back into the story tests the order.",
+  "Goal: IM gives one learning goal (solve word problems leading to px + q = r or p(x + q) = r). The cool-down tests it.",
+  "unit.json’s language progression lists Lesson 12 under explain: “reasoning about situations, tape diagrams, and equations.” So the function is explain. unit.json has no terminology for Lesson 12; “parentheses”, “original” and “percent” are Premo’s choices from IM’s text.",
+  "IM’s own moments: 20/100 x chosen (m1, IM’s misconception), each part called 20% of 42 (m3, IM’s misconception), Three Reads (m6, IM’s support) and its breakdown (m7, the routine catalog). Premo’s: (100 − 20)x (m2), 20% taken off 42 (m4), 2(t + 15) = 9 (m5), the sale before the coupon (m8), the language moment (m9), 65 as the number sold (m10) and 64% for what is left (m11). IM lists no misconceptions for 12.3.",
+  "Math checked: 12.1, x − 20/100 x, (1 − 0.20)x, (100 − 20)/100 x and 0.80x are all 0.8x. 12.2, 42 ÷ 6 = 7, 7 × 5 = 35, 35 − 5 = 30; 1.2 × 35 = 42. Taking 20% off 42 gives 33.6, and 1.2 × 33.6 = 40.32, not 42. Question 4: 2t + 15 = 9 gives t = −3; 2(t + 15) = 9 gives t = −10.5. 12.3: 0.8(26 − 3) = 18.40; 0.8x − 3 = 18.40 gives 26.75, and 0.8(26.75 − 3) = 19. 18.40 × 1.2 = 22.08, + 3 = 25.08; 0.8 × 22.08 = 17.664. Problem 2: 39 ÷ 3/5 = 65 left, 35 sold. Problem 3: 7/9 x = 140, x = 180; with 2/9, x = 630. Problem 4: 288 ÷ 0.36 = 800, x = 850; with 0.64, x = 500. 0.8(x − 3) = 0.8x − 2.4. 20% of 18.40 is 3.68. Cool-down: 0.9(6.5 − 2.1) = 0.9 × 4.4 = 3.96.",
+  "IM’s text: 12.2’s image description says the first five parts of day 3 “are the length of the Day 3 diagram above”; the print shows they match day 2. In question 4 a temperature of −3 that “doubled” becomes −6, which is colder; the equation is right, but the word reads oddly. Premo keeps IM’s wording and says neither.",
+  "The 12.2 and 12.3 questions are not numbered in IM’s web text. Premo’s cards say what each asks (problem 1 is Diego’s shoes, problem 2 the flip flops, problem 3 the boots, problem 4 the donation).",
+  "Timing: 12.3 is 15 minutes, with 5–6 minutes of quiet work and partner talk. Three Reads at the launch takes about 3 of them; the cut note keeps problem 1 for everyone."
+ ],
+ "crux": "12.3",
+ "cruxWhy": "12.3 is where students write and solve equations from percent stories with little help. The order of the steps decides the parentheses. The cool-down asks the same of a relay time. IM’s language support for 12.3 is Three Reads, at the launch.",
+ "object": {
+  "name": "the problem 1 equation",
+  "what": "Each student’s equation for Diego’s shoes, with the steps in the store’s order, and the original price. Putting $26 back into the story tests it."
+ },
+ "goal": "Students solve percent increase and decrease problems with tape diagrams and equations. They explain which step comes first, and so where the parentheses go.",
+ "rigorCheck": "Does every student still write problem 1’s equation themselves, and check their price in the story?",
+ "watchFor": {
+  "12.1": "Choosing 20/100 x: “It’s 20% off.”",
+  "12.2": "Calling each part of day 3 “20% of 42.”",
+  "12.3": "Writing 0.8x − 3 = 18.40: the sale before the coupon."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "12.1",
+   "kind": "im-misconception",
+   "see": "A student selects 20/100 x: “It’s 20% off, so it’s 20 over 100 times x.”",
+   "means": "20/100 x is the discount itself, not the price after the discount.",
+   "say": "Which part of the story does that expression find?",
+   "dont": "Tell them to subtract it from x.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask those students to refer back to the situation to identify which piece of the problem the expression they chose finds.",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the situation",
+    "Let them say the expression finds the discount",
+    "Didn’t write x minus the discount for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "12.1",
+   "kind": "student-thinking",
+   "see": "A student selects (100 − 20)x: “100 minus 20 is 80, so it’s 80x.”",
+   "means": "They know 80% is left, but dropped the hundredths. 80x is 80 times the price.",
+   "say": "If x is 10, what is 80x? Is that a sale price?",
+   "dont": "Write the over 100 in for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m3",
+   "activityId": "12.2",
+   "kind": "im-misconception",
+   "see": "A student labels each part of day 3 “20%” and says: “So each part is 20% of 42.”",
+   "means": "The 20% is of day 2, d + 5, not of 42. Each part is a fifth of day 2, and day 3 is six of them.",
+   "say": "Twenty percent of what? Which day is the whole?",
+   "dont": "Tell them the whole is d + 5.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "ask what whole the fraction or percent refers to.",
+   "rehearse": true,
+   "criteria": [
+    "Asked what whole the 20% is of",
+    "Let the student find day 2 in the diagram",
+    "Didn’t name the whole for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "12.2",
+   "kind": "student-thinking",
+   "see": "For question 3, a student writes: “42 take away 20% is 33.6. Minus 5 is 28.6.”",
+   "means": "Taking 20% off 42 doesn’t undo adding 20%. The 20% was of day 2, which is smaller than 42.",
+   "say": "Check it: add 20% to 33.6. Do you get 42?",
+   "dont": "Tell them to divide by 1.2.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m5",
+   "activityId": "12.2",
+   "kind": "student-thinking",
+   "see": "For question 4, a student says: “It’s 2(t + 15) = 9. It doubled and it rose 15.”",
+   "means": "The temperature doubled first, then rose 15 once. So the 15 is added after doubling: 9 = 15 + 2t.",
+   "say": "What happened first to the midnight temperature?",
+   "dont": "Tell them to take the 15 out of the parentheses.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m6",
+   "activityId": "12.3",
+   "kind": "run-routine",
+   "routine": "MLR6: Three Reads",
+   "see": "Problem 1 is up, with its question covered. Problems 2 to 4 are covered too. Students sit in the same groups.",
+   "means": "Three Reads (MLR 6) makes sure students know what the store does, and in which order, before anyone calculates. IM ends with strategies.",
+   "say": "What is this question about? No numbers yet.",
+   "runSheet": [
+    {
+     "step": "Read 1: read problem 1 aloud without the question. Ask what it is about: a store sale, and Diego’s coupon."
+    },
+    {
+     "step": "Read 2: read it again. Ask for the important quantities, then for a diagram of how they are related."
+    },
+    {
+     "step": "Read 3: show the question. Ask for possible strategies to find the original price."
+    },
+    {
+     "step": "Show problems 2 to 4. Start 5 minutes of quiet work.",
+     "minutes": 5
+    }
+   ],
+   "dont": "Reveal the question on the first read.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "For the first read, read the situation to students, without revealing the final question.",
+   "rehearse": true,
+   "criteria": [
+    "Kept the question hidden until the third read",
+    "Asked for the quantities and a diagram after the second read",
+    "Asked for strategies before work time"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "12.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR6: Three Reads",
+   "see": "On the first read, a student calls out: “20% of 18.40 is 3.68!”",
+   "means": "They calculate before they know the order. The 20% comes off the price after the coupon, not off the $18.40 Diego pays.",
+   "say": "Hold the numbers. What does the store do first?",
+   "dont": "Tell them 3.68 is wrong and keep reading.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "To ensure that students know what they are being asked to do",
+   "rehearse": true,
+   "criteria": [
+    "Paused the calculating without judging it",
+    "Brought the class back to the store’s order",
+    "Didn’t say whether 3.68 was useful"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "12.3",
+   "kind": "student-thinking",
+   "see": "A student writes 0.8x − 3 = 18.40 and gets $26.75: “20% off is 0.8x. Then take off the $3 coupon.”",
+   "means": "They did the steps in the other order. The store takes the coupon off first, so the 20% is off x − 3.",
+   "say": "Try $26.75 in the story, in the store’s order. What does Diego pay?",
+   "dont": "Tell them to put x − 3 in parentheses.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked the student to test their price in the story",
+    "Let them find the store’s order in the words",
+    "Didn’t write the parentheses for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "12.3",
+   "kind": "language",
+   "see": "In partner talk, a student points to 18.40 ÷ 0.8 = 23 and 23 + 3 = 26 and says: “I just went backwards.”",
+   "means": "The answer is right, but nobody can check the reasoning. They need to say which step came first, and what each step undoes.",
+   "byBand": {
+    "emerging": {
+     "say": "What came off first? Point to it.",
+     "move": "They point to the coupon, then the 20%, and say “first ___, then ___.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "They number the two steps in the story and the matching steps in their work."
+    },
+    "developing": {
+     "say": "What came first? Say it with the frame.",
+     "move": "With the supports for their level, they tell a partner which step came first and where it goes in the equation. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw an arrow from each step of their work to the step in the story it undoes."
+    },
+    "expanding": {
+     "say": "Why divide by 0.8 before adding 3? Explain the order.",
+     "move": "They explain each step and its order, then write the equation that matches the story. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw a tape diagram and label the coupon and the 20%."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level which step came first",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "12.3",
+   "kind": "student-thinking",
+   "see": "For the flip flops, a student writes: “3/5 of what’s left is 39, so 65. They sold 65.”",
+   "means": "65 is the flip flops left, not the ones sold. The question asks how many were sold.",
+   "say": "Is 65 the flip flops left, or the ones they sold?",
+   "dont": "Tell them to subtract from 100.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m11",
+   "activityId": "12.3",
+   "kind": "student-thinking",
+   "see": "For the donation problem, a student writes 0.64(x − 50) = 288 and gets 500.",
+   "means": "They used the percent sold. The 288 pairs are what is left, which is 36% of the pairs after the donation.",
+   "say": "Is 288 the pairs they sold, or the pairs left?",
+   "dont": "Tell them to use 0.36.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "12.1",
+   "type": "error",
+   "says": "“20/100 x. It’s 20% off.”",
+   "why": "They write the discount, not the price after it.",
+   "shows": "They can find 20% of x. Taking it away from x is next.",
+   "from": "im",
+   "evidence": "Some students may choose expressions that represent the discount itself instead of the price of the item after the discount."
+  },
+  {
+   "activityId": "12.1",
+   "type": "error",
+   "says": "“(100 − 20)x. 100 minus 20 is 80.”",
+   "why": "They know 80% is left, but drop the hundredths.",
+   "shows": "They see what is left. Writing 80% as 0.80 is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.1",
+   "type": "build",
+   "says": "“x − 20/100 x is the same as 0.80x. You keep 80 of every 100.”",
+   "why": "They connect two expressions for the same price.",
+   "shows": "They see why the four expressions are equivalent.",
+   "from": "im",
+   "evidence": "Ask students to discuss any connections they see between the expressions to show they are equivalent."
+  },
+  {
+   "activityId": "12.1",
+   "type": "build",
+   "says": "“If it costs $10, the discount is $2, and the new price is $8.”",
+   "why": "They test a price for x.",
+   "shows": "They can tell the discount from the new price.",
+   "from": "im",
+   "evidence": "and ask students if 20% of $10 makes sense as the new price of the item after the discount"
+  },
+  {
+   "activityId": "12.2",
+   "type": "error",
+   "says": "“Each part is 20%, so each part is 20% of 42.”",
+   "why": "They take the whole to be day 3.",
+   "shows": "They see equal parts. Which day is the whole is next.",
+   "from": "im",
+   "evidence": "or if they refer to each equal part as 20% or"
+  },
+  {
+   "activityId": "12.2",
+   "type": "build",
+   "says": "“Day 3 is day 2 plus a fifth of day 2. Day 2 is 5 more than day 1.”",
+   "why": "They read each tape in the diagram.",
+   "shows": "They connect the diagram to the story.",
+   "from": "im",
+   "evidence": "The last day is day 2 plus"
+  },
+  {
+   "activityId": "12.2",
+   "type": "build",
+   "says": "“42 ÷ 6 is 7. Five parts is 35, so day 1 is 30.”",
+   "why": "They use the equal parts of the diagram.",
+   "shows": "They reason from the diagram to a solution.",
+   "from": "im",
+   "evidence": "From the diagram,"
+  },
+  {
+   "activityId": "12.2",
+   "type": "build",
+   "says": "“1.2(d + 5) = 42, so d + 5 is 42 ÷ 1.2. That’s 35.”",
+   "why": "They solve Noah’s equation.",
+   "shows": "They undo the 20% increase by dividing.",
+   "from": "im",
+   "evidence": "From the equation,"
+  },
+  {
+   "activityId": "12.2",
+   "type": "stretch",
+   "says": "“Noah is right, and 6/5(d + 5) = 42 works too. 42 is a fifth more than d + 5.”",
+   "why": "They write the 20% increase as a fraction.",
+   "shows": "They see 1.20 and 6/5 as the same multiplier.",
+   "from": "im",
+   "evidence": "because the diagram shows that 42 is"
+  },
+  {
+   "activityId": "12.2",
+   "type": "error",
+   "says": "“42 take away 20% is 33.6. Minus 5 is 28.6.”",
+   "why": "They undo a 20% increase with a 20% decrease.",
+   "shows": "They know to undo the steps. What the 20% is of is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.2",
+   "type": "error",
+   "says": "“2(t + 15) = 9. It doubled and it rose 15.”",
+   "why": "They add the 15 before doubling.",
+   "shows": "They see both steps. Their order is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.2",
+   "type": "stretch",
+   "says": "“Two equal parts and a 15, with a total of 9. So t is −3.”",
+   "why": "They draw the story and work with a negative.",
+   "shows": "They use a diagram when the answer is negative.",
+   "from": "im",
+   "evidence": "the diagram would show two equal parts and another part of 15, all with a total of 9."
+  },
+  {
+   "activityId": "12.3",
+   "type": "error",
+   "says": "“0.8x − 3 = 18.40, so the shoes were $26.75.”",
+   "why": "They take 20% off before the coupon.",
+   "shows": "They can write px + q = r. The store’s order is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.3",
+   "type": "error",
+   "says": "“18.40 plus 20% is 22.08. Plus 3 is 25.08.”",
+   "why": "They add 20% back to undo 20% off.",
+   "shows": "They undo the steps in reverse. What the 20% is of is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.3",
+   "type": "almost",
+   "says": "Flip flops: “65 pairs.”",
+   "why": "They find the flip flops left and stop.",
+   "shows": "They solved the equation. Reading what the question asks is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.3",
+   "type": "error",
+   "says": "Donation: “0.64(x − 50) = 288, so 500.”",
+   "why": "They use the percent sold, but 288 is what is left.",
+   "shows": "They put the donation first. What 288 stands for is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.3",
+   "type": "error",
+   "says": "Boots: “2/9 x + 34 = 174, so 630.”",
+   "why": "They use the fraction sold, not the fraction left.",
+   "shows": "They add the 34 after. The 7/9 left is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.3",
+   "type": "language",
+   "says": "“I just went backwards.”",
+   "why": "The steps are ahead of the words for them.",
+   "shows": "They undid the steps in the right order. Saying which came first is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.3",
+   "type": "build",
+   "says": "“0.8(x − 3) = 18.40. Diego pays 80% of the price less the coupon.”",
+   "why": "They write the steps in the store’s order.",
+   "shows": "They see the coupon inside the parentheses.",
+   "from": "im",
+   "evidence": "which came to a discounted price of $18.40."
+  },
+  {
+   "activityId": "12.3",
+   "type": "build",
+   "says": "“A tape for x with 3 cut off. The rest is 5 equal parts, and 4 of them are 18.40.”",
+   "why": "They draw the relationships among the quantities.",
+   "shows": "They reason with a diagram before an equation.",
+   "from": "im",
+   "evidence": "and then create a diagram to represent the relationships among these quantities."
+  },
+  {
+   "activityId": "12.3",
+   "type": "stretch",
+   "says": "“They sold 64%, so 36% is left: 0.36(x − 50) = 288.”",
+   "why": "They read the percent left from the percent sold.",
+   "shows": "They can solve the hardest of the four problems.",
+   "from": "im",
+   "evidence": "850 pairs of shoes."
+  },
+  {
+   "activityId": "12.3",
+   "type": "stretch",
+   "says": "“0.8(x − 3) is the same as 0.8x − 2.4.”",
+   "why": "They write an equivalent expression for the same price.",
+   "shows": "They see that equivalent equations give the same answer.",
+   "from": "im",
+   "evidence": "Highlight equivalent expressions that represent the same quantity"
+  }
+ ],
+ "predict": {
+  "context": "Groups read problem 1 three times, then solve four store problems. In problem 1, the $3 coupon comes off before the 20% sale.",
+  "question": "What equation will students write for Diego’s shoes?",
+  "countQuestion": "How many students will write the steps in the store’s order?",
+  "countUnit": "students will write the steps in the store’s order.",
+  "tell": "If few do, students will write 0.8x − 3 = 18.40. Ask them to try their price in the story: the fifth moment you’ll rehearse.",
+  "activityIds": [
+   "12.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR6: Three Reads",
+  "phase": "launch",
+  "produceToday": [
+   "parentheses",
+   "original",
+   "percent",
+   "first",
+   "then",
+   "so"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "After the second read, they point to the coupon and the 20% in the story. In partner talk, they say what came first. They can work it out first in any language they share with a partner.",
+    "frame": "First ___, then ___, so I use parentheses.",
+    "does": "They can find the steps in the story.",
+    "reaching": "Saying which step came first, and so whether it needs parentheses.",
+    "stretch": "First ___, then ___, so the equation is ___."
+   },
+   "developing": {
+    "entry": "After the third read, they tell a partner a strategy. In partner talk, they explain each equation with their supports. They can work it out first in any language they share with a partner.",
+    "frame": "First ___, so ___ goes inside the parentheses: ___.",
+    "does": "They can solve the problem by undoing the steps.",
+    "reaching": "Explaining which step comes first, where it goes in the equation, and what the percent is of.",
+    "stretch": "If the steps were the other way round, the equation would be ___."
+   },
+   "expanding": {
+    "entry": "In partner talk, they explain each equation from its story, say what the percent is of, and check each answer in the story. They can work it out first in any language they share with a partner.",
+    "frame": "The equation is ___, because in the story first ___ and then ___. The original ___ was ___.",
+    "does": "They can write and solve an equation for each story.",
+    "reaching": "Explaining the order of the steps, and why the percent is not of the original.",
+    "stretch": "Adding the percent back doesn’t work, because the percent is of ___, not of ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "12.1",
+   "note": "If short, discuss only 20/100 x and 0.80x. Keep the connections between the four expressions."
+  },
+  {
+   "activityId": "12.2",
+   "note": "If short, skip question 4, as IM allows. Keep Noah’s equation."
+  },
+  {
+   "activityId": "12.3",
+   "note": "Three Reads makes 15 minutes tight. If short, everyone does problem 1, then one other problem per group, in workbooks instead of a gallery walk (IM)."
+  }
+ ],
+ "neverCut": [
+  "Three Reads before anyone calculates",
+  "Problem 1’s equation in the store’s order",
+  "Checking each answer in its story",
+  "Saying which step comes first, not just the answer"
+ ],
+ "inClass": {
+  "launch": "The store takes the coupon off first. Write each equation in the order the story gives the steps.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m7",
+   "m8",
+   "m9"
+  ],
+  "sequence": [
+   "A student who drew a diagram for problem 1",
+   "A student who wrote 0.8(x − 3) = 18.40",
+   "A student who wrote 0.8x − 2.4 = 18.40, an equivalent equation"
+  ]
+ },
+ "beforeClass": [
+  "For the warm-up: the six expressions for all to see.",
+  "For 12.2: Mai’s three tape diagrams for all to see.",
+  "For 12.3: decide on group presentations, a gallery walk or neither. If so, tools for a visual display and about 3 sticky notes per student (IM).",
+  "For 12.3: problem 1 for all to see, with its question covered until the third read."
+ ]
+}

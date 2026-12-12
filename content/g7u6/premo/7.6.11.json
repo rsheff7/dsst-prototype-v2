@@ -1,0 +1,448 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 11.2 (At the Fair), not 11.3 (Running Around). 11.3’s first question is closest to the cool-down (a “times as far” comparison and a p(x + q) = r story), but IM gives 11.3 no English-learner support and lists only Group Presentations, which is not an MLR. The crux-language rule therefore rules 11.3 out. 11.2’s last question (the family of 6 and the coupon) is a p(x + q) = r story with no scaffolding, and its synthesis compares solution methods, which is what the cool-down asks students to show.",
+  "IM’s English-learner support for 11.2 is MLR7 Compare and Connect, in the synthesis. The run-routine (m7) follows it; the breakdown (m9) is the catalog’s “students present one after another and nothing is compared.”",
+  "Testable object: the ticket solution, each student’s written solution to 11.2’s last question, with what each number means. IM’s synthesis tests it: the ways go side by side and students explain the meaning of the numbers they find.",
+  "Goal: IM gives three learning goals. The cool-down (Diego scored 9 points less than Andre; Noah scored twice as many as Diego, 10 points; how many did Andre score?) tests goal 2: solve an equation of the form px + q = r or p(x + q) = r for an unknown in a situation, and present the method. Goal 1 (coordinate diagrams, equations and words) is the warm-up and 11.2’s first two questions; goal 3 (write an equation for signed numbers) is 11.3.",
+  "unit.json has no language-progression entry and no terminology for Lesson 11, so languageUses is [] and there are no productive terms. The function, explain, comes from IM’s goal 2 (“present the solution method”). “Represents”, “equation” and “tape diagram” are Premo’s choices from IM’s text (IM’s support asks how the family of 6 is “represented in your equation” and “in your diagram”).",
+  "IM’s own moments: share each type of equation (m2, IM’s warm-up synthesis), Compare and Connect (m7) and its breakdown (m9), and “9 times as far” (m10, IM’s misconception). Premo’s: 3a + 2 = 24 (m1), 122 ÷ 8 for Tyler (m3), 19 stickers (m4), the coupon taken off once (m5), stopping at $7.75 (m6), the language moment (m8), the canyon sign error (m11) and the fundraiser sign error (m12).",
+  "Math checked: warm-up, 3(a + 2) = 24 gives a + 2 = 8, a = 6; 3a + 6 = 24 gives 3a = 18, a = 6; 3a + 2 = 24 gives a = 22/3, so it does not match. Tyler: 7x + 66 = 122, 7x = 56, x = 8; 122 ÷ 8 = 15.25. Noah: 3(x + 7) = 57, x + 7 = 19, x = 12. Tickets: 6(t − 1.50) = 46.50, t − 1.50 = 7.75, t = 9.25; or 6t − 9 = 46.50, 6t = 55.50, t = 9.25; check 6 × 7.75 = 46.50. 6t − 1.50 = 46.50 gives 6t = 48, t = 8; 7.75 − 1.50 = 6.25.",
+  "Math checked, 11.3: (1/9)(x − 7) = 4 gives x − 7 = 36, x = 43; 9(x − 7) = 4 gives x = 7 4/9. (5/7)x + 6 = 31 gives (5/7)x = 25, x = 35; 25 × 5/7 is about 17.9. −80 + 9x = −44 gives 9x = 36, x = 4; −80 + (−44) = −124. 128 − 50x = −472 gives 50x = 600, x = 12; 472 − 128 = 344 and 344 ÷ 50 = 6.88. Extension: 2 × 29 − 30 = 28, 3 × 28 − 54 = 30, 4 × 30 − 72 = 48. Cool-down: 2(x − 9) = 10, x − 9 = 5, x = 14.",
+  "IM’s text: 11.3’s third question says “equal donations from 9 family members” and then asks “How much did each parent give?” Premo says “each family member”. The extension’s algebraic solution says “Let m represent original amount of money” and then writes every expression in x. 11.2’s second tape diagram has only one image line in the IM layer (the web page repeats the first diagram’s line but not the second’s).",
+  "Mode: IM’s goal 2 says “orally, in writing, and through other representations.” The checker reads it as “in writing”, so the plan’s mode is “in writing”; the crux’s talk is in partner sharing and the synthesis.",
+  "Three Reads at the crux reads only the ticket question, the one with no scaffolding. In 15 minutes it is tight; the 11.2 cut says to keep one question per read.",
+  "Equations are written in plain text in this file (no TeX), so Collab shows them as they are."
+ ],
+ "crux": "11.2",
+ "cruxWhy": "11.2’s last question is the first story with no diagram and no equation given: a family of 6, $1.50 off each ticket. Students choose a way, and the synthesis compares the ways. The cool-down asks the same: solve a story and show how. IM’s language support for 11.2 is Compare and Connect, in the synthesis.",
+ "object": {
+  "name": "the ticket solution",
+  "what": "Each student’s written solution to the ticket question: a family of 6, $1.50 off each ticket, $46.50 in all. The synthesis puts the ways side by side and asks what each number means."
+ },
+ "goal": "Students solve story problems with equations like 6(t − 1.50) = 46.50 and 7x + 66 = 122. They explain what each number in their solution represents.",
+ "rigorCheck": "Does every student still solve the ticket question on their own, and say what each number in it represents?",
+ "watchFor": {
+  "11.1": "Writing 3a + 2 = 24: the 2 counted once, not in each group.",
+  "11.2": "On the ticket question, taking $1.50 off only once, or stopping at $7.75.",
+  "11.3": "Writing 9(x − 7) = 4 for Priya and Elena: the 9 times on the wrong runner."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "11.1",
+   "kind": "student-thinking",
+   "see": "A student writes 3a + 2 = 24 and says: “Three a’s, and the 2.”",
+   "means": "They count the a’s and see one 2. The diagram has a 2 in each of the 3 groups, so it is 3(a + 2) or 3a + 6.",
+   "say": "How many 2’s are in the diagram?",
+   "dont": "Write 3(a + 2) = 24 for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to count the 2’s",
+    "Let them fix the equation themselves",
+    "Didn’t write the parentheses for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "11.1",
+   "kind": "which-work-first",
+   "see": "Partners are done. One student wrote 24 = 3(a + 2), another wrote 24 = 3a + 6. Several hands are up with stories.",
+   "means": "IM wants one student to share each type of equation and explain its structure. Both are right; the ticket question later needs the first kind.",
+   "say": "You wrote it two ways. Where does each part come from?",
+   "dont": "Share only the equation you prefer.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Then, select one student to share each type of equation and explain its structure"
+  },
+  {
+   "id": "m3",
+   "activityId": "11.2",
+   "kind": "student-thinking",
+   "see": "A student writes 122 ÷ 8 = 15.25 for Tyler: “There are 8 boxes, so 8 days.”",
+   "means": "They count every part of the tape as a day. The 66 is the invitations already made, so only the 7 parts labeled x are days.",
+   "say": "Which part of the diagram is the 66?",
+   "dont": "Cover the 66 for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m4",
+   "activityId": "11.2",
+   "kind": "student-thinking",
+   "see": "A student writes 57 ÷ 3 = 19: “So 19 stickers in each bag.”",
+   "means": "19 is one whole bag: stickers and erasers. Each bag has 7 erasers, so 19 is x + 7.",
+   "say": "What is in each bag besides stickers?",
+   "dont": "Tell them to take away the 7.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m5",
+   "activityId": "11.2",
+   "kind": "student-thinking",
+   "see": "A student writes 6t − 1.50 = 46.50 and gets $8: “The coupon is $1.50, so I add it back.”",
+   "means": "They take the $1.50 off once. It is off each of the 6 tickets, so the family saved 6 × 1.50, or $9, in all.",
+   "say": "Is the coupon off each ticket, or off the whole bill?",
+   "dont": "Put the parentheses in their equation.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the words “each ticket”",
+    "Let them find how much the family saved in all",
+    "Didn’t put the parentheses in for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "11.2",
+   "kind": "student-thinking",
+   "see": "A student writes 46.50 ÷ 6 = 7.75 and circles it: “$7.75 a ticket.”",
+   "means": "7.75 is what each ticket cost with the coupon. The question asks for the price without it.",
+   "say": "What does 7.75 represent?",
+   "dont": "Tell them to add $1.50.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m7",
+   "activityId": "11.2",
+   "kind": "run-routine",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Quiet work is ending. You have picked students who used numbers only, a tape diagram, and two kinds of equations.",
+   "means": "Compare and Connect (MLR 7) puts the ways side by side so students say how each shows the same story. IM asks what is the same and different, and how the family of 6 shows in each.",
+   "say": "What is the same and what is different?",
+   "runSheet": [
+    {
+     "step": "Call students in IM’s order: numbers only, a tape diagram, an equation solved by distributing, then one solved by dividing by 6 first."
+    },
+    {
+     "step": "Display the ways side by side as each student explains."
+    },
+    {
+     "step": "Ask: “What is the same and what is different?”"
+    },
+    {
+     "step": "Ask: “How is the ‘family of 6’ represented in your equation? In your diagram?”"
+    },
+    {
+     "step": "Amplify words that connect the quantities, like “represents” and “each ticket.”"
+    }
+   ],
+   "dont": "Show all four ways and say which one is best.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "Use this routine during the whole-group discussion as students compare approaches for solving the last problem.",
+   "rehearse": true,
+   "criteria": [
+    "Showed the ways side by side, in IM’s order",
+    "Asked what is the same and different between two ways",
+    "Asked where the family of 6 shows in each"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "11.2",
+   "kind": "language",
+   "routine": "MLR7: Compare and Connect",
+   "see": "In partner talk, a student explains the ticket question: “I did 46.50 divided by 6, then plus 1.50.”",
+   "means": "The steps are right, but nobody can tell why. They need to say what 7.75 and 1.50 represent in the story.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to the 7.75. What does it represent?",
+     "move": "They point to each number in their work and name its part of the story with the support for their level. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw an arrow from each number to its words in the story."
+    },
+    "developing": {
+     "say": "What does 7.75 represent? Why add 1.50?",
+     "move": "With the supports for their level, they tell a partner what each number represents and why they did each step. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They label each number in their work with a word from the story."
+    },
+    "expanding": {
+     "say": "Say what each number represents. Where is it in a diagram?",
+     "move": "They explain what each number represents, then show where it is in a tape diagram or an equation. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark the same number in their equation and in a tape diagram."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what a number represents",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "11.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Three students show their ticket work one after another. You thank each one and call the next.",
+   "means": "Showing isn’t comparing. Compare and Connect (MLR 7) works when students say how the ways show the same story, like where the $1.50 is in each.",
+   "say": "Where is the $1.50 in each of these?",
+   "dont": "Thank each one and call the next.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "as they identify, compare, and contrast different mathematical approaches, representations, and language.",
+   "rehearse": true,
+   "criteria": [
+    "Stopped to compare two ways before calling the next",
+    "Pointed students to the same quantity in each",
+    "Didn’t move on without a comparison"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "11.3",
+   "kind": "im-misconception",
+   "see": "A student writes 9(x − 7) = 4 for Priya: “She ran 9 times as far, so times 9.”",
+   "means": "The 9 times compares Priya to Elena. Priya’s miles this week, x − 7, are 9 times Elena’s 4, so x − 7 is 36.",
+   "say": "Who ran farther this week, Priya or Elena?",
+   "dont": "Tell them to divide by 9 instead.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Remind them to pay careful attention to what or who a comparison refers to.",
+   "rehearse": true,
+   "criteria": [
+    "Asked who ran farther this week",
+    "Let the student decide where the 9 goes",
+    "Didn’t tell them to divide instead"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "11.3",
+   "kind": "student-thinking",
+   "see": "A student writes 472 − 128 = 344, then 344 ÷ 50: “About 7 minutes.”",
+   "means": "They drop the sign on −472. From 128 feet down to −472 feet is 128 + 472, or 600 feet, so the descent took 12 minutes.",
+   "say": "How far is it from 128 feet down to 0?",
+   "dont": "Draw the number line for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m12",
+   "activityId": "11.3",
+   "kind": "student-thinking",
+   "see": "A student writes −80 + (−44) = −124: “They collected 124 dollars.”",
+   "means": "They add the two balances. The balance went up from −80 to −44, so the 9 family members gave 36 in all, 4 each.",
+   "say": "Did the balance go up or down?",
+   "dont": "Tell them to subtract −80.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "11.1",
+   "type": "build",
+   "says": "“24 = 3(a + 2). Three groups of a + 2.”",
+   "why": "They read the braces on top as equal groups.",
+   "shows": "They see the p(x + q) = r structure in a diagram.",
+   "from": "im",
+   "evidence": "Monitor for one student who writes each type of equation."
+  },
+  {
+   "activityId": "11.1",
+   "type": "build",
+   "says": "“24 = 3a + 6. Three a’s and three 2’s.”",
+   "why": "They count the parts of each kind.",
+   "shows": "They see that the 2 is in every group.",
+   "from": "im",
+   "evidence": "select one student to share each type of equation and explain its structure"
+  },
+  {
+   "activityId": "11.1",
+   "type": "error",
+   "says": "3a + 2 = 24",
+   "why": "They count the a’s and see one 2.",
+   "shows": "They know a appears 3 times. That the 2 does too comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.2",
+   "type": "build",
+   "says": "“Take 66 from 122. That’s 56, and 56 ÷ 7 is 8 a day.”",
+   "why": "They take off the part already done, then share out the rest.",
+   "shows": "They reason about px + q = r with the diagram.",
+   "from": "im",
+   "evidence": "Sample reasoning: subtract 66 from 122 and divide the result, 56, by 7."
+  },
+  {
+   "activityId": "11.2",
+   "type": "error",
+   "says": "“122 ÷ 8. There are 8 boxes.”",
+   "why": "They count every part of the tape as a day.",
+   "shows": "They divide a total into parts. Telling the 66 from the days comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.2",
+   "type": "almost",
+   "says": "“57 ÷ 3 is 19, so 19 stickers.”",
+   "why": "They find one whole bag and stop.",
+   "shows": "They split 57 into 3 equal groups. That 19 is x + 7 comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.2",
+   "type": "build",
+   "says": "“46.50 ÷ 6 is 7.75. Add the 1.50 back: $9.25.”",
+   "why": "They reason with the numbers, without a diagram or equation.",
+   "shows": "They undo the steps in order.",
+   "from": "im",
+   "evidence": "reason numerically without any diagrams or representations."
+  },
+  {
+   "activityId": "11.2",
+   "type": "build",
+   "says": "Six equal parts, each t − 1.50, with 46.50 for the whole tape.",
+   "why": "They draw the coupon in every part.",
+   "shows": "They use a tape diagram to reason about p(x + q) = r.",
+   "from": "im",
+   "evidence": "create a tape diagram and use it to reason numerically."
+  },
+  {
+   "activityId": "11.2",
+   "type": "stretch",
+   "says": "“6(t − 1.50) is 6t − 9. They saved $9 in all.”",
+   "why": "They distribute and say what 6 × 1.50 means.",
+   "shows": "They connect the equation to the total saved.",
+   "from": "im",
+   "evidence": "solve it by using the distributive property to find the total amount saved"
+  },
+  {
+   "activityId": "11.2",
+   "type": "error",
+   "says": "“6t − 1.50 = 46.50, so a ticket is $8.”",
+   "why": "They take the coupon off once, not off each ticket.",
+   "shows": "They write an equation for a story. Parentheses for “each” come next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.2",
+   "type": "almost",
+   "says": "“$7.75.”",
+   "why": "They find what each ticket cost with the coupon and stop.",
+   "shows": "They divide by 6 first. Reading the question again comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.2",
+   "type": "language",
+   "says": "“I did 46.50 divided by 6, then plus 1.50.”",
+   "why": "The steps are ahead of the words for what the numbers mean.",
+   "shows": "They have a right method. Saying what each number represents is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.3",
+   "type": "error",
+   "says": "9(x − 7) = 4",
+   "why": "“9 times as far” reads as times 9 on Priya’s miles.",
+   "shows": "They write an equation in the p(x + q) = r form. Who is compared to whom is next.",
+   "from": "im",
+   "evidence": "The phrases “9 times as far” and “9 times as many” may lead students to think about multiplying by 9 instead of dividing"
+  },
+  {
+   "activityId": "11.3",
+   "type": "error",
+   "says": "“472 − 128 is 344. About 7 minutes.”",
+   "why": "They drop the sign on −472.",
+   "shows": "They divide the distance by the rate. Distance across 0 comes next.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Students answer three questions at the fair. The last has no diagram: a family of 6, a coupon for $1.50 off each ticket, $46.50 paid in all.",
+  "question": "What will students’ ticket solutions look like? What will they say each number means?",
+  "countQuestion": "How many students will get $9.25 on the ticket question?",
+  "countUnit": "students will get $9.25 on the ticket question.",
+  "tell": "If few do, students take the $1.50 off once, or stop at $7.75. Ask if the coupon is off each ticket: the second moment you’ll rehearse.",
+  "activityIds": [
+   "11.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR7: Compare and Connect",
+  "phase": "synthesis",
+  "produceToday": [
+   "represents",
+   "equation",
+   "tape diagram",
+   "each",
+   "because",
+   "so"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In partner talk, they point to each number in their ticket solution and name its part of the story. In the synthesis, they point to the same number in two ways. They can work it out first in any language they share with a partner.",
+    "frame": "In my ___, the ___ represents ___.",
+    "does": "They can find the numbers in a story and use them.",
+    "reaching": "Saying what one number in their solution represents in the story.",
+    "stretch": "In my ___, the ___ represents ___, so I ___ to find ___."
+   },
+   "developing": {
+    "entry": "In partner talk, they explain their ticket solution with their supports: what each number represents and why. They can work it out first in any language they share with a partner.",
+    "frame": "In my ___, ___ represents ___, so ___.",
+    "does": "They can solve the ticket question and tell the steps.",
+    "reaching": "Saying what each number represents, and why each step follows.",
+    "stretch": "My ___ and your ___ both show ___, but ___ is different because ___."
+   },
+   "expanding": {
+    "entry": "In the synthesis, they explain where the same quantity shows in two ways, like the family of 6 in an equation and a diagram. They can work it out first in any language they share with a partner.",
+    "frame": "In my equation, ___ represents ___, and in my tape diagram it is ___, so ___.",
+    "does": "They can explain their solution with what each number means.",
+    "reaching": "Connecting the same quantity across an equation and a tape diagram.",
+    "stretch": "Both ways find ___, but ___ shows ___ more clearly because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "11.1",
+   "note": "If short, share one story and both equations, 3(a + 2) = 24 and 3a + 6 = 24."
+  },
+  {
+   "activityId": "11.3",
+   "note": "If short, assign one problem to each group, as IM suggests, and skip the gallery walk. Keep the first problem."
+  },
+  {
+   "activityId": "11.2",
+   "note": "Three Reads is tight in 15 minutes: one question per read, on the ticket question only. If short, do Tyler’s questions together. Never cut the ticket question."
+  }
+ ],
+ "neverCut": [
+  "Every student solves the ticket question",
+  "Saying what each number represents",
+  "Comparing two ways side by side",
+  "The “9 times as far” problem"
+ ],
+ "inClass": {
+  "launch": "A family of 6 has $1.50 off each ticket. Write what each number in your solution means.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m5",
+   "m8",
+   "m9"
+  ],
+  "sequence": [
+   "A student who reasoned with numbers only",
+   "A student who drew a tape diagram",
+   "A student who wrote 6(t − 1.50) = 46.50 and distributed",
+   "A student who divided by 6 first"
+  ]
+ },
+ "beforeClass": [
+  "For the warm-up: the tape diagram a, 2, a, 2, a, 2, total 24, for all to see.",
+  "For 11.2: board space to show three or four ticket solutions side by side.",
+  "For 11.3: decide on group presentations, a gallery walk, or work in workbooks (IM).",
+  "If presenting: tools for a visual display and about 3 sticky notes per student (IM)."
+ ]
+}

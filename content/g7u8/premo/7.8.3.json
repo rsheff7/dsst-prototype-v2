@@ -1,0 +1,469 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 3.2 (What’s Possible?). Students list sample spaces, compare likelihoods, and explain whether the current day or the current month is more likely. IM names probability in its synthesis. 3.3 (What’s in the Bag?) was the other choice: it ends with a probability (1 out of 15), but its point is that a sample space can be unknown, which later lessons build on.",
+  "IM’s English-learner support for 3.2 is MLR1 Stronger and Clearer Each Time, in the synthesis, on the day-or-month question. The run-routine (m3) follows it; the breakdown (m4) is partners saying “looks good” with no question, from the routine catalog.",
+  "Testable object: each student’s day-or-month explanation, written and then made stronger and clearer with 2–3 partners. The cool-down asks for the same move with TUESDAY: 7 outcomes, 1 is Y.",
+  "Goal: IM gives three learning goals. The cool-down tests goal 2 (list the sample space: the letters in the days) and goal 3 (use the sample space to find a probability, 1/7 for Y). The CLO is built on goal 3, whose question asks students to explain. Goal 1 (generalize orally) is in the lesson synthesis.",
+  "unit.json’s language progression lists Lesson 3 under explain (“how to determine which events are more likely”). Its productive term is “outcome”; receptive are probability, random and sample space. The CLO function is explain. Precise terms: outcome, sample space and probability, because goal 3 names all three.",
+  "IM gives 3.2 no anticipated misconceptions. IM’s own moments: two ways to win (m1, from IM’s warm-up synthesis), comparing 1/2 and 2/6 (m2, IM’s misconception), the MLR1 run sheet (m3), “equally likely” as 50% (m9, IM’s misconception) and being sure after two Cs (m11, IM’s synthesis). Premo’s: “looks good” (m4, the catalog breakdown), Han against Noah (m5), the language moment (m6), Noah’s cards counted as 15 (m7), the month for more chances (m8) and 1 out of 4 in the bag (m10).",
+  "Math checked: warm-up, coin 1 of 2 against cube 2 of 6 (3 and 6), so game 1. 3.2: cube 6, spinner 4, MATH 4, alphabet 26, cards 5 through 20 is 16. Red and blue 1 of 4 each; T: Kiran 1 of 4, Mai 1 of 26; greater than 5: Han 1 of 6, Noah 15 of 16; day 1 of 7, month 1 of 12. Extension: Clare’s red and Kiran’s A, 1 of 4 each. 3.3: A through O is 15 slips, so 1/15. Cool-down: the days use 15 letters (A, D, E, F, H, I, M, N, O, R, S, T, U, W, Y); 11 are never used; TUESDAY has 7 different letters, so Y is 1/7.",
+  "IM’s text, kept as written: 3.3’s launch says groups of 4, then “10 minutes partner work.” The MLR1 support says “or the pull out the paper”; the MLR8 support says “This will a support.” 3.3’s response 1 says “round 4”; the table counts persons, not rounds.",
+  "Three Reads at the 3.2 launch is tight in a 15-minute activity after IM defines random, outcome and sample space. The cut keeps each read to a sentence."
+ ],
+ "crux": "3.2",
+ "cruxWhy": "3.2 is where students list sample spaces and use the number of outcomes to say which is more likely. IM then names probability. The cool-down asks for the same with TUESDAY. IM’s language support for 3.2 is Stronger and Clearer Each Time, in the synthesis.",
+ "object": {
+  "name": "the day-or-month explanation",
+  "what": "Each student’s written answer to the last question in 3.2. Is the current day on a spinner more likely, or the current month from a bag? Students make it stronger and clearer with 2–3 partners."
+ },
+ "goal": "Students list the sample space for a chance experiment and use it to find the probability of an outcome. They explain which outcome is more likely from the number of outcomes.",
+ "rigorCheck": "Does every student still write a day-or-month explanation and make it stronger with partners before IM names probability?",
+ "watchFor": {
+  "3.1": "“Game 2. Two ways to win is better than one.”",
+  "3.2": "“The month. There are more months, so more chances.”",
+  "3.3": "“Not equally likely. That would be 50-50.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "3.1",
+   "kind": "student-thinking",
+   "see": "A student chooses game 2: “Two ways to win is better than one.”",
+   "means": "They counted the ways to win, which matters. They haven’t counted all the outcomes: 2 ways out of 6, against 1 out of 2.",
+   "say": "How many ways can the cube land? And the coin?",
+   "dont": "Tell them game 1 is better.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "although there are two ways to win with the standard number cube and only one way to win on the coin, the greater number of possible outcomes in the second game makes it less likely to provide a win.",
+   "rehearse": true,
+   "criteria": [
+    "Asked how many ways each game can land",
+    "Let the student compare wins with all outcomes",
+    "Didn’t pick the game for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "3.1",
+   "kind": "im-misconception",
+   "see": "A student writes 1/2 and 2/6: “Game 2. 2 is more than 1.”",
+   "means": "They turned each game into a fraction, which is the right idea. They compare the tops only, not the whole fractions.",
+   "say": "What is half of 6? Is 2 more or less?",
+   "dont": "Rewrite 1/2 as 3/6 for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Review how to compare fractions with these students.",
+   "rehearse": true,
+   "criteria": [
+    "Asked about half of the cube’s 6 outcomes",
+    "Let the student compare the fractions",
+    "Didn’t rewrite the fraction for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "3.2",
+   "kind": "run-routine",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "Pairs have decided: the current day or the current month. You start the partner rounds on their explanations.",
+   "means": "Each round, a partner’s question makes the explanation more precise. Students borrow ideas and language, then revise in writing.",
+   "say": "Read yours aloud. Partner, ask how many days, how many months.",
+   "runSheet": [
+    {
+     "step": "Each student writes a brief explanation: the day or the month, and why (IM)."
+    },
+    {
+     "step": "Students meet a new partner and read their explanation aloud."
+    },
+    {
+     "step": "The partner asks IM’s questions: “How many days are there in a week?” “How many months are there in a year?”"
+    },
+    {
+     "step": "Switch partners two or three times. Students borrow ideas and language from each partner (IM)."
+    },
+    {
+     "step": "Each student rewrites the explanation, stronger and clearer."
+    }
+   ],
+   "dont": "Read out a model explanation before the rounds.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Invite students to meet with 2–3 other partners in a row for feedback.",
+   "rehearse": true,
+   "criteria": [
+    "Had every student write before the first round",
+    "Gave partners questions to ask",
+    "Had students rewrite at the end"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "3.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "In the second round, partners read each other’s explanation and say “looks good.” No one asks a question.",
+   "means": "The routine works when partners press for details. Without a question, nobody’s explanation gets clearer.",
+   "say": "Before you say good, ask one question about their numbers.",
+   "dont": "Let the round end with “looks good.”",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Encourage students to ask questions such as",
+   "rehearse": true,
+   "criteria": [
+    "Stopped the round before it ended",
+    "Had partners ask about the numbers",
+    "Didn’t ask the question for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "3.2",
+   "kind": "student-thinking",
+   "see": "On Han or Noah, a student writes: “Han. Noah has more numbers, so less chance.”",
+   "means": "They use the size of the sample space, which mattered for Kiran and Mai. Here most of Noah’s outcomes win: count the winners too.",
+   "say": "Which of Han’s numbers are greater than 5? Which of Noah’s?",
+   "dont": "Tell them the answer is Noah.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to both sample spaces",
+    "Had them count the outcomes that win",
+    "Didn’t give them the answer"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "3.2",
+   "kind": "language",
+   "see": "In the first partner round, a student’s explanation reads: “Day. 7 small.”",
+   "means": "They see 7 is fewer than 12. They need to name the outcomes in each sample space and say what that makes the day: more likely.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to the days. How many outcomes? Now the months?",
+     "move": "They count the days and the months on the spinner and the list, then try the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They hold up fingers for the days, then write the number of months, and circle the smaller sample space."
+    },
+    "developing": {
+     "say": "What is the sample space for each? Say it with the frame.",
+     "move": "With the supports for their level, they name each sample space and its outcomes. They say the day is more likely. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write each sample space as a list, count it, and point to the shorter list."
+    },
+    "expanding": {
+     "say": "Compare the two sample spaces. Which outcome is less likely?",
+     "move": "They compare both sample spaces, say which outcome is more likely and which less likely, and why. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw the spinner with 7 parts and a bag with 12 papers, then shade one part of each."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level how many outcomes each has",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "3.2",
+   "kind": "student-thinking",
+   "see": "A student writes: “Noah: 15 outcomes. 20 minus 5.”",
+   "means": "They found the count by subtracting, a fast idea. The stack starts at 5, so 5 is a card too.",
+   "say": "List them. Does your list start at 5?",
+   "dont": "Tell them to add 1.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m8",
+   "activityId": "3.2",
+   "kind": "student-thinking",
+   "see": "On the last question, a student writes: “The month. There are more months, so more chances.”",
+   "means": "They link the number of outcomes to likelihood, which is the point. Only one month is the current month.",
+   "say": "How many of the 12 months is the current month?",
+   "dont": "Tell them the day is right.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m9",
+   "activityId": "3.3",
+   "kind": "im-misconception",
+   "see": "Asked if the outcomes are equally likely, a student says: “No. It’s not 50-50.”",
+   "means": "They read “equally likely” as a 50% chance. Here it means each letter has the same chance as any other letter.",
+   "say": "Is getting an A as likely as getting a B?",
+   "dont": "Tell them equally likely means the same chance, and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may think that the phrase \"equally likely\" means there is a 50% chance of it happening."
+  },
+  {
+   "id": "m10",
+   "activityId": "3.3",
+   "kind": "student-thinking",
+   "see": "On the fifth person, a student writes: “1 out of 4. Four people drew.”",
+   "means": "They use the draws they saw, not the papers in the bag. The sample space is the papers, one of each letter.",
+   "say": "How many different papers are in the bag?",
+   "dont": "Tell them it is 1 out of 15.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m11",
+   "activityId": "3.3",
+   "kind": "student-thinking",
+   "see": "After two draws, a group writes: “It’s all Cs. We got two Cs.”",
+   "means": "They guess from what they drew, which is a fair start. Two tries can’t show every letter in the bag.",
+   "say": "Could other letters still be in the bag?",
+   "dont": "Tell them their guess is wrong.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "No, they might get another C that would make them think they are right, but with only two tries, there is still a good chance that other letters are in the bag."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "3.1",
+   "type": "build",
+   "says": "“Game 1. Half the time the coin lands heads.”",
+   "why": "They compare the chance of a win in each game.",
+   "shows": "They think about all the ways each game can land.",
+   "from": "im",
+   "evidence": "I would rather play game 1 since half of the time the coin would land so I would win."
+  },
+  {
+   "activityId": "3.1",
+   "type": "build",
+   "says": "“Only 3 and 6 win. That’s 2 out of 6.”",
+   "why": "They list the cube numbers divisible by 3.",
+   "shows": "They count winners out of all outcomes, ready for sample space.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.1",
+   "type": "error",
+   "says": "“Game 2. Two ways to win is better than one.”",
+   "why": "They count only the ways to win.",
+   "shows": "They count wins. The total outcomes are next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.1",
+   "type": "error",
+   "says": "“2/6 is more than 1/2. 2 is more than 1.”",
+   "why": "They compare the tops of the fractions only.",
+   "shows": "They write each game as a fraction. Comparing fractions is next.",
+   "from": "im",
+   "evidence": "Some students may have trouble comparing"
+  },
+  {
+   "activityId": "3.2",
+   "type": "build",
+   "says": "“Sample space: 1, 2, 3, 4, 5, 6. There are 6 outcomes.”",
+   "why": "They list every outcome, then count.",
+   "shows": "They use the new terms, sample space and outcome.",
+   "from": "im",
+   "evidence": "Sample space: 1, 2, 3, 4, 5, 6. There are 6 outcomes."
+  },
+  {
+   "activityId": "3.2",
+   "type": "almost",
+   "says": "“Mai: all the letters.”",
+   "why": "They name the set instead of listing it.",
+   "shows": "They know what is possible. Listing and counting it is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.2",
+   "type": "error",
+   "says": "“Noah: 15 outcomes. 20 minus 5.”",
+   "why": "They subtract the end numbers to count.",
+   "shows": "They count fast. Checking the first card is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.2",
+   "type": "error",
+   "says": "“Han. Noah has more numbers, so less chance.”",
+   "why": "They use the size of the sample space only.",
+   "shows": "They link sample space to likelihood. Counting the winners is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.2",
+   "type": "error",
+   "says": "“The month. There are more months, so more chances.”",
+   "why": "More outcomes feels like more ways to win.",
+   "shows": "They connect outcomes to likelihood. Only one month wins.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.2",
+   "type": "build",
+   "says": "“The day. Only 7 days, but 12 months.”",
+   "why": "They compare the two sample spaces.",
+   "shows": "They use the number of outcomes to say which is more likely.",
+   "from": "im",
+   "evidence": "It is more likely to spin the current day, since there are only 7 possible days, but 12 possible months."
+  },
+  {
+   "activityId": "3.2",
+   "type": "language",
+   "says": "“Day. 7 small.”",
+   "why": "The idea is ahead of the words for it.",
+   "shows": "They see 7 is fewer than 12. Naming the sample space is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.2",
+   "type": "stretch",
+   "says": "“Clare’s red and Kiran’s A are equally likely.”",
+   "why": "Both sample spaces have 4 equally likely outcomes.",
+   "shows": "They compare across experiments, as in the extension.",
+   "from": "im",
+   "evidence": "It is equally likely that Clare will spin red and that Kiran will select an A."
+  },
+  {
+   "activityId": "3.2",
+   "type": "stretch",
+   "says": "“Noah: 15 out of 16 are greater than 5. Han: only 1 out of 6.”",
+   "why": "They count the winning outcomes out of each sample space.",
+   "shows": "They are ready for probability as a number.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.3",
+   "type": "build",
+   "says": "“Keep drawing out more papers.”",
+   "why": "More draws show more of the bag.",
+   "shows": "They see a guess of the sample space can get better.",
+   "from": "im",
+   "evidence": "Keep drawing out more papers."
+  },
+  {
+   "activityId": "3.3",
+   "type": "error",
+   "says": "“Not equally likely. That would be 50-50.”",
+   "why": "They read “equally likely” as a 50% chance.",
+   "shows": "They know equal chances. Each letter against each other letter is next.",
+   "from": "im",
+   "evidence": "means there is a 50% chance of it happening"
+  },
+  {
+   "activityId": "3.3",
+   "type": "error",
+   "says": "“1 out of 4. Four people drew.”",
+   "why": "They use the draws, not the papers in the bag.",
+   "shows": "They write a probability as out of. The sample space is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.3",
+   "type": "almost",
+   "says": "“It’s all Cs. We got two Cs.”",
+   "why": "They guess from the draws so far.",
+   "shows": "They use evidence. More draws would test the guess.",
+   "from": "im",
+   "evidence": "They probably picked a letter C on their first draw."
+  },
+  {
+   "activityId": "3.3",
+   "type": "build",
+   "says": "“1/15. There is one of each letter, A through O.”",
+   "why": "They use the whole bag as the sample space.",
+   "shows": "They find a probability from the sample space.",
+   "from": "im",
+   "evidence": "since there is one out of 15 possible things to choose from."
+  }
+ ],
+ "predict": {
+  "context": "Pairs have listed sample spaces and compared likelihoods. The last question: a spinner of the days of the week, or a bag of the months. Each student writes an explanation.",
+  "question": "What will students use as the reason in their first day-or-month explanation?",
+  "countQuestion": "How many students will name the outcomes, 7 days and 12 months, in their first explanation?",
+  "countUnit": "students will name the outcomes in their first explanation.",
+  "tell": "If few do, partner rounds will trade “looks good.” Have partners ask about the numbers: the fourth moment you’ll rehearse.",
+  "activityIds": [
+   "3.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR1: Stronger and Clearer Each Time",
+  "phase": "synthesis",
+  "produceToday": [
+   "outcome",
+   "sample space",
+   "probability",
+   "more likely",
+   "because",
+   "only",
+   "but"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In the partner rounds, they point to the shorter sample space and say how many outcomes. Then they write with the frame. They can work it out first in any language they share with a partner.",
+    "frame": "The ___ is more likely. There are ___ outcomes, not ___.",
+    "does": "They can count the days and the months.",
+    "reaching": "Saying which is more likely, with the number of outcomes.",
+    "stretch": "The ___ is more likely because the sample space has ___ outcomes, not ___."
+   },
+   "developing": {
+    "entry": "In the partner rounds, they read their explanation and answer a partner’s question, with their supports. They can work it out first in any language they share with a partner.",
+    "frame": "The ___ is more likely because the sample space has only ___ outcomes, but ___ has ___.",
+    "does": "They can name each sample space and count it.",
+    "reaching": "Explaining which is more likely with both sample spaces.",
+    "stretch": "The probability of ___ is one out of ___, so ___ is more likely."
+   },
+   "expanding": {
+    "entry": "In the partner rounds, they ask for details and borrow a partner’s idea or words for their rewrite. They can work it out first in any language they share with a partner.",
+    "frame": "___ is more likely than ___ because its sample space has fewer outcomes: ___ instead of ___.",
+    "does": "They can compare two sample spaces.",
+    "reaching": "Explaining why fewer outcomes makes one outcome more likely.",
+    "stretch": "When a sample space has more equally likely outcomes, the probability of each one is ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "3.1",
+   "note": "If short, hear one reason for each game. Keep IM’s point: ways to win and all outcomes both matter."
+  },
+  {
+   "activityId": "3.2",
+   "note": "If short, keep each of the Three Reads to one sentence, and run two partner rounds, not three. Never cut the written day-or-month explanation."
+  },
+  {
+   "activityId": "3.3",
+   "note": "If short, ask two of IM’s synthesis questions. Keep the probability for a fifth person: 1 out of 15."
+  }
+ ],
+ "neverCut": [
+  "Each student writes the day-or-month explanation",
+  "Partners ask how many days and months",
+  "Rewriting the explanation after the rounds",
+  "Naming probability after the partner rounds"
+ ],
+ "inClass": {
+  "launch": "List every outcome. Then ask: how many of them win?",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m5",
+   "m6",
+   "m4"
+  ],
+  "sequence": [
+   "An explanation that says more months, more chances",
+   "An explanation with 7 days and 12 months",
+   "An explanation that names both sample spaces and their outcomes"
+  ]
+ },
+ "beforeClass": [
+  "Slips cut from the What’s in the Bag? blackline master, one set in a paper bag for every 4 students (IM).",
+  "A display of the terms random, outcome and sample space, kept up all unit (IM).",
+  "A standard number cube for students to look at in the warm-up (IM).",
+  "A calendar for students who need it for the cool-down (IM)."
+ ]
+}

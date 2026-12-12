@@ -1,0 +1,256 @@
+{
+  "code": "7.8.3",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Generalize (orally) the relationship between the probability of an event and the number of possible outcomes in the sample space, for an experiment in which each outcome in the sample space is equally likely.",
+    "List (in writing) the sample space of a simple chance experiment.",
+    "Use the sample space to determine the probability of an event, and express it as a fraction, decimal, or percentage."
+  ],
+  "clo": {
+    "content": "Students will list sample spaces and use them to find the probability of an outcome.",
+    "language": "Students will explain, out loud and in writing, which outcome is more likely using the sample space."
+  },
+  "frames": [
+    "The ___ is more likely because the sample space has only ___ outcomes, but ___ has ___.",
+    "The sample space is ___. There are ___ outcomes."
+  ],
+  "lessonSynthesis": [
+    "Consider asking some of the questions:",
+    "\"If you choose one letter at random from the English alphabet, how many outcomes are in the sample space? How many outcomes are in the event that a vowel (not including Y) is chosen?\" (There are 26 outcomes in the sample space. There are 5 outcomes that are vowels: A, E, I, O, and U.)",
+    "\"What is the sample space of a chance experiment? How is the number of outcomes in the sample space related to the probability of an event if the outcomes in the sample space are equally likely?\" (The sample space is the list of possible outcomes for an experiment. When there are more outcomes in the sample space, the probability of a single outcome occurring is lower.)",
+    "\"When there are 100 different outcomes in the sample space that are equally likely, what is the probability that a specific outcome will happen?\" (\\(\\frac{1}{100}\\) or 1% or 0.01)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. A, D, E, F, H, I, M, N, O, R, S, T, U, W, Y",
+        "2. Answers vary. The complete list is: B, C, G, J, K, L, P, Q, V, X, Z",
+        "3. \\(\\frac{1}{7}\\) since there are 7 outcomes in the sample space, all outcomes are equally likely, and there is only 1 outcome that corresponds to the letter Y."
+      ],
+      "strongSentence": "The sample space is T, U, E, S, D, A, Y. There are 7 outcomes, all equally likely, and only 1 is Y, so the probability is 1/7.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": true,
+        "words": 28,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "3.1": {
+      "stamp": "Ways to win and all the outcomes both matter. The coin wins 1 out of 2; the cube wins only 2 out of 6.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Sample response: I would rather play game 1 since half of the time the coin would land so I would win. In game 2, I only have 2 out of 6 ways to win."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "The ___ is more likely because the sample space has only ___ outcomes, but ___ has ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Compare half the time on the coin with 2 out of 6 on the cube (IM).",
+        "List the cube numbers divisible by 3: 3 and 6."
+      ],
+      "pairs": [
+        {
+          "error": "Choosing game 2 because it has two ways to win, not one (IM).",
+          "bpq": "How many ways can the cube land? And the coin?"
+        },
+        {
+          "error": "Reading 2/6 as more than 1/2 because 2 is more than 1 (IM).",
+          "bpq": "What is half of 6? Is 2 more or less?"
+        },
+        {
+          "error": "Not knowing which numbers are divisible by 3 (IM).",
+          "bpq": "Which numbers on the cube can you split into 3 equal groups?"
+        }
+      ],
+      "reads": {
+        "r1": "Two games: flip a coin, or roll a number cube. Which would you play?",
+        "r2": "Game 1 wins on heads. Game 2 wins on a number divisible by 3.",
+        "r3": "Choose a game and explain your reasoning."
+      },
+      "monitor": {
+        "directionsCfs": "Choose a game. Explain with how many ways to win and how many ways it can land.",
+        "grouping": "1 minute of quiet work, then partners share, then the whole class (IM).",
+        "strategies": "Who counts only ways to win. Who compares 1 out of 2 with 2 out of 6. Who compares 1/2 and 2/6 by the tops."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which game would you choose? Why?",
+          "How many ways can each game land? How many win?",
+          "Why is game 2 less likely to give a win, with two ways to win?"
+        ],
+        "stamps": [
+          "The number of possible outcomes that count as a win and the number of total possible outcomes are both important (IM).",
+          "The greater number of possible outcomes in the second game makes it less likely to provide a win (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “How many ways can the cube land? And the coin?” If they stall: “Out of all the ways the cube can land, how many win?” Let the student compare wins with all outcomes.",
+        "Ask: “What is half of 6? Is 2 more or less?” If they stall: “If you rolled 6 times, how many wins would you expect in each game?” Let the student compare the fractions.",
+        "Ask: “Which numbers on the cube can you split into 3 equal groups?” Hand them a number cube to look at (IM). Let the student find 3 and 6."
+      ]
+    },
+    "3.2": {
+      "stamp": "The sample space is every possible outcome. When outcomes are equally likely, fewer outcomes make each one more likely: the day, 1 out of 7, beats the month, 1 out of 12.",
+      "exemplar": {
+        "imResponse": [
+          "1. a. Sample space: 1, 2, 3, 4, 5, 6. There are 6 outcomes.",
+          "b. Sample space: Red, Blue, Green, Yellow. There are 4 outcomes.",
+          "c. Sample space: M, A, T, H. There are 4 outcomes.",
+          "d. Sample space: A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z. There are 26 outcomes.",
+          "e. Sample space: 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20. There are 16 outcomes.",
+          "2. a. Both are equally likely.",
+          "b. Kiran is more likely to get a T since there are fewer possibilities in the sample space.",
+          "c. Noah is more likely to get a number that is greater than 5, because even though he has more possibilities in the sample space, all but one of them are greater than 5.",
+          "3. It is more likely to spin the current day, since there are only 7 possible days, but 12 possible months."
+        ],
+        "strongSentence": "The day is more likely because the sample space has only 7 outcomes, but the bag of months has 12. The probability of the current day is 1/7.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 28,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "List each sample space in full, then count the outcomes (IM).",
+        "Count the outcomes that win: 15 of Noah’s 16 cards, 1 of Han’s 6.",
+        "Compare the sizes of two sample spaces: 7 days against 12 months (IM).",
+        "Find outcomes with the same likelihood: Clare’s red and Kiran’s A (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Choosing Han because Noah has more numbers in his sample space.",
+          "bpq": "Which of Han’s numbers are greater than 5? Which of Noah’s?"
+        },
+        {
+          "error": "Saying the month is more likely because there are more months.",
+          "bpq": "How many of the 12 months is the current month?"
+        },
+        {
+          "error": "Counting Noah’s cards as 15: 20 minus 5.",
+          "bpq": "List them. Does your list start at 5?"
+        },
+        {
+          "error": "Writing “Day. 7 small.” with no sample space or outcomes.",
+          "bpq": "What is the sample space for each? Say it with the frame."
+        },
+        {
+          "error": "Partners saying “looks good” without asking a question.",
+          "bpq": "Before you say good, ask one question about their numbers."
+        }
+      ],
+      "reads": {
+        "r1": "Rolling a cube, spinning a spinner, picking a letter or a card at random. Then a spinner of days and a bag of months.",
+        "r2": "Cube faces, spinner colors, letters in MATH and the alphabet, cards 5 through 20. Days in a week, months in a year.",
+        "r3": "List the sample space and count outcomes. Then say which outcome is more likely, and explain (IM)."
+      },
+      "monitor": {
+        "directionsCfs": "List every outcome. Then explain: “The ___ is more likely because the sample space has only ___ outcomes, but ___ has ___.”",
+        "grouping": "Pairs: 10 minutes of partner work, then the whole class (IM).",
+        "strategies": "Who lists each sample space in full. Who counts the winning outcomes for Han and Noah. Who explains the day with 7 days and 12 months, and who with more chances."
+      },
+      "synthesis": {
+        "prompts": [
+          "Are you more likely to spin the current day of the week or pull out the paper with the current month?",
+          "How many days are there in a week? How many months are there in a year?",
+          "What is the probability of rolling a 3? Explain your reasoning.",
+          "The probability of getting one of the outcomes is 1/30. How many outcomes are in the sample space?"
+        ],
+        "stamps": [
+          "Probabilities are values between 0 and 1 and can be expressed as a fraction, decimal, or percentage (IM).",
+          "When each outcome is equally likely, divide the outcomes for the event by all the outcomes in the sample space (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Which of Han’s numbers are greater than 5? Which of Noah’s?” If they stall: “Which of Noah’s cards is not greater than 5?” Let the student count the winners for each.",
+        "Ask: “How many of the 12 months is the current month?” Let the student say 1 of 12 months, against 1 of 7 days.",
+        "Ask: “List them. Does your list start at 5?” Let the student count the list again and find 16.",
+        "Ask: “What is the sample space for each? Say it with the frame.” If they stall: “How many months could come out of the bag?” Let the student say the sentence.",
+        "Say: “Before you say good, ask one question about their numbers.” Point partners to IM’s questions. Let them ask."
+      ]
+    },
+    "3.3": {
+      "stamp": "We don’t always know the sample space before we start. More draws give a better guess. Here the bag held one of each letter, A through O, so each has probability 1/15.",
+      "exemplar": {
+        "imResponse": [
+          "1. Answers vary. Sample response: There was more information in round 4, so it narrowed the possibilities.",
+          "2. Answers vary. Sample response: Keep drawing out more papers.",
+          "3. Answers vary. Sample response: No, it wasn't the whole alphabet, just A through O.",
+          "4. Yes, there is one of each letter.",
+          "5. \\(\\frac{1}{15}\\) since there is one out of 15 possible things to choose from."
+        ],
+        "strongSentence": "The sample space is the letters A through O. There are 15 outcomes, one of each letter, so the probability for the fifth person is 1/15.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 26,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Change the guess after each draw (IM).",
+        "Use the whole bag: one of each letter, A through O, so 1 out of 15 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Thinking “equally likely” means a 50% chance (IM).",
+          "bpq": "Is getting an A as likely as getting a B?"
+        },
+        {
+          "error": "Giving 1 out of 4 for the fifth person because four people drew.",
+          "bpq": "How many different papers are in the bag?"
+        },
+        {
+          "error": "Being sure of the sample space after two matching draws (IM).",
+          "bpq": "Could other letters still be in the bag?"
+        }
+      ],
+      "reads": {
+        "r1": "Each person draws a paper from a bag, shows it, and puts it back.",
+        "r2": "Four people draw. Guess the sample space after each draw.",
+        "r3": "Compare the guesses, check the bag, then find the probability for a fifth person."
+      },
+      "monitor": {
+        "directionsCfs": "Guess the sample space after each draw. Then use it: “The sample space is ___. There are ___ outcomes.”",
+        "grouping": "Groups of 4 with one bag, then the whole class (IM).",
+        "strategies": "Who changes the guess after each draw. Who reads equally likely as 50%. Who uses the whole bag, not the four draws, for the probability."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you refine your predictions with each round?",
+          "After the first paper, a group guesses a bunch of Cs. What could make them change their guess?",
+          "If you took out papers 50 times and never got a Z, would that mean there is no Z in the bag?"
+        ],
+        "stamps": [
+          "Often, in the real world, we do not know the entire sample space before doing the experiment (IM).",
+          "The bag holds one of each letter, A through O: 15 equally likely outcomes, so each has probability 1/15."
+        ]
+      },
+      "responses": [
+        "Ask: “Is getting an A as likely as getting a B?” If they stall: “How many papers in the bag have an A, and how many a B?” Let the student say each letter has the same chance.",
+        "Ask: “How many different papers are in the bag?” Let the student use the 15 papers, not the 4 draws.",
+        "Ask: “Could other letters still be in the bag?” Let the student say two draws can’t show the whole bag."
+      ]
+    }
+  }
+}
