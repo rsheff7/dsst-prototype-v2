@@ -25,9 +25,9 @@
   --color-line: #E4E2DC;
   --color-line-subtle: #EDEBE5;
 
-  /* Base accent */
-  --color-accent: #00876C;
-  --color-surface-accent: #E5EEEB;
+  /* Base accent: the brand primary (BRANDING.md). Text on light surfaces uses --color-brand-deep. */
+  --color-accent: var(--color-brand-primary);
+  --color-surface-accent: #E6F3FB;
 
   /* Tool accents — Pathway is DSST primary teal, others differentiated */
   --color-pathway: #00876C;
