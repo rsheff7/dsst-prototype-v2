@@ -1,0 +1,404 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 6.3 (Even More Situations, Diagrams, and Equations). Students match two flyer stories to two tape diagrams, say what each variable stands for, write an equation for each story and solve it. The cool-down asks the same of two tutoring stories. IM’s English-learner support for 6.3 is MLR6 Three Reads, at the launch, on the first story.",
+  "6.2 (the card sort) was the other choice: it carries goal 1 and IM’s own MLR8 support. But the cool-down tests goal 2 (write an equation for each story, then solve), which is 6.3’s work. 6.2 is treated as the upstream step: the categories that separate p(x + q) from px + q are what students bring to 6.3.",
+  "Testable object: the story equations. Each student writes one equation per story; the diagram and the 90 flyers test it. IM’s answers: Story 1 is diagram B, 3(y + 12) = 90, y = 18; Story 2 is diagram A, 3x + 12 = 90, x = 26.",
+  "Goal: IM gives two learning goals. The cool-down tests goal 2 (interpret a written story, write an equation of either form). Goal 1 (categorize and describe the categories, orally) is 6.2 and the lesson synthesis.",
+  "unit.json has no language-progression entry for Lesson 6, so languageUses is empty. Its terminology lists one productive term, variable. The function, explain, comes from goal 2: students say why the 12 goes inside or outside the parentheses.",
+  "The card sort’s blackline master is not in the sources, so no moment or pattern names a card. 6.2’s moments describe kinds of sorts, and use only the form p(x + q) and px + q.",
+  "IM’s own moments: coefficient in the warm-up (m1, IM’s synthesis), the sort that never separates the two forms (m2, IM’s narrative), Take Turns (m3, the routine catalog), describing the categories more precisely (m4, IM’s synthesis), Three Reads (m5, m6). Premo’s: Story 1 matched to diagram A (m7), the language moment (m8), and Story 2 undone in the wrong order (m9). IM lists no misconceptions in this lesson.",
+  "Math checked: Story 1, 3 × 12 = 36 handed out first, 90 − 36 = 54 left, 54 ÷ 3 = 18; 3(18 + 12) = 3 × 30 = 90. Story 2, 90 − 12 = 78, 78 ÷ 3 = 26; 3 × 26 + 12 = 90. Wrong order on Story 2 (90 ÷ 3 − 12 = 18) gives 3 × 18 + 12 = 66, not 90. Story 1 written as 3y + 12 = 90 gives 26, and 3(26 + 12) = 114. Warm-up: 4(x + 3) = 9, 4x + 12 = 9 and 9 = 12 + 4x all give x = −3/4; 4 + 3x = 9 gives x = 5/3, the only positive solution. Cool-down: 5(4 + 2) = 30; 5 × 5 + 2 = 27.",
+  "IM’s text: the 6.3 extension’s answer table puts 5 new clients in year 4, though the task says the number of clients doubles each year; 868.75 × 50 weeks = 43,437.50 matches answer 3. The table looks like it caps hours at 40 (35 hours in year 4 plus 5). Premo uses none of it. Practice problem 3c (a $3 book and a bookmark for each of 5 cousins) reads either way; IM’s answer is 5(x + 3) = 17.",
+  "The four 6.3 questions are not numbered in IM’s web text. Premo’s cards say what each asks: which diagram goes with which story, what each variable stands for, an equation for each story, and the value of each variable.",
+  "Timing: 6.3 is 15 minutes, with 5 minutes of quiet work. Three Reads at the launch takes about 3 of them; the cut note keeps both equations."
+ ],
+ "crux": "6.3",
+ "cruxWhy": "6.3 is where students decide, from a story, whether a number is added to each group or added once. They match diagrams, write both equations and solve them. The cool-down asks the same of two tutoring stories. IM’s language support for 6.3 is Three Reads, at the launch.",
+ "object": {
+  "name": "the story equations",
+  "what": "Each student’s two equations for Lin’s flyer stories, one with parentheses and one without. Each must match its diagram, and its solution must give back the 90 flyers."
+ },
+ "goal": "Students read a story and write an equation for it, of the form px + q = r or p(x + q) = r. They explain in writing whether the added number goes inside the parentheses.",
+ "rigorCheck": "Does every student still write both story equations themselves, and check each one against its diagram and the 90 flyers?",
+ "watchFor": {
+  "6.1": "Terms used loosely: “It has a different coefficient.”",
+  "6.2": "Sorts that never separate p(x + q) from px + q.",
+  "6.3": "Story 1 matched to diagram A: “It has three x’s and a 12.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "6.1",
+   "kind": "student-thinking",
+   "see": "A student says: “4(x + 3) = 9 doesn’t belong. It has a different coefficient.”",
+   "means": "They are reaching for structure, which IM wants. But “coefficient” may mean the 3, the 4 or the parentheses to them.",
+   "say": "What do you mean by coefficient? Point to it.",
+   "dont": "Nod and record “different coefficient” as it is.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "ask students to explain the meaning of any terminology they use, such as coefficient or solution."
+  },
+  {
+   "id": "m2",
+   "activityId": "6.2",
+   "kind": "student-thinking",
+   "see": "A pair’s first sort is “x on the left” and “x on the right.” Their second sort is “big numbers” and “small numbers.”",
+   "means": "They sort by how the cards look. Neither sort separates a number added to each group from a number added once, which 6.3 needs.",
+   "say": "Pick two cards. What happens to x first in each?",
+   "dont": "Tell them to sort by parentheses.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Monitor for different ways groups choose to categorize the equations, but especially for categories that distinguish between these two types of expressions.",
+   "rehearse": true,
+   "criteria": [
+    "Sent the pair back to two of their own cards",
+    "Asked what each equation does to x",
+    "Didn’t name the parentheses category for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "6.2",
+   "kind": "routine-breakdown",
+   "routine": "Take Turns",
+   "see": "One partner holds all the cards and sorts them fast. The other partner watches and says nothing.",
+   "means": "The sort gets done, but only one student explains anything. The partner will have no category to describe in the discussion.",
+   "say": "Take turns: you place one, then your partner places and explains one.",
+   "dont": "Let it go because the sort is finished.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "limits the phenomenon where one student takes over and the other does not participate.",
+   "rehearse": true,
+   "criteria": [
+    "Gave each partner some of the cards",
+    "Asked the quiet partner to explain a card",
+    "Didn’t accept a finished sort as the goal"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "6.2",
+   "kind": "student-thinking",
+   "see": "In the discussion, a pair says: “Our categories are parentheses and no parentheses.”",
+   "means": "That is the split IM wants. They can say what it looks like, not yet what the parentheses do.",
+   "say": "What does the number outside the parentheses multiply?",
+   "dont": "Say “product of a number and a sum” for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Attend to the language that students use to describe their categories and equations, giving them opportunities to describe their equations more precisely."
+  },
+  {
+   "id": "m5",
+   "activityId": "6.3",
+   "kind": "run-routine",
+   "routine": "MLR6: Three Reads",
+   "see": "Story 1 is up. Story 2, the diagrams and the questions are covered. Students sit in the same groups.",
+   "means": "Three Reads (MLR 6) makes sure students know what Lin does with the flyers before anyone calculates. IM ends with ideas for a diagram or an equation.",
+   "say": "What is this story about? No numbers yet.",
+   "runSheet": [
+    {
+     "step": "Read 1: read Story 1 aloud. Ask what it is about, without numbers: Lin and volunteers hanging flyers."
+    },
+    {
+     "step": "Read 2: read it again. Ask for the important quantities: the number of volunteers, and flyers each."
+    },
+    {
+     "step": "Read 3: read once more. Ask how the story could be shown in a tape diagram or an equation."
+    },
+    {
+     "step": "Show Story 2, the diagrams and the questions. Start 5 minutes of quiet work.",
+     "minutes": 5
+    }
+   ],
+   "dont": "Show both diagrams first and let students match by the numbers.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Use the first read to orient students to the situation (Lin and volunteers are hanging flyers at school).",
+   "rehearse": true,
+   "criteria": [
+    "Kept the first read free of numbers",
+    "Named the quantities after the second read",
+    "Asked for a diagram or equation idea before work time"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "6.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR6: Three Reads",
+   "see": "On the first read, a student calls out: “90 divided by 3 is 30!”",
+   "means": "They calculate before they know what Lin does. 30 is each volunteer’s total in Story 1, but not the variable.",
+   "say": "Hold the numbers. What is Lin doing with the flyers?",
+   "dont": "Tell them 30 isn’t the answer and keep reading.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "To ensure that students know what they are being asked to do",
+   "rehearse": true,
+   "criteria": [
+    "Paused the calculating without judging it",
+    "Brought the class back to what Lin does",
+    "Didn’t say whether 30 was right"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "6.3",
+   "kind": "student-thinking",
+   "see": "A pair matches Story 1 with diagram A: “It says 12 and three volunteers. A has three x’s and a 12.”",
+   "means": "They match the numbers, which both diagrams share. In Story 1 every volunteer gets 12, so 12 belongs in each part.",
+   "say": "Who gets the 12 flyers in Story 1? Show me on the diagram.",
+   "dont": "Tell them it’s diagram B.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the pair back to the words of Story 1",
+    "Asked them to point to the 12 on the diagram",
+    "Didn’t give them the matching diagram"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "6.3",
+   "kind": "language",
+   "see": "In partner talk, a student points at diagram B and says: “This one, because the 12 is in all of them.”",
+   "means": "The match is right, and so is the reason. They need to say what the 12 is added to, and what y stands for.",
+   "byBand": {
+    "emerging": {
+     "say": "Who gets 12 flyers? Point to each one.",
+     "move": "They point to each part of diagram B and say “each volunteer, 12.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "On diagram B, they circle the 12 in each part and draw an arrow to “each volunteer” in Story 1."
+    },
+    "developing": {
+     "say": "The 12 is added to each what? Say it with the frame.",
+     "move": "With the supports for their level, they tell a partner what the 12 is added to and where it goes. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write the equation under diagram B and draw a box around the parentheses."
+    },
+    "expanding": {
+     "say": "Explain why the 12 goes inside the parentheses. What is y?",
+     "move": "They explain the equation from the story, then say what y stands for, and contrast Story 2. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They label each part of diagram B with words from the story: y flyers plus 12 flyers."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what the 12 is added to",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "6.3",
+   "kind": "student-thinking",
+   "see": "For Story 2, a student writes: “90 ÷ 3 = 30, and 30 − 12 = 18.”",
+   "means": "They undo the steps in the wrong order: that solves Story 1’s equation. In Story 2 the 12 is taken away first.",
+   "say": "Check it: three volunteers with 18 each, plus 12. Is that 90?",
+   "dont": "Tell them to subtract 12 first.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "6.1",
+   "type": "build",
+   "says": "“4(x + 3) = 9 is the only one where a side is just a product of two things.”",
+   "why": "They look at what each side of the equation is.",
+   "shows": "They see the structure of p(x + q), which 6.2 sorts by.",
+   "from": "im",
+   "evidence": "only one with a side that is only the product of two expressions"
+  },
+  {
+   "activityId": "6.1",
+   "type": "stretch",
+   "says": "“4 + 3x = 9 is the only one with a positive solution.”",
+   "why": "They solve, or reason about the solution, in each equation.",
+   "shows": "They see that the other three are equivalent.",
+   "from": "im",
+   "evidence": "possibly notice it's the only one with a positive solution"
+  },
+  {
+   "activityId": "6.2",
+   "type": "almost",
+   "says": "“x on the left” and “x on the right.”",
+   "why": "They sort by where things sit on the card.",
+   "shows": "They compare equations. What each one does to x is the next sort.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.2",
+   "type": "almost",
+   "says": "“Parentheses and no parentheses.”",
+   "why": "They see the split IM wants, by how it looks.",
+   "shows": "They separate the two forms. What the parentheses do is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.2",
+   "type": "build",
+   "says": "“These multiply a number by a sum. These add a number to a product.”",
+   "why": "They describe the categories with sum and product.",
+   "shows": "They can describe the two forms in IM’s terms.",
+   "from": "im",
+   "evidence": "one equation is the sum of a product and a number and the other is the product of a number and a sum."
+  },
+  {
+   "activityId": "6.3",
+   "type": "error",
+   "says": "Story 1 with diagram A: “Three x’s and a 12, like the story.”",
+   "why": "Both diagrams have a 3, a 12 and a 90, so the numbers don’t decide.",
+   "shows": "They read the numbers in the story. Who gets the 12 is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.3",
+   "type": "error",
+   "says": "Story 1: “3y + 12 = 90, so y = 26.”",
+   "why": "They add the 12 once, though each volunteer got 12.",
+   "shows": "They can write and solve px + q = r. Checking it against the story is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.3",
+   "type": "error",
+   "says": "Story 2: “90 ÷ 3 = 30, 30 − 12 = 18.”",
+   "why": "They undo the steps in the wrong order.",
+   "shows": "They know to undo each step. Checking the answer in the story shows the order.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.3",
+   "type": "almost",
+   "says": "Story 1: “y = 30.”",
+   "why": "They find each volunteer’s total, 90 ÷ 3, and stop.",
+   "shows": "They see three equal groups. What y stands for is next: the flyers after the 12.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.3",
+   "type": "build",
+   "says": "“Diagram B has 3 equal groups, but each group is a sum.”",
+   "why": "They compare the structure of the two diagrams.",
+   "shows": "They can say why diagram B goes with Story 1.",
+   "from": "im",
+   "evidence": "the other just has 3 equal groups, but each group is a sum."
+  },
+  {
+   "activityId": "6.3",
+   "type": "build",
+   "says": "“In Story 2 she gives each volunteer the same amount, and then there are some left over.”",
+   "why": "They compare what Lin does in the two stories.",
+   "shows": "They read the story for its structure, not only its numbers.",
+   "from": "im",
+   "evidence": "In the other story, she gives each volunteer the same amount, but then there are some left over."
+  },
+  {
+   "activityId": "6.3",
+   "type": "language",
+   "says": "“This one, because the 12 is in all of them.”",
+   "why": "The reason is ahead of the words for it.",
+   "shows": "They see the 12 in each part. “The 12 is added to each volunteer” is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "6.3",
+   "type": "stretch",
+   "says": "“For 3x + 12, multiply by 3 first, then add 12. For 3(y + 12), add 12 first.”",
+   "why": "They think about evaluating each expression for a value.",
+   "shows": "They see the order of operations in each form.",
+   "from": "im",
+   "evidence": "if we evaluated one expression for a value of the variable, we would multiply it by 3 first and then add 12."
+  }
+ ],
+ "predict": {
+  "context": "Students read two stories about Lin handing out 90 flyers to three volunteers. They match each story to a tape diagram, write an equation for each and find each variable.",
+  "question": "What will students’ story equations look like?",
+  "countQuestion": "How many students will write 3(y + 12) = 90 for Story 1?",
+  "countUnit": "students will write 3(y + 12) = 90 for Story 1.",
+  "tell": "If few do, students will match Story 1 to diagram A by its numbers. Ask who gets the 12: the fifth moment you’ll rehearse.",
+  "activityIds": [
+   "6.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR6: Three Reads",
+  "phase": "launch",
+  "produceToday": [
+   "parentheses",
+   "variable",
+   "equal parts",
+   "added to each",
+   "so",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "After the second read, they point to the volunteers and the flyers. In partner talk, they point to the 12 in each diagram. They can work it out first in any language they share with a partner.",
+    "frame": "The ___ is added to each ___, so I use parentheses.",
+    "does": "They can find the number each volunteer gets.",
+    "reaching": "Saying what the 12 is added to, and whether it needs parentheses.",
+    "stretch": "The ___ is added to each ___, so the equation is ___."
+   },
+   "developing": {
+    "entry": "After the third read, they tell a partner how they would draw Story 1. In partner talk, they explain each equation with their supports. They can work it out first in any language they share with a partner.",
+    "frame": "The ___ is added to each ___, so it goes inside the parentheses: ___.",
+    "does": "They can match a story to a diagram.",
+    "reaching": "Explaining where the 12 goes in each equation, and what the variable stands for.",
+    "stretch": "___ is a product of a number and a sum; ___ is a sum of a product and a number."
+   },
+   "expanding": {
+    "entry": "In partner talk, they explain both equations from the stories, say what each variable stands for, and check each solution. They can work it out first in any language they share with a partner.",
+    "frame": "The equation is ___, because in the story ___. The variable stands for ___.",
+    "does": "They can write an equation for each story.",
+    "reaching": "Explaining both equations from the stories, and contrasting where the added number goes.",
+    "stretch": "If the ___ were added only once, the equation would be ___, with no parentheses."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "6.1",
+   "note": "If short, take one reason for each equation from the groups, and press for structure."
+  },
+  {
+   "activityId": "6.2",
+   "note": "If short, do one sort only. Never cut sharing a sort that separates p(x + q) from px + q."
+  },
+  {
+   "activityId": "6.3",
+   "note": "Three Reads makes 15 minutes tight. If short, share one solution method per story. Never cut writing both equations."
+  }
+ ],
+ "neverCut": [
+  "A sort that separates the two forms",
+  "Three Reads before anyone calculates",
+  "Each student writes both story equations",
+  "Checking each solution against the 90 flyers"
+ ],
+ "inClass": {
+  "launch": "Both stories use the same numbers. The story decides where the 12 goes.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m6",
+   "m7",
+   "m8"
+  ],
+  "sequence": [
+   "A student who matched Story 1 to diagram B and can say who gets the 12",
+   "A student who wrote 3x + 12 = 90 and took away 12 first",
+   "A student who wrote 3(y + 12) = 90 and divided by 3 first"
+  ]
+ },
+ "beforeClass": [
+  "For the warm-up: the four equations for all to see.",
+  "For 6.2: print and cut the blackline master, 1 set for every 2 students, each set on its own color of paper if possible (IM).",
+  "For 6.3: Story 1 for all to see, with Story 2, the diagrams and the questions covered until the third read.",
+  "For the lesson synthesis: the two equations, 3x + 12 = 90 and 3(y + 12) = 90, to display (IM)."
+ ]
+}

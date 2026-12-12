@@ -1,0 +1,693 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 7.6.1.",
+  "Crux is 1.2, as in Premo’s layer. IM’s English-learner support for 1.2 is MLR2 Collect and Display, in the synthesis, so the synthesis card runs IM’s own support: record the words students use to explain their equations, and keep every block’s angles displayed. Three Reads is added at the launch, as at every crux.",
+  "CLO: imGoal is IM goal 3, copied verbatim. The cool-down (find x and y without a protractor, explain or show your reasoning) tests it. IM’s mode for goal 3 is orally, so the board says “out loud.” Goal 2 (adjacent angles that add up to 180 and 360 degrees) is carried by 1.3 and the lesson synthesis.",
+  "unit.json’s language progression names Lesson 1 for critique, which is the optional 1.4 (Priya and Tyler). The function here is justify, from goal 3. Precise terms: “degrees” (goal 1), “around a point” (IM’s answers) and “adjacent” (IM’s warm-up synthesis and lesson synthesis; receptive in IM’s terminology).",
+  "Frames say “___ adjacent ___ angles fit around a point” so they work for the hexagon, the triangle, the square, the right angles in IM’s student summary and the cool-down’s triangles. The second developing support, “fit in it exactly,” covers angles found from blocks inside another (1.3).",
+  "Exemplar checked: 3 × 120 = 360. Posted sentence uses IM’s student summary (four right angles around a point, 4 × 90 = 360). Lesson-synthesis check uses practice problem 3 (a square and two octagon angles around a point): 360 − 90 = 270, 270 ÷ 2 = 135. No cool-down numbers in the check.",
+  "Three Reads reads the task itself; 1.2 has no story. Read 1 asks what students will do, read 2 what can be counted or measured (copies, degrees), read 3 how fitting copies around a point helps. IM’s launch (the three square figures and the 360-degree turn) comes first.",
+  "Timing: 1.2 is 15 minutes in IM, with IM’s launch, work time and a synthesis that writes equations. Three Reads adds about 2 minutes; a reviewer should check it fits.",
+  "NEW student work, Premo’s: “It’s 120. ’Cause three fit” (m5) and the wide tan angle read by eye as 120 (m8). The other moments are IM’s on Premo’s page.",
+  "Non-crux activities carry no language supports (D7). Card figures are described in plain words, since IM’s figures are images."
+ ],
+ "story": "Lesson 1 opens the unit’s study of angles: right, straight and all the way around a point. Lesson 2 names adjacent angles that make a right or straight angle.",
+ "previous": "Students drew and measured angles in grade 4 and solved equations in Unit 6. Today they find angles without a protractor, using 360 degrees around a point.",
+ "clo": {
+  "imGoal": "Use reasoning about adjacent angles to determine the angle measures of pattern blocks, and justify (orally) the reasoning.",
+  "function": "justify",
+  "functions": [
+   "Justify/support"
+  ],
+  "demand": "Justify an angle’s measure: which adjacent angles fit together, around a point or inside it, and what they add to.",
+  "mortar": [
+   "so",
+   "because",
+   "add to",
+   "fit",
+   "each"
+  ],
+  "noticing": "Compare “’Cause three fit” with “Three adjacent hexagon angles fit around a point.” Which one tells a listener what fits where?",
+  "board": {
+   "content": "We will find the angles inside pattern blocks by fitting copies together around a point.",
+   "language": "We will justify, out loud, each angle’s measure in “degrees” using angles that fit “around a point.”"
+  },
+  "mode": "out loud",
+  "precise": [
+   "degrees",
+   "around a point",
+   "adjacent"
+  ],
+  "informal": [
+   "fit",
+   "corner",
+   "all the way around",
+   "the wide angle",
+   "the narrow angle"
+  ],
+  "exemplar": "Three adjacent hexagon angles fit around a point with no gaps, so they add to 360 degrees. Each angle is 120 degrees, because 360 ÷ 3 = 120.",
+  "lookFor": "x is 72 and y is 54, with reasons: five adjacent x angles fit around a point, so 5x = 360. Two y angles and one x angle make a straight angle, so 2y + 72 = 180.",
+  "posted": {
+   "sentence": "Two lines make four equal adjacent angles around a point, so they add to 360 degrees. Each is a right angle, 90 degrees, because 360 ÷ 4 = 90."
+  },
+  "progressionNote": "IM’s unit progression names Lesson 1 for critique: reasoning about measuring angles. That is the optional 1.4; the crux’s goal is justify."
+ },
+ "activities": [
+  {
+   "id": "1.1",
+   "strategies": [
+    "Compare the turn at each vertex and ignore side length: a and b are the same size (IM).",
+    "Hold an Angle Window over each vertex to compare (IM).",
+    "Add the adjacent angles: angle DAB is 60 + 50 = 110 degrees, so it is obtuse (IM)."
+   ],
+   "barriers": [
+    "Three angles share vertex A, so “angle A” is not specific enough (IM).",
+    "Words: “obtuse,” “vertex,” “adjacent.”"
+   ],
+   "misconceptions": [
+    "Saying angle b is bigger because its sides are longer (IM).",
+    "Saying there is no obtuse angle, looking only at angles DAC and CAB (IM)."
+   ],
+   "backPocket": [
+    "Look only at the corner. Which one opens wider?",
+    "Are those the only two angles at A?"
+   ],
+   "momentIds": [
+    "m1",
+    "m2"
+   ],
+   "grouping": "Alone: 1 minute of quiet work, then the whole class (IM).",
+   "monitor": "Look for students who use different names for the same angle (IM).",
+   "momentCriteria": {
+    "m2": [
+     "Asked about the other angles at A",
+     "Let the student find the angle from D to B",
+     "Didn’t give them the 110"
+    ]
+   }
+  },
+  {
+   "id": "1.2",
+   "strategies": [
+    "Three hexagons around a point: 360 ÷ 3 = 120 degrees (IM).",
+    "Copies of one angle around a point: triangle 360 ÷ 6 = 60, square 360 ÷ 4 = 90 (IM).",
+    "Fit known angles inside another: two triangle angles fill a hexagon corner, 60 + 60 = 120 (IM).",
+    "Tan rhombus: two narrow angles make a triangle angle, so 30 each; five narrow angles fill the wide one, 150 (IM).",
+    "Match to known blocks: the blue rhombus and the trapezoid have 60 and 120, like the triangle and hexagon (IM).",
+    "Check a second way: a square and a triangle fill the wide tan angle, 90 + 60 = 150."
+   ],
+   "barriers": [
+    "Words: “unique,” “vertex,” “degree measure,” “gaps or overlaps.”",
+    "Remembering that all the way around a point is 360 degrees (IM).",
+    "Seeing which angles meet at the point when several blocks are there."
+   ],
+   "misconceptions": [
+    "Dividing 360 by the number of blocks at a point when their angles differ, as with four blue rhombuses (IM).",
+    "Not knowing how to find an angle without a protractor: forgetting a complete turn is 360 degrees (IM).",
+    "Reading the wide tan angle by eye as the hexagon’s 120.",
+    "Saying “three fit” without saying what fits where, or what the angles add to."
+   ],
+   "backPocket": [
+    "Are all four angles at that point the same size?",
+    "How many degrees is all the way around a point?",
+    "Lay it on the hexagon’s corner. Does it fit exactly?",
+    "Three what fit? Where? What do they add to?"
+   ],
+   "momentIds": [
+    "m4",
+    "m5",
+    "m7"
+   ],
+   "grouping": "Groups of 3–4 with pattern blocks: IM’s launch with the squares, Three Reads, work time, then the whole class (IM).",
+   "monitor": "Look for groups who reason like the launch, and who use one block’s angle to find another’s, like triangles in a hexagon corner (IM). Note who checks a measure two ways."
+  },
+  {
+   "id": "1.3",
+   "strategies": [
+    "Build each angle from known blocks: a is one hexagon angle or two triangle angles, 120 (IM).",
+    "b is a hexagon angle and a square angle together: 120 + 90 = 210 (IM).",
+    "c is three triangle angles together: 180 (IM).",
+    "Use only the narrow tan angle: 4, 7 and 6 of them make a, b and c (IM).",
+    "Straight angles from blocks: two squares, a triangle and a hexagon, six narrow tan angles, and more (IM)."
+   ],
+   "barriers": [
+    "Focusing on the right angle when several blocks are involved (IM).",
+    "Words: “straight angle,” “combination.”"
+   ],
+   "misconceptions": [
+    "Saying b is 150, measuring the angle on the other side (IM).",
+    "Seeing c as just a line, not an angle (IM).",
+    "Stopping at one combination for a straight angle (IM)."
+   ],
+   "backPocket": [
+    "Where is the arc? Which side does it open to?",
+    "Remember the six triangles around a point? Show me half.",
+    "What other blocks could make the same straight angle?"
+   ],
+   "momentIds": [
+    "m9"
+   ],
+   "grouping": "Alone: 2–3 minutes of quiet work, then partners, then the whole class (IM).",
+   "monitor": "Look for students who use different combinations of blocks to form a straight angle (IM)."
+  },
+  {
+   "id": "1.4",
+   "strategies": [
+    "Check the type of angle first: angle TUS is acute, so 40 degrees, not 140 (IM).",
+    "Find the scale that starts at 0 on side UT, and read that one (IM)."
+   ],
+   "barriers": [
+    "The protractor has two sets of numbers (IM).",
+    "Words: “agree,” “reasoning,” “protractor.”"
+   ],
+   "misconceptions": [
+    "Agreeing with Tyler: reading 140 from the wrong end of the protractor (IM).",
+    "Saying both could be right because both numbers are on the protractor."
+   ],
+   "backPocket": [
+    "Is angle TUS acute, right or obtuse?",
+    "Where is there an angle that measures 140 degrees in this figure?"
+   ],
+   "momentIds": [
+    "m11"
+   ],
+   "grouping": "Pairs: 2–3 minutes of quiet think time, then partners, then the whole class (IM).",
+   "monitor": "Listen for who checks the reading against the angle’s size, and who names the other scale (IM).",
+   "momentCriteria": {
+    "m11": [
+     "Asked whether the angle is acute or obtuse",
+     "Let the student find the 0 on side UT",
+     "Didn’t name the right scale for them"
+    ]
+   }
+  }
+ ],
+ "crux": {
+  "threeReads": [
+   {
+    "focus": "The situation",
+    "say": "Listen as I read. What will we do with the blocks? No numbers yet.",
+    "listenFor": "Trace each block, then fit copies around one point with no gaps or overlaps, and find the angles."
+   },
+   {
+    "focus": "What can be counted or measured",
+    "say": "Read it again. What can we count or measure here?",
+    "listenFor": "How many copies fit around the point, and each angle’s measure in degrees. Some blocks have 1 angle measure, some 2."
+   },
+   {
+    "focus": "Ways to solve it",
+    "say": "Read once more. How could fitting copies around a point help?",
+    "listenFor": "All the way around a point is 360 degrees, from the launch. The copies that fit share it."
+   }
+  ],
+  "release": {
+   "successCriteria": "Find every angle in every block. For each one, say which angles fit together and what they add to.",
+   "say": "Find each angle, then say how you know it.",
+   "talkMoments": [
+    "After the hexagon question, group members tell each other how they found its angle, using the supports for their level.",
+    "Before the synthesis, each group picks one angle they found a second way and rehearses how to say it."
+   ],
+   "byBand": {
+    "emerging": {
+     "supports": [
+      "___ copies of the ___ angle fit around a point, so each angle is ___ degrees.",
+      "The ___ angle is the same as ___ adjacent ___ angles."
+     ],
+     "frame": "___ copies of the ___ angle fit around a point, so each angle is ___ degrees.",
+     "stretch": "All the way around is ___ degrees, so each angle is ___ divided by ___.",
+     "nonverbal": "They trace a circle around the point with a finger, then tap each angle that meets there and hold up fingers for how many."
+    },
+    "developing": {
+     "supports": [
+      "___ adjacent ___ angles fit around a point, so they add to ___ degrees. Each angle is ___ degrees, because ___.",
+      "The ___ angle is ___ degrees, because ___ adjacent ___ angles fit in it exactly."
+     ],
+     "frame": "___ adjacent ___ angles fit around a point, so they add to ___ degrees. Each angle is ___ degrees, because ___.",
+     "stretch": "I checked it another way: ___ adjacent ___ angles also fit in the ___ angle exactly.",
+     "nonverbal": "They mark each angle at the point on their tracing and write the equation beside it."
+    },
+    "expanding": {
+     "supports": [
+      "I know the ___ angle is ___ degrees, because ___ adjacent ___ angles fit ___, and they add to ___ degrees."
+     ],
+     "bank": [
+      "degrees",
+      "around a point",
+      "adjacent",
+      "fit",
+      "add to",
+      "so",
+      "because"
+     ],
+     "frame": "I know the ___ angle is ___ degrees, because ___ adjacent ___ angles fit ___, and they add to ___ degrees.",
+     "stretch": "Four blocks fitting around a point doesn’t mean each angle is a fourth of the turn, because ___.",
+     "nonverbal": "They show a check with blocks, such as two triangles laid in one hexagon corner."
+    }
+   }
+  },
+  "synthesis": {
+   "routine": "MLR2: Collect and Display",
+   "steps": [
+    "Call on groups from the most common reasoning, the square and hexagon, to the most creative (IM).",
+    "Write each group’s words on the chart as they say them, with an equation that matches their words (IM).",
+    "Add the precise words beside theirs: “degrees,” “around a point,” “adjacent.”",
+    "Ask how one block’s angle helped find another’s. Let students connect them.",
+    "Keep every block’s angle measures up for the rest of the lesson (IM)."
+   ],
+   "prompt": "How did you find the angle in this block? How do you know?",
+   "sounds": "Six adjacent triangle angles fit around a point, so they add to 360 degrees. Each angle is 60 degrees, because 360 ÷ 6 = 60."
+  }
+ },
+ "lessonSynthesis": {
+  "ideas": [
+   "A right angle is 90 degrees, a straight angle is 180 degrees, and all the way around a point is 360 degrees (IM).",
+   "Adjacent angles share a vertex and a side, and their measures add: a 60-degree and a 120-degree angle make a straight angle (IM).",
+   "When copies of one angle fit around a point, each is 360 divided by the number of copies: three hexagons, 120 each.",
+   "We can check an angle a second way, with blocks we already know."
+  ],
+  "pointTo": "Point to the chart of every block’s angles, with how groups knew each one. Then ask IM’s two questions.",
+  "check": {
+   "question": "In a pattern of regular octagons, a square’s corner and two octagon corners fit around a point. What does one octagon angle measure? Justify it.",
+   "sounds": "A 90-degree square angle and two adjacent octagon angles fit around a point, so they add to 360 degrees. The two octagon angles make 270 degrees, so each is 135 degrees."
+  }
+ },
+ "beforeClass": [
+  "One set of pattern blocks per group of 3–4: at least 3 yellow hexagons and 6 of each other block (IM).",
+  "Blank paper and scissors, so students can tear an Angle Window for the warm-up (IM).",
+  "For 1.2’s launch: the three square figures for all to see, or squares from the pattern blocks (IM).",
+  "For the release: have the supports for your students’ levels ready to post or hand out.",
+  "For the synthesis: chart paper with a picture of each block, to write students’ reasoning and keep up all lesson.",
+  "For 1.4, if you teach it: protractors and the protractor picture for all to see (IM)."
+ ],
+ "cuts": [
+  {
+   "activityId": "1.4",
+   "note": "Optional in IM. Skip it if 1.2 or 1.3 runs long; the cool-down doesn’t use a protractor."
+  },
+  {
+   "activityId": "1.1",
+   "note": "If short, poll the first question and name angle DAB together. Keep it to 5 minutes."
+  },
+  {
+   "activityId": "1.3",
+   "note": "If short, do the three angles and share two straight-angle combinations, each with an equation."
+  },
+  {
+   "activityId": "1.2",
+   "note": "If short, keep the launch turn brief. Never cut displaying every block’s angles with how groups knew."
+  }
+ ],
+ "rehearsal": [
+  {
+   "id": "math:1.1",
+   "activityId": "1.1",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the warm-up yourself",
+   "where": "Before class. Try the warm-up students start with.",
+   "show": [
+    "Which angle is bigger?",
+    "Two angles: a has short sides, b has long sides.",
+    "Identify an obtuse angle in the diagram.",
+    "Segments AD, AC and AB meet at point A. Angle DAC is marked 60 degrees, and angle CAB is marked 50 degrees."
+   ],
+   "ask": "Answer both questions. Then name the obtuse angle so no one can mix it up.",
+   "aim": "Know the two angles match, and the obtuse angle’s name and measure.",
+   "notes": [
+    "IM: neither angle is bigger; both have the same measure.",
+    "IM: angle DAB (or angle BAD) is obtuse, 110 degrees, because 60 + 50 = 110."
+   ],
+   "checks": [
+    "Said neither angle is bigger",
+    "Found angle DAB as 60 plus 50, or 110 degrees",
+    "Named it with three points, not angle A"
+   ]
+  },
+  {
+   "id": "m1",
+   "activityId": "1.1",
+   "kind": "moment",
+   "momentId": "m1",
+   "type": "student",
+   "name": "A student says the angle with longer sides is bigger",
+   "where": "About 2 minutes into Activity 1.1. The class is polling the first question.",
+   "show": [
+    "Two angles: a has short sides, b has long sides."
+   ],
+   "student": "A student says: “b is bigger. Its lines are way longer.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student compares the turn at each vertex, not the sides.",
+   "say": [
+    "Look only at the corner. Which one opens wider?"
+   ],
+   "goingOn": "They compare the drawings, a fair start. An angle’s size is the turn between its sides, not how long the sides are drawn.",
+   "avoid": "Telling them the angles are the same.",
+   "ifNot": "If you hold an Angle Window over each corner, what do you see?",
+   "checks": [
+    "Sent the student to the turn at the vertex",
+    "Offered a way to compare, like the Angle Window",
+    "Didn’t say the angles are the same"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "1.1",
+   "kind": "moment",
+   "momentId": "m2",
+   "type": "student",
+   "name": "A student finds no obtuse angle",
+   "where": "About 3 minutes into Activity 1.1. The second figure is up for the class.",
+   "show": [
+    "Angle DAC is marked 60 degrees, and angle CAB is marked 50 degrees."
+   ],
+   "student": "A student says: “No obtuse angle. 60 and 50 are both acute.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student finds the larger angle from side AD to side AB.",
+   "say": [
+    "Are those the only two angles at A?"
+   ],
+   "goingOn": "They read the two marked angles correctly. They don’t yet see the larger angle the two make together, from D to B.",
+   "avoid": "Telling them the obtuse angle measures 110 degrees.",
+   "ifNot": "What angle do you get from side AD all the way to side AB?",
+   "checks": [
+    "Asked about the other angles at A",
+    "Let the student find the angle from D to B",
+    "Didn’t give them the 110"
+   ]
+  },
+  {
+   "id": "math:1.2",
+   "activityId": "1.2",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the pattern block task yourself",
+   "where": "Before class. Solve the main task students do today.",
+   "show": [
+    "Trace one copy of every different pattern block. Each block contains either 1 or 2 angles with different degree measures. Which blocks have only 1 unique angle? Which have 2?",
+    "If you trace three copies of the hexagon so that one vertex from each hexagon touches the same point, as shown, they fit together without any gaps or overlaps. Use this to figure out the degree measure of the angle inside the hexagon pattern block.",
+    "Three hexagons meet at one point, an angle of each marked with a question mark.",
+    "Figure out the degree measure of all of the other angles inside the pattern blocks that you traced in the first question. Be prepared to explain your reasoning."
+   ],
+   "ask": "Answer all three questions with blocks. Then say how you know each angle.",
+   "aim": "Know every block’s angles, and a way to justify each one.",
+   "notes": [
+    "IM: one angle measure: hexagon, triangle, square. Two: trapezoid and both rhombuses.",
+    "IM: hexagon 120, triangle 60, square 90, tan rhombus 30 and 150, blue rhombus 60 and 120, trapezoid 60 and 120 (degrees)."
+   ],
+   "checks": [
+    "Found 120 degrees for the hexagon from three copies",
+    "Found 30 and 150 degrees for the tan rhombus",
+    "Said how you knew each angle, not only the number"
+   ]
+  },
+  {
+   "id": "launch:1.2",
+   "activityId": "1.2",
+   "kind": "rounds",
+   "type": "routine",
+   "routine": "MLR6: Three Reads",
+   "language": true,
+   "name": "Read the pattern block task three times",
+   "where": "Start of Activity 1.2. IM’s launch with the squares is done, blocks are out, and the task is up.",
+   "show": [
+    "Trace one copy of every different pattern block. Each block contains either 1 or 2 angles with different degree measures. Which blocks have only 1 unique angle? Which have 2?",
+    "If you trace three copies of the hexagon so that one vertex from each hexagon touches the same point, as shown, they fit together without any gaps or overlaps. Use this to figure out the degree measure of the angle inside the hexagon pattern block."
+   ],
+   "ask": "Read the task aloud three times. Ask one question after each read. Nobody traces yet.",
+   "aim": "Students know what to do and what to measure before they start tracing.",
+   "rounds": [
+    {
+     "ask": "You’ve read it once. What do you ask?",
+     "aim": "Students say what they will do with the blocks, with no numbers."
+    },
+    {
+     "ask": "You’ve read it twice. What do you ask?",
+     "aim": "Students name what to count and measure: copies and degrees."
+    },
+    {
+     "ask": "You’ve read it three times. What do you ask?",
+     "aim": "Students say how fitting copies around a point could give an angle."
+    }
+   ],
+   "checks": [
+    "Read 1: asked what we will do, without numbers",
+    "Read 2: asked what can be counted or measured",
+    "Read 3: asked how fitting copies around a point helps"
+   ],
+   "why": "Three Reads makes sure students know what they are asked to do. Naming copies and degrees first sets up the reasoning from 360 degrees.",
+   "runIt": [
+    "Read 1: read the task aloud. Ask what we will do, without numbers.",
+    "Read 2: read it again. Ask what can be counted or measured; amplify copies and degrees.",
+    "Read 3: read once more. Ask how fitting copies around a point could help.",
+    "Start work time with the hexagon question."
+   ]
+  },
+  {
+   "id": "release:1.2",
+   "activityId": "1.2",
+   "kind": "release",
+   "type": "send",
+   "routine": "MLR8: Discussion Supports",
+   "language": true,
+   "name": "Send groups to find every angle",
+   "where": "About 4 minutes into Activity 1.2. Three Reads just ended. Groups are about to trace.",
+   "ask": "What must every group find and say? What do you tell the class?",
+   "aim": "Groups find each angle and say how they know it.",
+   "say": [
+    "Find each angle, then say how you know it."
+   ],
+   "notes": [
+    "Success criteria: Find every angle in every block. For each one, say which angles fit together and what they add to.",
+    "When groups talk: after the hexagon question, and before the synthesis.",
+    "They use the supports for their level, posted by level."
+   ],
+   "checks": [
+    "Said every angle needs a reason, not only a number",
+    "Pointed to the supports for each level on the board",
+    "Told groups to check an angle a second way"
+   ],
+   "sounds": "Three adjacent hexagon angles fit around a point with no gaps, so they add to 360 degrees. Each angle is 120 degrees, because 360 ÷ 3 = 120.",
+   "why": "IM asks students to be prepared to explain their reasoning. Saying how they know, not just the number, gives the synthesis words to collect."
+  },
+  {
+   "id": "m4",
+   "activityId": "1.2",
+   "kind": "moment",
+   "momentId": "m4",
+   "type": "student",
+   "name": "A group says the blue rhombus angles are 90",
+   "where": "About 7 minutes into Activity 1.2. Groups are fitting blocks around a point.",
+   "show": [
+    "Their tracing: four blue rhombuses around one point, two wide angles and two narrow ones.",
+    "Their page: “4 fit, so each angle is 90.”"
+   ],
+   "student": "A group says four blue rhombuses fit around a point, so each angle is 90.",
+   "ask": "What do you say to this group?",
+   "aim": "The group sees two wide and two narrow angles meet at the point.",
+   "say": [
+    "Are all four angles at that point the same size?"
+   ],
+   "goingOn": "Fitting four around a point is real reasoning. But two wide and two narrow angles meet there, so they are not each a fourth of 360.",
+   "avoid": "Telling them the angles are 60 and 120.",
+   "ifNot": "Which block you already know fits in the narrow angle?",
+   "checks": [
+    "Asked the group to compare the angles at the point",
+    "Asked them to check it another way",
+    "Didn’t give them the rhombus’s angles"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "1.2",
+   "kind": "levels",
+   "type": "language",
+   "momentId": "m5",
+   "language": true,
+   "name": "Help a student say how they found the hexagon’s angle",
+   "where": "About 9 minutes into Activity 1.2. Group members are telling each other how they found the hexagon’s angle.",
+   "show": [
+    "Three hexagons traced around one point.",
+    "Their page: “120.”",
+    "The supports for each level are on the board."
+   ],
+   "student": "A student taps the three hexagons: “It’s 120. ’Cause three fit.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student says what fits around the point and what the angles add to.",
+   "say": [
+    "What do the three angles add to? Say it with the frame."
+   ],
+   "goingOn": "The measure is right, and so is the idea. They need to say what fits where, and what the angles add to.",
+   "ifNot": "How many degrees is all the way around the point where they meet?",
+   "sounds": "Three adjacent hexagon angles fit around a point, so they add to 360 degrees. Each angle is 120 degrees, because 360 ÷ 3 = 120.",
+   "checks": [
+    "Asked every level what fits and what it adds to",
+    "Gave their level’s supports or a way in without words",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "synth:1.2",
+   "activityId": "1.2",
+   "kind": "synthesis",
+   "type": "routine",
+   "routine": "MLR2: Collect and Display",
+   "language": true,
+   "name": "Collect how groups found each angle",
+   "where": "About 11 minutes into Activity 1.2. Work time is over. A chart with a picture of each block is up.",
+   "show": [
+    "Chart: hexagon · triangle · square · tan rhombus · blue rhombus · trapezoid, each with space for its angles and how groups knew."
+   ],
+   "ask": "Groups share how they found each angle. What do you write, and what do you ask?",
+   "aim": "Students see each angle justified on the chart, and connect blocks.",
+   "notes": [
+    "IM: sequence from most common (like the square and hexagon) to most creative.",
+    "IM: make your equation match the words students use, such as 6 × 60 = 360 or 360 ÷ 6 = 60 for six triangles.",
+    "IM: it is okay if students didn’t think back to 360 degrees for every angle."
+   ],
+   "say": [
+    "How did you find the angle in this block? How do you know?",
+    "How did one block’s angle help you find another’s?"
+   ],
+   "checks": [
+    "Wrote each group’s reasoning in their own words",
+    "Added an equation that matched their words",
+    "Let students connect one block to another"
+   ],
+   "sounds": "Six adjacent triangle angles fit around a point, so they add to 360 degrees. Each angle is 60 degrees, because 360 ÷ 6 = 60.",
+   "avoid": "Writing one tidy list of measures yourself, with no reasons.",
+   "ifNot": "Where on the hexagon do you see the triangle’s angle?",
+   "why": "IM records the words students use to explain their equations, and keeps every block’s angles displayed. Students reuse that reasoning in 1.3 and the cool-down.",
+   "runIt": [
+    "Call on groups from the most common reasoning to the most creative.",
+    "Write each group’s words as they say them, with a matching equation.",
+    "Add “degrees,” “around a point,” “adjacent” beside their words.",
+    "Ask how one block’s angle helped find another’s. Keep the chart up."
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "1.2",
+   "kind": "moment",
+   "momentId": "m7",
+   "type": "decision",
+   "name": "Write the reasoning, not only the number",
+   "where": "About 12 minutes into Activity 1.2. Groups are sharing at the chart.",
+   "show": [
+    "Chart so far: “square: 90.”"
+   ],
+   "student": "A student says: “Two triangles fit in the hexagon’s corner, so it’s 120.”",
+   "ask": "What do you write on the chart, and what do you say?",
+   "aim": "The chart keeps the student’s reasoning, not only the number.",
+   "say": [
+    "Say that again. I’m writing down how you knew."
+   ],
+   "why": "IM records the words students use to explain their equations. The reasoning on the chart is what students reuse in 1.3 and the cool-down.",
+   "checks": [
+    "Wrote the student’s reasoning, not only the number",
+    "Added an equation that matched their words",
+    "Didn’t rush on to the next block"
+   ]
+  },
+  {
+   "id": "math:1.3",
+   "activityId": "1.3",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the straight angle task yourself",
+   "where": "Before class. Solve the second activity.",
+   "show": [
+    "Use pattern blocks to determine the measure of each of these angles.",
+    "Three angles: a, an obtuse angle; b, marked with an arc on the side wider than a straight line; c, a straight angle.",
+    "If an angle has a measure of \\(180^\\circ\\), then its sides form a straight line. An angle that forms a straight line is called a straight angle. Find as many different combinations of pattern blocks as you can that make a straight angle."
+   ],
+   "ask": "Find a, b and c with blocks. Then find three combinations of blocks that make a straight angle.",
+   "aim": "Know all three angles, and several ways to make a straight angle.",
+   "notes": [
+    "IM: a is 120 degrees, b is 210 degrees, c is 180 degrees.",
+    "IM’s straight angles include a triangle and a hexagon, two squares, three triangles and six narrow tan angles."
+   ],
+   "checks": [
+    "Found 120, 210 and 180 degrees",
+    "Built b from a hexagon angle and a square angle",
+    "Wrote an equation for each straight angle"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "1.3",
+   "kind": "moment",
+   "momentId": "m9",
+   "type": "student",
+   "name": "A student says angle b is 150",
+   "where": "About 4 minutes into Activity 1.3. Partners are comparing the three angles.",
+   "show": [
+    "Angle b: the arc is on the side wider than a straight line.",
+    "Their page: “b = 150.”"
+   ],
+   "student": "A student says angle b is 150 degrees.",
+   "ask": "What do you say to this student?",
+   "aim": "The student measures the angle on the side the arc marks.",
+   "say": [
+    "Where is the arc? Which side does it open to?"
+   ],
+   "goingOn": "They measured the angle on the other side of the sides. The arc marks the side that is more than 180 degrees.",
+   "avoid": "Telling them to subtract from 360.",
+   "ifNot": "Which blocks fill the side where the arc is?",
+   "checks": [
+    "Sent the student to the arc",
+    "Asked which side the angle opens to",
+    "Didn’t give them the 210"
+   ]
+  },
+  {
+   "id": "math:1.4",
+   "activityId": "1.4",
+   "kind": "math",
+   "type": "task",
+   "name": "Do the protractor task yourself",
+   "where": "Before class. Solve the optional task.",
+   "show": [
+    "Tyler and Priya were both measuring angle \\(TUS\\).",
+    "A protractor with its center at U. Side UT runs along the bottom to T. Side US crosses the scale where it reads 40 and 140.",
+    "Priya thinks the angle measures 40 degrees. Tyler thinks the angle measures 140 degrees. Do you agree with either of them? Explain your reasoning."
+   ],
+   "ask": "Who do you agree with? Explain it the way a strong student would.",
+   "aim": "Know the angle’s measure, and how to tell 140 is unreasonable.",
+   "notes": [
+    "IM: I agree with Priya, since the angle clearly measures less than 90 degrees. Tyler measured from the wrong end of the protractor."
+   ],
+   "checks": [
+    "Agreed with Priya: 40 degrees",
+    "Said the angle is less than 90 degrees",
+    "Said Tyler read from the wrong end"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "1.4",
+   "kind": "moment",
+   "momentId": "m11",
+   "type": "student",
+   "name": "A student agrees with Tyler",
+   "where": "About 5 minutes into Activity 1.4. Pairs are sharing who they agree with.",
+   "show": [
+    "Side US crosses the scale where it reads 40 and 140."
+   ],
+   "student": "A student says: “Tyler’s right. The line goes through 140.”",
+   "ask": "What do you say to this student?",
+   "aim": "The student checks the reading against the angle’s size.",
+   "say": [
+    "Is angle TUS acute, right or obtuse?"
+   ],
+   "goingOn": "They read the line where it crosses the scale, a real skill. The protractor has two scales, and side UT sits at 0 on the outer one.",
+   "avoid": "Telling them which scale to read.",
+   "ifNot": "Where is there an angle that measures 140 degrees in this figure?",
+   "checks": [
+    "Asked whether the angle is acute or obtuse",
+    "Let the student find the 0 on side UT",
+    "Didn’t name the right scale for them"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+  "code": "7.8.1",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Compare outcomes for different experiments, predict which experiment is more likely to produce a desired result, and justify (orally and in writing) the prediction.",
+    "Describe (orally) how we can use the outcomes from previous experiments to help determine the relative likelihood of future events."
+  ],
+  "clo": {
+    "content": "Students will use results from a game to predict which bag is more likely to win.",
+    "language": "Students will justify, out loud and in writing, why one choice is more likely than another."
+  },
+  "frames": [
+    "The ___ bag is more likely because ___ out of ___ were ___.",
+    "The ___ bag is less likely because ___."
+  ],
+  "lessonSynthesis": [
+    "Ask students, \"What are some examples of times you have predicted what will happen in the future based on what you have seen happen in the past?\"",
+    "Tell students that in the first half of this unit they will learn about different ways to determine how likely events are to happen. Examining previous results is one of the ways."
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "Jada should use the tank of golf balls. Explanations vary. Sample explanation: From the tank of table tennis balls, Jada only got 2 even numbers out of the 10 she chose. From the tank of golf balls, she got 7 even numbers out of the 10 she chose. There seems to be a better chance of her getting even numbered balls from the tank that has golf balls."
+      ],
+      "strongSentence": "The tank of golf balls is more likely because 7 out of 10 were even. The tank of table tennis balls is less likely because only 2 out of 10 were even.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 32,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "1.1": {
+      "stamp": "We can’t know for certain what the next fish will be. But past results help us predict: most fish caught were bluegills, so a bluegill is most likely.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Sample response: I think Andre will pull out a bluegill. They have mostly caught bluegills, so it seems like the next one will probably be a bluegill, too."
+        ],
+        "strongSentence": "The bluegill is more likely because 9 out of 10 fish were bluegills. The yellow perch is less likely because only 1 out of 10 was a perch.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 28,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Choose bluegill, because most fish caught so far were bluegills (IM).",
+        "Say no answer is certain: the next fish could still be a yellow perch (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Saying the next fish has to be a bluegill.",
+          "bpq": "Could the next fish be a yellow perch?"
+        },
+        {
+          "error": "Voting yellow perch because a perch is “due” after so many bluegills.",
+          "bpq": "What have they caught most often? What might that mean?"
+        }
+      ],
+      "reads": {
+        "r1": "Andre and his dad are fishing. We guess what kind of fish comes next.",
+        "r2": "2 hours of fishing. 9 bluegills and 1 yellow perch so far.",
+        "r3": "Choose a fish and explain why, using what they have caught."
+      },
+      "monitor": {
+        "directionsCfs": "Choose a fish and explain your reasoning from what they have caught so far.",
+        "grouping": "Quiet think time, then a class poll and reasons (IM).",
+        "strategies": "Who uses the 9 bluegills and 1 yellow perch as their reason. Who says the next fish is certain, and who says a perch is due."
+      },
+      "synthesis": {
+        "prompts": [
+          "Who thinks the next fish will be a bluegill? A yellow perch? Something else?",
+          "Why did you vote that way?",
+          "Can we know for certain what the next fish will be?"
+        ],
+        "stamps": [
+          "No single answer can be certain, but previous results can help inform the likelihood of future outcomes (IM).",
+          "Based on the results we have, a bluegill is most likely next (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Could the next fish be a yellow perch?” If they stall: “They caught 1 yellow perch already. Could it happen again?” Let the student say most likely, not certain.",
+        "Ask: “What have they caught most often? What might that mean?” If they stall: “If you fished in this lake, which fish would you expect most?” Let the student use the results."
+      ]
+    },
+    "1.2": {
+      "stamp": "The blocks a group picked tell us about a bag; the points changed by round. A bag that gave more matching blocks in the same number of turns is more likely to win.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Sample response:",
+          "| | What color bag? | person 1's score | person 2's score | person 3's score | person 4's score",
+          "| round 1 | Green | 3 | 2 | 3 | 3",
+          "| round 2 | Blue | 8 | 10 | 8 | 6",
+          "| round 3 | Red | 3 | 6 | 6 | 3"
+        ],
+        "strongSentence": "The green bag is more likely because 11 out of 16 were green. The red bag is less likely because only 6 out of 16 were red.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 27,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Keep track of the matching blocks in each round, not just the points.",
+        "Turn points back into blocks: a round 2 score counts 2 points a block.",
+        "Choose the bag that gave the most matching blocks in the same number of turns (IM).",
+        "Once the bags are open, compare the matching blocks with the other blocks in each bag."
+      ],
+      "pairs": [
+        {
+          "error": "Choosing the bonus bag by the points scored in earlier rounds (IM).",
+          "bpq": "What is a block from any bag worth now?"
+        },
+        {
+          "error": "Giving a reason with no results in it, like “green is good.”",
+          "bpq": "Good how? What did you pick from the green bag?"
+        },
+        {
+          "error": "Comparing only the matching blocks once the bags are open: 9 green, 8 blue.",
+          "bpq": "How many blocks in each bag are not the bag’s color?"
+        },
+        {
+          "error": "Trusting one round’s results as certain, even for a bag with few matching blocks.",
+          "bpq": "Would many more red rounds go as well?"
+        },
+        {
+          "error": "Saying “Green. Lots.” without how many out of how many.",
+          "bpq": "How many out of how many? Say it with the frame."
+        }
+      ],
+      "reads": {
+        "r1": "Without looking, each person takes a block from a bag. A block that matches the color on the bag earns points (IM).",
+        "r2": "Turns: 4 each. Points: 1, 2 or 3, by round (IM). The blocks that match the bag’s color.",
+        "r3": "Each person’s score for each round, in the table (IM). Which bag gave more matching blocks, not an answer yet."
+      },
+      "monitor": {
+        "directionsCfs": "Keep track of the blocks you pick. Choose your bonus bag with: “The ___ bag is more likely because ___ out of ___ were ___.”",
+        "grouping": "Groups of 4: three rounds with a new bag each round, 5 minutes to choose a bonus bag, then the whole class (IM).",
+        "strategies": "Who uses the results from the previous rounds to choose the bag (IM). Who chooses by points. Who turns points back into blocks."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which bag did your group choose for the bonus round? Why?",
+          "Do you agree with this group? Say why with a frame.",
+          "Was one bag more likely to give you a winning cube than the others? Explain your reasoning.",
+          "Based on what you see now, does this change your answer? Explain your reasoning."
+        ],
+        "stamps": [
+          "The green bag should provide the best chance to win points (IM). It has 9 green blocks and only 3 of another color.",
+          "Examining previous results is one way to determine how likely events are to happen (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “What is a block from any bag worth now?” If they stall: “How many blue blocks did your group actually pick?” Let the group compare bags by blocks.",
+        "Ask: “Good how? What did you pick from the green bag?” Let the student give a reason from the group’s results.",
+        "Ask: “How many blocks in each bag are not the bag’s color?” Let the student compare 9 with 3 and 8 with 8.",
+        "Ask: “Would many more red rounds go as well?” Let the student see one round can be lucky, and look at the 4 red and 10 others.",
+        "Ask: “How many out of how many? Say it with the frame.” If they stall, point to the green round and count the blocks with them. Let the student say the sentence."
+      ]
+    }
+  }
+}

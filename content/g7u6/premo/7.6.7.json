@@ -1,0 +1,417 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 7.3 (Use Hangers to Understand Equation Solving). 7.2 is plausible: it is where hanger and equation first meet, and its synthesis demonstrates the moves. But 7.3 is where students solve each hanger two ways, with decimals and fractions, and IM’s synthesis there says what students should walk away with. The cool-down (5x + 1/4 = 61/4) has the form of 7.3’s diagram D.",
+  "IM’s English-learner support for 7.3 is MLR8 Discussion Supports, at the synthesis. The run-routine (m9) follows it: IM’s two frames, then amplifying “subtracting the constant” and “dividing by the coefficient.” MLR8 has no catalog breakdowns; m10 (an empty “because”) is Premo’s reading of IM’s support.",
+  "Testable object: the matching steps. IM’s task asks for two explanations per hanger (diagram, then equation); IM’s synthesis shows them side by side. The crux tests whether the two are the same two steps.",
+  "Goal: IM gives three goals. The cool-down (solve; if stuck, use a diagram) tests goal 2: explain how to use a balanced hanger to solve px + q = r, orally and in writing. Goal 1 (compare strategies, orally) is in the lesson synthesis and the expanding stretch. Goal 3 (write the equation) is 7.2 and 7.3’s first question.",
+  "unit.json’s language progression lists “compare hanger diagrams and equations” for Lesson 7, so languageUses is [compare]. The function is explain, from goal 2; compare is the second function. Terminology for Lesson 7 is receptive only: balanced hanger, each side (of an equation).",
+  "All moments are Premo’s: IM lists no misconceptions in this lesson. m9 and m10 rest on IM’s MLR8 support.",
+  "Math checked. 7.1: hanger A tips down on the triangle’s side, so the triangle is heavier; hanger B, triangle = 3 squares + circle; IM’s sample 32 = 3 × 10 + 2. 7.2: A 7 = 3w + 1, w = 2; B 2z + 3 = 5, z = 1; C 3x + 2 = 3, x = 1/3; D 6 = 2y + 3, y = 3/2. 7.3: A 7 = 3x + 1, x = 2; B 2y + 10 = 31, 2y = 21, y = 10.5; C 6.8 = 2z + 2.2, 2z = 4.6, z = 2.3; D 4w + 3/2 = 17/2, 4w = 7, w = 7/4. Lesson synthesis: 4x + 6 = 9.2, 4x = 3.2, x = 0.8. Cool-down: 5x = 61/4 − 1/4 = 15, x = 3.",
+  "m5: 6.8 + 2.2 = 9 and 9 ÷ 2 = 4.5; check 2 × 4.5 + 2.2 = 11.2, not 6.8. m7: dividing every piece by 4 is also valid (w + 3/8 = 17/8, w = 14/8 = 7/4); the error is leaving the 3/2 whole.",
+  "IM’s text: 7.1’s synthesis says “since diagram B is balanced, we know that one triangle weighs the same as three squares.” Hanger B’s right side has three squares and a circle, and IM’s own response says “3 squares and a circle.” m2 rests on the diagram. Practice problem 2 ends with a stray “(Hanger has 7 squares on the left, 2 circles and 3 squares on the right) -->” in the web text.",
+  "IM’s web text does not number the task questions. Premo’s cards say what each asks: write an equation, explain with the diagram, explain with the equation."
+ ],
+ "crux": "7.3",
+ "cruxWhy": "7.3 is where students solve each hanger twice, with the diagram and with the equation, and see the same two steps. IM’s synthesis names what students should walk away with. The cool-down, 5x + 1/4 = 61/4, has diagram D’s form. IM’s language support for 7.3 is Discussion Supports, at the synthesis.",
+ "object": {
+  "name": "the matching steps",
+  "what": "Each pair’s two explanations for one hanger: the moves on the diagram and the moves in the equation. They should be the same two steps: take the same amount off each side, then split each side into equal groups."
+ },
+ "goal": "Students explain, out loud and in writing, how to use a balanced hanger to solve an equation like 6.8 = 2z + 2.2. They take the same amount off each side, then divide each side.",
+ "rigorCheck": "Does every pair still solve each hanger two ways, and say the same two steps for both?",
+ "watchFor": {
+  "7.1": "“The square is higher, so it’s heavier.”",
+  "7.2": "“x = 1, because 3 pentagons weigh 1.”",
+  "7.3": "“6.8 + 2.2 = 9, so 2z = 9.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "7.1",
+   "kind": "student-thinking",
+   "see": "Under “must be true” for hanger A, a student writes: “The square is heavier, because it’s higher.”",
+   "means": "They notice the hanger isn’t level, which is the key fact. They read the high side as the heavy side.",
+   "say": "With a heavier sock, which way did the hanger tip?",
+   "dont": "Tell them the lower side is heavier.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the sock photo",
+    "Let the student decide which side is heavier",
+    "Didn’t tell them the lower side is heavier"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "7.1",
+   "kind": "student-thinking",
+   "see": "For hanger B, a student writes: “The triangle weighs the same as 3 squares.”",
+   "means": "They know balanced means equal weight on each side. The circle hangs on the squares’ side, so it counts too.",
+   "say": "What else hangs on the right side of hanger B?",
+   "dont": "Say it’s right and move on.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m3",
+   "activityId": "7.2",
+   "kind": "student-thinking",
+   "see": "For hanger C, a pair writes 3x + 2 = 3, then: “x = 1, because 3 pentagons weigh 1.”",
+   "means": "They took 2 off each side, a real step. But 1 is what all 3 pentagons weigh together, not one pentagon.",
+   "say": "Is 1 the weight of one pentagon, or all three?",
+   "dont": "Tell them to divide by 3.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked whether 1 is one pentagon or all three",
+    "Let the pair split the 1 into 3 equal parts",
+    "Didn’t tell them to divide by 3"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "7.2",
+   "kind": "student-thinking",
+   "see": "A student says: “C doesn’t work. A pentagon can’t weigh less than 1.”",
+   "means": "So far every weight was a whole number. A piece can weigh a fraction of a unit.",
+   "say": "Could 3 pieces together weigh 1 unit? What would each weigh?",
+   "dont": "Tell them the answer is 1/3.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m5",
+   "activityId": "7.3",
+   "kind": "student-thinking",
+   "see": "For diagram C, a pair writes: “6.8 + 2.2 = 9, so 2z = 9 and z = 4.5.”",
+   "means": "They want the 2.2 away from the z’s, which is the right idea. Moving it to the other side adds weight there, so the hanger tips.",
+   "say": "If you take the 2.2 off the right, what must happen on the left?",
+   "dont": "Tell them to subtract instead of add.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the pair back to the hanger to test the move",
+    "Let them decide what keeps it balanced",
+    "Didn’t tell them to subtract"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "7.3",
+   "kind": "student-thinking",
+   "see": "For diagram C, a student writes “2z = 4.6,” then “z = 4.6.”",
+   "means": "They took 2.2 off each side correctly. 4.6 is what both pentagons weigh together.",
+   "say": "How many pentagons weigh 4.6 together?",
+   "dont": "Give them the weight of one pentagon.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m7",
+   "activityId": "7.3",
+   "kind": "student-thinking",
+   "see": "For diagram D, a student divides first and writes: “w + 3/2 = 17/8.”",
+   "means": "They know the 4 has to go. Dividing each side by 4 splits every piece, the 3/2 too, so taking it off first is simpler.",
+   "say": "Did every piece on that side get split into 4?",
+   "dont": "Tell them to always subtract first.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m8",
+   "activityId": "7.3",
+   "kind": "language",
+   "see": "In partner talk, a student points at diagram A: “I did minus 1, then divided by 3.”",
+   "means": "The moves are right. The words leave out where each move happens, on each side, and why the hanger stays balanced.",
+   "byBand": {
+    "emerging": {
+     "say": "Minus 1 from where? Point to it.",
+     "move": "They point to both sides of the hanger, then say “subtract 1 from each side.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "They cross out a 1 on each side of hanger A, then circle 3 equal groups."
+    },
+    "developing": {
+     "say": "Use the frame. Subtract from where, and why?",
+     "move": "With the supports for their level, they tell a partner both steps for hanger A, each with “because.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write each equation step beside the hanger it matches."
+    },
+    "expanding": {
+     "say": "Explain both steps, and why the hanger stays balanced.",
+     "move": "They explain both steps for the equation and the hanger, and why each keeps it balanced. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw the hanger after each step and write its equation next to it."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level where the 1 came off",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "7.3",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Pairs have finished the hangers. Diagram A and 7 = 3x + 1 are up, side by side.",
+   "means": "Discussion Supports (MLR 8) give students IM’s frames for each step and its reason. The teacher amplifies the math words in their explanations.",
+   "say": "First, what did you do? Because what?",
+   "runSheet": [
+    {
+     "step": "Post IM’s frames: “First, I ___ because . . .” and “Then I ___ because . . .”"
+    },
+    {
+     "step": "Invite a pair to explain diagram A beside 7 = 3x + 1. Cross out a 1 on each side as they speak."
+    },
+    {
+     "step": "Ask for the next step with the second frame. Circle 3 equal groups and write the division."
+    },
+    {
+     "step": "Amplify their words: “subtracting the constant,” “dividing by the coefficient.” Repeat for diagrams C and D."
+    }
+   ],
+   "dont": "Explain the steps yourself while students watch.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "use sentence frames to support students’ explanations for how they found the weights by reasoning about the hangers and equations",
+   "rehearse": true,
+   "criteria": [
+    "Posted both frames before anyone explained",
+    "Had students give a reason with “because”",
+    "Amplified the math words students used"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "7.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "At the board, a student uses the frame: “First, I took off the 2.2 because it was there.”",
+   "means": "The frame is used, but the “because” has no reason in it. The reason is the hanger: the same weight off each side keeps it balanced.",
+   "say": "Because what happens to the hanger when you do that?",
+   "dont": "Fill in the reason for them and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "This will help students explain their reasoning with the diagram and the equation.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for the reason in the student’s words",
+    "Pointed them to the hanger for the reason",
+    "Didn’t fill in the reason for them"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "7.1",
+   "type": "error",
+   "says": "“The square is higher, so it’s heavier.”",
+   "why": "They read the high side of the hanger as the heavy side.",
+   "shows": "They see hanger A isn’t level. Which side pulls down is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "7.1",
+   "type": "almost",
+   "says": "“The triangle weighs the same as 3 squares.”",
+   "why": "They compare the triangle with the squares and miss the circle on that side.",
+   "shows": "They know balanced means equal weight. Everything on a side counts.",
+   "from": "premo"
+  },
+  {
+   "activityId": "7.1",
+   "type": "build",
+   "says": "“Triangle is heavier than square; 1 triangle weighs same as 3 squares and a circle.”",
+   "why": "They read the unbalanced hanger, then the balanced one.",
+   "shows": "They can say what must be true from each hanger.",
+   "from": "im",
+   "evidence": "Triangle is heavier than square; 1 triangle weighs same as 3 squares and a circle."
+  },
+  {
+   "activityId": "7.1",
+   "type": "stretch",
+   "says": "“Triangle weighs 32 ounces, square weighs 10 ounces, and circle weighs 2 ounces.”",
+   "why": "They choose weights that fit both hangers at once.",
+   "shows": "They test numbers against every condition.",
+   "from": "im",
+   "evidence": "Triangle weighs 32 ounces, square weighs 10 ounces, and circle weighs 2 ounces."
+  },
+  {
+   "activityId": "7.2",
+   "type": "build",
+   "says": "“Hanger A is 7 = 3w + 1: 3 circles and a 1 on one side, 7 ones on the other.”",
+   "why": "They match the number of copies of a shape to the number in front of its letter.",
+   "shows": "They connect each part of the hanger to a part of the equation.",
+   "from": "im",
+   "evidence": "They analyze relationships and find correspondences between the two representations."
+  },
+  {
+   "activityId": "7.2",
+   "type": "error",
+   "says": "“x = 1, because 3 pentagons weigh 1.”",
+   "why": "They find what the 3 pentagons weigh together.",
+   "shows": "They took 2 off each side. Splitting the 1 into 3 is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "7.2",
+   "type": "error",
+   "says": "“Hanger C has no answer. A pentagon can’t weigh less than 1.”",
+   "why": "Every weight so far was a whole number.",
+   "shows": "They see 3 pentagons weigh 1 together. A weight can be a fraction.",
+   "from": "premo"
+  },
+  {
+   "activityId": "7.3",
+   "type": "build",
+   "says": "“Take 1 off each side, then split each side into 3 equal groups.”",
+   "why": "They reason with the hanger and keep it balanced.",
+   "shows": "They can solve by doing the same thing to each side.",
+   "from": "im",
+   "evidence": "remove 1 unit of weight from each side of the hanger"
+  },
+  {
+   "activityId": "7.3",
+   "type": "build",
+   "says": "“Subtract 1 from each side, leaving 6 = 3x. Divide each side by 3.”",
+   "why": "They do the hanger’s moves in the equation.",
+   "shows": "They can solve px + q = r: subtract q, then divide by p.",
+   "from": "im",
+   "evidence": "Subtract 1 from each side, leaving"
+  },
+  {
+   "activityId": "7.3",
+   "type": "error",
+   "says": "“6.8 + 2.2 = 9, so 2z = 9 and z = 4.5.”",
+   "why": "They move the 2.2 to the other side and add it.",
+   "shows": "They want the z’s alone. Taking 2.2 off each side keeps the balance.",
+   "from": "premo"
+  },
+  {
+   "activityId": "7.3",
+   "type": "almost",
+   "says": "“2z = 4.6, so z = 4.6.”",
+   "why": "They stop after the first step.",
+   "shows": "They took 2.2 off each side. Splitting 4.6 into 2 groups is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "7.3",
+   "type": "error",
+   "says": "“w + 3/2 = 17/8.”",
+   "why": "They divide by 4 first and leave the 3/2 whole.",
+   "shows": "They know the 4 has to go. Taking the 3/2 off first is simpler.",
+   "from": "premo"
+  },
+  {
+   "activityId": "7.3",
+   "type": "language",
+   "says": "“I did minus 1, then divided by 3.”",
+   "why": "The steps are ahead of the words for them.",
+   "shows": "They know both moves. “Subtract 1 from each side” is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "7.3",
+   "type": "stretch",
+   "says": "“The hanger and the equation do the same two steps: take off the 2.2, then split into 2 groups.”",
+   "why": "They compare the two ways and see one method.",
+   "shows": "They are ready to compare strategies, as the lesson synthesis asks.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Students write an equation for each of four balanced hangers. Then they explain how to find each unknown weight, once with the diagram and once with the equation.",
+  "question": "What will pairs’ matching steps look like for diagram C?",
+  "countQuestion": "How many pairs will do the same two steps on the hanger and in the equation?",
+  "countUnit": "pairs will do the same two steps on the hanger and in the equation.",
+  "tell": "If few do, pairs will add the 2.2 to the 6.8 instead of taking it off each side. Send them to the hanger: the third moment you’ll rehearse.",
+  "activityIds": [
+   "7.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "each side",
+   "subtract",
+   "divide",
+   "balanced",
+   "first",
+   "then",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In partner talk, they cross out and circle on hanger A, then say each step. In the synthesis, they point to each step on the hanger. They can work it out first in any language they share with a partner.",
+    "frame": "First, I subtract ___ from each side. Then I divide each side by ___.",
+    "does": "They can find an unknown weight by taking pieces off a hanger.",
+    "reaching": "Naming each step with “each side,” first on the hanger, then in the equation.",
+    "stretch": "First, I subtract ___ from each side, because the hanger stays ___."
+   },
+   "developing": {
+    "entry": "In partner talk, they explain both steps for one hanger with IM’s frames. In the synthesis, they explain one step to the class. They can work it out first in any language they share with a partner.",
+    "frame": "First, I ___ from each side because ___.",
+    "does": "They can say the steps in short phrases: “minus 1, divide by 3.”",
+    "reaching": "Giving each step with where it happens and why, using “because.”",
+    "stretch": "On the hanger, ___ is the same step as ___ in the equation."
+   },
+   "expanding": {
+    "entry": "In the synthesis, they explain both steps for diagram C or D and say why each keeps the hanger balanced. They can work it out first in any language they share with a partner.",
+    "frame": "First, I ___ because ___. Then I ___ because ___.",
+    "does": "They can explain how they solved the equation.",
+    "reaching": "Explaining why each step keeps the hanger balanced, and how the diagram and equation steps match.",
+    "stretch": "Both ways use the same steps, but the diagram shows ___, while the equation shows ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "7.1",
+   "note": "If short, take one “must be true” for each hanger as a class, then move on."
+  },
+  {
+   "activityId": "7.2",
+   "note": "If short, match all four, then solve A and C only. Keep the synthesis: one hanger beside its equation."
+  },
+  {
+   "activityId": "7.3",
+   "note": "Three Reads takes minutes from 15. If short, spend the synthesis on C and D, as IM suggests. Never cut the two ways side by side."
+  }
+ ],
+ "neverCut": [
+  "Same two steps on hanger and equation",
+  "Three Reads before anyone writes equations",
+  "Each explanation gives a reason with “because”",
+  "A synthesis hanger with decimals or fractions"
+ ],
+ "inClass": {
+  "launch": "Whatever you do to the hanger, do to the equation too.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m5",
+   "m8",
+   "m10"
+  ],
+  "sequence": [
+   "A pair who explained diagram A both ways",
+   "A pair who solved diagram C, with decimals",
+   "A pair who solved diagram D, with fractions"
+  ]
+ },
+ "beforeClass": [
+  "For the warm-up: the sock photo and the two hanger diagrams, for all to see.",
+  "For 7.2: the four hangers and four equations, for all to see, and colored pencils for color coding (IM).",
+  "For 7.3: the four hangers for all to see, with the three questions covered until the third read.",
+  "For the synthesis: IM’s frames “First, I ___ because . . .” and “Then I ___ because . . .” ready to post.",
+  "A display for the term hanger diagram, with a balanced hanger on it (IM)."
+ ]
+}

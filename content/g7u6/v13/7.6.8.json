@@ -1,0 +1,244 @@
+{
+  "code": "7.6.8",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Compare and contrast (orally) different strategies for solving an equation of the form $p(x+q)=r$.",
+    "Explain (orally and in writing) how to use a balanced hanger diagram to solve an equation of the form $p(x+q)=r$.",
+    "Interpret a balanced hanger diagram with multiple groups, and justify (in writing) that there is more than one way to write an equation that represents the relationship shown."
+  ],
+  "clo": {
+    "content": "Students will solve equations with parentheses two ways, using balanced hangers.",
+    "language": "Students will explain, out loud and in writing, what each step does to each side of an equation."
+  },
+  "frames": [
+    "First I ___ each side by ___, so ___. On the hanger, that is ___.",
+    "I distribute ___ to get the equivalent equation ___."
+  ],
+  "lessonSynthesis": [
+    "Display the equation \\(4(x+7)=40\\). Ask one partner to solve by dividing first and the other to solve by distributing first. Then, check that they got the same solution and that it makes the equation true. If they get stuck, encourage them to draw a diagram to represent the equation."
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "7.5. Sample reasoning:",
+        "Divide each side by 3 leaving \\(x+4.5=12\\) then subtract 4.5 from each side.",
+        "The distributive property gives \\(3x+13.5=36\\). Subtract 13.5 from each side leaving \\(3x=22.5\\). Divide each side by 3."
+      ],
+      "strongSentence": "First I divide each side by 3, so x + 4.5 = 12. On the hanger, that is one of three equal groups. Then I subtract 4.5 from each side: x = 7.5.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 33,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "8.1": {
+      "stamp": "2(x + 3) means 2 groups of x + 3: x + 3 + x + 3. So it is equivalent to 2 · x + 2 · 3, or 2x + 6. The 2 multiplies both the x and the 3.",
+      "exemplar": {
+        "imResponse": [
+          "1, 2, 3"
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "First I ___ each side by ___, so ___. On the hanger, that is ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Use the distributive property: 2 · x + 2 · 3, or 2x + 6 (IM).",
+        "Change the order of the factors: (x + 3)2 is 2 · (x + 3).",
+        "Test a value: if x is 1, 2(x + 3) is 8, but 2 · x + 3 is 5."
+      ],
+      "pairs": [
+        {
+          "error": "Choosing 2 · x + 3: multiplying only x by 2.",
+          "bpq": "Picture 2 groups of x + 3. How many 3s are there?"
+        },
+        {
+          "error": "Rejecting (x + 3)2 because the 2 comes after the parentheses.",
+          "bpq": "Is 5 times 2 the same as 2 times 5?"
+        }
+      ],
+      "reads": {
+        "r1": "Six expressions. We choose every one that is equivalent to 2 groups of x + 3.",
+        "r2": "Some have the 2 in front, one has it after the parentheses, and some have no parentheses.",
+        "r3": "Picture 2 groups of x + 3, or try a value for x, and compare."
+      },
+      "monitor": {
+        "directionsCfs": "Select every equivalent expression. Be ready to say why 2 · (x + 3) and 2 · x + 2 · 3 are equivalent.",
+        "grouping": "Pairs: 3 minutes of quiet work, share with a partner, then the whole class (IM).",
+        "strategies": "Who uses the distributive property, and who tries a value for x. Who chooses 2 · x + 3. Look for 2x + 6 (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which expressions did you choose? Why?",
+          "Why are 2 · (x + 3) and 2 · x + 2 · 3 equivalent?",
+          "If 2(x + 3) is equal to 10, how much is x + 3?",
+          "Write another expression equivalent to 2(x + 3)."
+        ],
+        "stamps": [
+          "2 · (x + 3), (x + 3)2 and 2 · x + 2 · 3 are equivalent to 2(x + 3) (IM).",
+          "Another equivalent expression is 2x + 6 (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Picture 2 groups of x + 3. How many 3s are there?” If they stall: “If x is 1, do 2 · (x + 3) and 2 · x + 3 give the same number?” Let the student find the second 3.",
+        "Ask: “Is 5 times 2 the same as 2 times 5?” Let the student decide that (x + 3)2 is 2 groups of x + 3."
+      ]
+    },
+    "8.2": {
+      "stamp": "One hanger, two equations: 14 balances 2 groups of x + 3, or 2 x’s and 6 units of weight. Halve it, or take 6 off each side: x is 4 either way.",
+      "exemplar": {
+        "imResponse": [
+          "1. Answers vary. The diagram shows 14 balanced with 2 groups of \\(x+3\\), and this corresponds to \\(14=2(x+3)\\). The diagram also shows 14 balanced with 2 \\(x\\)’s and another 6 units of weight, which corresponds to \\(14=2x+6\\).",
+          "2. 4 units. Sample reasoning:",
+          "Since 2 groups of \\(x+3\\) weighs 14 units, 1 group must weigh 7 units. If \\(x+3=7\\), then \\(x=4\\).",
+          "Remove 6 units from each side, leaving \\(8=2x\\). Therefore, \\(x=4\\)."
+        ],
+        "strongSentence": "First I divide each side by 2, so 7 = x + 3. On the hanger, that is one of two equal groups, and x = 4. Or I distribute the 2 to get the equivalent equation 14 = 2x + 6, then take 6 off each side: 8 = 2x, x = 4.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 54,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Halve the hanger: 1 group of x and 3 weighs 7, so x is 4 (IM).",
+        "Take 6 units off each side: 8 = 2x, so x is 4 (IM).",
+        "Read the hanger two ways: 2 groups of x + 3, or 2 x’s and 6 units of weight (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Saying 14 = 2x + 6 can’t match because no piece on the hanger weighs 6.",
+          "bpq": "Where are the 3s? How much do they weigh together?"
+        },
+        {
+          "error": "Finding 4 by trying numbers, with no reasoning from the hanger.",
+          "bpq": "How could the hanger show you 4 without guessing?"
+        },
+        {
+          "error": "Dividing 14 by 2, then subtracting 6 instead of 3.",
+          "bpq": "After you halve the hanger, what is in one group?"
+        }
+      ],
+      "reads": {
+        "r1": "A balanced hanger and two equations. We explain why each equation fits, then find the weight of one circle.",
+        "r2": "Left side, 14. Right side, two circles labeled x and two squares labeled 3. The equations: 14 = 2(x + 3) and 14 = 2x + 6.",
+        "r3": "Find the groups for the first equation and the 6 for the second. Then find x, and be ready to explain."
+      },
+      "monitor": {
+        "directionsCfs": "Explain each step: “First I ___ each side by ___, so ___. On the hanger, that is ___.”",
+        "grouping": "Same pairs: 5–10 minutes of quiet work, share with a partner, then the whole class (IM).",
+        "strategies": "Who gets x + 3 = 7 first, and who subtracts 6 first (IM). Who can’t find the 6 on the hanger, and who guesses 4."
+      },
+      "synthesis": {
+        "prompts": [
+          "Why could 14 = 2(x + 3) represent this hanger? Why could 14 = 2x + 6?",
+          "How did you find the weight of one circle?",
+          "Where does that step show on the hanger?",
+          "Did anyone do it a different way?"
+        ],
+        "stamps": [
+          "Halve the hanger: 14 = 2(x + 3) becomes 7 = x + 3, then 4 = x (IM).",
+          "Or rearrange: 2 x’s on top, 6 units below. Cross off 6 from each side, then divide each side by 2 (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Where are the 3s? How much do they weigh together?” If they stall: “If you moved both 3s to the bottom, what would they weigh?” Let the student find the 6.",
+        "Ask: “How could the hanger show you 4 without guessing?” Let the student split the hanger or take weight off each side.",
+        "Ask: “After you halve the hanger, what is in one group?” Let the student see one x and one 3, so they take off 3, not 6."
+      ]
+    },
+    "8.3": {
+      "stamp": "To solve p(x + q) = r, divide each side by p first, or distribute p first to get an equivalent equation. Both do the same thing to each side, so both give the same weight.",
+      "exemplar": {
+        "imResponse": [
+          "1. Each equation corresponds to the diagram with the variable that matches.",
+          "2. Sample reasoning for the first diagram:",
+          "a. Split each side into two groups with \\(x+5\\) on the left and 8 on the right. From one of these groups, remove 5 units from each side. This shows that \\(x=3\\).",
+          "b. Rearrange the left side so that there are 2 \\(x\\)’s on top and 10 units on the bottom. Remove 10 units of weight from each side, leaving 2 \\(x\\)’s on the left and 6 on the right. Each \\(x\\) must weigh 3 units for the hanger to be in balance.",
+          "3. Sample reasoning for \\(2(x+5)=16\\):",
+          "a. Divide each side by 2, leaving \\(x+5=8\\). Subtract 5 from each side, leaving \\(x=3\\).",
+          "b. Use the distributive property to write \\(2x+10=16\\). Subtract 10 from each side leaving \\(2x=6\\). Divide each side by 2 leaving \\(x=3\\)."
+        ],
+        "strongSentence": "First I divide each side by 2, so x + 5 = 8. On the hanger, that is one of two equal groups, and x = 3. Or I distribute the 2 to get the equivalent equation 2x + 10 = 16, so 2x = 6 and x = 3.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 50,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Match each equation to the hanger with the same letter (IM).",
+        "Divide each side by 2 first: x + 5 = 8, then subtract 5 (IM).",
+        "Distribute first: 2x + 10 = 16, subtract 10, then divide by 2 (IM).",
+        "On the hanger: split it into equal groups, or move the x’s to the top and the 5s to the bottom (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Multiplying only z by 4: 20.8 = 4z + 1.1.",
+          "bpq": "How many 1.1s hang on the hanger?"
+        },
+        {
+          "error": "Taking 200 off each side once: 3y = 2800.",
+          "bpq": "How many 200s are on the left side?"
+        },
+        {
+          "error": "Saying the two methods are the same because both give 3, without the steps.",
+          "bpq": "Where does each first step show on the hanger?"
+        },
+        {
+          "error": "Naming steps vaguely: “the 2 thing,” “took off the 5.”",
+          "bpq": "What did you do to each side? Name the operation."
+        }
+      ],
+      "reads": {
+        "r1": "Four balanced hangers. Each piece is labeled with its weight, and the two sides of each hanger weigh the same (IM).",
+        "r2": "Each letter is an unknown weight. Each loop is one group: a letter and a known weight. In two hangers the groups are on the left, in two on the right.",
+        "r3": "Match each hanger to an equation. Then find the letter’s weight twice: by reasoning about the diagram and about the equation (IM)."
+      },
+      "monitor": {
+        "directionsCfs": "For each hanger, find the weight two ways: “First I ___ each side by ___, so ___. On the hanger, that is ___.”",
+        "grouping": "Same pairs: Three Reads, 5–10 minutes of quiet work, share with a partner, then the whole class (IM).",
+        "strategies": "Who divides each side by p first, and who distributes p first (IM). Who writes 4z + 1.1, and who takes 200 off once."
+      },
+      "synthesis": {
+        "prompts": [
+          "What is the same and what is different about these two methods?",
+          "Where does each first step show on the hanger?",
+          "Why do both methods give the same weight?",
+          "Which way would you use for the hanger with 3000? Why?"
+        ],
+        "stamps": [
+          "Divide first: 2(x + 5) = 16 becomes x + 5 = 8, then x = 3. Distribute first: 2x + 10 = 16, then 2x = 6, then x = 3 (IM).",
+          "Both methods do the same thing to each side of a balanced hanger, so they give the same weight."
+        ]
+      },
+      "responses": [
+        "Ask: “How many 1.1s hang on the hanger?” If they stall: “How many groups of z and 1.1 are there?” Let the student fix the equation.",
+        "Ask: “How many 200s are on the left side?” Let the student take off all three, or divide by 3 first.",
+        "Ask: “Where does each first step show on the hanger?” Let students compare the steps, not just the answer.",
+        "Ask: “What did you do to each side? Name the operation.” If they stall: “What did you do to the 16 on the other side?” Let the student say: divide each side by 2."
+      ]
+    }
+  }
+}

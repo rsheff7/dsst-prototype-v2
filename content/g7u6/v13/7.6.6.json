@@ -1,0 +1,245 @@
+{
+  "code": "7.6.6",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Categorize equations of the forms $px+q=r$ and $p(x+q)=r$, and describe (orally) the categories.",
+    "Interpret a verbal description of a situation (in written language), and write an equation of the form $px+q=r$ or $p(x+q)=r$ to represent it."
+  ],
+  "clo": {
+    "content": "Students will write equations for stories, with or without parentheses, and use them to find unknown amounts.",
+    "language": "Students will explain, in writing, why a number goes inside or outside the parentheses in an equation."
+  },
+  "frames": [
+    "The ___ is added to each ___, so it goes inside the parentheses: ___.",
+    "The ___ is added only once, so it stays outside the parentheses: ___."
+  ],
+  "lessonSynthesis": [
+    "Display the two equations from the last activity for all to see:",
+    "\\(\\displaystyle 3x+12=90\\)",
+    "\\(\\displaystyle 3(y+12)=90\\)",
+    "Tell students, “These equations have lots of things in common. They each have a 3, a letter, a 12, a 90, an equal sign, multiplication, and addition. Explain how these equations are different.” Ask students to think about this question quietly for a moment and share with a partner, then ask a few students to share with the whole class.",
+    "Highlight any responses that speak in general terms about the structure of the equations. For example, one equation is the sum of a product and a number and the other is the product of a number and a sum. Alternatively, if we evaluated one expression for a value of the variable, we would multiply it by 3 first and then add 12. For the other, we would add 12 first and then multiply by 3. One has three equal groups and an extra bit, and the other just has 3 equal groups, but the groups are each the result of adding 12 to an unknown."
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. \\(5(x+2)=30\\) (or equivalent), solution: 4",
+        "2. \\(5x+2=27\\) (or equivalent), solution: 5",
+        "[image: Two tape diagrams. Left: 5 equal parts, each labeled \\(x+2\\), total 30. Right: 5 equal parts, each labeled \\(x\\), and one small part labeled 2, total 27.]"
+      ],
+      "strongSentence": "The 2 is added to each student, so it goes inside the parentheses: 5(x + 2) = 30, and x = 4. In Priya’s story, the 2 is added only once, so it stays outside the parentheses: 5x + 2 = 27, and x = 5.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 46,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "6.1": {
+      "stamp": "Equations can look different and still be equivalent. 4(x + 3) = 9 and 4x + 12 = 9 say the same thing; 4 + 3x = 9 does not.",
+      "exemplar": {
+        "imResponse": [
+          "1. \\(4(x + 3) = 9\\) (only one with a side that is only the product of two expressions)",
+          "2. \\(4 \\boldcdot x + 12 = 9\\) (only one that uses a dot instead of next-to for multiplication)",
+          "3. \\(4 + 3x = 9\\) (only one not equivalent to the others, possibly notice it's the only one with a positive solution)",
+          "4. \\(9 = 12 + 4x\\) (only one with only a number on the left side)"
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "The ___ is added to each ___, so it goes inside the parentheses: ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "4(x + 3) = 9: the only one with a side that is only the product of two expressions (IM).",
+        "4 · x + 12 = 9: the only one that uses a dot for multiplication (IM).",
+        "4 + 3x = 9: the only one not equivalent to the others, with the only positive solution (IM).",
+        "9 = 12 + 4x: the only one with only a number on the left side (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Using “coefficient” or “solution” without saying what it means here.",
+          "bpq": "What do you mean by coefficient? Point to it."
+        },
+        {
+          "error": "Giving a reason without checking it holds for only one equation.",
+          "bpq": "Is that true for any of the other three?"
+        }
+      ],
+      "reads": {
+        "r1": "Four equations. We find a reason each one doesn’t belong.",
+        "r2": "Each has a 4 or a 3, an x and a 9. One uses parentheses, one a dot, one has the number alone on the left.",
+        "r3": "Look at how each equation is built: products, sums, which side is which, and which are equivalent."
+      },
+      "monitor": {
+        "directionsCfs": "Find at least one reason each equation doesn’t belong, and explain any math word you use (IM).",
+        "grouping": "Groups of 2–4: 1 minute of quiet think time, share in groups, then the whole class (IM).",
+        "strategies": "Who gives reasons about structure, like a product of two expressions (IM). Who uses coefficient or solution, and what they mean by it (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which equation doesn’t belong, and why?",
+          "Do you agree or disagree?",
+          "What do you mean by that word? Point to it.",
+          "Which equations say the same thing?"
+        ],
+        "stamps": [
+          "Each equation has a reason it doesn’t belong; reasons about structure are the most useful (IM).",
+          "4 + 3x = 9 is the only one not equivalent to the others (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “What do you mean by coefficient? Point to it.” If they stall: “Which number multiplies x in this equation?” Let the student say which number and what it does.",
+        "Ask: “Is that true for any of the other three?” Let the student test the reason on each equation and keep it or change it."
+      ]
+    },
+    "6.2": {
+      "stamp": "Some equations have a number added to x inside parentheses, then multiplied: p(x + q) = r. Others multiply x, then add a number once: px + q = r.",
+      "exemplar": {
+        "imResponse": [
+          "Categories vary."
+        ],
+        "strongSentence": "In p(x + q) = r, the q is added to each x, so it goes inside the parentheses: a product of a number and a sum. In px + q = r, the q is added only once, so it stays outside the parentheses: px + q.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 48,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Sort by parentheses: equations with p(x + q) and equations with px + q (IM).",
+        "Describe each category with sum and product: a product of a number and a sum, or a sum of a product and a number (IM).",
+        "Sort a second way, by another feature of the equations, and say what it means (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Sorting only by how the cards look, such as where x sits.",
+          "bpq": "Pick two cards. What happens to x first in each?"
+        },
+        {
+          "error": "Naming the parentheses category without saying what the parentheses do.",
+          "bpq": "What does the number outside the parentheses multiply?"
+        },
+        {
+          "error": "One partner sorting every card while the other watches.",
+          "bpq": "Your turn: place one card and explain it."
+        }
+      ],
+      "reads": {
+        "r1": "Cards with equations. We sort them into two groups, then sort them a second way.",
+        "r2": "Two categories each time, of our own choosing. We explain what each category means.",
+        "r3": "Take turns: place a card and say why. Look at what each equation does to x."
+      },
+      "monitor": {
+        "directionsCfs": "Take turns placing a card and saying why. Be ready to explain the meaning of each category (IM).",
+        "grouping": "Pairs: take turns placing and explaining cards for 5 minutes, then the whole class (IM).",
+        "strategies": "Who sorts by p(x + q) and px + q (IM). Who describes categories with coefficient, sum, product, variable or solution (IM). Who sorts by how cards look."
+      },
+      "synthesis": {
+        "prompts": [
+          "What were your categories? How did you sort the equations?",
+          "Did anyone sort a different way?",
+          "How are the equations with parentheses different from the ones without?",
+          "Who can say that again using sum or product?"
+        ],
+        "stamps": [
+          "One category is equations like p(x + q) = r; the other is equations like px + q = r (IM).",
+          "One is the product of a number and a sum; the other is the sum of a product and a number (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Pick two cards. What happens to x first in each?” If they stall: “In which cards is x multiplied first?” Let the pair make a new sort from it.",
+        "Ask: “What does the number outside the parentheses multiply?” Let the student say it multiplies the whole sum.",
+        "Say: “Your turn: place one card and explain it.” Hand the quiet partner half the cards, and let them explain one."
+      ]
+    },
+    "6.3": {
+      "stamp": "The story decides the equation. If a number is added to each group, it goes inside the parentheses; if it is added once, it stays outside.",
+      "exemplar": {
+        "imResponse": [
+          "1. Diagram A goes with story 2 and diagram B goes with story 1.",
+          "2. In diagram A, \\(x\\) represents the number of flyers she gave to each volunteer. In diagram B, \\(y\\) represents the remaining flyers she gave to each volunteer (after giving each of them 12 to start).",
+          "3. Story 1: \\(3(y+12)=90\\) or equivalent. Story 2: \\(3x+12=90\\) or equivalent.",
+          "4. Story 1: \\(y=18\\). Story 2: \\(x=26\\)."
+        ],
+        "strongSentence": "Diagram B has 3 equal parts. In Story 1, the 12 is added to each volunteer, so it goes inside the parentheses: 3(y + 12) = 90, and y = 18. In Story 2, the 12 is added only once, so it stays outside the parentheses: 3x + 12 = 90, and x = 26.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 55,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Read who gets the 12: in Story 1 each volunteer gets 12, so diagram B; in Story 2 Lin keeps 12, so diagram A (IM).",
+        "Write each equation from its diagram: 3(y + 12) = 90 and 3x + 12 = 90 (IM).",
+        "Story 1 by reasoning: 90 ÷ 3 = 30 each, and 30 − 12 = 18 (IM).",
+        "Story 2 by reasoning: 90 − 12 = 78 for the volunteers, and 78 ÷ 3 = 26 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Matching Story 1 to diagram A because it has three x’s and a 12.",
+          "bpq": "Who gets the 12 flyers in Story 1? Show me on the diagram."
+        },
+        {
+          "error": "Writing 3y + 12 = 90 for Story 1, adding the 12 only once.",
+          "bpq": "In Story 1, how many volunteers got 12 flyers?"
+        },
+        {
+          "error": "Undoing Story 2 in the wrong order: 90 ÷ 3, then take away 12.",
+          "bpq": "Check it: three volunteers with 18 each, plus 12. Is that 90?"
+        },
+        {
+          "error": "Saying “the 12 is in all of them” without saying what it is added to.",
+          "bpq": "The 12 is added to each what?"
+        }
+      ],
+      "reads": {
+        "r1": "Lin and volunteers are hanging flyers at school (IM).",
+        "r2": "The number of volunteers, and the number of flyers each one gets (IM). Also the 90 flyers in all.",
+        "r3": "Ideas for a diagram or equation (IM): three equal parts for three volunteers, with 12 in each part."
+      },
+      "monitor": {
+        "directionsCfs": "Say where the 12 goes: “The ___ is added to each ___, so it goes inside the parentheses: ___.” Then check each answer in its story.",
+        "grouping": "Same groups: Three Reads, 5 minutes of quiet work, share with a partner, then the whole class (IM).",
+        "strategies": "Who matches by who gets the 12, and who matches by the numbers. For each story, a group to present the diagram, equation and method (IM). Who checks each solution against the 90 flyers."
+      },
+      "synthesis": {
+        "prompts": [
+          "How were the diagrams alike? How were they different?",
+          "How were the stories alike? How were they different?",
+          "What parts of the story made you think that one diagram represented it?",
+          "Explain how you reasoned about the story, diagram, or equation to find the value of the variable."
+        ],
+        "stamps": [
+          "One diagram has 3 equal groups and an extra bit; the other has 3 equal groups, each a sum (IM).",
+          "Story 1: 3(y + 12) = 90, y = 18. Story 2: 3x + 12 = 90, x = 26 (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Who gets the 12 flyers in Story 1? Show me on the diagram.” If they stall: “In diagram A, who gets the part labeled 12?” Let the pair rematch Story 1.",
+        "Ask: “In Story 1, how many volunteers got 12 flyers?” Let the student see the 12 is added three times, and rewrite the equation with parentheses.",
+        "Ask: “Check it: three volunteers with 18 each, plus 12. Is that 90?” Let the student find it is 66, and undo the 12 first.",
+        "Ask: “The 12 is added to each what?” If they stall, point to each volunteer in Story 1. Let the student say: the 12 is added to each volunteer."
+      ]
+    }
+  }
+}

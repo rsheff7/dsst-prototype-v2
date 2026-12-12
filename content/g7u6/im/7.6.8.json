@@ -1,0 +1,298 @@
+{
+ "code": "7.6.8",
+ "title": "Reasoning about Solving Equations (Part 2)",
+ "section": "Solving Equations of the Form px+q=r and p(x+q)=r and Problems That Lead to Those Equations",
+ "goals": [
+  {
+   "text": "Compare and contrast (orally) different strategies for solving an equation of the form $p(x+q)=r$.",
+   "modes": [
+    "orally"
+   ]
+  },
+  {
+   "text": "Explain (orally and in writing) how to use a balanced hanger diagram to solve an equation of the form $p(x+q)=r$.",
+   "modes": [
+    "orally",
+    "in writing"
+   ]
+  },
+  {
+   "text": "Interpret a balanced hanger diagram with multiple groups, and justify (in writing) that there is more than one way to write an equation that represents the relationship shown.",
+   "modes": [
+    "in writing"
+   ]
+  }
+ ],
+ "targets": [
+  "I can explain how a balanced hanger and an equation represent the same situation.",
+  "I can explain why some balanced hangers can be described by two different equations, one with parentheses and one without.",
+  "I can find an unknown weight on a hanger diagram and solve an equation that represents the diagram.",
+  "I can write an equation that describes the weights on a balanced hanger."
+ ],
+ "narrative": [
+  "This lesson continues the work of developing efficient equation solving strategies, justified by working with hanger diagrams. The goal of this lesson is for students to understand two different ways to solve an equation of the form \\(p(x+q)=r\\) efficiently. After a warm-up to revisit the distributive property, the first activity asks students to explain why either of two equations could represent a diagram and reason about a solution. The next activity presents four diagrams, asks students to match equations and then solve them. The goal is for students to see and understand two approaches to solving this type of equation."
+ ],
+ "materials": [],
+ "preparation": [],
+ "standards": {
+  "buildingOn": [
+   "6.EE.A.4"
+  ],
+  "addressing": [
+   "7.EE.B.4.a"
+  ],
+  "buildingTowards": []
+ },
+ "activities": [
+  {
+   "id": "8.1",
+   "slot": "warm-up",
+   "title": "Equivalent to $2(x+3)$",
+   "minutes": 5,
+   "purpose": null,
+   "purposeEvidence": null,
+   "routines": [
+    "Think Pair Share"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [
+     "6.EE.A.4"
+    ],
+    "addressing": [],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "Students worked with the distributive property with variables in grade 6 and with numbers in earlier grades. In order to understand the two ways of solving an equation of the form \\(p(x+q)=r\\) in the upcoming lessons, it is helpful to have some fluency with the distributive property."
+   ],
+   "launch": [
+    "Arrange students in groups of 2. Give 3 minutes of quiet work time and then invite students to share their responses with their partner, followed by a whole-class discussion."
+   ],
+   "task": [
+    "Select all the expressions equivalent to \\(2(x+3)\\).",
+    "\\(2 \\boldcdot (x+3) \\)",
+    "\\((x + 3)2 \\)",
+    "\\(2 \\boldcdot x + 2 \\boldcdot 3\\)",
+    "\\(2 \\boldcdot x + 3 \\)",
+    "\\((2 \\boldcdot x) + 3\\)",
+    "\\((2 + x)3\\)"
+   ],
+   "response": [
+    "1, 2, 3"
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Focus specifically on why 1 and 3 are equivalent to lead into the next activity. You may also recall the warm-ups from prior lessons and ask if \\(2(x+3)\\) is equal to 10, or other numbers, how much is \\(x+3\\)?",
+    "Ask students to write another expression that is equivalent to \\(2(x+3)\\) (look for \\(2x+6\\))."
+   ],
+   "extension": null,
+   "ell": [],
+   "access": []
+  },
+  {
+   "id": "8.2",
+   "slot": "activity",
+   "title": "Either Or",
+   "minutes": 15,
+   "purpose": "new-concept",
+   "purposeEvidence": "This activity continues the work of using a balanced hanger to develop strategies for solving equations.",
+   "routines": [
+    "MLR1: Stronger and Clearer Each Time",
+    "Think Pair Share"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.EE.B.4.a"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "This activity continues the work of using a balanced hanger to develop strategies for solving equations. Students are presented with a balanced hanger and are asked to explain why each of two different equations could represent it. They are then asked to find the unknown weight. Note that no particular solution method is prescribed. Give students a chance to come up with a reasonable approach, and then use the synthesis to draw connections between the diagram and each of the two equations. Students notice the structure of equations and diagrams and find correspondences between them and between solution strategies."
+   ],
+   "launch": [
+    "Keep students in the same groups. Give 5–10 minutes of quiet work time and time to share their responses with a partner, followed by a whole-class discussion."
+   ],
+   "task": [
+    "Explain why either of these equations could represent this hanger:",
+    "[image: Balanced hanger diagram, left side, rectangle 14, right side, circle x, square 3, circle x, square 3.] [image: Expand image]",
+    "\\(14=2(x+3)\\) or \\(14=2x+6\\)",
+    "Find the weight of one circle. Be prepared to explain your reasoning."
+   ],
+   "response": [
+    "1. Answers vary. The diagram shows 14 balanced with 2 groups of \\(x+3\\), and this corresponds to \\(14=2(x+3)\\). The diagram also shows 14 balanced with 2 \\(x\\)’s and another 6 units of weight, which corresponds to \\(14=2x+6\\).",
+    "2. 4 units. Sample reasoning:",
+    "Since 2 groups of \\(x+3\\) weighs 14 units, 1 group must weigh 7 units. If \\(x+3=7\\), then \\(x=4\\).",
+    "Remove 6 units from each side, leaving \\(8=2x\\). Therefore, \\(x=4\\)."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Have one student present who did \\(7=x+3\\) first, and another student present who subtracted 6 first. If no one mentions one of these approaches, demonstrate it. Show how the hanger supports either approach. The finished work might look like this for the first equation:",
+    "[image: Balanced hanger diagram.] [image: Expand image]",
+    "\\(\\begin {align} 14&=2(x+3) \\\\ 7&=x+3 \\\\ \\end{align}\\)",
+    "[image: Balaned hanger diagram.] [image: Expand image]",
+    "\\(\\begin {align} 7&=x+3 \\\\ 4&=x \\\\ \\end{align}\\)",
+    "For the second equation, rearrange the right side of the hanger, first, so that 2 \\(x\\)’s are on the top and 6 units of weight are on the bottom. Then, cross off 6 from each side and divide each side by 2. Show this side by side with “doing the same thing to each side” of the equation."
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR1: Stronger and Clearer Each Time",
+     "phase": "launch",
+     "domains": [
+      "conversing",
+      "representing"
+     ],
+     "principles": [
+      "optimize-output",
+      "cultivate-conversation"
+     ],
+     "text": "Conversing, Representing: MLR1 Stronger and Clearer Each Time. Use this routine to help students improve their written response to the first question, by providing them with multiple opportunities to clarify their explanations through conversation. Give students time to meet with 2–3 partners, to share and get feedback on their responses. Provide listeners with prompts for feedback that will help their partners strengthen their ideas and clarify their language. For example, students can ask their partner, \"How is \\(2(x+3)\\) represented in the hanger?\" or \"Can you say more about...\" After both students have shared and received feedback, provide students with 3-4 minutes to revise their initial draft, including ideas and language from their partner. This will help students communicate why the same hanger can be represented with equations in either form.",
+     "principleLine": "Design Principle(s): Optimize output (for explanation); Cultivate conversation"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Develop Language and Symbols",
+     "text": "Representation: Develop Language and Symbols. Use virtual or concrete manipulatives to connect symbols to concrete objects or values. For example, create a balanced hanger using concrete objects. Be sure to use individual pieces for each part of the diagram. Demonstrate moving pieces off of the hanger to create an equation. Invite students to show different ways to create the same equation.",
+     "supports": [
+      "Visual-spatial processing",
+      "Conceptual processing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8.3",
+   "slot": "activity",
+   "title": "Use Hangers to Understand Equation Solving, Again",
+   "minutes": 15,
+   "purpose": "new-concept",
+   "purposeEvidence": "We want some to do that but others to divide both sides by \\(p\\) first.",
+   "routines": [
+    "MLR7: Compare and Connect",
+    "Think Pair Share"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.EE.B.4.a"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "The first question is straightforward since each diagram uses a different letter, but it’s there to make sure students start with \\(p(x+q)=r\\). If some want to rewrite as \\(px+pq=r\\) first, that’s great. We want some to do that but others to divide both sides by \\(p\\) first. Monitor for students who take each approach."
+   ],
+   "launch": [
+    "Keep students in the same groups. Give 5–10 minutes of quiet work time and time to share their responses with a partner, followed by a whole-class discussion."
+   ],
+   "task": [
+    "Here are some balanced hangers. Each piece is labeled with its weight.",
+    "[image: Four balanced hanger diagrams.] [image: Expand image]",
+    "Description: <p>Four balanced hanger diagram. First diagram, left side, two groups, each group has circle x, square 5, right side, rectangle, 16. Second diagram, left side, two groups, each group has triangle y, square 200, right side, rectangle, 3000. Third diagram, left side, rectangle 20 point 8, right side 4 groups, each group has pentagon z, square 1 point 1. Fourth diagram, left side, rectangle, 20 over 3, left side, two groups, each group has crown w and square 2 over 3.</p>",
+    "For each diagram:",
+    "Assign one of these equations to each hanger: \\(2(x+5)=16\\)",
+    "\\(3(y+200)=3\\!,000\\)",
+    "\\(20.8=4(z+1.1)\\)",
+    "\\(\\frac{20}{3}=2\\left(w+\\frac23\\right)\\)",
+    "Explain how to figure out the weight of a piece labeled with a letter by reasoning about the diagram.",
+    "Explain how to figure out the weight of a piece labeled with a letter by reasoning about the equation."
+   ],
+   "response": [
+    "1. Each equation corresponds to the diagram with the variable that matches.",
+    "2. Sample reasoning for the first diagram:",
+    "a. Split each side into two groups with \\(x+5\\) on the left and 8 on the right. From one of these groups, remove 5 units from each side. This shows that \\(x=3\\).",
+    "b. Rearrange the left side so that there are 2 \\(x\\)’s on top and 10 units on the bottom. Remove 10 units of weight from each side, leaving 2 \\(x\\)’s on the left and 6 on the right. Each \\(x\\) must weigh 3 units for the hanger to be in balance.",
+    "3. Sample reasoning for \\(2(x+5)=16\\):",
+    "a. Divide each side by 2, leaving \\(x+5=8\\). Subtract 5 from each side, leaving \\(x=3\\).",
+    "b. Use the distributive property to write \\(2x+10=16\\). Subtract 10 from each side leaving \\(2x=6\\). Divide each side by 2 leaving \\(x=3\\)."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Select one hanger for which one student divided by \\(p\\) first and another student distributed \\(p\\) first. Display the two solution methods side by side, along with the hanger."
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR7: Compare and Connect",
+     "phase": "synthesis",
+     "domains": [
+      "conversing",
+      "representing"
+     ],
+     "principles": [
+      "cultivate-conversation"
+     ],
+     "text": "Representing, Conversing: MLR7 Compare and Connect. Use this routine to prepare students for the whole-class discussion. Give students quiet think time to consider what is the same and what is different about the two solution methods. Next, ask students to discuss what they noticed with a partner. Listen for and amplify mathematical language students use to describe how each solution method can be represented by the hanger.",
+     "principleLine": "Design Principle(s): Cultivate conversation"
+    }
+   ],
+   "access": [
+    {
+     "area": "Action and Expression",
+     "title": "Internalize Executive Functions",
+     "text": "Action and Expression: Internalize Executive Functions. To support development of organizational skills in problem-solving, chunk this task into more manageable parts. For example, show only 2 hangers and 2 equations. If students finish early, assign the remaining hangers and equations.",
+     "supports": [
+      "Memory",
+      "Organization"
+     ]
+    }
+   ]
+  }
+ ],
+ "lessonSynthesis": [
+  "Display the equation \\(4(x+7)=40\\). Ask one partner to solve by dividing first and the other to solve by distributing first. Then, check that they got the same solution and that it makes the equation true. If they get stuck, encourage them to draw a diagram to represent the equation."
+ ],
+ "coolDown": {
+  "id": "8.4",
+  "title": "Solve Another Equation",
+  "minutes": 5,
+  "task": [
+   "Solve the equation \\(3(x+4.5)=36\\). If you get stuck, use the diagram.",
+   "[diagram: a balanced hanger; on the left, 3 circles labeled \\(x\\) alternating with 3 squares labeled 4.5; on the right, a rectangle labeled 36]"
+  ],
+  "response": [
+   "7.5. Sample reasoning:",
+   "Divide each side by 3 leaving \\(x+4.5=12\\) then subtract 4.5 from each side.",
+   "The distributive property gives \\(3x+13.5=36\\). Subtract 13.5 from each side leaving \\(3x=22.5\\). Divide each side by 3."
+  ]
+ },
+ "summary": [
+  "The balanced hanger shows 3 equal, unknown weights and 3 2-unit weights on the left and an 18-unit weight on the right.",
+  "There are 3 unknown weights plus 6 units of weight on the left. We could represent this balanced hanger with an equation and solve the equation the same way we did before.",
+  "\\(\\begin {align} 3x+6&=18 \\\\ 3x&=12 \\\\ x&=4 \\\\ \\end{align}\\)",
+  "[image: Balanced hanger. Left side, circle labeled x, square labeled 2, circle labeled x, square labeled 2, circle labeled x, square labeled 2. Right side, rectangle labeled 18.] [image: Expand image]",
+  "Since there are 3 groups of \\(x+2\\) on the left, we could represent this hanger with a different equation: \\(3(x+2)=18\\).",
+  "[image: Balanced hanger, three groups are indicated, each group contains 1 circle labeled x and 1 square labeled 2. Right side, rectangle labeled 18. To the side, an equation 3 ( x + 2 ) = 18.] [image: Expand image]",
+  "The two sides of the hanger balance with these weights: 3 groups of \\(x+2\\) on one side, and 18, or 3 groups of 6, on the other side.",
+  "[image: Balanced hanger. to the side, an equation.] [image: Expand image]",
+  "Description: <p>Balanced hanger, left side, circle labeled x, square labeled 2, circle labeled x, square labeled 2, circle labeled x, square labeled 2, right side, rectangle not labeled. A dotted line is drawn around three groups, each group contains one circle and one square from the left side and a third of the rectangle on the right side. To the side, an equation says 3 ( x + 2 ) = 18.</p>",
+  "The two sides of the hanger will balance with \\(\\frac13\\) of the weight on each side: \\(\\frac13 \\boldcdot 3(x+2) = \\frac13 \\boldcdot 18\\).",
+  "[image: Balanced hanger, left side, 1 circle labeled x and 1 square labeled 2, right side, rectangle labeled 6. To the side, an equation says x + 2 = 6.] [image: Expand image]",
+  "We can remove 2 units of weight from each side, and the hanger will stay balanced. This is the same as subtracting 2 from each side of the equation.",
+  "[image: Balanced hanger.] [image: Expand image]",
+  "Description: <p>Balanced hanger. Left side, circle labeled x and square labeled 2, the square appears to be loose from the hanger. Right side, rectangle labeled 4 and square labeled 2, the square appears to be loose from the hanger. To the side, and equation says x + 2 = 4 + 2.</p>",
+  "An equation for the new balanced hanger is \\(x=4\\). This gives the solution to the original equation.",
+  "[image: Balanced hanger, left side, circle labeled x, right side, rectangle labeled 4. To the side, an equation x = 4.] [image: Expand image]",
+  "Here is a concise way to write the steps above:",
+  "\\(\\begin{align} 3(x+2) &= 18 \\\\ x + 2 &= 6 & \\text{after multiplying each side by } \\tfrac13 \\\\ x &= 4 & \\text{after subtracting 2 from each side} \\\\ \\end{align} \\)"
+ ],
+ "vocabulary": {
+  "receptive": [],
+  "productive": [
+   "equivalent expression",
+   "each side (of an equation)"
+  ]
+ },
+ "languageUses": [
+  "explain"
+ ],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/2/6/8/index.html",
+  "https://im.kendallhunt.com/MS/teachers/2/6/8/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 7 Unit 6 (CC BY), transcribed from page images"
+ ]
+}

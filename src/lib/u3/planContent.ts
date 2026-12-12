@@ -96,6 +96,11 @@ import plan7_6_3 from '../../../content/g7u6/plan/7.6.3.json';
 import plan7_6_4 from '../../../content/g7u6/plan/7.6.4.json';
 import plan7_6_5 from '../../../content/g7u6/plan/7.6.5.json';
 import plan7_6_2 from '../../../content/g7u6/plan/7.6.2.json';
+import plan7_8_1 from '../../../content/g7u8/plan/7.8.1.json';
+import plan7_6_6 from '../../../content/g7u6/plan/7.6.6.json';
+import plan7_6_8 from '../../../content/g7u6/plan/7.6.8.json';
+import plan7_6_7 from '../../../content/g7u6/plan/7.6.7.json';
+import plan7_7_1 from '../../../content/g7u7/plan/7.7.1.json';
 
 const PLANS: Record<string, PlanLesson> = {
   '6.3.1': plan1 as unknown as PlanLesson,
@@ -191,6 +196,11 @@ const PLANS: Record<string, PlanLesson> = {
   '7.6.4': plan7_6_4 as unknown as PlanLesson,
   '7.6.5': plan7_6_5 as unknown as PlanLesson,
   '7.6.2': plan7_6_2 as unknown as PlanLesson,
+  '7.8.1': plan7_8_1 as unknown as PlanLesson,
+  '7.6.6': plan7_6_6 as unknown as PlanLesson,
+  '7.6.8': plan7_6_8 as unknown as PlanLesson,
+  '7.6.7': plan7_6_7 as unknown as PlanLesson,
+  '7.7.1': plan7_7_1 as unknown as PlanLesson,
 };
 
 export const PLANNED = Object.keys(PLANS);
