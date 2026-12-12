@@ -1,0 +1,445 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 7.7.10 and 7.7.1.",
+  "Crux is 12.2 (Finding Volume with Cubes). 12.3 (Can You Find the Volume?) is plausible: it is longer and uses V = Bh on six figures. But 12.2 is where the formula comes from: one layer of 27 cubes, stacked, and a height of 8.5 that no one can build. The cool-down (an octagonal base on a grid, a height of 7 inches, then a volume of 123 cubic inches) tests that relationship both ways.",
+  "IM’s English-learner support for 12.2 is MLR1 Stronger and Clearer Each Time, in the synthesis, and IM lists MLR1 for 12.2. The run-routine (m6) follows IM’s support: draft an answer to “How do you know if a three-dimensional figure is a prism?”, then 2–3 partners with IM’s feedback prompts. Premo adds “and how do you find its volume?” to the draft, so the routine carries the lesson’s explain. Three Reads is in the plan as for every crux.",
+  "Testable object: the L-shaped prism. Each group builds the blackline master’s L-shaped base (27 cubes) two layers high. Then the task asks for heights of 5 and 8.5. The half layer is the test: students who only count cubes stall there; students who multiply the area of the base by the height don’t.",
+  "Goal: IM gives three goals. The cool-down (find the octagon’s area, times 7; then 123 divided by that area) tests goal 2, generalizing the relationship between volume, the area of the base and the height. The CLO rests on goal 2. Goal 1 (count one layer, multiply by the layers) is the crux’s method; goal 3 (is it a prism, which face is the base) is 12.3.",
+  "unit.json’s language progression names Lessons 12 and 13 for “explain: how to find the volume of prisms,” which fits the crux. Terminology for Lesson 12: volume, cross section and base (of a prism or pyramid), all productive. Precise terms: “volume,” “area of the base,” “height,” “prism” (Lesson 11’s productive term) and “cross section.”",
+  "IM’s own moments: ordering by the same volume (m1), units (m4), MLR1 (m6, m7), the cube called not a prism (m8), base times height on the pyramid (m9), the rectangle called figure B’s base (m10), the order of 12.4’s prisms (m11). Premo’s: base C’s height read as 18 (m2), the half layer (m3), the language moment (m5).",
+  "Math checked by hand. 12.1: base areas 3, 4 and 12; same height, C greatest and A least; same volume, A tallest and C shortest; B at 6 units tall holds 24 cubes, so C is 2 units tall. 12.2: 27 per layer; 54, 135 and 229.5 cubic units; 8 whole layers would be 216. 12.3: IM’s table, 25 × 5 = 125, 15 × 15 = 225, 24 × 6 = 144, 35 × 3 = 105. 12.4: areas A 8, B 6, C 12, D 5; at 60, heights 7.5, 10, 5 and 12, so C, A, B, D. Cool-down: area 49 − 8 = 41; 41 × 7 = 287; 123 ÷ 41 = 3.",
+  "IM’s text: 12.4’s printed sample responses give D as 2.4 units tall at 48 cubic units and 6 units at 120; with D’s area of 5 they should be 9.6 and 24 (see the report). Premo’s cards use IM’s 60-unit answers only. Other notes are in the report."
+ ],
+ "crux": "12.2",
+ "cruxWhy": "12.2 is where students see why volume is the area of the base times the height, for a base that is not a rectangle. The cool-down asks the same of an octagonal box. IM’s language support for 12.2 is Stronger and Clearer Each Time, in the synthesis.",
+ "object": {
+  "name": "the L-shaped prism",
+  "what": "Each group’s snap-cube prism on the L-shaped base from the blackline master: 27 cubes in one layer, two layers high. The task then asks for heights of 5 and 8.5."
+ },
+ "goal": "Students find the volume of a prism by counting one layer of cubes and multiplying by the number of layers. They explain, out loud, why the volume is the area of the base times the height.",
+ "rigorCheck": "Does every student build the two layers, then find the volume for a height of 8.5 and explain it with the area of the base?",
+ "watchFor": {
+  "12.1": "“Same volume: C is tallest. It has the biggest base.”",
+  "12.2": "“You can’t have half a layer. It’s about 216.”",
+  "12.3": "“Figure A isn’t a prism. It’s a cube.”",
+  "12.4": "“D is shortest. It has the smallest base.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "12.1",
+   "kind": "student-thinking",
+   "see": "On the second question, a student says: “C is tallest. It has the biggest base.”",
+   "means": "They carried over the first answer. With the same volume, the biggest base needs the fewest layers, so C is shortest.",
+   "say": "Same number of cubes. Which base needs more layers?",
+   "dont": "Tell them it’s the other way round.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "it is important students can clearly explain how they ordered their prisms based on them having the same volume",
+   "rehearse": true,
+   "criteria": [
+    "Asked about layers on each base",
+    "Had the student compare A’s base with C’s",
+    "Didn’t give the order for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "12.1",
+   "kind": "student-thinking",
+   "see": "IM’s extra question is up: base B’s prism is 6 units tall. A student says: “C is 18. Its base is three times bigger.”",
+   "means": "They see the factor of three. Prism B holds 24 cubes; spread over C’s base of 12, that is 2 layers.",
+   "say": "How many cubes is prism B? Spread them over base C.",
+   "dont": "Correct the 18 and move on.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m3",
+   "activityId": "12.2",
+   "kind": "student-thinking",
+   "see": "A group has 54 for two layers and 135 for five. At 8.5 a student says: “You can’t have half a layer. It’s about 216.”",
+   "means": "They counted whole layers: 8 layers is 216. Half a layer is half of 27 cubes, so the volume is the area of the base times 8.5.",
+   "say": "What would half a layer of cubes look like?",
+   "dont": "Tell them to multiply 27 by 8.5.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked what half a layer would hold",
+    "Let the student add it to eight layers",
+    "Didn’t give them the multiplication"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "12.2",
+   "kind": "student-thinking",
+   "see": "A student writes “54 square units” for the volume of the two layers.",
+   "means": "The number is right. The base is counted in squares, but the object is counted in cubes: cubic units.",
+   "say": "Did you count squares or cubes?",
+   "dont": "Fix the unit on their paper.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "the area of the base is measured in units2 and the volume of the prism is measured in units3"
+  },
+  {
+   "id": "m5",
+   "activityId": "12.2",
+   "kind": "language",
+   "see": "In partner talk, a student points at the stack: “You just times it by two.”",
+   "means": "The idea is right. They need to say what they multiply: the cubes in one layer, the area of the base, by the number of layers, the height.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me one layer. How many layers?",
+     "move": "They lift off one layer, count it, and point to the number of layers. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They lift off the top layer and hold it up, then tap each layer as they count."
+    },
+    "developing": {
+     "say": "Times what? Say it with the frame.",
+     "move": "With the supports for their level, they tell a partner the cubes in one layer and the number of layers. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They lay one layer beside the paper shape to show it matches the base."
+    },
+    "expanding": {
+     "say": "Explain it so it works for any prism.",
+     "move": "They explain why the area of the base times the height gives the volume, then use it for a height of 8.5. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They sketch the stack as layers and label one layer with its area."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what is multiplied",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "12.2",
+   "kind": "run-routine",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "Groups have their two-layer prisms and answers for 5 and 8.5. The class is about to share.",
+   "means": "Stronger and Clearer Each Time (MLR 1) has each student draft, then improve it with 2–3 partners. Premo adds the volume to IM’s question.",
+   "say": "How do you know it’s a prism? How do you find its volume?",
+   "runSheet": [
+    {
+     "step": "Students draft a response to: “How do you know if a three-dimensional figure is a prism?” (IM). Add: how do you find its volume?"
+    },
+    {
+     "step": "Students meet 2–3 partners in turn to share and get feedback (IM)."
+    },
+    {
+     "step": "Post IM’s feedback prompts: “What are some properties of prisms?” “Can you give an example and non-example?” (IM)."
+    },
+    {
+     "step": "Students borrow ideas and language from each partner, then revise their draft (IM)."
+    }
+   ],
+   "dont": "Take answers from the class before anyone drafts.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Invite students to draft an initial response to the question: “How do you know if a three-dimensional figure is a prism?”",
+   "rehearse": true,
+   "criteria": [
+    "Had every student draft before talking",
+    "Ran at least two partner rounds",
+    "Posted the feedback prompts"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "12.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR1: Stronger and Clearer Each Time",
+   "see": "In round 1, partners listen and say “Good” or “I agree.” Drafts stay the same: “It’s a prism. You times it.”",
+   "means": "The feedback names nothing to improve. IM gives prompts so partners ask for properties and for what is multiplied.",
+   "say": "Ask your partner one question from the board.",
+   "dont": "Let rounds run with “good” as the only feedback.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Provide students with prompts for feedback that will help their partner strengthen their ideas and clarify their language",
+   "rehearse": true,
+   "criteria": [
+    "Stopped the round to point at the prompts",
+    "Had each listener ask one question",
+    "Didn’t rewrite a draft for a student"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "12.3",
+   "kind": "im-misconception",
+   "see": "A group marks figure A “No”: “It’s not a prism. It’s a cube.”",
+   "means": "They know a cube. A cube is a square prism whose height matches its base, as a square is a special rectangle.",
+   "say": "Slice it parallel to one face. Are the slices identical?",
+   "dont": "Tell them a cube counts and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may say that Figure A is not a prism because it is a cube.",
+   "rehearse": true,
+   "criteria": [
+    "Asked about slices parallel to a face",
+    "Let the group change its own answer",
+    "Didn’t just say a cube counts"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "12.3",
+   "kind": "student-thinking",
+   "see": "A student measures the hexagonal pyramid, figure C, and multiplies the hexagon’s area by its height.",
+   "means": "They use the formula on every figure. A pyramid’s slices get smaller, so it isn’t layers of the same base.",
+   "say": "Slice it near the top. Is that slice the base?",
+   "dont": "Tell them to leave figure C blank.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Because the non-prism isn't made up of multiple layers of the same base."
+  },
+  {
+   "id": "m10",
+   "activityId": "12.3",
+   "kind": "student-thinking",
+   "see": "A student writes: “Figure B is a prism because its base is a rectangle.”",
+   "means": "Figure B is a prism, but its base is the pentagon. The base is the face whose copies stack through the figure.",
+   "say": "Which face has identical copies all the way through?",
+   "dont": "Point to the pentagon for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Figure B is a prism because its base is a rectangle."
+  },
+  {
+   "id": "m11",
+   "activityId": "12.4",
+   "kind": "student-thinking",
+   "see": "A student orders the prisms D, B, A, C: “D is shortest. It has the smallest base.”",
+   "means": "They ordered by base size the wrong way. With the same volume, the smallest base needs the most layers, so D is tallest.",
+   "say": "Same volume, smaller base. More layers or fewer?",
+   "dont": "Give them the order C, A, B, D.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students see that for two prisms to have the same volume, the one with the smaller base has the taller height and the one with the larger base has the shorter height."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "12.1",
+   "type": "build",
+   "says": "“Same height: C has the most volume, A the least. C’s base has 12 squares.”",
+   "why": "They compare base areas.",
+   "shows": "They see a bigger base holds more cubes per layer, IM’s point.",
+   "from": "im",
+   "evidence": "the base with the greatest area will have the greatest volume"
+  },
+  {
+   "activityId": "12.1",
+   "type": "error",
+   "says": "“Same volume: C is tallest. It has the biggest base.”",
+   "why": "They carry the first answer to the second.",
+   "shows": "They link base and volume. Thinking in layers is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.2",
+   "type": "build",
+   "says": "“One layer is 27 cubes. Two layers make 54.”",
+   "why": "They count one layer and multiply by the layers.",
+   "shows": "They use layers to find volume, IM’s goal.",
+   "from": "im",
+   "evidence": "Multiply the number of cubes in one layer by the number of layers."
+  },
+  {
+   "activityId": "12.2",
+   "type": "build",
+   "says": "“A height of 8.5 is 8.5 layers. That’s 27 times 8.5.”",
+   "why": "They multiply the area of the base by the height.",
+   "shows": "They use the relationship when the cubes run out.",
+   "from": "im",
+   "evidence": "Multiply the area of the base by the height of the prism."
+  },
+  {
+   "activityId": "12.2",
+   "type": "almost",
+   "says": "“You can’t have half a layer. It’s about 216.”",
+   "why": "They count whole layers they could build.",
+   "shows": "They think in layers. Half a layer is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.2",
+   "type": "error",
+   "says": "“The volume is 54 square units.”",
+   "why": "They keep the base’s unit for the volume.",
+   "shows": "The number is right. Cubic units are next.",
+   "from": "im",
+   "evidence": "the area of the base is measured in units2 and the volume of the prism is measured in units3"
+  },
+  {
+   "activityId": "12.2",
+   "type": "language",
+   "says": "“You just times it by two.”",
+   "why": "The reasoning is ahead of the words for it.",
+   "shows": "They know to multiply. Naming the base and the height is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.2",
+   "type": "stretch",
+   "says": "“Any shape of base works. Area of the base times the height.”",
+   "why": "They see the L shape didn’t matter.",
+   "shows": "They generalize the relationship, IM’s goal.",
+   "from": "im",
+   "evidence": "regardless of the shape of the base"
+  },
+  {
+   "activityId": "12.3",
+   "type": "build",
+   "says": "“Figure A is a prism. Every slice parallel to a face is the same square.”",
+   "why": "They test with cross sections.",
+   "shows": "They can tell a prism by its slices, IM’s point.",
+   "from": "im",
+   "evidence": "Explain that a cube is a special type of square prism where the height of the prism matches the side lengths of the base."
+  },
+  {
+   "activityId": "12.3",
+   "type": "error",
+   "says": "“Figure A isn’t a prism. It’s a cube.”",
+   "why": "They treat a cube as its own kind of figure.",
+   "shows": "They know a cube. Checking its slices is next.",
+   "from": "im",
+   "evidence": "Some students may say that Figure A is not a prism because it is a cube."
+  },
+  {
+   "activityId": "12.3",
+   "type": "error",
+   "says": "“Figure C: the hexagon’s area times the height.”",
+   "why": "They use the formula on every figure.",
+   "shows": "They can use the formula. Checking for a prism first is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.3",
+   "type": "build",
+   "says": "“Figure D is a triangular prism: base 24, height 6, volume 144.”",
+   "why": "They find the base, measure the height and multiply.",
+   "shows": "They use the area of the base times the height on a real prism.",
+   "from": "im",
+   "evidence": "Any cross section parallel to the triangle base will be the same size triangle, so it is a prism."
+  },
+  {
+   "activityId": "12.4",
+   "type": "build",
+   "says": "“C, A, B, D. The bigger the base, the shorter the prism.”",
+   "why": "They find each base area on the grid and compare.",
+   "shows": "They reason backwards from volume to height, IM’s point.",
+   "from": "im",
+   "evidence": "C, A, B, D, since a larger base area means the height of the prism must be shorter to maintain the same volume."
+  },
+  {
+   "activityId": "12.4",
+   "type": "error",
+   "says": "“D is shortest. It has the smallest base.”",
+   "why": "They order by base size the wrong way.",
+   "shows": "They found the areas. Thinking in layers is next.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Groups build the L-shaped base with snap cubes, add a second layer and find its volume. Then they find the volume for heights of 5 and 8.5.",
+  "question": "Students can count every cube for two layers. What will they do at a height of 8.5, when they can’t build it?",
+  "countQuestion": "How many students will find the volume for a height of 8.5 and explain it with the area of the base?",
+  "countUnit": "students will find the volume for a height of 8.5 and explain it with the area of the base.",
+  "tell": "If few do, students are counting cubes, not layers. Ask what half a layer would hold: a crux moment you’ll rehearse.",
+  "activityIds": [
+   "12.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR1: Stronger and Clearer Each Time",
+  "phase": "synthesis",
+  "produceToday": [
+   "volume",
+   "area of the base",
+   "height",
+   "prism",
+   "cross section",
+   "layer",
+   "cubic units",
+   "square units",
+   "times",
+   "because",
+   "so"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In partner work, they lift off one layer and count it. In Stronger and Clearer, they draft with the frame and point to the stack. They can work it out first in any language they share with a partner.",
+    "frame": "One layer has ___ cubes, so the volume is ___ cubic units.",
+    "does": "They can build the prism, count one layer and count the layers.",
+    "reaching": "Saying the cubes in one layer and the volume, with the unit.",
+    "stretch": "The volume is the area of the base times ___, because ___."
+   },
+   "developing": {
+    "entry": "In partner work, they say how they found the volume with their supports. In Stronger and Clearer, they add one thing from each partner. They can work it out first in any language they share with a partner.",
+    "frame": "The volume is ___, because each layer has ___ cubes and there are ___ layers.",
+    "does": "They can explain the volume of their prism with layers.",
+    "reaching": "Explaining the volume with the area of the base and the height, not only cubes.",
+    "stretch": "For any prism, the volume is ___ times ___, because ___."
+   },
+   "expanding": {
+    "entry": "In partner work, they explain the height of 8.5. In Stronger and Clearer, they explain why it works for any prism to two partners in a row. They can work it out first in any language they share with a partner.",
+    "frame": "To find the volume of a prism, multiply ___ by ___, because ___.",
+    "does": "They can explain why the area of the base times the height gives the volume.",
+    "reaching": "Explaining why it works for any base, and when the height isn’t whole.",
+    "stretch": "Even when the height is not a whole number, ___, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "12.1",
+   "note": "If short, poll both questions and take one reason each. Skip IM’s extra question about base C. Keep it to 5 minutes."
+  },
+  {
+   "activityId": "12.2",
+   "note": "Three Reads and Stronger and Clearer don’t fit in 10 minutes as written. Keep each read to one question; run two partner rounds of about a minute. Never cut the height of 8.5, or the draft before talk."
+  },
+  {
+   "activityId": "12.3",
+   "note": "If short, have each group do three figures, one of them a non-prism, and share the table in the synthesis."
+  },
+  {
+   "activityId": "12.4",
+   "note": "Optional in IM. Skip it if 12.2 or 12.3 runs long; the cool-down works forward and back with one base."
+  }
+ ],
+ "neverCut": [
+  "Every group builds the two layers",
+  "The volume for a height of 8.5",
+  "A draft before partner talk",
+  "The unit: cubic, not square",
+  "Is it a prism, before the volume"
+ ],
+ "inClass": {
+  "launch": "You know a rectangular prism’s volume. Does it work when the base isn’t a rectangle?",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m3",
+   "m5",
+   "m7"
+  ],
+  "sequence": [
+   "A group that counted every cube in the two layers",
+   "A group that counted one layer and multiplied by two",
+   "A group that found the volume for 8.5 with the area of the base"
+  ]
+ },
+ "beforeClass": [
+  "Print the Finding Volume with Cubes blackline master at 100%: the page that matches your snap cubes. Cut it in half, one half-page per group of 3 (IM).",
+  "30–60 snap cubes per group (IM).",
+  "Print, cut and assemble the Can You Find the Volume? nets, one polyhedron for every 2 students, and rulers marked in centimeters (IM).",
+  "IM’s two feedback prompts for Stronger and Clearer, on the board."
+ ]
+}

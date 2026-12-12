@@ -1,0 +1,311 @@
+{
+  "code": "7.8.12",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Comprehend the terms “population” and “sample” (in spoken and written language) to refer to the whole group and a part of the group under consideration.",
+    "Describe (orally and in writing) a sample for a given population.",
+    "Explain (orally) that a sample may be used when it is unreasonable to gather data about an entire population."
+  ],
+  "clo": {
+    "content": "Students will decide who to collect data from when a group is too large to ask everyone.",
+    "language": "Students will describe, out loud and in writing, a sample for a population."
+  },
+  "frames": [
+    "The population is ___. A possible sample is ___, which is part of the population.",
+    "It is hard to collect data from ___, because ___."
+  ],
+  "lessonSynthesis": [
+    "Consider asking these questions to reinforce the ideas from this lesson:",
+    "“When the groups become too large, how can we obtain some data to begin answering a question about the group?”",
+    "“What are some drawbacks of using samples instead of the entire population?” (The value for the measure of center will not be exact and some variability may be lost. Some groups may not have been included in the sample, so their input is lost.)",
+    "“What are some reasons samples are necessary?” (More manageable, impossible to reach the entire population, speed, cost.)",
+    "“Someone wants to know what breed of dog is most popular as a pet in the state. What is a sample that could be used?” (A few dog owners from each of the major cities in the state and a few dog owners from the rural areas.)",
+    "“The principal of a school has access to the grades for students at the school. If we use these grades as a sample, what is a population that the data could be applied to?” (The entire school district, the state, the United States, or all students around the world.)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. All people who are 13 to 19 years old in the United States who have a phone.",
+        "2. There are too many people to collect data from everyone. It would take too much time, energy, and money to collect the data.",
+        "3. Answers vary. Sample response: Ask 20 teens at Lin’s school how many games they have on their phones."
+      ],
+      "strongSentence": "The population is all people 13 to 19 years old in the United States who have a phone. A possible sample is 20 teens at Lin’s school, which is part of the population.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 33,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "12.1": {
+      "stamp": "When a group is very large, getting data from everyone is a lot of work. Surveying some of the group can give a good general idea.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary.  Sample responses:",
+          "1. Get a list of everyone in the school, count how many letters there are in each person’s first and last names, and calculate the mean of each data set. Then subtract the means and divide this difference by the mean absolute deviation, to measure how much the data sets overlap. Alternatively, total all the letters for the first names and all the letters for the last names in the school and compare these sums. Another idea would be to survey some of the students in the school to use their data to make an informed guess about the whole school.",
+          "2. There are a lot more students in the school than there were people on the teams or songs on the albums that we looked at, so it would be a lot more work to calculate the means and mean absolute deviations for everyone’s names."
+        ],
+        "strongSentence": "It is hard to collect data from every student at the school, because there are a lot more students than people on the teams.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 24,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Get a list of everyone in the school, count the letters and find each mean (IM).",
+        "Total the letters in all first names and all last names, and compare the sums (IM).",
+        "Survey some students and use their data to make an informed guess (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Answering from one name: “Last names. Mine has more letters.”",
+          "bpq": "That’s one student. How could you find out for the whole school?"
+        },
+        {
+          "error": "Saying names can’t be data: “Names are words, so there is no mean.”",
+          "bpq": "How could you turn a name into a number?"
+        }
+      ],
+      "reads": {
+        "r1": "A question about every student at this school: first names or last names?",
+        "r2": "More letters, and how many more.",
+        "r3": "Give ways to get the data, and say why it is harder than before."
+      },
+      "monitor": {
+        "directionsCfs": "Name ways to get data for the whole school. Then say what makes this question harder.",
+        "grouping": "Individual: 2 minutes of quiet work, then whole class (IM).",
+        "strategies": "Who counts every student’s letters. Who totals the letters. Who would survey some students."
+      },
+      "synthesis": {
+        "prompts": [
+          "What are some ways you might get some data to answer the question?",
+          "What makes this question about first and last names harder to answer than those questions?"
+        ],
+        "stamps": [
+          "Means and MADs give more precise information, but take more time for the whole school.",
+          "Surveying a small group takes a lot less time and might give a good general idea (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “That’s one student. How could you find out for the whole school?” Let the student plan data from many students.",
+        "Ask: “How could you turn a name into a number?” Let the student count the letters."
+      ]
+    },
+    "12.2": {
+      "stamp": "Data from the class can estimate the school’s mean, but the estimate is probably not exact.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Sample response:",
+          "1. First name: 5. Last name: 8.",
+          "2. No, looking at just one person’s name does not give enough information to answer about everyone in the school, because some students have longer or shorter names than others.",
+          "3. a. Mean: 6.2. MAD: 2.1",
+          "b. Mean: 7.3. MAD: 2.8",
+          "4. The mean number of letters in our last names was larger, by 1.1 letters, which is about 0.4 times the MAD. This means that the last names are longer, but not by a lot. Take the difference between the means, or \\(7.3 - 6.2 = 1.1\\). Since the MAD measures the variability of the data set, this difference divided by the MAD gives a comparison. \\(1.1 \\div 2.8 \\approx 0.4\\), which is a small number. This small number means that although the last names had a higher mean number of letters, the two groups were not very distinct. Also, their dot plots would have a lot of overlap.",
+          "5. Maybe. There are still a lot of students that we did not count."
+        ],
+        "strongSentence": "It is hard to collect data from the entire school, because there are still a lot of students that we did not count.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 23,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Count the letters in their own names, then see one name can’t speak for the school (IM).",
+        "Subtract the means and divide by the larger MAD to see how distinct the groups are (IM).",
+        "Say “maybe”: the class is many students, but still not the school (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Expecting the school’s mean to be exactly the class’s mean.",
+          "bpq": "Would another class get the same mean?"
+        },
+        {
+          "error": "Comparing the means without the MAD: “Last names are a lot longer.”",
+          "bpq": "How does that difference compare with the MAD?"
+        }
+      ],
+      "reads": {
+        "r1": "The warm-up’s question again: first names or last names at this school.",
+        "r2": "Your own name first, then the class’s means and MADs.",
+        "r3": "Decide if your name, then the class, is enough for the whole school."
+      },
+      "monitor": {
+        "directionsCfs": "Count the letters in your names. Record the class’s means and MADs. Then decide if the class is enough for the school.",
+        "grouping": "Individual: 1 minute on the first two questions, the class data, then 5 more minutes and whole class (IM).",
+        "strategies": "Who divides the difference by the MAD. Who says the school’s mean is exactly the class’s. Who says “maybe.”"
+      },
+      "synthesis": {
+        "prompts": [
+          "Do you expect the mean length of first names for the school to be exactly the same as the mean length for the class?",
+          "Do you expect the mean length of first names for the school to be much larger or smaller or about the same as the mean length for the class? Explain your reasoning."
+        ],
+        "stamps": [
+          "Probably not exactly the same. It may be close, though (IM).",
+          "Unless there are a few outliers in the class, the school’s mean should be fairly close to the class’s."
+        ]
+      },
+      "responses": [
+        "Ask: “Would another class get the same mean?” If they stall: “Do you expect the mean length of first names for the school to be exactly the same as the mean length for the class?” Let the student see the class mean is an estimate.",
+        "Ask: “How does that difference compare with the MAD?” Let the student divide the difference by the larger MAD."
+      ]
+    },
+    "12.3": {
+      "stamp": "A population is the entire group a question is about. A sample is the part of the population we actually collect data from.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Sample responses:",
+          "1. There is not enough variation in just the class to figure out the answers for all people who are the only child compared with all people who have siblings. For example, everyone in the class is about 12 or 13 years old, so we can’t tell anything about adults or people from other generations or other parts of the world.",
+          "2. I could ask my classmates if they are an only child and gather data about their pets.",
+          "3. I could also ask my neighbors if they are an only child and gather data about their pets.",
+          "4. We might get different answers because we collected data from different people. Whoever asked more people or a wider range of people would have stronger evidence."
+        ],
+        "strongSentence": "The population is all people in the world. A possible sample is a few people from different countries, which is part of the population.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 24,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Say the class is not enough: everyone is about 12 or 13 years old (IM).",
+        "Ask classmates today, and neighbors by tomorrow (IM).",
+        "Explain different answers by different people asked; more people or a wider range is stronger (IM).",
+        "Ask a few people in different parts of the world (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Saying the class is enough: “Some of us are only children.”",
+          "bpq": "Who does the question ask about? Only our class?"
+        },
+        {
+          "error": "Planning to ask everyone in the world by tomorrow.",
+          "bpq": "Could you reach everyone by tomorrow? Who could you ask?"
+        },
+        {
+          "error": "Reading a different answer as a wrong one.",
+          "bpq": "Who did each of you ask?"
+        },
+        {
+          "error": "Naming a sample with no group it is part of: “Neighbors.”",
+          "bpq": "Neighbors are part of what? Use the frame."
+        },
+        {
+          "error": "Samples called out but never written on the display.",
+          "bpq": "Say that again. I’m writing it in a circle."
+        }
+      ],
+      "reads": {
+        "r1": "Do people who are the only child have more pets? (IM)",
+        "r2": "An only child has no brothers or sisters. Siblings are brothers and sisters.",
+        "r3": "Whether the class is enough, how to gather data today and by tomorrow, and what a different answer means."
+      },
+      "monitor": {
+        "directionsCfs": "Plan who you would collect data from, today and by tomorrow. Say why our class is or isn’t enough.",
+        "grouping": "Pairs: 5 minutes of partner work, then 5 minutes of whole-class discussion (IM).",
+        "strategies": "Who says the class is enough. Who would ask neighbors. Who would ask people in different places."
+      },
+      "synthesis": {
+        "prompts": [
+          "What is the population for the question about only children and their pets?",
+          "What might be a sample we could use to answer the question?",
+          "What might be the benefits and drawbacks of each of these samples?"
+        ],
+        "stamps": [
+          "The population is everyone in the world, including those who don’t have pets or do have siblings.",
+          "We use a sample when the population is too large, can’t all be reached, or costs too much time or money."
+        ]
+      },
+      "responses": [
+        "Ask: “Who does the question ask about? Only our class?” If they stall: “Is anyone in our class an adult?” Let the student find who the class leaves out.",
+        "Ask: “Could you reach everyone by tomorrow? Who could you ask?” Let the student choose a part they can reach.",
+        "Ask: “Who did each of you ask?” Let the student see different people can give different answers.",
+        "Ask: “Neighbors are part of what? Use the frame.” If they stall: “Which circle do your neighbors go in?” Let the student say the sentence.",
+        "Say: “Say that again. I’m writing it in a circle.” Write each sample in the student’s words."
+      ]
+    },
+    "12.4": {
+      "stamp": "A question has one population: everyone it is about. It can have many samples, each a part of that population.",
+      "exemplar": {
+        "imResponse": [
+          "Answers for the sample vary. Sample responses:",
+          "1. Population: All New York Times Best Seller books from the 1990s. Sample: 20 of the books on the list that I could find in our library.",
+          "2. Population: All cars sold between August 2010 and October 2016. Sample: 100 cars sold during those dates.",
+          "3. Population: All teachers in North America. Sample: The teachers at our school.",
+          "4. Population: All Tasmanian devils that ever lived. Sample: The Tasmanian devils kept at our local zoo."
+        ],
+        "strongSentence": "The population is all teachers in North America. A possible sample is the teachers at our school, which is part of the population.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 23,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Name everyone the question is about as the population: all teachers in North America (IM).",
+        "Pick a group you could reach as the sample: the teachers at our school (IM).",
+        "Compare samples with a partner: some are easy to get but miss parts of the population (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Naming the sample as the population: “Population: the teachers at our school.”",
+          "bpq": "Does the question ask about our school?"
+        },
+        {
+          "error": "Picking a sample outside the population: “20 books in our library.”",
+          "bpq": "Were those books on the best seller list in the 1990s?"
+        },
+        {
+          "error": "Thinking a question can have more than one population.",
+          "bpq": "Who is the question about? Could that be a different group?"
+        }
+      ],
+      "reads": {
+        "r1": "Four questions: novels, new cars, teachers’ income and Tasmanian devils.",
+        "r2": "For each, who or what the question is about.",
+        "r3": "Name the population and a possible sample for each."
+      },
+      "monitor": {
+        "directionsCfs": "For each question, name the population and a possible sample. Then compare your samples with a partner.",
+        "grouping": "Pairs: 3 minutes of quiet work, 3 minutes of partner discussion, then whole class (IM).",
+        "strategies": "Who names everyone in the question as the population. Who names a group they can reach. Who swaps the two."
+      },
+      "synthesis": {
+        "prompts": [
+          "For each question, could there be another population than the one you gave?",
+          "For each question, could there be another sample than the one you gave?",
+          "What is a question you could ask for which the sample could be all of the books in your house?"
+        ],
+        "stamps": [
+          "No. The population refers to all of the individuals that pertain to the question (IM).",
+          "Yes. A question has many possible samples; IM does not fix the number or how they are chosen."
+        ]
+      },
+      "responses": [
+        "Ask: “Does the question ask about our school?” If they stall: “Which teachers does the question ask about?” Let the student move their answer to the sample.",
+        "Ask: “Were those books on the best seller list in the 1990s?” Let the student take the sample from the list.",
+        "Ask: “Who is the question about? Could that be a different group?” Let the student see a question has one population."
+      ]
+    }
+  }
+}

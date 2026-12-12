@@ -1,0 +1,311 @@
+{
+  "code": "7.7.12",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Determine the volume of a right prism by counting how many unit cubes it takes to build one layer and then multiplying by the number of layers.",
+    "Generalize (orally) the relationship between the volume of a prism, the area of its base, and its height.",
+    "Identify whether a given figure is a prism, and if so, identify its base and height."
+  ],
+  "clo": {
+    "content": "Students will find the volume of prisms by counting the cubes in one layer and multiplying by the number of layers.",
+    "language": "Students will explain, out loud, why the volume of a prism is the area of the base times the height."
+  },
+  "frames": [
+    "The volume is ___, because each layer has ___ cubes and there are ___ layers.",
+    "It is a prism, because every cross section parallel to the base is ___."
+  ],
+  "lessonSynthesis": [
+    "“What information do we need to calculate the volume of a prism?” (Area of the base and the height)",
+    "“Explain how you could use layers to find the volume of a prism.” (If you look at the first layer of a prism, you can find how many cubes are in that layer by finding the area of the base. Once you find the number of cubes on the first layer, you multiply that by the number of layers it takes to stack up to the height of the prism.)",
+    "“Two prisms have the same base area and height, but different base shapes. Which prism has a greater volume? Explain.” (The two prisms have the same volume. The shape of the base does not matter if it is a prism, only the base area matters.)",
+    "“Two clay prisms use the same amount of clay to make them, but the first has a larger height than the second. Which prism has a larger base area?” (The second prism will have a larger base area since a shorter height means a larger base area if the volume is held constant. Imagine squashing the first one down in a nice way to make a shorter, fatter version.)"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. 287 \\(\\text{in}^3\\), because the base has an area of 41 \\(\\text{in}^2\\) and \\(41 \\boldcdot 7 = 287\\).",
+        "2. 3 in, because \\(41 \\boldcdot 3 = 123\\)."
+      ],
+      "strongSentence": "The volume is 287 cubic inches, because each layer has 41 cubes and there are 7 layers. For a volume of 123 cubic inches, the height is 3 inches: 3 layers of 41 cubes.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 34,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "12.1": {
+      "stamp": "With the same height, the bigger base holds more volume. With the same volume, the bigger base makes a shorter prism.",
+      "exemplar": {
+        "imResponse": [
+          "1. Prism C will have the greatest volume and prism A will have the least. Since the volume is the area of the base multiplied by the height the base with the greatest area will have the greatest volume, even if all the heights are the same.",
+          "2. Prism A will have the tallest height and prism C will have the shortest. Since the volume is the area of the base multiplied by the height, the base with the smallest area will have the tallest height and the base with the greatest area will have the shortest height."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "The volume is ___, because each layer has ___ cubes and there are ___ layers.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Count the squares in each base: A has 3, B has 4, C has 12.",
+        "Same height: the base with the greatest area has the greatest volume, so C most and A least (IM).",
+        "Same volume: the smallest base is tallest, so A tallest and C shortest (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Calling C tallest for the same volume, carrying over the first answer.",
+          "bpq": "Same number of cubes. Which base needs more layers?"
+        },
+        {
+          "error": "Scaling the wrong way for IM’s extra question: calling C’s height 18.",
+          "bpq": "How many cubes is prism B? Spread them over base C."
+        }
+      ],
+      "reads": {
+        "r1": "Three rectangles are the bases of three prisms. We compare their volumes and heights.",
+        "r2": "Rectangle A is 1 by 3 squares, B is 2 by 2, C is 2 by 6.",
+        "r3": "Count each base’s squares. Think of them as one layer of cubes."
+      },
+      "monitor": {
+        "directionsCfs": "Answer both questions. Explain how you ordered the prisms with the same volume (IM).",
+        "grouping": "Pairs: 1 minute of quiet work, partners, then the whole class (IM).",
+        "strategies": "How students ordered the prisms with the same volume (IM). Who flips the first answer."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which prism has the greatest volume, and which the least?",
+          "Which prism has the tallest height, and which the shortest?",
+          "If each prism has the same volume and the prism associated with base B has a height of 6 units, what is the height of the prism associated with base C?"
+        ],
+        "stamps": [
+          "Same height: the base with the greatest area has the greatest volume, so C most and A least (IM).",
+          "Same volume: the base with the smallest area has the tallest height, so A tallest and C shortest (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Same number of cubes. Which base needs more layers?” If they stall: “Spread them over base A. How high?” Let the student give the order.",
+        "Ask: “How many cubes is prism B? Spread them over base C.” If they stall: “How many cubes fit in one layer on C?” Let the student find the height."
+      ]
+    },
+    "12.2": {
+      "stamp": "The volume of a prism is the cubes in one layer times the number of layers: the area of the base times the height, for any base.",
+      "exemplar": {
+        "imResponse": [
+          "1. 27 \\(\\text{units}^2\\). Possible strategy: \\(3 \\boldcdot 3 + 3 \\boldcdot 6 = 27\\).",
+          "2. Answers vary. Sample response: It is a prism with a base in the shape of an “L.”",
+          "3. 54 \\(\\text{units}^3\\), because \\(2 \\boldcdot 27 = 54\\).",
+          "4.",
+          "a. 135 \\(\\text{units}^3\\), because it would take 5 layers and \\(5 \\boldcdot 27 = 135\\).",
+          "b. 229.5 \\(\\text{units}^3\\), because \\(8.5 \\boldcdot 27 = 229.5\\)."
+        ],
+        "strongSentence": "The volume is 54 cubic units, because each layer has 27 cubes and there are 2 layers. For a height of 8.5 there are 8.5 layers, so the volume is the area of the base times the height: 229.5 cubic units.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 41,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Count the squares in the shape one by one: 27.",
+        "Split the L into two rectangles: 3 × 3 + 3 × 6 = 27 (IM).",
+        "Two layers of 27 cubes: 2 × 27 = 54 cubic units (IM).",
+        "A height of 5 is 5 layers: 5 × 27 = 135 (IM).",
+        "Multiply the area of the base by the height: 8.5 × 27 = 229.5 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Stopping at whole layers for a height of 8.5: about 216.",
+          "bpq": "What would half a layer of cubes look like?"
+        },
+        {
+          "error": "Writing the volume in square units (IM).",
+          "bpq": "Did you count squares or cubes?"
+        },
+        {
+          "error": "Saying “you times it” without the cubes in a layer or the number of layers.",
+          "bpq": "Times what? Say it with the frame."
+        }
+      ],
+      "reads": {
+        "r1": "We build the shape on the paper out of snap cubes, then stack another layer.",
+        "r2": "The area of the shape, using a cube face as the unit. The cubes in each layer. The volume.",
+        "r3": "The area of the shape, a description of the object, and its volume, explained."
+      },
+      "monitor": {
+        "directionsCfs": "Build it, then find each volume. Explain: “The volume is ___, because each layer has ___ cubes and there are ___ layers.”",
+        "grouping": "Groups of 3: Three Reads, 2–3 minutes of quiet work, building together, then the whole class (IM).",
+        "strategies": "Who counts every cube and who counts one layer and multiplies. What each group does at 8.5. Who writes square units for the volume."
+      },
+      "synthesis": {
+        "prompts": [
+          "How do you know this figure is a prism?",
+          "What is the area of the base of this figure?",
+          "How do you calculate the total number of cubes to make the prism?",
+          "If you find the area of the base, how do you use that information to calculate the volume of the prism?"
+        ],
+        "stamps": [
+          "The area of the base is the number of cubes in one layer. Multiply it by the number of layers, the height (IM).",
+          "The height is measured in units, the area of the base in square units and the volume in cubic units (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “What would half a layer of cubes look like?” If they stall: “If one layer is 27 cubes, how many is half?” Let the student find the volume.",
+        "Ask: “Did you count squares or cubes?” If they stall, have them hold up one cube. Let the student fix the unit.",
+        "Ask: “Times what? Say it with the frame.” If they stall: “What is the two?” Let the student say the sentence."
+      ]
+    },
+    "12.3": {
+      "stamp": "A figure is a prism when every slice parallel to the base is an identical copy. Only then is the volume the area of the base times the height.",
+      "exemplar": {
+        "imResponse": [
+          "1. Yes, it is a square prism. Any cross section parallel to any of the faces will be the same size square, so it is a prism.",
+          "2. Yes, it is a pentagonal prism. Any cross section parallel to the pentagon base will be the same size pentagon, so it is a prism.",
+          "3. No, it is a hexagonal pyramid. Cross sections parallel to the hexagon will be smaller hexagons.",
+          "4. Yes, it is a triangular prism. Any cross section parallel to the triangle base will be the same size triangle, so it is a prism.",
+          "5. No. Cross sections are not the same all the way through the object.",
+          "6. Yes, it is a rhombal prism. Any cross section parallel to the rhombus base will be the same size rhombus, so it is a prism.",
+          "| | Is it a prism? | area of prism base (\\(\\text{cm}^2\\)) | height (cm) | volume (\\(\\text{cm}^3\\))",
+          "| figure A | Yes | 25 | 5 | 125",
+          "| figure B | Yes | 15 | 15 | 225",
+          "| figure C | No | | |",
+          "| figure D | Yes | 24 | 6 | 144",
+          "| figure E | No | | |",
+          "| figure F | Yes | 35 | 3 | 105"
+        ],
+        "strongSentence": "Figure D: it is a prism, because every cross section parallel to the base is the same triangle. Its volume is 144 cubic centimeters: the area of the base, 24, times the height, 6.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 34,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Check each figure for slices parallel to the base that are identical copies (IM).",
+        "Find the base: the face whose copies stack through the figure (IM).",
+        "Measure the height with a centimeter ruler and multiply by the labeled area of the base (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Saying figure A is not a prism because it is a cube (IM).",
+          "bpq": "Slice it parallel to one face. Are the slices identical?"
+        },
+        {
+          "error": "Using the area of the base times the height on the pyramid, figure C.",
+          "bpq": "Slice it near the top. Is that slice the base?"
+        },
+        {
+          "error": "Taking a rectangle face as figure B’s base (IM).",
+          "bpq": "Which face has identical copies all the way through?"
+        }
+      ],
+      "reads": {
+        "r1": "We have six three-dimensional figures. We decide which are prisms and find each prism’s volume.",
+        "r2": "Each face is labeled with its area in square centimeters. We measure heights in centimeters.",
+        "r3": "Check the slices first. Then find the base, measure the height and multiply."
+      },
+      "monitor": {
+        "directionsCfs": "Decide if each figure is a prism. For each prism, find the area of the base, the height and the volume (IM).",
+        "grouping": "Groups of 3–4: 1–2 minutes of quiet work with each set, groups exchange figures, then the whole class (IM).",
+        "strategies": "Who calls figure A not a prism (IM). Who finds a volume for figure C. Who takes a side face as the base."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which figures are prisms? How do you know?",
+          "What is different about the structure of non-prisms in comparison to prisms?",
+          "Why can’t you use ‘area of the base times the height’ to calculate the volume of the figures that were not prisms?"
+        ],
+        "stamps": [
+          "The prisms have multiple layers of the same base; the non-prisms do not (IM).",
+          "A cube is a special type of square prism (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Slice it parallel to one face. Are the slices identical?” If they stall: “Is a square a special rectangle?” Let the group change its answer.",
+        "Ask: “Slice it near the top. Is that slice the base?” If they stall, hold the pyramid up by its point. Let the student decide.",
+        "Ask: “Which face has identical copies all the way through?” If they stall: “Slice it parallel to the rectangle. Same shape?” Let the student find the base."
+      ]
+    },
+    "12.4": {
+      "stamp": "With the same volume, the larger the base, the shorter the prism: the height is the volume divided by the area of the base.",
+      "exemplar": {
+        "imResponse": [
+          "1. C, A, B, D, since a larger base area means the height of the prism must be shorter to maintain the same volume.",
+          "2. If the volume of all 4 prisms is 60 \\(\\text{units}^3\\), prism A is 7.5 units tall, prism B is 10 units tall, prism C is 5 units tall, and prism D is 12 units tall.",
+          "3. Answers vary. Sample responses:",
+          "The volume of all 4 prisms is 48 \\(\\text{units}^3\\) if prism A is 6 units tall, B is 8 units tall, C is 4 units tall, and D is 2.4 units tall.",
+          "The volume of all 4 prisms is 120 \\(\\text{units}^3\\) if prism A is 15 units tall, B is 20 units tall, C is 10 units tall, and D is 6 units tall."
+        ],
+        "strongSentence": "The volume is 60 cubic units, because each layer has 5 cubes and there are 12 layers. So prism D is 12 units tall, and prism C, with 12 cubes per layer, is 5.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 34,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Count each base on the grid: A is 8, B is 6, C is 12, D is 5.",
+        "The larger base is the shorter prism, so C, A, B, D (IM).",
+        "Divide 60 by each base area: 7.5, 10, 5 and 12 (IM).",
+        "Pick another volume and divide again; IM’s synthesis names 120."
+      ],
+      "pairs": [
+        {
+          "error": "Ordering the wrong way: D shortest because its base is smallest.",
+          "bpq": "Same volume, smaller base. More layers or fewer?"
+        },
+        {
+          "error": "Counting triangle B as the whole 3 by 4 rectangle.",
+          "bpq": "How much of the rectangle does the triangle cover?"
+        }
+      ],
+      "reads": {
+        "r1": "Four prisms have the same volume. We see their bases and find how tall each is.",
+        "r2": "The bases are on a grid. The volume is 60 cubic units, then any volume we choose.",
+        "r3": "Count each base’s squares, then order the prisms and find the heights."
+      },
+      "monitor": {
+        "directionsCfs": "Order the prisms, find each height for 60 cubic units, then try another volume. Discuss with your partner (IM).",
+        "grouping": "Pairs: 5 minutes of quiet work, partners, then the whole class (IM).",
+        "strategies": "Who reasons from base area to height (IM). Who orders by base size the wrong way. Who counts triangle B as the whole rectangle."
+      },
+      "synthesis": {
+        "prompts": [
+          "How do you calculate the volume of a prism?",
+          "If we keep the volume the same, what happens to the height when we increase the area of the base?",
+          "If we keep the height the same, what happens to the volume when we increase the area of the base?"
+        ],
+        "stamps": [
+          "V = B · h, so with the same volume, a larger base means a shorter height (IM).",
+          "For the last problem, there is more than one possible correct answer (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Same volume, smaller base. More layers or fewer?” If they stall: “How many layers does D need for 60?” Let the student reorder.",
+        "Ask: “How much of the rectangle does the triangle cover?” If they stall: “Fold it on the slanted side.” Let the student find the area."
+      ]
+    }
+  }
+}

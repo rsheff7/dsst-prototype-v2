@@ -1,0 +1,235 @@
+{
+  "code": "7.7.13",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Critique (orally) different methods for decomposing and calculating the area of a prism’s base.",
+    "Explain (orally and in writing) how to decompose and calculate the area of a prism’s base, and then use it to calculate the prism’s volume."
+  ],
+  "clo": {
+    "content": "Students will find the area of a prism’s base that is not a rectangle by decomposing it, then multiply by the height for the volume.",
+    "language": "Students will explain, out loud and in writing, how they decompose a base, find its area and use it to find the volume."
+  },
+  "frames": [
+    "To find the area of the base, I decompose it into ___, then I ___ the areas.",
+    "The volume is the area of the base, ___, times the height, ___."
+  ],
+  "lessonSynthesis": [
+    "“When the base is not a rectangle or triangle, what are some methods for finding the area?” (We can cut the base apart into rectangles and triangles or imagine a larger shape that has been cut into the base.)",
+    "Here, we mostly imagined cutting the base apart to find its area, but we could have imagined cutting the original object into smaller objects, then finding the volume of each piece and adding them together."
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "The volume is 232 \\(\\text{cm}^3\\). The area of the base is 29 \\(\\text{cm}^2\\) and can be found in multiple ways, but one way is to consider a 5 by 7 rectangle with a right triangle cut off, then \\(5 \\boldcdot 7 - \\frac{1}{2} \\boldcdot 4 \\boldcdot 3 = 29\\). Since the height is 8 cm, the volume is calculated by \\(29 \\boldcdot 8 = 232\\)."
+      ],
+      "strongSentence": "To find the area of the base, I decompose it into a 3 by 5 rectangle, a 4 by 2 rectangle and a triangle, then I add the areas: 15 + 8 + 6 = 29 square cm. The volume is the area of the base, 29, times the height, 8: 232 cubic cm.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": true,
+        "words": 54,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "13.1": {
+      "stamp": "A prism has the same base shape on each end, joined by segments. The base is not always on the bottom.",
+      "exemplar": {
+        "imResponse": [
+          "1. A, B, C, and E are prisms since there is a base shape that is the same on each end with vertices connected by line segments.",
+          "2. The base for A is a square (any of the faces). The base for B is a pentagon (in the front or back). The base for C is a triangle (on the top or bottom). The base for E is a quadrilateral (on the top or bottom)."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "To find the area of the base, I decompose it into ___, then I ___ the areas.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Find a shape that is the same on both ends, with the corners joined by segments: A, B, C and E (IM).",
+        "Shade any face of A, the front pentagon of B, the top triangle of C and the top of E (IM).",
+        "Picture a cut parallel to the base: a prism’s cross section is the same shape as its base (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Looking for the base only on the bottom, so B isn’t a prism (IM).",
+          "bpq": "Point to the base. Does it have to be on the bottom?"
+        },
+        {
+          "error": "Calling them prisms because they look like boxes, with no reason about the ends (IM).",
+          "bpq": "What is the same about the two ends?"
+        }
+      ],
+      "reads": {
+        "r1": "We decide which of six solids are prisms, and why.",
+        "r2": "Six solids, A to F. For each prism we shade a base and draw a cross section.",
+        "r3": "Look for the shape that is the same on both ends, wherever it sits."
+      },
+      "monitor": {
+        "directionsCfs": "For each prism, say why it is one, shade one base and draw a cross section parallel to it (IM).",
+        "grouping": "Pairs: 1 minute of quiet work, talk with a partner, then the whole class (IM).",
+        "strategies": "Who uses precise language to say why a figure is a prism (IM). Who looks for the base only on the bottom."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which of these solids are prisms? How do you know?",
+          "Which base did you shade on figure B?",
+          "What does your cross section look like?"
+        ],
+        "stamps": [
+          "A, B, C and E are prisms: a base shape that is the same on each end, with vertices connected by line segments (IM).",
+          "A figure is a prism if a cross section parallel to the base has the same shape as the base (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Point to the base. Does it have to be on the bottom?” If they stall: “Which face is the same at the front and back?” Let the student shade it.",
+        "Ask: “What is the same about the two ends?” If they stall: “Slice C parallel to its base. What shape?” Let the student say the reason."
+      ]
+    },
+    "13.2": {
+      "stamp": "To find the area of a base that isn’t a rectangle, cut it into triangles and rectangles, or enclose it and subtract. Then multiply by the height.",
+      "exemplar": {
+        "imResponse": [
+          "1. Lin needs to add the areas of the 2 trapezoids and the 2 triangles. Jada needs to add the areas of the 3 triangles and of the rectangle. Diego needs to subtract the areas of the 5 triangles that are not part of the heart design from the area of the square that bounds it.",
+          "2. Lin’s plan requires measurements that are not given, specifically the bases of each figure and the heights of the trapezoids.",
+          "3. Either Jada’s plan or Diego’s plan.",
+          "4. The area of the base is 40 square inches. Using Jada’s plan, each of the top triangles has an area of 2 square inches because \\(\\frac{1}{2} \\boldcdot 1 \\boldcdot 4 = 2\\). The center rectangle has an area of \\(16\\) square inches because \\(2 \\boldcdot (4+4) = 16\\). The lower triangle has an area of 20 square inches, because \\(\\frac{1}{2} \\boldcdot (4+4) \\boldcdot 5 = 20\\). The total area is 40 square inches because \\(2 + 2 + 16 + 20 = 40\\). Using Diego's plan, the bounding square has an area of 64 square inches because \\((1+2+5) \\boldcdot (4+4) = 64\\). The top 2 corner triangles each have an area of 1 square inch, because \\(\\frac{1}{2} \\boldcdot 2 \\boldcdot 1 = 1\\). The top center triangle has an are of 2 square inches, because \\(\\frac{1}{2} \\boldcdot 4 \\boldcdot 1 = 2\\). Each of the 2 lower corner triangles has an area of 10 square inches, because \\(\\frac{1}{2} \\boldcdot 4 \\boldcdot 5 = 10\\). The total area of all of the triangles is 24 square inches, because \\(1 + 1 + 2 + 10 + 10 = 24\\). The total area of the heart-shaped base 40 square inches, because \\(64 - 24 = 40\\).",
+          "5. 40 square inches",
+          "6. 80 cubic inches, because \\(40 \\boldcdot 2 = 80\\)."
+        ],
+        "strongSentence": "To find the area of the base, I decompose it into two small triangles, a rectangle and a big triangle, then I add the areas: 2 + 2 + 16 + 20 = 40 square inches. The volume is the area of the base, 40, times the height, 2: 80 cubic inches.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 52,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Jada’s plan: add the two small triangles, the rectangle and the big triangle (IM).",
+        "Diego’s plan: the 8 by 8 square minus five triangles (IM).",
+        "Multiply the area of the base by the box’s height (IM).",
+        "Melt the chocolates: divide their volume by the area of the base (IM’s extension)."
+      ],
+      "pairs": [
+        {
+          "error": "Using Lin’s plan and guessing the trapezoids’ heights (IM).",
+          "bpq": "Which lengths does Lin’s plan need? Are they labeled?"
+        },
+        {
+          "error": "Using the whole 8 by 8 square as the base: 128 cubic inches.",
+          "bpq": "Does the heart fill the whole square?"
+        },
+        {
+          "error": "Subtracting only the four corner triangles in Diego’s plan, and missing the one in the dip.",
+          "bpq": "Same heart, two answers. Where is the difference?"
+        },
+        {
+          "error": "Naming the pieces without saying how they make the area: “Triangle, rectangle. Plus.”",
+          "bpq": "What do you do with the areas? Say it with the frame."
+        }
+      ],
+      "reads": {
+        "r1": "A box of chocolates shaped like a heart. It is a prism.",
+        "r2": "The box is 2 inches high. The heart is the base, with its lengths around the outside.",
+        "r3": "How much fits inside? What is the area of the heart? How many inch cubes fit on the bottom? (IM: questions about the area of the base.)"
+      },
+      "monitor": {
+        "directionsCfs": "Find the area of the base with your plan and check it with your partner. Explain: “To find the area of the base, I decompose it into ___, then I ___ the areas.”",
+        "grouping": "Groups of 3: Co-Craft Questions and Three Reads, quiet work, partners split the two usable plans and trade, then the whole class (IM).",
+        "strategies": "The different ways students decompose or enclose the base (IM). Who uses the 8 by 8 square as the base. Who misses the triangle in the dip."
+      },
+      "synthesis": {
+        "prompts": [
+          "Whose method could not be used? Why not?",
+          "How did you find the areas of the base?",
+          "What was different about the base of this figure in comparison to other bases we have worked with?",
+          "What was the first thing you did to find the volume?"
+        ],
+        "stamps": [
+          "Lin’s plan could not be used: we don’t know the base and height of the trapezoids (IM).",
+          "This base needs to be decomposed to calculate its area; then multiply the area of the base by the height (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Which lengths does Lin’s plan need? Are they labeled?” If they stall: “Point to the trapezoid’s height.” Let the student choose another plan.",
+        "Ask: “Does the heart fill the whole square?” If they stall: “Shade the parts outside the heart.” Let the student decide what to subtract.",
+        "Ask: “Same heart, two answers. Where is the difference?” If they stall: “Is every piece outside the heart taken away?” Let the partners find it.",
+        "Ask: “What do you do with the areas? Say it with the frame.” If they stall, point to each piece in turn. Let the student say the sentence."
+      ]
+    },
+    "13.3": {
+      "stamp": "The base of the house is the pentagon at the front. Find its area in pieces, then multiply by the length of the house.",
+      "exemplar": {
+        "imResponse": [
+          "1.",
+          "[diagram: the base drawn on its own: a rectangle 6 wide and 7 tall, with a triangle on top whose base is the rectangle’s top side. A dotted line from the triangle’s top vertex down to the rectangle is labeled 4.]",
+          "2. 54 square units. This shape can be divided into a rectangle and triangle. The area of the rectangle is \\(6 \\boldcdot 7 = 42\\). The area of the triangle is \\(\\frac{1}{2} \\boldcdot 4 \\boldcdot 6 = 12\\). So, the area of the base is \\(42 + 12 = 54\\).",
+          "3. 432 cubic units. Since the volume of a prism is the area of the base times the height of the prism, the volume is \\(8 \\boldcdot 54 = 432\\)."
+        ],
+        "strongSentence": "To find the area of the base, I decompose it into a 6 by 7 rectangle and a triangle 4 high, then I add the areas: 42 + 12 = 54 square units. The volume is the area of the base, 54, times the height, 8: 432 cubic units.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 49,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Draw the base: a 6 by 7 rectangle with a triangle on top (IM).",
+        "Rectangle plus triangle: 42 + 12 = 54, then 54 × 8 (IM).",
+        "A 6 by 11 rectangle minus two corner triangles (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Taking a rectangle as the base: the bottom, 6 by 8, times 11 (IM).",
+          "bpq": "How do we know it’s a prism? Which face makes it one?"
+        },
+        {
+          "error": "Using 11 as the roof’s height instead of 11 minus 7.",
+          "bpq": "Where does the 11 start and end?"
+        }
+      ],
+      "reads": {
+        "r1": "A house-shaped prism: a triangular prism on top of a rectangular prism.",
+        "r2": "The walls are 7 high and 6 across, the roof sides are 5, the house is 11 high and 8 long.",
+        "r3": "Draw the base, find its area, then use it to find the volume."
+      },
+      "monitor": {
+        "directionsCfs": "Draw the base and label it. Explain how you found its area, then the volume (IM).",
+        "grouping": "Pairs: 1–2 minutes of quiet work, a partner, then the whole class; compare methods (IM).",
+        "strategies": "Who decomposes or composes the base into familiar shapes (IM). Who uses the bottom as the base. Who uses 11 for the roof."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you find the area of the base?",
+          "What is the same and what is different about each approach?",
+          "How did you use the area of the base to calculate the volume?"
+        ],
+        "stamps": [
+          "The base can be decomposed into rectangles and triangles or composed into a larger rectangle by adding two additional triangles (IM).",
+          "The volume is the area of the base multiplied by the height (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “How do we know it’s a prism? Which face makes it one?” If they stall: “Which face is the same at front and back?” Let the student draw it.",
+        "Ask: “Where does the 11 start and end?” If they stall: “How tall are the walls?” Let the student find the roof’s height."
+      ]
+    }
+  }
+}

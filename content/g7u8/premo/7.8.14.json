@@ -1,0 +1,444 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 14.4 (That’s the Last Straw). Students judge four ways of picking 5 of the 35 numbered straws, and IM’s synthesis defines random sample from them. The cool-down asks for a method that gives a random sample of 10 spinach plants. 14.3 (That’s the First Straw) was the other choice: it shows the hidden bias, but its synthesis does not define random sample, and its support (MLR8, at the synthesis) can’t run the plan’s synthesis (MLR1 or MLR2). 14.2 has no English-learner support and no MLR.",
+  "IM’s English-learner support for 14.4 is MLR2 Collect and Display, at the launch: a display headed “random sample,” with students’ words for why each method is fair or not. The run-routine (m7) follows it; the breakdown (m11) is the teacher writing IM’s phrase (“equal chances”) in place of the student’s words.",
+  "Testable object: each student’s fair-or-not verdicts on the four methods, with a reason for each. IM’s synthesis tests them against the definition: every possible sample of the same size has an equal chance. The third method (a paper, then the next 4 numbers) is where verdicts split: every straw can be picked, but the five are always neighbors.",
+  "Goal: IM gives three learning goals. The cool-down tests goal 1 (describe a method that gives a random sample) and, in its second question, goal 3 (why a random sample is useful). The plan’s CLO is built on goal 1. Goal 2 (justify whether a method is fair) is the crux task itself.",
+  "unit.json’s language progression lists Lesson 14 under compare (“sampling methods”). Terminology: random sample is receptive; no productive terms. The CLO function is describe, from goal 1 and the cool-down, with justify from goal 2. Precise terms: random sample, fair (IM’s task word) and equal chance (IM’s phrase to amplify).",
+  "IM’s own moments: who the sample represents (m1, IM’s warm-up synthesis), the basketball team and the lunch line (m2, m3, IM’s responses), a larger sample (m4, IM’s synthesis), the bag’s mean (m5, IM’s response), “it seemed random” (m6, IM’s explanation), Collect and Display and its slipping (m7, m11), the next 4 numbers (m8, IM’s response). Premo’s: the language moment (m9) and a repeat on the spinner (m10).",
+  "Math checked by hand. Straws: 6 × 0.5 + 6 × 1 + 8 × 2 + 6 × 3 + 5 × 4 + 4 × 5 = 83 inches; 83 ÷ 35 ≈ 2.37 (IM). IM’s sample means: (5 + 5 + 4 + 4 + 2) ÷ 5 = 4 and (5 + 5 + 4 + 3 + 2) ÷ 5 = 3.8. Numbered table: 1–6 are 0.5, 7–12 are 1, 13–20 are 2, 21–26 are 3, 27–31 are 4, 32–35 are 5. Starting at 17 gives 17–21: four 2-inch straws and one 3-inch. A 2-inch straw: 8 out of 35 (IM). Warm-up: 20 people, all 4 to 11 years old; 7 are 9.",
+  "Extension: IM’s sample 24, 15, 12, 32, 25 is the table read from 24 in row 2 (24, 15, 12), then row 3 (15 skipped as a repeat, 32, 25). Checked against the page image.",
+  "IM’s text, kept as written: 14.4 responses 2 and 4 say “each straw length has an equal chance of being chosen.” Each straw has an equal chance; a length’s chance depends on how many straws have it (IM’s own synthesis: 8/35 for 2 inches). Premo’s wording says “every straw.”",
+  "Two gaps in IM’s methods that a sharp student may raise: the spinner can land on the same number twice (IM’s extension skips repeats, so m10 uses that), and the third method runs past 35 if the paper is 32 or more. IM doesn’t address either; Premo only names the first.",
+  "Three Reads in 14.4’s 10 minutes is tight: IM’s launch already displays the 35-row table and asks two questions. The cut keeps each read to a sentence."
+ ],
+ "crux": "14.4",
+ "cruxWhy": "14.4 is where students judge methods against a rule: every straw, and every sample, gets an equal chance. IM defines random sample there. The cool-down asks for such a method. IM’s language support for 14.4 is Collect and Display.",
+ "object": {
+  "name": "the fair-or-not verdicts",
+  "what": "Each student’s verdict on each of the four ways to pick 5 straws, fair or not, with a reason. IM’s discussion then tests them: which methods give every possible sample an equal chance?"
+ },
+ "goal": "Students describe a way to get a random sample, like numbered papers in a bag. They explain why it is fair: every member, and every sample, has an equal chance.",
+ "rigorCheck": "Does every student still give a verdict and a reason for each method, and test them against the definition, before the cool-down?",
+ "watchFor": {
+  "14.1": "“Moviegoers are about 9 years old.”",
+  "14.2": "“Lin should ask her basketball team. They know her.”",
+  "14.3": "“Take 20 straws next time. A bigger sample fixes it.”",
+  "14.4": "“The third way is fair. The first paper comes from the bag.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "14.1",
+   "kind": "student-thinking",
+   "see": "A student says: “Moviegoers are about 9 years old.” They point to the tallest stack of dots.",
+   "means": "They read the dot plot well. They take these 20 people to stand for everyone at the movies.",
+   "say": "Who else goes to the movies? Are they on the dot plot?",
+   "dont": "Tell them the sample is biased.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The purpose of the discussion is for students to express their expectations for who would be at the movie theater and whether this group represents that expectation."
+  },
+  {
+   "id": "m2",
+   "activityId": "14.2",
+   "kind": "student-thinking",
+   "see": "On Lin’s election, a student writes: “Ask her basketball team. They know her, and it’s easy.”",
+   "means": "Easy to reach is a real benefit, as IM says. But her teammates may vote for her, so the sample leans her way.",
+   "say": "Who might her teammates vote for?",
+   "dont": "Tell them which method is best.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "but her teammates may be more likely to vote for her since they play together.",
+   "rehearse": true,
+   "criteria": [
+    "Asked who the teammates would likely vote for",
+    "Let the student find who the method favors",
+    "Didn’t name the best method for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "14.2",
+   "kind": "student-thinking",
+   "see": "A student writes: “Every third girl in the lunch line is fair. Every third is random.”",
+   "means": "Skipping in a pattern feels fair. But boys, and students who bring lunch from home, can never be asked.",
+   "say": "Who can never be asked this way?",
+   "dont": "List the groups it misses for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "would miss the opinions of any boys or those who bring their lunch from home."
+  },
+  {
+   "id": "m4",
+   "activityId": "14.3",
+   "kind": "student-thinking",
+   "see": "On the last question, a student writes: “Yes. Take 20 straws and the estimate will be more accurate.”",
+   "means": "Bigger samples often help, so this is a fair guess. But the first straw touched is still likely a long one.",
+   "say": "Which straws get touched first? Would more draws change that?",
+   "dont": "Tell them sample size doesn’t matter.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Tell students that a larger sample does not help the estimate if the selection process is flawed.",
+   "rehearse": true,
+   "criteria": [
+    "Asked which straws are touched first",
+    "Let the student test the idea with more draws",
+    "Didn’t say sample size never matters"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "14.3",
+   "kind": "student-thinking",
+   "see": "A student writes: “The mean of the bag went from 4 to 3.8.”",
+   "means": "They mix up the sample’s mean and the bag’s mean. The same straws were in the bag both times.",
+   "say": "Did anyone add or take out straws between samples?",
+   "dont": "Correct the sentence for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The same straws were in the bag each time, though, so the mean of all the straws did not change."
+  },
+  {
+   "id": "m6",
+   "activityId": "14.3",
+   "kind": "im-misconception",
+   "see": "In the discussion, a student says: “It was fair. Nobody chose. They just grabbed the first one.”",
+   "means": "No person chose, so it feels random. But short straws sink, so long ones are touched first.",
+   "say": "Did every straw have the same chance to be touched first?",
+   "dont": "Reveal the bag before they answer.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Although the process may seem random since we took out as much of the human element of the choosing process as possible, the longer straws were over-represented in our samples."
+  },
+  {
+   "id": "m7",
+   "activityId": "14.4",
+   "kind": "run-routine",
+   "routine": "MLR2: Collect and Display",
+   "see": "Students start judging the four methods. You circulate with a display headed “random sample,” listening to their reasons.",
+   "means": "Collect and Display puts students’ own words, like “everybody gets a turn,” where IM’s definition can build on them.",
+   "say": "Why is that one fair? I’ll write your words.",
+   "runSheet": [
+    {
+     "step": "Head a display “random sample” (IM)."
+    },
+    {
+     "step": "As students work, write the words and phrases they use for fair or not fair (IM)."
+    },
+    {
+     "step": "Listen for words like “every possible sample” and “equal chances” (IM)."
+    },
+    {
+     "step": "In the discussion, point to their words as you define random sample."
+    }
+   ],
+   "dont": "Write only the words you hoped to hear.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "As students discuss whether the sampling methods are fair, write down the words and phrases students use to explain why the sample methods are fair or not fair.",
+   "rehearse": true,
+   "criteria": [
+    "Wrote students’ own words on the display",
+    "Listened for reasons about equal chances",
+    "Used their words when defining the term"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "14.4",
+   "kind": "student-thinking",
+   "see": "On the third method, a student writes: “Fair. The first paper comes from the bag, so any straw can be picked.”",
+   "means": "True: any straw can start. But the five are always neighbors, so close in length. Starting at 17 gives four 2-inch straws and one 3-inch.",
+   "say": "Could your sample have a short straw and a long straw?",
+   "dont": "Tell them it isn’t fair.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "This is not a fair method since the straw lengths will tend to be grouped together rather than represent the spread of the real straw lengths.",
+   "rehearse": true,
+   "criteria": [
+    "Asked what samples this method can make",
+    "Sent the student to the straw table",
+    "Didn’t give the verdict for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "14.4",
+   "kind": "language",
+   "see": "Asked about the papers in the bag, a student points at the table and says: “Papers. Fair. Same.”",
+   "means": "They see that every number is treated the same, which is the idea. They need words for what gets an equal chance.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to the straws that could be picked. Which ones?",
+     "move": "They point to every row of the table, then try the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They sweep a finger down the whole straw table, then hold up five fingers."
+    },
+    "developing": {
+     "say": "Fair because what? Say it with the frame.",
+     "move": "With the supports for their level, they say how the method picks and what gets an equal chance. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They circle five numbers spread across the straw table as one sample the papers could give."
+    },
+    "expanding": {
+     "say": "Every straw has a chance. Does every sample?",
+     "move": "They say why the papers give every sample an equal chance and the next-4 method doesn’t. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They mark a sample the papers could give and the next-4 method never could."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what gets an equal chance",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "14.4",
+   "kind": "student-thinking",
+   "see": "A student writes: “The spinner isn’t fair. It could land on 12 twice.”",
+   "means": "A sharp catch: spins can repeat. IM still counts the spinner as random; a repeat is skipped, as in IM’s random number table.",
+   "say": "If it lands on a number twice, what could you do?",
+   "dont": "Wave it off as not a real problem.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m11",
+   "activityId": "14.4",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "A student says: “Every straw gets the same shot.” You nod and write “equal chances” on the display.",
+   "means": "Their words are gone, so they can’t see or borrow them. IM collects students’ words, then amplifies the term beside them.",
+   "say": "Say that again. I’ll write your words, then add “equal chance.”",
+   "dont": "Write IM’s phrase in place of the student’s words.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Listen for and amplify words that help define the term “random sample” such as “every possible sample” and “equal chances.”",
+   "rehearse": true,
+   "criteria": [
+    "Wrote the student’s own words first",
+    "Added the term beside them",
+    "Didn’t replace their words with IM’s phrase"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "14.1",
+   "type": "build",
+   "says": "“Why were parents not surveyed?”",
+   "why": "They notice who is missing from the 20 people.",
+   "shows": "They ask who a sample leaves out, the lesson’s main question.",
+   "from": "im",
+   "evidence": "Why were parents not surveyed?"
+  },
+  {
+   "activityId": "14.2",
+   "type": "build",
+   "says": "“Her teammates may be more likely to vote for her.”",
+   "why": "They ask who a method favors, not just how easy it is.",
+   "shows": "They can spot a group a method will over-represent.",
+   "from": "im",
+   "evidence": "her teammates may be more likely to vote for her since they play together."
+  },
+  {
+   "activityId": "14.2",
+   "type": "almost",
+   "says": "“The first students to arrive may be the best of these.”",
+   "why": "They are least tied to Lin. They still miss bus riders and late arrivals.",
+   "shows": "They weigh methods. Who is left out is next.",
+   "from": "im",
+   "evidence": "The first students to arrive at school may be the best of these methods since they are least likely to have a direct relationship with Lin"
+  },
+  {
+   "activityId": "14.2",
+   "type": "error",
+   "says": "“Every third girl is fair. Every third is random.”",
+   "why": "A pattern in the line feels fair, but only girls in the line can be asked.",
+   "shows": "They want a rule that keeps choice out. Who it can reach is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.2",
+   "type": "stretch",
+   "says": "“Ask a student at each different lunch table.”",
+   "why": "They design a method that reaches a wide range of students.",
+   "shows": "They improve a method by spreading the sample out.",
+   "from": "im",
+   "evidence": "A better way to sample the students might be to ask a student at each different lunch table to get a wide range of students."
+  },
+  {
+   "activityId": "14.3",
+   "type": "error",
+   "says": "“Take 20 straws. A bigger sample fixes it.”",
+   "why": "Bigger samples often help, but not when the method favors long straws.",
+   "shows": "They know sample size matters. The method matters first.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.3",
+   "type": "build",
+   "says": "“The means from the samples were much longer than the actual mean.”",
+   "why": "They compare each sample mean with 2.37 inches.",
+   "shows": "They test a sample against the population.",
+   "from": "im",
+   "evidence": "The means from the samples were much longer than the actual mean."
+  },
+  {
+   "activityId": "14.3",
+   "type": "error",
+   "says": "“The bag’s mean went from 4 to 3.8.”",
+   "why": "They mix up the sample’s mean with the mean of all the straws.",
+   "shows": "They find sample means. Telling sample from population is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.4",
+   "type": "error",
+   "says": "“The third way is fair. The first paper comes from the bag.”",
+   "why": "They check each straw, not each sample of five.",
+   "shows": "They use equal chance. Applying it to whole samples is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.4",
+   "type": "build",
+   "says": "“Not fair. Straws 6 through 35 have no chance.”",
+   "why": "They check whether every straw can be picked.",
+   "shows": "They test a method against equal chance.",
+   "from": "im",
+   "evidence": "This is not a fair method since there is no chance that straws numbered 6 through 35 will get selected."
+  },
+  {
+   "activityId": "14.4",
+   "type": "language",
+   "says": "“Papers. Fair. Same.”",
+   "why": "The idea is ahead of the words for it.",
+   "shows": "They see every number is treated the same. Saying what gets the chance is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "14.4",
+   "type": "build",
+   "says": "“Putting the papers in the bag or using the spinner.”",
+   "why": "They pick the methods where nothing but chance decides.",
+   "shows": "They can name a random sample, ready for the cool-down.",
+   "from": "im",
+   "evidence": "Putting the papers in the bag or using the spinner."
+  },
+  {
+   "activityId": "14.4",
+   "type": "stretch",
+   "says": "“A 2-inch straw is 8 out of 35, the most likely length.”",
+   "why": "They link the most common length to the highest chance.",
+   "shows": "They see why a random sample tends to be representative.",
+   "from": "im",
+   "evidence": "since there are 8 straws that are 2 inches long and 35 total straws."
+  },
+  {
+   "activityId": "14.4",
+   "type": "almost",
+   "says": "“The spinner could land on 12 twice.”",
+   "why": "They check every way a method could go wrong.",
+   "shows": "They test methods closely. Deciding what to do with a repeat is next.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Students see the 35 straws numbered from shortest to longest. They judge four ways to pick 5 straws: fair or not, with a reason for each.",
+  "question": "What reasons will students give for their fair-or-not verdicts?",
+  "countQuestion": "How many students will call the third method, a paper and then the next 4 numbers, fair?",
+  "countUnit": "students will call the third method fair.",
+  "tell": "If many do, they are checking each straw, not each sample. That is the fourth moment you’ll rehearse.",
+  "activityIds": [
+   "14.4"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR2: Collect and Display",
+  "phase": "launch",
+  "produceToday": [
+   "random sample",
+   "fair",
+   "equal chance",
+   "every possible sample",
+   "representative",
+   "because",
+   "so",
+   "although",
+   "every"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "As students judge each method, they point to the straws it could pick. Their words go on the display. They can work it out first in any language they share with a partner.",
+    "frame": "This method is ___ because ___ has an equal chance.",
+    "does": "They can tell which straws a method can pick.",
+    "reaching": "Saying fair or not, and what gets an equal chance.",
+    "stretch": "To get a random sample, ___. It is fair because every ___ has an equal chance."
+   },
+   "developing": {
+    "entry": "They give a verdict and a reason for each method, using their supports, and borrow words from the display. They can work it out first in any language they share with a partner.",
+    "frame": "To get a random sample, ___. It is fair because every ___ has an equal chance of being picked.",
+    "does": "They can say which methods leave straws out.",
+    "reaching": "Describing a method and why it gives an equal chance.",
+    "stretch": "This method gives every straw a chance, but not every sample, because ___."
+   },
+   "expanding": {
+    "entry": "They explain why a method that looks fair is not, and revise their verdicts with words from the display. They can work it out first in any language they share with a partner.",
+    "frame": "Although ___ seems fair, it is not a random sample because ___.",
+    "does": "They can explain why the papers and the spinner are fair.",
+    "reaching": "Justifying a verdict with every possible sample, not every straw.",
+    "stretch": "A random sample is not always representative, but it avoids ___ because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "14.1",
+   "note": "If short, hear one question and one assumption. Keep who this sample might leave out."
+  },
+  {
+   "activityId": "14.2",
+   "note": "If short, do Lin’s election only and poll the class on it. Keep IM’s question about who a method leaves out."
+  },
+  {
+   "activityId": "14.3",
+   "note": "If short, draw one sample of 5 straws, not two. Never cut revealing the bag or the larger-sample question."
+  },
+  {
+   "activityId": "14.4",
+   "note": "If short, keep each of the Three Reads to one sentence. Never cut the verdicts or the definition."
+  }
+ ],
+ "neverCut": [
+  "Every student gives a verdict and reason for each method",
+  "Writing students’ own words on the display",
+  "IM’s definition of random sample",
+  "Which of the four methods is random"
+ ],
+ "inClass": {
+  "launch": "For each method, decide: fair or not? Explain your reasoning.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m8",
+   "m9",
+   "m11"
+  ],
+  "sequence": [
+   "A student who rejects straws 1 through 5: most straws have no chance",
+   "A student who calls the third method fair, then one who doesn’t",
+   "A student who explains why the papers and the spinner are fair"
+  ]
+ },
+ "beforeClass": [
+  "The bag of 35 straw pieces from 14.3, with the lengths in IM’s table, and a ruler marked in inches (IM).",
+  "The table of straws numbered 1 to 35, ready to display (IM).",
+  "A blank display headed “random sample” for students’ words (IM’s Collect and Display)."
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "code": "7.7.13",
+ "title": "Decomposing Bases for Area",
+ "section": "Solid Geometry",
+ "goals": [
+  {
+   "text": "Critique (orally) different methods for decomposing and calculating the area of a prism’s base.",
+   "modes": [
+    "orally"
+   ]
+  },
+  {
+   "text": "Explain (orally and in writing) how to decompose and calculate the area of a prism’s base, and then use it to calculate the prism’s volume.",
+   "modes": [
+    "orally",
+    "in writing"
+   ]
+  }
+ ],
+ "targets": [
+  "I can calculate the the volume of a prism with a complicated base by decomposing the base into quadrilaterals or triangles."
+ ],
+ "narrative": [
+  "In this lesson, students continue working with the volume of right prisms. They encounter prisms where the base is composed of triangles and rectangles, and decompose the base to calculate the area. They also work with shapes such as heart-shaped boxes or house-shaped figures where they have to identify the base in order to see the shape as a prism and calculate its volume (MP1). When students look for the prism structure in a shape to solve a problem, they are engaging in MP7."
+ ],
+ "materials": [],
+ "preparation": [],
+ "standards": {
+  "buildingOn": [],
+  "addressing": [
+   "7.G.A.3",
+   "7.G.B.6"
+  ],
+  "buildingTowards": []
+ },
+ "activities": [
+  {
+   "id": "13.1",
+   "slot": "warm-up",
+   "title": "Are These Prisms?",
+   "minutes": 10,
+   "purpose": null,
+   "purposeEvidence": null,
+   "routines": [],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.G.A.3"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "The purpose of this warm-up is for students to recognize prisms and their bases. This concept reinforces what was discussed in the previous lesson where students found the volume of different prisms and non-prisms. Students first determine if a given figure is a prism or not and then shade and describe the base of the prism. As students work on the task, monitor for students who are using precise language to describe the reason a figure is a prism."
+   ],
+   "launch": [
+    "Arrange students in groups of 2. Give students 1 minute of quiet work time followed by time to discuss their answers with a partner. Follow with a whole-class discussion."
+   ],
+   "task": [
+    "Which of these solids are prisms? Explain how you know.",
+    "[image: A collection of 6 3-dimensional shapes. Please ask for additional assisstance.] [image: Expand image]",
+    "For each of the prisms, what does the base look like?",
+    "Shade one base in the picture.",
+    "Draw a cross section of the prism parallel to the base."
+   ],
+   "response": [
+    "1. A, B, C, and E are prisms since there is a base shape that is the same on each end with vertices connected by line segments.",
+    "2. The base for A is a square (any of the faces). The base for B is a pentagon (in the front or back). The base for C is a triangle (on the top or bottom). The base for E is a quadrilateral (on the top or bottom)."
+   ],
+   "misconceptions": [
+    "If students struggle to see why figure B is a prism, ask them to point out the base of the figure. It might be helpful to remind them that the base of the figure might not always be on the bottom."
+   ],
+   "synthesis": [
+    "Select previously identified students to share their reasoning. Invite students to share the bases they shaded and the drawings of the cross sections. If not mentioned by students, remind them that a figure is considered a prism if the cross section, when cut parallel to the base, has the same shape as the base of the figure."
+   ],
+   "extension": null,
+   "ell": [],
+   "access": []
+  },
+  {
+   "id": "13.2",
+   "slot": "activity",
+   "title": "A Box of Chocolates",
+   "minutes": 15,
+   "purpose": "new-concept",
+   "purposeEvidence": "This expands on students’ ability to calculate the area of a base of a figure that has a rectangular base because here the base is not a rectangle.",
+   "routines": [
+    "MLR5: Co-Craft Questions"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.G.B.6"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this activity, students practice mentally dissecting a prism with a non-rectangular base into simpler prisms. The dissection corresponds to a dissection of the base into simpler figures. This expands on students’ ability to calculate the area of a base of a figure that has a rectangular base because here the base is not a rectangle. This prepares students to calculate the volume of this figure and other figures in future lessons.",
+    "As students work in their groups, monitor for the different ways students are decomposing or constructing the base of the figure into more familiar shapes."
+   ],
+   "launch": [
+    "Arrange students in groups of 3. Display the image for all to see throughout the activity. Tell students this is what the heart-shaped box mentioned in the task statement looks like.",
+    "[image: A photo of a 3-dimensional construction.] [image: Expand image]",
+    "Give students 2–3 minutes of quiet work time followed by a whole-class discussion."
+   ],
+   "task": [
+    "A box of chocolates is a prism with a base in the shape of a heart and a height of 2 inches. Here are the measurements of the base.",
+    "[image: An irregular polygon. Please ask for additional assisstance.] [image: Expand image]",
+    "To calculate the volume of the box, three different students have each drawn line segments showing how they plan on finding the area of the heart-shaped base.",
+    "[image: Three images copies of the previous irregular polygon. Lin's, decomposed into triangles and trapezoids, Jada's decomposed into triangles and rectangles, Diego's supplemented to form a rectangle.] [image: Expand image]",
+    "For each student’s plan, describe the shapes the student must find the area of and the operations they must use to calculate the total area.",
+    "Although all three methods could work, one of them requires measurements that are not provided. Which one is it?",
+    "Between you and your partner, decide which of you will use which of the remaining two methods.",
+    "Using the quadrilaterals and triangles drawn in your selected plan, find the area of the base.",
+    "Trade with a partner and check each other’s work. If you disagree, work to reach an agreement.",
+    "Return their work. Calculate the volume of the box of chocolates."
+   ],
+   "response": [
+    "1. Lin needs to add the areas of the 2 trapezoids and the 2 triangles. Jada needs to add the areas of the 3 triangles and of the rectangle. Diego needs to subtract the areas of the 5 triangles that are not part of the heart design from the area of the square that bounds it.",
+    "2. Lin’s plan requires measurements that are not given, specifically the bases of each figure and the heights of the trapezoids.",
+    "3. Either Jada’s plan or Diego’s plan.",
+    "4. The area of the base is 40 square inches. Using Jada’s plan, each of the top triangles has an area of 2 square inches because \\(\\frac{1}{2} \\boldcdot 1 \\boldcdot 4 = 2\\). The center rectangle has an area of \\(16\\) square inches because \\(2 \\boldcdot (4+4) = 16\\). The lower triangle has an area of 20 square inches, because \\(\\frac{1}{2} \\boldcdot (4+4) \\boldcdot 5 = 20\\). The total area is 40 square inches because \\(2 + 2 + 16 + 20 = 40\\). Using Diego's plan, the bounding square has an area of 64 square inches because \\((1+2+5) \\boldcdot (4+4) = 64\\). The top 2 corner triangles each have an area of 1 square inch, because \\(\\frac{1}{2} \\boldcdot 2 \\boldcdot 1 = 1\\). The top center triangle has an are of 2 square inches, because \\(\\frac{1}{2} \\boldcdot 4 \\boldcdot 1 = 2\\). Each of the 2 lower corner triangles has an area of 10 square inches, because \\(\\frac{1}{2} \\boldcdot 4 \\boldcdot 5 = 10\\). The total area of all of the triangles is 24 square inches, because \\(1 + 1 + 2 + 10 + 10 = 24\\). The total area of the heart-shaped base 40 square inches, because \\(64 - 24 = 40\\).",
+    "5. 40 square inches",
+    "6. 80 cubic inches, because \\(40 \\boldcdot 2 = 80\\)."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Select students to share whose method they decided to use and why. Ask students:",
+    "“Whose method could not be used? Why not?” (Lin’s, because we don’t know the base and height of the trapezoids.)",
+    "“How did you find the areas of the base?”",
+    "“What was different about the base of this figure in comparison to other bases we have worked with?” (This base needs to be decomposed to calculate its area.)",
+    "“What was the first thing you did to find the volume?” (Use the area of the base and multiply it by the height of the figure.)",
+    "“Why would a chocolatier want to know the volume of a heart shaped box like this?” (He may want to know how many candies can fit inside of a box.)",
+    "Explain to students that they might encounter figures that have non-rectangular bases in future activities or lessons. It will be important for them to think about different strategies to calculate the area of the base."
+   ],
+   "extension": {
+    "task": [
+     "The box has 30 pieces of chocolate in it, each with a volume of 1 in3. If all the chocolates melt into a solid layer across the bottom of the box, what will be the height of the layer?"
+    ],
+    "response": [
+     "\\(\\frac{3}{4}\\) in"
+    ]
+   },
+   "ell": [
+    {
+     "routine": "MLR5: Co-Craft Questions",
+     "phase": "launch",
+     "domains": [
+      "conversing"
+     ],
+     "principles": [
+      "cultivate-conversation"
+     ],
+     "text": "Conversing: MLR5 Co-Craft Questions. Display the image of the heart-shaped box and initial task statement without revealing the questions that follow. Ask students to write mathematical questions about the situation. Invite students to share their questions with their group and choose 1 question from their group to share with the class. Listen for questions that connect to finding the area of the base of the heart-shaped prism (e.g., “What’s the most 1 inch by 1 inch by 1 inch chocolates that can fit along the bottom of the box?”). This helps students produce the language of mathematical questions and begin reasoning about different approaches for finding the area of a non-rectangular shape.",
+     "principleLine": "Design Principle(s): Cultivate conversation"
+    }
+   ],
+   "access": [
+    {
+     "area": "Engagement",
+     "title": "Internalize Self Regulation",
+     "text": "Engagement: Internalize Self Regulation. Check for understanding by inviting students to rephrase directions in their own words. Provide a project checklist that chunks the various steps of the activity into a set of manageable tasks.",
+     "supports": [
+      "Organization",
+      "Attention"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "13.3",
+   "slot": "activity",
+   "title": "Another Prism",
+   "minutes": 10,
+   "purpose": "mastery",
+   "purposeEvidence": "In this activity, students practice finding the volume of another prism with a non-rectangular base by applying the formula \\(\\text{Volume} = (\\text{Area of the base}) \\boldcdot (\\text{Height of the prism})\\).",
+   "routines": [
+    "MLR7: Compare and Connect"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "7.G.B.6"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this activity, students practice finding the volume of another prism with a non-rectangular base by applying the formula \\(\\text{Volume} = (\\text{Area of the base}) \\boldcdot (\\text{Height of the prism})\\).",
+    "As students work on the task, monitor for students who decompose or compose the base of the figure into more familiar shapes."
+   ],
+   "launch": [
+    "Arrange students in groups of 2. Give students 1–2 minutes of quiet work time followed by time to discuss their work with a partner. Follow with a whole-class discussion."
+   ],
+   "task": [
+    "A house-shaped prism is created by attaching a triangular prism on top of a rectangular prism.",
+    "[image: A prism. Base, pentagon. The pentagon is a 7 by 6 rectangle with a triangle on top that has sides 6, 5, 5. The total height of the pentagon is 11. The prism has height 8.] [image: Expand image]",
+    "Draw the base of this prism and label its dimensions.",
+    "What is the area of the base? Explain or show your reasoning.",
+    "What is the volume of the prism?"
+   ],
+   "response": [
+    "1.",
+    "[diagram: the base drawn on its own: a rectangle 6 wide and 7 tall, with a triangle on top whose base is the rectangle’s top side. A dotted line from the triangle’s top vertex down to the rectangle is labeled 4.]",
+    "2. 54 square units. This shape can be divided into a rectangle and triangle. The area of the rectangle is \\(6 \\boldcdot 7 = 42\\). The area of the triangle is \\(\\frac{1}{2} \\boldcdot 4 \\boldcdot 6 = 12\\). So, the area of the base is \\(42 + 12 = 54\\).",
+    "3. 432 cubic units. Since the volume of a prism is the area of the base times the height of the prism, the volume is \\(8 \\boldcdot 54 = 432\\)."
+   ],
+   "misconceptions": [
+    "If students mistake the rectangle for the base of the figure, ask students how we know that this figure is a prism and what the base of this figure needs to be in order to consider it a prism."
+   ],
+   "synthesis": [
+    "Select previously identified students to share the different methods for calculating the area of base. If not brought up by students, explain to students that the base of this figure can be either decomposed into rectangles and triangles or composed into a larger rectangle by adding two additional triangles. Ask students how they used the area of the base to calculate the volume of the figure (area of the base multiplied by the height)."
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR7: Compare and Connect",
+     "phase": "synthesis",
+     "domains": [
+      "speaking",
+      "listening"
+     ],
+     "principles": [
+      "support-sense-making"
+     ],
+     "text": "Speaking, Listening: MLR7 Compare and Connect. Use this routine as students explain their strategy for calculating the volume of the prism. Ask students to consider what is the same and what is different about each approach. Draw students’ attention to the different ways the figure was decomposed and highlight any use of mathematical language (e.g., decompose, rectangle, triangle, trapezoid). These exchanges can strengthen students’ mathematical language use and reasoning of prisms.",
+     "principleLine": "Design Principle(s): Optimize meta-awareness; Support sense-making"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Develop Language and Symbols",
+     "text": "Representation: Develop Language and Symbols. Display or provide charts with figures and the formula for finding the volume of a prism with a non-rectangular base.",
+     "supports": [
+      "Conceptual processing",
+      "Memory"
+     ]
+    }
+   ]
+  }
+ ],
+ "lessonSynthesis": [
+  "“When the base is not a rectangle or triangle, what are some methods for finding the area?” (We can cut the base apart into rectangles and triangles or imagine a larger shape that has been cut into the base.)",
+  "Here, we mostly imagined cutting the base apart to find its area, but we could have imagined cutting the original object into smaller objects, then finding the volume of each piece and adding them together."
+ ],
+ "coolDown": {
+  "id": "13.4",
+  "title": "Volume of a Pentagonal Prism",
+  "minutes": 5,
+  "task": [
+   "Here is a prism with a pentagonal base. The height is 8 cm.",
+   "[diagram: a prism lying on a long face. Its pentagon base, at the front, has a bottom side of 7 cm, a left side of 5 cm, a top side of 3 cm, a slanted side of 5 cm and a right side of 2 cm, with right angles at the bottom corners and the top left corner. The edge of length 8 cm runs back from the bottom left corner.]",
+   "What is the volume of the prism? Show your thinking. Organize it so it can be followed by others."
+  ],
+  "response": [
+   "The volume is 232 \\(\\text{cm}^3\\). The area of the base is 29 \\(\\text{cm}^2\\) and can be found in multiple ways, but one way is to consider a 5 by 7 rectangle with a right triangle cut off, then \\(5 \\boldcdot 7 - \\frac{1}{2} \\boldcdot 4 \\boldcdot 3 = 29\\). Since the height is 8 cm, the volume is calculated by \\(29 \\boldcdot 8 = 232\\)."
+  ]
+ },
+ "summary": [
+  "To find the area of any polygon, you can decompose it into rectangles and triangles. There are always many ways to decompose a polygon.",
+  "[image: Four images of the same irregular polygon. In two images, the polygon is cut into different triangles and rectangles. In the fourth image, a triangle is added to make the polygon a rectangle.] [image: Expand image]",
+  "Sometimes it is easier to enclose a polygon in a rectangle and subtract the area of the extra pieces.",
+  "To find the volume of a prism with a polygon for a base, you find the area of the base, \\(B\\), and multiply by the height, \\(h\\).",
+  "[image: A prism. The base of the prism is the irregular polygon from the previous images, area B, and the prism has height h.] [image: Expand image]",
+  "\\(\\displaystyle V = Bh\\)"
+ ],
+ "vocabulary": {
+  "receptive": [],
+  "productive": []
+ },
+ "languageUses": [
+  "critique",
+  "explain"
+ ],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/2/7/13/index.html",
+  "https://im.kendallhunt.com/MS/teachers/2/7/13/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 7 Unit 7 (CC BY), transcribed from page images"
+ ]
+}

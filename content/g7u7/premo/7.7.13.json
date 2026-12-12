@@ -1,0 +1,428 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 7.7.10 and 7.7.1.",
+  "Crux is 13.2 (A Box of Chocolates). 13.3 (Another Prism) is closer to the cool-down’s pentagon, but IM calls it practice: students apply the formula to another prism. 13.2 is where the base is first not a rectangle, where students compare three plans for its area, and where two plans must give the same area.",
+  "IM’s English-learner support for 13.2 is MLR5 Co-Craft Questions, at the launch, and IM lists MLR5 for 13.2. The run-routine (m3) follows IM’s support: show the photo and the first sentence of the task with the base’s measurements, cover the questions, and have students write questions. m4 (questions about the box, not the base) is Premo’s reading of IM’s listen-for. Three Reads is in the plan as for every crux, read on the same statement.",
+  "Testable object: the shaded base. In 13.1 every student shades one base of each prism; figure B’s base is the pentagon at the front, not the bottom. In 13.2 the heart is the base, and the box is only 2 inches high. A student who takes the base as the bottom face or the 8 by 8 square gets the wrong area and volume.",
+  "Goal: IM gives two goals. The cool-down (the volume of a prism with a pentagon base, shown so others can follow) tests goal 2, explaining how to decompose a base, find its area and then the volume. The CLO rests on goal 2. Goal 1 (critique the plans orally) is 13.2’s first two questions.",
+  "unit.json’s language progression names Lesson 13 twice: critique (reasoning about decomposition of prisms) and explain (how to find the volume of prisms). The CLO takes explain, from goal 2. unit.json has no terminology for Lesson 13. Precise terms are “area of the base,” “decompose” (from IM’s English-learner support for 13.3), “volume” and “height” (from IM’s formula and summary).",
+  "IM’s own moments: the base not on the bottom (m1); precise reasons for a prism (m2); Co-Craft Questions (m3, m4); Lin’s plan needs lengths not given (m5); partners disagree when they trade (m6); the rectangle taken as 13.3’s base (m9). Premo’s: the language moment (m7), the 8 by 8 square used as the base (m8), and 11 used as the roof’s height (m10).",
+  "Math checked by hand. Heart: 8 inches wide (2, 4, 2 across the top; 4 and 4 across the bottom) and 8 tall (1, 2, 5). Jada’s plan: two top triangles, base 4 and height 1, 2 each; the rectangle 2 by 8, 16; the bottom triangle, base 8 and height 5, 20; total 40. Diego’s: square 64; two top corner triangles 1 each, the triangle in the dip 2, two lower corner triangles 10 each, 24 in all; 64 − 24 = 40. Volume 40 × 2 = 80 cubic inches. Extension: 30 ÷ 40 = 3/4 inch. 13.3: roof height 11 − 7 = 4 (sides 5, 5, 6 agree: 3, 4, 5); 42 + 12 = 54; 54 × 8 = 432. The larger rectangle: 6 × 11 = 66, minus two corner triangles of 6, 54. Cool-down: 5 × 7 − 6 = 29; 29 × 8 = 232.",
+  "IM’s text: 13.2’s launch puts students in groups of 3, but its questions say “Between you and your partner” and “Trade with a partner.” 13.2’s printed response 4 says “has an are of 2 square inches” and “The total area of the heart-shaped base 40 square inches.” IM’s response 1 calls Diego’s bounding shape a square; the task’s image description says a rectangle (it is 8 by 8, so both are true). Premo text writes measurements in words and plain numbers, and the cards say what each question asks rather than its number."
+ ],
+ "crux": "13.2",
+ "cruxWhy": "13.2 is the first base that is not a rectangle. Students compare three plans for its area, use one, check it against a partner’s, and find the volume. The cool-down asks the same of a pentagon. IM’s language support for 13.2 is Co-Craft Questions, at the launch.",
+ "object": {
+  "name": "the shaded base",
+  "what": "The base each student shades on each prism in 13.1. Figure B’s base is the pentagon at the front, not the bottom. In 13.2 the heart is the base, and the box’s 2 inches is the height."
+ },
+ "goal": "Students find the area of a prism’s base that is not a rectangle by decomposing it, or by enclosing it and subtracting. They explain how, then multiply by the height for the volume.",
+ "rigorCheck": "Does every student still shade a base, then find the heart’s area with a plan, check it, and multiply by the height?",
+ "watchFor": {
+  "13.1": "“B isn’t a prism. Its bottom and top don’t match.”",
+  "13.2": "“The box is 8 by 8 by 2. That’s 128 cubic inches.”",
+  "13.3": "“The base is the bottom rectangle, 6 by 8.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "13.1",
+   "kind": "im-misconception",
+   "see": "A student crosses out figure B: “Not a prism. The bottom is a rectangle and the top is a V.”",
+   "means": "They look for the base on the bottom. B’s base is the pentagon at the front and back. They need that for the heart in 13.2.",
+   "say": "Point to the base. Does it have to be on the bottom?",
+   "dont": "Shade B’s base for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If students struggle to see why figure B is a prism, ask them to point out the base of the figure.",
+   "rehearse": true,
+   "criteria": [
+    "Had the student point to a base themselves",
+    "Asked whether a base must be on the bottom",
+    "Didn’t shade the base for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "13.1",
+   "kind": "student-thinking",
+   "see": "Asked how they know, a student says: “A, B, C and E. They just look like boxes.”",
+   "means": "The list is right. IM listens for precise reasons: the same shape on each end, with the corners joined by segments.",
+   "say": "What is the same about the two ends?",
+   "dont": "Give the definition and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "As students work on the task, monitor for students who are using precise language to describe the reason a figure is a prism.",
+   "rehearse": true,
+   "criteria": [
+    "Asked about the two ends, not the look",
+    "Let the student name the shape on each end",
+    "Didn’t give the definition for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "13.2",
+   "kind": "run-routine",
+   "routine": "MLR5: Co-Craft Questions",
+   "see": "Groups are seated. The photo of the heart-shaped box is up, with the first sentence of the task and the base’s measurements. The questions are covered.",
+   "means": "Co-Craft Questions (MLR 5) has students ask about the box before they solve. Questions about the bottom of the box lead to the area of the base.",
+   "say": "What math questions could you ask about this box?",
+   "runSheet": [
+    {
+     "step": "Display the photo and the first sentence of the task, with the base’s measurements. Keep the questions covered (IM)."
+    },
+    {
+     "step": "Students write mathematical questions about the situation (IM)."
+    },
+    {
+     "step": "Each group shares its questions and chooses one to share with the class (IM)."
+    },
+    {
+     "step": "Listen for questions that connect to the area of the base (IM). Then reveal the questions."
+    }
+   ],
+   "dont": "Show the questions with the box.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask students to write mathematical questions about the situation.",
+   "rehearse": true,
+   "criteria": [
+    "Showed the box and measurements, with the questions covered",
+    "Had students write questions before groups shared",
+    "Listened for questions about the base"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "13.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR5: Co-Craft Questions",
+   "see": "Groups share: “How much does the box cost?” “What flavor are the chocolates?” Nobody asks about the bottom of the box.",
+   "means": "The questions are about the box, not the measurements. IM listens for questions that connect to the area of the base: that leads to the task.",
+   "say": "Look at the bottom of the box. What could you ask about it?",
+   "dont": "Read out the task’s questions and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Listen for questions that connect to finding the area of the base of the heart-shaped prism",
+   "rehearse": true,
+   "criteria": [
+    "Sent groups back to the bottom of the box",
+    "Let groups write one more question themselves",
+    "Didn’t read out the task’s questions for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "13.2",
+   "kind": "student-thinking",
+   "see": "A student picks Lin’s plan: “The top piece is a trapezoid. I’ll say it’s about 3 inches tall.”",
+   "means": "Lin’s plan can work, but its trapezoids’ bases and heights are slanted and not labeled. That is the plan the task asks them to rule out.",
+   "say": "Which lengths does Lin’s plan need? Are they labeled?",
+   "dont": "Let them guess a length and go on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Lin’s plan requires measurements that are not given, specifically the bases of each figure and the heights of the trapezoids."
+  },
+  {
+   "id": "m6",
+   "activityId": "13.2",
+   "kind": "student-thinking",
+   "see": "Partners trade. One has 40 square inches with Jada’s plan; the other has 42 with Diego’s: “We’ll just pick 40.”",
+   "means": "Both plans must give the same area. Diego’s 42 subtracts the four corner triangles and misses the small one in the dip between the bumps.",
+   "say": "Same heart, two answers. Where is the difference?",
+   "dont": "Tell them which answer is right.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Trade with a partner and check each other’s work. If you disagree, work to reach an agreement.",
+   "rehearse": true,
+   "criteria": [
+    "Asked partners to find where the answers differ",
+    "Had them check each piece of Diego’s plan",
+    "Didn’t say which answer is right"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "13.2",
+   "kind": "language",
+   "see": "In partner talk, a student points along Jada’s plan: “Triangle, triangle, rectangle, triangle. Plus.”",
+   "means": "They know the pieces and that the areas are added, which is right. They need to explain how the pieces make the area of the base, and then the volume.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to each piece. Then what do you do?",
+     "move": "They point to each piece of the heart and show add or take away. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They trace each piece of the heart with a finger, then show add or take away with a sign."
+    },
+    "developing": {
+     "say": "How do the pieces make the base? Say it with the frame.",
+     "move": "With the supports for their level, they tell a partner the pieces and what they do with the areas. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They shade the pieces in different colors and write plus or minus between them."
+    },
+    "expanding": {
+     "say": "Explain it so someone who can’t see your drawing could follow.",
+     "move": "They explain the pieces, the area of the base, and how the height gives the volume. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They sketch the heart, mark the pieces, and write the steps in order."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what they do with the pieces",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "13.2",
+   "kind": "student-thinking",
+   "see": "A student writes: “The box is 8 by 8 by 2. That’s 128 cubic inches.”",
+   "means": "They used Diego’s whole square as the base. The heart doesn’t fill it, so the area of the base is less than 64.",
+   "say": "Does the heart fill the whole square?",
+   "dont": "Tell them to subtract the corners.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m9",
+   "activityId": "13.3",
+   "kind": "im-misconception",
+   "see": "A student shades the bottom of the house: “The base is this rectangle, 6 by 8. Times 11.”",
+   "means": "They take the base as the bottom face. The pentagon at the front is the base: it is the same at the front and back.",
+   "say": "How do we know it’s a prism? Which face makes it one?",
+   "dont": "Shade the pentagon for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If students mistake the rectangle for the base of the figure, ask students how we know that this figure is a prism and what the base of this figure needs to be in order to consider it a prism."
+  },
+  {
+   "id": "m10",
+   "activityId": "13.3",
+   "kind": "student-thinking",
+   "see": "A student finds the roof: “6 times 11, divided by 2. The triangle is 33.”",
+   "means": "They have the right formula for a triangle. The 11 is the whole house; the roof’s height is 11 minus the 7 of the walls.",
+   "say": "Where does the 11 start and end?",
+   "dont": "Give them the roof’s height.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "13.1",
+   "type": "build",
+   "says": "“B is a prism. Its base is the pentagon at the front, not the bottom.”",
+   "why": "They find the shape that is the same on both ends.",
+   "shows": "They can find a base that isn’t on the bottom, IM’s point.",
+   "from": "im",
+   "evidence": "The base for B is a pentagon (in the front or back)."
+  },
+  {
+   "activityId": "13.1",
+   "type": "error",
+   "says": "“B isn’t a prism. Its bottom and top don’t match.”",
+   "why": "They look for the base only on the bottom.",
+   "shows": "They know a prism’s two bases match. Turning the figure is next.",
+   "from": "im",
+   "evidence": "It might be helpful to remind them that the base of the figure might not always be on the bottom."
+  },
+  {
+   "activityId": "13.2",
+   "type": "error",
+   "says": "“The box is 8 by 8 by 2. That’s 128 cubic inches.”",
+   "why": "They take the whole 8 by 8 square as the base.",
+   "shows": "They know volume is base times height. Finding the heart’s own area is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.2",
+   "type": "build",
+   "says": "“Jada’s plan: 2 + 2 + 16 + 20. The base is 40 square inches.”",
+   "why": "They decompose the heart into triangles and a rectangle and add.",
+   "shows": "They can find the area of a base that is not a rectangle, IM’s point.",
+   "from": "im",
+   "evidence": "The total area is 40 square inches because"
+  },
+  {
+   "activityId": "13.2",
+   "type": "build",
+   "says": "“Diego’s plan: the square is 64. The five triangles are 24. 64 − 24 is 40.”",
+   "why": "They enclose the heart in a square and subtract the extra pieces.",
+   "shows": "They can find an area by taking away, a second way to the same answer.",
+   "from": "im",
+   "evidence": "Using Diego's plan, the bounding square has an area of 64 square inches"
+  },
+  {
+   "activityId": "13.2",
+   "type": "almost",
+   "says": "“Diego’s plan: 64 minus 1, 1, 10 and 10. The base is 42.”",
+   "why": "They subtract the four corner triangles and miss the one in the dip.",
+   "shows": "They have the method. Checking every piece outside the heart is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.2",
+   "type": "error",
+   "says": "“Lin’s plan is fine. The trapezoids look about 3 inches tall.”",
+   "why": "They guess the lengths the figure doesn’t give.",
+   "shows": "They see the shapes in Lin’s plan. Checking which lengths are labeled is next.",
+   "from": "im",
+   "evidence": "Lin’s plan requires measurements that are not given"
+  },
+  {
+   "activityId": "13.2",
+   "type": "build",
+   "says": "“The base is 40 square inches and the box is 2 inches high: 80 cubic inches.”",
+   "why": "They multiply the area of the base by the height.",
+   "shows": "They can use the area of the base to find the volume.",
+   "from": "im",
+   "evidence": "Use the area of the base and multiply it by the height of the figure."
+  },
+  {
+   "activityId": "13.2",
+   "type": "stretch",
+   "says": "“30 chocolates melted over 40 square inches: the layer is 3/4 of an inch high.”",
+   "why": "They divide the volume by the area of the base.",
+   "shows": "They can work backwards from the volume to a height, IM’s extension.",
+   "from": "im",
+   "evidence": "If all the chocolates melt into a solid layer across the bottom of the box, what will be the height of the layer?"
+  },
+  {
+   "activityId": "13.2",
+   "type": "language",
+   "says": "“Triangle, triangle, rectangle, triangle. Plus.”",
+   "why": "The reasoning is ahead of the words for it.",
+   "shows": "They know the pieces and the operation. Explaining how they make the base is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.3",
+   "type": "error",
+   "says": "“The base is the bottom rectangle, 6 by 8. Times 11 is 528.”",
+   "why": "They take the base as the bottom face.",
+   "shows": "They know volume is base times height. Finding the base that makes it a prism is next.",
+   "from": "im",
+   "evidence": "If students mistake the rectangle for the base of the figure"
+  },
+  {
+   "activityId": "13.3",
+   "type": "almost",
+   "says": "“The roof is 6 times 11, divided by 2. That’s 33.”",
+   "why": "They use the whole height for the roof.",
+   "shows": "They know a triangle’s area. Finding the roof’s own height is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "13.3",
+   "type": "build",
+   "says": "“A 6 by 11 rectangle is 66. Take away two corner triangles of 6 each: 54.”",
+   "why": "They enclose the pentagon in a rectangle and subtract.",
+   "shows": "They can compose a larger rectangle, IM’s second method.",
+   "from": "im",
+   "evidence": "composed into a larger rectangle by adding two additional triangles."
+  },
+  {
+   "activityId": "13.3",
+   "type": "build",
+   "says": "“Rectangle 42 plus triangle 12 is 54. Times 8 is 432 cubic units.”",
+   "why": "They decompose the pentagon, then multiply by the height.",
+   "shows": "They can find the volume of another prism, IM’s point.",
+   "from": "im",
+   "evidence": "This shape can be divided into a rectangle and triangle."
+  }
+ ],
+ "predict": {
+  "context": "Students see a heart-shaped box of chocolates, 2 inches high, with its base’s measurements, and three students’ plans for the base’s area. They rule one plan out, use another, check with a partner and find the volume.",
+  "question": "In the warm-up, students shaded a base on each prism. What will they use as the base of this box, and what volume will they get?",
+  "countQuestion": "How many students will find the heart’s area with a plan and multiply it by the box’s height?",
+  "countUnit": "students will find the heart’s area with a plan and multiply it by the box’s height.",
+  "tell": "If few do, students will use the 8 by 8 square or stop at the area. Send them back to their shaded base: the warm-up moment you’ll rehearse first.",
+  "activityIds": [
+   "13.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR5: Co-Craft Questions",
+  "phase": "launch",
+  "produceToday": [
+   "area of the base",
+   "decompose",
+   "volume",
+   "height",
+   "base",
+   "then",
+   "so",
+   "because",
+   "add",
+   "subtract"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In Co-Craft Questions, they point to the bottom of the box and ask “how much?” In partner talk, they point to each piece of the heart. They can work it out first in any language they share with a partner.",
+    "frame": "I decompose the base into ___ and ___, then I ___ the areas.",
+    "does": "They can find the pieces of the heart and say whether to add or subtract.",
+    "reaching": "Saying the pieces of the base and what they do with the areas.",
+    "stretch": "The area of the base is ___, so the volume is ___ times the height."
+   },
+   "developing": {
+    "entry": "In Co-Craft Questions, they write one question with their group. In partner talk, they explain their plan with their supports. They can work it out first in any language they share with a partner.",
+    "frame": "To find the area of the base, I decompose it into ___, then I ___ the areas.",
+    "does": "They can explain one plan’s pieces and what to do with the areas.",
+    "reaching": "Explaining the steps in order: the pieces, the area of the base, then the volume.",
+    "stretch": "One plan adds the areas, but the other plan ___, and both give ___."
+   },
+   "expanding": {
+    "entry": "In Co-Craft Questions, they ask about the bottom of the box. In the synthesis, they explain how they found the area of the base. They can work it out first in any language they share with a partner.",
+    "frame": "First I decompose the base into ___, so the area of the base is ___. Then the volume is ___, because ___.",
+    "does": "They can explain in their own words how the area of the base gives the volume.",
+    "reaching": "Explaining both plans, and why they must give the same area of the base.",
+    "stretch": "Another way to find the area of the base is ___, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "13.1",
+   "note": "If short, take only figure B in the synthesis: where its base is and why it is a prism. Keep it to 5 minutes."
+  },
+  {
+   "activityId": "13.2",
+   "note": "Co-Craft Questions and Three Reads take about 4 minutes: keep each read to one question and take one question per group. Never cut finding the heart’s area with a plan, the trade, or multiplying by the height."
+  },
+  {
+   "activityId": "13.3",
+   "note": "If short, skip partner talk and take two methods in the synthesis: rectangle plus triangle, and a larger rectangle minus two triangles."
+  }
+ ],
+ "neverCut": [
+  "Every student shades a base for B",
+  "Finding the heart’s area with a plan",
+  "Checking it against a partner’s plan",
+  "Multiplying the area of the base by the height",
+  "Explaining each step, not only the number"
+ ],
+ "inClass": {
+  "launch": "Your shaded base on B wasn’t on the bottom. Which face is this box’s base?",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m4",
+   "m6",
+   "m7"
+  ],
+  "sequence": [
+   "A student who found Lin’s plan needs lengths that aren’t given",
+   "A student who used Jada’s plan and added",
+   "A student who used Diego’s plan and subtracted"
+  ]
+ },
+ "beforeClass": [
+  "The photo of the heart-shaped box with the first sentence of the task and the base’s measurements on its own slide, the questions covered (IM).",
+  "Work both plans for the heart once: Jada’s, adding, and Diego’s, subtracting five triangles.",
+  "Optional: a checklist that breaks 13.2’s steps into small tasks (IM).",
+  "Optional: copies of the cool-down’s base on its own (IM)."
+ ]
+}

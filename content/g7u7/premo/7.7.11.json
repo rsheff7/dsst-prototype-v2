@@ -1,0 +1,445 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 7.7.9 and 7.7.1.",
+  "Crux is 11.3 (Card Sort: Cross Sections). 11.2 is plausible: it is where students first name a cross section. But 11.2’s cuts are all parallel to the base, so every answer matches the base’s shape. 11.3 is the first time cuts are not parallel, and IM’s goal 1 (categorize) is its task. The cool-down asks for a cut through the top vertex and another cut that gives a different cross section, which only 11.3 (and the optional 11.4) prepares.",
+  "Purpose: I read 11.3 as new-concept, from IM’s sentence that its cuts “are not all parallel to the base.” IM also says students “practice visualizing,” so mastery is arguable; with mastery the checker would refuse 11.3 as crux.",
+  "IM’s English-learner support for 11.3 is MLR7 Compare and Connect, in the synthesis, and IM lists the routine for 11.3. The run-routine (m9) follows IM’s support: a tour of other groups’ sorts, the similarities-and-differences question, and the link from the shape of a cross section to how the cut is made. m10 (comparing counts, not reasons) is Premo’s reading of it. Three Reads is in the plan as for every crux.",
+  "Testable object: the halfway-up answer. In 11.2 every student says what shape each cross section is halfway up: both rectangles, the shape of the base, the pyramid’s smaller. That is right for a parallel cut. 11.3’s cards test whether students expect every cut to give the base’s shape.",
+  "Goal: IM gives three goals. The cool-down (a pentagonal pyramid sliced horizontally, vertically through the top vertex, and another way) tests goal 3: describe, compare and contrast different cross sections of the same pyramid or prism, orally and in writing. The CLO rests on goal 3. Goal 1 (categorize, orally) is the card sort itself; goal 2 (comprehend “cross section”) is 11.2’s demonstration.",
+  "unit.json’s language progression has no entry for Lesson 11, so languageUses is []. Its other uses name “compare cross sections of figures” and “describe cross sections of prisms and pyramids”; the CLO function (describe and compare) comes from goal 3. Terminology for Lesson 11: receptive cross section, base, vertex, face; productive prism, pyramid, perpendicular, parallel.",
+  "I could not see the cards: IM’s Cross Section Card Sort blackline master is not in the Teacher Guide or the web text. IM’s response gives three sortings, each of 13 cards (4 parallel, 3 perpendicular, 6 oblique; 5 triangles, 8 quadrilaterals; 3 rectangular prisms, 4 triangle-based pyramids, 3 square-based pyramids, 3 triangular prisms). Moments and cards name only solids, cuts and shapes IM names; no card is described in more detail. A reviewer with the blackline master should check m6 (a square pyramid card that is not a square).",
+  "IM’s own moments: the prism base at the bottom (m1), the apex over the center (m2), trouble picturing the slice (m3), the rectangles not the same size (m5), groups with different reasons (m7), Compare and Connect (m9, m10). Premo’s: the cut-off piece named as the cross section (m4), every square pyramid card a square (m6), the language moment (m8), the 11.4 rectangle shrinking (m11).",
+  "Math checked by hand. 11.2: the prism’s cross section at any height parallel to the base is a 2 cm by 4 cm rectangle; the pyramid’s halfway up is a 1 cm by 2 cm rectangle, a scaled copy at half scale, and near the top a much smaller one. Extension: a perpendicular cut of the prism is always a rectangle; of the pyramid, a triangle through the top vertex, otherwise a trapezoid. 11.4: 1a and 1b the same 4 by 2 rectangle; 1c a rectangle 3 high and as wide as the base’s diagonal (about 4.5); 2a a square smaller than 4 by 4; 2b a triangle with base 4 and height 4; 3a a triangle; 3b a hexagon. Cool-down: parallel cut, a smaller pentagon with equal sides; vertical cut through the top vertex, a triangle.",
+  "IM’s text: 11.2’s synthesis answer says “In the cube,” but the solid is a rectangular prism. 11.4 question 2b says “A vertical plane cuts the prism,” but the figure and answer are the square pyramid. Premo’s text writes “rectangular prism” and “pyramid.” IM’s questions are not numbered in the web text; Premo’s cards say what each question asks."
+ ],
+ "crux": "11.3",
+ "cruxWhy": "11.3 is the first time the cuts are not parallel to the base, and students sort cross sections by solid, cut and shape. The cool-down asks for different cuts of one pyramid. IM’s language support for 11.3 is Compare and Connect, in the synthesis.",
+ "object": {
+  "name": "the halfway-up answer",
+  "what": "Each student’s answer in 11.2: halfway up, both cross sections are rectangles, the shape of the base, and the pyramid’s is smaller. 11.3’s cards test whether every cut gives the base’s shape."
+ },
+ "goal": "Students describe the cross section a plane makes when it slices a prism or pyramid. They compare the different cross sections that different cuts of the same solid make.",
+ "rigorCheck": "Does every student still give the halfway-up answer, then sort cuts that are not parallel and say how the cross section changes?",
+ "watchFor": {
+  "11.1": "“The green one isn’t a prism. The triangles aren’t on the bottom.”",
+  "11.2": "“Near the top, the cross section is a tiny pyramid.”",
+  "11.3": "“All the square pyramid cards are squares. That’s its base.”",
+  "11.4": "“The plane moved up, so the rectangle gets smaller.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "11.1",
+   "kind": "im-misconception",
+   "see": "A student points at the green solid: “That’s not a prism. The triangles are on the sides, not the bottom.”",
+   "means": "They spotted the two triangles, which is the key. They think a base must sit at the bottom.",
+   "say": "Which two faces match? What connects them?",
+   "dont": "Turn the picture so the triangle is on the bottom.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may think that a prism (or pyramid) must have base at the"
+  },
+  {
+   "id": "m2",
+   "activityId": "11.1",
+   "kind": "im-misconception",
+   "see": "A student says of the blue solid: “That’s not a real pyramid. The point is off to the side.”",
+   "means": "They know a pyramid has a point at the top. They think it must sit over the middle of the base.",
+   "say": "What does a pyramid need? Does this one have it?",
+   "dont": "Say “it’s still a pyramid” and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may think that a pyramid must have its apex over the center of the base."
+  },
+  {
+   "id": "m3",
+   "activityId": "11.2",
+   "kind": "im-misconception",
+   "see": "A student stares at the two drawings and writes nothing: “I can’t tell where the slice goes.”",
+   "means": "The drawings are flat, and the slice is in the student’s head. A model or a hand makes the cut visible.",
+   "say": "Show me with your hand where the cut goes.",
+   "dont": "Tell them the cross section is a rectangle.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may struggle to visualize slicing the solids that are shown.",
+   "rehearse": true,
+   "criteria": [
+    "Had the student show the cut with a hand or a model",
+    "Linked the cut back to the stamped fruit",
+    "Didn’t name the shape for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "11.2",
+   "kind": "student-thinking",
+   "see": "For the cut near the top, a student writes: “The cross section is a tiny pyramid.”",
+   "means": "They picture the cut well. They describe the piece cut off, not the flat face the cut leaves.",
+   "say": "Dip the cut face in paint. What shape would it stamp?",
+   "dont": "Say “that’s wrong, it’s a rectangle.”",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Pointed the student to the flat face, not the piece",
+    "Linked it to the paint stamp from the launch",
+    "Didn’t say the shape for them"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "11.2",
+   "kind": "student-thinking",
+   "see": "A pair writes for halfway up: “Both are rectangles. They’re the same.” Nothing is written under “different.”",
+   "means": "They have the shape right. They haven’t compared size, so the pyramid’s smaller rectangle goes unnoticed.",
+   "say": "Same shape. Same size? Compare each one to its base.",
+   "dont": "Tell them the pyramid’s is smaller.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "the rectangles are not of the same size"
+  },
+  {
+   "id": "m6",
+   "activityId": "11.3",
+   "kind": "student-thinking",
+   "see": "A student puts every square pyramid card in one pile: “These are all squares. That’s its base.”",
+   "means": "They use the halfway-up answer, which is right for a cut parallel to the base. Not every card’s cut is parallel.",
+   "say": "How does the plane cut this one? Parallel to the base?",
+   "dont": "Tell them which cards are not squares.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student to how the plane cuts",
+    "Asked them to compare the cut with the base",
+    "Didn’t sort the cards for them"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "11.3",
+   "kind": "student-thinking",
+   "see": "A group puts prisms in one pile and pyramids in the other, then sits back: “Done.”",
+   "means": "Sorting by the solid is one of IM’s ways, and it is right. The cross sections are still unexamined.",
+   "say": "Good. Now sort them another way. What else do cards share?",
+   "dont": "Tell them to sort by the cut.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "monitor for groups of students who use different reasons to sort their cards."
+  },
+  {
+   "id": "m8",
+   "activityId": "11.3",
+   "kind": "language",
+   "see": "In the group, a student holds up a card and chops down with a hand: “This one. Like this. Triangle.”",
+   "means": "They see the cut and the shape, which is right. They need to say how the plane cuts and what cross section it makes.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me the plane with your hand. Parallel, or perpendicular?",
+     "move": "They hold a hand flat as the plane, then point to the shape. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They hold a hand flat as the plane, parallel or perpendicular to the base, then point to the shape."
+    },
+    "developing": {
+     "say": "How does the plane cut it? Say it with the frame.",
+     "move": "With the supports for their level, they tell the group how the plane cuts and what the cross section is. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They lay cards with the same cut side by side and trace each cross section with a finger."
+    },
+    "expanding": {
+     "say": "Compare it with another cut of the same solid.",
+     "move": "They describe this cut and its cross section, then contrast it with another card of the same solid. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They sketch two cuts of one solid and label each cross section."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level how the plane cuts",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "11.3",
+   "kind": "run-routine",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Sorting time is over. Each group’s cards are laid out in its groups on the desks.",
+   "means": "Compare and Connect has groups look at other sorts. IM links the shape of a cross section to how the cut is made.",
+   "say": "What similarities or differences do you see in their sorting?",
+   "runSheet": [
+    {
+     "step": "Groups tour each other’s sorted cards (IM)."
+    },
+    {
+     "step": "Ask what similarities or differences they see, compared with their own sorting (IM)."
+    },
+    {
+     "step": "Ask what worked well while sorting the images (IM)."
+    },
+    {
+     "step": "Connect the shape of a cross section to how the cut is made (IM)."
+    }
+   ],
+   "dont": "Tell the class the three ways to sort before they compare.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Guide students to make connections between specific features of the images, such as the shape of a cross section and the cross section made by the cuts.",
+   "rehearse": true,
+   "criteria": [
+    "Had groups look at other groups’ sorts",
+    "Asked for similarities and differences",
+    "Linked the shape of a cross section to the cut"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "11.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Back from the tour, students say: “They have four groups. We have three.” Nobody says what each group looked at.",
+   "means": "They noticed a difference, which is a start. The routine works when they name what each sort looked at: the solid, the cut, or the shape.",
+   "say": "What did they look at to group them?",
+   "dont": "Accept “they had more groups” and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "What similarities or differences do you see in other groups’ sorting as compared to your sorting?",
+   "rehearse": true,
+   "criteria": [
+    "Moved students from counts to reasons",
+    "Had them name the solid, the cut or the shape",
+    "Didn’t accept “more groups” as the difference"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "11.4",
+   "kind": "student-thinking",
+   "see": "For the plane that moves up the prism, a student draws a smaller rectangle: “Higher up, it gets smaller.”",
+   "means": "They expect shrinking, as in the pyramid. A prism is the same all the way up.",
+   "say": "Does the prism get narrower near the top?",
+   "dont": "Tell them it’s the same rectangle.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "11.1",
+   "type": "build",
+   "says": "“The first one is a triangular prism. Its base is a right triangle.”",
+   "why": "They find the two matching faces and name the solid by them.",
+   "shows": "They name a prism by its base, as IM wants.",
+   "from": "im",
+   "evidence": "The first image is a triangular prism with a base that is a right triangle."
+  },
+  {
+   "activityId": "11.1",
+   "type": "error",
+   "says": "“The green one isn’t a prism. The triangles aren’t on the bottom.”",
+   "why": "Most prisms they have seen stand on their base.",
+   "shows": "They found the triangles. Seeing a base on its side is next.",
+   "from": "im",
+   "evidence": "Students may think that a prism (or pyramid) must have base at the"
+  },
+  {
+   "activityId": "11.2",
+   "type": "build",
+   "says": "“Halfway up, both are rectangles. The pyramid’s is smaller.”",
+   "why": "They picture each slice and compare it with the base.",
+   "shows": "They describe and compare two cross sections, IM’s answer.",
+   "from": "im",
+   "evidence": "the rectangle on the prism is the same size as the base, but the rectangle on the pyramid is smaller."
+  },
+  {
+   "activityId": "11.2",
+   "type": "error",
+   "says": "“Near the top, the cross section is a tiny pyramid.”",
+   "why": "They look at the piece cut off, not the face the cut leaves.",
+   "shows": "They picture the cut. Naming the flat face is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.2",
+   "type": "almost",
+   "says": "“Both are rectangles. They’re the same.”",
+   "why": "They compare shape and stop before size.",
+   "shows": "They have the shape right. Comparing size is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.2",
+   "type": "stretch",
+   "says": "“Cut perpendicular to the base, the pyramid gives a triangle or a trapezoid.”",
+   "why": "They try IM’s extension and move the cut.",
+   "shows": "They see one solid can give different cross sections.",
+   "from": "im",
+   "evidence": "could result in a cross section in the shape of a triangle or a trapezoid, depending on the location of the slice."
+  },
+  {
+   "activityId": "11.3",
+   "type": "error",
+   "says": "“All the square pyramid cards are squares. That’s its base.”",
+   "why": "They carry the halfway-up answer to every cut.",
+   "shows": "They know a parallel cut gives the base’s shape. Looking at the cut is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.3",
+   "type": "build",
+   "says": "“We grouped by the solid: prisms here, pyramids there.”",
+   "why": "The solid is the first thing on each card.",
+   "shows": "They name prisms and pyramids, one of IM’s ways to sort.",
+   "from": "im",
+   "evidence": "Based on the solid object that is being cut."
+  },
+  {
+   "activityId": "11.3",
+   "type": "build",
+   "says": "“We grouped by the cut: parallel, perpendicular, or slanted.”",
+   "why": "They compare each plane with the base.",
+   "shows": "They see the cut as a reason, one of IM’s ways to sort.",
+   "from": "im",
+   "evidence": "Based on the cross section made by the cuts."
+  },
+  {
+   "activityId": "11.3",
+   "type": "build",
+   "says": "“We grouped by shape: triangles, rectangles, trapezoids.”",
+   "why": "They look at the cross section itself.",
+   "shows": "They name each cross section, one of IM’s ways to sort.",
+   "from": "im",
+   "evidence": "triangles, rectangles, and trapezoids"
+  },
+  {
+   "activityId": "11.3",
+   "type": "language",
+   "says": "“This one. Like this. Triangle.”",
+   "why": "The seeing is ahead of the words for the cut.",
+   "shows": "They see the cut and the shape. Saying how the plane cuts is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.3",
+   "type": "stretch",
+   "says": "“The same pyramid gives a square or a triangle. It depends on the cut.”",
+   "why": "They compare cards of one solid across groups.",
+   "shows": "They link the cross section’s shape to the cut, IM’s point.",
+   "from": "im",
+   "evidence": "Explain to students that it is possible to create other cross section shapes by cutting these objects in other ways."
+  },
+  {
+   "activityId": "11.3",
+   "type": "almost",
+   "says": "“They have four groups. We have three.”",
+   "why": "In the tour they compare what is easy to count.",
+   "shows": "They notice sorts differ. Naming what each looked at is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.4",
+   "type": "error",
+   "says": "“The plane moved up, so the rectangle gets smaller.”",
+   "why": "They expect what the pyramid did in 11.2.",
+   "shows": "They compare heights. Seeing a prism is the same all the way up is next.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Groups of three sort cards. Each card shows a prism or pyramid cut by a plane, and the cross section the cut makes.",
+  "question": "What will students expect a square pyramid’s cross sections to be? Will they look at the cut?",
+  "countQuestion": "How many groups will sort by how the plane cuts, and say why the shape changes?",
+  "countUnit": "groups will sort by how the plane cuts, and say why the shape changes.",
+  "tell": "If few do, students will expect every cross section to have the base’s shape. Ask how the plane cuts: the first crux moment you’ll rehearse.",
+  "activityIds": [
+   "11.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR7: Compare and Connect",
+  "phase": "synthesis",
+  "produceToday": [
+   "cross section",
+   "parallel",
+   "perpendicular",
+   "base",
+   "prism",
+   "pyramid",
+   "when",
+   "because",
+   "so",
+   "but",
+   "both"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In the group, they show the plane with a hand and point to the shape. In the tour, they hold up a card for each of their groups. They can work it out first in any language they share with a partner.",
+    "frame": "The cross section is a ___, because the plane cuts the ___ ___ to the base.",
+    "does": "They can show how a plane cuts a solid and point to the cross section.",
+    "reaching": "Naming the shape and the cut together: parallel or perpendicular to the base.",
+    "stretch": "Cut another way, the cross section is a ___ instead."
+   },
+   "developing": {
+    "entry": "In the group, they describe one card with their supports. In the tour, they say one similarity or difference between two sorts. They can work it out first in any language they share with a partner.",
+    "frame": "When the plane cuts the ___ ___ to the base, the cross section is a ___, so it ___ the shape of the base.",
+    "does": "They can name a cross section and say whether it matches the base.",
+    "reaching": "Comparing two cuts of the same solid, and saying how the cut changes the shape.",
+    "stretch": "This cross section is a ___, but that one is a ___, because ___."
+   },
+   "expanding": {
+    "entry": "In the tour, they compare another group’s reason for sorting with their own, then link a cross section’s shape to its cut. They can work it out first in any language they share with a partner.",
+    "frame": "The same ___ can have different cross sections: cut ___, it gives a ___; cut ___, it gives a ___.",
+    "does": "They can describe and contrast two cuts of one solid in their own words.",
+    "reaching": "Saying when a cross section has the base’s shape and when it doesn’t, and why.",
+    "stretch": "A cross section has the same shape as the base only when ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "11.1",
+   "note": "If short, take one description per solid. Keep it to 5 minutes."
+  },
+  {
+   "activityId": "11.2",
+   "note": "If short, discuss the near-the-top question briefly. Never cut the stamp demonstration or the halfway-up question."
+  },
+  {
+   "activityId": "11.3",
+   "note": "Three Reads adds about 2 minutes: keep each read to one question. Never cut the sort or the tour of other groups’ sorts."
+  },
+  {
+   "activityId": "11.4",
+   "note": "IM marks it optional. If short, skip it; the lesson synthesis still asks about the cube’s corner."
+  }
+ ],
+ "neverCut": [
+  "The fruit cut and stamped in paint",
+  "Every student gives the halfway-up answer",
+  "Every group sorts all the cards",
+  "Groups compare other groups’ sorts",
+  "The cut linked to the cross section’s shape"
+ ],
+ "inClass": {
+  "launch": "Halfway up, your cross sections had the base’s shape. Does every cut give the base’s shape?",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m6",
+   "m8",
+   "m10"
+  ],
+  "sequence": [
+   "A group that sorted by the solid",
+   "A group that sorted by how the plane cuts",
+   "A group that sorted by the shape of the cross section"
+  ]
+ },
+ "beforeClass": [
+  "An apple, potato or carrot, a knife, paint and paper for the stamp demonstration (IM).",
+  "Card sets from IM’s Cross Section Card Sort blackline master: 1 per 3 students, cut, in envelopes, each set on its own color (IM).",
+  "Optional: a model of a rectangular prism and pyramid, or salt dough and dental floss, to show a cut (IM).",
+  "Sort the cards yourself once, three ways: by solid, by cut, by shape (IM)."
+ ]
+}

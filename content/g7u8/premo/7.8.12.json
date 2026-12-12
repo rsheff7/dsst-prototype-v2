@@ -1,0 +1,435 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 12.3 (Siblings and Pets): pairs plan who they would collect data from, and the synthesis defines population and sample. The cool-down asks for the same three things as 12.3’s synthesis: the population, why data from all of it is hard to get, and a sample. 12.4 practices the two words (IM: “practice the new vocabulary”), and IM gives it no English-learner support and no MLR, so the crux-language rule rules it out. 12.2 is the class data, a first look at why sampling might be needed.",
+  "IM’s English-learner support for 12.3 is MLR2 Collect and Display, in the synthesis: circles inside a larger circle, labeled “population” and “sample,” with students’ words written in them. The run-routine (m8) follows it; the breakdown (m9) is the samples said aloud but never written.",
+  "Testable object: who we would ask, each pair’s answer to “how would you gather data?” The synthesis names it a sample, part of the population. The cool-down’s third question asks for one.",
+  "Goal: IM gives three learning goals. The cool-down tests all three (population; why it is hard; a sample). The CLO is built on goal 2 (describe, orally and in writing, a sample for a given population): the cool-down’s last question, and what 12.3 and 12.4 ask for. Goal 3 is the developing second support (“It is hard to collect data from ___, because ___.”).",
+  "unit.json’s language progression does not list Lesson 12, so languageUses is []. The CLO function is describe, from goal 2. Its terminology gives one productive term, “mean absolute deviation (MAD)” (12.2’s class data and 12.3’s synthesis), in the expanding bank and produceToday; “population” and “sample” come from goal 1 and the glossary.",
+  "IM gives no misconceptions in this lesson. Every student-thinking moment is Premo’s (m1–m7, m10, m11). IM’s own moments: the Collect and Display run sheet (m8) and its breakdown (m9), from IM’s support and the routine catalog.",
+  "Math checked by hand: 12.2’s sample class data: 7.3 − 6.2 is 1.1 letters; 1.1 ÷ 2.8 is about 0.39, so about 0.4 of the larger MAD (IM). No other activity has numbers to compute. Each class’s own means and MADs will differ.",
+  "IM’s 12.4 response for the cars question gives the population as “All cars sold between August 2010 and October 2016”; the question asks about new cars. IM’s response for the novels question says “All New York Times Best Seller books”; the question says novels. Premo’s cards use the question’s words.",
+  "Terms: IM defines population and sample in 12.3’s synthesis. The frames use them, so they are for the synthesis and after; in work time students say who they would ask.",
+  "IM’s 12.4 task gives no question numbers on the web page; Premo’s cards name the question (novels, cars, teachers, Tasmanian devils).",
+  "Timing: 12.3 is 10 minutes: 5 minutes of partner work, 5 of discussion. Three Reads adds about 2 minutes; the cut note drops to two reads. A reviewer should check it fits."
+ ],
+ "crux": "12.3",
+ "cruxWhy": "12.3 is where pairs decide who they would collect data from, and the class names that group a sample of a population. The cool-down asks for the same. IM’s language support for 12.3 is Collect and Display, in the synthesis.",
+ "object": {
+  "name": "who we would ask",
+  "what": "Each pair’s plan for gathering data on only children and pets: who they would ask today, and who by tomorrow. The synthesis writes these as samples inside the population."
+ },
+ "goal": "Students name the population a question is about and describe a sample from it. They explain that a sample is used when data from the whole population is too hard to get.",
+ "rigorCheck": "Does every pair say who it would collect data from, and does the class name that group a sample of a population before the cool-down?",
+ "watchFor": {
+  "12.1": "“Last names. Mine has more letters.”",
+  "12.2": "“The school’s mean will be exactly the same as our class’s.”",
+  "12.3": "“Yes, our class is enough. Some of us are only children.”",
+  "12.4": "“Population: the teachers at our school.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "12.1",
+   "kind": "student-thinking",
+   "see": "Asked about first and last names at the school, a student writes: “Last names. Mine has more letters.”",
+   "means": "They answer from one name. The question is about every student at the school, so it needs data from many students.",
+   "say": "That’s one student. How could you find out for the whole school?",
+   "dont": "Tell them the answer needs a mean.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m2",
+   "activityId": "12.2",
+   "kind": "student-thinking",
+   "see": "On the last question, a student writes: “Yes. The school’s mean will be exactly the same as our class’s.”",
+   "means": "They treat the class as the whole school. The class mean is an estimate: it may be close, but probably not exactly the same.",
+   "say": "Would another class get the same mean?",
+   "dont": "Tell them the class is too small.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked about a different group of students",
+    "Let the student decide if the class mean is exact",
+    "Didn’t tell them the class is too small"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "12.2",
+   "kind": "student-thinking",
+   "see": "A student finds the last-name mean is about one letter larger and writes: “Last names are a lot longer.”",
+   "means": "They compare the means without the MAD. In IM’s sample, 1.1 letters is about 0.4 of the larger MAD: the groups overlap a lot.",
+   "say": "How does that difference compare with the MAD?",
+   "dont": "Divide by the MAD for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m4",
+   "activityId": "12.3",
+   "kind": "student-thinking",
+   "see": "On the first question, a student writes: “Yes, our class is enough. Some of us are only children.”",
+   "means": "They see the class has both groups. But the question is about all people who are only children; everyone in the class is about 12 or 13.",
+   "say": "Who does the question ask about? Only our class?",
+   "dont": "Tell them the class is too small.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to who the question is about",
+    "Let the student find who the class leaves out",
+    "Didn’t tell them the class is too small"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "12.3",
+   "kind": "student-thinking",
+   "see": "For coming back tomorrow, a student writes: “I’d ask everyone in the world.”",
+   "means": "They know who the question is about. No one can reach everyone by tomorrow; the plan needs a part they can reach.",
+   "say": "Could you reach everyone by tomorrow? Who could you ask?",
+   "dont": "Give them a list of people to ask.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m6",
+   "activityId": "12.3",
+   "kind": "student-thinking",
+   "see": "On the last question, a student writes: “If their answer is different, one of us is wrong.”",
+   "means": "Different people give different data, so the answers can differ. IM: whoever asked more people, or a wider range, has stronger evidence.",
+   "say": "Who did each of you ask?",
+   "dont": "Tell them both answers are right.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m7",
+   "activityId": "12.3",
+   "kind": "language",
+   "see": "Asked what sample we could use, a student says: “Neighbors.”",
+   "means": "Neighbors are a sample. They need to say what the neighbors are part of: the population, everyone the question is about.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to your neighbors on the display. Which circle?",
+     "move": "They point to a small circle, then try the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They write their group in a small circle on the display."
+    },
+    "developing": {
+     "say": "Neighbors are part of what? Use the frame.",
+     "move": "With the supports for their level, they name the population and say the sample is part of it. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw a small circle inside a large one and label each group."
+    },
+    "expanding": {
+     "say": "What is one benefit and one drawback of that sample?",
+     "move": "They name the population and the sample, and one benefit or drawback, as IM asks. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They label the population and two samples, and mark the one that is easier to reach."
+    }
+   },
+   "dont": "Say the sentence for them and have them repeat it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level what the sample is part of",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "12.3",
+   "kind": "run-routine",
+   "routine": "MLR2: Collect and Display",
+   "see": "Pairs have finished. You bring the class together to name who we would need data from.",
+   "means": "Collect and Display puts students’ own words for the whole group and its parts on one display. IM’s circles show many samples inside one population.",
+   "say": "Who would we need data from? I’ll write your words.",
+   "runSheet": [
+    {
+     "step": "Draw a large circle with a few small circles inside. Label them “population” and “sample.”"
+    },
+    {
+     "step": "Ask what the population is for the question. Write students’ words in the large circle."
+    },
+    {
+     "step": "Ask what samples we could use. Write each one, in their words, in a small circle."
+    },
+    {
+     "step": "Listen for “part of” and “entire.” Point to them on the display."
+    },
+    {
+     "step": "Ask the benefits and drawbacks of each sample. Leave the display up for 12.4."
+    }
+   ],
+   "dont": "Fill the circles with your own examples.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "draw a diagram of a few circles inside a larger circle on a visual display.",
+   "rehearse": true,
+   "criteria": [
+    "Labeled the large circle and the small circles first",
+    "Wrote each answer in the students’ words",
+    "Left the display up for the next activity"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "12.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "Students call out “my neighbors,” “our class,” “people in other countries.” You nod and move on. The small circles stay empty.",
+   "means": "Unwritten, the samples are gone before 12.4 and the cool-down. The written circles are what show many samples inside one population.",
+   "say": "Say that again. I’m writing it in a circle.",
+   "dont": "Sum up the samples yourself at the end.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The teacher listens for, and scribes, the student output",
+   "rehearse": true,
+   "criteria": [
+    "Wrote each sample as the student said it",
+    "Put each sample in its own small circle",
+    "Didn’t replace their words with a summary"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "12.4",
+   "kind": "student-thinking",
+   "see": "For the median income for teachers in North America, a student writes: “Population: the teachers at our school.”",
+   "means": "They name a group they can reach. The population is all teachers in North America; the teachers at our school are a sample.",
+   "say": "Does the question ask about our school?",
+   "dont": "Write the population for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the question’s words",
+    "Let the student move their answer to the sample",
+    "Didn’t write the population for them"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "12.4",
+   "kind": "student-thinking",
+   "see": "For the novels on the best seller list in the 1990s, a student writes: “Sample: 20 books in our library.”",
+   "means": "A sample is part of the population. Library books that were not on the list are not part of it.",
+   "say": "Were those books on the best seller list in the 1990s?",
+   "dont": "Cross out their sample.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "12.1",
+   "type": "error",
+   "says": "“Last names. Mine has more letters.”",
+   "why": "They answer from one name, not the whole school.",
+   "shows": "They compare first and last names. Data from many students is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.1",
+   "type": "build",
+   "says": "“Get a list of everyone, count the letters, and find each mean.”",
+   "why": "They plan to collect data from every student.",
+   "shows": "They can use means to compare two groups.",
+   "from": "im",
+   "evidence": "Get a list of everyone in the school, count how many letters there are in each person’s first and last names, and calculate the mean of each data set."
+  },
+  {
+   "activityId": "12.1",
+   "type": "stretch",
+   "says": "“Survey some of the students. It’s less work and gives a good general idea.”",
+   "why": "They trade some accuracy for time.",
+   "shows": "They are ready for the idea of a sample.",
+   "from": "im",
+   "evidence": "Another idea would be to survey some of the students in the school to use their data to make an informed guess about the whole school."
+  },
+  {
+   "activityId": "12.2",
+   "type": "error",
+   "says": "“The school’s mean will be exactly the same as our class’s.”",
+   "why": "They treat the class as the whole school.",
+   "shows": "They see the class can tell us about the school. Seeing it as an estimate is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.2",
+   "type": "almost",
+   "says": "“Last names are a lot longer. Their mean is bigger.”",
+   "why": "They compare the means without the MAD.",
+   "shows": "They find which mean is larger. Comparing the difference with the MAD is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.2",
+   "type": "build",
+   "says": "“Last names are longer by 1.1 letters. That’s about 0.4 MADs, so not by a lot.”",
+   "why": "They divide the difference in means by the larger MAD.",
+   "shows": "They use the rule from Lesson 11 to compare two groups.",
+   "from": "im",
+   "evidence": "which is about 0.4 times the MAD."
+  },
+  {
+   "activityId": "12.3",
+   "type": "error",
+   "says": "“Yes, our class is enough. Some of us are only children.”",
+   "why": "They see both groups in the class, not who the question is about.",
+   "shows": "They know the data needs only children and people with siblings. Who else the question covers is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.3",
+   "type": "almost",
+   "says": "“By tomorrow, I’d ask everyone in the world.”",
+   "why": "They name the right group but can’t reach it.",
+   "shows": "They know who the question is about. Choosing a part they can reach is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.3",
+   "type": "build",
+   "says": "“Everyone in our class is about 12 or 13, so we can’t tell about adults.”",
+   "why": "They see who the class leaves out.",
+   "shows": "They can test a group against who the question is about.",
+   "from": "im",
+   "evidence": "everyone in the class is about 12 or 13 years old, so we can’t tell anything about adults"
+  },
+  {
+   "activityId": "12.3",
+   "type": "stretch",
+   "says": "“Whoever asked more people, or a wider range of people, has stronger evidence.”",
+   "why": "They judge an answer by who it came from.",
+   "shows": "They are ready to ask what makes one sample better than another.",
+   "from": "im",
+   "evidence": "Whoever asked more people or a wider range of people would have stronger evidence."
+  },
+  {
+   "activityId": "12.3",
+   "type": "language",
+   "says": "“Neighbors.”",
+   "why": "The idea is ahead of the words for it.",
+   "shows": "They have a sample. “…which is part of the population” is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.4",
+   "type": "error",
+   "says": "“Population: the teachers at our school.”",
+   "why": "They name the group they can reach, not the group the question is about.",
+   "shows": "They have a good sample. Naming everyone in the question as the population is next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.4",
+   "type": "build",
+   "says": "“Population: all Tasmanian devils that ever lived. Sample: the ones at our local zoo.”",
+   "why": "They name everyone the question is about, then a part they can reach.",
+   "shows": "They can tell a population from a sample.",
+   "from": "im",
+   "evidence": "Population: All Tasmanian devils that ever lived. Sample: The Tasmanian devils kept at our local zoo."
+  },
+  {
+   "activityId": "12.4",
+   "type": "almost",
+   "says": "“Sample: 20 books in our library.”",
+   "why": "The library’s books may not be on the best seller list.",
+   "shows": "They pick a small group they can reach. Taking it from the population is next.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Pairs plan how they would gather data on whether only children have more pets: by the end of class, and by tomorrow.",
+  "question": "Who will pairs say they would collect data from?",
+  "countQuestion": "How many pairs will say surveying our class is enough to answer the question?",
+  "countUnit": "pairs will say surveying our class is enough to answer the question.",
+  "tell": "If many do, they see the class as the whole group. That is the first moment you’ll rehearse at the crux.",
+  "activityIds": [
+   "12.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR2: Collect and Display",
+  "phase": "synthesis",
+  "produceToday": [
+   "population",
+   "sample",
+   "part of",
+   "entire",
+   "mean absolute deviation (MAD)",
+   "collect data from"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "During work time, they list or draw who they would ask, with their partner. In the synthesis, they point to or name a group for the display. They can work it out first in any language they share with a partner.",
+    "frame": "The population is ___. A sample is ___.",
+    "does": "They can name a group of people to ask.",
+    "reaching": "Saying which group is the whole and which is a part.",
+    "stretch": "A sample is ___, because it is part of ___."
+   },
+   "developing": {
+    "entry": "During work time, they tell their partner who they would ask and why. In the synthesis, they name the population and a sample, with their supports. They can work it out first in any language they share with a partner.",
+    "frame": "The population is ___. A possible sample is ___, which is part of the population.",
+    "does": "They can say who they would collect data from.",
+    "reaching": "Describing a sample as part of the population a question is about.",
+    "stretch": "A different sample could be ___, and it might give a different answer."
+   },
+   "expanding": {
+    "entry": "During work time, they explain why the class is or isn’t enough. In the synthesis, they name the population, a sample, and a benefit or drawback. They can work it out first in any language they share with a partner.",
+    "frame": "For the question ___, the population is ___, and one sample is ___.",
+    "does": "They can name a population and a sample for a question.",
+    "reaching": "Weighing a sample’s benefits and drawbacks against the population.",
+    "stretch": "This sample might not represent the population well, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "12.1",
+   "note": "If short, take one way to get data and one reason it is harder. Keep the second question."
+  },
+  {
+   "activityId": "12.2",
+   "note": "If short, skip the MAD comparison in the fourth question. Keep the last question: is the class enough for the school?"
+  },
+  {
+   "activityId": "12.3",
+   "note": "If short, read the task twice, not three times. Keep the population and sample display."
+  },
+  {
+   "activityId": "12.4",
+   "note": "If short, do the novels and the teachers questions only. Keep the synthesis question about another population."
+  }
+ ],
+ "neverCut": [
+  "Each pair says who it would collect data from",
+  "Is our class enough? The question is about everyone",
+  "The population and sample display, in students’ words",
+  "Naming a population and a sample in 12.4"
+ ],
+ "inClass": {
+  "launch": "Plan who you would ask. Then say why our class is or isn’t enough.",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m4",
+   "m7",
+   "m9"
+  ],
+  "sequence": [
+   "A pair that would ask the class",
+   "A pair that would ask neighbors",
+   "A pair that would ask people in different places"
+  ]
+ },
+ "beforeClass": [
+  "Compute the mean and MAD of the letters in students’ preferred first names, and in their last names (IM).",
+  "Draw the display for 12.3: a large circle labeled “population” with a few small circles labeled “sample” (IM).",
+  "Have the class means and MADs ready to show after the first minute of 12.2 (IM)."
+ ]
+}
