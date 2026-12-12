@@ -1,0 +1,380 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 1.2 (Above and Below Zero), not 1.3. 1.3 is twice as long, but IM calls it “a second, natural context for negative numbers.” 1.2 is where positive numbers run out (8 degrees dropping 12 has no answer above zero), and its synthesis is where IM introduces “negative” and the - sign. IM’s purpose for 1.2 reads as new-concept; 1.3 as new-context.",
+  "Testable object: the dawn temperature, the name each pair gives 8 degrees Celsius after a drop of 12. IM’s question 2 asks partners “How did each of you name the resulting temperature in each situation?”, and IM’s synthesis starts from students’ “degrees below zero.”",
+  "Goal: IM gives three learning goals. The cool-down (Agree or Disagree?) tests goal 2, interpreting positive and negative temperatures and elevations, and what “below zero” means. The plan’s CLO is built on goal 2.",
+  "Crux language routine: IM’s English-learner support for 1.2 is MLR6 Three Reads, at the launch, on the first situation. The run-routine (m4) and breakdown (m5) follow it.",
+  "IM’s word “negative” comes in the 1.2 synthesis. The release frames for every level use only “below zero,” the phrase IM expects students to use; the second support, with “negative,” is for the synthesis and the cool-down.",
+  "IM’s own moments: delaying the question in Three Reads (m4, m5), counting tick marks (m2), and -35 > -22 (m8). Premo’s: reading -17 as 17 in the warm-up (m1), writing 12 − 8 = 4 for dawn (m3), the language moment (m6), and Everest called farther from sea level (m9).",
+  "Math checked: 5 + 6 = 11; 8 down 12 is 8 to 0, then 4 more: 4 below zero, -4; 0 down 7 is -7. Counting marks from the 8 mark (counting it as 1) lands 3 marks below 0 after 12 counts. IM’s number lines run 12 marks above 0 and 8 below, so all three answers fit. 1.3: -11, 4, -8 and 0 are above -22; -35 is below. 11,033 > 8,848, so the trench is farther from sea level. Cool-down: 35 − (−35) = 70 degrees apart (IM’s 70); 10 < 15; 17 < 40.",
+  "IM’s 1.2 Three Reads support gives the second-read example as “7 degrees Celsius; it increases 6 degrees,” but the first situation says 5 degrees Celsius at noon. Premo’s reads use the task’s numbers, 5 and 6. IM’s text is unchanged.",
+  "Timing: IM gives 1.2 ten minutes, with its launch example, Three Reads, 2 minutes of quiet work, 2 minutes with a partner and the synthesis. A reviewer should check it fits; the cut note keeps Three Reads to the first situation, as IM does."
+ ],
+ "crux": "1.2",
+ "cruxWhy": "1.2 is where positive numbers run out. 8 degrees dropping 12 has no answer above zero, so students need a name for a temperature below zero. IM’s synthesis then introduces “negative” and the - sign. 1.3 uses the same idea for elevation. IM’s language support for 1.2 is Three Reads, at the launch.",
+ "object": {
+  "name": "the dawn temperature",
+  "what": "The name each pair gives the temperature after 8 degrees Celsius drops 12: “4 degrees below zero,” “-4,” or a wrong “4.” Partners compare their names in question 2; the synthesis calls it negative 4."
+ },
+ "goal": "Students use positive and negative numbers for temperatures and elevations, and say what a number below zero means. They see that the number line keeps going below 0.",
+ "rigorCheck": "Does every student still name the dawn temperature on a number line, and hear it called negative, before 1.3?",
+ "watchFor": {
+  "1.1": "A student reads -17 as “17” and calls Bangor warmer.",
+  "1.2": "“4 degrees” for dawn, from 12 − 8, with no side of zero.",
+  "1.3": "-35 feet picked as higher than Coachella’s -22 feet."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "1.1",
+   "kind": "student-thinking",
+   "see": "A student says: “Bangor is 17 degrees Celsius. That’s warmer than Memphis.”",
+   "means": "They read the digits and skipped the minus sign. Bangor’s 1°F is far colder than Memphis’s 37°F, so the -17 must say something different.",
+   "say": "Bangor shows 1°F. Is it warmer or colder than Memphis?",
+   "dont": "Explain the minus sign before the class wonders about it.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the Fahrenheit numbers",
+    "Let the minus sign become a wonder for the class",
+    "Didn’t explain the sign for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "1.2",
+   "kind": "run-routine",
+   "routine": "MLR6: Three Reads",
+   "see": "IM’s example, 7 degrees up 4, is on the board. The first situation is up, its question covered.",
+   "means": "Three Reads makes sure students understand the temperature change before solving. IM says to hold back the question until the third read.",
+   "say": "Listen as I read. What is happening in this story?",
+   "runSheet": [
+    {
+     "step": "Read 1: read the noon situation aloud, without the question. Ask what is happening."
+    },
+    {
+     "step": "Read 2: read it again. Ask what the numbers are and what they measure."
+    },
+    {
+     "step": "Read 3: show the question. Ask how we might find the temperature; take ideas without solving."
+    },
+    {
+     "step": "Start quiet work time on question 1.",
+     "minutes": 2
+    }
+   ],
+   "dont": "Read the question on the first read and take the first answer.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Delay asking “What was the temperature late in the afternoon?”.",
+   "rehearse": true,
+   "criteria": [
+    "Held the question back until the third read",
+    "Asked for the numbers and what they measure on the second read",
+    "Took ideas on the third read without solving"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "1.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR6: Three Reads",
+   "see": "On the first read, a student calls out: “11!” Others start counting on their fingers.",
+   "means": "They jumped to solving. The first read is for the story, and slower readers haven’t pictured it yet.",
+   "say": "Hold that number. What is happening to the temperature?",
+   "dont": "Say “Right, 11” and skip the other two reads.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "In the first read, students read the situation with the goal of comprehending the text (e.g., the thermometer was at a certain temperature earlier in the day and then changed later in the day).",
+   "rehearse": true,
+   "criteria": [
+    "Held the answer without saying if it was right",
+    "Asked about the story, not the number",
+    "Didn’t skip the second and third reads"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "1.2",
+   "kind": "im-misconception",
+   "see": "On the dawn line, a student starts on the 8 mark and counts marks: “1, 2, … 12.” They stop 3 marks below 0.",
+   "means": "They counted the mark they started on. A drop of 12 is 12 jumps between marks, which ends 4 marks below 0.",
+   "say": "Count the jumps between marks, not the marks. Try it out loud.",
+   "dont": "Move their arrow to the right mark for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students sometimes count tick marks rather than counting the space between tick marks when working on a number line."
+  },
+  {
+   "id": "m3",
+   "activityId": "1.2",
+   "kind": "student-thinking",
+   "see": "For dawn, a student writes 12 − 8 = 4 and “4 degrees Celsius.” No number line is drawn.",
+   "means": "They found how far below zero the temperature went. They lost which side of zero it ended on: the gap negative numbers fill.",
+   "say": "Show me the drop on your line. Where does it stop?",
+   "dont": "Tell them it’s negative 4.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student to the number line, not the subtraction",
+    "Asked where the drop ends, compared with 0",
+    "Didn’t name the answer or the word for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "1.2",
+   "kind": "language",
+   "routine": "Think Pair Share",
+   "see": "A student points to the dawn mark: “It’s 4… but under. Minus 4?”",
+   "means": "The thinking is right: 4 degrees past zero, on the cold side. The words for it, below zero and negative, aren’t theirs yet.",
+   "byBand": {
+    "emerging": {
+     "say": "Point to zero. Is dawn above it or below it?",
+     "move": "They point to 0, then to the dawn mark, and say or write “below zero.” They can work it out first in any language they share with a partner.",
+     "nonverbal": "They put a finger on 0 and slide it down to the dawn mark, counting the jumps."
+    },
+    "developing": {
+     "say": "Where is it from zero? What does that tell you?",
+     "move": "With the supports for their level, they tell a partner how far below zero dawn is and what that means. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They draw the drop as an arrow and circle the part below 0."
+    },
+    "expanding": {
+     "say": "Say where it is from zero, and what that means today.",
+     "move": "They name the temperature with “below zero” and say it is colder than the freezing point of water. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point to the dawn mark, then to 0 on the thermometer, where water freezes."
+    }
+   },
+   "dont": "Say “negative 4 degrees” for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level where the temperature is from zero",
+    "Matched the way in to the student’s level",
+    "Didn’t say the name of the temperature for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "1.3",
+   "kind": "im-misconception",
+   "see": "For the Coachella question, a student checks -35 feet: “35 is more than 22, so it’s higher.”",
+   "means": "They compare the numbers they know, 35 and 22. Below sea level, the bigger number after the sign is deeper, so lower.",
+   "say": "Plot -22 and -35 on a vertical line. Which is higher?",
+   "dont": "Tell them negatives work backwards.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "they may think that -35 feet is a higher elevation than -22 feet because 35 > 22. Encourage students to create a vertical number line and plot elevations before comparing them.",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student to a vertical number line",
+    "Asked which point is higher, not which number is bigger",
+    "Didn’t give a rule about negatives"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "1.3",
+   "kind": "student-thinking",
+   "see": "On the last question, a student writes: “Everest is farther. 8,848 is bigger than -11,033.”",
+   "means": "They compared the numbers, not the distances from sea level. -11,033 is 11,033 meters below sea level, farther than 8,848 meters above.",
+   "say": "How many meters from sea level is each one?",
+   "dont": "Tell them to ignore the minus sign.",
+   "from": "premo",
+   "sayFrom": "premo"
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "1.1",
+   "type": "build",
+   "says": "“There is a minus sign on one of the temperatures.”",
+   "why": "They read every mark on the weather reports, not just the digits.",
+   "shows": "They notice the sign the whole lesson is about.",
+   "from": "im",
+   "evidence": "There is a minus sign on one of the temperatures."
+  },
+  {
+   "activityId": "1.1",
+   "type": "almost",
+   "says": "“Bangor is 17 degrees, so it’s warmer than Memphis.”",
+   "why": "They read the digits and skip the sign.",
+   "shows": "They compare temperatures. The sign is the next thing to read.",
+   "from": "premo"
+  },
+  {
+   "activityId": "1.2",
+   "type": "build",
+   "says": "11 degrees Celsius, with an arrow from 5 up 6 jumps.",
+   "why": "They count jumps on the line, as in IM’s 7-up-4 example.",
+   "shows": "They can show a change on a vertical number line.",
+   "from": "im",
+   "evidence": "11 degrees Celsius"
+  },
+  {
+   "activityId": "1.2",
+   "type": "error",
+   "says": "12 − 8 = 4, so “4 degrees” at dawn.",
+   "why": "They subtract the smaller number from the bigger one and lose the side of zero.",
+   "shows": "They found how far below zero it went: 4 degrees.",
+   "from": "premo"
+  },
+  {
+   "activityId": "1.2",
+   "type": "error",
+   "says": "Dawn stops 3 marks below 0: they counted the 8 mark as 1.",
+   "why": "They count tick marks, not the spaces between them.",
+   "shows": "They know to count down from 8 and past 0.",
+   "from": "im",
+   "evidence": "Students sometimes count tick marks rather than counting the space between tick marks when working on a number line."
+  },
+  {
+   "activityId": "1.2",
+   "type": "build",
+   "says": "“4 degrees below zero.”",
+   "why": "They name the side of zero in everyday words.",
+   "shows": "The idea of a negative number, ready for its name.",
+   "from": "im",
+   "evidence": "Some students will use the phrase “degrees below zero.”"
+  },
+  {
+   "activityId": "1.2",
+   "type": "language",
+   "says": "“It’s 4… but under. Minus 4?”",
+   "why": "The idea is ahead of the words.",
+   "shows": "They know dawn is 4 degrees past zero, on the cold side.",
+   "from": "premo"
+  },
+  {
+   "activityId": "1.2",
+   "type": "stretch",
+   "says": "“If ground level is 0, underground is below 0. You can’t have negative people.”",
+   "why": "They test where numbers below zero make sense, and where they don’t.",
+   "shows": "They see zero as a choice that depends on the context.",
+   "from": "im",
+   "evidence": "It’s possible to go underground, so if ground level is 0, underground would be below 0."
+  },
+  {
+   "activityId": "1.3",
+   "type": "build",
+   "says": "“Coachella is 22 feet below sea level.”",
+   "why": "They read the sign as a side of sea level.",
+   "shows": "They can say what a negative elevation means.",
+   "from": "im",
+   "evidence": "22 feet below sea level"
+  },
+  {
+   "activityId": "1.3",
+   "type": "error",
+   "says": "-35 feet is higher than -22 feet, “because 35 > 22.”",
+   "why": "They compare the numbers after the sign, as with positive numbers.",
+   "shows": "They can compare whole numbers. A vertical line shows which is higher.",
+   "from": "im",
+   "evidence": "they may think that -35 feet is a higher elevation than -22 feet because 35 > 22."
+  },
+  {
+   "activityId": "1.3",
+   "type": "almost",
+   "says": "“Everest is farther. 8,848 is bigger than -11,033.”",
+   "why": "They compare the numbers, not the distances from sea level.",
+   "shows": "They read both elevations. Distance from zero is the next step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "1.3",
+   "type": "stretch",
+   "says": "“Sea level is like the freezing point. Below it is negative.”",
+   "why": "They connect elevation with temperature through what zero stands for.",
+   "shows": "The lesson’s big idea: zero’s meaning sets what negative means.",
+   "from": "im",
+   "evidence": "any similarities they may have noticed between elevation and temperature."
+  }
+ ],
+ "predict": {
+  "context": "Students see IM’s example, 7 degrees up 4, on a number line. Then they show three temperature changes on vertical number lines where only 0 is labeled. The second: 8 degrees Celsius at midnight, dropping 12 by dawn.",
+  "question": "What will students write for the temperature at dawn?",
+  "countQuestion": "How many students will write a temperature below zero for dawn, in words or with a minus sign?",
+  "countUnit": "students will write a temperature below zero.",
+  "tell": "If few do, they found 12 − 8 = 4 and lost the side of zero. Send them to the number line first: the fourth moment you’ll rehearse.",
+  "activityIds": [
+   "1.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR6: Three Reads",
+  "phase": "launch",
+  "produceToday": [
+   "below zero",
+   "negative"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "On the second read, they point to 5 on a number line and show the rise of 6 with a finger. For dawn, they point to where the drop ends and say or write “below zero.” They can work it out first in any language they share with a partner.",
+    "frame": "It is ___ below zero. That means ___.",
+    "does": "They can count jumps on a number line and point above or below 0.",
+    "reaching": "Naming a temperature below zero in words: 4 degrees below zero.",
+    "stretch": "It is ___ below zero, so it is negative ___. Zero here means ___."
+   },
+   "developing": {
+    "entry": "On the third read, they suggest starting at 5 and counting up the line. For dawn, they tell a partner how far below zero it ends and what that means. They can work it out first in any language they share with a partner.",
+    "frame": "The ___ is ___ below zero, which means ___.",
+    "does": "They can say in short phrases which way the temperature moved.",
+    "reaching": "Saying where a temperature is from zero and what that tells about the weather.",
+    "stretch": "Negative ___ means ___ below zero, because zero here stands for ___."
+   },
+   "expanding": {
+    "entry": "On the third read, they name two ways to find the answer. For dawn, they say what below zero means for water and why dawn needs a new kind of number. They can work it out first in any language they share with a partner.",
+    "frame": "Since ___ is below zero, it is ___, which means ___ in this situation.",
+    "does": "They can explain how they moved on the number line in their own words.",
+    "reaching": "Saying what below zero means here, and naming it negative.",
+    "stretch": "Whereas a positive ___ means ___, a negative ___ means ___, because zero stands for ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "1.1",
+   "note": "Keep it to two or three notices and wonders. Make sure the minus sign comes up."
+  },
+  {
+   "activityId": "1.3",
+   "note": "If 1.2 runs long, do the city table and the last two ocean questions. Keep the Coachella question and “farther from sea level”: the cool-down tests both."
+  },
+  {
+   "activityId": "1.2",
+   "note": "IM gives 10 minutes. Keep Three Reads to the first situation. Never cut naming the dawn temperature or the synthesis."
+  }
+ ],
+ "neverCut": [
+  "Each pair naming the dawn temperature",
+  "The 1.2 synthesis, where “negative” is introduced",
+  "Plotting before comparing negative elevations",
+  "What zero means in each context"
+ ],
+ "inClass": {
+  "launch": "“The thermometer showed a temperature of 7 degrees Celsius one morning. Later, the temperature increased 4 degrees. We can represent this change in temperature using a number line, as shown in the picture.”",
+  "launchFrom": "im",
+  "momentIds": [
+   "m5",
+   "m3",
+   "m6"
+  ],
+  "sequence": [
+   "A pair who wrote “4 degrees below zero”",
+   "A pair who wrote “minus 4” or -4",
+   "A pair who wrote “4” and fixed it on the number line"
+  ]
+ },
+ "beforeClass": [
+  "For 1.1: display the Memphis and Bangor weather reports.",
+  "For 1.2: display IM’s thermometer and number line, and the first situation with its question covered.",
+  "Print the three blank number lines, 0 labeled, or have students draw them.",
+  "Rulers for number lines in 1.3 (IM).",
+  "For 1.3: display the table of city elevations. Have a vertical number line ready for students who compare negatives."
+ ]
+}

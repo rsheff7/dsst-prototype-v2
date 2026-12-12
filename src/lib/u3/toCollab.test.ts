@@ -65,3 +65,8 @@ test('superscripts: exponents as characters, a caret where none exists', () => {
   assert.equal(plainMath('\\(\\frac{3^5}{2}\\)'), '3⁵/2');
   assert.equal(superscripts('2^{p/q}'), '2^(p/q)');
 });
+
+test('superscripts: degrees', () => {
+  assert.equal(plainMath('\\(18^\\circ \\text{C}\\) and \\(\\text-2.5^{\\circ}\\)'), '18°C and -2.5°');
+  assert.equal(plainMath('\\(1^\\circC\\), \\(100^\\circ C\\), \\(5^\\circ\\) Celsius'), '1°C, 100°C, 5° Celsius');
+});

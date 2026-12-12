@@ -1,0 +1,434 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 6.3.7 and 6.5.12.",
+  "Crux is 3.3, not 3.2. IM’s key takeaway for 3.3 is that “distance from 0 isn’t enough to compare two numbers,” the idea the lesson narrative singles out. 3.3 is the longest activity (15 minutes), and the cool-down’s part b tests it. 3.2 sets it up in the temperature context. IM’s one English-learner support for 3.3 is Collect and Display (MLR 2) in the synthesis.",
+  "IM gives three learning goals. The cool-down tests goal 1 (part a, the elevations with < and >) and goal 3 (part b, claims about position and distance from 0). The crux and the CLO rest on goal 3, which the crux teaches. Goal 1 is carried by 3.2’s moments, patterns and stamp. Goal 2 (the word “sign”) is only in IM’s lesson synthesis.",
+  "Testable object: the plotted number line, each student’s own number line in 3.3 with -7, -2, 4 and 10. The true-or-false statements and Andre’s claim test it: each is settled by which number is to the right.",
+  "IM’s own moments used: Jada’s claim and the negative-side misconception in 3.2 (m1), the three sentences in 3.2’s Compare and Connect support (m2), the key takeaway about distance from 0 (m3), the Collect and Display support (m4, m5), the size explanation IM accepts in the warm-up (m8), both 3.3 misconceptions (m10, m11). Premo’s: the language moment (m6), plotting -5.5 (m9), the nod (m12).",
+  "Math checked by hand: lowest of 5, -1, -5.5, -2, 3, 4, 0 is -5.5 (Wednesday); -55 > -62; -14 > -21; -2 < 4 true, -2 < -7 false, 4 > -7 true, -7 > 10 false; 1/4 > -3/4; 5/4 > 1/4 and farther from 0; 5/8 > -3/4, and 3/4 = 6/8 is farther from 0 than 5/8; 5/4 > -3/2 but 3/2 = 1.5 is farther from 0 than 5/4 = 1.25; -3/2 < -3/4; cool-down -282 < 203, -157 > -282.",
+  "IM’s warm-up launch and synthesis call the four inequalities “question” and “image” (“one question that does not belong,” “why a particular image does not belong”). They are inequalities; the Premo text says so.",
+  "IM’s 3.2 synthesis refers to “problem 2”; the Teacher Guide letters the questions a to c, so problem 2 is b, the Mars question.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "3.3",
+ "cruxWhy": "3.3 is where the lesson’s new idea arrives: with numbers on both sides of 0, the one farther from 0 is not always greater. IM calls this the key takeaway. The cool-down’s part b tests it. IM’s language support, Collect and Display (MLR 2), sits in 3.3’s closing discussion.",
+ "object": {
+  "name": "the plotted number line",
+  "what": "Each student’s number line in 3.3, with -7, -2, 4 and 10 plotted and labeled. The true-or-false statements and Andre’s claim test it: which number is to the right?"
+ },
+ "goal": "Students compare positive and negative numbers by where they sit on the number line, and write the comparison with > or <. They critique claims that the number farther from 0 is greater.",
+ "rigorCheck": "Does every student still plot the numbers on their own number line, and decide Andre’s claim by position before the class discussion?",
+ "watchFor": {
+  "3.1": "A group finds the false one and calls it the answer.",
+  "3.2": "Agreeing with Jada: “-14 is less than -21, so Minneapolis was colder.”",
+  "3.3": "Agreeing with Andre: \\(\\frac14\\) is less because it is closer to 0."
+ },
+ "moments": [
+  {
+   "id": "m7",
+   "activityId": "3.1",
+   "kind": "routine-breakdown",
+   "routine": "Which One Doesn’t Belong?",
+   "see": "A group sees that 8.5 < 7 is false and stops: “That’s the one.”",
+   "means": "Each inequality doesn’t belong for a different reason. Being false is only one of them.",
+   "say": "Good. Now find a reason for each of the others.",
+   "dont": "Name the one you had in mind.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "together find at least one reason each question doesn’t belong."
+  },
+  {
+   "id": "m8",
+   "activityId": "3.1",
+   "kind": "student-thinking",
+   "see": "A student explains: “The open side of the sign faces the bigger number.”",
+   "means": "That works for these four. IM accepts it today; the next activity replaces “bigger” with “to the right” once negatives arrive.",
+   "say": "Hold on to that. We’ll test it with negatives next.",
+   "dont": "Correct it now with a negative example.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "This explanation is acceptable for students to give during this warm-up, but the next activity introduces a more correct concept of ordering that includes negative numbers.",
+   "notAnError": true
+  },
+  {
+   "id": "m9",
+   "activityId": "3.2",
+   "kind": "student-thinking",
+   "see": "A student plots Wednesday’s -5.5 between -5 and -4.",
+   "means": "They counted half a unit from -5 toward 0. -5.5 is half a unit past -5, away from 0, so it sits between -6 and -5.",
+   "say": "Is -5.5 colder or warmer than -5?",
+   "dont": "Move the dot for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m1",
+   "activityId": "3.2",
+   "kind": "im-misconception",
+   "see": "A student agrees with Jada: “-14 is less than -21, so Minneapolis was colder.”",
+   "means": "They compared 14 and 21 as whole numbers. On the negative side, the number that looks bigger is farther left, so it is colder.",
+   "say": "Plot -14 and -21. Which one is warmer?",
+   "dont": "Tell them negatives work backwards.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may have difficulty comparing numbers on the negative side of the number line. Have students plot the numbers on a number line in order to sequence them from least to greatest.",
+   "rehearse": true,
+   "criteria": [
+    "Sent them to plot both temperatures",
+    "Asked which is warmer before which is less",
+    "Didn’t give them a rule about negatives"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "3.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "The three sentences are up: warmer, greater, and \\(6 > \\text-50\\). A student says: “They all say the same thing.”",
+   "means": "They are right that all three compare 6 and -50. The difference matters: only the first is about temperature, and 3.3 has no temperatures.",
+   "say": "What’s different? Which one only works for temperatures?",
+   "dont": "Say the difference yourself and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask students to consider what is the same and what is different between the following sentences",
+   "rehearse": true,
+   "criteria": [
+    "Asked what is different, not only what is the same",
+    "Pointed them to the word that only fits temperatures",
+    "Didn’t name the difference for them"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "3.3",
+   "kind": "im-misconception",
+   "see": "A student marks \\(\\text-2 < \\text-7\\) true: “2 is less than 7.”",
+   "means": "They compared the numbers without their signs, as with whole numbers. On their number line, -7 is to the left of -2.",
+   "say": "Find -2 and -7 on your number line. Which is to the left?",
+   "dont": "Tell them it’s backwards for negatives.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may have difficulty comparing numbers on the negative side of the number line. Have students plot the numbers on a number line from least to greatest."
+  },
+  {
+   "id": "m12",
+   "activityId": "3.3",
+   "kind": "teacher-move",
+   "see": "A student asks, “\\(\\text-2 < \\text-7\\) is false, right?” and you are about to nod.",
+   "means": "Their number line settles it. A nod takes away the check they need for Andre’s claim next.",
+   "say": "What does your number line say?",
+   "dont": "Say yes.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m3",
+   "activityId": "3.3",
+   "kind": "student-thinking",
+   "see": "A student agrees with Andre: “\\(\\frac14\\) is less than \\(\\text{-}\\frac34\\). It’s closer to 0.”",
+   "means": "Before negatives, the number farther from 0 was always greater. Now there are numbers on both sides of 0, so distance alone can’t decide.",
+   "say": "Put both on your number line. Which one is to the right?",
+   "dont": "Tell them Andre is wrong.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The key takeaway from the discussion is that now that we have numbers on both sides of 0, distance from 0 isn’t enough to compare two numbers.",
+   "rehearse": true,
+   "criteria": [
+    "Sent them back to the number line",
+    "Asked about position, not distance from 0",
+    "Let them decide about Andre themselves"
+   ]
+  },
+  {
+   "id": "m11",
+   "activityId": "3.3",
+   "kind": "im-misconception",
+   "see": "For which is farther from 0, \\(\\text{-}\\frac34\\) or \\(\\frac58\\), a student says \\(\\frac58\\): “5 is more than 3.”",
+   "means": "They compared numerators with different denominators. In eighths, \\(\\frac34\\) is \\(\\frac68\\), so \\(\\text{-}\\frac34\\) is 6 eighths from 0.",
+   "say": "Split 0 to 1 into eighths. How many eighths is \\(\\frac34\\)?",
+   "dont": "Change the fractions to eighths for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Remind them that comparing fractions is easier using a common denominator. Suggest that they subdivide the interval from 0 to 1 into fourths or eighths."
+  },
+  {
+   "id": "m4",
+   "activityId": "3.3",
+   "kind": "run-routine",
+   "routine": "MLR2: Collect and Display",
+   "see": "Quiet work is over. IM’s number line is up: \\(\\text{-}\\frac32\\), \\(\\text{-}\\frac34\\), \\(\\frac14\\), \\(\\frac58\\) and \\(\\frac54\\).",
+   "means": "Collect and Display writes students’ own reasons where everyone can see them. IM says to highlight “to the right of,” “to the left of,” and distance from zero.",
+   "say": "True or false? Signal first, then tell us how you know.",
+   "runSheet": [
+    {
+     "step": "Show one statement at a time, starting with \\(\\frac54 > \\text{-}\\frac32\\). Students signal true or false."
+    },
+    {
+     "step": "Ask a student or two how they know. Partners talk first if few hands go up."
+    },
+    {
+     "step": "Write their words and phrases on the chart as they say them."
+    },
+    {
+     "step": "Highlight “to the right of,” “to the left of” and distance from zero. Put words to any pointing."
+    },
+    {
+     "step": "Leave the chart up for the lesson synthesis and the cool-down."
+    }
+   ],
+   "dont": "Write a tidy rule of your own instead of their words.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "During the class discussion, record and display words and phrases that students use to explain why they decided certain inequality statements are true or false.",
+   "rehearse": true,
+   "criteria": [
+    "Took one statement at a time, with a signal first",
+    "Wrote students’ own words on the chart",
+    "Highlighted the position and distance phrases"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "3.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "A student says “\\(\\frac54\\) is more to the right, so it’s bigger,” and the chart stays blank.",
+   "means": "Unwritten, the class’s words for position are gone before the cool-down. Collect and Display keeps them up to reuse.",
+   "say": "Say that again. I’m writing your words down.",
+   "dont": "Sum it up yourself in the precise words.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The teacher listens for, and scribes, the student output",
+   "rehearse": true,
+   "criteria": [
+    "Wrote the student’s words as they said them",
+    "Added the precise phrase beside their words",
+    "Didn’t replace their words with a summary"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "3.3",
+   "kind": "language",
+   "routine": "MLR2: Collect and Display",
+   "see": "A student points along the number line: “\\(\\frac14\\) is more that way.”",
+   "means": "The idea is there: position decides. The words “to the right of” and “greater than” aren’t there yet.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me which is greater. Which way is it?",
+     "move": "They point to the number that is to the right, then say or write it with the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "Draw an arrow pointing right under the number line, labeled “greater,” and have them tap the number it points toward."
+    },
+    "developing": {
+     "say": "Which is greater? To the right of what? Finish the frame.",
+     "move": "With “___ is greater than ___ because it is to the right of ___ on the number line,” they tell a partner, then write it. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "Is Andre right? Use position and distance from 0.",
+     "move": "They critique Andre’s claim in their own words, using position and distance from zero, hear a partner’s version, and make theirs clearer once. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: which is greater, and why",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "3.1",
+   "type": "build",
+   "says": "“8.5 < 7 doesn’t belong: it’s the only one that’s false.”",
+   "why": "They checked each inequality, not only how it looks.",
+   "shows": "They read the symbols as claims that can be true or false.",
+   "from": "im",
+   "evidence": "\\(8.5 < 7\\) doesn’t belong because it is the only one that is false."
+  },
+  {
+   "activityId": "3.1",
+   "type": "almost",
+   "says": "“The open side faces the bigger number.”",
+   "why": "With positive numbers, bigger and farther right are the same.",
+   "shows": "They read < and > correctly. “To the right” replaces “bigger” in 3.2.",
+   "from": "im",
+   "evidence": "At this time, students might explain the direction of the inequality symbol in terms of the size of the numbers."
+  },
+  {
+   "activityId": "3.2",
+   "type": "error",
+   "says": "Agrees with Jada: “-14 is less than -21.”",
+   "why": "They compared 14 and 21 and kept the order for the negatives.",
+   "shows": "They compare whole numbers well. The negative side is the new step.",
+   "from": "im",
+   "evidence": "Some students may have difficulty comparing numbers on the negative side of the number line."
+  },
+  {
+   "activityId": "3.2",
+   "type": "almost",
+   "says": "-5.5 plotted between -5 and -4.",
+   "why": "They counted the half from -5 toward 0.",
+   "shows": "They know -5.5 is between whole numbers. Which side of -5 is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.2",
+   "type": "build",
+   "says": "“-55 is to the right of -62, so Mars is warmer: \\(\\text-55 > \\text-62\\).”",
+   "why": "They read warmer as farther right, then wrote the inequality.",
+   "shows": "The step from warmer to greater that 3.3 builds on.",
+   "from": "im",
+   "evidence": "On the number line, -55 is farther to the right and closer to positive numbers than -62."
+  },
+  {
+   "activityId": "3.2",
+   "type": "language",
+   "says": "“-55 is bigger than -62.”",
+   "why": "They mean warmer and greater, with a whole-number word.",
+   "shows": "The comparison is right. “Greater than” is the word to add.",
+   "from": "premo"
+  },
+  {
+   "activityId": "3.3",
+   "type": "error",
+   "says": "“\\(\\text-2 < \\text-7\\) is true. 2 is less than 7.”",
+   "why": "They compared the numbers without their signs.",
+   "shows": "They know 2 < 7. Using the number line for negatives is the step.",
+   "from": "im",
+   "evidence": "Some students may have difficulty comparing numbers on the negative side of the number line. Have students plot the numbers on a number line from least to greatest."
+  },
+  {
+   "activityId": "3.3",
+   "type": "error",
+   "says": "Agrees with Andre: “\\(\\frac14\\) is less. It’s closer to 0.”",
+   "why": "Before negatives, the number farther from 0 was always greater.",
+   "shows": "They know distance from 0. Position on both sides of 0 is new.",
+   "from": "im",
+   "evidence": "Andre says that \\(\\frac14\\) is less than \\(\\text{-}\\frac {3}{4}\\) because, of the two numbers, \\(\\frac14\\) is closer to 0."
+  },
+  {
+   "activityId": "3.3",
+   "type": "almost",
+   "says": "“\\(\\frac58\\) is farther from 0 than \\(\\text{-}\\frac34\\).”",
+   "why": "They compared numerators with different denominators.",
+   "shows": "They asked the right question, distance from 0. Eighths will settle it.",
+   "from": "im",
+   "evidence": "Some students may have difficulty comparing fractions in question 4."
+  },
+  {
+   "activityId": "3.3",
+   "type": "build",
+   "says": "“\\(\\frac14\\) is to the right of \\(\\text{-}\\frac34\\), so it is greater.”",
+   "why": "They decided by position on the number line.",
+   "shows": "The lesson’s idea, in their words.",
+   "from": "im",
+   "evidence": "is to the right of \\(\\text{-}\\frac {3}{4}\\) so it is greater."
+  },
+  {
+   "activityId": "3.3",
+   "type": "stretch",
+   "says": "“Any positive number is greater than any negative number.”",
+   "why": "They generalized from the statements with one of each sign.",
+   "shows": "The rule in IM’s lesson summary, and a quick check for mixed signs.",
+   "from": "im",
+   "evidence": "In general, any positive number is greater than any negative number."
+  },
+  {
+   "activityId": "3.3",
+   "type": "language",
+   "says": "“\\(\\frac14\\) is more that way,” pointing right.",
+   "why": "The idea is ahead of the words.",
+   "shows": "They use position to compare. “To the right of” is the phrase to add.",
+   "from": "im",
+   "evidence": "If students use gestures to support their reasoning, do your best to connect words to the gestures."
+  }
+ ],
+ "predict": {
+  "context": "Students plot -2, 4, -7 and 10 on a number line and mark four inequalities true or false. Then they meet Andre’s claim about \\(\\frac14\\) and \\(\\text{-}\\frac34\\), and questions on which number is greater and which is farther from 0.",
+  "question": "What will most students decide about Andre’s claim, and why?",
+  "countQuestion": "How many students will agree with Andre?",
+  "countUnit": "students will agree with Andre.",
+  "tell": "If many do, they are still using the old rule: farther from 0 means greater. That is why the number line comes first: the third moment you’ll rehearse.",
+  "activityIds": [
+   "3.2",
+   "3.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR2: Collect and Display",
+  "phase": "synthesis",
+  "produceToday": [
+   "greater than",
+   "less than",
+   "to the right of",
+   "to the left of",
+   "farther from zero"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "When the class decides each statement on IM’s number line, they point to the number to the right. They say or write it for the chart. They can work it out first in any language they share with a partner.",
+    "frame": "___ is greater than ___ because it is to the right of ___.",
+    "does": "They can point to two numbers on the number line and say which is to the right.",
+    "reaching": "Saying which number is greater and naming its position: to the right of the other.",
+    "stretch": "___ is farther from zero than ___, but it is less than ___."
+   },
+   "developing": {
+    "entry": "They tell a partner whether a statement is true and why, using position, then add their reason to the chart. They can work it out first in any language they share with a partner.",
+    "frame": "___ is greater than ___ because it is to the right of ___ on the number line.",
+    "does": "They can tell a partner, in short phrases, which number is greater.",
+    "reaching": "Giving the reason from position with the frame, and keeping distance from zero separate.",
+    "stretch": "Any number to the right of ___ is greater than it, even when ___ is farther from zero."
+   },
+   "expanding": {
+    "entry": "They critique a claim aloud: is it true, and does it rest on position or on distance from zero? They can work it out first in any language they share with a partner.",
+    "frame": "The claim is (is not) true because ___ is to the right of ___, even though ___ is farther from zero.",
+    "does": "They can explain in their own words why one number is greater.",
+    "reaching": "Separating position from distance from zero when they critique a claim like Andre’s.",
+    "stretch": "In general, the number farther from zero is not always greater, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "3.1",
+   "note": "Keep it short: one reason for each inequality, then move on."
+  },
+  {
+   "activityId": "3.2",
+   "note": "If time is short, skip students making up their own lists of negative numbers; IM says “as time allows.” Keep Jada’s claim and the three sentences."
+  },
+  {
+   "activityId": "3.3",
+   "note": "If time is short, mark the four true-or-false statements together. Never cut Andre’s claim, the last question, or the chart."
+  }
+ ],
+ "neverCut": [
+  "Plotting before deciding true or false",
+  "Andre’s claim, decided by position",
+  "The last question: is farther from 0 always greater?",
+  "The Collect and Display chart, up for the cool-down"
+ ],
+ "inClass": {
+  "launch": "“Plot first. Then use your number line to decide.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m3",
+   "m4",
+   "m5"
+  ],
+  "sequence": [
+   "A student who agreed with Andre at first, then plotted and changed their mind",
+   "A student who answered the last question with \\(\\text{-}\\frac34\\) and \\(\\frac58\\)"
+  ]
+ },
+ "beforeClass": [
+  "Have blank number lines with just the tick marks for students who need them (IM).",
+  "For Collect and Display: board space for a chart, and IM’s number line with \\(\\text{-}\\frac32\\), \\(\\text{-}\\frac34\\), \\(\\frac14\\), \\(\\frac58\\) and \\(\\frac54\\).",
+  "Know the answers. In 3.2: Wednesday; Mars, \\(\\text-55 > \\text-62\\); disagree with Jada. In 3.3: true, false, true, false; Andre is incorrect; \\(\\frac54\\), \\(\\frac54\\), \\(\\frac58\\), \\(\\text{-}\\frac34\\); no."
+ ]
+}

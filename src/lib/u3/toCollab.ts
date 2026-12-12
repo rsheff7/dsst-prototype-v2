@@ -29,10 +29,11 @@ const SUP: Record<string, string> = {
   '0': '⁰', '1': '¹', '2': '²', '3': '³', '4': '⁴', '5': '⁵', '6': '⁶', '7': '⁷', '8': '⁸', '9': '⁹',
   '+': '⁺', '-': '⁻', '=': '⁼', '(': '⁽', ')': '⁾', n: 'ⁿ', x: 'ˣ', a: 'ᵃ', b: 'ᵇ', d: 'ᵈ', m: 'ᵐ', i: 'ⁱ', k: 'ᵏ', t: 'ᵗ', y: 'ʸ',
 };
-/** Exponents in TeX as superscript characters: 3^2 → 3², 2^{20} → 2²⁰, 3^x → 3ˣ. An exponent
+/** Exponents in TeX as superscript characters: 3^2 → 3², 2^{20} → 2²⁰, 3^x → 3ˣ, 18^\circ → 18°. An exponent
  * with a symbol that has no superscript character keeps the caret: 2^{p/q} → 2^(p/q). */
 export function superscripts(tex: string): string {
-  return tex.replace(/\^\s*(?:\{([^{}]*)\}|([0-9a-zA-Z]))/g, (_m, braced: string | undefined, one: string | undefined) => {
+  // Degrees (Unit 7's temperatures): 18^\circ → 18°.
+  return tex.replace(/\^\s*(?:\{\s*\\circ\s*\}|\\circ)(\s*(?:\\text\s*\{?\s*)?[CF](?![a-z])\}?)?/g, (_m, unit?: string) => `°${unit ? unit.replace(/[^CF]/g, '') : ''}`).replace(/\^\s*(?:\{([^{}]*)\}|([0-9a-zA-Z]))/g, (_m, braced: string | undefined, one: string | undefined) => {
     const e = (braced ?? one ?? '').replace(/\s+/g, '');
     const chars = [...e];
     if (chars.length && chars.every((c) => SUP[c])) return chars.map((c) => SUP[c]).join('');
