@@ -1,0 +1,245 @@
+{
+  "code": "6.8.9",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Comprehend the words “mean” and “average” as a measure of center that summarizes the data using a single number.",
+    "Explain (using words and other representations) how to calculate the mean for a numerical data set.",
+    "Interpret diagrams that represent finding the mean as a process of leveling out the data to find a “fair share.”"
+  ],
+  "clo": {
+    "content": "Students will share kittens and work hours equally, and find and interpret the mean of a data set.",
+    "language": "Students will explain, out loud and in writing, how to find the mean as a fair share: the total, shared equally."
+  },
+  "frames": [
+    "The total is ___. Shared equally among ___, each gets ___, so the mean is ___.",
+    "The mean is the fair share: each ___ gets ___ when the ___ is shared equally."
+  ],
+  "lessonSynthesis": [
+    "In this lesson, we look at finding the mean or the average of a numerical data set.",
+    "“Suppose that a data set contains the amounts of money in five piggy banks. What would the mean of this data set tell us?”",
+    "“Why might it make sense to think of the mean as a ‘fair share?’”",
+    "“How do we find the mean of a data set?”",
+    "“How can we interpret the mean of the heights of students in a class?”"
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "1. The mean low temperature was 6 degrees Celsius. The sum of the temperatures divided by the total number of recorded temperatures is \\((5 + 8 + 6 + 5 + 10 + 7 + 1) \\div 7 = 6\\).",
+        "2. The fourth number is 9. The 4 numbers must be distributed evenly around 7. Since 2 of the numbers are 7, and the third number is two less than 7, the fourth number must be 2 more than 7."
+      ],
+      "strongSentence": "1. The total is 42 degrees. Shared equally among 7 days, each gets 6 degrees, so the mean is 6 degrees Celsius. 2. Four numbers with a mean of 7 total 28. The three known numbers total 19, so the fourth number is 9.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 44,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "9.1": {
+      "stamp": "Dividing a sum by 4 shares it into 4 equal parts. To get 4, the four numbers must add to 16.",
+      "exemplar": {
+        "imResponse": [
+          "Answers vary. Sample response: \\((2 + 8 + 5 + 1) \\div 4\\). Since the expression should be close to 4, the numerator of the fraction should be close to 16."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "The total is ___. Shared equally among ___, each gets ___, so the mean is ___.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Aim for a sum of 16, since dividing by 4 must give 4 (IM).",
+        "Guess four digits, find the value, and adjust up or down.",
+        "Divide each number by 4 and add: the same value as dividing the sum by 4 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Thinking all ten digits must be used (IM).",
+          "bpq": "How many boxes are there to fill?"
+        },
+        {
+          "error": "Guessing digits with no target for the sum.",
+          "bpq": "What would the four numbers need to add up to?"
+        }
+      ],
+      "reads": {
+        "r1": "Four boxes added, then divided by 4. We choose digits to get as close to 4 as we can.",
+        "r2": "Digits 0 to 9, each used only once. Only four boxes to fill.",
+        "r3": "Work out what the four digits should add up to, then pick them."
+      },
+      "monitor": {
+        "directionsCfs": "Fill the four boxes so the value is as close to 4 as you can. Be ready to say how you chose (IM).",
+        "grouping": "Pairs: 1 minute of quiet work time, 2 minutes to share with a partner, then a whole-class discussion (IM).",
+        "strategies": "Who aims for a sum of 16. Who guesses and adjusts. Who divides each number by 4 and adds (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Is your expression exactly 4, or close to 4?",
+          "How did you decide on the value of the numerator?",
+          "How did the denominator affect your strategy?",
+          "How might your strategy change if the denominator was 6 or 10?"
+        ],
+        "stamps": [
+          "Four numbers divided by 4 give 4 when the numbers add to 16.",
+          "Dividing the sum by 4 gives the same as dividing each number by 4 and adding (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “How many boxes are there to fill?” Then: “So how many digits do you need?” Let the student choose four digits.",
+        "Ask: “What would the four numbers need to add up to?” If they stall: “What number divided by 4 gives 4?” Let the student find digits that add to 16."
+      ]
+    },
+    "9.2": {
+      "stamp": "The mean, or average, is what each would get if the total were shared equally: a fair share. Add the values, then divide by how many there are.",
+      "exemplar": {
+        "imResponse": [
+          "1. a. Answers vary. Sample response: Add up the numbers of kittens (a total of 10) and divide that number by 5, which results in 2 kittens per crate.",
+          "b. The expression is the total number of kittens divided by the number of crates, which is the number of kittens in each crate after they are evenly distributed.",
+          "c. Answers vary. Sample response: The kittens could be distributed among the 6 crates in the following order: 2, 5, 1, 3, 0, 7, and 6, 2, 4, 5, 0, 1. Since there are 6 crates and an average of 3 kittens in each crates, there are a total of 18 kittens. Any distribution that has a total of 18 kittens will have an average of 3 kittens in each crate.",
+          "2. a.",
+          "[diagram: a bar graph titled “hours of work before sharing,” vertical axis 0 to 12 by 2. Bars for Server A, Server B, Server C, Server D and Server E reach 3, 6, 11, 7 and 4.]",
+          "[diagram: a bar graph titled “hours of work after sharing,” same axis. All five bars reach the same height, a little above 6. Green is added on top of the bars for Server A, Server B and Server E; the bars for Server C and Server D are cut down, with dotted outlines up to 11 and 7.]",
+          "b. The mean number of hours is 6.2 hours.",
+          "c. The expression shows all the hours being added and divided by 5, which gives us the fair share for each server. \\(\\frac{(3+6+11+7+4)}{5} = 6.2\\)",
+          "d. Server C will see the biggest change; their work hours will drop by close to 5 hours. Server B will barely see a difference; their work hours will increase only by \\(\\frac{1}{5}\\) of an hour or 12 minutes."
+        ],
+        "strongSentence": "The total is 31 hours. Shared equally among 5 servers, each gets 6.2 hours, so the mean is 6.2 hours. The total is 10 kittens. Shared equally among 5 crates, each gets 2, so the mean is 2 kittens per crate.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": true,
+          "words": 41,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Move kittens or hours one at a time, from the most to the fewest, until all are level (IM).",
+        "Add all the values and divide by how many crates or servers (IM).",
+        "For six crates with a mean of 3, start from 18 kittens and split them with no two crates the same (IM).",
+        "Split the leftover hour into parts, so every server gets the same (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Adding new kittens so every crate matches, instead of moving the ones there (IM).",
+          "bpq": "Where did the extra kittens come from?"
+        },
+        {
+          "error": "Giving four servers 6 hours and one 7, keeping whole hours (IM).",
+          "bpq": "Is that fair to the server with 7 hours?"
+        },
+        {
+          "error": "Sharing both ways but not seeing where the total and the 5 are in the level bars.",
+          "bpq": "Where is the 31 in the new graph? Where is the 5?"
+        },
+        {
+          "error": "Saying “we made them flat” without the total or what each gets.",
+          "bpq": "What is the total? How many does each server get?"
+        }
+      ],
+      "reads": {
+        "r1": "Kittens at an animal shelter are in crates. The manager wants them shared out equally.",
+        "r2": "Five crates. The kittens in each crate: 2, 1, 4, 3 and 0.",
+        "r3": "Move kittens from full crates to empty ones until all match. Or count all the kittens and share them by 5."
+      },
+      "monitor": {
+        "directionsCfs": "Keep the same total. Say the total, and what each gets: “The total is ___. Shared equally among ___, each gets ___, so the mean is ___.”",
+        "grouping": "Pairs: Three Reads on the kittens, 3–4 minutes of quiet work, 1–2 minutes to share, then 4–5 minutes together on the servers (IM).",
+        "strategies": "Who moves kittens or hours bit by bit, and who adds and divides by 5 (IM). Who adds kittens instead of moving them. Who keeps whole hours. Note pairs to share in that order."
+      },
+      "synthesis": {
+        "prompts": [
+          "How do you know your six-crate arrangement has a mean of 3?",
+          "What is the same and what is different about the two ways?",
+          "How is “divide the sum of work hours by 5” shown in the new bar graph?",
+          "Which server changes most? Which changes least?"
+        ],
+        "stamps": [
+          "The mean is what each member of the group would get if everything is distributed equally, without changing the sum (IM).",
+          "To find the mean, add all the values and divide the sum by how many values there are."
+        ]
+      },
+      "responses": [
+        "Ask: “Where did the extra kittens come from?” If they stall: “How many kittens are in the room right now?” Let the student move kittens until the crates match.",
+        "Ask: “Is that fair to the server with 7 hours?” Then: “Could the last hour be split?” Let the student share the hour among all five.",
+        "Ask: “Where is the 31 in the new graph? Where is the 5?” Scribe what students say. Let them find the total and the servers in the level bars.",
+        "Ask: “What is the total? How many does each server get?” If they stall: “How many hours did the five servers work in all?” Let the student say the mean."
+      ]
+    },
+    "9.3": {
+      "stamp": "To find the mean, add the values and divide by how many. When times can’t really be shared, the mean is the time each would take if all were the same.",
+      "exemplar": {
+        "imResponse": [
+          "1. The mean of the data is 8.5 minutes. The mean is found by summing the minutes of travel and dividing by the number of rides: \\((9 + 8 + 6 + 9 + 10 + 7 + 6 + 12 + 9 + 8 + 10 + 8) \\div 12 = 8.5\\)",
+          "2. Answers vary. Sample response: The mean tells us that if the minutes of travel were all leveled out across the 12 days, Mai’s trip to school would take 8.5 minutes each day.",
+          "3. Answers vary. Sample response: Data set A and data set D could not be Tyler’s data, since all of the numbers in each set are either at or below 11. Data set B and data set C could be Tyler’s data, since the numbers in each set are distributed around 11.",
+          "4. Data set B is Tyler’s, since the mean of the numbers is \\((11 + 20 + 6 + 9 + 10) \\div 5 = 55 \\div 5 = 11\\)."
+        ],
+        "strongSentence": "The total is 102 minutes. Shared equally among 12 rides, each gets 8.5 minutes, so the mean is 8.5 minutes. Data set B is Tyler’s: its total is 55 minutes, and 55 ÷ 5 = 11.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 36,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Add Mai’s 12 times and divide the total by 12 (IM).",
+        "Say the mean as the time each ride would take if all rides were the same (IM).",
+        "Rule out a data set whose values are all at or below 11 (IM).",
+        "Add each set that is left and divide by 5 to see which mean is 11 (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Giving the total, 102 minutes, as the mean.",
+          "bpq": "Is 102 minutes one ride, or all of them?"
+        },
+        {
+          "error": "Choosing a data set because it has an 11 in it.",
+          "bpq": "Is any walk in data set A longer than 11 minutes?"
+        }
+      ],
+      "reads": {
+        "r1": "Mai’s bus rides and Tyler’s walks to school. We find and use the mean of travel times.",
+        "r2": "Mai has 12 times in minutes. Tyler’s mean is 11 minutes, and there are four data sets of 5 times.",
+        "r3": "Add and divide for Mai. For Tyler, predict first without calculating, then check."
+      },
+      "monitor": {
+        "directionsCfs": "Find Mai’s mean and say what it tells us: “The total is ___. Shared equally among ___, each gets ___, so the mean is ___.”",
+        "grouping": "Pairs: 6–7 minutes of quiet work time, then time to discuss with a partner (IM).",
+        "strategies": "Who adds the 12 times and divides by 12. Who rules out a data set because all its values are at or below 11 (IM). Who checks the sets that are left."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you find the mean of Mai’s travel times?",
+          "What does the mean tell us about Mai’s trip to school?",
+          "How did you rule out or keep a data set for Tyler?",
+          "Which data set is Tyler’s? Data set ___ is Tyler’s because…"
+        ],
+        "stamps": [
+          "The mean of a data set is a value in the middle of the range of numbers, as a fair share should be (IM).",
+          "The mean is the travel time each day if all the travel times were the same, with the same total (IM)."
+        ]
+      },
+      "responses": [
+        "Ask: “Is 102 minutes one ride, or all of them?” Then: “What is one ride’s fair share?” Let the student divide by the number of rides.",
+        "Ask: “Is any walk in data set A longer than 11 minutes?” If they stall: “If you leveled out set A, could every walk reach 11?” Let the student rule the set out."
+      ]
+    }
+  }
+}

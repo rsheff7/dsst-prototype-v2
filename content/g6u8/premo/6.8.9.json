@@ -1,0 +1,415 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 9.2 (Spread Out and Share), not 9.3. 9.2 is where the mean is born: kittens and work hours are shared out until every crate or server has the same, and IM names that amount the mean or average. 9.3 practises finding and reading the mean with a dozen values, so its purpose reads as mastery; 9.2 reads as new-concept.",
+  "IM’s English-learner support for 9.2 is MLR7 Compare and Connect, in the synthesis, and IM lists MLR7 among 9.2’s routines. The run-routine (m6) and breakdown (m7) follow it. 9.3’s support is MLR8, which the planning view’s release uses.",
+  "Testable object: the level bar graph, each pair’s second drawing of the five servers’ hours after sharing. IM’s synthesis asks how “divide the sum of work hours by 5” is shown in that new bar graph.",
+  "Goal: IM gives three learning goals. The cool-down (Finding Means) asks students to find an average and to find a missing value from a mean: goal 2, how to calculate the mean. The plan’s CLO is built on goal 2; goal 3 (leveling out to a fair share) is the crux’s way in.",
+  "IM’s own moments: using all ten digits (m1), adding kittens (m3), whole hours only (m4). The Compare and Connect moments (m6, m7) rest on IM’s support text. Premo’s: the warm-up sum of 16 (m2), the language moment (m5), the total given as the mean (m8) and the set chosen for its 11 (m9).",
+  "Math checked: warm-up 2 + 8 + 5 + 1 = 16, 16 ÷ 4 = 4. Kittens 2 + 1 + 4 + 3 + 0 = 10, 10 ÷ 5 = 2. Six crates at a mean of 3 hold 18 kittens; IM’s 2, 5, 1, 3, 0, 7 and 6, 2, 4, 5, 0, 1 each add to 18 with no repeats. Servers 3 + 6 + 11 + 7 + 4 = 31, 31 ÷ 5 = 6.2; Server C drops 4.8 hours, Server B gains 0.2 hours (12 minutes). Server F: 38 ÷ 6 is about 6.33, so the mean goes up. Mai: 102 ÷ 12 = 8.5. Tyler: A 43 (8.6), B 55 (11), C 56 (11.2), D 49 (9.8). Cool-down: 42 ÷ 7 = 6; 4 × 7 = 28, 28 − 19 = 9.",
+  "IM’s 9.3 response 4 says data set B is Tyler’s, but its expression adds data set C’s values (11, 20, 6, 9, 10), which total 56, not 55. B’s values, 12, 7, 13, 9, 14, total 55. IM’s text is unchanged; Premo’s cards use B’s values.",
+  "IM’s 9.2 narrative says to look for different ways of arranging cats “to obtain a mean of 6 cats”; the task asks for a mean of 3 kittens per crate. Premo’s cards say 3.",
+  "IM’s 9.2 response labels the answers to question 2 a–d, while the task has a–e: the graphs answer a and b, and 6.2 hours answers c. Premo’s cards say what each question asks.",
+  "Timing: IM gives 9.2 fifteen minutes for two problems, two graphs and the synthesis. The cut note keeps the server problem and the synthesis."
+ ],
+ "crux": "9.2",
+ "cruxWhy": "9.2 is where students first share a quantity out equally and IM names the result the mean or average. The servers’ level bar graph shows the fair share, and IM’s synthesis connects it to dividing the sum by 5. 9.3 and the cool-down then use add-and-divide.",
+ "object": {
+  "name": "the level bar graph",
+  "what": "Each pair’s second drawing of the servers’ hours: five bars of equal height, a little above 6, after the 31 hours are shared out. The synthesis finds the total and the 5 in it."
+ },
+ "goal": "Students find the mean of a data set by adding the values and dividing by how many there are. They explain it as a fair share: what each would get if the total were shared equally.",
+ "rigorCheck": "Does every student still draw the level bar graph and say where the total and the 5 are in it?",
+ "watchFor": {
+  "9.1": "Digits picked by guessing, with no aim for a sum of 16.",
+  "9.2": "Extra kittens drawn in, so every crate has the same.",
+  "9.3": "“The mean is 102 minutes.”"
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "9.1",
+   "kind": "im-misconception",
+   "see": "A student has written all ten digits in a long sum and says: “There’s no room for the 0 and the 9.”",
+   "means": "They read “use the digits 0–9” as use every digit. The expression has only four boxes.",
+   "say": "How many boxes are there to fill?",
+   "dont": "Let them keep forcing in all ten digits.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may think they need to use all of the digits from 0 to 9."
+  },
+  {
+   "id": "m2",
+   "activityId": "9.1",
+   "kind": "student-thinking",
+   "see": "A student tries 9, 8, 7 and 6, then 1, 2, 3 and 4, and says: “Too big, then too small.”",
+   "means": "They are guessing digits with no target. Dividing by 4 to get 4 means the four digits must add to 16.",
+   "say": "What would the four numbers need to add up to?",
+   "dont": "Give them four digits that work.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked about the sum before the digits",
+    "Let the student find the target from the ÷ 4",
+    "Didn’t hand over digits that work"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "9.2",
+   "kind": "im-misconception",
+   "see": "A student draws more kittens until every crate has 4, and says: “Now they’re all equal.”",
+   "means": "They read “distributed equally” as making the crates match. The 10 kittens in the room must be moved, not added to.",
+   "say": "Where did the extra kittens come from?",
+   "dont": "Tell them the answer is 2 per crate.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "some students might add new cats, not realizing that to “distribute equally” means to rearrange and reallocate existing quantities, rather than adding new quantities.",
+   "rehearse": true,
+   "criteria": [
+    "Asked about the total, not the answer",
+    "Had the student move kittens instead of adding them",
+    "Didn’t give the number per crate"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "9.2",
+   "kind": "im-misconception",
+   "see": "On the second grid, a student draws four bars at 6 and one at 7, and writes: “Close enough.”",
+   "means": "They keep whole hours. The last hour can be split five ways too.",
+   "say": "Is that fair to the server with 7 hours?",
+   "dont": "Tell them the answer is 6.2.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may not recognize that the hours for the servers could be divided so as to not be whole numbers."
+  },
+  {
+   "id": "m5",
+   "activityId": "9.2",
+   "kind": "language",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Pointing at the level bars, a student says: “We made them flat. Everyone is the same now.”",
+   "means": "The idea is right. The words for it are next: the total stays 31, it is shared equally, and each gets the mean.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me. How many hours in all? How many each?",
+     "move": "They point to the bars, count the hours in all, then point to one level bar and say its height. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They move snap cubes from the tall towers to the short ones until all five match, then hold up one tower."
+    },
+    "developing": {
+     "say": "What is the total? How many does each server get?",
+     "move": "With the supports for their level, they tell a partner the total hours, how many servers share them, and what each gets. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They point to the five bars on the first grid, then to one level bar on the second."
+    },
+    "expanding": {
+     "say": "Say what stayed the same when you leveled the bars.",
+     "move": "They say the total stayed the same and was shared equally, so each bar is the mean. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They trace the tops of the old bars, then the level line, and point to where hours moved."
+    }
+   },
+   "dont": "Say “the mean is the fair share” for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level about the total and each share",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "9.2",
+   "kind": "run-routine",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Pairs have both grids drawn. You have chosen a pair who moved hours bit by bit and a pair who added and divided by 5.",
+   "means": "Compare and Connect (MLR 7) puts two ways side by side so students say how they connect. IM asks where “divide the sum by 5” shows in the new bar graph.",
+   "say": "Look at both ways. What is the same? What is different?",
+   "runSheet": [
+    {
+     "step": "Show the level bar graph of the pair who moved hours bit by bit, from the most to the fewest."
+    },
+    {
+     "step": "Show the work of the pair who added the hours and divided by 5."
+    },
+    {
+     "step": "Ask: “What is the same and what is different?” Partners talk, then two share."
+    },
+    {
+     "step": "Ask: “How is the approach ‘divide the sum of work hours by 5’ represented visually in the new bar graph?”"
+    },
+    {
+     "step": "Scribe students’ words beside the graph: the total, shared equally, each gets, mean."
+    }
+   ],
+   "dont": "Show the second way as the faster one and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "After the selected students share their solutions, invite students to discuss “What is the same and what is different?” about the approaches.",
+   "rehearse": true,
+   "criteria": [
+    "Showed the bit-by-bit way before add-and-divide",
+    "Asked what is the same and what is different",
+    "Kept the connection to the bar graph, not just the answer"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "9.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Both pairs have shared. A student says: “We both got 6.2, so we’re both right.” Hands go down.",
+   "means": "Compare and Connect has stopped at the answer. Nobody has said where the 31 or the 5 sits in the level bars.",
+   "say": "Where is the 31 in the new graph? Where is the 5?",
+   "dont": "Explain the connection yourself and move on to 9.3.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Call students’ attention to the connections between approaches",
+   "rehearse": true,
+   "criteria": [
+    "Sent students back to the level bar graph",
+    "Asked for the total and the number of servers in it",
+    "Didn’t explain the connection for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "9.3",
+   "kind": "student-thinking",
+   "see": "A student adds Mai’s times and writes: “The mean is 102 minutes.”",
+   "means": "They found the total, which is all 12 rides together. The mean is one ride’s fair share of it.",
+   "say": "Is 102 minutes one ride, or all of them?",
+   "dont": "Tell them to divide by 12.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m9",
+   "activityId": "9.3",
+   "kind": "student-thinking",
+   "see": "On the question about Tyler’s walks, a student writes: “Data set A could be Tyler’s. It has an 11.”",
+   "means": "They look for the mean among the values. A fair share of 11 needs some walks longer than 11 to make up for shorter ones.",
+   "say": "Is any walk in data set A longer than 11 minutes?",
+   "dont": "Tell them to add up set A.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent the student back to the values in the set",
+    "Asked about walks above and below 11",
+    "Didn’t have them calculate instead of predict"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "9.1",
+   "type": "build",
+   "says": "“The top has to make 16, because 16 divided by 4 is 4.”",
+   "why": "They work back from the value to the sum.",
+   "shows": "The idea behind finding a mean: the total, shared by how many.",
+   "from": "im",
+   "evidence": "Since the expression should be close to 4, the numerator of the fraction should be close to 16."
+  },
+  {
+   "activityId": "9.1",
+   "type": "almost",
+   "says": "“9, 8, 7 and 6 is too big. I’ll try smaller ones.”",
+   "why": "They guess and check with no target for the sum.",
+   "shows": "They can find the value of the expression. A target of 16 comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.1",
+   "type": "stretch",
+   "says": "“Divide each number by 4 and add them. You get the same thing.”",
+   "why": "They see that dividing the sum by 4 shares each part by 4.",
+   "shows": "They use structure: each value gives a quarter of itself to the result.",
+   "from": "im",
+   "evidence": "they would get the same result if they divided the value of the entire expression in the numerator by 4 as they would if they divided each number in the numerator by 4"
+  },
+  {
+   "activityId": "9.2",
+   "type": "error",
+   "says": "“I put 4 kittens in every crate.”",
+   "why": "They make the crates match by adding kittens.",
+   "shows": "They know equal means the same in each crate. Keeping the total of 10 comes next.",
+   "from": "im",
+   "evidence": "some students might add new cats"
+  },
+  {
+   "activityId": "9.2",
+   "type": "almost",
+   "says": "“Four servers get 6 hours and one gets 7.”",
+   "why": "They share the hours but keep whole numbers.",
+   "shows": "They kept the total of 31. Splitting the last hour comes next.",
+   "from": "im",
+   "evidence": "some may try to give 4 servers 6 hours and 1 server has 7 hours"
+  },
+  {
+   "activityId": "9.2",
+   "type": "build",
+   "says": "“I moved hours from Server C to Server A until the bars were level.”",
+   "why": "They level out bit by bit, from the most to the fewest.",
+   "shows": "The fair-share meaning of the mean, in the bars.",
+   "from": "im",
+   "evidence": "some students may do so by moving the number of hours bit by bit, from a server with the most hours to the one with the fewest hours"
+  },
+  {
+   "activityId": "9.2",
+   "type": "build",
+   "says": "“I added all the hours, 31, and divided by 5 servers.”",
+   "why": "They put all the hours together, then share by the number of servers.",
+   "shows": "The method for the mean. The synthesis links it to the bars.",
+   "from": "im",
+   "evidence": "Others may add all the hours and divide the sum by the number of servers."
+  },
+  {
+   "activityId": "9.2",
+   "type": "language",
+   "says": "“We made them flat. Everyone is the same now.”",
+   "why": "The idea is ahead of the words for it.",
+   "shows": "They see the leveling. “Total,” “shared equally” and “mean” are next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.2",
+   "type": "stretch",
+   "says": "“Server F has 7, more than 6.2, so the mean goes up.”",
+   "why": "They compare a new value with the fair share.",
+   "shows": "They reason about the mean without recalculating it.",
+   "from": "im",
+   "evidence": "Since the average was 6.2 hours and Server F has 7 hours"
+  },
+  {
+   "activityId": "9.3",
+   "type": "error",
+   "says": "“The mean is 102 minutes.”",
+   "why": "They find the total and stop.",
+   "shows": "They can put all the values together. Sharing by 12 rides comes next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.3",
+   "type": "build",
+   "says": "“8.5 minutes. That’s how long each ride would take if they were all the same.”",
+   "why": "They read the mean as a leveled-out time.",
+   "shows": "They interpret the mean in context, as IM asks.",
+   "from": "im",
+   "evidence": "Mai’s trip to school would take 8.5 minutes each day."
+  },
+  {
+   "activityId": "9.3",
+   "type": "almost",
+   "says": "“Data set A could be Tyler’s. It has an 11.”",
+   "why": "They look for the mean among the values.",
+   "shows": "They link the mean to the data. Values above and below 11 come next.",
+   "from": "premo"
+  },
+  {
+   "activityId": "9.3",
+   "type": "build",
+   "says": "“Set A can’t be his. All the times are 11 or less.”",
+   "why": "They reason that a fair share sits among the values, not above them.",
+   "shows": "They use the data’s structure to rule out a set without calculating.",
+   "from": "im",
+   "evidence": "since all of the numbers in each set are either at or below 11"
+  },
+  {
+   "activityId": "9.3",
+   "type": "stretch",
+   "says": "“Set C adds to 56, so its mean is 11.2, not 11. Set B adds to 55.”",
+   "why": "They check both sets that looked possible.",
+   "shows": "They use the sum to tell apart two sets that both sit around 11.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Students share 10 kittens equally among 5 crates, then draw five servers’ hours as bars: 3, 6, 11, 7 and 4. They draw a second graph with the hours shared fairly, and find the mean.",
+  "question": "How will students make the bars on the second grid level?",
+  "countQuestion": "How many pairs will share out all 31 hours, with no hours added or left over?",
+  "countUnit": "pairs will keep the total and share it equally.",
+  "tell": "If few do, the level bar graph won’t show the total for the synthesis. Ask where the extra kittens came from: the second moment you’ll rehearse.",
+  "activityIds": [
+   "9.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR7: Compare and Connect",
+  "phase": "synthesis",
+  "produceToday": [
+   "mean",
+   "average",
+   "fair share",
+   "total",
+   "shared equally"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "When the two ways are shown, they point to one level bar. They say the total and what each gets. They can work it out first in any language they share with a partner.",
+    "frame": "Put all ___ together, then share them among ___. Each gets ___.",
+    "does": "They can point to the tallest and shortest bars and say their numbers.",
+    "reaching": "Saying the total, how many share it, and what each gets.",
+    "stretch": "Each gets ___, so the mean is ___ per ___."
+   },
+   "developing": {
+    "entry": "They tell a partner how the two ways are the same: both share the same total equally. You scribe their words beside the graph. They can work it out first in any language they share with a partner.",
+    "frame": "The total is ___. Shared equally among ___, each gets ___, so the mean is ___.",
+    "does": "They can say in short phrases that the bars are now the same.",
+    "reaching": "Saying the total, the number sharing, and the mean, in one sentence.",
+    "stretch": "Adding the values and dividing by ___ gives the same ___ as leveling the bars."
+   },
+   "expanding": {
+    "entry": "They compare the two ways aloud: where the sum and the 5 show in the level bar graph. They can work it out first in any language they share with a partner.",
+    "frame": "Leveling the bars and dividing the total by ___ both give ___, because ___.",
+    "does": "They can explain their own way of leveling the hours.",
+    "reaching": "Connecting the two ways, using “mean” and “fair share.”",
+    "stretch": "The mean is a fair share, because the total ___ when we level the bars, so ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "9.1",
+   "note": "Take two or three strategies. Keep one that aims for a sum of 16."
+  },
+  {
+   "activityId": "9.3",
+   "note": "If 9.2 runs long, do Mai’s mean and which data set is Tyler’s. The cool-down tests both kinds of question."
+  },
+  {
+   "activityId": "9.2",
+   "note": "IM gives 15 minutes. If short, do the first kitten question and the servers, and skip the six-crate question. Never cut the level bar graph or the synthesis."
+  }
+ ],
+ "neverCut": [
+  "The servers’ level bar graph",
+  "Where the 31 and the 5 are",
+  "Naming the mean as a fair share",
+  "Mai’s mean: what it tells us"
+ ],
+ "inClass": {
+  "launch": "Arrange students in groups of 2. Provide access to straightedges.",
+  "launchFrom": "im",
+  "momentIds": [
+   "m3",
+   "m5",
+   "m7"
+  ],
+  "sequence": [
+   "A pair who moved hours bit by bit, from the most to the fewest",
+   "A pair who added the hours and divided by 5",
+   "Where the 31 and the 5 are in the level bar graph"
+  ]
+ },
+ "beforeClass": [
+  "Snap cubes for students who want to move kittens or hours by hand (IM).",
+  "Straightedges for drawing bars (IM).",
+  "Display the five crates of kittens and the two blank grids.",
+  "For Compare and Connect: space to show two pairs’ graphs side by side.",
+  "Calculators for 9.3, for students who need them (IM)."
+ ]
+}
