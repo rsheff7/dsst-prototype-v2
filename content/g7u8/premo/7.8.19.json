@@ -2,6 +2,7 @@
  "status": "draft",
  "reviewNotes": [
   "No person has reviewed this file.",
+  "Persona review (Personas 1–4, 2026-12-12, by a model, not a person): the info-gap cards and cool-down checked against the page images; every mean, MAD, median and IQR recomputed. Fixed: m8 and its pattern used IM’s wrong 83 and 5.4 (now 82.5 and 5.5, a 3.5-point gap); the predict tell pointed to the fourth rehearsed moment, but the means-and-MADs moment (m5) is the fifth; the in-class launch was an IM stage direction, now a sayable Premo line; the plan’s lesson-synthesis check said “at least 6” where the rule needs more than 2 IQRs.",
   "Crux is 19.2 (Info Gap: Comparing Populations), the lesson’s only required activity: 30 minutes, the rest of the lesson is a 5-minute warm-up and the optional 19.3. Its purpose is read as practice-language (IM: “The info gap structure requires students…”), as Unit 3 read its own Info Gap (6.3.14); the checker allows it because no other activity is in a required slot.",
   "IM’s English-learner support for 19.2 is MLR4 Information Gap, at the launch (question starters “Can you tell me…” and “Why do you need to know…”). The run-routine (m3) runs it; the breakdown (m4) is a data-card partner reading the whole card aloud, which IM forbids.",
   "Testable object: the gum verdict, each pair’s written answer to Problem Card 1, with the measure they chose. IM pauses the activity so the teacher reviews it before the second cards, and IM’s discussion tests it again: why did “The distributions are not symmetric” matter? The choice of measure decides the verdict: with medians and IQRs, 112.5 − 65 = 47.5 is more than 2 × 22.5 = 45 (meaningful); with means and MADs, 108.75 − 74.5 = 34.25 is less than 2 × 21.5 = 43 (not enough to say).",
@@ -181,9 +182,9 @@
    "id": "m8",
    "activityId": "19.2",
    "kind": "student-thinking",
-   "see": "On the second problem, a student writes: “83 is more than 79. Teacher A’s students did better.”",
-   "means": "They compare the centers only. Whether 4 points is a lot depends on the spread: the MADs are 5.4 and 7.",
-   "say": "How spread out are the scores? Is 4 a lot?",
+   "see": "On the second problem, a student writes: “82.5 is more than 79. Teacher A’s students did better.”",
+   "means": "They compare the centers only. Whether 3.5 points is a lot depends on the spread: the MADs are 5.5 and 7.",
+   "say": "How spread out are the scores? Is 3.5 a lot?",
    "dont": "Tell them it isn’t meaningful.",
    "from": "premo",
    "sayFrom": "premo"
@@ -268,7 +269,7 @@
   {
    "activityId": "19.2",
    "type": "error",
-   "says": "“83 is more than 79. Teacher A’s students did better.”",
+   "says": "“82.5 is more than 79. Teacher A’s students did better.”",
    "why": "They compare the centers and leave out the spread.",
    "shows": "They can find and compare means. Weighing the MAD is next.",
    "from": "premo"
@@ -339,7 +340,7 @@
   "question": "What will the gum verdicts say, and what will they rest on?",
   "countQuestion": "How many pairs will compare the means and MADs instead of the medians and IQRs?",
   "countUnit": "pairs will compare means and MADs.",
-  "tell": "If many do, their verdict says “no meaningful difference” for the wrong reason. That is the fourth moment you’ll rehearse.",
+  "tell": "If many do, their verdict says “no meaningful difference” for the wrong reason. That is the fifth moment you’ll rehearse.",
   "activityIds": [
    "19.2"
   ]
@@ -405,8 +406,8 @@
   "IM’s question on why “not symmetric” mattered"
  ],
  "inClass": {
-  "launch": "Tell students they will continue to work with comparing measures of center for populations.",
-  "launchFrom": "im",
+  "launch": "Problem card: ask for one fact at a time, and say why you need it.",
+  "launchFrom": "premo",
   "momentIds": [
    "m4",
    "m5",

@@ -99,12 +99,12 @@
           "4. Answers vary. Sample response: 53, 46, 63, 42, 41, 33, 71, 39, 40, 18.",
           "5. Answers vary. Sample response: No, I only had 1 value come from Springfield Middle School."
         ],
-        "strongSentence": "Based on my random sample, I estimate that the Springfield Middle School proportion of the population is 0.1 because only 1 of my 10 scores is starred, but the data set shows 0.2, so samples vary.",
+        "strongSentence": "Based on my random sample, I estimate that the starred proportion of the population is 0.1 because only 1 of my 10 scores is starred. The data set’s proportion is 0.2, so samples vary.",
         "path": "generated",
         "gate": {
           "imUsesFrame": false,
           "imUsesDemands": false,
-          "words": 36,
+          "words": 34,
           "frameOk": true,
           "mathChecked": true
         }
@@ -164,12 +164,12 @@
           "2. Mean: 44.6",
           "3. MAD: 10.92"
         ],
-        "strongSentence": "Based on my random sample, I estimate that the mean of the population is 44.6 because no values are far from the center, and the MAD is 10.92.",
+        "strongSentence": "Based on my random sample, I estimate that the mean of the population is 44.6 because the far values, 18 and 71, balance. The MAD is 10.92.",
         "path": "generated",
         "gate": {
           "imUsesFrame": false,
           "imUsesDemands": false,
-          "words": 28,
+          "words": 27,
           "frameOk": true,
           "mathChecked": true
         }
@@ -186,7 +186,7 @@
         },
         {
           "error": "Adding signed differences, so the MAD comes out 0.",
-          "bpq": "Can a distance be negative? How far is 18 from the mean?"
+          "bpq": "Can a distance be negative? How far is your lowest value from the mean?"
         },
         {
           "error": "Giving a bare answer: “No far. Mean.”",
@@ -219,7 +219,7 @@
       },
       "responses": [
         "Ask: “Are any of your 10 values far from the rest?” If they stall: “Which of your values is farthest from the others?” Let the student give a reason from the data.",
-        "Ask: “Can a distance be negative? How far is 18 from the mean?” Let the student redo the MAD with distances.",
+        "Ask: “Can a distance be negative? How far is your lowest value from the mean?” Let the student redo the MAD with distances.",
         "Ask: “No far from what? Say it with the frame.” If they stall: “Is any value a long way from the others?” Let the student say the reason in full.",
         "Say: “Say back their reason too. Why that measure?” Check with the first speaker before moving on."
       ]
@@ -241,7 +241,7 @@
         }
       },
       "strategies": [
-        "Subtract the means and compare with 2 of the larger MAD (IM: 4.9 against 10.9).",
+        "Subtract the means and compare with twice the larger MAD (IM: 4.9 against 2 × 10.9).",
         "Say why identical populations give different sample means: random samples hold different values (IM)."
       ],
       "pairs": [

@@ -93,7 +93,7 @@
           "What measures of variability should be used with each measure of center?"
         ],
         "stamps": [
-          "The mean for the symmetric heights; the median for the party ages and backpacks, which are not symmetric (IM).",
+          "The mean for the symmetric heights; the median for the party ages, which are not symmetric, and for the backpacks, because of the point at 16 (IM).",
           "The MAD goes with the mean; the IQR goes with the median."
         ]
       },
@@ -113,12 +113,12 @@
           "Sample 2 is probably “Science Experiments YOU Can Do” since that sounds like a show young people would like, but should be a little older than 6 years old.",
           "Sample 3 is probably “Trivia the Game Show” since that is the oldest group."
         ],
-        "strongSentence": "Based on the random sample, I estimate the mean age of all Learning to Read viewers is about 6 years, because sample 1 has a mean of 6.1 years.",
+        "strongSentence": "Based on the random sample, I estimate the mean age of Learning to Read viewers is about 6, because sample 1’s mean is 6.1 years.",
         "path": "generated",
         "gate": {
           "imUsesFrame": false,
           "imUsesDemands": false,
-          "words": 29,
+          "words": 25,
           "frameOk": true,
           "mathChecked": true
         }
@@ -175,12 +175,12 @@
           "5. The different values tell you how spread out the values are for each sample. For example, most of the ages for “Learning to Read” are close to the mean, but for “Trivia the Game Show,\" the ages are spread out more.",
           "6. It might work best with “Science Experiments YOU Can Do,” but since the average age is 11.7 years old (or 12 years old) and the MAD is 1.56 years (or 8.8 years), there may or may not not be very many 15 and 16 year olds watching this show."
         ],
-        "strongSentence": "The estimate from sample 1 is more likely to be accurate, because sample 1 has less variability: its MAD is 0.94 years, and sample 5’s is 5.16 years.",
+        "strongSentence": "The estimate from sample 1 is more likely to be accurate, because sample 1 has less variability: a MAD of 0.94 years against 5.16.",
         "path": "generated",
         "gate": {
           "imUsesFrame": false,
           "imUsesDemands": false,
-          "words": 28,
+          "words": 24,
           "frameOk": true,
           "mathChecked": true
         }
@@ -241,12 +241,12 @@
           "3. IQR is better to use with median.",
           "4. Answers vary. Sample response: Yes. Since the first quartile for this data set is 80, at least 75% of the ratings in the sample were 80 or higher. Therefore, it is likely that the overall rating for the entire population is 75 or higher."
         ],
-        "strongSentence": "Based on the random sample, I estimate the median of the population of reviews is about 90, because the sample’s IQR is only 15.",
+        "strongSentence": "Based on the random sample, I estimate the median of the population is about 90, because the sample’s median is 90 with a small IQR.",
         "path": "generated",
         "gate": {
           "imUsesFrame": false,
           "imUsesDemands": true,
-          "words": 24,
+          "words": 25,
           "frameOk": true,
           "mathChecked": true
         }

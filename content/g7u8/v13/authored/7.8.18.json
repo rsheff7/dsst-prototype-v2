@@ -32,7 +32,7 @@
       },
       "synthesis": {
         "prompts": [
-          "Poll the class for each pair of data sets as to whether they had the same mean, MAD, both, or neither."
+          "For each pair of sets: same mean, same MAD, both, or neither? Vote, then tell us why."
         ],
         "stamps": [
           "A and B: different means, the same MADs. X and Y: both different. P and Q: the same means, different MADs (IM)."
@@ -73,7 +73,7 @@
       ]
     },
     "18.3": {
-      "stamp": "Samples from one population have means within 2 MADs. Sample means more than 2 MADs apart show a meaningful difference.",
+      "stamp": "Samples from one population should have means within 2 MADs. Sample means more than 2 MADs apart show a meaningful difference.",
       "strongSentence": "For sample 1, the difference in the measures of center is about 3.2 times the larger MAD, so there is a meaningful difference.",
       "mathChecked": true,
       "monitor": {
