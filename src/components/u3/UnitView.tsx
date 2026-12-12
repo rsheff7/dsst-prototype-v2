@@ -80,6 +80,10 @@ export default function UnitView({
     <main className={s.unit}>
       <PilotBanner />
       <header style={{ display: 'grid', gap: 6 }}>
+        {/* Back to the welcome page, where the tool, grade and unit are chosen (and remembered). */}
+        <Link href="/" className={s.back}>
+          ← Change unit
+        </Link>
         <span className={s.eyebrow}>Grade {UNIT.code.split('.')[0]} · Unit {UNIT.code.split('.')[1]} · IM 6–8 Math</span>
         <h1>{UNIT.title}</h1>
         <p className={s.muted}>

@@ -9,6 +9,7 @@ import { kluFromElsf, resolve } from '@/lib/eld';
 import EldProficiencyView from '@/components/shared/EldProficiencyView';
 import LevelSupports from '@/components/collab/LevelSupports';
 import { ImButton, ImSynthesisCredit } from '@/components/collab/ImNotes';
+import { MathText } from '@/components/u3/MathText';
 
 const ACCENT = 'var(--color-brand-primary)';
 const SYNTH_ACCENT = 'var(--color-synth-accent)';
@@ -160,10 +161,10 @@ function ActivityCard({
             </div>
             <h3 className="text-[17px] text-ink leading-snug font-medium">{activity.title}</h3>
             <div className="mt-1 flex items-center gap-2.5 flex-wrap">
-              <span className="text-[12px] text-ink-muted font-semibold">{activity.duration}</span>
+              {activity.duration && <span className="text-[12px] text-ink-muted font-semibold">{activity.duration}</span>}
               {activity.grouping && (
                 <>
-                  <span className="text-ink-muted text-[12px] font-semibold">·</span>
+                  {activity.duration && <span className="text-ink-muted text-[12px] font-semibold">·</span>}
                   <span className="text-[12px] text-ink-muted font-semibold">{activity.grouping}</span>
                 </>
               )}
@@ -173,7 +174,7 @@ function ActivityCard({
                 <p className="text-[12px] font-bold uppercase tracking-[0.08em] mb-1" style={{ color: ACCENT }}>
                   Key idea students walk away with
                 </p>
-                <p className="text-[14px] text-ink leading-[1.6]">{keyIdea}</p>
+                <p className="text-[14px] text-ink leading-[1.6]"><MathText>{keyIdea}</MathText></p>
               </div>
             )}
           </div>
@@ -208,9 +209,9 @@ function ActivityCard({
           </p>
 
           <div className="mt-3.5 flex items-center gap-2.5 flex-wrap">
-            <span className="text-[12px] text-ink-muted font-semibold">{activity.duration}</span>
-            <span className="text-ink-muted text-[12px] font-semibold">·</span>
-            <span className="text-[12px] text-ink-muted font-semibold">{activity.grouping}</span>
+            {activity.duration && <span className="text-[12px] text-ink-muted font-semibold">{activity.duration}</span>}
+            {activity.duration && activity.grouping && <span className="text-ink-muted text-[12px] font-semibold">·</span>}
+            {activity.grouping && <span className="text-[12px] text-ink-muted font-semibold">{activity.grouping}</span>}
             <span className="ml-auto inline-flex items-center gap-1.5 flex-wrap">
               <span
                 role="button"
@@ -544,7 +545,7 @@ export default function LessonPathway({ lesson, onNavigate, teacherView }: Props
           <p
             className="text-[16px] text-ink leading-[1.65]"
           >
-            {lesson.arc_statement}
+            <MathText>{lesson.arc_statement}</MathText>
           </p>
         </div>
 
@@ -552,7 +553,7 @@ export default function LessonPathway({ lesson, onNavigate, teacherView }: Props
           <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted mb-1">
             Where students must arrive
           </p>
-          <p className="text-[13.5px] text-ink-muted leading-[1.65]">{lesson.destination}</p>
+          <p className="text-[13.5px] text-ink-muted leading-[1.65]"><MathText>{lesson.destination}</MathText></p>
         </div>
       </div>
 
@@ -604,7 +605,7 @@ export default function LessonPathway({ lesson, onNavigate, teacherView }: Props
                 <p
                   className="text-[16px] text-ink leading-[1.55]"
                 >
-                  {lesson.destination}
+                  <MathText>{lesson.destination}</MathText>
                 </p>
               </div>
             )}

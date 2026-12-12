@@ -1,0 +1,234 @@
+{
+  "code": "6.7.15",
+  "status": "draft",
+  "complete": true,
+  "learningGoals": [
+    "Determine the total length of multiple horizontal and vertical segments in the coordinate plane that are connected end-to-end.",
+    "Draw a polygon in the coordinate plane given the coordinates for its vertices.",
+    "Explain (orally) that coordinates can be a useful way of describing geometric figures or modeling real-world locations."
+  ],
+  "clo": {
+    "content": "Students will find the total length of horizontal and vertical segments connected end to end in the coordinate plane, and plot polygons from coordinates.",
+    "language": "Students will explain, out loud and in writing, how a segment’s coordinates and the grid’s scale give its length, using “horizontal,” “vertical,” “coordinates” and “total length.”"
+  },
+  "frames": [
+    "The points ___ and ___ have the same ___, so the segment is ___ and it is ___ units long.",
+    "The total length is ___ + ___ + ___ = ___ units."
+  ],
+  "lessonSynthesis": [
+    "Challenge students to create a drawing with a perimeter of 30 units using a continuous path of horizontal and vertical line segments. Ask students to identify the coordinates of vertices and justify that the perimeter is the given length. If time allows, arrange students in groups of 2 and ask them to draw their partner's figure in a coordinate plane with only verbal information and no coordinates. Students can check their drawing by asking for the exact coordinates. Ask students to explain why coordinates are useful for communicating information about flat space. Consider displaying student work for all to see throughout the rest of the unit. It may be interesting for students to see the variety of figures that all have a perimeter of 30 units."
+  ],
+  "coolDown": {
+    "minutes": 5,
+    "type": null,
+    "exemplar": {
+      "imResponse": [
+        "a.",
+        "[image: The polygon plotted on a coordinate plane, with segments connecting, in order, A (1, 3), B (3, 3), C (3, -2), D (-2, -2), E (-2, 0), F (0, 0), G (0, 2), H (1, 2) and back to A (1, 3).]",
+        "b. The perimeter is 20 units."
+      ],
+      "strongSentence": "The points (1, 3) and (3, 3) have the same y-coordinate, so the segment is horizontal and it is 2 units long. Going around, the total length is 2 + 5 + 5 + 2 + 2 + 2 + 1 + 1 = 20 units, so the perimeter is 20 units.",
+      "path": "generated",
+      "gate": {
+        "imUsesFrame": false,
+        "imUsesDemands": false,
+        "words": 52,
+        "frameOk": true,
+        "mathChecked": true
+      }
+    }
+  },
+  "activities": {
+    "15.1": {
+      "stamp": "A polygon is made of line segments. Each segment meets exactly one other segment at each end, and sides never cross except at their endpoints.",
+      "exemplar": {
+        "imResponse": [
+          "a. Answers vary. Sample strategy: Start with two segments of equal lengths that meet at a right angle. This takes care of 2 requirements. To reach a third requirement, just choose 3 other points and connect them to the existing vertices so that there are 6 total vertices.",
+          "b. Answers vary."
+        ],
+        "strongSentence": null,
+        "path": "fallback",
+        "frame": "The points ___ and ___ have the same ___, so the segment is ___ and it is ___ units long.",
+        "reflection": "How could a student say this using today’s sentence frame?",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": null,
+          "frameOk": null,
+          "mathChecked": null
+        }
+      },
+      "strategies": [
+        "Start with two equal segments that meet at a right angle, then add points until there are 6 vertices (IM).",
+        "Draw a right trapezoid: exactly 1 pair of parallel sides and a right angle. Make two sides the same length for a third property.",
+        "Check each property against the grid: parallel sides run along the same grid direction."
+      ],
+      "pairs": [
+        {
+          "error": "Calling a figure with crossing sides a polygon.",
+          "bpq": "Where do your sides cross? Is that a vertex?"
+        },
+        {
+          "error": "Leaving a gap, so the figure isn’t closed.",
+          "bpq": "Does every side meet another side at each end?"
+        }
+      ],
+      "reads": {
+        "r1": "We draw a figure on the coordinate plane that has at least three of four listed properties, then decide if it is a polygon.",
+        "r2": "The properties: 6 vertices, exactly 1 pair of parallel sides, at least 1 right angle, 2 sides with the same length.",
+        "r3": "Start with two equal sides that meet at a right angle (IM), then add points until there are 6 vertices."
+      },
+      "monitor": {
+        "directionsCfs": "Check your partner’s figure against the list. Say why: “It is (or isn’t) a polygon because ___.”",
+        "grouping": "Pairs: 2 minutes of quiet work, then partners check each other’s figure (IM’s Think Pair Share), then the whole class.",
+        "strategies": "Who starts from two equal sides at a right angle. Who draws sides that cross, or a figure with a gap. Select some polygons and some figures that are not (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "What properties does your figure have?",
+          "Is it a polygon? How do you know?",
+          "Do the sides meet only at their ends? Do any sides cross?"
+        ],
+        "stamps": [
+          "A polygon is made of line segments that meet only at their endpoints.",
+          "Each segment meets one and only one other segment at each end, and the figure lies flat."
+        ]
+      },
+      "responses": [
+        "Ask: “Where do your sides cross? Is that a vertex?” If not: “Does each side meet only one other side at each end?” Let the student decide if it is a polygon.",
+        "Ask: “Does every side meet another side at each end?” Let the student find the gap and close the figure."
+      ]
+    },
+    "15.2": {
+      "stamp": "The coordinate plane is two number lines. To draw a polygon, plot each vertex from its coordinates and connect the points in order.",
+      "exemplar": {
+        "imResponse": [
+          "[image: The four polygons plotted on a coordinate plane, -10 to 10 on the horizontal axis and -8 to 8 on the vertical axis. Polygon A is a hexagon with vertices (-7, 4), (-8, 5), (-8, 6), (-7, 7), (-5, 7) and (-5, 5). Polygon B is an octagon with vertices (4, 3), (3, 3), (2, 2), (2, 1), (3, 0), (4, 0), (5, 1) and (5, 2). Polygon C is a square with vertices (-8, -5), (-8, -8), (-5, -8) and (-5, -5). Polygon D is a pentagon with vertices (-5, 1), (-3, -3), (-1, -2), (0, 3) and (-3, 3).]"
+        ],
+        "strongSentence": "The points (-8, -5) and (-8, -8) have the same x-coordinate, so the segment is vertical and it is 3 units long. Polygon C is a square with sides of 3 units.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 32,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Start at the origin: move left or right for the first number, then up or down for the second.",
+        "Plot all the points first, then connect them in the order listed.",
+        "Count by ones between the axis labels, which go by twos.",
+        "Polygon D’s area (extension): draw a rectangle around it and subtract the triangles outside, or split it into squares and right triangles (IM)."
+      ],
+      "pairs": [
+        {
+          "error": "Reading a pair backwards: plotting (-7, 4) as 4 right and 7 down.",
+          "bpq": "Which number in (-7, 4) tells you left or right?"
+        },
+        {
+          "error": "Dropping a sign: plotting Polygon C’s (-8, -5) above the x-axis.",
+          "bpq": "Is -5 above or below the x-axis?"
+        },
+        {
+          "error": "Connecting the points in a different order, so sides cross.",
+          "bpq": "Which point comes next in the list?"
+        }
+      ],
+      "reads": {
+        "r1": "We plot four polygons from lists of coordinates, connect the points in order, and label each with its letter.",
+        "r2": "Each list ends with its first point again, to close the shape. The axes go from -10 to 10 and -8 to 8, labeled by twos.",
+        "r3": "Start at the origin: left or right for the first number, up or down for the second. Plot every point, then connect in order."
+      },
+      "monitor": {
+        "directionsCfs": "Plot each point from the origin, first number first. Connect them in the order listed.",
+        "grouping": "Pairs: 8 minutes of quiet work, 4 minutes of partner talk, then the whole class (IM).",
+        "strategies": "Check each pair’s first point of Polygon A and Polygon C. Note who swaps the numbers or drops a sign. Listen for “two number lines” and “the vertices are points.”"
+      },
+      "synthesis": {
+        "prompts": [
+          "How is the coordinate plane related to the number line?",
+          "How are we able to make polygons in the coordinate plane?",
+          "Which number in a pair tells you left or right?"
+        ],
+        "stamps": [
+          "The coordinate plane has two axes, and both are number lines.",
+          "The vertices of a polygon are plotted as points, so numbers can describe a shape."
+        ]
+      },
+      "responses": [
+        "Ask: “Which number in (-7, 4) tells you left or right?” If not: “Which axis do you move along first from the origin?” Let the student replot the point.",
+        "Ask: “Is -5 above or below the x-axis?” If not: “On the y-axis, where is -5 compared with 0?” Let the student move the point below the x-axis.",
+        "Ask: “Which point comes next in the list?” Let the student reconnect the points in order."
+      ]
+    },
+    "15.3": {
+      "stamp": "Points with the same y-coordinate make a horizontal segment; the same x-coordinate, a vertical one. Find the grid’s scale first, then add the segment lengths for the total length.",
+      "exemplar": {
+        "imResponse": [
+          "a. i. The coordinates of the first two points are \\((12, \\text-8)\\) and \\((4, \\text-8)\\). The coordinates of the last two points are \\((\\text-4, 8)\\) and \\((\\text-12, 8)\\).",
+          "ii. 80 units. Sample explanation: Counting grid squares as steps, Andre went 40 steps. Each step was 2 units, so the journey was a total of 80 units.",
+          "b. i. Jada's path is \\((\\text-7, 2)\\), \\((\\text-4, 2)\\), \\((\\text-4, 8)\\), \\((\\text-12, 8)\\).",
+          "ii. Jada's path is 17 units. Sample explanation: Counting grid squares as steps, Jada went 8.5 steps. Each step was 2 units, so the journey was a total of 17 units."
+        ],
+        "strongSentence": "The points (12, -8) and (4, -8) have the same y-coordinate, so the segment is horizontal and it is 8 units long. Each grid box is 2 units, so Andre’s 40 boxes make a total length of 80 units, and Jada’s total length is 3 + 6 + 8 = 17 units.",
+        "path": "generated",
+        "gate": {
+          "imUsesFrame": false,
+          "imUsesDemands": false,
+          "words": 52,
+          "frameOk": true,
+          "mathChecked": true
+        }
+      },
+      "strategies": [
+        "Find the scale first: the top edge runs from -11 to 11, 22 units across 11 boxes, so each box is 2 units.",
+        "Count boxes along the route, then use 2 units per box: 40 boxes is 80 units (IM).",
+        "Use coordinates: points with the same y-coordinate make a horizontal segment, so its length is the distance between the x-coordinates.",
+        "Cross an axis in two parts: (2, 0) to (-2, 0) is 2 to 0, then 0 to -2, so 4 units.",
+        "Jada: (-7, 2) to (-4, 2) is 3 units, up to (-4, 8) is 6, left to (-12, 8) is 8, so 17 units."
+      ],
+      "pairs": [
+        {
+          "error": "Counting each grid box as 1 unit: writing (6, -4) and (2, -4) for Andre’s first two points.",
+          "bpq": "How many boxes from -11 to 11? How many units?"
+        },
+        {
+          "error": "Giving the straight gap from start to end, 24 units, not the length of the route.",
+          "bpq": "Did Andre walk straight there? Trace his route."
+        },
+        {
+          "error": "Counting Jada’s first part, a box and a half, as one box: 16 units.",
+          "bpq": "How many units from -7 to -4?"
+        }
+      ],
+      "reads": {
+        "r1": "Andre walked a route through a maze, starting at the lower right entrance. The route is drawn on a coordinate grid.",
+        "r2": "Only the corners are labeled: (-11, 15), (11, 15), (-11, -15) and (11, -15). Nothing says how long a grid box is.",
+        "r3": "Questions about coordinates and distance: “Where does Andre start?” “How far did he walk?” “How long is one grid box?”"
+      },
+      "monitor": {
+        "directionsCfs": "For each segment, name its two points, say if it is horizontal or vertical, and give its length in units: “The points ___ and ___ have the same ___, so the segment is ___ and it is ___ units long.”",
+        "grouping": "Pairs write questions about the maze (IM’s Co-Craft Questions), then 10 minutes of quiet work and 2 minutes of partner talk, then the whole class (IM).",
+        "strategies": "After 2–3 minutes, check every student’s first two points for Andre (IM). Note who finds the scale from the corner labels, who counts boxes and doubles, and who uses coordinates. Note who gives the straight gap from start to end."
+      },
+      "synthesis": {
+        "prompts": [
+          "How were you or your partner able to find the coordinates in the maze? Did you come up with any strategies or shortcuts?",
+          "How did you find the distances that Andre and Jada traveled?",
+          "What is one grid box worth? How do you know?",
+          "What other situations involving movement could be represented with a coordinate plane?"
+        ],
+        "stamps": [
+          "Each grid box is 2 units: 11 boxes cover the 22 units from -11 to 11.",
+          "Andre’s route is horizontal and vertical segments end to end. Adding their lengths gives 80 units."
+        ]
+      },
+      "responses": [
+        "Ask: “How many boxes from -11 to 11? How many units?” If not: “If 11 boxes cover 22 units, how many units is one box?” Let the student fix both points.",
+        "Ask: “Did Andre walk straight there? Trace his route.” If not: “How far did he walk before his first turn?” Let the student add the route’s parts.",
+        "Ask: “How many units from -7 to -4?” Let the student find 3 units for Jada’s first part, and fix the total."
+      ]
+    }
+  }
+}

@@ -74,6 +74,9 @@ export default function Welcome({ units }: { units: WelcomeUnit[] }) {
       if (units.some((u) => u.code === saved.unit)) {
         setGrade(saved.unit.split('.')[0]);
         setUnit(saved.unit);
+      } else if (typeof saved.grade === 'string' && grades.includes(saved.grade)) {
+        // A grade picked without a unit yet.
+        setGrade(saved.grade);
       }
     } catch {
       /* nothing saved, or saved by an older version */
@@ -84,12 +87,30 @@ export default function Welcome({ units }: { units: WelcomeUnit[] }) {
   const picked = units.find((u) => u.code === unit);
   const href = chosen && picked ? `${chosen.path}?unit=${picked.code}` : null;
   const about = TOOLS.find((t) => t.id === info);
-  const remember = () => {
+  // Saved on every choice, as the page promises, not only when Open is clicked.
+  // Same key and shape as before ({ tool, unit }); `grade` is added so a grade picked
+  // before a unit is remembered too. Older saves without it still load.
+  const remember = (next: { tool?: Tool | null; grade?: string; unit?: string | null }) => {
+    const v = { tool, grade, unit, ...next };
     try {
-      localStorage.setItem(KEY, JSON.stringify({ tool, unit }));
+      localStorage.setItem(KEY, JSON.stringify({ tool: v.tool, unit: v.unit, grade: v.grade }));
     } catch {
       /* private browsing: the choice just isn't remembered */
     }
+  };
+  const chooseTool = (t: Tool) => {
+    setTool(t);
+    remember({ tool: t });
+  };
+  const chooseGrade = (g: string) => {
+    const keepUnit = unit && unit.startsWith(g + '.') ? unit : null;
+    setGrade(g);
+    setUnit(keepUnit);
+    remember({ grade: g, unit: keepUnit });
+  };
+  const chooseUnit = (code: string) => {
+    setUnit(code);
+    remember({ unit: code, grade: code.split('.')[0] });
   };
 
   return (
@@ -115,7 +136,7 @@ export default function Welcome({ units }: { units: WelcomeUnit[] }) {
           <div className={s.tools}>
             {TOOLS.map((t) => (
               <div key={t.id} className={s.toolWrap}>
-                <button type="button" className={s.tool} aria-pressed={tool === t.id} onClick={() => setTool(t.id)}>
+                <button type="button" className={s.tool} aria-pressed={tool === t.id} onClick={() => chooseTool(t.id)}>
                   <span className={s.icon}>{t.id === 'prep' ? <PrepIcon /> : <CollabIcon />}</span>
                   <span className={s.toolName}>{t.label}</span>
                   <span className={s.toolWho}>{t.who}</span>
@@ -153,10 +174,7 @@ export default function Welcome({ units }: { units: WelcomeUnit[] }) {
                       type="button"
                       className={s.grade}
                       aria-pressed={grade === g}
-                      onClick={() => {
-                        setGrade(g);
-                        if (unit && !unit.startsWith(g + '.')) setUnit(null);
-                      }}
+                      onClick={() => chooseGrade(g)}
                     >
                       Grade {g}
                     </button>
@@ -171,7 +189,7 @@ export default function Welcome({ units }: { units: WelcomeUnit[] }) {
                 {units
                   .filter((u) => u.code.startsWith(grade + '.'))
                   .map((u) => (
-                    <button key={u.code} type="button" className={s.unitBtn} aria-pressed={unit === u.code} onClick={() => setUnit(u.code)}>
+                    <button key={u.code} type="button" className={s.unitBtn} aria-pressed={unit === u.code} onClick={() => chooseUnit(u.code)}>
                       <span className={s.unitNo}>Unit {u.code.split('.')[1]}</span>
                       <span className={s.unitText}>
                         <span className={s.unitTitle}>{u.title}</span>
@@ -189,7 +207,7 @@ export default function Welcome({ units }: { units: WelcomeUnit[] }) {
       <div className={s.foot}>
         <div className={s.footIn}>
           {href && chosen && picked ? (
-            <Link className={s.go} href={href} onClick={remember}>
+            <Link className={s.go} href={href} onClick={() => remember({})}>
               Open {chosen.label} · Unit {picked.code.split('.')[1]} →
             </Link>
           ) : (

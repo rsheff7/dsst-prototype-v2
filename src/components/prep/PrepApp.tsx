@@ -13,6 +13,7 @@ import { findRoutine } from '@/lib/u3/routines';
 import { LEVELS, bandsForLevels, levelName } from '@/lib/prep/levelTiers';
 import type { WidaLevel } from '@/lib/eld/types';
 import { ImCredit } from '@/components/u3/U3Notice';
+import { MathText } from '@/components/u3/MathText';
 import { u3ToPrepModel } from '@/lib/u3/toPrepModel';
 import type { U3Lesson } from '@/lib/u3/types';
 import LessonPathway from '@/components/tools/LessonPathway';
@@ -270,7 +271,9 @@ export default function PrepApp({ lesson, u3 }: { lesson?: PrepLesson; u3?: U3Le
               <h3>Where the lesson lands</h3>
             </header>
             <div className={cx(s.card, s.stack)}>
-              <p>{m.destination}</p>
+              <p>
+                <MathText>{m.destination}</MathText>
+              </p>
               {m.crux && (
                 <p className={cx(s.muted, s.small)}>
                   <b>Crux</b>, the moment the lesson turns on: {activityName(m.crux)}

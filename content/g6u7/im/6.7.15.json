@@ -1,0 +1,310 @@
+{
+ "code": "6.7.15",
+ "title": "Shapes on the Coordinate Plane",
+ "section": "The Coordinate Plane",
+ "goals": [
+  {
+   "text": "Determine the total length of multiple horizontal and vertical segments in the coordinate plane that are connected end-to-end.",
+   "modes": []
+  },
+  {
+   "text": "Draw a polygon in the coordinate plane given the coordinates for its vertices.",
+   "modes": []
+  },
+  {
+   "text": "Explain (orally) that coordinates can be a useful way of describing geometric figures or modeling real-world locations.",
+   "modes": [
+    "orally"
+   ]
+  }
+ ],
+ "targets": [
+  "I can find the lengths of horizontal and vertical segments in the coordinate plane.",
+  "I can plot polygons on the coordinate plane when I have the coordinates for the vertices."
+ ],
+ "narrative": [
+  "In this lesson, students apply their understanding of rational coordinates and distance in the coordinate plane to construct polygons and navigate a maze. Students plot coordinates in all four quadrants and find horizontal and vertical distances."
+ ],
+ "materials": [
+  "Colored pencils",
+  "Graph paper"
+ ],
+ "preparation": [
+  "Provide students access to graph paper and colored pencils for the lesson synthesis or upon request during the lesson."
+ ],
+ "standards": {
+  "buildingOn": [
+   "5.G.A.1",
+   "6.G.A.3"
+  ],
+  "addressing": [
+   "6.G.A.3",
+   "6.NS.C.6.c",
+   "6.NS.C.8"
+  ],
+  "buildingTowards": [
+   "6.G.A.3",
+   "6.NS.C.8"
+  ]
+ },
+ "activities": [
+  {
+   "id": "15.1",
+   "slot": "warm-up",
+   "title": "Figuring Out The Coordinate Plane",
+   "minutes": 5,
+   "purpose": null,
+   "purposeEvidence": null,
+   "routines": [
+    "Anticipate, Monitor, Select, Sequence, Connect",
+    "Think Pair Share"
+   ],
+   "fivePractices": true,
+   "alignment": {
+    "buildingOn": [
+     "5.G.A.1"
+    ],
+    "addressing": [],
+    "buildingTowards": [
+     "6.G.A.3",
+     "6.NS.C.8"
+    ]
+   },
+   "narrative": [
+    "The purpose of this warm-up is for students to review properties of figures and polygons within the context of graphing points in the coordinate plane.",
+    "As the students work, monitor and select students with different figures, some that are polygons and some that are not, to share during the whole-class discussion. The focus of the whole-class discussion should be on the properties of a polygon."
+   ],
+   "launch": [
+    "Arrange students in groups of 2. Give students 2 minutes of quiet work time. After the 2 minutes, tell students to share their figure with their partner to check if it has at least three of the listed properties. Follow with a whole group discussion."
+   ],
+   "task": [
+    "[image: A coordinate plane with the origin labeled “O”. The numbers 0 through 18 are indicated on the horizontal axis and the numbers 0 through 14 are indicated on the vertical axis.] [image: Expand image]",
+    "Draw a figure in the coordinate plane with at least three of following properties:",
+    "6 vertices",
+    "Exactly 1 pair of parallel sides",
+    "At least 1 right angle",
+    "2 sides with the same length",
+    "Is your figure a polygon? Explain how you know."
+   ],
+   "response": [
+    "a. Answers vary. Sample strategy: Start with two segments of equal lengths that meet at a right angle. This takes care of 2 requirements. To reach a third requirement, just choose 3 other points and connect them to the existing vertices so that there are 6 total vertices.",
+    "b. Answers vary."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Ask selected students to share their figure and its properties. Display these figures for all to see. After each student shares, ask the class if it is a polygon and how they know.",
+    "Defining characteristics of a polygon that should be emphasized during the discussion are:",
+    "It is composed of line segments.",
+    "Each line segment meets one and only one other line segment at each end.",
+    "The line segments never intersect each other except at their endpoints.",
+    "It lays flat on the coordinate plane."
+   ],
+   "extension": null,
+   "ell": [],
+   "access": []
+  },
+  {
+   "id": "15.2",
+   "slot": "activity",
+   "title": "Plotting Polygons",
+   "minutes": 15,
+   "purpose": "mastery",
+   "purposeEvidence": "The purpose of this task is for students to practice plotting points in the coordinate plane to make polygons.",
+   "routines": [
+    "MLR8: Discussion Supports"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [
+     "6.G.A.3"
+    ],
+    "addressing": [
+     "6.NS.C.6.c"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "The purpose of this task is for students to practice plotting points in the coordinate plane to make polygons."
+   ],
+   "launch": [
+    "Arrange students in groups of 2. Give students 8 minutes quiet work time, 4 minutes for partner discussion, followed by whole-class discussion.",
+    "Students using digital materials will plot points and create polygons with a digital applet."
+   ],
+   "task": [
+    "Here are the coordinates for four polygons. Plot them on the coordinate plane, connect the points in the order that they are listed, and label each polygon with its letter name.",
+    "Polygon A: \\((\\text-7, 4), (\\text-8, 5), (\\text-8, 6), (\\text-7, 7), (\\text-5, 7), (\\text-5,5), (\\text-7, 4)\\)",
+    "Polygon B: \\((4, 3), (3, 3), (2, 2), (2, 1), (3, 0), (4, 0), (5, 1), (5, 2), (4, 3)\\)",
+    "Polygon C: \\((\\text-8, \\text-5), (\\text-8, \\text-8), (\\text-5, \\text-8), (\\text-5, \\text-5), (\\text-8, \\text-5)\\)",
+    "Polygon D: \\((\\text-5, 1), (\\text-3, \\text-3), (\\text-1, \\text-2), (0, 3), (\\text-3, 3), (\\text-5, 1)\\)",
+    "[image: Blank coordinate plane, origin O, horizontal axis negative 10 to 10 by twos, vertical axis negative 8 to 8 by twos.] [image: Expand image]"
+   ],
+   "response": [
+    "[image: The four polygons plotted on a coordinate plane, -10 to 10 on the horizontal axis and -8 to 8 on the vertical axis. Polygon A is a hexagon with vertices (-7, 4), (-8, 5), (-8, 6), (-7, 7), (-5, 7) and (-5, 5). Polygon B is an octagon with vertices (4, 3), (3, 3), (2, 2), (2, 1), (3, 0), (4, 0), (5, 1) and (5, 2). Polygon C is a square with vertices (-8, -5), (-8, -8), (-5, -8) and (-5, -5). Polygon D is a pentagon with vertices (-5, 1), (-3, -3), (-1, -2), (0, 3) and (-3, 3).]"
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "The purpose of the discussion is to emphasize the connection between numbers, the coordinate plane, and geometry. To highlight these connections, ask:",
+    "“How is the coordinate plane related to the number line?” (The coordinate plane has two axes that are both number lines.)",
+    "“How are we able to make polygons in the coordinate plane?” (The vertices of a polygon are plotted as points in the coordinate plane.)",
+    "Complete the connection by explaining to students that the coordinate plane allows us to describe shapes and geometry in terms of numbers. This is how computers are able to create 2 and 3 dimensional images even though they can only interpret numbers."
+   ],
+   "extension": {
+    "task": [
+     "Find the area of Polygon D in this activity."
+    ],
+    "response": [
+     "19.5 square units. There are many possible approaches to this problem: students can partition the polygon into squares and right triangles, or they can draw a rectangle around the polygon, then subtract the area outside the polygon from the area of the rectangle."
+    ]
+   },
+   "ell": [
+    {
+     "routine": "MLR8: Discussion Supports",
+     "phase": "synthesis",
+     "domains": [
+      "speaking"
+     ],
+     "principles": [
+      "cultivate-conversation"
+     ],
+     "text": "Speaking: MLR8 Discussion Supports. Use this routine to amplify mathematical uses of language to communicate about the relationship between between numbers, the coordinate plane, and geometry. As students share the connections they notice, revoice their statements using appropriate mathematical language, such as “points in the coordinate plane” or “the two axes of the coordinate plane.”",
+     "principleLine": "Design Principle(s): Cultivate conversation"
+    }
+   ],
+   "access": [
+    {
+     "area": "Engagement",
+     "title": "Provide Access by Recruiting Interest",
+     "text": "Engagement: Provide Access by Recruiting Interest. Leverage choice around perceived challenge. Invite students to select 2–3 of the polygons to plot on the coordinate plane. Chunking this task into more manageable parts may also benefit students who benefit from additional processing time.",
+     "supports": [
+      "Organization",
+      "Attention",
+      "Social-emotional skills"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "15.3",
+   "slot": "activity",
+   "title": "Four Quadrants of A-Maze-ing",
+   "minutes": 15,
+   "purpose": "application",
+   "purposeEvidence": "The purpose of this task is for students to practice plotting coordinates in all four quadrants and find horizontal and vertical distances between coordinates in a puzzle.",
+   "routines": [
+    "MLR5: Co-Craft Questions"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.G.A.3",
+     "6.NS.C.8"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "The purpose of this task is for students to practice plotting coordinates in all four quadrants and find horizontal and vertical distances between coordinates in a puzzle. In past activities, students have been told the scale for the distance between grid lines, but here they must determine that each grid square has length 2 from the information given."
+   ],
+   "launch": [
+    "Arrange students in groups of 2. Tell students that they should not assume that each grid box is 1 unit. Give students 10 minutes quiet work time and 2 minutes for partner discussion. Follow with whole-class discussion.",
+    "Students using digital materials will be able to create a path through the maze by plotting points with an applet."
+   ],
+   "task": [
+    "The following diagram shows Andre’s route through a maze. He started from the lower right entrance.",
+    "[image#2: A maze on a coordinate plane. Please ask for additional help.] [image: Expand image]",
+    "What are the coordinates of the first two and the last two points of his route?",
+    "How far did he walk from his starting point to his ending point? Show how you know.",
+    "Jada went into the maze and stopped at \\((\\text-7, 2)\\).",
+    "Plot that point and other points that would lead her out of the maze (through the exit on the upper left side).",
+    "How far from \\((\\text-7, 2)\\) must she walk to exit the maze? Show how you know."
+   ],
+   "response": [
+    "a. i. The coordinates of the first two points are \\((12, \\text-8)\\) and \\((4, \\text-8)\\). The coordinates of the last two points are \\((\\text-4, 8)\\) and \\((\\text-12, 8)\\).",
+    "ii. 80 units. Sample explanation: Counting grid squares as steps, Andre went 40 steps. Each step was 2 units, so the journey was a total of 80 units.",
+    "b. i. Jada's path is \\((\\text-7, 2)\\), \\((\\text-4, 2)\\), \\((\\text-4, 8)\\), \\((\\text-12, 8)\\).",
+    "ii. Jada's path is 17 units. Sample explanation: Counting grid squares as steps, Jada went 8.5 steps. Each step was 2 units, so the journey was a total of 17 units."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "The key idea is that it is possible to find distances and describe situations involving movement using the coordinate plane. This abstraction is important to appreciate because it means we can use numbers (in this case, pairs of numbers in the coordinate plane) to model situations that involve distance or movement. This will play a key role in later studies.To highlight these ideas, consider asking:",
+    "How were you or your partner able to find the coordinates in the maze? Did you come up with any strategies or shortcuts?",
+    "How did you find the distances that Andre and Jada traveled?",
+    "What other situations involving movement could be represented with a coordinate plane?",
+    "Students may come up with examples like board games, maps, and perhaps even 3-dimensional examples."
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR5: Co-craft Questions",
+     "phase": "launch",
+     "domains": [
+      "conversing"
+     ],
+     "principles": [
+      "optimize-output",
+      "maximize-meta-awareness"
+     ],
+     "text": "Conversing: MLR5 Co-craft Questions. Display only the picture of the maze and ask pairs of students to write possible mathematical questions about the situation. This is an opportunity for students to think about and relate to previous questions from previous lessons. Then, invite pairs to share their questions with the class. This helps students produce the language of mathematical questions and talk about the coordinate grid and the points on the maze.",
+     "principleLine": "Design Principle(s): Optimize output (for explanation); Maximize meta-awareness"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Internalize Comprehension",
+     "text": "Representation: Internalize Comprehension. Check in with students after the first 2–3 minutes of work time. Check to make sure students have selected appropriate coordinates for the first points of Andre’s route through the maze.",
+     "supports": [
+      "Conceptual processing",
+      "Organization"
+     ]
+    }
+   ]
+  }
+ ],
+ "lessonSynthesis": [
+  "Challenge students to create a drawing with a perimeter of 30 units using a continuous path of horizontal and vertical line segments. Ask students to identify the coordinates of vertices and justify that the perimeter is the given length. If time allows, arrange students in groups of 2 and ask them to draw their partner's figure in a coordinate plane with only verbal information and no coordinates. Students can check their drawing by asking for the exact coordinates. Ask students to explain why coordinates are useful for communicating information about flat space. Consider displaying student work for all to see throughout the rest of the unit. It may be interesting for students to see the variety of figures that all have a perimeter of 30 units."
+ ],
+ "coolDown": {
+  "id": "15.4",
+  "title": "Perimeter of A Polygon",
+  "minutes": 5,
+  "task": [
+   "a. Plot the following points on the coordinate plane and connect them to create a polygon.",
+   "\\(A = (1, 3)\\)",
+   "\\(B = (3, 3)\\)",
+   "\\(C = (3, \\text-2)\\)",
+   "\\(D = (\\text-2, \\text-2)\\)",
+   "\\(E = (\\text-2, 0)\\)",
+   "\\(F = (0, 0)\\)",
+   "\\(G = (0, 2)\\)",
+   "\\(H = (1, 2)\\)",
+   "\\(I = (1, 3)\\)",
+   "[image: A blank coordinate plane, -7 to 7 by ones on the horizontal axis and -5 to 5 by ones on the vertical axis.]",
+   "b. Find the perimeter of the polygon."
+  ],
+  "response": [
+   "a.",
+   "[image: The polygon plotted on a coordinate plane, with segments connecting, in order, A (1, 3), B (3, 3), C (3, -2), D (-2, -2), E (-2, 0), F (0, 0), G (0, 2), H (1, 2) and back to A (1, 3).]",
+   "b. The perimeter is 20 units."
+  ]
+ },
+ "summary": [
+  "We can use coordinates to find lengths of segments in the coordinate plane.",
+  "[image: Coordinate plane, origin O, axes labeled by ones.] [image: Expand image]",
+  "Description: <p>Coordinate plane, origin O, axes labeled by ones. Segments connecting, in order, (negative 2 comma 2), (4 comma 2), (4 comma negative 1), (1 comma negative 1), (1 comma negative 4), (negative 2 comma negative 4), (negative 2 comma 2).</p>",
+  "For example, we can find the perimeter of this polygon by finding the sum of its side lengths. Starting from \\((\\text-2, 2)\\) and moving clockwise, we can see that the lengths of the segments are 6, 3, 3, 3, 3, and 6 units. The perimeter is therefore 24 units.",
+  "In general:",
+  "If two points have the same \\(x\\)-coordinate, they will be on the same vertical line, and we can find the distance between them.",
+  "If two points have the same \\(y\\)-coordinate, they will be on the same horizontal line, and we can find the distance between them."
+ ],
+ "vocabulary": {
+  "receptive": [],
+  "productive": []
+ },
+ "languageUses": [],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/1/7/15/index.html",
+  "https://im.kendallhunt.com/MS/teachers/1/7/15/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 6 Unit 7 (CC BY), transcribed from page images"
+ ]
+}

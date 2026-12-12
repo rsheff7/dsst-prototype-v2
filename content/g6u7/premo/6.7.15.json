@@ -1,0 +1,397 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file.",
+  "Crux is 15.3 (the maze). It is where IM’s first goal happens: the total length of horizontal and vertical segments connected end to end. It is also the only place students must work out the scale: “here they must determine that each grid square has length 2.” The cool-down tests the same goal (a perimeter). 15.2 is practice plotting, in IM’s own words, so it is not the crux.",
+  "Task purposes: 15.2 is read as mastery (“to practice plotting points”); 15.3 as application (a puzzle that applies coordinates and distance, with a scale to work out). A reviewer could call 15.3 mastery too, since IM also says “practice.”",
+  "CLO is built on IM goal 1 (total length of horizontal and vertical segments connected end to end), because the cool-down tests it: plot A to I and find the perimeter, 20 units. Goal 2 (draw a polygon from coordinates) is 15.2 and the cool-down’s part a. Goal 3 (explain orally why coordinates are useful) is IM’s lesson synthesis.",
+  "Testable object: Andre’s first two points, (12, -8) and (4, -8). IM’s own access support says to check them after the first 2–3 minutes. A student who counts each grid box as 1 unit writes (6, -4) and (2, -4), and then gets 40 units for the route; the distance question tests the scale again.",
+  "IM gives no anticipated misconceptions for this lesson. m6 rests on IM’s launch line (“should not assume that each grid box is 1 unit”), so it is marked from IM. m4 and m5 come from IM’s MLR5 support for 15.3 and the routine catalog. Premo’s moments: m1, m2, m3, m7, m8, m9.",
+  "Upstream: two rehearsed moments in 15.2 (reading a pair backwards, and dropping a sign), because reading Andre’s points is plotting in reverse. Four rehearsed at the crux: running Co-Craft Questions, its breakdown, the first points, and the language moment. m7 (the straight gap from start to end) is on the plan’s cards but not in the six.",
+  "Math checked. Maze corners (-11, 15), (11, 15), (-11, -15), (11, -15); 22 units across 11 boxes, so 2 units per box. Andre’s route read from the TG image: (12, -8), (4, -8), (4, 2), (10, 2), (10, 4), (2, 4), (2, 0), (-2, 0), (-2, -4), (-10, -4), (-10, -2), (-4, -2), (-4, 8), (-12, 8); segments 8, 10, 6, 2, 8, 4, 4, 4, 8, 2, 6, 10, 8 = 80 units, 40 boxes. Jada: 3 + 6 + 8 = 17 units, 8.5 boxes. Counting boxes as 1 unit gives (6, -4) and (2, -4). Start to end straight across is 24 units in x and 16 in y.",
+  "15.2: A has 6 vertices, B 8, C 4 (a 3 by 3 square), D 5. Polygon D’s area is 19.5 square units (shoelace formula; IM’s extension answer). Swapping (-7, 4) gives (4, -7). Cool-down: AB 2, BC 5, CD 5, DE 2, EF 2, FG 2, GH 1, HI 1; perimeter 20.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person. Andre’s full route is not in IM’s answer; it was read from the image and checked against IM’s 80 units.",
+  "IM’s text quirks, kept as written: 15.1 “at least three of following properties” (no “the”), the MLR8 support’s “between between,” and 15.3’s synthesis “studies.To.” IM writes the support’s routine as “Co-craft Questions”; the catalog name is “Co-Craft Questions.”"
+ ],
+ "crux": "15.3",
+ "cruxWhy": "15.3 is where students find the total length of horizontal and vertical segments, IM’s first goal. They must also work out that each grid box is 2 units. The cool-down tests the same goal with a perimeter.",
+ "object": {
+  "name": "Andre’s first two points",
+  "what": "The coordinates each student writes for where Andre’s route starts and first turns: (12, -8) and (4, -8). They show whether the student read each grid box as 2 units. How far Andre walked tests that scale again."
+ },
+ "goal": "Students find the total length of a path of horizontal and vertical segments in the coordinate plane, using coordinates and the grid’s scale. They plot polygons from the coordinates of their vertices.",
+ "rigorCheck": "Does every student still write Andre’s first two points, work out what a grid box is worth, and add up his route?",
+ "watchFor": {
+  "15.1": "A student calls a figure with crossing sides a polygon: “It has 6 vertices.”",
+  "15.2": "A student plots (-7, 4) as 4 right and 7 down: the pair read backwards.",
+  "15.3": "A student writes (6, -4) for Andre’s start: each grid box counted as 1 unit."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "15.1",
+   "kind": "student-thinking",
+   "see": "A student shows a figure whose sides cross in the middle: “It has 6 vertices, so it’s a polygon.”",
+   "means": "They met a listed property. A polygon’s sides meet only at their ends, and the crossing point is not a vertex.",
+   "say": "Where do your sides cross? Is that a vertex?",
+   "dont": "Tell them it isn’t a polygon.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m2",
+   "activityId": "15.2",
+   "kind": "student-thinking",
+   "see": "For Polygon A’s first point, (-7, 4), a student counts 4 to the right, then 7 down.",
+   "means": "They know a point needs two moves. They read the pair backwards: the first number is left or right, the second up or down.",
+   "say": "Which number in (-7, 4) tells you left or right?",
+   "dont": "Move the dot for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked which number gives left or right",
+    "Had them redo the point from the origin",
+    "Didn’t move the dot for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "15.2",
+   "kind": "student-thinking",
+   "see": "A student draws Polygon C above the x-axis. Its first point, (-8, -5), sits 5 up instead of 5 down.",
+   "means": "They found -8 on the x-axis correctly. They dropped the second sign, so a point in quadrant III landed in quadrant II.",
+   "say": "Is -5 above or below the x-axis?",
+   "dont": "Tell them all of Polygon C goes in the bottom left.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked about the sign of the second number",
+    "Sent them to the y-axis as a number line",
+    "Didn’t name the quadrant for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "15.3",
+   "kind": "run-routine",
+   "routine": "MLR5: Co-Craft Questions",
+   "see": "The maze is up with IM’s questions covered. Pairs have paper to write on.",
+   "means": "Co-Craft Questions has pairs ask math questions about the maze before IM’s appear. Questions about coordinates and distance set up the task.",
+   "say": "What math questions could you ask about Andre’s route?",
+   "runSheet": [
+    {
+     "step": "Display only the picture of the maze, with IM’s questions covered."
+    },
+    {
+     "step": "Pairs write possible mathematical questions about the maze."
+    },
+    {
+     "step": "Pairs share questions with the class. Write a few on the board."
+    },
+    {
+     "step": "Highlight questions about coordinates, distance, or what one grid box is worth."
+    },
+    {
+     "step": "Reveal IM’s questions. Ten minutes of quiet work, then 2 minutes with a partner.",
+     "minutes": 12
+    }
+   ],
+   "dont": "Show IM’s questions with the maze.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Display only the picture of the maze and ask pairs of students to write possible mathematical questions about the situation.",
+   "rehearse": true,
+   "criteria": [
+    "Showed the maze without IM’s questions",
+    "Had pairs write questions before sharing",
+    "Highlighted questions about coordinates or distance"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "15.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR5: Co-Craft Questions",
+   "see": "Pairs write “How do you get out?” and “Is it hard?” Nobody asks about a number.",
+   "means": "Co-Craft Questions asks for mathematical questions. Without them, pairs meet the coordinates and distances cold.",
+   "say": "What could we count or measure in this maze?",
+   "dont": "Read IM’s questions to them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "This helps students produce the language of mathematical questions and talk about the coordinate grid and the points on the maze.",
+   "rehearse": true,
+   "criteria": [
+    "Asked what could be counted or measured",
+    "Pointed them to the grid and the corner labels",
+    "Didn’t read IM’s questions out"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "15.3",
+   "kind": "student-thinking",
+   "see": "For Andre’s first two points, a student writes (6, -4) and (2, -4).",
+   "means": "They counted grid boxes from the origin correctly. They took each box as 1 unit, but the corner labels make each box 2.",
+   "say": "How many boxes from -11 to 11? How many units?",
+   "dont": "Tell them each box is 2.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Tell students that they should not assume that each grid box is 1 unit.",
+   "rehearse": true,
+   "criteria": [
+    "Sent them to the corner labels",
+    "Had them find what one box is worth",
+    "Didn’t give them the scale"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "15.3",
+   "kind": "student-thinking",
+   "see": "For how far Andre walked, a student writes: “24 units. He went from 12 to -12.”",
+   "means": "They found the gap across 0 correctly. IM asks how far he walked along his route, not how far apart the ends are.",
+   "say": "Did Andre walk straight there? Trace his route.",
+   "dont": "Tell them to add up every segment.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m8",
+   "activityId": "15.3",
+   "kind": "student-thinking",
+   "see": "For Jada’s walk, a student counts 8 boxes and writes 16 units.",
+   "means": "From (-7, 2) to (-4, 2) is a box and a half, 3 units. They rounded it to one box.",
+   "say": "How many units from -7 to -4?",
+   "dont": "Tell them the first part is 3 units.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m9",
+   "activityId": "15.3",
+   "kind": "language",
+   "routine": "MLR5: Co-Craft Questions",
+   "see": "Asked how long Andre’s first part is, a student traces from (12, -8) to (4, -8): “This one is 4.”",
+   "means": "They counted the boxes right. The words for a horizontal segment, its points and its length in units aren’t there yet.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me where it starts and stops. How many units?",
+     "move": "They point to each end, read its coordinates, and say the length with their support. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They trace the segment with a finger and tap once per box, then hold up two fingers for each box."
+    },
+    "developing": {
+     "say": "What do the two points share? How long is it?",
+     "move": "With their support, they tell a partner the two points, the direction and the length in units. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They circle the same y-coordinate in both points and mark the segment’s length above it."
+    },
+    "expanding": {
+     "say": "Why is it horizontal? How do the coordinates give its length?",
+     "move": "They explain it in their own words, then make it clearer once after a partner’s question. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They label both points and write the segment’s length in units beside it."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level for the points and the length",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "15.1",
+   "type": "error",
+   "says": "“It has 6 vertices, so it’s a polygon,” for a figure whose sides cross.",
+   "why": "They checked the listed properties, not what makes a polygon.",
+   "shows": "They can draw to a list of properties. Sides meeting only at their ends is the step left.",
+   "from": "premo"
+  },
+  {
+   "activityId": "15.1",
+   "type": "build",
+   "says": "“Two sides the same length that meet at a right angle. That’s two properties already.”",
+   "why": "They build the figure one property at a time.",
+   "shows": "IM’s own strategy: start with two equal segments at a right angle.",
+   "from": "im",
+   "evidence": "Start with two segments of equal lengths that meet at a right angle."
+  },
+  {
+   "activityId": "15.2",
+   "type": "error",
+   "says": "(-7, 4) plotted at 4 right and 7 down.",
+   "why": "The pair is read backwards.",
+   "shows": "They know a point takes two moves. Which number goes first is the step left.",
+   "from": "premo"
+  },
+  {
+   "activityId": "15.2",
+   "type": "error",
+   "says": "Polygon C drawn above the x-axis, with (-8, -5) at 5 up.",
+   "why": "The second sign is dropped.",
+   "shows": "They place -8 correctly. Reading the y-axis as a number line is the step left.",
+   "from": "premo"
+  },
+  {
+   "activityId": "15.2",
+   "type": "almost",
+   "says": "Every point of Polygon A in place, but joined in a different order, so two sides cross.",
+   "why": "They plotted first and joined the dots by eye.",
+   "shows": "Their plotting is right. Connecting in the listed order is the fix.",
+   "from": "premo"
+  },
+  {
+   "activityId": "15.2",
+   "type": "build",
+   "says": "“The coordinate plane is two number lines.”",
+   "why": "They connect the axes to the number lines of earlier lessons.",
+   "shows": "IM’s answer to how the coordinate plane relates to the number line.",
+   "from": "im",
+   "evidence": "The coordinate plane has two axes that are both number lines."
+  },
+  {
+   "activityId": "15.2",
+   "type": "stretch",
+   "says": "“Polygon D is 19.5 square units: the rectangle around it, minus the triangles outside.”",
+   "why": "They use the grid to find area, not only to plot.",
+   "shows": "IM’s extension, with one of IM’s two approaches.",
+   "from": "im",
+   "evidence": "draw a rectangle around the polygon, then subtract the area outside the polygon from the area of the rectangle."
+  },
+  {
+   "activityId": "15.3",
+   "type": "error",
+   "says": "(6, -4) and (2, -4) for Andre’s first two points.",
+   "why": "Each grid box is taken as 1 unit.",
+   "shows": "They count boxes from the origin correctly. Reading the scale from the labels is the step left.",
+   "from": "im",
+   "evidence": "Tell students that they should not assume that each grid box is 1 unit."
+  },
+  {
+   "activityId": "15.3",
+   "type": "error",
+   "says": "“24 units. He went from 12 to -12.”",
+   "why": "“From his starting point to his ending point” is read as the gap between them.",
+   "shows": "They find a distance across 0. Following the route is the step left.",
+   "from": "premo"
+  },
+  {
+   "activityId": "15.3",
+   "type": "almost",
+   "says": "“40 units” for Andre’s walk.",
+   "why": "They counted the boxes along the route, then stopped.",
+   "shows": "They followed the whole route. Each box is 2 units is the step left.",
+   "from": "premo"
+  },
+  {
+   "activityId": "15.3",
+   "type": "build",
+   "says": "“Each box is 2, because 11 boxes go from -11 to 11.”",
+   "why": "They read the scale from the corner labels.",
+   "shows": "What IM says students must work out here.",
+   "from": "im",
+   "evidence": "here they must determine that each grid square has length 2 from the information given."
+  },
+  {
+   "activityId": "15.3",
+   "type": "stretch",
+   "says": "“(2, 0) to (-2, 0) is 4 units: 2 to 0, then 0 to -2.”",
+   "why": "They find a length across an axis from the coordinates, without counting boxes.",
+   "shows": "Distance as two distances from 0, from the absolute value lessons.",
+   "from": "premo"
+  },
+  {
+   "activityId": "15.3",
+   "type": "language",
+   "says": "“He goes this way, then down, then over.”",
+   "why": "The route is clear to them; the words are not yet there.",
+   "shows": "They can follow the path. “Horizontal,” “vertical” and the coordinates name each part.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Students see Andre’s route through a maze whose corners are labeled. They write the coordinates of his first two points, then find how far he walked.",
+  "question": "What will most students write for Andre’s first two points?",
+  "countQuestion": "How many students will write (12, -8) and (4, -8)?",
+  "countUnit": "students will write (12, -8) and (4, -8).",
+  "tell": "If few do, they counted each grid box as 1 unit. That’s why you’ll rehearse the student who writes (6, -4): the fifth moment.",
+  "activityIds": [
+   "15.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR5: Co-Craft Questions",
+  "phase": "launch",
+  "produceToday": [
+   "horizontal",
+   "vertical",
+   "coordinates",
+   "total length",
+   "units",
+   "grid box"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "When the maze is shown, they point to a corner label or a part of the route and ask “How many?” or “Where?” in words or by pointing. They can work it out first in any language they share with a partner.",
+    "frame": "From ___ to ___ is ___ boxes, so it is ___ units.",
+    "does": "They can point to a point on the grid and count boxes along a line.",
+    "reaching": "Giving a segment’s length in units, not boxes.",
+    "stretch": "The segment is ___ because the two points have the same ___."
+   },
+   "developing": {
+    "entry": "They write one question about the maze’s coordinates or distances, then compare it with a partner’s. They can work it out first in any language they share with a partner.",
+    "frame": "The points ___ and ___ have the same ___, so the segment is ___ and it is ___ units long.",
+    "does": "They can tell a partner, in short phrases, where a point is and which way the route goes.",
+    "reaching": "Naming a segment by its two points, its direction and its length in units.",
+    "stretch": "Each grid box is ___ units because the labels ___ and ___ are ___ boxes apart."
+   },
+   "expanding": {
+    "entry": "They write a question that needs two steps, like how far Andre walked, and sharpen it once with a partner. They can work it out first in any language they share with a partner.",
+    "frame": "Since ___ and ___ share the same ___, the segment is ___, so its length is the distance from ___ to ___, which is ___ units.",
+    "does": "They can explain in their own words how they followed Andre’s route.",
+    "reaching": "Explaining a total length from coordinates and the grid’s scale.",
+    "stretch": "Adding every horizontal and vertical segment gives a total length of ___ units, whereas the straight gap is only ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "15.1",
+   "note": "Keep it to 5 minutes: share two figures, one polygon and one that isn’t."
+  },
+  {
+   "activityId": "15.2",
+   "note": "If time is short, students plot 2–3 polygons, as IM’s access support suggests. Keep Polygon C or D: they have negative coordinates."
+  },
+  {
+   "activityId": "15.3",
+   "note": "IM gives 15 minutes. Co-Craft Questions and Three Reads add about 3; take them from 15.2. If still short, do Jada’s part together in the discussion."
+  }
+ ],
+ "neverCut": [
+  "Pairs writing questions before IM’s questions show",
+  "Every student writing Andre’s first two points",
+  "Finding what one grid box is worth",
+  "How far Andre walked, along his route"
+ ],
+ "inClass": {
+  "launch": "“Look at the corner labels. Don’t assume each grid box is 1 unit.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m5",
+   "m6",
+   "m9"
+  ]
+ },
+ "beforeClass": [
+  "Have graph paper and colored pencils ready (IM).",
+  "For 15.3: display the maze picture with IM’s questions covered, for the pairs’ questions.",
+  "Know the answers: Andre’s first two points (12, -8) and (4, -8), last two (-4, 8) and (-12, 8); 80 units; Jada 17 units.",
+  "Know the cool-down: the polygon A to I has a perimeter of 20 units."
+ ]
+}

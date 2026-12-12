@@ -5,7 +5,7 @@ import { LessonData, WristbandTile, WristbandActivity, WristbandLegendEntry, Act
 import { MLRS } from '@/lib/mlrs';
 import MlrChip from '@/components/shared/MlrChip';
 import ToolInfo from '@/components/shared/ToolInfo';
-import { activitySlot, activityHeading, activityShortLabel } from '@/lib/activityLabel';
+import { activitySlot, activityHeading, activityShortLabel, lessonCode } from '@/lib/activityLabel';
 
 const FRICTION_PILL: Record<WristbandTile['friction_type'], { bg: string; text: string; label: string }> = {
   math: { bg: 'var(--color-bridging-bg)', text: 'var(--color-bridging-text)', label: 'Math' },
@@ -67,7 +67,7 @@ export default function QuickRead({ lesson }: Props) {
       {/* Print-only lesson title */}
       <div className="hidden print:block mb-3">
         <p className="text-[7pt] font-bold uppercase tracking-[0.08em] text-ink-muted text-[12px]">
-          {lesson.meta.grade} · {lesson.meta.unit} · {lesson.meta.lesson_number} · {lesson.meta.total_time}
+          {[lessonCode(lesson.meta), lesson.meta.total_time].filter(Boolean).join(' · ')}
         </p>
         <p className="text-[11pt] font-bold text-ink leading-tight">{lesson.meta.lesson_title}</p>
       </div>

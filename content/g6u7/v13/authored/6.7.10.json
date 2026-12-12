@@ -1,0 +1,100 @@
+{
+  "code": "6.7.10",
+  "notes": [
+    "Draft, authored 2026-12-12 by Claude, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4): frame 1 “The inequality ___ means that ___ is ___ than ___, because ___.” and frame 2 “___ is less than ___, and ___ is less than ___, so ___ is less than ___.” The 10.2 strong sentence uses frame 1; 10.3 and the cool-down use both.",
+    "Math checked by hand: 10.1 3(12 + 5) = 51, 36 · 15 = 540; 1/3 · 3/4 = 1/4 = 3/4 · 2/6; 2 · 1.5 · 12 = 24 · 1.5 = 36 and 4 · 0.75 · 6 = 24 · 0.75 = 18. 10.2 -8 < 15, so -8 fails \\(15 < n\\); 10 fails \\(15 < n\\). 10.3 lower side heavier: \\(p < c\\), \\(s < p\\), so \\(s < c\\); \\(c + p > s\\). Cool-down 150 < h < a < 164, so 154.5, 160 and 162.5 can be Andre’s height; 150 and 164 cannot.",
+    "10.3 is the crux: its reads come from the plan’s Three Reads, so none are authored for it.",
+    "10.1 is a warm-up: no strong sentence, so the card shows IM’s own response (content review, section D).",
+    "Pairs: the plan’s misconception and back-pocket lists line up one to one for every activity, so the build pairs them in order; responses follow the same order."
+  ],
+  "clo": {
+    "content": "Students will write and interpret inequalities that compare two unknown weights, and link two inequalities to compare a third pair.",
+    "language": "Students will interpret inequalities out loud and in writing, using “inequality,” “heavier than,” “less than” and “hangs lower.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "The inequality \\(a > h\\) means that Andre is taller than Lin, because his height is greater than hers. Also \\(a < 164\\). 150 is less than \\(h\\), and \\(h\\) is less than \\(a\\), so 150 is less than \\(a\\): 154.5, 160 and 162.5 could be his height.",
+    "mathChecked": true
+  },
+  "activities": {
+    "10.1": {
+      "stamp": "Properties of operations can decide an equation without working it all out. \\(\\frac13 \\boldcdot \\frac34\\) and \\(\\frac34 \\boldcdot \\frac26\\) are the same numbers in a different order.",
+      "monitor": {
+        "directionsCfs": "Signal when you have decided true or false. Be ready to say how you know (IM).",
+        "grouping": "On their own: 1 minute of quiet think time for each equation, then whole class (IM).",
+        "strategies": "Who works out both sides, and who uses the structure: giving the 3 to each part, reordering, regrouping (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "True or false? How do you know?",
+          "Could you use the same reasoning on other problems like this one?",
+          "How could we make this equation true?",
+          "Do you agree or disagree? Why?"
+        ],
+        "stamps": [
+          "\\(3(12+5)\\) is \\(3 \\boldcdot 12 + 3 \\boldcdot 5\\): the 3 goes to each part, and the parts are added.",
+          "Changing the order or the grouping of factors doesn’t change a product."
+        ]
+      },
+      "responses": [
+        "Ask: “You gave the 3 to each part. Then add or multiply?” Let the student work out both sides, 51 and 540, and mark it false.",
+        "Ask: “Before you multiply, what do you notice about both sides?” Let the student regroup to \\(24 \\boldcdot 1.5\\) and \\(24 \\boldcdot 0.75\\) and decide."
+      ]
+    },
+    "10.2": {
+      "stamp": "The context can limit the solutions. \\(15 < n\\) means Noah scored more than 15 points, and a score is a whole number, 0 or more.",
+      "strongSentence": "The inequality \\(15 < n\\) means that Noah’s score is more than 15 points, because 15 is less than \\(n\\). So -8 can’t be his score: it is less than 15, and a score can’t be below 0.",
+      "mathChecked": true,
+      "monitor": {
+        "directionsCfs": "Answer in words about the game: “Noah scored ___ than ___ points.” Then draw both number lines.",
+        "grouping": "On their own: 10 minutes of quiet work time, then whole class (IM).",
+        "strategies": "Who reads \\(15 < n\\) as more than 15 (IM), which way each number line is shaded, and who rules out -8."
+      },
+      "synthesis": {
+        "prompts": [
+          "This number line for \\(15 < n\\) is drawn wrong, though the circle is right. What’s wrong?",
+          "Could a player have scored 1 point? \\(2\\frac12\\) points? 0 points? -3 points?",
+          "Is it reasonable for a player to score 200 points in a game?"
+        ],
+        "stamps": [
+          "A number can make an inequality true and still not make sense in the context.",
+          "Noah’s score is a whole number, more than 15 and less than 25."
+        ]
+      },
+      "responses": [
+        "Ask: “Pick a score that makes \\(15 < n\\) true. What did you pick?” Let the student test it, then say Noah scored more than 15.",
+        "Say: “It’s drawn wrong, though the circle is right.” Ask: “Is 10 a solution to \\(15 < n\\)?” Let a student reshade the line.",
+        "Ask: “Could Noah score -8 points in a basketball game?” Let the student say a score can’t be below 0, and -8 isn’t more than 15."
+      ]
+    },
+    "10.3": {
+      "stamp": "An inequality can compare two unknowns. On a hanger the lower side is heavier, so \\(p < c\\); with \\(s < p\\), the square is lighter than the circle.",
+      "strongSentence": "The inequality \\(s < p\\) means that the square is lighter than the pentagon, because the side with the pentagon hangs lower. \\(s\\) is less than \\(p\\), and \\(p\\) is less than \\(c\\), so \\(s\\) is less than \\(c\\).",
+      "mathChecked": true,
+      "monitor": {
+        "directionsCfs": "Look at which side hangs lower before you write. Say it with a frame: “The inequality ___ means that ___ is ___ than ___, because ___.”",
+        "grouping": "Pairs: 7 minutes of quiet work time, then 3–5 minutes to check with a partner and agree, then whole class (IM).",
+        "strategies": "Check in on the first hanger after 2–3 minutes (IM). Who reads the lower side as heavier, who links the inequalities in part c, and who disagrees with Andre."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you decide which shape was heavier?",
+          "Can you tell how the square and the circle compare? How do you know?",
+          "Do you agree with Andre? Why?",
+          "What other unknowns could we compare, like people’s heights or weights of backpacks?",
+          "A circle hangs opposite a pentagon and a square. Which side is heavier?"
+        ],
+        "stamps": [
+          "On a hanger the lower side is heavier, and an inequality can say which.",
+          "\\(s < p\\) and \\(p < c\\), so \\(s < c\\): two inequalities can compare shapes that never share a hanger."
+        ]
+      },
+      "responses": [
+        "Ask: “Which side pulls the hanger down? What does that tell you?” Let the student rewrite it as \\(s < p\\).",
+        "Ask: “Look at your two inequalities. Which shape is in both?” If they stall: “Is the square heavier or lighter than the pentagon?” Let the student link them.",
+        "Ask: “Which side hangs lower? Does Andre’s inequality say that?” Let the student disagree and write \\(c + p > s\\)."
+      ]
+    }
+  }
+}

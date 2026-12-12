@@ -149,7 +149,8 @@ export interface ImActivity {
   id: string;
   slot: Slot;
   title: string;
-  minutes: number;
+  /** Null where IM prints no time (project lessons such as 6.5.15). Show nothing then. */
+  minutes: number | null;
   /** Null for warm-ups and cool-downs: IM's eight purposes describe classroom activities. */
   purpose: TaskPurpose | null;
   purposeEvidence: Verbatim | null;

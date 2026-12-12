@@ -74,7 +74,9 @@ export function u3ToPrepModel(lesson: U3Lesson, bands: readonly ProficiencyBand[
   const cruxIdx = im.activities.findIndex((a) => a.id === premo.crux);
 
   // Timeline: IM's slots in IM's order, the cool-down last.
+  // Start times hold only while every earlier activity has IM's minutes (6.5.15 prints none).
   let t = 0;
+  let timed = true;
   const activities: PrepActivity[] = [];
   im.activities.forEach((a, i) => {
     activities.push({
@@ -83,7 +85,7 @@ export function u3ToPrepModel(lesson: U3Lesson, bands: readonly ProficiencyBand[
       label: a.id,
       title: a.title,
       role: a.slot === 'optional' ? '' : SLOT_LABEL[a.slot],
-      start: clock(t),
+      start: timed ? clock(t) : null,
       minutes: a.minutes,
       isCrux: a.id === premo.crux,
       // Only a real activity "sets up the crux"; a warm-up just comes first.
@@ -98,7 +100,8 @@ export function u3ToPrepModel(lesson: U3Lesson, bands: readonly ProficiencyBand[
       // IM's language routines for the activity, and where they sit.
       routineLine: a.ell.length ? a.ell.map((e) => `${routineTitle(e.routine)}, ${PHASE_WHEN[e.phase]}`).join(' · ') : undefined,
     });
-    t += a.minutes;
+    if (a.minutes == null) timed = false;
+    else t += a.minutes;
   });
   if (im.coolDown.id) {
     activities.push({
@@ -106,7 +109,7 @@ export function u3ToPrepModel(lesson: U3Lesson, bands: readonly ProficiencyBand[
       label: im.coolDown.id,
       title: im.coolDown.title ?? 'Cool-down',
       role: 'Cool-down',
-      start: clock(t),
+      start: timed ? clock(t) : null,
       minutes: im.coolDown.minutes,
       isCrux: false,
       focus: null,
@@ -119,8 +122,8 @@ export function u3ToPrepModel(lesson: U3Lesson, bands: readonly ProficiencyBand[
     });
     t += im.coolDown.minutes ?? 0;
   }
-  const required = im.activities.filter((a) => a.slot !== 'optional').reduce((n, a) => n + a.minutes, 0) + (im.coolDown.minutes ?? 0);
-  const optionalMin = im.activities.filter((a) => a.slot === 'optional').reduce((n, a) => n + a.minutes, 0);
+  const required = im.activities.filter((a) => a.slot !== 'optional').reduce((n, a) => n + (a.minutes ?? 0), 0) + (im.coolDown.minutes ?? 0);
+  const optionalMin = im.activities.filter((a) => a.slot === 'optional').reduce((n, a) => n + (a.minutes ?? 0), 0);
   const crux = activities.find((a) => a.isCrux) ?? null;
   const focusOf = (id: string): PrepScenario['focus'] => (id === premo.crux ? 'crux' : im.activities.findIndex((a) => a.id === id) < cruxIdx ? 'feeder' : 'after');
 
@@ -261,8 +264,10 @@ export function u3ToPrepModel(lesson: U3Lesson, bands: readonly ProficiencyBand[
       : undefined,
     cutWords: { heading: 'If you run short', note: 'What you can shorten or drop, and what each one protects.', summary: 'Cuts' },
     code: im.code,
-    gradeUnit: 'Grade 6 · Unit 3',
-    totalTime: optionalMin ? `${required}–${required + optionalMin} min` : `${required} min`,
+    // "6.5.4" → Grade 6 · Unit 5 (this was fixed to Unit 3 before more units were built).
+    gradeUnit: `Grade ${im.code.split('.')[0]} · Unit ${im.code.split('.')[1]}`,
+    // No time at all when IM prints none (a project lesson), rather than "0 min".
+    totalTime: !required && !optionalMin ? "" : optionalMin ? `${required}–${required + optionalMin} min` : `${required} min`,
     destination: premo.goal,
     idea: premo.goal,
     // IM's narrative, without the practice-standard tags (MP2, MP7) a teacher can't use at 9 pm.

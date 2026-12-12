@@ -6,7 +6,7 @@ import { LessonData, TeacherMove, ScenarioType, DecisionScenario, MlrRef } from 
 import { MlrNumber, MLRS } from '@/lib/mlrs';
 import ToolInfo from '@/components/shared/ToolInfo';
 import MlrChip from '@/components/shared/MlrChip';
-import { activitySlot, activityHeading } from '@/lib/activityLabel';
+import { activitySlot, activityHeading, lessonCode } from '@/lib/activityLabel';
 import EldProficiencyView from '@/components/shared/EldProficiencyView';
 import LevelSupports from '@/components/collab/LevelSupports';
 import { ImButton } from '@/components/collab/ImNotes';
@@ -483,7 +483,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
           Moments to watch for
         </h2>
         <p className="text-[13.5px] text-ink-muted leading-relaxed mb-2 max-w-[58ch]">
-          {lesson.meta.grade} · {lesson.meta.unit} · {lesson.meta.lesson_number} — {lesson.meta.lesson_title}
+          {lessonCode(lesson.meta)} — {lesson.meta.lesson_title}
         </p>
         <p className="text-[13.5px] text-ink-muted mb-8 leading-relaxed max-w-[58ch]">
           When you see one of these moments in class, take a second before you do anything. Try to name what is happening. That pause — even for just a beat — is how you get better at this.

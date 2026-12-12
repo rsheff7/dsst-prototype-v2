@@ -34,6 +34,8 @@
 .code { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--color-ink-muted); }
 .go { font-size: 13px; font-weight: 700; color: color-mix(in srgb, var(--color-accent) 80%, black); }
 .muted { color: var(--color-ink-muted); font-size: 14px; }
+.back { justify-self: start; font-size: 14px; font-weight: 600; color: var(--color-ink-muted); text-decoration: none; padding: 4px 0; }
+.back:hover { color: var(--color-ink); text-decoration: underline; }
 .unit details > summary { cursor: pointer; font-weight: 700; }
 .chips { display: flex; gap: 6px; flex-wrap: wrap; }
 .chip { font-size: 13px; padding: 3px 9px; border-radius: 999px; background: var(--color-surface-sunk); }

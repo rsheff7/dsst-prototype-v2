@@ -1,0 +1,162 @@
+{
+ "code": "6.7.10",
+ "status": "draft",
+ "reviewNotes": [
+  "Matched by Claude on 2026-12-12 for review. Each of Prep's 4B misconceptions (v13 pairs, by index) is linked to the Premo moment and pattern that describe the same student thinking.",
+  "10.1: pair 0 (the 3 given to both, then multiplied) = m11 and pattern 2; pair 1 (multiplying out every side) = m10, the True or False breakdown, no pattern. Strategy 0 (work out both sides, 51 and 540) = pattern 0; strategy 3 (1/3 is 2/6, a different order) = pattern 1, the stretch.",
+  "10.2: pair 0 (15 < n read as less than 15) = m1 and pattern 3; pair 1 (the flawed number line accepted) = m2, the Clarify, Critique, Correct breakdown, no pattern; pair 2 (-8 as a score) = m3 and pattern 6. Strategy 0 (each inequality read as a sentence about the score) = pattern 4. 'more': pattern 5 (15 named as a solution, the boundary; Prep has no misconception for it) and pattern 7 (“bigger,” language).",
+  "10.3: pair 0 (s > p, the higher square read as heavier) = m4 and pattern 8; pair 1 (can’t tell in part c) = m5 and pattern 10; pair 2 (agreeing with Andre) = m6 and pattern 9. Strategy 2 (linking the hangers, s < c) = pattern 11. 'more': m7 (language), m8 and m9 (running Discussion Supports), pattern 12 (the stretch: IM’s if-time-allows hanger, not a Prep strategy) and pattern 13 (language)."
+ ],
+ "activities": {
+  "10.1": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m11",
+     "pattern": 2,
+     "text": {
+      "pair": "Marking a true: the 3 goes to both numbe",
+      "moment": "A student signals true for \\(3(12+5) = (",
+      "pattern": "“a is true: the 3 goes to both numbers.”"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m10",
+     "pattern": null,
+     "text": {
+      "pair": "Multiplying out every side before lookin",
+      "moment": "For \\(2\\boldcdot (1.5)\\boldcdot 12\\) and"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 0,
+     "text": {
+      "strategy": "a: work out both sides, 51 and 540, so f",
+      "pattern": "“a is false: 51 does not equal 540.”"
+     }
+    },
+    {
+     "strategy": 3,
+     "pattern": 1,
+     "text": {
+      "strategy": "b: \\(\\frac13\\) is \\(\\frac26\\), so both s",
+      "pattern": "“b is true: \\(\\frac13\\) is \\(\\frac26\\), "
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": []
+   }
+  },
+  "10.2": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m1",
+     "pattern": 3,
+     "text": {
+      "pair": "Reading \\(15 < n\\) as Noah scored less t",
+      "moment": "Under part a, a student writes: “Noah sc",
+      "pattern": "“\\(15 < n\\) means Noah scored less than "
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m2",
+     "pattern": null,
+     "text": {
+      "pair": "Agreeing that a number line shaded the w",
+      "moment": "IM’s flawed number line for \\(15 < n\\) i"
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m3",
+     "pattern": 6,
+     "text": {
+      "pair": "Saying -8 can be a score because it is l",
+      "moment": "For part f, a student writes: “Yes. -8 i",
+      "pattern": "“-8 works. It’s less than 25.”"
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 0,
+     "pattern": 4,
+     "text": {
+      "strategy": "a and b: read each inequality as a sente",
+      "pattern": "“Noah scored more than 15 points and les"
+     }
+    }
+   ],
+   "more": {
+    "moments": [],
+    "patterns": [
+     5,
+     7
+    ]
+   }
+  },
+  "10.3": {
+   "matches": [
+    {
+     "pair": 0,
+     "moment": "m4",
+     "pattern": 8,
+     "text": {
+      "pair": "Writing \\(s > p\\) for the second hanger,",
+      "moment": "For the second hanger, a student writes ",
+      "pattern": "\\(s > p\\): “The square is up higher.”"
+     }
+    },
+    {
+     "pair": 1,
+     "moment": "m5",
+     "pattern": 10,
+     "text": {
+      "pair": "Saying you can’t tell how the square and",
+      "moment": "For part c, a student writes: “You can’t",
+      "pattern": "“You can’t tell. They’re not on the same"
+     }
+    },
+    {
+     "pair": 2,
+     "moment": "m6",
+     "pattern": 9,
+     "text": {
+      "pair": "Agreeing with Andre: writing the shapes ",
+      "moment": "A student agrees with Andre’s \\(c + p < ",
+      "pattern": "Agrees with Andre: “\\(c + p < s\\), like "
+     }
+    }
+   ],
+   "strategies": [
+    {
+     "strategy": 2,
+     "pattern": 11,
+     "text": {
+      "strategy": "c: link the hangers: \\(s < p\\) and \\(p <",
+      "pattern": "“\\(s < p\\) and \\(p < c\\), so \\(s < c\\).”"
+     }
+    }
+   ],
+   "more": {
+    "moments": [
+     "m7",
+     "m8",
+     "m9"
+    ],
+    "patterns": [
+     12,
+     13
+    ]
+   }
+  }
+ }
+}

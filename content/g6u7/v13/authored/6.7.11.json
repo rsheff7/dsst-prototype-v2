@@ -1,0 +1,99 @@
+{
+  "code": "6.7.11",
+  "notes": [
+    "Draft, authored 2026-12-12 by Claude, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4): frame 1 “The x-coordinate is ___, so the point is ___ units to the ___ of the y-axis.” and frame 2, IM’s own MLR 8 frame for 11.2, “Point ___ is in quadrant ___ because ___.” The 11.2, 11.3 and cool-down strong sentences use frame 1; 11.2 also uses frame 2.",
+    "Math checked by hand: 11.1 (2, 3), (2, 4), (2, 7), (2, 8) share x = 2. 11.2 A (3, 4) I, B (-4, 2) II, C (-5, -3) III, D (4, -2) IV, E (-2, 5) II, F (3, -4.5) IV, between -4 and -5; G (5, 2) I, H (-1, -5) III, I (7, -4) IV; positive y: I or II. 11.3 target centered at (-4.5, -4), rings of radius 1 to 5: (-2, -4) is 2.5 from the center, blue; (2, -4) is 6.5 away, off the target; (-4, -4) is 0.5, yellow. Cool-down target centered at (-7, 5.5): (-5, 4) is 2.5 away, blue, 6; (-8, 7) about 1.8, red, 8; (1, 6) off, 0; total 14.",
+    "11.2 is the crux: its reads come from the plan’s Three Reads, so none are authored for it.",
+    "11.1 is a warm-up: no strong sentence, so the card shows IM’s own response (content review, section D).",
+    "Pairs: the plan’s misconception and back-pocket lists line up one to one for every activity, so the build pairs them in order; responses follow the same order."
+  ],
+  "clo": {
+    "content": "Students will plot points from their coordinates, and name the coordinates of points, in all four quadrants of the coordinate plane.",
+    "language": "Students will describe points out loud and in writing, using “x-coordinate,” “y-coordinate,” “ordered pair” and “quadrant.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "For \\((\\text-5, 4)\\), the x-coordinate is -5, so the point is 5 units to the left of the y-axis, 4 above the x-axis: blue, 6 points. \\((\\text-8, 7)\\) is red, 8; \\((1, 6)\\) misses. Total: 14.",
+    "mathChecked": true
+  },
+  "activities": {
+    "11.1": {
+      "stamp": "Points on the same vertical line share the same x-coordinate. Points on the same horizontal line share the same y-coordinate.",
+      "monitor": {
+        "directionsCfs": "Draw a horizontal or vertical line and 4 points on it, each labeled. Then guess your partner’s points by naming coordinates, 3 guesses per turn (IM).",
+        "grouping": "Pairs: each plots without showing, then partners take turns guessing for 4 minutes (IM).",
+        "strategies": "Who guesses in the wrong order, and who uses the shared coordinate to guess (IM). Who says IM’s sentence when a guess is on the line."
+      },
+      "synthesis": {
+        "prompts": [
+          "How do you know the points fall on the same line?",
+          "How do you know the points are on a horizontal or vertical line?",
+          "Could you name other points on the same line?",
+          "How far is each point from the x-axis and y-axis?"
+        ],
+        "stamps": [
+          "On a vertical line, every point has the same x-coordinate.",
+          "The first coordinate is horizontal; the second is vertical."
+        ]
+      },
+      "responses": [
+        "Point to (horizontal, vertical) on the board. Ask: “Which comes first?” Let the partner say the across number first, then guess again.",
+        "Ask: “Could you name other points on the same line?” Let students notice that every point on the vertical line starts with 2."
+      ]
+    },
+    "11.2": {
+      "stamp": "Extending both axes to negative numbers makes four quadrants. The signs of a point’s coordinates say which way it is from each axis.",
+      "strongSentence": "The x-coordinate is -4, so the point is 4 units to the left of the y-axis: B is \\((\\text-4, 2)\\). Point H is in quadrant III because both of its coordinates are negative.",
+      "mathChecked": true,
+      "monitor": {
+        "directionsCfs": "Label each point, then say which way it is from each axis: “The x-coordinate is ___, so the point is ___ units to the ___ of the y-axis.”",
+        "grouping": "On their own: 10 minutes of work time, then whole class (IM).",
+        "strategies": "Who writes the negative signs for B, C and D, who plots E in quadrant II, and who places F between -4 and -5 (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "In which quadrant is point H? How do you know?",
+          "If a point has a negative x-coordinate, what quadrant could it be in?",
+          "If a point has a negative y-coordinate, what quadrant could it be in?",
+          "If a point has a positive x-coordinate, what quadrant could it be in?",
+          "Who can restate that reasoning in a different way?"
+        ],
+        "stamps": [
+          "Extending the two number lines that form the axes gives four quadrants.",
+          "We describe points in the quadrants with positive and negative coordinates: negative x is left of the y-axis, negative y is below the x-axis."
+        ]
+      },
+      "responses": [
+        "Ask: “Which way did you count from 0: left or right?” If they stall: “On a number line, what do we call numbers left of 0?” Let the student add the signs.",
+        "Ask: “Look at your warm-up line. Which number moved you across?” Let the student replot E, across by the first number.",
+        "Ask: “Is -4.5 above or below -4?” Let the student move F half a unit past -4, away from 0."
+      ]
+    },
+    "11.3": {
+      "stamp": "To score in a ring, name a point inside it, with both signs. The center is \\((\\text-4.5, \\text-4)\\).",
+      "strongSentence": "For 6 points, the x-coordinate is -2, so the point is 2 units to the left of the y-axis, and 4 units below the x-axis: \\((\\text-2, \\text-4)\\), in the blue ring.",
+      "mathChecked": true,
+      "monitor": {
+        "directionsCfs": "Name a point for each score. Say which way it is from each axis, with its signs.",
+        "grouping": "On their own for 8 minutes, then 2 minutes of partners checking each other’s points, then whole class (IM).",
+        "strategies": "Collect and display students’ words for coordinates: x-coordinate, y-coordinate, quadrant (IM). Who drops a sign, and who tries a decimal for the center."
+      },
+      "synthesis": {
+        "prompts": [
+          "What point did you name for 6 points? Where is it?",
+          "Is that exactly what they said? Is it in the blue?",
+          "Is it possible to get even closer to the exact center of the target?"
+        ],
+        "stamps": [
+          "Every point on the target has at least one negative coordinate.",
+          "Decimals get us closer: the exact center is \\((\\text-4.5, \\text-4)\\)."
+        ]
+      },
+      "responses": [
+        "Ask: “Is the blue ring left or right of the y-axis?” If they stall: “Which side has positive x-coordinates?” Let the student fix the sign.",
+        "Ask: “Can you get even closer to the exact center?” Let the student try a decimal for the x-coordinate."
+      ]
+    }
+  }
+}

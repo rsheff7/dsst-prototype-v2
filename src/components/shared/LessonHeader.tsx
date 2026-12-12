@@ -8,6 +8,7 @@ import ImportIcon from '@/components/icons/ImportIcon';
 import { LessonData, ToolId } from '@/lib/types';
 import { useLesson } from '@/lib/lessonContext';
 import { WIDA_LABELS, WIDA_LEVELS, type WidaLevel } from '@/lib/eld';
+import { lessonCode } from '@/lib/activityLabel';
 
 const TOOL_NAMES: Record<ToolId, string> = {
   quickread: 'Quick Read',
@@ -37,7 +38,7 @@ if (compact) {
       <div className="py-3 flex flex-col gap-1">
         <div className="flex items-center justify-between gap-3">
 <p className="text-[13px] text-ink truncate font-semibold">
-            Lesson {meta.grade}.{meta.lesson_number}: {meta.lesson_title}
+            {lessonCode(meta)}: {meta.lesson_title}
           </p>
           <p className="text-[12px] font-semibold text-ink shrink-0">{TOOL_NAMES[activeTool]}</p>
         </div>
@@ -49,7 +50,7 @@ if (compact) {
     <div className="py-4">
       <div className="flex items-baseline justify-between gap-4">
         <p className="text-[0.7rem] font-bold uppercase tracking-[0.08em] text-ink-muted text-[12px]">
-          {meta.grade} · {meta.unit} · {meta.lesson_number}
+          {lessonCode(meta)}
         </p>
         <div className="flex items-center gap-3">
           {onSavePlan && (

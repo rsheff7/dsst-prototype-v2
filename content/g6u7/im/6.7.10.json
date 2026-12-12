@@ -1,0 +1,324 @@
+{
+ "code": "6.7.10",
+ "title": "Interpreting Inequalities",
+ "section": "Inequalities",
+ "goals": [
+  {
+   "text": "Critique (orally and in writing) possible values given for a situation with more than one constraint, including whether fractional or negative values are reasonable.",
+   "modes": [
+    "orally",
+    "in writing"
+   ]
+  },
+  {
+   "text": "Interpret unbalanced hanger diagrams (orally and in writing) and write inequality statements to represent relationships between the weights on an unbalanced hanger diagram.",
+   "modes": [
+    "orally",
+    "in writing"
+   ]
+  },
+  {
+   "text": "Write and interpret inequality statements that include more than one variable.",
+   "modes": []
+  }
+ ],
+ "targets": [
+  "I can explain what the solution to an inequality means in a situation.",
+  "I can write inequalities that involves more than one variable."
+ ],
+ "narrative": [
+  "In this final lesson on inequalities, students explore situations in which some of the solutions to inequalities do not make sense in the situation’s context. Students learn to think carefully about a situation’s constraints when coming up with reasonable solutions to an inequality. Students also see that inequalities can represent a comparison of two or more unknown quantities."
+ ],
+ "materials": [],
+ "preparation": [],
+ "standards": {
+  "buildingOn": [],
+  "addressing": [
+   "6.EE.A.2.b",
+   "6.EE.B.5",
+   "6.EE.B.6",
+   "6.EE.B.8"
+  ],
+  "buildingTowards": []
+ },
+ "activities": [
+  {
+   "id": "10.1",
+   "slot": "warm-up",
+   "title": "True or False: Fractions and Decimals",
+   "minutes": 5,
+   "purpose": null,
+   "purposeEvidence": null,
+   "routines": [
+    "True or False"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.EE.A.2.b"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "The purpose of this warm-up is to encourage students to reason about properties of operations in equivalent expressions. While students may evaluate each side of the equation to determine if it is true or false, encourage students to think about the properties of arithmetic operations in their reasoning (MP7)."
+   ],
+   "launch": [
+    "Display one problem at a time. Tell students to give a signal when they have decided if the equation is true or false. Give students 1 minute of quiet think time and follow with a whole-class discussion."
+   ],
+   "task": [
+    "Is each equation true or false? Be prepared to explain your reasoning.",
+    "\\(3(12+5) = (3\\boldcdot 12)\\boldcdot (3\\boldcdot 5)\\)",
+    "\\(\\frac13\\boldcdot \\frac34\\) = \\(\\frac34\\boldcdot \\frac26\\)",
+    "\\(2\\boldcdot (1.5)\\boldcdot 12\\) = \\(4\\boldcdot (0.75)\\boldcdot 6\\)"
+   ],
+   "response": [
+    "a. False. Possible responses: 51 does not equal 540; When we use the distributive property, the 2 terms on the right side of the equation should be added not multiplied.",
+    "b. True. Possible responses: Both sides equal \\(\\frac14\\); Since \\(\\frac13\\) is equivalent to \\(\\frac26\\), we can see that the left side and right side of this equation show the same numbers being multiplied just in a different order. By the commutative property of multiplication, both sides of this equation are equal.",
+    "c. False. Possible responses: 36 does not equal 18; If we change the order and the groupings of the numbers on both sides using the commutative and associative properties of multiplication, we can group the whole numbers together like this: \\((2 \\boldcdot 12) \\boldcdot 1.5 = (4 \\boldcdot 6) \\boldcdot 0.75\\), so that the equation becomes: \\(24 \\boldcdot 1.5\\) = \\(24 \\boldcdot 0.75\\). Since 1.5 does not equal 0.75, we see that the two sides of this equation are not equal."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "Ask students to share their strategies for each problem. Record and display their explanations for all to see. After each true equation, ask students if they could rely on that same reasoning to think about or solve other problems that are similar in type. After each false equation, ask students how we could make the equation true.",
+    "To involve more students in the conversation, consider asking:",
+    "“Do you agree or disagree? Why?”",
+    "“Who can restate ___’s reasoning in a different way?”",
+    "“Does anyone want to add on to _____’s reasoning?”"
+   ],
+   "extension": null,
+   "ell": [],
+   "access": []
+  },
+  {
+   "id": "10.2",
+   "slot": "activity",
+   "title": "Basketball Game",
+   "minutes": 15,
+   "purpose": "application",
+   "purposeEvidence": "Students interpret inequalities that represent constraints or conditions in a real-world problem.",
+   "routines": [
+    "MLR3: Clarify, Critique, Correct"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.EE.B.5",
+     "6.EE.B.8"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "Students interpret inequalities that represent constraints or conditions in a real-world problem. They find solutions to an inequality and reason about the context’s limitations on solutions (MP2)."
+   ],
+   "launch": [
+    "Allow students 10 minutes quiet work time to complete all questions followed by whole-class discussion."
+   ],
+   "task": [
+    "Noah scored \\(n\\) points in a basketball game.",
+    "What does \\(15 < n\\) mean in the context of the basketball game?",
+    "What does \\(n < 25\\) mean in the context of the basketball game?",
+    "Draw two number lines to represent the solutions to the two inequalities.",
+    "Name a possible value for \\(n\\) that is a solution to both inequalities.",
+    "Name a possible value for \\(n\\) that is a solution to \\(15 < n\\), but not a solution to \\(n < 25\\).",
+    "Can -8 be a solution to \\(n\\) in this context? Explain your reasoning."
+   ],
+   "response": [
+    "a. Noah scored more than 15 points.",
+    "b. Noah scored less than 25 points.",
+    "c. \\(n > 15\\): open circle at 15, shaded line and arrow to the right, \\(n < 25\\): open circle at 25, shaded line and arrow to the left.",
+    "d. Answers vary. Sample response: \\(n = 17\\).",
+    "e. Answers vary. Sample response: \\(n = 30\\).",
+    "f. No, -8 cannot be a solution in this context because the score of a basketball game cannot be below 0."
+   ],
+   "misconceptions": [
+    "Students might have trouble interpreting \\(15 < n\\) because of the placement of the variable on the right side of the inequality. Encourage students to reason about the possible values of \\(n\\) that would make this inequality true."
+   ],
+   "synthesis": [
+    "Invite selected students to justify their answers. Extend the discussion of the basketball game to consider how scoring works and whether any number could represent the points scored by a player. For example, could a player have scored 1 point? \\(2\\frac12\\) points? 0 points? -3 points? Is it reasonable for a player to score 200 points in a game?"
+   ],
+   "extension": null,
+   "ell": [
+    {
+     "routine": "MLR3: Clarify, Critique, Correct",
+     "phase": "synthesis",
+     "domains": [
+      "speaking",
+      "reading",
+      "representing"
+     ],
+     "principles": [
+      "optimize-output"
+     ],
+     "text": "Reading, Speaking, Representing: MLR3 Clarify, Critique, Correct. To support students in their ability to read inequalities and their number line representations as well as to critique the reasoning of others, present an incorrect response to the prompt “Draw two number lines that represent the two inequalities.” For example, use the first number line representing \\(15 < n\\) to contain an error by shading the line and arrow to the left instead of the right. Then correctly display the second number line. Tell students the response is not drawn correctly even though the numbers and open circles are correct. Ask students to identify the error, explain how they know that the response is incorrect, and revise the incorrect number line. This helps prompt student reflection with an incorrect written mathematical statement, and for students to improve upon the written work by correcting errors and clarifying meaning.",
+     "principleLine": "Design Principle(s): Optimize output (for explanation)"
+    }
+   ],
+   "access": [
+    {
+     "area": "Representation",
+     "title": "Internalize Comprehension",
+     "text": "Representation: Internalize Comprehension. Activate or supply background knowledge. Provide students with access to blank number lines. Encourage students to attempt more than one strategy for at least one of the problems.",
+     "supports": [
+      "Visual-spatial processing",
+      "Organization"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10.3",
+   "slot": "activity",
+   "title": "Unbalanced Hangers",
+   "minutes": 15,
+   "purpose": "new-concept",
+   "purposeEvidence": "In this activity, students describe unbalanced hanger diagrams with inequalities.",
+   "routines": [
+    "MLR8: Discussion Supports",
+    "Think Pair Share"
+   ],
+   "fivePractices": false,
+   "alignment": {
+    "buildingOn": [],
+    "addressing": [
+     "6.EE.B.6",
+     "6.EE.B.8"
+    ],
+    "buildingTowards": []
+   },
+   "narrative": [
+    "In this activity, students describe unbalanced hanger diagrams with inequalities. Students construct viable arguments and critique the reasoning of others during partner and whole-class discussions about how unknown values relate to each other (MP3)."
+   ],
+   "launch": [
+    "Arrange students in groups of 2. Give students 7 minutes quiet work time, followed by 3–5 minutes for partner discussion. Tell students to check in with their partners and, if there are disagreements, work to come to an agreement. Follow with whole-class discussion."
+   ],
+   "task": [
+    "Here is a diagram of an unbalanced hanger.",
+    "[image: An unbalanced hanger with the left side higher than the right side. On the left side, a pentagon. On the right side, a circle.] [image: Expand image]",
+    "Jada says that the weight of one circle is greater than the weight of one pentagon. Write an inequality to represent her statement. Let \\(p\\) be the weight of one pentagon and \\(c\\) be the weight of one circle.",
+    "A circle weighs 12 ounces. Use this information to write another inequality to represent the relationship of the weights. Then, describe what this inequality means in this context.",
+    "Here is another diagram of an unbalanced hanger.",
+    "[image: An unbalanced hanger with the left side higher than the right side. On the left side, a square. On the right side, a pentagon.] [image: Expand image]",
+    "Write an inequality to represent the relationship of the weights. Let \\(p\\) be the weight of one pentagon and \\(s\\) be the weight of one square.",
+    "One pentagon weighs 8 ounces. Use this information to write another inequality to represent the relationship of the weights. Then, describe what this inequality means in this context.",
+    "Graph the solutions to this inequality on a number line.",
+    "Based on your work so far, can you tell the relationship between the weight of a square and the weight of a circle? If so, write an inequality to represent that relationship. If not, explain your reasoning.",
+    "This is another diagram of an unbalanced hanger.",
+    "[image: An unbalanced hanger with the left side lower than the right side. On the left side, a circle and a pentagon arranged vertically. On the right side, a square.] [image: Expand image]",
+    "Andre writes the following inequality: \\(c + p < s\\). Do you agree with his inequality? Explain your reasoning.",
+    "Jada looks at another diagram of an unbalanced hangar and writes: \\(s + c > 2t\\), where \\(t\\) represents the weight of one triangle. Draw a sketch of the diagram."
+   ],
+   "response": [
+    "a. i. \\(p < c\\)",
+    "ii. \\(p < 12\\). This means that the pentagon weighs less than 12 ounces.",
+    "b. i. \\(s < p\\)",
+    "ii. \\(s < 8\\). This means that the square weighs less than 8 ounces.",
+    "iii. On the graph, there is an open circle at 8 and all values less than 8 are shaded.",
+    "c. Yes, the square weighs less than the circle, so \\(s < c\\). Explanations vary. Sample response: The square weighs less than the pentagon, which in turn weighs less than the circle. So the square weighs less than the circle.",
+    "d. No. Explanations vary. Sample response: The combined weight of the circle and the pentagon is greater than the weight of the square, so the inequality should be \\(c + p > s\\).",
+    "e. The diagram should show a circle and a square on one side and two triangles on the other. The side with the circle and square outweighs the side with the triangles so it hangs lower."
+   ],
+   "misconceptions": [],
+   "synthesis": [
+    "The purpose of the discussion is to let students explain how they used inequalities to compare the weights of different shapes on the hanger diagrams. Invite groups to describe any disagreements or difficulties they had and how they resolved them. Select students to share how they reasoned about the quantities when there were two or more unknowns. Ask students if they can think of other situations comparing two or more unknown quantities (people’s heights, weights of backpacks). Invite them to represent the quantities with variables and write inequality statements to compare them.",
+    "If time allows, display a circle opposite a pentagon and square for all to see. Ask students which side they think would be heavier. In this case, which side is heavier depends on how much the square weighs. Since the circle is 12 ounces and the pentagon is 8 ounces, the square would have to be less than 4 ounces for the circle to be heavier and greater than 4 ounces for the pentagon and square to be heavier."
+   ],
+   "extension": {
+    "task": [
+     "Here is a picture of a balanced hanger. It shows that the total weight of the three triangles is the same as the total weight of the four squares.",
+     "[image: Balanced hanger, left side, 3 green triangles, right side, 4 blue squares.] [image: Expand image]",
+     "What does this tell you about the weight of one square when compared to one triangle? Explain how you know.",
+     "Write an equation or an inequality to describe the relationship between the weight of a square and that of a triangle. Let \\(s\\) be the weight of a square and \\(t\\) be the weight of a triangle."
+    ],
+    "response": [
+     "1. The weight of a square is less than the weight of a triangle, or the weight of a triangle is more than the weight of a square. Sample reasoning: It takes 4 squares to weigh the same as 3 triangles, so each square must be lighter than each triangle.",
+     "2. \\(s < t\\); \\(t > s\\); or \\(3t = 4s\\)."
+    ]
+   },
+   "ell": [
+    {
+     "routine": "MLR8: Discussion Supports",
+     "phase": "synthesis",
+     "domains": [
+      "speaking",
+      "representing"
+     ],
+     "principles": [
+      "support-sense-making",
+      "maximize-meta-awareness"
+     ],
+     "text": "Representing, Speaking: MLR8 Discussion Supports. To help students be more precise in their use of language related representations of inequalities, use the sentence frames to support their discussion. Some examples include “I know the circle is heavier because _____,” “The inequality _____ represents the hanger because _____,” or “If the circle weighs 12 ounces, I know _____.”",
+     "principleLine": "Design Principle(s): Support sense-making; Maximize meta-awareness"
+    }
+   ],
+   "access": [
+    {
+     "area": "Action and Expression",
+     "title": "Internalize Executive Functions",
+     "text": "Action and Expression: Internalize Executive Functions. Chunk this task into more manageable parts. Check in with students after the first 2–3 minutes of work time. Invite students to share the strategies they used for the first unbalanced hanger.",
+     "supports": [
+      "Organization",
+      "Attention"
+     ]
+    }
+   ]
+  }
+ ],
+ "lessonSynthesis": [
+  "Ask students to think about situations where limits or ranges of values can be important to public health or safety (e.g., weight limitations on an elevator, safe dosage for medication, tire pressure, speed limit, temperature for growing carrots, etc.). Ask them to define variables and write inequalities to represent these situations. Select 2 or 3 students to share their responses. Record and display those responses for all to see using the appropriate symbols. Here are some questions to consider during discussion:",
+  "“Do solutions that are not whole numbers make sense in this situation?”",
+  "“Do solutions that are negative numbers make sense in this situation?”",
+  "“Do the numbers on the boundary count as solutions? For example, if an elevator has a maximum capacity of 2,500 pounds, can it handle exactly 2,500 pounds?”"
+ ],
+ "coolDown": {
+  "id": "10.4",
+  "title": "Lin and Andre’s Heights",
+  "minutes": 5,
+  "task": [
+   "a. Lin says that the inequalities \\(h > 150\\) and \\(h < 160\\) describe her height in centimeters. What do the inequalities tell us about her height?",
+   "b. Andre notices that he is a little taller than Lin but is shorter than their math teacher, who is 164 centimeters tall. Write two inequalities to describe Andre's height. Let \\(a\\) be Andre's height in centimeters.",
+   "c. Select all heights that could be Andre's height in centimeters. If you get stuck, consider drawing a number line to help you.",
+   "i. 150",
+   "ii. 154.5",
+   "iii. 160",
+   "iv. 162.5",
+   "v. 164"
+  ],
+  "response": [
+   "a. These inequalities tell us that Lin is between 150 and 160 cm tall.",
+   "b. \\(a < 164\\) and \\(a > h\\) (or \\(h < a\\)).",
+   "c. B, C, D"
+  ]
+ },
+ "summary": [
+  "When we find the solutions to an inequality, we should think about its context carefully. A number may be a solution to an inequality outside of a context, but may not make sense when considered in context.",
+  "Suppose a basketball player scored more than 11 points in a game, and we represent the number of points she scored, \\(s\\), with the inequality \\(s >11\\). By looking only at \\(s >11\\), we can say that numbers such as 12, \\(14\\frac12\\), and 130.25 are all solutions to the inequality because they each make the inequality true. \\(\\displaystyle 12>11\\)",
+  "\\(\\displaystyle 14\\frac12 >11\\)",
+  "\\(\\displaystyle 130.25 > 11\\)",
+  "In a basketball game, however, it is only possible to score a whole number of points, so fractional and decimal scores are not possible. It is also highly unlikely that one person would score more than 130 points in a single game.",
+  "In other words, the context of an inequality may limit its solutions.",
+  "Here is another example:",
+  "The solutions to \\(r<30\\) can include numbers such as \\(27\\frac34\\), 18.5, 0, and -7. But if \\(r\\) represents the number of minutes of rain yesterday (and it did rain), then our solutions are limited to positive numbers. Zero or negative number of minutes would not make sense in this context.",
+  "To show the upper and lower boundaries, we can write two inequalities:",
+  "\\(\\displaystyle 0< r\\)",
+  "\\(\\displaystyle r<30\\)",
+  "Inequalities can also represent comparison of two unknown numbers.",
+  "Let’s say we knew that a puppy weighs more than a kitten, but we did not know the weight of either animal. We can represent the weight of the puppy, in pounds, with \\(p\\) and the weight of the kitten, in pounds, with \\(k\\), and write this inequality: \\(\\displaystyle p >k\\)"
+ ],
+ "vocabulary": {
+  "receptive": [
+   "unbalanced hanger"
+  ],
+  "productive": [
+   "inequality"
+  ]
+ },
+ "languageUses": [
+  "generalize"
+ ],
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/1/7/10/index.html",
+  "https://im.kendallhunt.com/MS/teachers/1/7/10/preparation.html",
+  "IM 6–8 Math Teacher Guide, Grade 6 Unit 7 (CC BY), transcribed from page images"
+ ]
+}

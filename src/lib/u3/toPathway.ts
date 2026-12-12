@@ -20,7 +20,8 @@ export function planToPathway(lesson: U3Lesson, plan: PlanLesson, v13: V13Lesson
     id: a.id,
     title: a.title,
     function: SLOT_LABEL[a.slot] ?? 'Activity',
-    duration: `${a.minutes} min`,
+    // Empty where IM prints no time (6.5.15): the tools show nothing then.
+    duration: a.minutes == null ? '' : `${a.minutes} min`,
     grouping: groupingShort(plan.activities.find((x) => x.id === a.id)?.grouping),
     language_demand: 'medium' as const,
     function_summary: '',

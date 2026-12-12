@@ -1,0 +1,103 @@
+{
+  "code": "6.7.13",
+  "notes": [
+    "Draft, authored 2026-12-12, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4), first two: “___ is ___ degrees warmer than ___ because ___.” and “The vertical distance between ___ and ___ is ___, so the difference is ___.” Both are Premo’s, portable; IM’s MLR 8 frames in 13.3 are about the inequalities. The 13.3 and cool-down strong sentences use frame 1.",
+    "Math checked by hand: 13.3 (Teacher Guide graph): highs 28, 26, 21, 11, 13, 17, 7, 2; lows 26, 20, 11, 3, 10, 7, -3, -1; differences 2, 6, 10, 8, 3, 10, 10, 3. Largest 10 on days 3, 6 and 7; smallest 2 on day 1 (28 and 26). Day 7: -3 is 3 below zero, 7 is 7 above, 3 + 7 = 10. Cool-down: Princeton at midnight -3.5, New Haven 1.2; 3.5 + 1.2 = 4.7; (3, -2.5) is 3 hours after midnight at -2.5 degrees.",
+    "Pairs come from the plan, where misconceptions and back-pocket questions line up one to one in every activity.",
+    "No strong sentence for 13.1 or 13.2, so both take the fallback path and show IM’s own response. 13.1 is a warm-up (CONTENT-REVIEW-v1.3.0, D). 13.2 asks no comparison of two points: a sentence in today’s frame would add a question IM doesn’t ask (CONTENT-REVIEW-v1.3.0, C). A reviewer may want one for 13.2."
+  ],
+  "clo": {
+    "content": "Students will compare points on a graph of temperature or money over time: which is higher, and by how much, counting across zero.",
+    "language": "Students will compare, out loud and in writing, two temperatures or balances, using “difference,” “vertical distance” and “warmer than.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "I plotted (-5, 1.2), (-2, -1.6), (0, -3.5) and (8, -6.7), with time across and temperature up. At midnight, New Haven’s 1.2 is 4.7 degrees warmer than Princeton’s -3.5 because -3.5 is 3.5 below zero and 1.2 is 1.2 above it. (3, -2.5) means 3 hours after midnight it was -2.5 degrees Celsius.",
+    "mathChecked": true
+  },
+  "activities": {
+    "13.1": {
+      "stamp": "The first number in an ordered pair tells how far across; the second tells how far up or down. A point can sit between grid lines, like D at (-3.5, 0.2).",
+      "reads": {
+        "r1": "A grid has four points with no labels. We are given four ordered pairs, A to D, to match to them.",
+        "r2": "Each pair has an x-coordinate and a y-coordinate. Some are negative, and some are decimals, like -5.5 and 0.2.",
+        "r3": "Start at the origin, count across, then up or down, and match each pair to a point."
+      },
+      "monitor": {
+        "directionsCfs": "Say how you know which point matches each pair: across first, then up or down.",
+        "grouping": "On their own: 3 minutes of quiet work time, then whole-class discussion (IM).",
+        "strategies": "Who counts from the origin, across then up. Who matches by quadrant. Who places D just above the x-axis. Ask how they made sense of D (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you know which point matched which ordered pair?",
+          "How would you make sense of point D, since it doesn’t fall where grid lines cross?"
+        ],
+        "stamps": [
+          "The first number is across; the second is up or down.",
+          "A point can sit between grid lines: D is just above the x-axis."
+        ]
+      },
+      "responses": [
+        "Ask: “B is 4 units up. Where would 0.2 units up be?” Let the student place D a small step above the x-axis.",
+        "Ask: “Which number in the pair tells you how far across?” Let the student count across first, then up."
+      ]
+    },
+    "13.2": {
+      "stamp": "A point on the graph shows the balance on one day. A negative balance means the person owes the bank: on day 6 the balance was -50, and |-50| = 50 dollars owed.",
+      "reads": {
+        "r1": "A graph shows the money in a bank account at the start of each day for 14 days.",
+        "r2": "The b axis is the account balance in dollars, counting by 50s; the d axis is the day. Some balances are below zero.",
+        "r3": "Find the highest and lowest points, then say what a point below zero means for the person."
+      },
+      "monitor": {
+        "directionsCfs": "Say what each point means in the situation: the day, and the balance that day.",
+        "grouping": "Pairs: 10 minutes of work time, checking in with a partner after each problem, then whole-class discussion (IM).",
+        "strategies": "Who finds day 14 between grid lines. Who reads -50 as the balance, not a change. Who reads |-50| as what the person owes. Ask students to explain each response (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "What does the point (6, -50) tell you? Do you agree or disagree? Why?",
+          "Who can restate that reasoning in a different way?",
+          "What might have happened on the days the balance changed?"
+        ],
+        "stamps": [
+          "A point shows the balance on a day. Below zero, the person owes the bank.",
+          "|-50| = 50 is the size of the debt: $50 owed on day 6."
+        ]
+      },
+      "responses": [
+        "Ask: “Look at every day. Is any point higher than 350?” Let the student find day 14, about 375.",
+        "Ask: “Is -50 what changed, or what’s in the account?” If they stall: “What does the axis labeled b stand for?” Let the student say the balance was -50 on day 6."
+      ]
+    },
+    "13.3": {
+      "stamp": "The vertical distance between two points on the same day is their difference. Use the scale, and count across zero: on day 7, from -3 up to 7 is 10 degrees.",
+      "strongSentence": "The warmest high was 28 degrees and the coldest low was -3. Days 3, 6 and 7 have the largest difference. On day 7, 7 is 10 degrees warmer than -3 because -3 is 3 below zero and 7 is 7 above it. Day 1 has the smallest: 28 is 2 degrees warmer than 26.",
+      "mathChecked": true,
+      "monitor": {
+        "directionsCfs": "Say which is warmer, by how many degrees, and why: “___ is ___ degrees warmer than ___ because ___.”",
+        "grouping": "Pairs: 3–4 minutes of quiet work time, 1–2 minutes to check results with a partner, then whole-class discussion (IM).",
+        "strategies": "Who counts squares with the scale, 2 degrees each. Who counts to zero and on for day 7. Who subtracts when both are positive. Who writes inequalities with an equal sign. Push them to explain the scale (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "What inequalities did you write for H and L? Should they also be equal to 28 and -3?",
+          "How did you find the vertical distance on one day? How did you use the scale?",
+          "Why is day 7’s difference also 10 degrees?"
+        ],
+        "stamps": [
+          "H < 28 or H = 28, and L > -3 or L = -3: each range includes its end.",
+          "The vertical distance between two points is their difference, even across zero."
+        ]
+      },
+      "responses": [
+        "Ask: “How many degrees is one square on this axis?” Let the student redo the count with the scale.",
+        "Ask: “Compare day 6 and day 7. Which gap is longer?” If they stall: “How far is each point from zero, -3 and 7?” Let the student add day 7.",
+        "Ask: “Where is -1 on the axis? How far is it from 2?” Let the student count up to zero, then on to 2.",
+        "Ask: “Was any high exactly 28? What does that add?” Let the student add the equal case for H."
+      ]
+    }
+  }
+}

@@ -1,0 +1,459 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 6.3.7 and 6.7.3.",
+  "Crux is 12.2, the lesson’s only required activity. 12.1 is a 5-minute warm-up and 12.3 is optional. IM’s goals and learning target are about choosing and labeling axes and scale, which is 12.2’s task. IM’s English-learner support for 12.2 is Collect and Display (MLR 2), placed at the launch and running through partner talk and the class discussion.",
+  "IM gives two learning goals. The cool-down (finding Lin’s plotting mistakes) tests plotting points on given axes, closest to goal 1 (choose and label axes, explain the choice in writing). The CLO rests on goal 1. Goal 2 (compare and contrast scales) is carried by 12.2’s class discussion, which compares two drawings of the same points.",
+  "Testable object: the labeled axes, each pair’s own three drawings in 12.2. IM’s synthesis tests them by putting two drawings of the same points, with slightly different origins or scales, side by side.",
+  "IM’s own moments used: IM’s 12.1 response (m1, m7), the Poll the Class definition (m2), the 12.2 misconception on tick mark labels (m3), the Collect and Display support (m4, m5), IM’s synthesis on choosing drawings (m8), larger numbers needing a bigger scale (m9), empty space (m11), the 12.3 misconception on counting boxes (m12), the Compare and Connect definition (m13). Premo’s: the language moment (m6), the -5/4 and \\(\\text-1\\frac14\\) points (m10), the teacher’s nod (m14), the box-count coordinates (\\(\\text-3.5\\), 4.5) in m12.",
+  "Math checked by hand. 12.1: temperatures 5 to -4, so A (0 to 6) has no room for -2, -3, -4; C (by tens) puts most points between grid lines. 12.2 set i: x from -5 to 3, y from -4 to 2.5; by ones it fits the 16 by 12 grid. Set ii: x from -35 to 50 (85 units), y from -30 to 50 (80 units); by fives x needs 17 squares, more than 16, so tens; by tens, x from -40 to 50 and y from -30 to 50. Set iii: \\(\\text{-}\\frac54 = \\text-1\\frac14 = \\text-1.25\\), so two points share a vertical line; x from -1.25 to 0.25 and y from -0.75 to 0.75, six quarter-steps each, so 0.25 fits. All four quadrants are used in set iii. 12.3: A is (-7, 9); counting 2-unit squares gives 3.5 and 4.5. Cool-down: C is at (5, 8), D at (-3, -4).",
+  "12.3’s print task contains an empty line with a zero-width space (between the maze image and question a), from the extractor; it is IM’s text layer, not changed.",
+  "IM’s 12.3 synthesis says “question 2”; the task letters its questions a and b, so it means b.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "12.2",
+ "cruxWhy": "12.2 is the lesson’s only required activity. Its task is the lesson’s goal: students draw and label their own axes for three sets of points. IM’s language support, Collect and Display (MLR 2), starts at 12.2’s launch.",
+ "object": {
+  "name": "the labeled axes",
+  "what": "Each pair’s own three drawings in 12.2: where the axes cross and what each grid line counts by. The class discussion tests them: two drawings of the same points, and which shows the data better."
+ },
+ "goal": "Students choose where to put the axes and what each grid line counts by, so every point fits and can be read. They explain the choice out loud and in writing.",
+ "rigorCheck": "Does every pair still draw its own labeled axes for all three sets, and does the class still compare two drawings of the same points?",
+ "watchFor": {
+  "12.1": "A student picks set A: “Graphs start at 0.”",
+  "12.2": "Tick marks labeled with the points’ own numbers in a row: -35, -10, 0, 50.",
+  "12.3": "Counting grid squares as 1 unit when each side is 2."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "12.1",
+   "kind": "student-thinking",
+   "see": "A student picks set A: “Graphs start at 0, like the ones we always make.”",
+   "means": "Graphs that start at 0 are what they know. Set A has nowhere to put -2, -3 or -4 degrees.",
+   "say": "Where would you plot 5 hours after noon?",
+   "dont": "Tell them B is the answer.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Option A is not the most helpful because there is nowhere to plot points with negative coordinates.",
+   "rehearse": true,
+   "criteria": [
+    "Sent them to a row with a negative temperature",
+    "Let them find that set A has no room for it",
+    "Didn’t tell them B is the answer"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "12.1",
+   "kind": "routine-breakdown",
+   "routine": "Poll the Class",
+   "see": "You poll the class. Six hands go up for B, and the rest stay down.",
+   "means": "In Poll the Class every student reports a choice. A choice on record makes students want to hear the reasons.",
+   "say": "Everyone picks one. Hold up A, B or C.",
+   "dont": "Count the hands you have and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Every student in class reports a response to the prompt.",
+   "rehearse": true,
+   "criteria": [
+    "Got a choice from every student",
+    "Took the choices before any reasons",
+    "Didn’t move on with only a few hands"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "12.1",
+   "kind": "student-thinking",
+   "see": "A student picks set C: “It has negatives on both axes.”",
+   "means": "They saw the key point: these data need room below 0. But C’s grid lines are 10 apart, so 3 degrees falls between lines.",
+   "say": "Good reason. Where exactly would 3 degrees go on C?",
+   "dont": "Say C is wrong.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Option C is not the most helpful because the grid lines are spaced 10 units apart, so it is hard to plot coordinates that are not a multiple of 10."
+  },
+  {
+   "id": "m3",
+   "activityId": "12.2",
+   "kind": "im-misconception",
+   "see": "For set ii, a student labels the x-axis tick marks -35, -10, 0, 50, one after another.",
+   "means": "They gave each coordinate its own tick mark. The steps aren’t equal: -35 to -10 is 25, but 0 to 50 is 50.",
+   "say": "How far is it from -35 to -10? From 0 to 50?",
+   "dont": "Relabel the axis for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Make sure that students label distances on their axes consistently. For example, if the first tick mark after 0 is 3, then the next must be 6 in order for the spacing to be consistent.",
+   "rehearse": true,
+   "criteria": [
+    "Asked them to compare two gaps between labels",
+    "Pointed them to equal steps between tick marks",
+    "Didn’t relabel the axis for them"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "12.2",
+   "kind": "student-thinking",
+   "see": "For set ii, a student counts by ones and runs out of grid at 8.",
+   "means": "They kept the scale from set i. IM links back to the warm-up: larger numbers need a bigger scale.",
+   "say": "How many squares would 50 need? Do you have them?",
+   "dont": "Tell them to count by tens.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Link back to the warm-up when talking about how to scale the axes: if there are larger numbers, then a bigger scale makes more sense."
+  },
+  {
+   "id": "m10",
+   "activityId": "12.2",
+   "kind": "student-thinking",
+   "see": "In set iii, a student plots \\(\\left(\\text{-}\\frac54, \\frac12\\right)\\) and \\(\\left(\\text-1\\frac14, \\text{-}\\frac34\\right)\\) on different vertical lines.",
+   "means": "\\(\\text{-}\\frac54\\) and \\(\\text-1\\frac14\\) look different but are the same number, so both points sit on one vertical line.",
+   "say": "Write \\(\\text{-}\\frac54\\) as a mixed number. What do you notice?",
+   "dont": "Move the point for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m11",
+   "activityId": "12.2",
+   "kind": "student-thinking",
+   "see": "For set iii, a student counts by ones. All four points sit within two squares of the origin.",
+   "means": "Every point fits, so it isn’t wrong. But most of the grid is empty, and the points are hard to read.",
+   "say": "What are these fractions as decimals? What could each line count by?",
+   "dont": "Tell them to use 0.25.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "If not mentioned by students, point out that axes with a lot of empty space probably could benefit from either a different scale or a different origin."
+  },
+  {
+   "id": "m14",
+   "activityId": "12.2",
+   "kind": "teacher-move",
+   "see": "A student asks, “Is my scale right?” and you are about to say yes.",
+   "means": "IM: choosing axes and scale is reasoning, not an exact science. The check is whether every point fits and can be read.",
+   "say": "Do all four points fit? Can you read each one?",
+   "dont": "Say yes, or give them your scale.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m4",
+   "activityId": "12.2",
+   "kind": "run-routine",
+   "routine": "MLR2: Collect and Display",
+   "see": "Pairs are drawing their axes. You hear “it has to go to 50” and “we counted by tens.”",
+   "means": "Collect and Display writes students’ own words where everyone can see them. IM says to collect how students justify their axes and to update it all lesson.",
+   "say": "Tell your partner how far your axis goes, and why.",
+   "runSheet": [
+    {
+     "step": "Start a chart titled “How we chose our axes” where every pair can see it."
+    },
+    {
+     "step": "As pairs work, write the words they use to justify their axes, like “it has to go to 50.”"
+    },
+    {
+     "step": "Add IM’s phrases beside them: “minimum/maximum x- or y-coordinate,” “appropriate units.”"
+    },
+    {
+     "step": "Keep adding during partner talk and the class discussion."
+    },
+    {
+     "step": "Remind students to borrow words from the chart when they explain."
+    }
+   ],
+   "dont": "Post your own word list before anyone has talked.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Listen for and display vocabulary and phrases students use to justify their choice of axes",
+   "rehearse": true,
+   "criteria": [
+    "Wrote students’ own phrases as they worked",
+    "Added IM’s words beside theirs, not instead",
+    "Sent students back to the chart to borrow words"
+   ]
+  },
+  {
+   "id": "m5",
+   "activityId": "12.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "A pair explains, “We went to 50 because that’s the biggest one,” and the chart stays blank.",
+   "means": "Unwritten, their words are gone before the class discussion. Collect and Display keeps them up for everyone to borrow.",
+   "say": "Say that again. I’m writing it on our chart.",
+   "dont": "Write “maximum coordinate” instead of their words.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The teacher listens for, and scribes, the student output",
+   "rehearse": true,
+   "criteria": [
+    "Wrote the pair’s own words on the chart",
+    "Added “maximum” beside their words",
+    "Didn’t swap their words for the math term"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "12.2",
+   "kind": "language",
+   "routine": "MLR2: Collect and Display",
+   "see": "A student points from -35 to the left edge of the grid: “It has to go past there.”",
+   "means": "The idea is there: the axis must reach the least coordinate. The words minimum, x-axis and scale aren’t there yet.",
+   "byBand": {
+    "emerging": {
+     "say": "How far does your x-axis go? Show me why.",
+     "move": "They point to the least and greatest x-coordinates in the list, then to the ends of their axis. They say or write it with their frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "Circle the least and greatest x-coordinates in the list, and draw an arrow from each to where it sits on their axis."
+    },
+    "developing": {
+     "say": "How far does your x-axis go, and why? Finish the frame.",
+     "move": "With “The minimum ___-coordinate is ___ and the maximum is ___, so the ___-axis goes from ___ to ___,” they tell a partner, then write it beside their drawing. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "How far does your x-axis go, and why? Use the chart.",
+     "move": "They explain where each axis starts and ends, and why they chose the scale, in their own words. They hear a partner’s version and make theirs clearer once. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: how far, and why",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "12.2",
+   "kind": "which-work-first",
+   "see": "On desks: set ii counted by tens, and set ii counted by twenties, both with the origin in the middle.",
+   "means": "IM starts the discussion with the same points on slightly different origins or scales. Students decide which shows the data better.",
+   "say": "Two drawings of the same points. Which shows the data better?",
+   "dont": "Show only the neatest drawing.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "First, display previously selected student responses that capture the same data on their axes, but with slightly different origins or scales."
+  },
+  {
+   "id": "m12",
+   "activityId": "12.3",
+   "kind": "im-misconception",
+   "see": "A student writes A as \\((\\text-3.5, 4.5)\\): “Three and a half boxes left, four and a half up.”",
+   "means": "They counted squares. Each square is 2 units, so A is \\((\\text-7, 9)\\).",
+   "say": "How long is the side of each grid square?",
+   "dont": "Double the numbers for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students might disregard the fact that the side of each square grid is 2 units and just count boxes. Redirect students' attention to the relevant instruction, and ask how they will address it."
+  },
+  {
+   "id": "m13",
+   "activityId": "12.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR7: Compare and Connect",
+   "see": "Students read their lists of coordinates aloud, one after another, and no one compares them.",
+   "means": "Showing isn’t comparing. IM wants students to see what points on one horizontal or vertical segment share.",
+   "say": "Which two points share a segment? What’s the same in them?",
+   "dont": "Thank each student and call the next.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "as they identify, compare, and contrast different mathematical approaches, representations, and language."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "12.1",
+   "type": "build",
+   "says": "“B, because every point fits where the grid lines meet.”",
+   "why": "They checked the data against each set of axes.",
+   "shows": "Both ideas of the warm-up: room below 0, and a scale that fits.",
+   "from": "im",
+   "evidence": "Option B represents the data the best because all of the data points will fit on on the graph nicely where the grid lines meet."
+  },
+  {
+   "activityId": "12.1",
+   "type": "error",
+   "says": "“A. Graphs start at 0.”",
+   "why": "Their graphs before this unit all started at 0.",
+   "shows": "They read the axes. Room for -2, -3 and -4 is the step.",
+   "from": "im",
+   "evidence": "Option A is not the most helpful because there is nowhere to plot points with negative coordinates."
+  },
+  {
+   "activityId": "12.1",
+   "type": "almost",
+   "says": "“C, because it has negative numbers.”",
+   "why": "They saw the data need room below 0.",
+   "shows": "The warm-up’s first idea. The scale by tens is what’s left.",
+   "from": "im",
+   "evidence": "Option C is not the most helpful because the grid lines are spaced 10 units apart, so it is hard to plot coordinates that are not a multiple of 10."
+  },
+  {
+   "activityId": "12.2",
+   "type": "error",
+   "says": "x-axis tick marks labeled -35, -10, 0, 50, one after another.",
+   "why": "Each coordinate got its own tick mark.",
+   "shows": "They put the numbers in order. Equal steps are the new part.",
+   "from": "im",
+   "evidence": "Make sure that students label distances on their axes consistently."
+  },
+  {
+   "activityId": "12.2",
+   "type": "build",
+   "says": "“The smallest x is -35, so my axis has to go at least that far.”",
+   "why": "They found the least and greatest coordinates first.",
+   "shows": "The reliable strategy IM asks students to show the class.",
+   "from": "im",
+   "evidence": "“the largest/smallest point is this, so my axes must go at least that far.”"
+  },
+  {
+   "activityId": "12.2",
+   "type": "almost",
+   "says": "Set iii counted by ones: all four points crowded near the origin.",
+   "why": "Counting by ones is the habit, and every point still fits.",
+   "shows": "They plot fractions correctly. Choosing a smaller scale is the step.",
+   "from": "im",
+   "evidence": "axes with a lot of empty space probably could benefit from either a different scale or a different origin."
+  },
+  {
+   "activityId": "12.2",
+   "type": "error",
+   "says": "\\(\\left(\\text{-}\\frac54, \\frac12\\right)\\) and \\(\\left(\\text-1\\frac14, \\text{-}\\frac34\\right)\\) on different vertical lines.",
+   "why": "The improper fraction and the mixed number look like different numbers.",
+   "shows": "They place each point by its x-coordinate. Seeing the two are equal is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.2",
+   "type": "stretch",
+   "says": "“The fractions are all quarters, 0.25, so each line counts by 0.25.”",
+   "why": "They changed the fractions to decimals to choose a scale.",
+   "shows": "A scale chosen from the coordinates, IM’s last point in the discussion.",
+   "from": "im",
+   "evidence": "Also draw attention to the fractional coordinates and how using decimal equivalents might make it easier to scale."
+  },
+  {
+   "activityId": "12.2",
+   "type": "build",
+   "says": "“Ours and theirs both work. Theirs has less empty space.”",
+   "why": "They compared two drawings of the same points.",
+   "shows": "IM’s takeaway: there is more than one good set of axes.",
+   "from": "im",
+   "evidence": "The key takeaway from this discussion is that defining axes and scale is a process of reasoning, not an exact science."
+  },
+  {
+   "activityId": "12.2",
+   "type": "language",
+   "says": "“It has to go past there,” pointing at -35.",
+   "why": "The idea is ahead of the words.",
+   "shows": "They know the axis must reach the least coordinate. “Minimum” is the word to add.",
+   "from": "premo"
+  },
+  {
+   "activityId": "12.3",
+   "type": "error",
+   "says": "A written as \\((\\text-3.5, 4.5)\\): squares counted, not units.",
+   "why": "They missed that each square is 2 units.",
+   "shows": "They move left and up from the origin correctly. The scale is the step.",
+   "from": "im",
+   "evidence": "Students might disregard the fact that the side of each square grid is 2 units and just count boxes."
+  },
+  {
+   "activityId": "12.3",
+   "type": "build",
+   "says": "“D and E have the same second coordinate. I moved sideways.”",
+   "why": "They connected a horizontal segment to a y-coordinate that stays the same.",
+   "shows": "IM’s point for the discussion, in their words.",
+   "from": "im",
+   "evidence": "I chose points D and E. They have the same second coordinate."
+  }
+ ],
+ "predict": {
+  "context": "After the warm-up, pairs get three lists of points: small numbers, numbers up to 50, and fractions. For each list they draw their own axes on a blank grid and plot the points.",
+  "question": "What will most pairs’ labeled axes look like for the second and third lists?",
+  "countQuestion": "How many pairs will change the scale from one list to the next?",
+  "countUnit": "pairs will change the scale.",
+  "tell": "If few do, they are counting by ones out of habit, not choosing. That is why the chart of their reasons matters: the fourth moment you’ll rehearse.",
+  "activityIds": [
+   "12.1",
+   "12.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR2: Collect and Display",
+  "phase": "launch",
+  "produceToday": [
+   "x-axis and y-axis",
+   "scale",
+   "x-coordinate and y-coordinate",
+   "minimum",
+   "maximum"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "While pairs draw, they point to the least and greatest coordinates in the list and to the ends of their axis. They say or write it for the chart. They can work it out first in any language they share with a partner.",
+    "frame": "The ___-axis goes from ___ to ___ because the minimum is ___ and the maximum is ___.",
+    "does": "They can point to the least and greatest numbers in a list and find them on an axis.",
+    "reaching": "Saying how far each axis goes, and naming the minimum and maximum as the reason.",
+    "stretch": "I did not count by ___ because the points would ___."
+   },
+   "developing": {
+    "entry": "They tell a partner how far each axis goes and why, then add their reason to the chart. They can work it out first in any language they share with a partner.",
+    "frame": "The minimum ___-coordinate is ___ and the maximum is ___, so the ___-axis goes from ___ to ___.",
+    "does": "They can tell a partner, in short phrases, where their axis starts and ends.",
+    "reaching": "Giving the reason for each axis with the frame, then for the scale.",
+    "stretch": "A scale of ___ leaves less empty space than ___ because ___."
+   },
+   "expanding": {
+    "entry": "They explain their axes and scale to a partner, compare with the partner’s drawing, and add words to the chart. They can work it out first in any language they share with a partner.",
+    "frame": "The coordinates go from ___ to ___, so I put the origin ___ and chose a scale of ___ because ___.",
+    "does": "They can explain in their own words why their points fit.",
+    "reaching": "Justifying both the origin and the scale, and comparing two drawings of the same points.",
+    "stretch": "Both sets of axes show the points, but ___ shows them more clearly because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "12.3",
+   "note": "Optional practice with no new idea. Cut it first."
+  },
+  {
+   "activityId": "12.1",
+   "note": "Keep it short: poll, two or three reasons, then move on. Skip IM’s “if there is time” question."
+  },
+  {
+   "activityId": "12.2",
+   "note": "If time is short, do set i together as a class. Never cut sets ii and iii, the partner questions, or comparing two drawings."
+  }
+ ],
+ "neverCut": [
+  "Every pair draws its own labeled axes",
+  "Set iii, the fractions",
+  "Comparing two drawings of the same points",
+  "The chart of students’ reasons, kept up"
+ ],
+ "inClass": {
+  "launch": "“Draw your own axes. Decide how far each goes, and what each line counts by.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m3",
+   "m4",
+   "m5"
+  ],
+  "sequence": [
+   "Two drawings of set ii with slightly different origins or scales",
+   "A pair with a reliable way to find the minimum and maximum",
+   "A pair who used decimals to choose a scale for set iii"
+  ]
+ },
+ "beforeClass": [
+  "Have partly made grids ready for students who need them: axes with or without unlabeled tick marks (IM).",
+  "For the warm-up: display the three sets of axes, A, B and C, side by side.",
+  "For Collect and Display: start a chart titled “How we chose our axes” where every pair can see it.",
+  "Know the answers. 12.1: B. 12.2: many good choices, for example by ones for set i, tens for set ii, 0.25 for set iii. Cool-down: C is at (5, 8), D at (-3, -4)."
+ ]
+}

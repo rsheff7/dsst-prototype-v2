@@ -1,0 +1,416 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 6.3.7 and 6.7.3.",
+  "Crux is 11.2, not 11.3. 11.2 is where the lesson’s new idea arrives: the axes extend to negative numbers, making four quadrants, and students first read and plot points with negative coordinates. IM’s lesson synthesis is about 11.2’s ideas. 11.3 practices them in the archery context; IM’s narrative says it lets students “practice and build on” 11.2, so its purpose is read as mastery.",
+  "IM gives three learning goals. The cool-down tests goal 2 (plot a point, or identify a point’s coordinates): part a reads where three landing points are, part b names two points. The CLO rests on goal 2, which 11.2 parts a and c teach. Goal 1 (signs and quadrants) is 11.2’s last two questions and IM’s synthesis; it is carried by the crux synthesis, IM’s frame and a stretch pattern. Goal 3 is the launch idea.",
+  "Testable object: the four ordered pairs, each student’s labels for A, B, C and D in 11.2’s first question. The next question tests them (what is different about B, C and D?), and plotting E and F runs them backwards.",
+  "IM’s own moments used: the order misconception in the warm-up (m1) and its key takeaway (m2), both 11.2 misconceptions (m3, m5), the MLR 8 frame and IM’s restate question (m6, m7), the push toward the exact center in 11.3 (m9) and the Collect and Display support (m10). Premo’s: the dropped sign in 11.2 (m4) and 11.3 (m11), and the language moment (m8).",
+  "Math checked by hand: A (3, 4) quadrant I; B (-4, 2) quadrant II; C (-5, -3) quadrant III; D (4, -2) quadrant IV; E (-2, 5) quadrant II; F (3, -4.5) quadrant IV, between -4 and -5 on the vertical axis; G (5, 2) I, H (-1, -5) III, I (7, -4) IV; positive y-coordinate: I or II. E plotted with its coordinates swapped lands at (5, -2), quadrant IV. 11.3’s target is centered at (-4.5, -4), rings of radius 1 to 5: (-4, -4) is 0.5 from the center (yellow); (2, -4) is 6.5 away, off the target. Cool-down: 6 + 8 + 0 = 14.",
+  "IM’s 11.2 synthesis says “Focus on responses from question 4,” but the quadrant question is e in the task, d in the Teacher Guide’s response. Premo’s text says “the quadrant questions.”",
+  "IM’s 11.3 narrative says “All points within the archery target contain negative coordinates.” That holds as “at least one negative coordinate”: the white ring crosses both axes slightly. Premo’s text says the blue ring, which is all left of the y-axis.",
+  "Student responses, the targets and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "11.2",
+ "cruxWhy": "11.2 is where the lesson’s new idea arrives: both axes extend to negative numbers, making four quadrants. Students first read and plot points with negative coordinates here. IM’s lesson synthesis is about it, and its language support, Discussion Supports (MLR 8), sits in 11.2’s closing discussion.",
+ "object": {
+  "name": "the four ordered pairs",
+  "what": "Each student’s labels for points A, B, C and D in 11.2’s first question. The next question tests them: what do B, C and D have that A doesn’t?"
+ },
+ "goal": "Students plot points from their coordinates and name the coordinates of points in all four quadrants. They say where a point is from the signs of its coordinates.",
+ "rigorCheck": "Does every student still label all four points on their own, and say what is different about B, C and D before the quadrant questions?",
+ "watchFor": {
+  "11.1": "A partner guesses (3, 2) for the point at (2, 3).",
+  "11.2": "B labeled (4, 2): the distance is right, the sign is missing.",
+  "11.3": "For 6 points, \\((2, \\text-4)\\): right of the y-axis, off the target."
+ },
+ "moments": [
+  {
+   "id": "m1",
+   "activityId": "11.1",
+   "kind": "im-misconception",
+   "see": "A student plotted (2, 3). Their partner points to it and guesses “(3, 2).”",
+   "means": "They found the point, but read up first, then across. The first coordinate is the horizontal one.",
+   "say": "Look at the board: (horizontal, vertical). Which comes first?",
+   "dont": "Correct the guess for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Some students may not remember that the first coordinate in an ordered pair corresponds to the horizontal coordinate and the second coordinate in the ordered pair corresponds to the vertical coordinate.",
+   "rehearse": true,
+   "criteria": [
+    "Pointed to (horizontal, vertical) on the board",
+    "Asked which number comes first",
+    "Didn’t correct the guess for them"
+   ]
+  },
+  {
+   "id": "m2",
+   "activityId": "11.1",
+   "kind": "student-thinking",
+   "see": "A student shares (2, 3), (2, 4), (2, 7) and (2, 8): “It’s vertical because it goes straight up.”",
+   "means": "True: that is how the line looks. IM’s key takeaway is why: points on the same vertical line share the same x-coordinate.",
+   "say": "Could you name other points on the same line?",
+   "dont": "Say “same x-coordinate” for them.",
+   "from": "im",
+   "sayFrom": "im",
+   "evidence": "The key takeaway of this discussion is that points on the same horizontal line share the same \\(y\\) coordinate and points on the same vertical line share the same \\(x\\) coordinate.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for more points on the same line",
+    "Let students notice which number stays the same",
+    "Didn’t state the rule for them"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "11.2",
+   "kind": "student-thinking",
+   "see": "A student labels B as (4, 2) and C as (5, 3).",
+   "means": "They counted how far from each axis correctly, but not which way. Left of the y-axis and below the x-axis are negative, as on a number line.",
+   "say": "Which way did you count from 0: left or right?",
+   "dont": "Add the negative signs for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked which way they counted, not only how far",
+    "Linked left and down to negative, as on a number line",
+    "Didn’t add the signs for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "11.2",
+   "kind": "im-misconception",
+   "see": "A student plots E, \\((\\text-2, 5)\\), 5 units right and 2 units down.",
+   "means": "They swapped the order: the first number goes across. Swapped, E lands in quadrant IV instead of quadrant II.",
+   "say": "Look at your warm-up line. Which number moved you across?",
+   "dont": "Move the point for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may confuse the order of the coordinate pairs when plotting points. Direct students to look at their work with vertical and horizontal lines in the warm up to remind them which coordinate is vertical."
+  },
+  {
+   "id": "m5",
+   "activityId": "11.2",
+   "kind": "im-misconception",
+   "see": "A student plots F, \\((3, \\text-4.5)\\), between -3 and -4.",
+   "means": "They counted half a unit before -4, toward 0. -4.5 is half a unit past -4, away from 0, between -4 and -5.",
+   "say": "Is -4.5 above or below -4?",
+   "dont": "Move the point for them.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students may locate -4.5 between -3 and -4, rather than between -4 and -5. Direct them to the number lines used in earlier lessons to remind them of locating non integer numbers on number lines."
+  },
+  {
+   "id": "m8",
+   "activityId": "11.2",
+   "kind": "language",
+   "routine": "MLR8: Discussion Supports",
+   "see": "A student points left from the origin, then up: “B is 4 that way and 2 up.”",
+   "means": "The location is right. The words for it aren’t there yet: the x-coordinate is -4, so B is 4 units to the left of the y-axis.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me. Which way from the y-axis: left or right?",
+     "move": "They point from the y-axis to B and say or write “left” or “right,” then fill the frame. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They put a finger on the origin, slide it across to below B, then up to B, and say the direction of each move."
+    },
+    "developing": {
+     "say": "Which way, and how far? Finish the frame.",
+     "move": "With “The x-coordinate is ___, so the point is ___ units to the ___ of the y-axis,” they tell a partner, then write it beside B. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "Describe B from both axes. Which quadrant is it in?",
+     "move": "They describe B’s place from both axes in their own words, hear a partner’s version, and make theirs clearer once. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: which way, and how far",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "11.2",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Quiet work is over. G, H and I and the quadrant diagram are on the board.",
+   "means": "Discussion Supports (MLR 8) gives every student a way into the quadrant questions. IM gives the frame “Point ___ is in quadrant ___ because ___.”",
+   "say": "Which quadrant is H in? Start with “Point H is in…”",
+   "runSheet": [
+    {
+     "step": "Post IM’s frame: “Point ___ is in quadrant ___ because ___.”"
+    },
+    {
+     "step": "Take G, H and I one at a time. A student answers with the frame."
+    },
+    {
+     "step": "Ask: “Do you agree or disagree? Why?” or “Who can restate ___’s reasoning in a different way?”"
+    },
+    {
+     "step": "Then IM’s follow-ups: a negative x-coordinate, a negative y-coordinate. What quadrant could it be in?"
+    }
+   ],
+   "dont": "Give the answers and the reasons yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "To support students in producing statements about features of the quadrants that have negative and/or positive numbers provide sentence frames for students to use",
+   "rehearse": true,
+   "criteria": [
+    "Posted IM’s frame before anyone answered",
+    "Took one point at a time, with a reason each",
+    "Had a classmate restate or agree, not you"
+   ]
+  },
+  {
+   "id": "m7",
+   "activityId": "11.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "A student says, “H is in quadrant III because it’s down there,” and the next student starts on I.",
+   "means": "Discussion Supports (MLR 8) has slipped. “Down there” names no coordinate, and nobody restated it, so the class doesn’t hear the signs decide it.",
+   "say": "Who can restate that, using H’s coordinates?",
+   "dont": "Restate it yourself and call the next point.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Who can restate ___’s reasoning in a different way?",
+   "rehearse": true,
+   "criteria": [
+    "Stopped before the next point",
+    "Asked a classmate to restate it with H’s coordinates",
+    "Didn’t give the reason yourself"
+   ]
+  },
+  {
+   "id": "m10",
+   "activityId": "11.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR2: Collect and Display",
+   "see": "Partners say “the x one is 2 left” and “minus 4 is down,” and the board stays blank.",
+   "means": "Collect and Display keeps students’ words for the class discussion. Unwritten, they are gone before the cool-down.",
+   "say": "Say that again. I’m writing your words down.",
+   "dont": "Sum it up yourself in the precise words.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "The teacher listens for, and scribes, the student output"
+  },
+  {
+   "id": "m11",
+   "activityId": "11.3",
+   "kind": "student-thinking",
+   "see": "For 6 points, a student writes \\((2, \\text-4)\\).",
+   "means": "They found the blue ring’s height, 4 below the x-axis, but dropped the sign on x. The blue ring is all left of the y-axis.",
+   "say": "Is the blue ring left or right of the y-axis?",
+   "dont": "Add the negative sign for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m9",
+   "activityId": "11.3",
+   "kind": "student-thinking",
+   "see": "For 10 points, a student names \\((\\text-4, \\text-4)\\).",
+   "means": "That hits the yellow: it is half a unit from the center. IM asks whether anyone can get closer; the center is \\((\\text-4.5, \\text-4)\\).",
+   "say": "Can you get even closer to the exact center?",
+   "dont": "Tell them the center’s coordinates.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Ask whether it's possible to get even closer to the exact center of the target. If not mentioned by students, suggest using decimals or fractions as coordinates."
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "11.1",
+   "type": "error",
+   "says": "Guesses (3, 2) for the point at (2, 3).",
+   "why": "They read up first, then across.",
+   "shows": "They can find the point. Which number comes first is the step.",
+   "from": "im",
+   "evidence": "Some students may not remember that the first coordinate in an ordered pair corresponds to the horizontal coordinate"
+  },
+  {
+   "activityId": "11.1",
+   "type": "almost",
+   "says": "“It’s vertical because it goes straight up.”",
+   "why": "They describe how the line looks.",
+   "shows": "They see the line. The shared x-coordinate is the next step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.1",
+   "type": "build",
+   "says": "“My line is vertical. Every point starts with 2.”",
+   "why": "They noticed which coordinate stays the same.",
+   "shows": "IM’s key takeaway: a vertical line shares its x-coordinate.",
+   "from": "im",
+   "evidence": "points on the same vertical line share the same \\(x\\) coordinate."
+  },
+  {
+   "activityId": "11.2",
+   "type": "error",
+   "says": "B labeled (4, 2), C labeled (5, 3).",
+   "why": "They counted how far, not which way.",
+   "shows": "They count from each axis correctly. The sign for direction is new.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.2",
+   "type": "error",
+   "says": "E, \\((\\text-2, 5)\\), plotted 5 right and 2 down.",
+   "why": "They read the coordinates in the wrong order.",
+   "shows": "They can plot a negative coordinate. Which comes first is the step.",
+   "from": "im",
+   "evidence": "Students may confuse the order of the coordinate pairs when plotting points."
+  },
+  {
+   "activityId": "11.2",
+   "type": "almost",
+   "says": "F plotted between -3 and -4.",
+   "why": "They counted the half from -4 toward 0.",
+   "shows": "They know -4.5 is between two whole numbers. Which side of -4 is the step.",
+   "from": "im",
+   "evidence": "Students may locate -4.5 between -3 and -4, rather than between -4 and -5."
+  },
+  {
+   "activityId": "11.2",
+   "type": "build",
+   "says": "“B, C and D all have at least one negative coordinate.”",
+   "why": "They compared the four ordered pairs.",
+   "shows": "The idea the quadrant questions build on.",
+   "from": "im",
+   "evidence": "They all have at least one negative coordinate."
+  },
+  {
+   "activityId": "11.2",
+   "type": "stretch",
+   "says": "“A negative x-coordinate means quadrant II or III.”",
+   "why": "They reasoned from the sign alone, as IM’s follow-up questions ask.",
+   "shows": "The generalization in IM’s first learning goal.",
+   "from": "im",
+   "evidence": "If a point has a negative \\(x\\)-coordinate, what quadrant could it be in?"
+  },
+  {
+   "activityId": "11.2",
+   "type": "language",
+   "says": "“B is 4 that way and 2 up,” pointing left.",
+   "why": "The idea is ahead of the words.",
+   "shows": "They read the location. “x-coordinate” and “to the left of the y-axis” are the words to add.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.3",
+   "type": "error",
+   "says": "\\((2, \\text-4)\\) for 6 points.",
+   "why": "They dropped the sign on the x-coordinate.",
+   "shows": "They found the blue ring’s height. Which side of the y-axis is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "11.3",
+   "type": "build",
+   "says": "\\((\\text-2, \\text-4)\\) for 6 points: 2 left of the y-axis, 4 below the x-axis.",
+   "why": "They read both coordinates off the target, with signs.",
+   "shows": "Naming a point in a region, the cool-down’s skill.",
+   "from": "im",
+   "evidence": "\\((\\text-2, \\text-4)\\)"
+  },
+  {
+   "activityId": "11.3",
+   "type": "stretch",
+   "says": "“\\((\\text-4.5, \\text-4)\\) is the exact center.”",
+   "why": "They used a decimal coordinate to get closer.",
+   "shows": "What IM suggests if no student does: decimals as coordinates.",
+   "from": "im",
+   "evidence": "If not mentioned by students, suggest using decimals or fractions as coordinates."
+  }
+ ],
+ "predict": {
+  "context": "Students label four points on a grid with ordered pairs. A is up and to the right of the origin; B, C and D are not. Then they plot \\((\\text-2, 5)\\) and \\((3, \\text-4.5)\\).",
+  "question": "How will most students label B, C and D?",
+  "countQuestion": "How many students will write every negative sign in B, C and D?",
+  "countUnit": "students will write every negative sign.",
+  "tell": "If few do, they are counting how far but not which way. That is why you ask which way they counted: the third moment you’ll rehearse.",
+  "activityIds": [
+   "11.2"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "x-coordinate",
+   "y-coordinate",
+   "ordered pair",
+   "quadrant",
+   "to the left of",
+   "to the right of",
+   "above",
+   "below"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "In the class discussion, they point from the origin to a point, across then up or down, and say “left” or “right,” “up” or “down.” They can work it out first in any language they share with a partner.",
+    "frame": "The x-coordinate is ___, so it is ___ the y-axis.",
+    "does": "They can point to a point on the grid and count how far it is from each axis.",
+    "reaching": "Saying which way, not only how far: left of the y-axis, below the x-axis.",
+    "stretch": "Point ___ is at (___, ___), in quadrant ___."
+   },
+   "developing": {
+    "entry": "They tell a partner where one point is, with the frame, before the class names the quadrants. They can work it out first in any language they share with a partner.",
+    "frame": "The x-coordinate is ___, so the point is ___ units to the ___ of the y-axis.",
+    "does": "They can tell a partner, in short phrases, how far a point is from each axis.",
+    "reaching": "Giving each coordinate its sign from its direction, and naming the quadrant with IM’s frame.",
+    "stretch": "Both coordinates are ___, so the point is ___ the y-axis and ___ the x-axis, in quadrant ___."
+   },
+   "expanding": {
+    "entry": "They answer IM’s quadrant questions aloud, giving the reason from the signs of the coordinates, and restate a classmate’s reasoning. They can work it out first in any language they share with a partner.",
+    "frame": "The ordered pair (___, ___) means the point is ___ units ___ the y-axis and ___ units ___ the x-axis, so it is in quadrant ___.",
+    "does": "They can explain in their own words where a point is and how they found its coordinates.",
+    "reaching": "Reasoning from the signs alone: which quadrants a point could be in when one sign is known.",
+    "stretch": "Any point with a negative ___ is in quadrant ___ or quadrant ___, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "11.1",
+   "note": "Keep it short: one round of guesses each, then the class discussion on which coordinate stays the same."
+  },
+  {
+   "activityId": "11.3",
+   "note": "If time is short, have students name points for three of the six scores, including no points. Keep the class discussion of the target."
+  },
+  {
+   "activityId": "11.2",
+   "note": "Never cut labeling A to D on their own, or the quadrant questions in the class discussion."
+  }
+ ],
+ "neverCut": [
+  "Each student labels A, B, C and D alone",
+  "What is different about B, C and D",
+  "The quadrant questions, with IM’s frame and a reason"
+ ],
+ "inClass": {
+  "launch": "“Label each point with an ordered pair. Which way, and how far?”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m4",
+   "m6",
+   "m7"
+  ],
+  "sequence": [
+   "A student who labeled B with its negative sign, saying which way they counted",
+   "A student who placed H by the signs of its coordinates"
+  ]
+ },
+ "beforeClass": [
+  "For the warm-up: display IM’s grid with the axes unlabeled. Write (horizontal, vertical) on the board.",
+  "For Discussion Supports in 11.2: post IM’s frame, “Point ___ is in quadrant ___ because ___.”",
+  "Know the answers. In 11.2: A (3, 4), B \\((\\text-4, 2)\\), C \\((\\text-5, \\text-3)\\), D \\((4, \\text-2)\\). G is in I, H in III, I in IV. A positive y-coordinate: I or II."
+ ]
+}

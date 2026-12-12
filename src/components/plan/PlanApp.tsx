@@ -595,6 +595,31 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
         reveal={
           v13?.coolDown.exemplar ? (
             <ExemplarView ex={v13.coolDown.exemplar} />
+          ) : !hasCool && (plan.clo.exemplar || plan.lessonSynthesis.check.sounds) ? (
+            // No cool-down in IM (6.3.17, 6.5.15), so there is never a cool-down exemplar.
+            // Premo's version is the plan's own: the strong sentence the look-for above
+            // describes, and the strong answer to the closing check.
+            <div className={s.stack} style={{ gap: 8 }}>
+              {plan.clo.exemplar && (
+                <div className={s.flat}>
+                  <span className={s.lab}>What a strong explanation sounds like</span>
+                  <p style={{ margin: 0 }}>
+                    <MathText>{plan.clo.exemplar}</MathText>
+                  </p>
+                </div>
+              )}
+              {plan.lessonSynthesis.check.sounds && (
+                <div className={s.flat}>
+                  <span className={s.lab}>At the closing check</span>
+                  <p style={{ margin: 0 }}>
+                    <MathText>{q(plan.lessonSynthesis.check.question)}</MathText>
+                  </p>
+                  <p style={{ margin: 0 }}>
+                    <MathText>{q(plan.lessonSynthesis.check.sounds)}</MathText>
+                  </p>
+                </div>
+              )}
+            </div>
           ) : (
             <>
               {(im.coolDown.response ?? []).length > 0 && (
@@ -637,7 +662,7 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
                 {a.id} · {a.title}
               </b>
               <span className={cx(s.muted, s.small)}>
-                {SLOT[a.slot]} · {a.minutes} min in class · about {PER_ACTIVITY} min to plan
+                {SLOT[a.slot]}{a.minutes != null ? ` · ${a.minutes} min in class` : ''} · about {PER_ACTIVITY} min to plan
                 {a.id === cruxId && (
                   <>
                     {' · '}
@@ -1192,7 +1217,8 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
   };
   const coolCells = () => {
     const tables = (im.coolDown.task ?? []).filter((l) => l.includes('|'));
-    const header = (tables[0] ?? '').replace(/^\|\s?/, '').split(/\s*\|\s*/);
+    // Bars inside \( … \) are absolute values, not cell borders (see MathText's cells).
+    const header = (tables[0] ?? '').replace(/\\\([\s\S]*?\\\)/g, (m) => m.replace(/\|/g, '¦')).replace(/^\|\s?/, '').split(/\s*\|\s*/).map((c) => c.replace(/¦/g, '|'));
     return Object.entries(st.cells)
       .filter(([k, v]) => k.startsWith('cool:') && v.trim())
       .map(([k, v]) => {
@@ -1379,7 +1405,11 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
             sec: 'lessonSynthesis',
             criteria: 'What a strong student would say at the lesson’s closing check, using the language demands.',
             mine: mineF('My exemplar response', st.coolDown.exemplar, 'coolDown'),
-            premo: [],
+            // The same Premo version Step 3 reveals for a lesson with no cool-down.
+            premo: [
+              ...premoF('Strong explanation', plan.clo.exemplar, opened('coolDown')),
+              ...premoF('Closing check answer', plan.lessonSynthesis.check.sounds ? q(plan.lessonSynthesis.check.sounds) : null, opened('coolDown')),
+            ],
             seenFirst: seenFirst('coolDown'),
           },
         ],
@@ -1984,7 +2014,7 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
         {st.view === 'incl' && inClass}
         {sheetAct && (
           <Sheet onClose={() => setSheet(null)}>
-            <SheetTop eyebrow={`Activity ${sheetAct.id} · ${sheetAct.minutes} min`} onClose={() => setSheet(null)} />
+            <SheetTop eyebrow={`Activity ${sheetAct.id}${sheetAct.minutes != null ? ` · ${sheetAct.minutes} min` : ''}`} onClose={() => setSheet(null)} />
             <U3ActivityNotes a={sheetAct} heading={sheetAct.title} />
           </Sheet>
         )}

@@ -1,0 +1,430 @@
+{
+ "status": "draft",
+ "reviewNotes": [
+  "No person has reviewed this file. Built by Claude on 2026-12-12, following 6.3.7, 6.7.3 and 6.6.8.",
+  "Crux is 10.3, not 10.2. The lesson narrative names two ideas: context can limit solutions (10.2), and inequalities can compare two or more unknown quantities (10.3). The second is new; 10.2 reuses Lessons 8 and 9’s inequalities and number lines in a new context. The cool-down’s parts b (\\(a > h\\)) and c (Andre taller than Lin, who is over 150) need 10.3’s comparison of two unknowns. IM’s one English-learner support for 10.3 is Discussion Supports (MLR 8) in the synthesis. 10.2 is the other candidate, and it carries goal 1 and the lesson synthesis.",
+  "IM gives three learning goals. The cool-down tests goal 3 (write and interpret inequalities with more than one variable) in part b, and leans on goal 1 (possible values with more than one constraint) in parts a and c. The CLO is built on goal 3. Goal 2 (hangers) is the crux’s context; goal 1 is carried by 10.2’s moments, patterns and stamp.",
+  "Task purposes are Premo’s reading: 10.2 application (IM: “constraints or conditions in a real-world problem”), 10.3 new-concept. A reviewer could read 10.2 as new-concept, since “the context limits the solutions” is new in this lesson.",
+  "Testable object: the hanger inequalities, each student’s \\(p < c\\) and \\(s < p\\) from the first two hangers. Part c (square against circle) tests whether they can link them; Andre’s \\(c + p < s\\) tests whether they read a hanger by its lower side. IM doesn’t name the object.",
+  "IM gives no anticipated misconceptions for 10.3. IM’s moments used: 10.2’s misconception about \\(15 < n\\) (m1), the Clarify, Critique, Correct number line (m2), the 10.3 frames (m8, m9), the warm-up narrative (m10). Premo’s, with no IM basis: the 3 given to both parts (m11), -8 as a score (m3), the higher square read as heavier (m4), “can’t tell” in part c (m5), Andre’s inequality in picture order (m6), and the language moment (m7).",
+  "The routine catalog lists no breakdowns for MLR 8, so m9 (symbols with no because) is Premo’s reading of IM’s support: “more precise in their use of language related representations of inequalities.”",
+  "IM looks wrong or unclear in three places, kept as written: 10.3 part e spells it “hangar”; the cool-down response reads “B, C, D” for choices printed as i–v (they are ii, iii and iv: 154.5, 160 and 162.5); 10.2’s response writes the first inequality as \\(n > 15\\) though the task gives \\(15 < n\\). The second learning target says “inequalities that involves.”",
+  "Math checked by hand: 10.1 3(12 + 5) = 51, while (3 · 12) · (3 · 5) = 36 · 15 = 540; 1/3 · 3/4 = 1/4 and 3/4 · 2/6 = 6/24 = 1/4; 2 · 1.5 · 12 = 36 and 4 · 0.75 · 6 = 18. 10.2: 17 is between 15 and 25; 30 > 15 but 30 > 25; 15 is not a solution to \\(15 < n\\); -8 < 25 but -8 < 15. 10.3: higher side lighter, so \\(p < c\\), \\(p < 12\\), \\(s < p\\), \\(s < 8\\), so \\(s < c\\); third hanger’s left side is lower, so \\(c + p > s\\); 12 = 8 + 4, so the square must be under 4 ounces for the circle side to be heavier. Cool-down: Lin is over 150 and Andre is taller, so Andre is over 150; he is under 164; 154.5, 160 and 162.5 fit.",
+  "Student responses and the cool-down were transcribed from the Teacher Guide page images by a model, not checked by a person."
+ ],
+ "crux": "10.3",
+ "cruxWhy": "10.3 is where the lesson’s new idea arrives: an inequality can compare two unknowns, here the weights on a hanger. The cool-down’s parts b and c test it with heights. IM’s language support, Discussion Supports (MLR 8), sits in 10.3’s closing discussion.",
+ "object": {
+  "name": "the hanger inequalities",
+  "what": "Each student’s inequalities for the first two hangers: \\(p < c\\) and \\(s < p\\). Part c and Andre’s inequality test them: can students link them, and read a hanger by its lower side?"
+ },
+ "goal": "Students write inequalities that compare two unknown weights on a hanger, and say what each one means. They link two inequalities to compare shapes that never share a hanger.",
+ "rigorCheck": "Does every student still write their own hanger inequalities, and decide part c and Andre’s inequality before the class discussion?",
+ "watchFor": {
+  "10.1": "Students multiply out both sides before looking at the numbers.",
+  "10.2": "Reading \\(15 < n\\) as “Noah scored less than 15.”",
+  "10.3": "Writing \\(s > p\\) because the square hangs higher."
+ },
+ "moments": [
+  {
+   "id": "m10",
+   "activityId": "10.1",
+   "kind": "routine-breakdown",
+   "routine": "True or False",
+   "see": "For \\(2\\boldcdot (1.5)\\boldcdot 12\\) and \\(4\\boldcdot (0.75)\\boldcdot 6\\), every student multiplies out both sides before signaling.",
+   "means": "Multiplying out gets the right answer, 36 and 18. IM also wants the structure: 24 on each side, then 1.5 against 0.75.",
+   "say": "Before you multiply, what do you notice about both sides?",
+   "dont": "Show the regrouping yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "While students may evaluate each side of the equation to determine if it is true or false, encourage students to think about the properties of arithmetic operations in their reasoning (MP7)."
+  },
+  {
+   "id": "m11",
+   "activityId": "10.1",
+   "kind": "student-thinking",
+   "see": "A student signals true for \\(3(12+5) = (3\\boldcdot 12)\\boldcdot (3\\boldcdot 5)\\): “You give the 3 to both numbers.”",
+   "means": "They remember that the 3 multiplies each part. Then the two parts are added, not multiplied, so the right side should be 36 + 15.",
+   "say": "You gave the 3 to each part. Then add or multiply?",
+   "dont": "Tell them it’s false.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m1",
+   "activityId": "10.2",
+   "kind": "im-misconception",
+   "see": "Under part a, a student writes: “Noah scored less than 15 points.”",
+   "means": "They read “less than” and gave it to \\(n\\). In \\(15 < n\\), 15 is the smaller number, so Noah scored more than 15.",
+   "say": "Pick a score that makes \\(15 < n\\) true. What did you pick?",
+   "dont": "Tell them to flip it so \\(n\\) comes first.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Students might have trouble interpreting \\(15 < n\\) because of the placement of the variable on the right side of the inequality. Encourage students to reason about the possible values of \\(n\\) that would make this inequality true.",
+   "rehearse": true,
+   "criteria": [
+    "Asked for a score that makes it true",
+    "Let them test their own score against the inequality",
+    "Didn’t flip the inequality for them"
+   ]
+  },
+  {
+   "id": "m3",
+   "activityId": "10.2",
+   "kind": "student-thinking",
+   "see": "For part f, a student writes: “Yes. -8 is less than 25.”",
+   "means": "Outside the game, -8 does make \\(n < 25\\) true. In the game, a score can’t be below 0, and \\(15 < n\\) rules it out too.",
+   "say": "Could Noah score -8 points in a basketball game?",
+   "dont": "Say “scores can’t be negative” for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m2",
+   "activityId": "10.2",
+   "kind": "routine-breakdown",
+   "routine": "MLR3: Clarify, Critique, Correct",
+   "see": "IM’s flawed number line for \\(15 < n\\) is up, shaded to the left. A student says: “It’s right. The circle is on 15.”",
+   "means": "They checked the numbers and the open circle, which IM made correct on purpose. The error is the direction: the solutions are more than 15.",
+   "say": "It’s drawn wrong, though the circle is right. What’s wrong?",
+   "dont": "Reshade the line yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "Tell students the response is not drawn correctly even though the numbers and open circles are correct.",
+   "rehearse": true,
+   "criteria": [
+    "Told them it is drawn wrong, as IM does",
+    "Sent them to test a score on the shaded side",
+    "Let a student revise the number line"
+   ]
+  },
+  {
+   "id": "m4",
+   "activityId": "10.3",
+   "kind": "student-thinking",
+   "see": "For the second hanger, a student writes \\(s > p\\): “The square is up higher.”",
+   "means": "They read higher as more, like a taller bar. On a hanger the heavier side pulls down, so the higher square is the lighter one.",
+   "say": "Which side pulls the hanger down? What does that tell you?",
+   "dont": "Tell them lower means heavier.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m5",
+   "activityId": "10.3",
+   "kind": "student-thinking",
+   "see": "For part c, a student writes: “You can’t tell. The square and the circle aren’t on the same hanger.”",
+   "means": "They expect one picture with both shapes. Their own inequalities link them: \\(s < p\\) and \\(p < c\\), so the square is lighter than the circle.",
+   "say": "Look at your two inequalities. Which shape is in both?",
+   "dont": "Write \\(s < p < c\\) for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Sent them back to their own two inequalities",
+    "Asked which shape links the two hangers",
+    "Didn’t write the chain for them"
+   ]
+  },
+  {
+   "id": "m6",
+   "activityId": "10.3",
+   "kind": "student-thinking",
+   "see": "A student agrees with Andre’s \\(c + p < s\\): “Circle, pentagon, then square, like the picture.”",
+   "means": "They wrote the shapes in picture order. The left side hangs lower, so the circle and pentagon together are heavier: \\(c + p > s\\).",
+   "say": "Which side hangs lower? Does Andre’s inequality say that?",
+   "dont": "Turn the symbol around for them.",
+   "from": "premo",
+   "sayFrom": "premo"
+  },
+  {
+   "id": "m7",
+   "activityId": "10.3",
+   "kind": "language",
+   "routine": "MLR8: Discussion Supports",
+   "see": "A student points at the first hanger: “That side goes down, so it’s more.”",
+   "means": "The idea is there: the lower side is heavier. The words aren’t yet: which shape, “heavier than,” and the inequality that says it.",
+   "byBand": {
+    "emerging": {
+     "say": "Show me the heavier shape. Which side hangs lower?",
+     "move": "They point to the shape on the lower side, then say or write it with their level’s supports. They can work it out first in any language they share with a partner.",
+     "nonverbal": "They hold both hands out like the hanger, drop the hand for the heavier shape, then point to < or > on the board."
+    },
+    "developing": {
+     "say": "Which shape is heavier? Finish the frame, then write the inequality.",
+     "move": "With “The side with ___ hangs lower, so ___ is heavier than ___,” they tell a partner, then write the inequality. They can work it out first in any language they share with a partner."
+    },
+    "expanding": {
+     "say": "Say which is heavier, how the hanger shows it, and the inequality.",
+     "move": "They explain in their own words how the hanger shows which shape is heavier, hear a partner’s version, and make theirs clearer once. They can work it out first in any language they share with a partner."
+    }
+   },
+   "dont": "Say the sentence for them.",
+   "from": "premo",
+   "sayFrom": "premo",
+   "rehearse": true,
+   "criteria": [
+    "Asked every level the same question: which is heavier, and how you know",
+    "Matched the way in to the student’s level",
+    "Didn’t say the sentence for them"
+   ]
+  },
+  {
+   "id": "m8",
+   "activityId": "10.3",
+   "kind": "run-routine",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Partners have agreed on their answers. Every pair has inequalities for the first two hangers and a decision about Andre.",
+   "means": "Discussion Supports (MLR 8) gives every student IM’s frames for saying what an inequality shows about a hanger, and why. The reason, not only the symbol, becomes part of each answer.",
+   "say": "Tell us the inequality, then because. Point to the hanger.",
+   "runSheet": [
+    {
+     "step": "Post IM’s frames: “I know the circle is heavier because ___,” “The inequality ___ represents the hanger because ___,” and “If the circle weighs 12 ounces, I know ___.”"
+    },
+    {
+     "step": "Ask pairs for the first two hangers’ inequalities. Each answer uses a frame and points to the hanger."
+    },
+    {
+     "step": "Ask whether they can tell how the square and the circle compare. Pairs answer from their two inequalities."
+    },
+    {
+     "step": "Take Andre’s inequality last. A pair who disagreed explains, with a frame."
+    }
+   ],
+   "dont": "Give the inequalities yourself and move on.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "use the sentence frames to support their discussion.",
+   "rehearse": true,
+   "criteria": [
+    "Had the frames up before anyone shared",
+    "Asked for the reason and the hanger with each inequality",
+    "Took the square and circle question before Andre’s"
+   ]
+  },
+  {
+   "id": "m9",
+   "activityId": "10.3",
+   "kind": "routine-breakdown",
+   "routine": "MLR8: Discussion Supports",
+   "see": "Pairs read out answers: “\\(p < c\\).” “\\(s < p\\).” Nobody says because, and nobody points to a hanger.",
+   "means": "The frames have become a list of symbols. Without the because, the class hears the answer but not how the hanger shows it.",
+   "say": "Because what? Show us on the hanger.",
+   "dont": "Finish the because yourself.",
+   "from": "im",
+   "sayFrom": "premo",
+   "evidence": "To help students be more precise in their use of language related representations of inequalities",
+   "rehearse": true,
+   "criteria": [
+    "Stopped at the first answer without a reason",
+    "Asked for the reason on the hanger",
+    "Didn’t finish the because yourself"
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "activityId": "10.1",
+   "type": "build",
+   "says": "“a is false: 51 does not equal 540.”",
+   "why": "They worked out each side and compared.",
+   "shows": "They check an equation by its value, a sure way in.",
+   "from": "im",
+   "evidence": "51 does not equal 540"
+  },
+  {
+   "activityId": "10.1",
+   "type": "stretch",
+   "says": "“b is true: \\(\\frac13\\) is \\(\\frac26\\), so it’s the same numbers in a different order.”",
+   "why": "They saw the structure without multiplying.",
+   "shows": "They use the commutative property, the reasoning IM is after.",
+   "from": "im",
+   "evidence": "Since \\(\\frac13\\) is equivalent to \\(\\frac26\\)"
+  },
+  {
+   "activityId": "10.1",
+   "type": "error",
+   "says": "“a is true: the 3 goes to both numbers.”",
+   "why": "They gave the 3 to each part, then multiplied the parts instead of adding.",
+   "shows": "They know the 3 multiplies each part. Adding the parts is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.2",
+   "type": "error",
+   "says": "“\\(15 < n\\) means Noah scored less than 15.”",
+   "why": "They read “less than” and gave it to \\(n\\), the letter they look for first.",
+   "shows": "They know the symbol’s name. Which number is smaller is the step.",
+   "from": "im",
+   "evidence": "Students might have trouble interpreting \\(15 < n\\) because of the placement of the variable on the right side of the inequality."
+  },
+  {
+   "activityId": "10.2",
+   "type": "build",
+   "says": "“Noah scored more than 15 points and less than 25.”",
+   "why": "They read each inequality as a statement about his score.",
+   "shows": "Two limits on one score, which part d needs.",
+   "from": "im",
+   "evidence": "Noah scored more than 15 points."
+  },
+  {
+   "activityId": "10.2",
+   "type": "almost",
+   "says": "15 named as a solution to both inequalities.",
+   "why": "They took the boundary as a solution, like “at least 15.”",
+   "shows": "They know the solutions start at 15. The open circle at 15 is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.2",
+   "type": "error",
+   "says": "“-8 works. It’s less than 25.”",
+   "why": "They checked one inequality and left out the game.",
+   "shows": "They test values against an inequality. The context is the new limit.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.2",
+   "type": "language",
+   "says": "“\\(n\\) is bigger than 15.”",
+   "why": "They mean more points, with a whole-number word.",
+   "shows": "The comparison is right. “Noah scored more than 15 points” puts it in the game.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "error",
+   "says": "\\(s > p\\): “The square is up higher.”",
+   "why": "Higher looks like more, as on a bar graph.",
+   "shows": "They compare the two shapes. Lower means heavier on a hanger is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "error",
+   "says": "Agrees with Andre: “\\(c + p < s\\), like the picture.”",
+   "why": "They wrote the shapes in picture order.",
+   "shows": "They add the two weights on one side, which is right. Which side is lower is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "almost",
+   "says": "“You can’t tell. They’re not on the same hanger.”",
+   "why": "They look for both shapes in one picture.",
+   "shows": "They know a hanger compares what hangs on it. Linking two inequalities is the step.",
+   "from": "premo"
+  },
+  {
+   "activityId": "10.3",
+   "type": "build",
+   "says": "“\\(s < p\\) and \\(p < c\\), so \\(s < c\\).”",
+   "why": "They linked the two hangers through the pentagon.",
+   "shows": "The lesson’s idea: inequalities compare unknowns, and two of them can be linked.",
+   "from": "im",
+   "evidence": "The square weighs less than the pentagon, which in turn weighs less than the circle."
+  },
+  {
+   "activityId": "10.3",
+   "type": "stretch",
+   "says": "“If the square is under 4 ounces, the circle side is heavier.”",
+   "why": "They used 12 and 8 to find where the two sides balance.",
+   "shows": "IM’s if-time-allows question, worked out with the weights.",
+   "from": "im",
+   "evidence": "the square would have to be less than 4 ounces for the circle to be heavier"
+  },
+  {
+   "activityId": "10.3",
+   "type": "language",
+   "says": "“That side goes down, so it’s more,” pointing.",
+   "why": "The idea is ahead of the words.",
+   "shows": "They read the hanger. “Heavier than” and the inequality are the words to add.",
+   "from": "premo"
+  }
+ ],
+ "predict": {
+  "context": "Students write an inequality for each of two hangers: the pentagon and the circle, then the square and the pentagon. Part c asks whether they can tell how the square and the circle compare.",
+  "question": "What will most students write for part c, and why?",
+  "countQuestion": "How many students will say they can’t tell?",
+  "countUnit": "students will say they can’t tell.",
+  "tell": "If many do, they haven’t linked their hanger inequalities, \\(s < p\\) and \\(p < c\\). That is the third moment you’ll rehearse.",
+  "activityIds": [
+   "10.2",
+   "10.3"
+  ]
+ },
+ "cruxLanguage": {
+  "routine": "MLR8: Discussion Supports",
+  "phase": "synthesis",
+  "produceToday": [
+   "inequality",
+   "heavier than",
+   "less than",
+   "greater than",
+   "hangs lower",
+   "because"
+  ],
+  "byBand": {
+   "emerging": {
+    "entry": "When the class shares, they point to the shape on the lower side, then say the inequality with their level’s supports. They can work it out first in any language they share with a partner.",
+    "frame": "The side with ___ hangs lower, so ___ is heavier than ___.",
+    "does": "They can point to the side that hangs lower and name the shapes.",
+    "reaching": "Saying which shape is heavier and writing the inequality that matches.",
+    "stretch": "___ is less than ___, and ___ is less than ___."
+   },
+   "developing": {
+    "entry": "They tell a partner what each hanger inequality means and why, using IM’s frames, then answer part c. They can work it out first in any language they share with a partner.",
+    "frame": "The inequality ___ means that ___ is ___ than ___, because ___.",
+    "does": "They can say in short phrases which shape is heavier.",
+    "reaching": "Giving the reason from the hanger, and linking two inequalities in part c.",
+    "stretch": "So ___ < ___, which I can also write as ___ > ___."
+   },
+   "expanding": {
+    "entry": "They justify to the class whether Andre’s inequality matches the hanger, and add to a classmate’s reason. They can work it out first in any language they share with a partner.",
+    "frame": "I agree (disagree) with the inequality ___ because the side with ___ hangs lower, so ___.",
+    "does": "They can explain in their own words how a hanger shows which side is heavier.",
+    "reaching": "Linking two inequalities to compare shapes that never share a hanger.",
+    "stretch": "Which side is heavier depends on ___, because ___."
+   }
+  }
+ },
+ "cuts": [
+  {
+   "activityId": "10.1",
+   "note": "Keep it short: one strategy for each equation, then move on."
+  },
+  {
+   "activityId": "10.2",
+   "note": "If time is short, take IM’s scoring questions quickly. Keep part a, the -8 question and the flawed number line."
+  },
+  {
+   "activityId": "10.3",
+   "note": "If time is short, skip part e and IM’s if-time-allows hanger. Never cut part c, Andre’s inequality, or the frames."
+  }
+ ],
+ "neverCut": [
+  "Each student writes their own hanger inequalities",
+  "Part c: comparing the square and the circle",
+  "Andre’s inequality, decided by the lower side",
+  "IM’s frames up for the discussion"
+ ],
+ "inClass": {
+  "launch": "“Look at which side hangs lower before you write.”",
+  "launchFrom": "premo",
+  "momentIds": [
+   "m5",
+   "m8",
+   "m9"
+  ],
+  "sequence": [
+   "A pair who first said they couldn’t tell in part c, then linked their two inequalities",
+   "A pair who disagreed with Andre, pointing to the lower side"
+  ]
+ },
+ "beforeClass": [
+  "Have blank number lines for students who need them (IM).",
+  "For 10.2’s flawed number line: draw \\(15 < n\\) shaded to the left, with an open circle at 15. Draw \\(n < 25\\) correctly (IM).",
+  "For the 10.3 discussion: post IM’s three frames.",
+  "Know the answers. In 10.2: more than 15, less than 25; -8 is not a possible score. In 10.3: \\(p < c\\), \\(p < 12\\), \\(s < p\\), \\(s < 8\\), \\(s < c\\); disagree with Andre: \\(c + p > s\\)."
+ ]
+}

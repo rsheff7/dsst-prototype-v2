@@ -1,0 +1,96 @@
+{
+  "code": "6.7.12",
+  "notes": [
+    "Draft, authored 2026-12-12 by Claude, not yet reviewed by a person.",
+    "Frames come from plan crux.release.byBand.developing.supports (WIDA 3–4): frame 1 “The minimum ___-coordinate is ___ and the maximum is ___, so the ___-axis goes from ___ to ___.” and frame 2 “I chose a scale of ___ because ___.” The 12.2 and cool-down strong sentences use frame 1; 12.2 also uses frame 2.",
+    "Math checked by hand: 12.1 temperatures 5 to -4, so A has no room below 0 and C’s lines are 10 apart; 12.2 set ii x from -35 to 50, y from -30 to 50, by tens -40 to 50 is 9 of 16 squares, by fives 17 squares; set iii -5/4 = -1 1/4 = -1.25, quarters are steps of 0.25; 12.3 IM’s path (-11, 9) to (-5, -15), D (1, 3) and E (7, 3) share y = 3; cool-down Lin’s x-coordinates 1, -3, 5, -4, -4 (minimum -4, maximum 5), C at (5, 8) and D at (-3, -4).",
+    "12.2 is the crux: its reads come from the plan’s Three Reads, so none are authored for it.",
+    "12.1 is a warm-up and 12.3 is optional practice whose scale is given: no strong sentence, so their cards show IM’s own response.",
+    "Pairs: the plan’s misconception and back-pocket lists line up one to one for every activity, so the build pairs them in order; responses follow the same order."
+  ],
+  "clo": {
+    "content": "Students will choose and label scales for the axes of the coordinate plane so every point fits and can be read.",
+    "language": "Students will explain out loud and in writing how far each axis goes and why, using “minimum,” “maximum,” “axis” and “scale.”"
+  },
+  "coolDown": {
+    "type": null,
+    "strongSentence": "Lin’s axes work: the minimum x-coordinate is -4 and the maximum is 5, so the x-axis goes from -6 to 5. The mistakes are in two points: C is at (5, 8), not (5, 7), and D is at (-3, -4), not (-4, -3).",
+    "mathChecked": true
+  },
+  "activities": {
+    "12.1": {
+      "stamp": "Axes need room for every point, negatives included, and a scale that puts the points where we can read them.",
+      "monitor": {
+        "directionsCfs": "Choose a set of axes for the temperatures. Be ready to say why you didn’t choose the other two.",
+        "grouping": "On their own: 2 minutes of quiet work time, then a class poll and discussion (IM).",
+        "strategies": "Who rules out A because there is no room for the negatives, and who rules out C because of its scale (IM)."
+      },
+      "synthesis": {
+        "prompts": [
+          "Which set of axes did you choose? Hold up A, B or C.",
+          "Why did you choose it, and not the other two?",
+          "What kind of data would make A or C a good choice?"
+        ],
+        "stamps": [
+          "B fits: it has room below 0, and every temperature lands where grid lines meet.",
+          "A would work if all the temperatures were positive. C would work for numbers close to multiples of 10."
+        ]
+      },
+      "responses": [
+        "Ask: “Where would you plot 5 hours after noon?” If they stall: “What was the temperature then?” Let the student find that A has no room below 0.",
+        "Say: “Good reason: these data need room below 0.” Ask: “Where exactly would 3 degrees go on C?” Let the student see the points fall between lines."
+      ]
+    },
+    "12.2": {
+      "stamp": "Find the minimum and maximum of each coordinate, then choose a scale that fits them. There is more than one good set of axes.",
+      "strongSentence": "The minimum x-coordinate is -35 and the maximum is 50, so the x-axis goes from -40 to 50. I chose a scale of 10 because counting by 1 would run off the grid. In set iii, I chose a scale of 0.25 because the coordinates are quarters.",
+      "mathChecked": true,
+      "monitor": {
+        "directionsCfs": "Find the minimum and maximum first. Say how far each axis goes and why: “The minimum ___-coordinate is ___ and the maximum is ___, so the ___-axis goes from ___ to ___.”",
+        "grouping": "Pairs: 10 minutes to draw, plot and talk with a partner, then whole class (IM).",
+        "strategies": "Who finds the minimum and maximum first, whose tick marks go in equal steps, and who uses decimals for set iii (IM). Pick two drawings of set ii with different scales or origins."
+      },
+      "synthesis": {
+        "prompts": [
+          "Two drawings of the same points. Which axes show the data better? Why?",
+          "How did you find the minimum and maximum you needed?",
+          "What does a lot of empty space tell you about a scale or an origin?",
+          "How did decimals help you choose a scale for set iii?"
+        ],
+        "stamps": [
+          "Defining axes and scale is a process of reasoning, not an exact science.",
+          "Larger numbers need a bigger scale. Quarters can be counted by 0.25."
+        ]
+      },
+      "responses": [
+        "Ask: “How far is it from -35 to -10? From 0 to 50?” If they stall: “If the first tick mark after 0 is 10, what is the next one?” Let the student relabel in equal steps.",
+        "Ask: “How many squares would 50 need? Do you have them?” Let the student choose a bigger scale and say why.",
+        "Ask: “Write \\(\\text{-}\\frac54\\) as a mixed number. What do you notice?” Let the student move one point onto the shared vertical line.",
+        "Ask: “What are these fractions as decimals? What could each line count by?” Let the student try a smaller scale and compare the empty space."
+      ]
+    },
+    "12.3": {
+      "stamp": "Points on a horizontal segment share a y-coordinate. Points on a vertical segment share an x-coordinate.",
+      "monitor": {
+        "directionsCfs": "Each grid square is 2 units. Label each turning point, then write its coordinates.",
+        "grouping": "On their own: 8 minutes of quiet work time, then a brief class discussion (IM).",
+        "strategies": "Who counts squares as 1 unit (IM), and who can say what two points on one segment share."
+      },
+      "synthesis": {
+        "prompts": [
+          "How did you plan which points to plot?",
+          "How did you find the coordinates of each point?",
+          "Choose two points on one segment. What is the same about their coordinates? Why?"
+        ],
+        "stamps": [
+          "Points on a horizontal line share the same y-coordinate; points on a vertical line share the same x-coordinate.",
+          "Directions in navigation are given precisely with coordinates."
+        ]
+      },
+      "responses": [
+        "Ask: “How long is the side of each grid square?” If they stall: “So how far is one square?” Let the student redo one point themselves.",
+        "Ask: “Which two points does this one segment join?” Let the student say what stays the same along it."
+      ]
+    }
+  }
+}
