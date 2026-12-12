@@ -1,12 +1,15 @@
 'use client';
 
+import Welcome from '@/components/welcome/Welcome';
+import { UNITS } from '@/lib/u3/content';
 import { PLANNED } from '@/lib/u3/planContent';
-import UnitView from '@/components/u3/UnitView';
 
-// Premo Collaboration starts where Premo Prep does: the whole unit. Each built lesson opens
-// its five tools, fed from the same authored content Prep shows (docs/TOOLS-PLAN-ALIGNMENT.md).
-export default function CollabIndex() {
-  return (
-    <UnitView lessons={PLANNED} href={(c) => `/collab/${c}`} go="Collab →" opens="its five tools for studying the lesson with a coach" foldLanguage />
-  );
+// The welcome page: Premo Prep or Premo Collab, then a grade and unit. Premo Collab's lesson list
+// moved to /collab. A unit is offered once it has lessons built.
+const units = Object.values(UNITS)
+  .filter((u) => PLANNED.some((c) => c in u.lessonTitles))
+  .map((u) => ({ code: u.code, title: u.title, lessons: Object.keys(u.lessonTitles).length }));
+
+export default function Home() {
+  return <Welcome units={units} />;
 }

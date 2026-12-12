@@ -12,8 +12,11 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { UNIT, UNIT_DIR } from './lib/unit.mjs';
 
-const ROOT = path.resolve('content/u3');
+// UNIT=<g.u> picks the unit (default 6.3). IM's course-level texts are shared by every unit.
+const ROOT = UNIT_DIR;
+const COURSE = path.resolve('content/u3/source');
 const errors = [];
 const warnings = [];
 const err = (where, msg) => errors.push(`${where}: ${msg}`);
@@ -33,9 +36,9 @@ const mlrNumber = (name) => /^MLR ?(\d)/.exec(name)?.[1] ?? null;
 const findRoutine = (name) => routineByName.get(name) ?? routines.find((r) => mlrNumber(name) && String(r.mlr) === mlrNumber(name));
 
 const shared = [
-  read(path.join(ROOT, 'source/tg-unit.txt')),
-  read(path.join(ROOT, 'source/im-course-routines.txt')),
-  read(path.join(ROOT, 'source/im-course-design-principles.txt')),
+  fs.existsSync(path.join(ROOT, 'source/tg-unit.txt')) ? read(path.join(ROOT, 'source/tg-unit.txt')) : '',
+  read(path.join(COURSE, 'im-course-routines.txt')),
+  read(path.join(COURSE, 'im-course-design-principles.txt')),
 ].map(norm);
 
 function sourcesFor(code) {
@@ -510,7 +513,7 @@ if (fs.existsSync(corr)) {
   for (const n of json(corr).notes) {
     const im = imByCode.get(n.code);
     // A unit-level note (code "6.3") is checked against unit.json.
-    const lines = im ? flat(im) : n.code === '6.3' ? flat(json(path.join(ROOT, 'unit.json'))) : [];
+    const lines = im ? flat(im) : n.code === UNIT ? flat(json(path.join(ROOT, 'unit.json'))) : [];
     const hit = lines.some((l) => (n.line ? l === n.line : n.prefix && l.startsWith(n.prefix)));
     if (!hit) err('corrections.json', `${n.code}: no IM line matches "${(n.line ?? n.prefix ?? '').slice(0, 50)}…"`);
     if (!n.note) err('corrections.json', `${n.code}: empty note`);

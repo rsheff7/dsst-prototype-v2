@@ -102,7 +102,7 @@ export interface Routine {
 
 export interface Unit {
   schemaVersion: number;
-  code: '6.3';
+  code: string;
   title: string;
   /** IM's sections, in order, with the lessons each holds. */
   sections: { title: string; lessons: string[] }[];

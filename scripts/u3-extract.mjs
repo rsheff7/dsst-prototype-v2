@@ -4,6 +4,8 @@
  *
  *   node scripts/u3-extract.mjs [lesson ...]      default: 5 6 7 8 9
  *
+ * UNIT=<g.u> picks the unit (default 6.3; scripts/lib/unit.mjs).
+ *
  * Reads content/u3/source/6.3.<n>-{index,preparation}.txt (written by
  * u3-sources.mjs) and writes content/u3/im/6.3.<n>.json. Every string it
  * writes is a line of the source, unchanged; this script copies and sorts,
@@ -20,10 +22,11 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { UNIT, UNIT_DIR } from './lib/unit.mjs';
 
-const SRC = path.resolve('content/u3/source');
-const TG = path.resolve('content/u3/tg');
-const OUT = path.resolve('content/u3/im');
+const SRC = path.join(UNIT_DIR, 'source');
+const TG = path.join(UNIT_DIR, 'tg');
+const OUT = path.join(UNIT_DIR, 'im');
 const lessons = process.argv.slice(2).length ? process.argv.slice(2) : ['5', '6', '7', '8', '9'];
 
 /**
@@ -210,13 +213,13 @@ const MODES = [
 ];
 
 function lesson(n) {
-  const idx = read(`6.3.${n}-index.txt`);
-  const prep = read(`6.3.${n}-preparation.txt`);
-  const purposes = JSON.parse(fs.readFileSync(path.resolve('content/u3/purposes.json'), 'utf8'));
-  const tgFile = path.join(TG, `6.3.${n}.json`);
+  const idx = read(`${UNIT}.${n}-index.txt`);
+  const prep = read(`${UNIT}.${n}-preparation.txt`);
+  const purposes = JSON.parse(fs.readFileSync(path.join(UNIT_DIR, 'purposes.json'), 'utf8'));
+  const tgFile = path.join(TG, `${UNIT}.${n}.json`);
   const tg = fs.existsSync(tgFile) ? JSON.parse(fs.readFileSync(tgFile, 'utf8')) : null;
-  const unit = JSON.parse(fs.readFileSync(path.resolve('content/u3/unit.json'), 'utf8'));
-  const code = `6.3.${n}`;
+  const unit = JSON.parse(fs.readFileSync(path.join(UNIT_DIR, 'unit.json'), 'utf8'));
+  const code = `${UNIT}.${n}`;
 
   const lessonHead = prep.findIndex((l) => l === `## Lesson ${n}`);
   const title = head(prep.slice(lessonHead + 1).find((l) => l) ?? '');
@@ -242,7 +245,7 @@ function lesson(n) {
   const summary = sumAt < 0 ? [] : content(section(idx.slice(sumAt + 1), 'Student Facing', (l) => isHead(l) || GATED.test(l)));
 
   return {
-    code: `6.3.${n}`,
+    code: `${UNIT}.${n}`,
     title,
     section: unit.sections.find((x) => x.lessons.includes(code))?.title ?? null,
     goals: goals.map((text) => ({ text, modes: MODES.filter(([re]) => re.test(text)).map(([, v]) => v) })),
@@ -266,7 +269,7 @@ function lesson(n) {
     sources: [
       `https://im.kendallhunt.com/MS/teachers/1/3/${n}/index.html`,
       `https://im.kendallhunt.com/MS/teachers/1/3/${n}/preparation.html`,
-      ...(tg ? ['IM 6–8 Math Teacher Guide, Grade 6 Unit 3 (CC BY), transcribed from page images'] : []),
+      ...(tg ? [`IM 6–8 Math Teacher Guide, Grade ${UNIT[0]} Unit ${UNIT[2]} (CC BY), transcribed from page images`] : []),
     ],
   };
 }

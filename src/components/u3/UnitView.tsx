@@ -1,12 +1,13 @@
 'use client';
 
 import Link from 'next/link';
-import { UNIT } from '@/lib/u3/content';
+import { UNIT as UNIT3 } from '@/lib/u3/content';
+import type { Unit } from '@/lib/u3/types';
 import { IMLines, MathText, noteFor } from '@/components/u3/MathText';
 import s from '@/components/u3/u3.module.css';
 import { ImCredit, PilotBanner } from '@/components/u3/U3Notice';
 
-const USE_LABEL: Record<string, string> = { interpret: 'Interpret', explain: 'Explain', justify: 'Justify' };
+const USE_LABEL: Record<string, string> = { interpret: 'Interpret', explain: 'Explain', justify: 'Justify', compare: 'Compare' };
 
 /**
  * Unit 3 at a glance: where each lesson sits, what to check before the unit,
@@ -20,6 +21,7 @@ export default function UnitView({
   go,
   foldLanguage = false,
   opens = 'a prep for the night before',
+  unit: UNIT = UNIT3,
 }: {
   lessons: string[];
   href: (code: string) => string;
@@ -28,7 +30,11 @@ export default function UnitView({
   foldLanguage?: boolean;
   /** What each lesson link opens, for the line under the title. */
   opens?: string;
+  /** The unit to show; Unit 3 when none is given. */
+  unit?: Unit;
 }) {
+  // Only this unit's lessons: callers may pass every unit's built lessons.
+  lessons = lessons.filter((c) => c in UNIT.lessonTitles);
   const built = new Set(lessons);
   const builtTerms = lessons.map((c) => [c, UNIT.terminology[c]] as const).filter(([, t]) => t);
   const languageGrows = (
@@ -152,7 +158,7 @@ export default function UnitView({
         <summary>IM’s unit narrative</summary>
         <IMLines lines={UNIT.narrative} />
       </details>
-      <ImCredit />
+      <ImCredit unit={UNIT.code} />
     </main>
   );
 }

@@ -14,6 +14,7 @@
  * Lesson content is read-only (IM, Premo and plan layers, plus content/u3/v13). The teacher's
  * work is PlanState (src/types/plan.ts), saved only through src/lib/persistence/planStore.ts.
  */
+import { unitCodeOf } from '@/lib/u3/content';
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import Link from 'next/link';
 import type { U3Lesson } from '@/lib/u3/types';
@@ -1769,7 +1770,7 @@ function Planner({ lesson, plan, initial }: { lesson: U3Lesson; plan: PlanLesson
   const home = (
     <>
       <div className={cx(s.bar, p.barFull)}>
-        <Link href="/plan" className={s.iconbtn} aria-label="Back to all lessons">
+        <Link href={`/plan?unit=${unitCodeOf(im.code)}`} className={s.iconbtn} aria-label="Back to all lessons">
           {Icon.back}
         </Link>
         <div className={cx(s.ttl, p.ttlOneLine)}>

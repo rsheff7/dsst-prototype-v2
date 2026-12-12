@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import PlanApp from '@/components/plan/PlanApp';
-import { getLesson } from '@/lib/u3/content';
+import { getLesson, unitCodeOf } from '@/lib/u3/content';
 import { getPlan } from '@/lib/u3/planContent';
 import { PilotBanner } from '@/components/u3/U3Notice';
 
@@ -23,7 +23,7 @@ export default function PlanLessonPage() {
       <main style={{ maxWidth: 560, margin: '0 auto', padding: 24 }}>
         <p>Lesson {code} isn’t ready for the planning view yet.</p>
         <p>
-          <Link href="/plan">All lessons</Link>
+          <Link href={`/plan?unit=${unitCodeOf(code)}`}>All lessons</Link>
         </p>
       </main>
     );

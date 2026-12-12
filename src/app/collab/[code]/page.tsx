@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
-import { getLesson } from '@/lib/u3/content';
+import { getLesson, unitCodeOf } from '@/lib/u3/content';
 import { getPlan } from '@/lib/u3/planContent';
 import { getV13 } from '@/lib/u3/v13Content';
 import { u3ToCollab } from '@/lib/u3/toCollab';
@@ -36,7 +36,7 @@ export default function CollabLessonPage() {
       <main style={{ maxWidth: 560, margin: '0 auto', padding: 24 }}>
         <p>Lesson {code} isn’t ready in Collab yet.</p>
         <p>
-          <Link href="/">All lessons</Link>
+          <Link href={`/collab?unit=${unitCodeOf(code)}`}>All lessons</Link>
         </p>
       </main>
     );

@@ -22,9 +22,11 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { UNIT_DIR } from './lib/unit.mjs';
 import type { V13Activity, V13Exemplar, V13Lesson, V13Pair } from '../src/lib/u3/v13Types.ts';
 
-const ROOT = path.resolve(import.meta.dirname, '..', 'content', 'u3');
+// UNIT=<g.u> picks the unit (default 6.3; scripts/lib/unit.mjs).
+const ROOT = UNIT_DIR;
 const read = (p: string) => JSON.parse(fs.readFileSync(p, 'utf8'));
 const has = (p: string) => fs.existsSync(p);
 

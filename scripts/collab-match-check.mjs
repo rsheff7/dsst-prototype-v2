@@ -16,8 +16,10 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { UNIT, unitFolder, UNIT_DIR } from './lib/unit.mjs';
 
-const ROOT = path.resolve(import.meta.dirname, '..', 'content', 'u3');
+// UNIT=<g.u> picks the unit (default 6.3; scripts/lib/unit.mjs).
+const ROOT = UNIT_DIR;
 const read = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
 const STAMP = process.argv.includes('--stamp');
 const RELEASE = process.argv.includes('--release');
@@ -39,7 +41,7 @@ const LOADER = fs.readFileSync(path.resolve(import.meta.dirname, '..', 'src', 'l
 
 for (const f of fs.readdirSync(path.join(ROOT, 'collab')).filter((x) => x.endsWith('.json'))) {
   const code = f.replace(/\.json$/, '');
-  if (!LOADER.includes(`content/u3/collab/${f}`)) fail(code, `collab/${f} is not imported in src/lib/u3/collabMatch.ts, so the app never shows it`);
+  if (!LOADER.includes(`content/${unitFolder(UNIT)}/collab/${f}`)) fail(code, `collab/${f} is not imported in src/lib/u3/collabMatch.ts, so the app never shows it`);
   const m = read(`collab/${f}`);
   const premo = read(`premo/${code}.json`);
   const v13 = read(`v13/${code}.json`);

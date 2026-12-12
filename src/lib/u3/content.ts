@@ -5,6 +5,7 @@
  */
 import type { ImLesson, PremoLesson, Routine, U3Lesson, Unit } from './types';
 import unitJson from '../../../content/u3/unit.json';
+import unit65Json from '../../../content/g6u5/unit.json';
 import routinesJson from '../../../content/routines.json';
 import im1 from '../../../content/u3/im/6.3.1.json';
 import im2 from '../../../content/u3/im/6.3.2.json';
@@ -79,6 +80,15 @@ const IMAGES: Record<string, Record<string, string>> = {
 };
 
 export const UNIT = unitJson as unknown as Unit;
+
+/** Every unit in the app, by code ("6.3"). Unit 3 stays the default where none is named. */
+export const UNITS: Record<string, Unit> = {
+  '6.3': UNIT,
+  '6.5': unit65Json as unknown as Unit,
+};
+/** The unit a lesson code ("6.5.4") belongs to. */
+export const unitCodeOf = (code: string) => code.split('.').slice(0, 2).join('.');
+export const getUnit = (code: string | null | undefined): Unit => (code && UNITS[code]) || UNIT;
 export const ROUTINES = (routinesJson as unknown as { routines: Routine[] }).routines;
 
 const IM: Record<string, ImLesson> = {
@@ -121,7 +131,7 @@ const PREMO: Record<string, PremoLesson> = {
 };
 
 /** Lessons with both layers, in unit order. */
-export const BUILT = UNIT.built.filter((c) => IM[c] && PREMO[c]);
+export const BUILT = Object.values(UNITS).flatMap((u) => u.built.filter((c) => IM[c] && PREMO[c]));
 
 export function getLesson(code: string): U3Lesson | null {
   return IM[code] && PREMO[code] ? { schemaVersion: 1, im: IM[code], premo: PREMO[code], images: IMAGES[code] } : null;
