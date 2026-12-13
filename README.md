@@ -44,7 +44,7 @@ It runs four checks:
 - `check:u3`: every line marked as IM's, checked word for word against IM's pages, plus the content standard.
 - `check:collab`: each Collab match file accounts for every Premo moment and pattern, and each link still points at the text it was made for.
 
-Before merging to main, also run `npm run check:release`. It refuses any Collab match file that a person hasn't signed off (`status: "reviewed"`, `reviewedBy`, `reviewedOn`).
+Before merging to main, also run `npm run check:release` (`scripts/release-check.mjs`). It checks the Collab match files of every unit. In a signed-off unit (`SIGNED_OFF`, today only 6.3) it refuses any file a person hasn't signed off (`status: "reviewed"`, `reviewedBy`, `reviewedOn`). In the other units, drafts are listed as warnings and don't block, so a release can go out before review while the gap stays visible. Broken links fail in every unit. When a person has reviewed a whole unit, add it to `SIGNED_OFF`.
 
 ## Releasing
 

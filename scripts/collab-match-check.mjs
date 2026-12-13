@@ -13,6 +13,8 @@
  *   node scripts/collab-match-check.mjs --stamp   write `text` for every link (after a person has
  *                                                 checked the links, never to silence a failure)
  *   node scripts/collab-match-check.mjs --release also fail any file not `reviewed` (before main)
+ *   node scripts/collab-match-check.mjs --release-warn  list files not `reviewed` as warnings
+ *                                                 (units not yet signed off; scripts/release-check.mjs)
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -23,6 +25,8 @@ const ROOT = UNIT_DIR;
 const read = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
 const STAMP = process.argv.includes('--stamp');
 const RELEASE = process.argv.includes('--release');
+const RELEASE_WARN = process.argv.includes('--release-warn');
+let warnings = 0;
 const FP = (x) => String(x ?? '').replace(/\s+/g, ' ').trim().slice(0, 40);
 // Which kinds of Premo pattern can sit beside which of Prep's lists (R5 rules, Dec 11).
 const PAIR_TYPES = ['error', 'almost', 'language', 'build'];
@@ -110,9 +114,10 @@ for (const f of fs.readdirSync(path.join(ROOT, 'collab')).filter((x) => x.endsWi
   // A person signs off a match file; the release refuses one that isn't signed off.
   if (m.status === 'reviewed' && !(m.reviewedBy && m.reviewedOn)) fail(code, 'status is "reviewed" but reviewedBy or reviewedOn is missing');
   if (RELEASE && m.status !== 'reviewed') fail(code, `status is "${m.status}": a person must review it (reviewedBy, reviewedOn) before it goes to main`);
+  else if (RELEASE_WARN && m.status !== 'reviewed') (warnings++, console.log(`warning ${code}: status is "${m.status}": not yet reviewed by a person`));
   if (STAMP) fs.writeFileSync(path.join(ROOT, 'collab', f), JSON.stringify(m, null, 1) + '\n');
   console.log(`${code}: ${m.status}, ${premo.moments.length} moments and ${premo.patterns.length} patterns accounted for`);
 }
 console.log(`Prep misconceptions with no Premo moment or pattern: ${pairsBare} of ${pairsTotal}`);
-console.log(`collab matches: ${errors} errors${STAMP ? ' (text stamped)' : ''}`);
+console.log(`collab matches: ${errors} errors${RELEASE_WARN ? `, ${warnings} not reviewed` : ''}${STAMP ? ' (text stamped)' : ''}`);
 process.exit(errors ? 1 : 0);

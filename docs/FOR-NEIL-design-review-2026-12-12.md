@@ -12,8 +12,10 @@ Everything below is now on `main`, so **pull or rebase onto `main` before your n
 
 - The release includes the seven new units (6.5, 6.6, 6.7, 6.8, 7.6, 7.7, 7.8). Their files are still
   `"status": "draft"`, and no "unreviewed" label is shown to teachers, at Robert's request.
-- `check:release` checks Unit 6.3 only. Its `--release` match check fails on every new unit, because
-  their match files are draft. Making it cover all units is still an open question for Robert.
+- `check:release` now covers every unit (`scripts/release-check.mjs`, Dec 13). Unit 6.3 is signed off:
+  a draft there fails the release. In the seven new units, drafts are listed as warnings (131 today)
+  and don't block. Broken links fail everywhere. When a person reviews a whole unit, add it to
+  `SIGNED_OFF`. If you call this from `scripts/release.mjs`, it won't block on the pilot drafts.
 - The tag `v2026.50.6` exists locally but was not pushed (the session couldn't push tags).
   `main` and `pilot-units` both point at the release commit `ad1757d`.
 
