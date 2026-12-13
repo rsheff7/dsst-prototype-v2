@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import { u3ToCollab } from '@/lib/u3/toCollab';
+import { unitCodeOf } from '@/lib/u3/codes';
 import { useLesson } from '@/lib/lessonContext';
 import CollabTools from '@/components/collab/CollabTools';
 import { ImNotesProvider } from '@/components/collab/ImNotes';
@@ -36,7 +37,7 @@ export default function CollabLesson({
   if (!mounted) return null;
   return (
     <ImNotesProvider lesson={lesson}>
-      <CollabTools lesson={data} back={{ href: '/', label: 'All lessons' }} prepHref={`/plan/${code}`} />
+      <CollabTools lesson={data} back={{ href: `/collab?unit=${unitCodeOf(code)}`, label: 'All lessons' }} prepHref={`/plan/${code}`} />
     </ImNotesProvider>
   );
 }

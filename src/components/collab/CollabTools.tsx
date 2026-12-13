@@ -25,7 +25,12 @@ export default function CollabTools({
   back?: { href: string; label: string };
   prepHref: string;
 }) {
-  const [activeTool, setActiveTool] = useState<ToolId>('quickread');
+  const [activeTool, setTool] = useState<ToolId>('quickread');
+  // A new tool starts at its top, not at the old tool's scroll position (design review B4).
+  const setActiveTool = (t: ToolId) => {
+    setTool(t);
+    window.scrollTo({ top: 0 });
+  };
   return (
     <div className="min-h-screen bg-surface flex flex-col">
       {/* Desktop: fixed top bar with header + nav */}
@@ -38,6 +43,12 @@ export default function CollabTools({
 
       {/* Mobile: compact sticky header */}
       <div className="md:hidden sticky top-0 z-40 bg-card border-b border-line">
+        {/* Phone: a way back to the unit (the desktop header carries it; the compact one doesn't). */}
+        {back && (
+          <Link href={back.href} className="flex items-center min-h-[44px] px-4 text-[13px] font-semibold text-brand-deep border-b border-line">
+            ← {back.label}
+          </Link>
+        )}
         <div className="px-4">
           <LessonHeader lesson={lesson} activeTool={activeTool} compact={true} onSavePlan={onSavePlan} back={back} />
         </div>
@@ -76,6 +87,15 @@ export default function CollabTools({
           <MoveWalkthrough lesson={lesson} />
         )}
 </main>
+
+      {/* Phone: the five tools as a bottom bar (design review blocker B1). main's pb-28 leaves room for it. */}
+      <nav
+        aria-label="Tools"
+        className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-card border-t border-line"
+        style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}
+      >
+        <ToolNav mobile activeTool={activeTool} onSelect={setActiveTool} />
+      </nav>
     </div>
   )
 }

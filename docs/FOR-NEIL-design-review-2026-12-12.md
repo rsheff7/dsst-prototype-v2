@@ -37,11 +37,17 @@ All on branch `pilot-units`, after merging `main` at 2026.50.5:
 
 ## Blocker
 
-1. **Premo Collab on a phone has no tabs and no way back.** `CollabTools` renders `ToolNav` and the
-   "All lessons" link only inside `hidden md:block`. Under 768px a teacher sees Quick Read alone and
-   cannot reach Pathway, Adapt, Thinking or Moves, or leave. `ToolNav` already has a mobile mode.
-   Suggested: render `<ToolNav mobile>` as a bottom bar, and put a back link to the unit in the
-   compact header.
+1. ~~**Premo Collab on a phone has no tabs and no way back.**~~ **Fixed on `pilot-units` (Dec 13, Robert asked).**
+   `CollabTools` now renders `<ToolNav mobile>` as a fixed bottom bar under 768px (main's `pb-28`
+   already left room), and a 44px "← All lessons" link above the compact header. A tool change scrolls
+   to the top (B4, for tabs). The back link goes to the lesson's unit in Collab (`/collab?unit=…`),
+   on desktop too; it went to the welcome page before. `LessonHeader` and `ToolNav` are unchanged.
+   This goes against `rules.md` §3 ("mobile is Quick Read only"); the Phase 1 design makes the coach
+   app responsive, so §3 may want updating.
+   **Still open:** on a phone, Moves and Adapt say "Select your class's WIDA levels in the header",
+   but the compact header has no level picker. Quick Read's phone picker sets the single
+   `selectedWidaLevel`, while Moves and Adapt read `selectedWidaLevels`, so phone users can't see the
+   level-specific moves.
 
 ## Should fix
 
