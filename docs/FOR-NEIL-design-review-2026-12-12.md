@@ -134,6 +134,34 @@ Rule 4 shared files touched:
   `WidaLevelSelector` shows, so other callers are unchanged.
 - `src/components/shared/EldProficiencyView.tsx`: prompt wording only.
 
+## `planStore` now has your v1.5 interface (Dec 13)
+
+Robert asked us to build from your Phase 1 Technical Design. `src/lib/persistence/planStore.ts` now
+exports §6.4's `PlanStore` (`resolve`, `save`, `share`, `cleanup`), a `createLocalPlanStore()` and
+`planStore`. `PlanApp` calls only `planStore`. Step 4 can add `createSupabasePlanStore()` and switch
+`planStore` on `NEXT_PUBLIC_USE_SUPABASE`, without touching `PlanApp`. Teachers see no difference.
+
+Where §6.4 left a gap, we chose as follows. Change any of these if you'd rather:
+- **`resolve(lessonId, cruxId?)`**: an optional second argument. Plans saved by v1.1.0–v1.2.0 keyed
+  their scripts by the crux, so migrating them needs it. Your Supabase rows are always v2 and can
+  ignore it.
+- **`save` resolves to `void`, as written, but rejects with `PlanSaveError`** when storing fails.
+  The planner's "Not saved on this device" warning depends on knowing that.
+- **`ShareResult`** wasn't defined, so it is `{ ok: true; coachName } | { ok: false; reason:
+  'not-signed-in' | 'no-coach' | 'failed' }`, enough for the Step 9 toast and status chip. The
+  local store returns `not-signed-in`. The old `share(lessonId, coachEmail)` is gone, per §6.2:
+  no typed email. §6.4's comment and Open Item 1 agree on that; the D3 wording elsewhere doesn't.
+- **`cleanup`** writes a blank plan rather than deleting, so a v1.2.0 save can't load again after a
+  reset. The local store has no `shared_with`. The planner calls `cleanup` on "Start over", then
+  autosaves the fresh plan, matching §6.2's reset.
+- **`PlanLesson`**: §6.4 aliases `PlanLesson = PlanState`, but `PlanLesson` already names a lesson's
+  authored plan here (`planContent.ts`), so the alias is `SavedPlan`.
+- `canStore()` is still exported for the planner's up-front private-mode warning. It's
+  localStorage-only, so Step 5 may drop it.
+
+Tested in the browser: a plan saves and reloads, a failed save shows the warning, "Start over"
+blanks the plan and a planted v1.2.0 save doesn't come back, and a v1.2.0 plan still migrates.
+
 ## Images (not a code change yet)
 
 Every figure is hotlinked from `cms-assets.illustrativemathematics.org`. The review sandbox blocked

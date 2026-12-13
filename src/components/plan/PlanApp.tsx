@@ -31,7 +31,7 @@ import U3ActivityNotes, { U3RoutineNotes } from '@/components/u3/U3ActivityNotes
 import { ImCredit } from '@/components/u3/U3Notice';
 import LessonPathway from '@/components/tools/LessonPathway';
 import { VERSION_FULL } from '@/lib/version';
-import { canStore, load, save } from '@/lib/persistence/planStore';
+import { canStore, planStore } from '@/lib/persistence/planStore';
 import { ACT_CARDS, freshAct, freshPlan, type ActCard, type ActPlan, type CompletionKey, type PlanState, type StepKey } from '@/types/plan';
 import SubmitReveal, { PRIVACY_HINT, WhyHow } from './SubmitReveal';
 import WidaSheet from '@/components/wida/WidaSheet';
@@ -179,7 +179,7 @@ export default function PlanApp({ lesson, plan, v13 }: { lesson: U3Lesson; plan:
     let live = true;
     // A new plan starts from the class's levels picked before, in Prep or Collab (classLevels.ts).
     const fresh = (): PlanState => ({ ...freshPlan(cruxId), levels: loadClassLevels() });
-    load(code, cruxId).then(
+    planStore.resolve(code, cruxId).then(
       (x) => live && setInitial(x ?? fresh()),
       () => live && setInitial(fresh()),
     );
@@ -213,7 +213,10 @@ function Planner({ lesson, plan, v13, initial }: { lesson: U3Lesson; plan: PlanL
   const dirty = useRef(false);
   const flush = useCallback(async () => {
     dirty.current = false;
-    const ok = await save(code, stRef.current);
+    const ok = await planStore.save(code, stRef.current).then(
+      () => true,
+      () => false,
+    );
     setSaveFailed(!ok);
     return ok;
   }, [code]);
@@ -2075,7 +2078,9 @@ function Planner({ lesson, plan, v13, initial }: { lesson: U3Lesson; plan: PlanL
                 type="button"
                 className={cx(s.btn, p.confirmDestructive)}
                 onClick={() => {
-                  // Saving a fresh plan (not removing it) keeps a v1.2.0 save from loading again.
+                  // §6.2 reset: the store blanks the plan (and, with accounts, clears the share);
+                  // the fresh plan then autosaves as usual.
+                  planStore.cleanup(code).catch(() => setSaveFailed(true));
                   setSt(freshPlan(cruxId));
                   setConfirmReset(false);
                 }}

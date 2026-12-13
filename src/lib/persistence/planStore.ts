@@ -1,7 +1,19 @@
 /**
- * The one place the planning view saves and loads a teacher's plan (Phase 1 Technical
- * Design §6.4). localStorage now; Supabase (`plans.state`) later, behind the same interface.
- * No component touches localStorage directly.
+ * The one place the planning view saves and loads a teacher's plan: the `PlanStore` adapter of
+ * Neil's Phase 1 Technical Design v1.5, §6.4 (`resolve`, `save`, `share`, `cleanup`).
+ * localStorage now (`createLocalPlanStore`); Build Sequence Step 4 adds the Supabase store
+ * (`plans.state`) behind the same interface, chosen by NEXT_PUBLIC_USE_SUPABASE. PlanApp only
+ * calls `planStore`; no component touches localStorage directly.
+ *
+ * Where §6.4 leaves a gap, this file decides as follows (recorded for Neil in
+ * docs/FOR-NEIL-design-review-2026-12-12.md):
+ * - `resolve(lessonId, cruxId?)`: the optional crux id lets a plan saved by v1.1.0–v1.2.0 be
+ *   migrated (its scripts were keyed by the crux). A Supabase row is always v2 and can ignore it.
+ * - `save` resolves to nothing, as §6.4 says, and rejects with PlanSaveError when the plan
+ *   could not be stored, so the planner can still tell the teacher instead of showing "Saved".
+ * - `share` resolves to a ShareResult. The local store has no accounts, so it reports
+ *   `not-signed-in`; Steps 8–9 build the real one (coach from `coach_id`, no typed email).
+ * - `cleanup` blanks the plan. The local store has no `shared_with` to clear.
  *
  * Keys: v2 plans live at `dsst-plan:v2:<lessonId>`. Plans saved by v1.1.0–v1.2.0 live at
  * `dsst-plan:<lessonId>`; they're migrated on load and the old key is left as it was, so
@@ -198,8 +210,33 @@ const parse = (text: string | null): unknown => {
   }
 };
 
+/** §6.4's name for the saved plan: the planner's PlanState. (Not `PlanLesson` in planContent.ts, the lesson's authored plan.) */
+export type SavedPlan = PlanState;
+
+/** What sharing with the coach came to (§6.2 step 5, Build Sequence Steps 8–9). */
+export type ShareResult = { ok: true; coachName: string } | { ok: false; reason: 'not-signed-in' | 'no-coach' | 'failed' };
+
+/** `save` rejects with this when the plan could not be stored (private mode, storage full, offline). */
+export class PlanSaveError extends Error {
+  constructor(lessonId: string) {
+    super(`Could not save the plan for ${lessonId}`);
+    this.name = 'PlanSaveError';
+  }
+}
+
+export interface PlanStore {
+  /** Load the plan by lesson ID. Null when there is none yet (first time). */
+  resolve(lessonId: string, cruxId?: string): Promise<SavedPlan | null>;
+  /** Upsert the whole plan for the current user and lesson. Rejects with PlanSaveError on failure. */
+  save(lessonId: string, plan: SavedPlan): Promise<void>;
+  /** Share with the teacher's assigned coach (resolved from `coach_id`, no free-text input). */
+  share(lessonId: string): Promise<ShareResult>;
+  /** Reset the plan to a blank template and clear `shared_with` (the teacher's reset only). */
+  cleanup(lessonId: string): Promise<void>;
+}
+
 /** The teacher's saved plan for a lesson, migrated to v2; null when there is none. */
-export async function load(lessonId: string, cruxId = ''): Promise<PlanState | null> {
+async function load(lessonId: string, cruxId = ''): Promise<PlanState | null> {
   const ls = storage();
   if (!ls) return null;
   let v2Text: string | null = null;
@@ -225,7 +262,7 @@ export async function load(lessonId: string, cruxId = ''): Promise<PlanState | n
 }
 
 /** Save the whole plan. Resolves false when the browser won't store it (private mode, full). */
-export async function save(lessonId: string, plan: PlanState): Promise<boolean> {
+async function saveLocal(lessonId: string, plan: PlanState): Promise<boolean> {
   const ls = storage();
   if (!ls) return false;
   try {
@@ -249,9 +286,23 @@ export function canStore(): boolean {
   }
 }
 
-/** Share a plan with the teacher's coach. Phase 1 (accounts) builds this. */
-export async function share(lessonId: string, coachEmail: string): Promise<void> {
-  void lessonId;
-  void coachEmail;
-  throw new Error('not implemented');
+/** The prototype's store: this browser's localStorage, no accounts. */
+export function createLocalPlanStore(): PlanStore {
+  return {
+    resolve: (lessonId, cruxId = '') => load(lessonId, cruxId),
+    async save(lessonId, plan) {
+      if (!(await saveLocal(lessonId, plan))) throw new PlanSaveError(lessonId);
+    },
+    async share() {
+      return { ok: false, reason: 'not-signed-in' };
+    },
+    async cleanup(lessonId) {
+      // A blank plan is written rather than the key removed, so a v1.2.0 save can't load again.
+      // Saved without a crux id; resolve() fills the crux back in (normalize).
+      if (!(await saveLocal(lessonId, freshPlan('')))) throw new PlanSaveError(lessonId);
+    },
+  };
 }
+
+/** Build Sequence Step 4 switches this on NEXT_PUBLIC_USE_SUPABASE to the Supabase store. */
+export const planStore: PlanStore = createLocalPlanStore();
