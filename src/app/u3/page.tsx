@@ -1,8 +1,7 @@
-import { BUILT, UNIT } from '@/lib/u3/content';
-import UnitView from '@/components/u3/UnitView';
+import { redirect } from 'next/navigation';
 
-// Unit 3 at a glance, with each built lesson opening the prep DSST reviewed.
-// A server page, so only Unit 3 (not every lesson's content) is sent to the browser.
+// Retired as a starting point (Dec 13): the welcome page leads to every unit, Unit 3 included.
+// The legacy Unit 3 lesson pages (/u3/<lesson>) still open.
 export default function U3UnitPage() {
-  return <UnitView unit={UNIT} lessons={BUILT.filter((c) => c in UNIT.lessonTitles)} hrefBase="/u3" go="Prep →" />;
+  redirect('/');
 }

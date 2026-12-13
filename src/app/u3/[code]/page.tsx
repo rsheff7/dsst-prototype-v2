@@ -13,7 +13,7 @@ export default async function U3LessonPage({ params }: { params: Promise<{ code:
       <main style={{ maxWidth: 560, margin: '0 auto', padding: 24 }}>
         <p>Lesson {code} isn’t built yet.</p>
         <p>
-          <Link href="/u3">Back to Unit 3</Link>
+          <Link href="/plan?unit=6.3">Back to Unit 3</Link>
         </p>
       </main>
     );

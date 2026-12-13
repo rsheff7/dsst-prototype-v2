@@ -283,7 +283,7 @@ export default function PrepApp({ lesson, u3 }: { lesson?: PrepLesson; u3?: U3Le
           </section>
 
           <div className={s.foot}>
-            {u3 && <Link href="/u3">Back to Unit 3</Link>}
+            {u3 && <Link href="/plan?unit=6.3">Back to Unit 3</Link>}
             {u3 && <ImCredit />}
             <button
               type="button"
