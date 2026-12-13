@@ -1,8 +1,9 @@
 'use client';
 
-import { createContext, useCallback, useContext, useState, ReactNode } from 'react';
+import { createContext, useCallback, useContext, useEffect, useState, ReactNode } from 'react';
 import { LessonData } from './types';
 import type { WidaLevel } from './eld';
+import { loadClassLevels, onClassLevels, saveClassLevels } from './eld/classLevels';
 
 interface LessonContextValue {
   lesson: LessonData | null;
@@ -28,6 +29,17 @@ const LessonContext = createContext<LessonContextValue | null>(null);
 export function LessonProvider({ children }: { children: ReactNode }) {
   const [lesson, setLesson] = useState<LessonData | null>(null);
   const [selectedWidaLevels, setLevels] = useState<WidaLevel[]>([]);
+  // The class's levels are remembered on this device and shared with Premo Prep (classLevels.ts):
+  // read them once in the browser, follow changes made in Prep or another tab, and save ours.
+  const [hydrated, setHydrated] = useState(false);
+  useEffect(() => {
+    setLevels(loadClassLevels());
+    setHydrated(true);
+    return onClassLevels(setLevels);
+  }, []);
+  useEffect(() => {
+    if (hydrated) saveClassLevels(selectedWidaLevels);
+  }, [hydrated, selectedWidaLevels]);
   const selectedWidaLevel = selectedWidaLevels.length ? selectedWidaLevels[0] : null;
   const setSelectedWidaLevel = useCallback((level: WidaLevel | null) => setLevels(level === null ? [] : [level]), []);
   const toggleWidaLevel = useCallback(

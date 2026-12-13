@@ -25,11 +25,13 @@ interface LessonHeaderProps {
   onSavePlan?: () => void;
   /** Where the header's back link goes; the unit page by default, Collab's unit page from Collab. */
   back?: { href: string; label: string };
+  /** Replaces the inline WIDA chips (Collab: the opener for the picker Prep uses). */
+  wida?: ReactNode;
   /** Extra buttons beside the back link (Collab: IM's lesson). */
   actions?: ReactNode;
 }
 
-export default function LessonHeader({ lesson, activeTool, compact, onSavePlan, back = { href: '/', label: 'All lessons' }, actions }: LessonHeaderProps) {
+export default function LessonHeader({ lesson, activeTool, compact, onSavePlan, back = { href: '/', label: 'All lessons' }, actions, wida }: LessonHeaderProps) {
   const { meta } = lesson;
   const hasElsfInference = lesson.elsf_inference?.activities && lesson.elsf_inference.activities.length > 0;
 
@@ -77,7 +79,8 @@ if (compact) {
       >
         {meta.lesson_title}
       </p>
-      {hasElsfInference && <WidaLevelSelector />}
+      {/* Collab passes the shared WIDA picker's opener (components/wida), so levels work as in Prep. */}
+      {wida ?? (hasElsfInference && <WidaLevelSelector />)}
     </div>
   );
 }

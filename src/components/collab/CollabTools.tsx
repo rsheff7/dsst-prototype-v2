@@ -12,6 +12,8 @@ import AnticipatedThinking from '@/components/tools/AnticipatedThinking';
 import MoveWalkthrough from '@/components/tools/MoveWalkthrough';
 import QuickRead from '@/components/tools/QuickRead';
 import { ImButton } from '@/components/collab/ImNotes';
+import WidaSheet, { WidaButton } from '@/components/wida/WidaSheet';
+import { useLesson } from '@/lib/lessonContext';
 
 /** The five tools for one lesson, from Unit 3's authored content (/collab/<code>). */
 export default function CollabTools({
@@ -26,6 +28,10 @@ export default function CollabTools({
   prepHref: string;
 }) {
   const [activeTool, setTool] = useState<ToolId>('quickread');
+  // WIDA levels: the same picker and the same remembered levels as Prep (components/wida, classLevels.ts).
+  const { selectedWidaLevels, toggleWidaLevel } = useLesson();
+  const [widaOpen, setWidaOpen] = useState(false);
+  const wida = <WidaButton levels={selectedWidaLevels} onClick={() => setWidaOpen(true)} />;
   // A new tool starts at its top, not at the old tool's scroll position (design review B4).
   const setActiveTool = (t: ToolId) => {
     setTool(t);
@@ -36,7 +42,7 @@ export default function CollabTools({
       {/* Desktop: fixed top bar with header + nav */}
       <div className="hidden md:block fixed top-0 left-0 right-0 z-40 bg-card border-b border-line">
         <div className="mx-auto max-w-3xl px-6">
-          <LessonHeader lesson={lesson} activeTool={activeTool} compact={false} onSavePlan={onSavePlan} back={back} actions={<ImButton target={{ lesson: true }} label="IM’s lesson" />} />
+          <LessonHeader lesson={lesson} activeTool={activeTool} compact={false} onSavePlan={onSavePlan} back={back} actions={<ImButton target={{ lesson: true }} label="IM’s lesson" />} wida={<div className="mt-3">{wida}</div>} />
           <ToolNav activeTool={activeTool} onSelect={setActiveTool} />
         </div>
       </div>
@@ -51,6 +57,7 @@ export default function CollabTools({
         )}
         <div className="px-4">
           <LessonHeader lesson={lesson} activeTool={activeTool} compact={true} onSavePlan={onSavePlan} back={back} />
+          <div className="pb-3">{wida}</div>
         </div>
         <Link
           href={prepHref}
@@ -70,7 +77,7 @@ export default function CollabTools({
               <QuickRead lesson={lesson} />
             </div>
             <div className="md:hidden">
-              <MobileQuickRead lesson={lesson} />
+              <MobileQuickRead lesson={lesson} hideWida />
             </div>
           </>
         )}
@@ -87,6 +94,8 @@ export default function CollabTools({
           <MoveWalkthrough lesson={lesson} />
         )}
 </main>
+
+      {widaOpen && <WidaSheet levels={selectedWidaLevels} onToggle={toggleWidaLevel} onClose={() => setWidaOpen(false)} />}
 
       {/* Phone: the five tools as a bottom bar (design review blocker B1). main's pb-28 leaves room for it. */}
       <nav

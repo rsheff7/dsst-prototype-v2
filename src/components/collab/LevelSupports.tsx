@@ -3,7 +3,8 @@
 import type { LevelSupports as LevelSupportsData } from '@/lib/types';
 import type { WidaLevel } from '@/lib/eld';
 import { bandForLevel } from '@/lib/eld';
-import { HOME_FALLBACK, HOME_FIRST, TIER_WORDS, tierOf, levelName } from '@/lib/prep/levelTiers';
+import { HOME_FALLBACK, HOME_FIRST, TIER_WORDS, tierOf } from '@/lib/prep/levelTiers';
+import { MathText } from '@/components/u3/MathText';
 
 const BANDS = ['emerging', 'developing', 'expanding'] as const;
 const BAND_LEVELS = { emerging: 'Levels 1–2', developing: 'Levels 3–4', expanding: 'Levels 5–6' } as const;
@@ -20,7 +21,7 @@ export default function LevelSupports({ data, levels, compact = false }: { data:
   return (
     <div className="space-y-3">
       {!levels.length && (
-        <p className="text-[13.5px] text-ink-muted">Select WIDA levels in the header to see the supports for your students. All levels show until you do.</p>
+        <p className="text-[13.5px] text-ink-muted">Select WIDA levels for your class to see the supports for your students. All levels show until you do.</p>
       )}
       <div className={compact || bands.length === 1 ? 'space-y-3' : bands.length === 2 ? 'grid gap-3 md:grid-cols-2' : 'grid gap-3 md:grid-cols-3'}>
         {bands.map((b) => {
@@ -30,11 +31,11 @@ export default function LevelSupports({ data, levels, compact = false }: { data:
           const sup = x.supports?.length ? x.supports : x.frame ? [x.frame] : [];
           return (
             <div key={b} className="rounded-xl border border-line bg-card px-4 py-3 space-y-2">
-              <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted">{ls.length === 1 ? `Level ${levelName(ls[0])}` : ls.length ? `Levels ${ls.slice(0, -1).join(', ')} and ${ls[ls.length - 1]}` : BAND_LEVELS[b]}</p>
+              <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-ink-muted">{ls.length ? `${ls.length > 1 ? 'Levels' : 'Level'} ${ls.join(' and ')}` : BAND_LEVELS[b]}</p>
               {tier && <p className="text-[12px] text-ink-muted font-semibold">{TIER_WORDS[tier].frame}:</p>}
               {sup.map((f, i) => (
                 <p key={i} className="rounded-md bg-surface px-3 py-2 text-[14px] text-ink leading-snug">
-                  {f}
+                  <MathText>{f}</MathText>
                 </p>
               ))}
               {x.bank && x.bank.length > 0 && (
@@ -44,12 +45,12 @@ export default function LevelSupports({ data, levels, compact = false }: { data:
               )}
               {tier !== 'lower' && x.stretch && (
                 <p className="text-[13.5px] text-ink-muted">
-                  <b>Stretch:</b> {x.stretch}
+                  <b>Stretch:</b> <MathText>{x.stretch}</MathText>
                 </p>
               )}
               {x.nonverbal && (
                 <p className="text-[13.5px] text-ink-muted">
-                  <b>{tier ? TIER_WORDS[tier].nonverbal : 'Without words'}:</b> {x.nonverbal}
+                  <b>{tier ? TIER_WORDS[tier].nonverbal : 'Without words'}:</b> <MathText>{x.nonverbal}</MathText>
                 </p>
               )}
               <p className="text-[12px] text-ink-muted font-semibold">{HOME[tier ?? 'lower']}</p>

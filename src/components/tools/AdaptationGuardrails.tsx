@@ -117,7 +117,7 @@ export default function AdaptationGuardrails({ lesson }: Props) {
           </p>
           <p className="text-[13.5px] leading-relaxed" style={{ color: 'var(--color-developing-text)' }}>
             Differentiation is now activity-specific and tied to a learner’s WIDA
-            level. Select your class’s WIDA levels in the header, then open <strong>Pathway</strong>{' '}
+            level. Select your class’s WIDA levels with the WIDA button at the top, then open <strong>Pathway</strong>{' '}
             or <strong>Moves</strong> to see the embedded move per activity.
           </p>
         </div>

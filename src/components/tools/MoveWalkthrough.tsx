@@ -350,7 +350,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
             <span className="font-semibold">
               {mllCount} of {scenarios.length} moments involve multilingual learners.
             </span>{' '}
-            The response depends on each learner’s WIDA level. Select your class’s WIDA levels in the header to see the moves inside each scenario.
+            The response depends on each learner’s WIDA level. Select your class’s WIDA levels with the WIDA button at the top to see the moves inside each scenario.
           </p>
         </div>
 
@@ -838,7 +838,7 @@ export default function MoveWalkthrough({ lesson }: Props) {
               The response depends on the learner’s WIDA level
             </p>
             <p className="text-[13.5px] text-ink-muted mb-4 leading-relaxed">
-              Select your class’s WIDA levels in the header to see the moves for each.
+              Select your class’s WIDA levels with the WIDA button at the top to see the moves for each.
             </p>
 
             <EldProficiencyView activityId={current.activity_id} lesson={lesson} scenario={current} />

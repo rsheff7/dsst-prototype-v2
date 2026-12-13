@@ -22,7 +22,7 @@ import type { PlanLesson, RehearsalCard } from '@/lib/u3/planTypes';
 import type { V13Activity, V13Exemplar, V13Lesson } from '@/lib/u3/v13Types';
 import type { WidaLevel } from '@/lib/eld/types';
 import { bandForLevel } from '@/lib/eld/types';
-import { HOME_FALLBACK, HOME_FIRST, LEVELS, TIER_WORDS, levelName, tierOf } from '@/lib/prep/levelTiers';
+import { HOME_FALLBACK, HOME_FIRST, TIER_WORDS, tierOf } from '@/lib/prep/levelTiers';
 import { findRoutine, routineTitle } from '@/lib/u3/routines';
 import { planToPathway } from '@/lib/u3/toPathway';
 import { ImagesCtx, IMLines, MathText, type TableFill } from '@/components/u3/MathText';
@@ -34,6 +34,8 @@ import { VERSION_FULL } from '@/lib/version';
 import { canStore, load, save } from '@/lib/persistence/planStore';
 import { ACT_CARDS, freshAct, freshPlan, type ActCard, type ActPlan, type CompletionKey, type PlanState, type StepKey } from '@/types/plan';
 import SubmitReveal, { PRIVACY_HINT, WhyHow } from './SubmitReveal';
+import WidaSheet from '@/components/wida/WidaSheet';
+import { loadClassLevels, saveClassLevels } from '@/lib/eld/classLevels';
 import { Check, Icon, Sheet, SheetTop, cx } from '@/components/prep/parts';
 import s from '@/components/prep/prep.module.css';
 import p from './plan.module.css';
@@ -80,7 +82,6 @@ const levelsLine = (ls: readonly number[]) => (ls.length === 1 ? `WIDA level: ${
 const listOf = (xs: string[]) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`);
 /** A say-line in curly double quotes; quotes inside it become single, so they never double up. */
 const q = (t: string) => `“${t.replace(/^[“"]|[”"]$/g, '').replace(/“/g, '‘').replace(/”/g, '’')}”`;
-const levelChip = (l: WidaLevel) => `Level ${levelName(l).replace(/^\d+ · /, `${l} · `)}`;
 /** Plain text for the copied record: fractions as a/b, mixed numbers as 16 2/3. */
 const plain = (t: string) =>
   t
@@ -176,9 +177,11 @@ export default function PlanApp({ lesson, plan, v13 }: { lesson: U3Lesson; plan:
   const [initial, setInitial] = useState<PlanState | null>(null);
   useEffect(() => {
     let live = true;
+    // A new plan starts from the class's levels picked before, in Prep or Collab (classLevels.ts).
+    const fresh = (): PlanState => ({ ...freshPlan(cruxId), levels: loadClassLevels() });
     load(code, cruxId).then(
-      (x) => live && setInitial(x ?? freshPlan(cruxId)),
-      () => live && setInitial(freshPlan(cruxId)),
+      (x) => live && setInitial(x ?? fresh()),
+      () => live && setInitial(fresh()),
     );
     return () => {
       live = false;
@@ -2049,28 +2052,16 @@ function Planner({ lesson, plan, v13, initial }: { lesson: U3Lesson; plan: PlanL
           </Sheet>
         )}
         {sheet === 'wida' && (
-          <Sheet onClose={() => setSheet(null)}>
-            <SheetTop eyebrow="Your class’s WIDA levels" onClose={() => setSheet(null)} />
-            <p className={cx(s.muted, s.small, p.sheetBody)}>
-              Select WIDA levels for your class. Supports are written for Levels 1–2, 3–4 and 5–6. Within each pair, the higher level gets less help and a stretch.
-            </p>
-            <div className={s.chips}>
-              {LEVELS.map((l) => (
-                <button
-                  key={l}
-                  type="button"
-                  className={s.chip}
-                  aria-pressed={levels.includes(l)}
-                  onClick={() => update((x) => ({ levels: (x.levels.includes(l) ? x.levels.filter((y) => y !== l) : [...x.levels, l]).sort() }))}
-                >
-                  {levelChip(l)}
-                </button>
-              ))}
-            </div>
-            <button type="button" className={s.btn} onClick={() => setSheet(null)}>
-              Done
-            </button>
-          </Sheet>
+          <WidaSheet
+            levels={levels}
+            onToggle={(l) => {
+              // Saved with this plan, and remembered as the class's levels for Collab and new plans.
+              const next = (levels.includes(l) ? levels.filter((y) => y !== l) : [...levels, l]).sort();
+              update({ levels: next });
+              saveClassLevels(next);
+            }}
+            onClose={() => setSheet(null)}
+          />
         )}
         {confirmReset && (
           <Sheet onClose={() => setConfirmReset(false)}>

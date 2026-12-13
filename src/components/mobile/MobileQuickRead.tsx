@@ -10,9 +10,11 @@ import EldProficiencyView from '@/components/shared/EldProficiencyView';
 
 interface Props {
   lesson: LessonData;
+  /** Collab sets this: its header carries the WIDA picker Prep uses, so this one-level select is hidden. */
+  hideWida?: boolean;
 }
 
-export default function MobileQuickRead({ lesson }: Props) {
+export default function MobileQuickRead({ lesson, hideWida = false }: Props) {
   const wb = lesson.wristband;
   const activityById = Object.fromEntries(lesson.activities.map((a) => [a.id, a]));
   const [destinationExpanded, setDestinationExpanded] = useState(true);
@@ -35,7 +37,7 @@ const openMlrModal = (mlr: WristbandTile['mlr']) => {
   return (
     <div className="min-h-screen bg-surface flex flex-col">
       {/* WIDA Proficiency Selector - Only shows when lesson has ELSF inference data */}
-      {lesson.elsf_inference && lesson.elsf_inference.activities.length > 0 && (
+      {!hideWida && lesson.elsf_inference && lesson.elsf_inference.activities.length > 0 && (
         <WidaMobileSelector />
       )}
       

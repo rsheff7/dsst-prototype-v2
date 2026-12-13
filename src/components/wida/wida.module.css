@@ -1,0 +1,29 @@
+/* The WIDA picker's sheet text, and Collab's opener (Prep's opener lives in plan.module.css). */
+.body { padding-top: 4px; }
+.trigger {
+  display: inline-flex; align-items: center; gap: 10px;
+  min-height: 44px; padding: 8px 14px; border-radius: 10px;
+  background: var(--color-card); border: 1px solid var(--color-line);
+  color: var(--color-ink); cursor: pointer; font-size: 14px;
+}
+.label { font-weight: 700; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--sec-language-text); }
+.value { font-weight: 600; }
+/* Prep's sheet styles read these from Prep's page root. Collab has no such root, so the picker carries
+   the same values itself and looks the same in both. */
+.scope {
+  display: contents;
+  --paper: var(--color-surface);
+  --surface: var(--color-card);
+  --sunk: var(--color-surface-sunk);
+  --ink: var(--color-ink);
+  --muted: var(--color-ink-muted);
+  --line: var(--color-line);
+  --act: var(--color-accent);
+  --act-soft: var(--color-surface-accent);
+  --act-ink: var(--color-brand-deep);
+  --r: 14px;
+  color: var(--color-ink);
+  font-size: 16px;
+  line-height: 1.5;
+}
+.scope :where(button) { font: inherit; color: inherit; cursor: pointer; }

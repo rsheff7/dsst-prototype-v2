@@ -44,10 +44,7 @@ All on branch `pilot-units`, after merging `main` at 2026.50.5:
    on desktop too; it went to the welcome page before. `LessonHeader` and `ToolNav` are unchanged.
    This goes against `rules.md` §3 ("mobile is Quick Read only"); the Phase 1 design makes the coach
    app responsive, so §3 may want updating.
-   **Still open:** on a phone, Moves and Adapt say "Select your class's WIDA levels in the header",
-   but the compact header has no level picker. Quick Read's phone picker sets the single
-   `selectedWidaLevel`, while Moves and Adapt read `selectedWidaLevels`, so phone users can't see the
-   level-specific moves.
+   **Fixed Dec 13 (WIDA on a phone):** see "WIDA works the same in Prep and Collab" below.
 
 ## Should fix
 
@@ -83,8 +80,7 @@ All on branch `pilot-units`, after merging `main` at 2026.50.5:
    - Fold arrows mean opposite things in different places.
    - Every activity fold is a solid accent bar, and on the phone each is labelled "ACTIVITY".
    - Friction types are shown by colour only, with a legend box you can't tap.
-   - The crux's WIDA prompt says "in the header", but the selector is a dropdown at the top.
-   - The phone uses a dropdown for WIDA levels and desktop uses chips (your observation 9).
+   - ~~The crux's WIDA prompt says "in the header"~~ and ~~the phone uses a dropdown, desktop chips (observation 9)~~: fixed Dec 13, below.
    - With two levels selected, a scenario shows "Avoid" three times.
    - The IM's notes drawer's close icon paints nothing.
    - Pre-teach terms show "unit rate —" with nothing after the dash.
@@ -96,6 +92,31 @@ All on branch `pilot-units`, after merging `main` at 2026.50.5:
     - Several serif headings per screen.
 11. **Long unit lists.** Unit 7.6's list is 3,081px tall at 375 with no jump or resume.
     Suggested: a "pick up where you left off" row, or section jumps.
+
+## WIDA works the same in Prep and Collab (Dec 13)
+
+Robert asked that WIDA levels behave the same in both apps. What changed:
+
+- **One picker.** New `src/components/wida/WidaSheet.tsx`: Prep's bottom sheet, multi-select Levels 1–6,
+  the same sentence about how supports are written. Prep and Collab both use it, on phone and desktop.
+  Collab opens it from a `WidaButton` ("WIDA 2 · 4" / "Select levels") under the lesson title.
+  The old desktop chips and the phone's single-level dropdown (`WidaMobileSelector`) no longer show in
+  Collab (`MobileQuickRead` takes `hideWida`; the legacy `/u3` page still uses the dropdown).
+- **Levels are remembered for the class.** New `src/lib/eld/classLevels.ts` keeps them in
+  localStorage `premo.widaLevels.v1`. Picking in either app updates the other. A new Prep plan starts
+  with them; a saved plan keeps its own levels.
+- **Same supports text.** `collab/LevelSupports.tsx` now uses Prep's labels ("Level 2", "Levels 1 and 2"),
+  Prep's empty-state sentence, and MathText. Checked on 7.6.5 with Levels 2 and 4: Collab's Adapt shows
+  the same frames, stretch, without-words and home-language lines as the plan JSON Prep reads.
+- **Prompts** in Moves, Adapt and `EldProficiencyView` now say "with the WIDA button at the top"
+  instead of "in the header".
+
+Rule 4 shared files touched:
+- `src/lib/lessonContext.tsx` loads the remembered levels on mount and saves on change (a `hydrated` flag
+  stops the first empty render from wiping them).
+- `src/components/shared/LessonHeader.tsx` has a new optional `wida` slot. Without it the old
+  `WidaLevelSelector` shows, so other callers are unchanged.
+- `src/components/shared/EldProficiencyView.tsx`: prompt wording only.
 
 ## Images (not a code change yet)
 
