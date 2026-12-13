@@ -4,9 +4,22 @@ Robert asked for these to go to you rather than be changed on `pilot-units`: the
 navigation and styling (COLLABORATION.md Rule 4). The full review, with screenshots described and
 the pilot-only items, is `docs/DESIGN-REVIEW-pilot-units.md`. Every item below is also true of Unit 3.
 
+## Released to `main` as 2026.50.6 (Dec 13)
+
+Robert asked for this work to go live. `pilot-units` was fast-forwarded onto `main` (no PR, no merge
+commit) and `npm run release` published **2026.50.6** to https://dsst-prototype-v2.vercel.app.
+Everything below is now on `main`, so **pull or rebase onto `main` before your next push**.
+
+- The release includes the seven new units (6.5, 6.6, 6.7, 6.8, 7.6, 7.7, 7.8). Their files are still
+  `"status": "draft"`, and no "unreviewed" label is shown to teachers, at Robert's request.
+- `check:release` checks Unit 6.3 only. Its `--release` match check fails on every new unit, because
+  their match files are draft. Making it cover all units is still an open question for Robert.
+- The tag `v2026.50.6` exists locally but was not pushed (the session couldn't push tags).
+  `main` and `pilot-units` both point at the release commit `ad1757d`.
+
 ## What `pilot-units` did change, so you can reconcile (Rule 4)
 
-All on branch `pilot-units`, after merging `main` at 2026.50.5:
+All made on branch `pilot-units` after merging `main` at 2026.50.5, and now on `main` (2026.50.6):
 - `src/components/plan/PlanApp.tsx`
   - Step 3 reads "Write the Closing Check" with no Cool-down tag when IM gives no cool-down.
   - The pathway's close says so when IM gives no lesson synthesis, instead of showing an empty
@@ -24,7 +37,7 @@ All on branch `pilot-units`, after merging `main` at 2026.50.5:
   - Long inline maths may break after a top-level =, +, < or >.
   - A line ending in ":" opens a new list.
   - Readiness items render figures and sort by the lesson that needs them.
-  - Activity titles render maths.
+  - Activity titles render maths, and so do unit section titles (7.6's `$px+q=r$` headings).
 - `src/components/welcome/Welcome.tsx`: the Open button names the grade.
 - New `src/components/tools/OptionalLessonNote.tsx`, used at the top of `QuickRead` and `LessonPathway`; and a line in `PlanApp`'s lesson home: "Optional lesson" where IM marks every activity optional (6.5.15, 6.7.19, 7.8.20).
 - `scripts/u3-extract.mjs`: a tg activity may carry `taskAdd: [{ after?, lines }]`, Premo lines added to IM's task (7.8.19's card text, 7.7.11's blackline-master note). Re-extracting every built lesson changed no other file.
@@ -51,14 +64,15 @@ All on branch `pilot-units`, after merging `main` at 2026.50.5:
 2. **Text ignores the phone's text-size setting.** Font sizes are px throughout: `prep.module.css`,
    the welcome page, the unit pages, and Collab's 9–11px labels and badges. Suggested: rem.
 3. **Targets under 44px:**
-   - Prep: step rows 38px, level chips 40, card nav 40×34, routine pills 30, the "Why"/"How"
+   - Prep: step rows 38px, level chips 40 (the WIDA sheet's chips, now in Collab too), card nav 40×34, routine pills 30, the "Why"/"How"
      summaries 20, the back button 36.
    - Unit pages: "← Change unit" is 98×29 and muted grey.
    - Collab: the fold arrow is 15px tall.
    - Footer credit links are about 15px everywhere.
-4. **Scroll position.** Collab keeps the old scroll position on a tab change ("Walk through the
-   moves →") and when a scenario opens, so the scenario lands under the 203px fixed header.
-   Suggested: scroll to top on both, and on Previous/Next.
+4. **Scroll position.** ~~Collab keeps the old scroll position on a tab change ("Walk through the
+   moves →")~~: fixed Dec 13, a tool change now scrolls to the top. Still open: when a scenario opens,
+   it keeps the old position, so the scenario lands under the 203px fixed header.
+   Suggested: scroll to top there too, and on Previous/Next.
 5. **Naming:**
    - The unit page never says which tool you're in, and its rows say "Plan →" against the welcome
      page's "Premo Prep" (your observation 5).
