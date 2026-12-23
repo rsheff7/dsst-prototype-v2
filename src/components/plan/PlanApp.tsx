@@ -43,7 +43,7 @@ import p from './plan.module.css';
 const STEPS: { key: StepKey; name: string; min: number; blurb: string }[] = [
   { key: 'endGoal', name: 'Understand the End Goal', min: 3, blurb: 'What will students be able to do by the end? This shapes every other decision.' },
   { key: 'clo', name: 'Content Language Objective(s)', min: 4, blurb: 'Pin the language your students need to talk about the math. The content goal says what they\u2019re doing; the language goal says how they\u2019ll say it.' },
-  { key: 'coolDown', name: 'Do the Cool-Down', min: 4, blurb: 'Students close the lesson by stating one key idea in the new language. Write the prompt they\u2019ll respond to in the final minutes.' },
+  { key: 'coolDown', name: 'Do the Cool-Down', min: 4, blurb: 'Do the cool-down yourself as a strong student, then compare your reasoning against IM\u2019s response and the language goal.' },
   { key: 'activities', name: 'Planning for Lesson Activities', min: 12, blurb: 'Choose which activities to practice tonight. The crux is always included; each one adds a few minutes to your practice time.' },
   { key: 'lessonSynthesis', name: 'Lesson synthesis', min: 2, blurb: 'Step back. Does the whole lesson flow? Adjust the shape if needed.' },
   { key: 'record', name: 'Planning record', min: 1, blurb: 'Everything you planned, in one place. Print or copy it for tomorrow\u2019s lesson.' },
@@ -580,83 +580,103 @@ function Planner({ lesson, plan, v13, initial }: { lesson: U3Lesson; plan: PlanL
   );
 
   // ------------------------------------------------------------- Step 3
-  const stepCool = () => (
+const stepCool = () => (
     <div className={s.stackLg}>
       {hasCool ? (
-        <section className={cx(s.card, s.stack)}>
+        <section className={cx(s.stack, s.ref)}>
           <span className={s.eyebrow}>
             Cool-down · {v13?.coolDown.minutes ?? im.coolDown.minutes ?? 5} min{v13?.coolDown.type ? ` · ${v13.coolDown.type}` : ''} · {im.coolDown.title}
           </span>
           <IMLines lines={im.coolDown.task} fill={fill('cool', im.coolDown.response, !!st.reveals.coolDown)} />
+          <p className={cx(s.muted, p.supporting)}>
+            {(im.coolDown.task ?? []).some((l) => l.includes('|'))
+              ? 'Fill in the table or diagram, write your reasoning, then say it out loud.'
+              : 'Write your answer and reasoning, then say it out loud.'}
+          </p>
         </section>
       ) : (
-        // A project lesson (6.3.17) has no cool-down in IM.
-        <section className={cx(s.card, s.stack)}>
+        <section className={cx(s.stack, s.ref)}>
           <span className={s.eyebrow}>No cool-down in IM for this lesson</span>
-          <p>Write what a strong student would say at the lesson’s closing check. What to look for:</p>
-          <p className={s.say}>
+          <p>Write what a strong student would say at the lesson's closing check. What to look for:</p>
+          <p className={cx(s.muted, p.say)}>
             <MathText>{plan.clo.lookFor}</MathText>
           </p>
         </section>
       )}
-      {framesBox}
-      <SubmitReveal
-        fields={[
-          {
-            key: 'cool',
-            label: 'Your exemplar response, including an explanation that uses the language demands and elements of the sentence frame.',
-            value: st.coolDown.exemplar,
-            onChange: (v) => update({ coolDown: { exemplar: v } }),
-            placeholder: 'Your answer and explanation…',
-            rows: 4,
-          },
-        ]}
-        hasInput={!!st.coolDown.exemplar.trim() || Object.entries(st.cells).some(([k, v]) => k.startsWith('cool:') && v.trim())}
-        revealed={st.reveals.coolDown}
-        onReveal={revealer('coolDown', { coolDown: st.coolDown.exemplar })}
-        onSave={flush}
-        revealTitle="Premo’s exemplar"
-        reveal={
-          v13?.coolDown.exemplar ? (
-            <ExemplarView ex={v13.coolDown.exemplar} />
-          ) : !hasCool && (plan.clo.exemplar || plan.lessonSynthesis.check.sounds) ? (
-            // No cool-down in IM (6.3.17, 6.5.15), so there is never a cool-down exemplar.
-            // Premo's version is the plan's own: the strong sentence the look-for above
-            // describes, and the strong answer to the closing check.
-            <div className={s.stack} style={{ gap: 8 }}>
-              {plan.clo.exemplar && (
-                <div className={s.flat}>
-                  <span className={s.lab}>What a strong explanation sounds like</span>
-                  <p style={{ margin: 0 }}>
-                    <MathText>{plan.clo.exemplar}</MathText>
-                  </p>
-                </div>
-              )}
-              {plan.lessonSynthesis.check.sounds && (
-                <div className={s.flat}>
-                  <span className={s.lab}>At the closing check</span>
-                  <p style={{ margin: 0 }}>
-                    <MathText>{q(plan.lessonSynthesis.check.question)}</MathText>
-                  </p>
-                  <p style={{ margin: 0 }}>
-                    <MathText>{q(plan.lessonSynthesis.check.sounds)}</MathText>
-                  </p>
-                </div>
-              )}
+      <p className={cx(s.muted, p.supporting)}>
+        {hasCool
+          ? 'You\u2019ve seen the task. Now write the response as a strong student would.'
+          : 'You\u2019ve seen what to look for. Now write the response as a strong student would.'}
+      </p>
+      <section className={cx(s.card, s.stack)}>
+        {framesBox}
+        <SubmitReveal
+          fields={[
+            {
+              key: 'cool',
+              label: 'Your exemplar response, including an explanation that uses the language demands and elements of the sentence frame.',
+              value: st.coolDown.exemplar,
+              onChange: (v) => update({ coolDown: { exemplar: v } }),
+              placeholder: 'Your answer and explanation…',
+              rows: 4,
+            },
+          ]}
+          hasInput={!!st.coolDown.exemplar.trim() || Object.entries(st.cells).some(([k, v]) => k.startsWith('cool:') && v.trim())}
+          revealed={st.reveals.coolDown}
+          onReveal={revealer('coolDown', { coolDown: st.coolDown.exemplar })}
+          onSave={flush}
+          revealTitle="Premo\u2019s exemplar"
+          reveal={
+            v13?.coolDown.exemplar ? (
+              <ExemplarView ex={v13.coolDown.exemplar} />
+            ) : !hasCool && (plan.clo.exemplar || plan.lessonSynthesis.check.sounds) ? (
+              <div className={s.stack} style={{ gap: 8 }}>
+                {plan.clo.exemplar && (
+                  <div className={s.flat}>
+                    <span className={s.lab}>What a strong explanation sounds like</span>
+                    <p style={{ margin: 0 }}>
+                      <MathText>{plan.clo.exemplar}</MathText>
+                    </p>
+                  </div>
+                )}
+                {plan.lessonSynthesis.check.sounds && (
+                  <div className={s.flat}>
+                    <span className={s.lab}>At the closing check</span>
+                    <p style={{ margin: 0 }}>
+                      <MathText>{q(plan.lessonSynthesis.check.question)}</MathText>
+                    </p>
+                    <p style={{ margin: 0 }}>
+                      <MathText>{q(plan.lessonSynthesis.check.sounds)}</MathText>
+                    </p>
+                  </div>
+                )}
+              </div>
+            ) : (
+              <>
+                {(im.coolDown.response ?? []).length > 0 && (
+                  <div className={s.flat}>
+                    <span className={s.lab}>Correct answer · IM's response</span>
+                    <IMLines lines={im.coolDown.response} />
+                  </div>
+                )}
+                {beingUpdated}
+              </>
+            )
+          }
+          afterReveal={
+            <div className={s.stack} style={{ gap: 6 }}>
+              <h3>Would your answer show these?</h3>
+              <div className={s.checks}>
+                {[...im.targets, ...((im.coolDown.task ?? []).length ? [plan.clo.lookFor] : [])].map((t, i) => (
+                  <Check key={i} on={!!st.ticks[`cool#${i}`]} onClick={() => toggle('ticks', `cool#${i}`)}>
+                    <MathText>{t}</MathText>
+                  </Check>
+                ))}
+              </div>
             </div>
-          ) : (
-            <>
-              {(im.coolDown.response ?? []).length > 0 && (
-                <div className={s.flat}>
-                  <span className={s.lab}>Correct answer · IM’s response</span>
-                  <IMLines lines={im.coolDown.response} />
-                </div>
-              )}
-              {beingUpdated}
-            </>
-          )
-        }
-      />
+          }
+        />
+      </section>
     </div>
   );
 
