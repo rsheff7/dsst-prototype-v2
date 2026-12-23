@@ -474,22 +474,32 @@ function Planner({ lesson, plan, v13, initial }: { lesson: U3Lesson; plan: PlanL
     </div>
   );
 
-  // ------------------------------------------------------------- Step 2
+// ------------------------------------------------------------- Step 2
   const stepClo = () => (
     <div className={s.stackLg}>
-      <section className={cx(s.card, s.stack)}>
-        <span className={s.eyebrow}>Learning Goals · IM</span>
-        <Lines xs={v13?.learningGoals.length ? v13.learningGoals : im.goals.map((g) => g.text)} />
+      {/* Orientation */}
+      <section className={cx(p.contentBlock, s.stack)}>
+        <p className={p.goalSans}>
+          This is where you pin the language your students need to talk about the math.
+        </p>
+        <p className={p.supporting}>
+          The content goal says what they&rsquo;re doing. The language goal says how they&rsquo;ll say it out loud or in writing.
+        </p>
       </section>
-      <section className={cx(s.card, s.stack)}>
-        <span className={s.eyebrow}>Language Demands</span>
+      {/* Hairline Reference */}
+      <section className={cx(s.stack, s.ref)}>
+        <span className={s.lab}>Learning Goals</span>
+        <Lines xs={v13?.learningGoals.length ? v13.learningGoals : im.goals.map((g) => g.text)} />
+        <span className={cx(s.muted, s.small)}>
+          From IM&rsquo;s goal: <MathText>{plan.clo.imGoal}</MathText>
+          {plan.clo.progressionNote && <> {plan.clo.progressionNote}</>}
+        </span>
+        <span className={s.lab}>Language Demands</span>
         <dl className={s.kv}>
           {plan.clo.demand && (
             <>
               <dt>Students must communicate</dt>
-              <dd>
-                <MathText>{plan.clo.demand}</MathText>
-              </dd>
+              <dd><MathText>{plan.clo.demand}</MathText></dd>
             </>
           )}
           <dt>Function</dt>
@@ -511,57 +521,59 @@ function Planner({ lesson, plan, v13, initial }: { lesson: U3Lesson; plan: PlanL
             </>
           )}
         </dl>
-      </section>
-      <section className={cx(s.card, s.stack, secCls('language'))}>
-        <span className={s.eyebrow}>Language Supports</span>
-        {framesBox}
-        <span className={cx(s.muted, s.small)}>Supports for other levels come in Step 4 and on the posted board.</span>
-      </section>
-      <section className={s.stack}>
-        <div className={s.row}>
-          <span className={cx(s.pill, s.pillCrux)}>
-            Crux · {crux.id} {crux.title}
-          </span>
-          {notesButton(cruxId)}
-        </div>
         <details className={s.more}>
-          <summary>The crux task</summary>
-          <IMLines lines={crux.task} />
+          <summary>Language supports and sentence frames</summary>
+          {framesBox}
+          <span className={cx(s.muted, s.small)}>Supports for other levels come in Step 4 and on the posted board.</span>
         </details>
-        <span className={cx(s.muted, s.small)}>
-          From IM’s goal: <MathText>{plan.clo.imGoal}</MathText>
-        </span>
       </section>
-      <SubmitReveal
-        fields={[
-          {
-            key: 'clo',
-            label: 'Based on the above, write your CLO for the day.',
-            value: st.clo.teacherDraft,
-            onChange: (v) => update({ clo: { teacherDraft: v } }),
-            placeholder: 'Content: Students will… Language: Students will…',
-            rows: 4,
-          },
-        ]}
-        hasInput={!!st.clo.teacherDraft.trim()}
-        revealed={st.reveals.clo}
-        onReveal={revealer('clo', { clo: st.clo.teacherDraft })}
-        onSave={flush}
-        revealTitle="Premo’s CLO"
-        reveal={
-          <div className={s.stack} style={{ gap: 6 }}>
-            <p style={{ margin: 0 }}>
-              <span className={s.lab}>Content </span>
-              <MathText>{v13?.clo.content ?? plan.clo.board.content}</MathText>
-            </p>
-            <p style={{ margin: 0 }}>
-              <span className={s.lab}>Language </span>
-              <MathText>{v13?.clo.language ?? plan.clo.board.language}</MathText>
-            </p>
-            <span className={cx(s.muted, s.small)}>Blends IM’s Learning Goals with today’s Language Demands.</span>
-          </div>
-        }
-      />
+      {/* Transition */}
+      <p className={cx(s.muted, s.supporting)}>You&rsquo;ve seen the goals and language demands. Now write your own Content &amp; Language Objective for today.</p>
+      {/* Prompt Card */}
+      <section className={cx(s.card, s.stack)}>
+        <div className={s.row}>
+          <span className={p.actTitle}>Activity {crux.id} &middot; {crux.title}</span>
+          <span className={cx(s.pill, s.pillCrux)}>Crux</span>
+        </div>
+        <div className={s.row} style={{ gap: 16 }}>
+          <button type="button" className={p.actLink} onClick={() => setSheet(`act:${cruxId}`)}>
+            View IM&rsquo;s notes {Icon.expand}
+          </button>
+          <button type="button" className={p.actLink} onClick={() => setSheet('crux-task')}>
+            View the crux task {Icon.expand}
+          </button>
+        </div>
+        <SubmitReveal
+          fields={[
+            {
+              key: 'clo',
+              label: 'Based on the above, write your CLO for the day.',
+              value: st.clo.teacherDraft,
+              onChange: (v) => update({ clo: { teacherDraft: v } }),
+              placeholder: 'Content: Students will… Language: Students will…',
+              rows: 4,
+            },
+          ]}
+          hasInput={!!st.clo.teacherDraft.trim()}
+          revealed={st.reveals.clo}
+          onReveal={revealer('clo', { clo: st.clo.teacherDraft })}
+          onSave={flush}
+          revealTitle="Premo&rsquo;s CLO"
+          reveal={
+            <div className={s.stack} style={{ gap: 6 }}>
+              <p style={{ margin: 0 }}>
+                <span className={s.lab}>Content </span>
+                <MathText>{v13?.clo.content ?? plan.clo.board.content}</MathText>
+              </p>
+              <p style={{ margin: 0 }}>
+                <span className={s.lab}>Language </span>
+                <MathText>{v13?.clo.language ?? plan.clo.board.language}</MathText>
+              </p>
+              <span className={cx(s.muted, s.small)}>Blends IM&rsquo;s Learning Goals with today&rsquo;s Language Demands.</span>
+            </div>
+          }
+        />
+      </section>
     </div>
   );
 
@@ -2052,6 +2064,12 @@ function Planner({ lesson, plan, v13, initial }: { lesson: U3Lesson; plan: PlanL
           <Sheet onClose={() => setSheet(null)}>
             <SheetTop eyebrow="IM routine" onClose={() => setSheet(null)} />
             <U3RoutineNotes r={sheetRoutine} />
+          </Sheet>
+        )}
+        {sheet === 'crux-task' && crux && (
+          <Sheet onClose={() => setSheet(null)}>
+            <SheetTop eyebrow={`${crux.id} · ${crux.title}`} onClose={() => setSheet(null)} />
+            <IMLines lines={crux.task.filter((l) => !/^\[image:|Attribution:/.test(l))} />
           </Sheet>
         )}
         {sheet === 'wida' && (
