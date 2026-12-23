@@ -625,7 +625,7 @@ const stepCool = () => (
           revealed={st.reveals.coolDown}
           onReveal={revealer('coolDown', { coolDown: st.coolDown.exemplar })}
           onSave={flush}
-          revealTitle="Premo\u2019s exemplar"
+          revealTitle={"Premo\u2019s exemplar"}
           reveal={
             v13?.coolDown.exemplar ? (
               <ExemplarView ex={v13.coolDown.exemplar} />
