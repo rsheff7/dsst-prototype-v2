@@ -681,44 +681,32 @@ const stepCool = () => (
   );
 
   // ------------------------------------------------------------- Step 4
-  const stepSelect = () => (
+const stepSelect = () => (
     <div className={s.stack}>
-      <p className={cx(s.muted, s.small)}>The crux is checked. Add any other activity you want to plan. Each one runs cards 4A–4F.</p>
+      <p className={cx(s.muted, p.supporting)}>
+        For each activity you choose, you’ll solve the problem yourself, then plan how you’ll launch, monitor, and practice key moments.
+      </p>
       {im.activities.map((a) => {
-        const on = st.activitiesSelected.includes(a.id) || a.id === cruxId;
-        const locked = a.id === cruxId;
+        const isCrux = a.id === cruxId;
+        const locked = isCrux;
+        const on = st.activitiesSelected.includes(a.id) || isCrux;
         return (
-          <button
-            key={a.id}
-            type="button"
-            className={s.toggle}
-            aria-pressed={on}
-            aria-disabled={locked || undefined}
-            onClick={() =>
-              !locked &&
-              update((x) => ({
-                activitiesSelected: x.activitiesSelected.includes(a.id) ? x.activitiesSelected.filter((y) => y !== a.id) : [...x.activitiesSelected, a.id],
-              }))
-            }
-          >
+          <Check key={a.id} on={on} disabled={locked} onClick={() => !locked && update((x) => ({ activitiesSelected: x.activitiesSelected.includes(a.id) ? x.activitiesSelected.filter((y) => y !== a.id) : [...x.activitiesSelected, a.id] }))}>
             <span className={s.stack} style={{ gap: 2 }}>
-              <b>
-                {a.id} · {a.title}
-              </b>
-              <span className={cx(s.muted, s.small)}>
-                {SLOT[a.slot]}{a.minutes != null ? ` · ${a.minutes} min in class` : ''} · about {PER_ACTIVITY} min to plan
-                {a.id === cruxId && (
-                  <>
-                    {' · '}
-                    <span className={p.required}>Crux</span>
-                  </>
-                )}
+              <span className={s.row} style={{ gap: 8 }}>
+                <b>{a.id} · {a.title}</b>
+                <span className={cx(s.pill, isCrux && s.pillCrux)}>{isCrux ? 'Crux' : SLOT[a.slot]}</span>
+                {isCrux && <span className={cx(s.pill, s.pillReq)}>Required</span>}
+                {a.minutes != null && <span className={cx(s.muted, s.small)} style={{ marginLeft: 'auto' }}>{a.minutes} min in class</span>}
               </span>
+              <span className={cx(s.muted, s.small)}>About {PER_ACTIVITY} min to plan</span>
             </span>
-            <span className={s.sw} aria-hidden="true" />
-          </button>
+          </Check>
         );
       })}
+      <p className={cx(s.muted, s.small)}>
+        About {PER_ACTIVITY * chosen.length} minutes total for what you chose. The warm-up is never required.
+      </p>
       {!chosen.length && <p className={cx(s.flat, s.small)}>Choose at least one activity to plan.</p>}
       {plan.activities
         .filter((pa) => pa.dependsOn && chosen.includes(pa.id) && !chosen.includes(pa.dependsOn.activityId))
@@ -730,6 +718,21 @@ const stepCool = () => (
             <MathText>{pa.dependsOn!.note}</MathText>
           </p>
         ))}
+      {plan.cuts.length > 0 && (
+        <details className={s.more}>
+          <summary>If you run short</summary>
+          <div className={cx(s.stack, s.small)}>
+            <p className={cx(s.muted, s.small)}>Listed in cut priority — first goes first if time runs out.</p>
+            <ul className={s.clean}>
+              {plan.cuts.map((c, i) => (
+                <li key={i}>
+                  <b>{c.activityId}</b> — <MathText>{c.note}</MathText>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </details>
+      )}
     </div>
   );
 
@@ -1823,7 +1826,7 @@ const stepCool = () => (
     );
     if (k === 'record') return btn('In-class card', () => update({ view: 'incl' }));
     if (k === 'activities') {
-      if (cursor === 'select') return btn(chosen.length ? `Start ${chosen[0]}: 4A ${CARD_NAME['4A']}` : 'Choose an activity', () => goCursor(seq[1]), !chosen.length);
+      if (cursor === 'select') return btn(chosen.length ? `Start Activity ${chosen[0]}` : 'Choose an activity', () => goCursor(seq[1]), !chosen.length);
       const nx = seq[curIdx + 1];
       if (!nx) return btn(`Done · Next: Step 5 “${stepName(STEPS[4].key)}”`, cardDoneNext);
       const [nid, ncard] = nx.split(':') as [string, ActCard];

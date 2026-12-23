@@ -60,9 +60,9 @@ export const Icon = {
   expand: svg(<path d="M12 19V5M5 12l7-7 7 7" />),
 };
 
-export function Check({ on, onClick, children }: { on: boolean; onClick: () => void; children: ReactNode }) {
+export function Check({ on, onClick, disabled, children }: { on: boolean; onClick: () => void; disabled?: boolean; children: ReactNode }) {
   return (
-    <button type="button" className={s.ck} aria-pressed={on} onClick={onClick}>
+    <button type="button" className={s.ck} aria-pressed={on} aria-disabled={disabled || undefined} onClick={onClick}>
       <span className={s.ckBox}>{Icon.check}</span>
       <span>{children}</span>
     </button>
