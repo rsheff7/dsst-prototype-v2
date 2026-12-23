@@ -56,6 +56,8 @@ export const Icon = {
   ),
   /** Circular arrow: reset / start over */
   reset: svg(<path d="M4 12a8 8 0 0 1 14-5l-2-2M20 12a8 8 0 0 1-14 5l2 2" />),
+  /** Up arrow: signals "opens an overlay" (as opposed to inline expand). */
+  expand: svg(<path d="M12 19V5M5 12l7-7 7 7" />),
 };
 
 export function Check({ on, onClick, children }: { on: boolean; onClick: () => void; children: ReactNode }) {

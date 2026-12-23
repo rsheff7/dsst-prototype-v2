@@ -24,12 +24,12 @@ import type { WidaLevel } from '@/lib/eld/types';
 import { bandForLevel } from '@/lib/eld/types';
 import { HOME_FALLBACK, HOME_FIRST, TIER_WORDS, tierOf } from '@/lib/prep/levelTiers';
 import { findRoutine, routineTitle } from '@/lib/u3/routines';
-import { planToPathway } from '@/lib/u3/toPathway';
+
 import { ImagesCtx, IMLines, MathText, type TableFill } from '@/components/u3/MathText';
 import { SECTIONS, sectionOfActCard, sectionOfSlot, sectionOfStep, type Section } from '@/lib/sections';
 import U3ActivityNotes, { U3RoutineNotes } from '@/components/u3/U3ActivityNotes';
 import { ImCredit } from '@/components/u3/U3Notice';
-import LessonPathway from '@/components/tools/LessonPathway';
+
 import { VERSION_FULL } from '@/lib/version';
 import { canStore, planStore } from '@/lib/persistence/planStore';
 import { ACT_CARDS, freshAct, freshPlan, type ActCard, type ActPlan, type CompletionKey, type PlanState, type StepKey } from '@/types/plan';
@@ -40,13 +40,13 @@ import { Check, Icon, Sheet, SheetTop, cx } from '@/components/prep/parts';
 import s from '@/components/prep/prep.module.css';
 import p from './plan.module.css';
 
-const STEPS: { key: StepKey; name: string; min: number }[] = [
-  { key: 'endGoal', name: 'Understand the End Goal', min: 3 },
-  { key: 'clo', name: 'Content Language Objective(s)', min: 4 },
-  { key: 'coolDown', name: 'Do the Cool-Down', min: 4 },
-  { key: 'activities', name: 'Planning for Lesson Activities', min: 12 },
-  { key: 'lessonSynthesis', name: 'Lesson synthesis', min: 2 },
-  { key: 'record', name: 'Planning record', min: 1 },
+const STEPS: { key: StepKey; name: string; min: number; blurb: string }[] = [
+  { key: 'endGoal', name: 'Understand the End Goal', min: 3, blurb: 'What will students be able to do by the end? This shapes every other decision.' },
+  { key: 'clo', name: 'Content Language Objective(s)', min: 4, blurb: 'Pin the language your students need to talk about the math. The content goal says what they\u2019re doing; the language goal says how they\u2019ll say it.' },
+  { key: 'coolDown', name: 'Do the Cool-Down', min: 4, blurb: 'Students close the lesson by stating one key idea in the new language. Write the prompt they\u2019ll respond to in the final minutes.' },
+  { key: 'activities', name: 'Planning for Lesson Activities', min: 12, blurb: 'Choose which activities to practice tonight. The crux is always included; each one adds a few minutes to your practice time.' },
+  { key: 'lessonSynthesis', name: 'Lesson synthesis', min: 2, blurb: 'Step back. Does the whole lesson flow? Adjust the shape if needed.' },
+  { key: 'record', name: 'Planning record', min: 1, blurb: 'Everything you planned, in one place. Print or copy it for tomorrow\u2019s lesson.' },
 ];
 /** Cards 4A–4F take about this long per activity (an estimate, not a limit). */
 const PER_ACTIVITY = 12;
@@ -415,7 +415,6 @@ function Planner({ lesson, plan, v13, initial }: { lesson: U3Lesson; plan: PlanL
   };
 
   // ------------------------------------------------------------- Step 1
-  const pathway = useMemo(() => planToPathway(lesson, plan, v13), [lesson, plan, v13]);
   const stepGoal = () => (
     <div className={s.stackLg}>
       <section className={cx(p.contentBlock, s.stack)}>
@@ -425,57 +424,53 @@ function Planner({ lesson, plan, v13, initial }: { lesson: U3Lesson; plan: PlanL
         <p className={p.supporting}>
           <MathText>{plan.story}</MathText>
         </p>
-      </section>
-      {/* #4, #1, #2, #3: the coach suite's pathway, fed from this lesson's own content. */}
-      <LessonPathway
-        lesson={pathway.data}
-        teacherView={{
-          keyIdeas: pathway.keyIdeas,
-          close: (
-            <div className={s.stack} style={{ gap: 6 }}>
-              {(v13?.lessonSynthesis.length ? v13.lessonSynthesis : im.lessonSynthesis).length > 0 ? (
-                <>
-                  <span className={s.lab}>Lesson synthesis · IM</span>
-                  <IMLines lines={v13?.lessonSynthesis.length ? v13.lessonSynthesis : im.lessonSynthesis} />
-                  <ImCredit />
-                </>
-              ) : (
-                // 6.7.19 and 7.6.23: IM gives no lesson synthesis, so say so rather than show an empty heading.
-                <p className={s.muted}>IM has no lesson synthesis for this lesson. Close on the learning goal and the closing check in Step 5.</p>
-              )}
-            </div>
-          ),
-        }}
-      />
-      {hasCool && (
-        <p className={cx(s.flat, s.small)}>
-          <b>
-            Cool-down · {v13?.coolDown.minutes ?? im.coolDown.minutes ?? 5} min
-            {v13?.coolDown.type ? ` · ${v13.coolDown.type}` : ''}
-          </b>{' '}
-          {im.coolDown.title}
-        </p>
-      )}
-      <section className={cx(s.card, s.stack)}>
-        <span className={s.eyebrow}>IM’s notes for each activity</span>
-        <span className={cx(s.muted, s.small)}>Tap an activity for IM’s full notes: the task, the response, misconceptions and supports.</span>
-        {im.activities.map((a) => (
-          <div key={a.id} className={s.row}>
-            {notesButton(a.id, `${a.id} ${a.title}`)}
-            {a.id === cruxId && <span className={cx(s.pill, s.pillCrux)}>Crux</span>}
-            {a.routines.map(routineChip)}
-          </div>
-        ))}
         <details className={s.more}>
-          <summary>IM’s lesson narrative</summary>
+          <summary>IM&rsquo;s lesson narrative and goals</summary>
           <div className={s.stack}>
             <IMLines lines={im.narrative} />
+            <ul className={s.clean}>
+              {im.goals.map((g, i) => (
+                <li key={i}>
+                  <MathText>{g.text}</MathText>
+                </li>
+              ))}
+            </ul>
             <p className={cx(s.small, s.muted)}>
               <b>Builds on:</b> <MathText>{plan.previous}</MathText>
             </p>
           </div>
         </details>
       </section>
+      <section className={p.arcSection}>
+        <div className={p.arcHeader}>
+          <span className={s.lab} style={{ fontSize: 14, color: 'inherit' }}>Activities</span>
+          <span className={p.arcSub}>This lesson has {im.activities.length} activities. Tap any for IM&rsquo;s full notes. The crux is the one you&rsquo;ll rehearse.</span>
+        </div>
+        <ol className={s.tl}>
+          {im.activities.map((a) => (
+            <li key={a.id} className={cx(a.id === cruxId && s.tlCrux)}>
+              <span className={s.tlTime}>{a.minutes ?? '?'}m</span>
+              <div className={p.actBlock}>
+                <div className={p.actInfo}>
+                  <span className={p.actTitle}>{a.id} &middot; {a.title}</span>
+                  <span className={cx(s.pill, a.id === cruxId && s.pillCrux)}>{a.id === cruxId ? 'Crux' : SLOT[a.slot]}</span>
+                </div>
+                {premo.watchFor[a.id] && (
+                  <p className={s.tlWatch}>
+                    <MathText>{premo.watchFor[a.id]}</MathText>
+                  </p>
+                )}
+                <button type="button" className={p.actLink} onClick={() => setSheet(`act:${a.id}`)}>
+                  View IM&rsquo;s notes {Icon.expand}
+                </button>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+      <p className={cx(s.muted, s.small)}>
+        You&rsquo;ve got the shape of the lesson. Next step shifts focus to the language.
+      </p>
     </div>
   );
 
@@ -1901,11 +1896,16 @@ function Planner({ lesson, plan, v13, initial }: { lesson: U3Lesson; plan: PlanL
       else if (stepIdx === 0) update({ view: 'home' });
       else go(STEPS[stepIdx - 1].key);
     };
+    const backLabel = inCards
+      ? 'Back'
+      : stepIdx === 0
+        ? `${code} Planning overview`
+        : `Step ${stepIdx}`;
     return (
       <>
         <div className={s.bar}>
           <button type="button" className={s.backBtn} onClick={back}>
-            {Icon.back} {inCards ? 'Back' : stepIdx === 0 ? 'Back to overview' : `Back to step ${stepIdx}`}
+            {Icon.back} {backLabel}
           </button>
           <span />
           <button type="button" className={s.iconbtn} aria-label="Home" onClick={() => update({ view: 'home' })}>
@@ -1915,15 +1915,15 @@ function Planner({ lesson, plan, v13, initial }: { lesson: U3Lesson; plan: PlanL
         <main className={s.main}>
           {saveFailed && (
             <p className={p.saveWarn} role="alert">
-              <b>Not saved on this device.</b> This browser isn’t storing your work (private browsing, or storage is full). Copy or download your plan from Step 6 before you close this page.
+              <b>Not saved on this device.</b> This browser isn't storing your work (private browsing, or storage is full). Copy or download your plan from Step 6 before you close this page.
             </p>
           )}
           <header className={s.stephead}>
             <span className={s.eyebrow}>
               Step {stepIdx + 1} · About {minutes(x.key, x.min)} min
             </span>
-            <SecTag sec={x.key === 'coolDown' && !hasCool ? null : sectionOfStep(x.key)} />
             <h2>{stepName(x.key)}</h2>
+            <p className={s.desc}>{x.blurb}</p>
           </header>
           {STEP_VIEWS[x.key]()}
           {x.key !== 'activities' && x.key !== 'record' && <div style={{ marginTop: 16 }}>{flagBox(x.key)}</div>}
