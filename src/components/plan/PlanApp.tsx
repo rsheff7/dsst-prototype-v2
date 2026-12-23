@@ -57,12 +57,20 @@ const CARD_NAME: Record<ActCard, string> = {
   '4C': 'Launch Activity with 3 Reads',
   '4D': 'Monitor During Activity',
   '4E': 'Facilitate Activity Synthesis',
-  '4F': 'Rehearsal',
+'4F': 'Rehearsal',
+};
+/** Plain-English section titles for Step 4 UI (CARD_NAME stays for data keys / Step 6). */
+const SECTION_TITLE: Record<ActCard, string> = {
+  '4A': 'Solve the problem',
+  '4B': 'Common errors',
+  '4C': 'Launch with 3 Reads',
+  '4D': 'Monitor during work',
+  '4E': 'Wrap up the activity',
+  '4F': 'Practice out loud',
 };
 /** #24: the IM text each card's button opens, verbatim with credit. */
 const IM_TEXT = { overview: 'IM activity overview', launch: 'IM launch', synth: 'IM activity synthesis' } as const;
 type ImPart = keyof typeof IM_TEXT;
-
 const SLOT = { 'warm-up': 'Warm-up', activity: 'Activity', optional: 'Optional', 'cool-down': 'Cool-down' } as const;
 const BANDS = ['emerging', 'developing', 'expanding'] as const;
 const BAND_LEVELS = { emerging: 'Levels 1–2', developing: 'Levels 3–4', expanding: 'Levels 5–6' } as const;
@@ -325,9 +333,10 @@ function Planner({ lesson, plan, v13, initial }: { lesson: U3Lesson; plan: PlanL
   const total = STEPS.reduce((n, x) => n + minutes(x.key, x.min), 0);
   const stepIdx = Math.max(0, STEPS.findIndex((x) => x.key === st.step));
 
-  // Step 4's place: "select", or "<activity>:<card>" for a chosen activity.
-  const seq = useMemo(() => ['select', ...chosen.flatMap((id) => ACT_CARDS.map((c) => `${id}:${c}`))], [chosen]);
-  const curIdx = Math.max(0, seq.indexOf(st.actCursor));
+// Step 4's place: "select", or the activity id for a chosen activity.
+  const seq = useMemo(() => ['select', ...chosen], [chosen]);
+  const rawCursor = st.actCursor === 'select' ? 'select' : st.actCursor.split(':')[0];
+  const curIdx = Math.max(0, seq.indexOf(rawCursor));
   const cursor = seq[curIdx];
 
   const go = (k: StepKey) => {
@@ -1131,51 +1140,24 @@ const stepSelect = () => (
 
   const CARD_VIEW: Record<ActCard, (id: string) => ReactNode> = { '4A': card4A, '4B': card4B, '4C': card4C, '4D': card4D, '4E': card4E, '4F': card4F };
 
-  const stepActivities = () => {
+const stepActivities = () => {
     if (cursor === 'select') return stepSelect();
-    const [id, card] = cursor.split(':') as [string, ActCard];
+    const id = cursor;
     const a = actIm(id)!;
-    const sec = sectionOfActCard(card);
-    const done = actOf(id).done;
     return (
-      <div className={s.stack}>
-        <nav className={p.cardNav} aria-label="Activities">
-          <button type="button" onClick={() => goCursor('select')}>
-            Choose
-          </button>
-          {chosen.map((x) => (
-            <button key={x} type="button" aria-current={x === id} onClick={() => goCursor(`${x}:${card}`)}>
-              {x}
-            </button>
-          ))}
-        </nav>
-        <nav className={p.cardNav} aria-label={`Cards for ${id}`}>
-          {ACT_CARDS.map((c) => (
-            <button key={c} type="button" aria-current={c === card} data-done={done.includes(c) || undefined} onClick={() => goCursor(`${id}:${c}`)}>
-              {c}
-            </button>
-          ))}
-        </nav>
-        <article className={cx(s.scard, id === cruxId && s.scardCrux, secCls(sec))}>
-          <div className={p.cardHead}>
-            <div className={s.row}>
-              <span className={s.pill}>
-                {a.id} {a.title}
-              </span>
-              {id === cruxId && <span className={cx(s.pill, s.pillCrux)}>Crux</span>}
-              <SecTag sec={sec} />
-            </div>
-            <h3>
-              {card} {CARD_NAME[card]}
-            </h3>
-            <div className={s.row}>
-              {notesButton(id)}
-              {a.routines.map(routineChip)}
-            </div>
-          </div>
-          {CARD_VIEW[card](id)}
-          {flagBox(`${id}:${card}`)}
-        </article>
+      <div className={s.stackLg}>
+        <div className={s.row} style={{ marginBottom: 8 }}>
+          {id === cruxId && <span className={cx(s.pill, s.pillCrux)}>Crux</span>}
+          {notesButton(id)}
+          {a.routines.map(routineChip)}
+        </div>
+        {ACT_CARDS.map((c) => (
+          <section key={c} id={`sec-${id}-${c}`} className={cx(s.card, s.stack)}>
+            <h3>{SECTION_TITLE[c]}</h3>
+            {CARD_VIEW[c](id)}
+            {flagBox(`${id}:${c}`)}
+          </section>
+        ))}
       </div>
     );
   };
@@ -1804,15 +1786,18 @@ const stepSelect = () => (
     update((x) => ({ completion: complete(x, cur), step: nx }));
     window.scrollTo(0, 0);
   };
-  const cardDoneNext = () => {
-    const [id, card] = cursor.split(':') as [string, ActCard];
+const activityDoneNext = () => {
+    const id = cursor;
     const nx = seq[curIdx + 1];
     update((x) => {
       const a = x.act[id] ?? freshAct();
-      const act = { ...x.act, [id]: { ...a, done: a.done.includes(card) ? a.done : [...a.done, card] } };
-      const allDone = chosen.every((y) => (act[y]?.done ?? []).includes(card));
-      let completion = allDone ? complete(x, `act.${card}`) : x.completion;
-      if (!nx) completion = complete({ ...x, completion }, 'activities');
+      const done = ACT_CARDS.filter((c) => !a.done.includes(c));
+      const act = { ...x.act, [id]: { ...a, done: done.length ? [...a.done, ...done] : a.done } };
+      let completion = x.completion;
+      for (const c of ACT_CARDS) {
+        if (chosen.every((y) => (act[y]?.done ?? []).includes(c))) completion = complete({ ...x, completion }, `act.${c}` as CompletionKey);
+      }
+      if (!nx) completion = complete({ ...x, completion }, 'activities' as CompletionKey);
       return { act, completion, ...(nx ? { actCursor: nx } : { step: 'lessonSynthesis' as StepKey }) };
     });
     window.scrollTo(0, 0);
@@ -1825,12 +1810,11 @@ const stepSelect = () => (
       </button>
     );
     if (k === 'record') return btn('In-class card', () => update({ view: 'incl' }));
-    if (k === 'activities') {
+if (k === 'activities') {
       if (cursor === 'select') return btn(chosen.length ? `Start Activity ${chosen[0]}` : 'Choose an activity', () => goCursor(seq[1]), !chosen.length);
       const nx = seq[curIdx + 1];
-      if (!nx) return btn(`Done · Next: Step 5 “${stepName(STEPS[4].key)}”`, cardDoneNext);
-      const [nid, ncard] = nx.split(':') as [string, ActCard];
-      return btn(`Done · Next: ${nid !== cursor.split(':')[0] ? `${nid} ` : ''}${ncard} ${CARD_NAME[ncard]}`, cardDoneNext);
+      if (!nx) return btn(`Next: Step 5 “${stepName(STEPS[4].key)}”`, activityDoneNext);
+      return btn(`Next: Activity ${nx}`, activityDoneNext);
     }
     return btn(`Next: Step ${stepIdx + 2} “${stepName(STEPS[stepIdx + 1].key)}”`, nextStep);
   };
@@ -1925,16 +1909,18 @@ const stepSelect = () => (
     </>
   );
 
-  const stepView = () => {
+const stepView = () => {
     const x = STEPS[stepIdx];
-    const inCards = x.key === 'activities' && curIdx > 0;
+    const inActivity = x.key === 'activities' && curIdx > 0;
     const back = () => {
-      if (inCards) goCursor(seq[curIdx - 1]);
+      if (inActivity) goCursor(seq[curIdx - 1]);
       else if (stepIdx === 0) update({ view: 'home' });
       else go(STEPS[stepIdx - 1].key);
     };
-    const backLabel = inCards
-      ? 'Back'
+    const backLabel = inActivity
+      ? curIdx === 1
+        ? 'Choose activities'
+        : `Activity ${seq[curIdx - 1]}`
       : stepIdx === 0
         ? `${code} Planning overview`
         : `Step ${stepIdx}`;
@@ -1956,11 +1942,43 @@ const stepSelect = () => (
             </p>
           )}
           <header className={s.stephead}>
-            <span className={s.eyebrow}>
-              Step {stepIdx + 1} · About {minutes(x.key, x.min)} min
-            </span>
-            <h2>{stepName(x.key)}</h2>
-            <p className={s.desc}>{x.blurb}</p>
+            {inActivity ? (
+              <>
+                <span className={s.eyebrow}>
+                  Step 4 · Activity {cursor}{chosen.length > 1 ? ` (${curIdx} of ${chosen.length})` : ''}
+                </span>
+                <h2>{actIm(cursor)?.title ?? cursor}</h2>
+                <p className={s.desc}>
+                  Plan how you’ll run this activity — about {PER_ACTIVITY} minutes.
+                </p>
+                {actPlan(cursor)?.grouping && (
+                  <p className={cx(s.muted, s.small)}>{actPlan(cursor)!.grouping}</p>
+                )}
+                <div className={p.previewLabel}>What you&rsquo;ll do:</div>
+                <div className={p.previewList}>
+                  {ACT_CARDS.map((c, i) => (
+                    <span key={c}>
+                      {i > 0 && <span> · </span>}
+                      <button
+                        type="button"
+                        className={p.previewItem}
+                        onClick={() => document.getElementById(`sec-${cursor}-${c}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
+                      >
+                        {SECTION_TITLE[c]}
+                      </button>
+                    </span>
+                  ))}
+                </div>
+              </>
+            ) : (
+              <>
+                <span className={s.eyebrow}>
+                  Step {stepIdx + 1} · About {minutes(x.key, x.min)} min
+                </span>
+                <h2>{stepName(x.key)}</h2>
+                <p className={s.desc}>{x.blurb}</p>
+              </>
+            )}
           </header>
           {STEP_VIEWS[x.key]()}
           {x.key !== 'activities' && x.key !== 'record' && <div style={{ marginTop: 16 }}>{flagBox(x.key)}</div>}
@@ -1968,7 +1986,7 @@ const stepSelect = () => (
         <div className={s.act}>{action()}</div>
       </>
     );
-  };
+};
 
   const cruxPairs = premoPairs(cruxId);
   /** The teacher's own 4B rows for the crux, so the in-class card has what they planned, not only Premo's. */
