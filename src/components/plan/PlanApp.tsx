@@ -523,12 +523,14 @@ function Planner({ lesson, plan, v13, initial }: { lesson: U3Lesson; plan: PlanL
         </dl>
         <details className={s.more}>
           <summary>Language supports and sentence frames</summary>
-          {framesBox}
-          <span className={cx(s.muted, s.small)}>Supports for other levels come in Step 4 and on the posted board.</span>
+          <div className={s.stack}>
+            {framesBox}
+            <span className={cx(s.muted, s.small)}>Supports for other levels come in Step 4 and on the posted board.</span>
+          </div>
         </details>
       </section>
       {/* Transition */}
-      <p className={cx(s.muted, s.supporting)}>You&rsquo;ve seen the goals and language demands. Now write your own Content &amp; Language Objective for today.</p>
+      <p className={cx(s.muted, p.supporting)}>You&rsquo;ve seen the goals and language demands. Now write your own Content &amp; Language Objective for today.</p>
       {/* Prompt Card */}
       <section className={cx(s.card, s.stack)}>
         <div className={s.row}>
@@ -558,7 +560,7 @@ function Planner({ lesson, plan, v13, initial }: { lesson: U3Lesson; plan: PlanL
           revealed={st.reveals.clo}
           onReveal={revealer('clo', { clo: st.clo.teacherDraft })}
           onSave={flush}
-          revealTitle="Premo&rsquo;s CLO"
+          revealTitle="Premo’s CLO"
           reveal={
             <div className={s.stack} style={{ gap: 6 }}>
               <p style={{ margin: 0 }}>
