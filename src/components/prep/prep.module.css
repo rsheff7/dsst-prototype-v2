@@ -92,6 +92,7 @@
 .pri:disabled { opacity: 0.45; cursor: not-allowed; }
 .ghost { background: transparent; border-color: transparent; color: var(--act-ink); min-height: 40px; padding: 6px; }
 .sm { min-height: 40px; font-size: 14px; padding: 8px 14px; width: auto; }
+.sm svg { width: 14px; height: 14px; }
 .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 
 /* Surfaces */
@@ -104,8 +105,11 @@
 .pillOk { background: var(--done-soft); color: var(--done); }
 .pillFlag { background: var(--flag-soft); color: var(--flag); }
 .pillAct { background: var(--act-soft); color: var(--act-ink); }
-.pillBtn { border: 0; font: inherit; cursor: pointer; }
+.pillBtn { border: 0; font-family: inherit; cursor: pointer; }
 .pillMll { background: var(--mll-soft); color: var(--mll); }
+.routineLink { all: unset; cursor: pointer; font-size: 13px; font-weight: 500; color: var(--ink); display: inline-flex; align-items: center; gap: 4px; text-decoration: none; }
+.routineLink svg { width: 12px; height: 12px; fill: currentColor; stroke: none; flex: 0 0 auto; }
+.routineLink:hover { text-decoration: underline; }
 
 /* Home */
 .hero { background: var(--act); color: var(--on-accent); border-radius: 20px; padding: 20px; display: grid; gap: 14px; }

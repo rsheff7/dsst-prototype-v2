@@ -68,6 +68,13 @@ const SECTION_TITLE: Record<ActCard, string> = {
   '4E': 'Wrap up the activity',
   '4F': 'Practice out loud',
 };
+/** Plain-English one-clause glosses so a new teacher knows what each routine does in a room. */
+const ROUTINE_GLOSS: Record<string, string> = {
+  'MLR6: Three Reads': 'Students read the problem three ways before starting',
+  'MLR1: Stronger and Clearer Each Time': 'Students draft, press a partner for details, then revise',
+  'MLR2: Collect and Display': 'You write up students’ words as a shared reference',
+  'MLR8: Discussion Supports': 'Structured questions that help students talk about the math',
+};
 /** #24: the IM text each card's button opens, verbatim with credit. */
 const IM_TEXT = { overview: 'IM activity overview', launch: 'IM launch', synth: 'IM activity synthesis' } as const;
 type ImPart = keyof typeof IM_TEXT;
@@ -350,28 +357,30 @@ function Planner({ lesson, plan, v13, initial }: { lesson: U3Lesson; plan: PlanL
   const complete = (x: PlanState, k: CompletionKey): CompletionKey[] => (x.completion.includes(k) ? x.completion : [...x.completion, k]);
 
   // ------------------------------------------------------------- shared pieces
-  const imButton = (part: ImPart, id: string) => (
-    <button type="button" className={p.imBtn} onClick={() => setSheet(`im:${part}:${id}`)}>
-      {Icon.book} {IM_TEXT[part]}
+const imButton = (part: ImPart, id: string) => (
+    <button type="button" className={p.actLink} onClick={() => setSheet(`im:${part}:${id}`)}>
+      {IM_TEXT[part]} {Icon.expand}
     </button>
   );
   /** IM's full notes for an activity (task, response, misconceptions, supports), as in v1.2.0. */
-  const notesButton = (id: string, label = 'IM’s notes') => (
-    <button type="button" className={p.imBtn} onClick={() => setSheet(`act:${id}`)}>
-      {Icon.book} {label}
+  const notesButton = (id: string, label = 'View IM’s notes') => (
+    <button type="button" className={p.actLink} onClick={() => setSheet(`act:${id}`)}>
+      {label} {Icon.expand}
     </button>
   );
-  /** A routine IM lists, opening IM's routine notes where the catalog has it. */
-  const routineChip = (name: string) =>
-    findRoutine(name) ? (
-      <button key={name} type="button" className={cx(s.pill, s.pillAct, s.pillBtn)} onClick={() => setSheet(`rt:${name}`)}>
-        {routineTitle(name)} ⓘ
-      </button>
-    ) : (
-      <span key={name} className={cx(s.pill, s.pillAct)}>
-        {name}
-      </span>
+  /** A routine IM lists, opening the routine sheet. Shows a plain-English gloss instead of the raw MLR code. */
+  const routineChip = (name: string) => {
+    if (!findRoutine(name)) return <span key={name} className={cx(s.pill, s.pillAct)}>{name}</span>;
+    const gloss = ROUTINE_GLOSS[name] ?? routineTitle(name);
+    return (
+      <div key={name} className={s.row} style={{ gap: 6 }}>
+        <span className={s.lab} style={{ marginBottom: 0 }}>How you run it</span>
+        <button type="button" className={s.routineLink} onClick={() => setSheet(`rt:${name}`)}>
+          {gloss} {Icon.expand}
+        </button>
+      </div>
     );
+  };
   const beingUpdated = <p className={p.beingUpdated}>{BEING_UPDATED}</p>;
   const framesBox = (
     <div className={s.stack} style={{ gap: 4 }}>
@@ -831,7 +840,6 @@ const stepSelect = () => (
     const pa = actPlan(id);
     return (
       <>
-        {taskBox(id, `${id}:4A`)}
         <SubmitReveal
           inputs={
             <div className={s.stack} style={{ gap: 6 }}>
@@ -1083,7 +1091,7 @@ const stepSelect = () => (
         <section className={p.optionCard}>
           <span className={s.lab}>Option 1</span>
           <b>Practice the 3 Reads launch with your coach</b>
-          <span className={cx(s.muted, s.small)}>Say your prompt for each read, and what you want to hear after it, from card 4C.</span>
+          <span className={cx(s.muted, s.small)}>Say your prompt for each read, and what you want to hear after it, from “Launch with 3 Reads”.</span>
         </section>
         <section className={cx(p.optionCard, s.stack)}>
           <span className={s.lab}>Option 2</span>
@@ -1091,7 +1099,7 @@ const stepSelect = () => (
           <span className={cx(s.muted, s.small)}>For each error, say and then type how you’d respond, using your back pocket questions. Then compare with Premo’s.</span>
           {myBpqs.length > 0 && (
             <details className={s.more}>
-              <summary>Your back pocket questions from 4B</summary>
+              <summary>Your back pocket questions from “Common errors”</summary>
               <Lines xs={myBpqs} />
             </details>
           )}
@@ -1132,7 +1140,7 @@ const stepSelect = () => (
         <section className={p.optionCard}>
           <span className={s.lab}>Option 3</span>
           <b>Practice facilitating the synthesis with your coach</b>
-          <span className={cx(s.muted, s.small)}>Ask your prompts and connecting questions, then say the stamp, from card 4E.</span>
+          <span className={cx(s.muted, s.small)}>Ask your prompts and connecting questions, then say the stamp, from “Wrap up the activity”.</span>
         </section>
       </>
     );
@@ -1146,8 +1154,7 @@ const stepActivities = () => {
     const a = actIm(id)!;
     return (
       <div className={s.stackLg}>
-        <div className={s.row} style={{ marginBottom: 8 }}>
-          {id === cruxId && <span className={cx(s.pill, s.pillCrux)}>Crux</span>}
+<div className={s.row} style={{ marginBottom: 8 }}>
           {notesButton(id)}
           {a.routines.map(routineChip)}
         </div>
@@ -1944,10 +1951,13 @@ const stepView = () => {
           <header className={s.stephead}>
             {inActivity ? (
               <>
-                <span className={s.eyebrow}>
+<span className={s.eyebrow}>
                   Step 4 · Activity {cursor}{chosen.length > 1 ? ` (${curIdx} of ${chosen.length})` : ''}
                 </span>
-                <h2>{actIm(cursor)?.title ?? cursor}</h2>
+                <div className={s.row} style={{ gap: 8, alignItems: 'baseline' }}>
+                  <h2>{actIm(cursor)?.title ?? cursor}</h2>
+                  {cursor === cruxId && <span className={cx(s.pill, s.pillCrux)}>Crux</span>}
+                </div>
                 <p className={s.desc}>
                   Plan how you’ll run this activity — about {PER_ACTIVITY} minutes.
                 </p>

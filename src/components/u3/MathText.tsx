@@ -346,12 +346,17 @@ export function IMLines({ lines, className, fill }: { lines: string[] | null | u
       } else {
         const prev = blocks[blocks.length - 1];
         const desc = /^Description:/.test(l.trim()) && prev?.kind === 'p' && /^\[image(#\d+)?:/.test(prev.text);
-        // A figure IM repeats as its full-size copy shows once.
-        if (/^\[image(#\d+)?:/.test(text) && blocks.slice(-2).some((b) => b.kind === 'p' && b.text === text)) continue;
+// A figure IM repeats as its full-size copy shows once; if the earlier copy is a prefix of this one (e.g. missing the Attribution: caption), promote it.
+        if (/^\[image(#\d+)?:/.test(text)) {
+          const dup = blocks.slice(-2).find((b) => b.kind === 'p' && b.text === text);
+          if (dup) continue;
+          const partial = blocks.slice(-2).find((b): b is { kind: 'p'; text: string; note: string | null; desc?: boolean } => b.kind === 'p' && /^\[image(#\d+)?:/.test(b.text) && text.length > b.text.length && text.startsWith(b.text));
+          if (partial) { partial.text = text; continue; }
+}
         blocks.push({ kind: 'p', text, note: noteFor(l), desc });
       }
     }
-  }
+}
   return (
     <div className={className ?? s.lines}>
       {blocks.map((b, i) =>
