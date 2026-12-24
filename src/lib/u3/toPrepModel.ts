@@ -33,7 +33,7 @@ const KIND_LABEL: Record<MomentKind, string> = {
   'im-misconception': 'Common error',
   'routine-breakdown': 'When the routine slips',
   'which-work-first': 'Who shares first',
-  'teacher-move': 'Your move',
+  'teacher-move': 'Your call',
   language: 'Language',
   'run-routine': 'Run the routine',
 };

@@ -96,7 +96,7 @@ export default function SubmitReveal({
         <div className={s.stack} style={{ gap: 6 }}>
           <button
             type="button"
-            className={cx(s.btn, s.pri)}
+            className={cx(s.btn, s.sm)}
             disabled={!hasInput}
             onClick={() => {
               save();

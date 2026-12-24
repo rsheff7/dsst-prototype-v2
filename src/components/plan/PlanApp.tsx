@@ -70,10 +70,23 @@ const SECTION_TITLE: Record<ActCard, string> = {
 };
 /** Plain-English one-clause glosses so a new teacher knows what each routine does in a room. */
 const ROUTINE_GLOSS: Record<string, string> = {
-  'MLR6: Three Reads': 'Students read the problem three ways before starting',
   'MLR1: Stronger and Clearer Each Time': 'Students draft, press a partner for details, then revise',
   'MLR2: Collect and Display': 'You write up students’ words as a shared reference',
+  'MLR3: Clarify, Critique, Correct': 'Students inspect a flawed solution and revise it together',
+  'MLR4: Information Gap Cards': 'Partners hold different clues and ask questions to bridge the gap',
+  'MLR5: Co-Craft Questions': 'Students look at a situation first and write their own math questions',
+  'MLR6: Three Reads': 'Students read the problem three ways before starting',
+  'MLR7: Compare and Connect': 'Students compare two strategies and connect how they match',
   'MLR8: Discussion Supports': 'Structured questions that help students talk about the math',
+  'Notice and Wonder': 'Students share what they notice and wonder before solving',
+  'Which One Doesn’t Belong?': 'Students argue why each of four items could be the odd one out',
+  'Number Talk': 'Quick mental math where students share and compare strategies',
+  'Think Pair Share': 'Quiet think time, quick partner check, then share with the class',
+  'Take Turns': 'Partners alternate explaining steps while the other checks and asks',
+  'Poll the Class': 'Quick class vote to surface guesses before investigating',
+  'True or False': 'Students decide if a math statement holds and justify why',
+  'Group Presentations': 'Small groups share their work for classmates to compare and question',
+  'Anticipate, Monitor, Select, Sequence, Connect': 'Walk the room, pick key student work, and order who shares',
 };
 /** #24: the IM text each card's button opens, verbatim with credit. */
 const IM_TEXT = { overview: 'IM activity overview', launch: 'IM launch', synth: 'IM activity synthesis' } as const;
@@ -462,7 +475,7 @@ const imButton = (part: ImPart, id: string) => (
       <section className={p.arcSection}>
         <div className={p.arcHeader}>
           <span className={s.lab} style={{ fontSize: 14, color: 'inherit' }}>Activities</span>
-          <span className={p.arcSub}>This lesson has {im.activities.length} activities. Tap any for IM&rsquo;s full notes. The crux is the one you&rsquo;ll rehearse.</span>
+          <span className={p.arcSub}>This lesson has {im.activities.length} activities. Tap any for IM&rsquo;s full notes. The crux is the one you&rsquo;ll practice.</span>
         </div>
         <ol className={s.tl}>
           {im.activities.map((a) => (
@@ -756,11 +769,7 @@ const stepSelect = () => (
 
   const taskBox = (id: string, revealedKey: string) => {
     const a = actIm(id)!;
-    return (
-      <div className={s.flat}>
-        <IMLines lines={a.task} fill={fill(`task:${id}`, a.response, !!st.reveals[revealedKey])} />
-      </div>
-    );
+    return <IMLines lines={a.task} fill={fill(`task:${id}`, a.response, !!st.reveals[revealedKey])} />;
   };
 
   const card4A = (id: string) => {
@@ -888,16 +897,13 @@ const stepSelect = () => (
     return (
       <>
         {imButton('launch', id)}
-        <p className={s.prompt} style={{ fontSize: 19, margin: 0 }}>
+        <p className={p.supporting} style={{ margin: 0 }}>
           Launch the task with three reads.
         </p>
-        <button type="button" className={p.imBtn} onClick={() => setSheet('rt:MLR6: Three Reads')}>
-          Refresher: what each read is for
+        <button type="button" className={p.actLink} onClick={() => setSheet('rt:MLR6: Three Reads')}>
+          Refresher: what each read is for {Icon.expand}
         </button>
         <WhyHow why={launch?.why && <MathText>{launch.why}</MathText>} how={launch?.runIt?.length ? <Lines xs={launch.runIt} /> : undefined} />
-        <div className={s.flat}>
-          <IMLines lines={actIm(id)!.task} />
-        </div>
         {READS.map((r, i) => {
           const k = `${id}:4C:${r.key}`;
           const prev = i ? st.reveals[`${id}:4C:${READS[i - 1].key}`] : true;
@@ -1086,7 +1092,7 @@ const stepSelect = () => (
     return (
       <>
         <p className={cx(s.muted, s.small)} style={{ margin: 0 }}>
-          Choose how you’ll rehearse this activity. Say your moves out loud.
+          Choose how you’ll practice this activity. Say what you’ll say out loud.
         </p>
         <section className={p.optionCard}>
           <span className={s.lab}>Option 1</span>
@@ -1148,19 +1154,19 @@ const stepSelect = () => (
 
   const CARD_VIEW: Record<ActCard, (id: string) => ReactNode> = { '4A': card4A, '4B': card4B, '4C': card4C, '4D': card4D, '4E': card4E, '4F': card4F };
 
-const stepActivities = () => {
+  const stepActivities = () => {
     if (cursor === 'select') return stepSelect();
     const id = cursor;
     const a = actIm(id)!;
     return (
       <div className={s.stackLg}>
-<div className={s.row} style={{ marginBottom: 8 }}>
+        <div className={s.stack} style={{ gap: 6 }}>
           {notesButton(id)}
           {a.routines.map(routineChip)}
         </div>
         {ACT_CARDS.map((c) => (
           <section key={c} id={`sec-${id}-${c}`} className={cx(s.card, s.stack)}>
-            <h3>{SECTION_TITLE[c]}</h3>
+            <span className={p.actTitle}>{SECTION_TITLE[c]}</span>
             {CARD_VIEW[c](id)}
             {flagBox(`${id}:${c}`)}
           </section>
