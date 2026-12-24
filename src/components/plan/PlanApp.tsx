@@ -897,12 +897,6 @@ const stepSelect = () => (
     return (
       <>
         {imButton('launch', id)}
-        <p className={p.supporting} style={{ margin: 0 }}>
-          Launch the task with three reads.
-        </p>
-        <button type="button" className={p.actLink} onClick={() => setSheet('rt:MLR6: Three Reads')}>
-          Refresher: what each read is for {Icon.expand}
-        </button>
         <WhyHow why={launch?.why && <MathText>{launch.why}</MathText>} how={launch?.runIt?.length ? <Lines xs={launch.runIt} /> : undefined} />
         {READS.map((r, i) => {
           const k = `${id}:4C:${r.key}`;
@@ -1018,7 +1012,6 @@ const stepSelect = () => (
     return (
       <>
         {imButton('synth', id)}
-        {id === cruxId && !actIm(id)!.routines.includes(plan.crux.synthesis.routine) && <div className={s.row}>{routineChip(plan.crux.synthesis.routine)}</div>}
         <WhyHow why={synth?.why && <MathText>{synth.why}</MathText>} how={synth?.runIt?.length ? <Lines xs={synth.runIt} /> : undefined} />
         {v?.stamp && (
           <p className={s.small} style={{ margin: 0 }}>
@@ -1154,23 +1147,73 @@ const stepSelect = () => (
 
   const CARD_VIEW: Record<ActCard, (id: string) => ReactNode> = { '4A': card4A, '4B': card4B, '4C': card4C, '4D': card4D, '4E': card4E, '4F': card4F };
 
+  /** Grounding copy & contextual routine for each Step 4 section (2a194dd 4-beat anatomy). */
+  const sectionContext = (id: string, c: ActCard): { where: string; aim: string; routine?: string } => {
+    const a = actIm(id);
+    if (c === '4A') {
+      const rc = rcard(id, 'math');
+      return {
+        where: rc?.where ?? 'Before class. Solve the task students do today.',
+        aim: rc?.aim ?? 'Know the answer and the strategies students might use before you teach.',
+        routine: rc?.routine,
+      };
+    }
+    if (c === '4B') {
+      return {
+        where: 'Before class. Think through the stumbling blocks students hit once they start solving.',
+        aim: 'Have a back-pocket question ready for each error so you guide thinking instead of giving the answer.',
+      };
+    }
+    if (c === '4C') {
+      const rc = rcard(id, 'rounds');
+      return {
+        where: rc?.where ?? 'Opening the activity. Before students solve, help everyone make sense of the problem.',
+        aim: rc?.aim ?? 'Students understand the context, quantities, and what the question asks before anyone calculates.',
+        routine: rc?.routine ?? 'MLR6: Three Reads',
+      };
+    }
+    if (c === '4D') {
+      const rc = rcard(id, 'release');
+      return {
+        where: rc?.where ?? 'After the launch. Students are moving into independent or partner work time.',
+        aim: rc?.aim ?? 'Set clear expectations, circulate with purpose, and spot the student work you want to share.',
+        routine: rc?.routine,
+      };
+    }
+    if (c === '4E') {
+      const rc = rcard(id, 'synthesis');
+      return {
+        where: rc?.where ?? 'Closing the activity. Pull the class back together around the key mathematical idea.',
+        aim: rc?.aim ?? 'Connect students’ strategies and stamp the takeaway in today’s language.',
+        routine: rc?.routine ?? (id === cruxId ? plan.crux.synthesis.routine : a?.routines.find((r) => r !== 'MLR6: Three Reads')),
+      };
+    }
+    return {
+      where: 'Before class. You’ve planned the launch, common errors, and wrap-up.',
+      aim: 'Hear your own words out loud once before class so the key moments feel natural.',
+    };
+  };
+
   const stepActivities = () => {
     if (cursor === 'select') return stepSelect();
     const id = cursor;
-    const a = actIm(id)!;
     return (
       <div className={s.stackLg}>
-        <div className={s.stack} style={{ gap: 6 }}>
-          {notesButton(id)}
-          {a.routines.map(routineChip)}
-        </div>
-        {ACT_CARDS.map((c) => (
-          <section key={c} id={`sec-${id}-${c}`} className={cx(s.card, s.stack)}>
-            <span className={p.actTitle}>{SECTION_TITLE[c]}</span>
-            {CARD_VIEW[c](id)}
-            {flagBox(`${id}:${c}`)}
-          </section>
-        ))}
+        {ACT_CARDS.map((c) => {
+          const ctx = sectionContext(id, c);
+          return (
+            <section key={c} id={`sec-${id}-${c}`} className={cx(s.card, s.stack)}>
+              <span className={p.actTitle}>{SECTION_TITLE[c]}</span>
+              <span className={s.lab}>Where we are</span>
+              <p className={s.small} style={{ marginTop: -2 }}><MathText>{ctx.where}</MathText></p>
+              <span className={s.lab}>Where we’re headed</span>
+              <p className={s.small} style={{ marginTop: -2 }}><MathText>{ctx.aim}</MathText></p>
+              {ctx.routine && routineChip(ctx.routine)}
+              {CARD_VIEW[c](id)}
+              {flagBox(`${id}:${c}`)}
+            </section>
+          );
+        })}
       </div>
     );
   };
@@ -1957,7 +2000,7 @@ const stepView = () => {
           <header className={s.stephead}>
             {inActivity ? (
               <>
-<span className={s.eyebrow}>
+                <span className={s.eyebrow}>
                   Step 4 · Activity {cursor}{chosen.length > 1 ? ` (${curIdx} of ${chosen.length})` : ''}
                 </span>
                 <div className={s.row} style={{ gap: 8, alignItems: 'baseline' }}>
@@ -1965,12 +2008,12 @@ const stepView = () => {
                   {cursor === cruxId && <span className={cx(s.pill, s.pillCrux)}>Crux</span>}
                 </div>
                 <p className={s.desc}>
-                  Plan how you’ll run this activity — about {PER_ACTIVITY} minutes.
+                  You’re practicing “{actIm(cursor)?.title ?? cursor}” — about {PER_ACTIVITY} minutes. You’ll solve the problem, anticipate common errors, launch with three reads, decide how to monitor, wrap up the activity, and practice out loud.
                 </p>
                 {actPlan(cursor)?.grouping && (
                   <p className={cx(s.muted, s.small)}>{actPlan(cursor)!.grouping}</p>
                 )}
-                <div className={p.previewLabel}>What you&rsquo;ll do:</div>
+                <span className={s.lab} style={{ marginTop: 10 }}>What you’ll do</span>
                 <div className={p.previewList}>
                   {ACT_CARDS.map((c, i) => (
                     <span key={c}>
